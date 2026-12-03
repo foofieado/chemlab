@@ -11,72 +11,72 @@
       chapterId: "T4-B1",
       source: "ChemQuest 2025",
       paperRef: "2025-JUJ-Set02-01",
-      slot: "ChemQuest 2025 • Bab 1",
-      question: "Apakah langkah keempat dalam kaedah saintifik?",
+      slot: "ChemQuest 2025 • Bab 1§§ChemQuest 2025 • Chapter 1",
+      question: "Apakah langkah keempat dalam kaedah saintifik?§§What is the fourth step in the scientific method?",
       options: [
-        "Mengumpul data",
-        "Membuat inferens",
-        "Membuat hipotesis",
-        "Membuat pemerhatian"
+        "Mengumpul data§§Collecting data",
+        "Membuat inferens§§Making an inference",
+        "Membuat hipotesis§§Making a hypothesis",
+        "Membuat pemerhatian§§Making an observation"
       ],
       correctIndex: 2,
-      explanation: "Turutan langkah awal kaedah saintifik: (1) Membuat pemerhatian → (2) Membuat inferens → (3) Mengenal pasti masalah → (4) Membuat hipotesis → (5) Mengenal pasti pemboleh ubah."
+      explanation: "Turutan langkah awal kaedah saintifik: (1) Membuat pemerhatian → (2) Membuat inferens → (3) Mengenal pasti masalah → (4) Membuat hipotesis → (5) Mengenal pasti pemboleh ubah.§§The sequence of initial steps in the scientific method: (1) Making an observation → (2) Making an inference → (3) Identifying the problem → (4) Making a hypothesis → (5) Identifying the variables."
     },
     {
       id: "cq25-t4-b1-02",
       chapterId: "T4-B1",
       source: "ChemQuest 2025",
       paperRef: "2025-JUJ-Set01-01",
-      slot: "ChemQuest 2025 • Bab 1",
-      question: "Di manakah logam berat dan bahan toksik perlu disimpan?",
+      slot: "ChemQuest 2025 • Bab 1§§ChemQuest 2025 • Chapter 1",
+      question: "Di manakah logam berat dan bahan toksik perlu disimpan?§§Where should heavy metals and toxic substances be stored?",
       options: [
-        "Botol gelap",
-        "Minyak parafin",
-        "Bilik yang berkunci",
-        "Tempat yang teduh"
+        "Botol gelap§§Dark bottle",
+        "Minyak parafin§§Paraffin oil",
+        "Bilik yang berkunci§§Locked room",
+        "Tempat yang teduh§§Shaded place"
       ],
       correctIndex: 2,
-      explanation: "Logam berat dan bahan toksik mesti disimpan di dalam bilik atau kabinet berkunci dan dilabelkan dengan jelas serta bebas daripada sumber haba bagi mengelakkan akses tanpa kebenaran dan keracunan."
+      explanation: "Logam berat dan bahan toksik mesti disimpan di dalam bilik atau kabinet berkunci dan dilabelkan dengan jelas serta bebas daripada sumber haba bagi mengelakkan akses tanpa kebenaran dan keracunan.§§Heavy metals and toxic substances must be stored in a locked room or cabinet, clearly labelled and away from heat sources to prevent unauthorised access and poisoning."
     },
     {
       id: "cq25-t4-b1-03",
       chapterId: "T4-B1",
       source: "ChemQuest 2025",
       paperRef: "2025-Pahang-01",
-      slot: "ChemQuest 2025 • Bab 1",
-      question: "Di manakah logam reaktif seperti litium, natrium dan kalium perlu disimpan?",
+      slot: "ChemQuest 2025 • Bab 1§§ChemQuest 2025 • Chapter 1",
+      question: "Di manakah logam reaktif seperti litium, natrium dan kalium perlu disimpan?§§Where should reactive metals such as lithium, sodium and potassium be stored?",
       options: [
-        "Minyak parafin",
-        "Tempat yang teduh",
-        "Botol kaca",
-        "Bilik yang berkunci"
+        "Minyak parafin§§Paraffin oil",
+        "Tempat yang teduh§§Shaded place",
+        "Botol kaca§§Glass bottle",
+        "Bilik yang berkunci§§Locked room"
       ],
       correctIndex: 0,
-      explanation: "Logam reaktif Kumpulan 1 (Li, Na, K) sangat mudah bertindak balas dengan oksigen dan wap air di udara, maka ia mesti disimpan terendam di dalam minyak parafin."
+      explanation: "Logam reaktif Kumpulan 1 (Li, Na, K) sangat mudah bertindak balas dengan oksigen dan wap air di udara, maka ia mesti disimpan terendam di dalam minyak parafin.§§Reactive Group 1 metals (Li, Na, K) react very easily with oxygen and water vapour in the air, so they must be stored immersed in paraffin oil."
     },
     {
       id: "cq25-t4-b1-04",
       chapterId: "T4-B1",
       source: "ChemQuest 2025",
       paperRef: "2025-NegeriSembilan-01",
-      slot: "ChemQuest 2025 • Bab 1",
-      question: "Antara yang berikut, yang manakah bukan simptom keracunan merkuri?",
+      slot: "ChemQuest 2025 • Bab 1§§ChemQuest 2025 • Chapter 1",
+      question: "Antara yang berikut, yang manakah bukan simptom keracunan merkuri?§§Which of the following is not a symptom of mercury poisoning?",
       options: [
-        "Batuk",
-        "Selesema",
-        "Masalah penglihatan",
-        "Tekanan darah meningkat"
+        "Batuk§§Cough",
+        "Selesema§§Flu",
+        "Masalah penglihatan§§Vision problems",
+        "Tekanan darah meningkat§§Increased blood pressure"
       ],
       correctIndex: 1,
-      explanation: "Simptom keracunan merkuri termasuk loya, batuk, muntah, cirit-birit, sakit dada, sesak nafas, sakit kepala, masalah penglihatan dan peningkatan tekanan darah — bukan selesema biasa."
+      explanation: "Simptom keracunan merkuri termasuk loya, batuk, muntah, cirit-birit, sakit dada, sesak nafas, sakit kepala, masalah penglihatan dan peningkatan tekanan darah — bukan selesema biasa.§§Symptoms of mercury poisoning include nausea, cough, vomiting, diarrhoea, chest pain, shortness of breath, headache, vision problems and increased blood pressure — not the common flu."
     },
     {
       id: "cq25-t4-b1-05",
       chapterId: "T4-B1",
       source: "ChemQuest 2025",
       paperRef: "2025-Selangor-07",
-      slot: "ChemQuest 2025 • Bab 1",
-      question: "Rajah 2 menunjukkan kemalangan dalam makmal yang melibatkan tumpahan merkuri.",
+      slot: "ChemQuest 2025 • Bab 1§§ChemQuest 2025 • Chapter 1",
+      question: "Rajah 2 menunjukkan kemalangan dalam makmal yang melibatkan tumpahan merkuri.§§Diagram 2 shows a laboratory accident involving a mercury spill.",
       svg: `<svg viewBox="0 0 420 155" class="cq-svg" role="img" aria-label="Termometer pecah dan tumpahan merkuri">
         <rect x="0" y="0" width="420" height="155" rx="10" fill="#ffffff"/>
         <ellipse cx="210" cy="128" rx="175" ry="16" fill="#f1f5f9"/>
@@ -124,15 +124,15 @@
         <text x="76" y="26" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">Tumpahan merkuri</text>
         <text x="298" y="142" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Termometer pecah</text>
       </svg>`,
-      questionAfter: "Sementara menunggu ketibaan Jabatan Bomba dan Penyelamat, apakah bahan yang perlu ditaburkan untuk menutup tumpahan merkuri tersebut?",
+      questionAfter: "Sementara menunggu ketibaan Jabatan Bomba dan Penyelamat, apakah bahan yang perlu ditaburkan untuk menutup tumpahan merkuri tersebut?§§While waiting for the arrival of the Fire and Rescue Department, what substance should be sprinkled to cover the mercury spill?",
       options: [
-        "Sulfur",
-        "Natrium",
-        "Natrium klorida",
-        "Kalsium karbonat"
+        "Sulfur§§Sulphur",
+        "Natrium§§Sodium",
+        "Natrium klorida§§Sodium chloride",
+        "Kalsium karbonat§§Calcium carbonate"
       ],
       correctIndex: 0,
-      explanation: "Serbuk sulfur ditaburkan ke atas tumpahan merkuri supaya bertindak balas membentuk merkuri(II) sulfida yang stabil dan tidak meruap, sekali gus menghalang wap merkuri beracun daripada tersebar ke udara."
+      explanation: "Serbuk sulfur ditaburkan ke atas tumpahan merkuri supaya bertindak balas membentuk merkuri(II) sulfida yang stabil dan tidak meruap, sekali gus menghalang wap merkuri beracun daripada tersebar ke udara.§§Sulphur powder is sprinkled onto the mercury spill so that it reacts to form stable, non-volatile mercury(II) sulphide, preventing poisonous mercury vapour from spreading into the air."
     }
   );
 })();

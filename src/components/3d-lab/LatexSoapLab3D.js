@@ -91,7 +91,7 @@
   function mountLatexSoapLab3D(container, initialModule = "latex") {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="ls3d-shell"><div class="ls3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="ls3d-shell"><div class="ls3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -112,35 +112,35 @@
       <div class="ls3d-shell">
         <div class="ls3d-head">
           <div>
-            <span class="ls3d-pill">Eksperimen Wajib T5 Bab 4 &amp; Bab 5 • 3D (SP 12.2.2 &amp; 13.2.3)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Penggumpalan Lateks &amp; Keberkesanan Sabun vs Detergen dalam Air Liat</h3>
+            <span class="ls3d-pill">Eksperimen Wajib T5 Bab 4 &amp; Bab 5 • 3D (SP 12.2.2 &amp; 13.2.3) <em class="bi-en-inline">Compulsory Experiments F5 Ch.4 &amp; Ch.5</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Penggumpalan Lateks &amp; Keberkesanan Sabun vs Detergen dalam Air Liat<span class="bi-en">Coagulation of Latex &amp; Effectiveness of Soap vs Detergent in Hard Water</span></h3>
           </div>
           <div class="ls3d-cam-bar">
-            <button type="button" class="ls3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="ls3d-cam-btn" data-cam="beakers">🧪 Zum Bikar Eksperimen</button>
+            <button type="button" class="ls3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="ls3d-cam-btn" data-cam="beakers">🧪 Zum Bikar Eksperimen <em class="bi-en-inline">Zoom Beakers</em></button>
           </div>
         </div>
 
         <div class="ls3d-modes">
-          <button type="button" id="ls3ModLatex" class="ls3d-mode-btn ${state.mod === "latex" ? "active" : ""}">🌳 Modul 1 (Bab 4): Penggumpalan Lateks (Eksp 4A)</button>
-          <button type="button" id="ls3ModSoap" class="ls3d-mode-btn ${state.mod === "soap" ? "active" : ""}">🧼 Modul 2 (Bab 5): Sabun vs Detergen dalam Air Liat</button>
+          <button type="button" id="ls3ModLatex" class="ls3d-mode-btn ${state.mod === "latex" ? "active" : ""}">🌳 Modul 1 (Bab 4): Penggumpalan Lateks (Eksp 4A) <em class="bi-en-inline">Coagulation of Latex</em></button>
+          <button type="button" id="ls3ModSoap" class="ls3d-mode-btn ${state.mod === "soap" ? "active" : ""}">🧼 Modul 2 (Bab 5): Sabun vs Detergen dalam Air Liat <em class="bi-en-inline">Soap vs Detergent in Hard Water</em></button>
         </div>
 
         <div class="ls3d-grid">
           <div class="ls3d-stage" id="ls3StageWrap">
             <div class="ls3d-hud">
-              <div style="font-size:0.63rem;color:#7dd3fc;font-weight:800;" id="ls3HudK">MODUL AKTIF</div>
-              <div id="ls3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:800;color:#f8fafc;">Penggumpalan Lateks</div>
+              <div style="font-size:0.63rem;color:#7dd3fc;font-weight:800;" id="ls3HudK">MODUL AKTIF / ACTIVE MODULE</div>
+              <div id="ls3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:800;color:#f8fafc;">Penggumpalan Lateks / Latex Coagulation</div>
             </div>
-            <div class="ls3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Bandingkan perubahan secara langsung dalam bikar 3D</div>
+            <div class="ls3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Bandingkan perubahan secara langsung dalam bikar 3D<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • Compare changes directly in the 3D beakers</span></div>
           </div>
 
           <div class="ls3d-panel">
             <div id="ls3FeedbackSlot"></div>
             <div class="ls3d-card" id="ls3ActionCard"></div>
             <div class="ls3d-card" style="display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:0.78rem;color:#cbd5e1;">Set semula eksperimen modul semasa</span>
-              <button type="button" id="ls3ResetBtn" class="ls3d-btn ls3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.78rem;color:#cbd5e1;">Set semula eksperimen modul semasa<span class="bi-en">Reset current module experiment</span></span>
+              <button type="button" id="ls3ResetBtn" class="ls3d-btn ls3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -188,9 +188,9 @@
 
     // ==================== MODUL 1: 3 BIKAR LATEKS (A: +CH₃COOH, B: +NH₃, C: Kawalan) ====================
     const latexGroup = new THREE.Group();
-    const bA = APP.createBeaker("Bikar A", "+ CH₃COOH", 0xf8fafc); bA.group.position.set(-1.55, 0, 0); bA.setLiquidState(0.70, new THREE.Color(0xf8fafc), 0.78); latexGroup.add(bA.group);
-    const bB = APP.createBeaker("Bikar B", "+ NH₃(ak)", 0xf8fafc); bB.group.position.set(0.0, 0, 0); bB.setLiquidState(0.70, new THREE.Color(0xf8fafc), 0.78); latexGroup.add(bB.group);
-    const bC = APP.createBeaker("Bikar C", "Kawalan", 0xf8fafc); bC.group.position.set(1.55, 0, 0); bC.setLiquidState(0.70, new THREE.Color(0xf8fafc), 0.78); latexGroup.add(bC.group);
+    const bA = APP.createBeaker("Bikar A / Beaker A", "+ CH₃COOH", 0xf8fafc); bA.group.position.set(-1.55, 0, 0); bA.setLiquidState(0.70, new THREE.Color(0xf8fafc), 0.78); latexGroup.add(bA.group);
+    const bB = APP.createBeaker("Bikar B / Beaker B", "+ NH₃(ak/aq)", 0xf8fafc); bB.group.position.set(0.0, 0, 0); bB.setLiquidState(0.70, new THREE.Color(0xf8fafc), 0.78); latexGroup.add(bB.group);
+    const bC = APP.createBeaker("Bikar C / Beaker C", "Kawalan / Control", 0xf8fafc); bC.group.position.set(1.55, 0, 0); bC.setLiquidState(0.70, new THREE.Color(0xf8fafc), 0.78); latexGroup.add(bC.group);
 
     // Ketulan gumpalan getah putih dalam Bikar A (serta-merta) & Bikar C (24 jam)
     function makeClump(x) {
@@ -212,26 +212,26 @@
 
     const rodA = APP.createGlassRod(); rodA.group.position.set(-1.55, 0.14, 0); rodA.group.rotation.z = 0.16; latexGroup.add(rodA.group);
     const rodB = APP.createGlassRod(); rodB.group.position.set(0.0, 0.14, 0); rodB.group.rotation.z = 0.16; latexGroup.add(rodB.group);
-    const dropLatex = APP.createDropperBottle("CH₃COOH", "1.0 M (Asid)", 0xf59e0b); dropLatex.group.position.set(-2.65, 0, 0.40); latexGroup.add(dropLatex.group);
-    const dropNH3 = APP.createDropperBottle("NH₃ (ak)", "1.0 M (Alkali)", 0x38bdf8); dropNH3.group.position.set(2.65, 0, 0.40); latexGroup.add(dropNH3.group);
+    const dropLatex = APP.createDropperBottle("CH₃COOH", "1.0 M (Asid / Acid)", 0xf59e0b); dropLatex.group.position.set(-2.65, 0, 0.40); latexGroup.add(dropLatex.group);
+    const dropNH3 = APP.createDropperBottle("NH₃ (ak/aq)", "1.0 M (Alkali)", 0x38bdf8); dropNH3.group.position.set(2.65, 0, 0.40); latexGroup.add(dropNH3.group);
 
     // Papan label 3D berkontras tinggi bagi 3 bikar lateks
-    const lblLatA = APP.createLabelSign("Bikar A (+ CH₃COOH)", "Lateks 20 cm³", { width: 1.32, height: 0.38, borderColor: "#f59e0b" });
+    const lblLatA = APP.createLabelSign("Bikar A (+ CH₃COOH)", "Lateks / Latex 20 cm³", { width: 1.32, height: 0.38, borderColor: "#f59e0b" });
     lblLatA.mesh.position.set(-1.55, 0.20, 0.88); lblLatA.mesh.rotation.x = -0.42; latexGroup.add(lblLatA.mesh);
-    const lblLatB = APP.createLabelSign("Bikar B (+ NH₃)", "Lateks 20 cm³", { width: 1.32, height: 0.38, borderColor: "#38bdf8" });
+    const lblLatB = APP.createLabelSign("Bikar B (+ NH₃)", "Lateks / Latex 20 cm³", { width: 1.32, height: 0.38, borderColor: "#38bdf8" });
     lblLatB.mesh.position.set(0.0, 0.20, 0.88); lblLatB.mesh.rotation.x = -0.42; latexGroup.add(lblLatB.mesh);
-    const lblLatC = APP.createLabelSign("Bikar C (Kawalan)", "Tanpa Tambahan", { width: 1.32, height: 0.38, borderColor: "#94a3b8" });
+    const lblLatC = APP.createLabelSign("Bikar C (Kawalan / Control)", "Tanpa Tambahan / No Reagent", { width: 1.32, height: 0.38, borderColor: "#94a3b8" });
     lblLatC.mesh.position.set(1.55, 0.20, 0.88); lblLatC.mesh.rotation.x = -0.42; latexGroup.add(lblLatC.mesh);
     scene.add(latexGroup);
 
     // ==================== MODUL 2: 2 BIKAR AIR LIAT (Bikar 1: Sabun vs Bikar 2: Detergen) ====================
     const soapGroup = new THREE.Group();
-    const sB1 = APP.createBeaker("Bikar 1", "Sabun + Mg²⁺", 0xbae6fd);
+    const sB1 = APP.createBeaker("Bikar 1 / Beaker 1", "Sabun / Soap + Mg²⁺", 0xbae6fd);
     sB1.group.scale.setScalar(1.22); sB1.group.position.set(-1.15, 0, 0);
     sB1.setLiquidState(0.75, new THREE.Color(0xbae6fd), 0.48);
     soapGroup.add(sB1.group);
 
-    const sB2 = APP.createBeaker("Bikar 2", "Detergen + Mg²⁺", 0xbae6fd);
+    const sB2 = APP.createBeaker("Bikar 2 / Beaker 2", "Detergen / Detergent + Mg²⁺", 0xbae6fd);
     sB2.group.scale.setScalar(1.22); sB2.group.position.set(1.15, 0, 0);
     sB2.setLiquidState(0.75, new THREE.Color(0xbae6fd), 0.48);
     soapGroup.add(sB2.group);
@@ -272,9 +272,9 @@
     const rodS2 = APP.createGlassRod(); rodS2.group.position.set(1.15, 0.16, -0.15); rodS2.group.rotation.z = 0.18; soapGroup.add(rodS2.group);
 
     // Papan label 3D berkontras tinggi bagi 2 bikar air liat
-    const lblSoap1 = APP.createLabelSign("Bikar 1: Sabun", "Air Liat (MgSO₄ 1.0 M)", { width: 1.62, height: 0.42, borderColor: "#f59e0b" });
+    const lblSoap1 = APP.createLabelSign("Bikar 1: Sabun / Soap", "Air Liat / Hard Water (MgSO₄ 1.0 M)", { width: 1.62, height: 0.42, borderColor: "#f59e0b" });
     lblSoap1.mesh.position.set(-1.15, 0.20, 0.96); lblSoap1.mesh.rotation.x = -0.42; soapGroup.add(lblSoap1.mesh);
-    const lblSoap2 = APP.createLabelSign("Bikar 2: Detergen", "Air Liat (MgSO₄ 1.0 M)", { width: 1.62, height: 0.42, borderColor: "#34d399" });
+    const lblSoap2 = APP.createLabelSign("Bikar 2: Detergen / Detergent", "Air Liat / Hard Water (MgSO₄ 1.0 M)", { width: 1.62, height: 0.42, borderColor: "#34d399" });
     lblSoap2.mesh.position.set(1.15, 0.20, 0.96); lblSoap2.mesh.rotation.x = -0.42; soapGroup.add(lblSoap2.mesh);
     scene.add(soapGroup);
 
@@ -329,17 +329,17 @@
       soapGroup.visible = !isLat;
 
       if (isLat) {
-        hudK.textContent = "MODUL 1 • POLIMER (BAB 4)";
-        hudV.textContent = state.latexStep === 2 ? "Selepas 24 Jam (Semalaman)" : state.latexStep === 1 ? "Serta-merta (0 Minit)" : "3 Bikar Lateks Segar (20 cm³)";
-        lblLatA.setText("Bikar A (+ CH₃COOH)", state.latexStep >= 1 ? "GUMPAL SERTA-MERTA" : "Lateks 20 cm³", state.latexStep >= 1 ? "#f43f5e" : "#f59e0b");
-        lblLatB.setText("Bikar B (+ NH₃)", state.latexStep >= 1 ? "KEKAL CECAIR" : "Lateks 20 cm³", "#38bdf8");
-        lblLatC.setText("Bikar C (Kawalan)", state.latexStep >= 2 ? "GUMPAL (24 JAM)" : "Tanpa Tambahan", state.latexStep >= 2 ? "#f59e0b" : "#94a3b8");
+        hudK.textContent = "MODUL 1 • POLIMER (BAB 4) / MODULE 1 • POLYMERS";
+        hudV.textContent = state.latexStep === 2 ? "Selepas 24 Jam / After 24 Hours" : state.latexStep === 1 ? "Serta-merta / Immediate (0 min)" : "3 Bikar Lateks Segar / Fresh Latex (20 cm³)";
+        lblLatA.setText("Bikar A (+ CH₃COOH)", state.latexStep >= 1 ? "GUMPAL / COAGULATED" : "Lateks / Latex 20 cm³", state.latexStep >= 1 ? "#f43f5e" : "#f59e0b");
+        lblLatB.setText("Bikar B (+ NH₃)", state.latexStep >= 1 ? "KEKAL CECAIR / LIQUID" : "Lateks / Latex 20 cm³", "#38bdf8");
+        lblLatC.setText("Bikar C (Kawalan / Control)", state.latexStep >= 2 ? "GUMPAL / COAGULATED (24h)" : "Tanpa Tambahan / None", state.latexStep >= 2 ? "#f59e0b" : "#94a3b8");
         actionCard.innerHTML = `
-          <h4>Modul 1: Penggumpalan Lateks (Eksperimen 4A — SP 12.2.2)</h4>
-          <p>Bandingkan kesan <strong>2 cm³ asid etanoik 1.0 M (Bikar A)</strong>, <strong>2 cm³ larutan ammonia 1.0 M (Bikar B)</strong> dan <strong>kawalan tanpa tambahan (Bikar C)</strong> terhadap 20 cm³ lateks segar.</p>
+          <h4>Modul 1: Penggumpalan Lateks (Eksperimen 4A — SP 12.2.2)<span class="bi-en">Module 1: Coagulation of Latex (Experiment 4A — SP 12.2.2)</span></h4>
+          <p>Bandingkan kesan <strong>2 cm³ asid etanoik 1.0 M (Bikar A)</strong>, <strong>2 cm³ larutan ammonia 1.0 M (Bikar B)</strong> dan <strong>kawalan tanpa tambahan (Bikar C)</strong> terhadap 20 cm³ lateks segar.<span class="bi-en">Compare the effects of <strong>2 cm³ of 1.0 M ethanoic acid (Beaker A)</strong>, <strong>2 cm³ of 1.0 M ammonia solution (Beaker B)</strong> and <strong>control without addition (Beaker C)</strong> on 20 cm³ of fresh latex.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
-            <button type="button" id="ls3Lat1" class="ls3d-btn ls3d-btn-primary" ${state.latexStep !== 0 ? "disabled" : ""}>💧 1. Tambah 2 cm³ CH₃COOH (A) &amp; 2 cm³ NH₃ (B) lalu Kacau</button>
-            <button type="button" id="ls3Lat2" class="ls3d-btn ls3d-btn-amber" ${state.latexStep !== 1 ? "disabled" : ""}>⏱️ 2. Biarkan Semalaman (Langkau 24 Jam) untuk Bikar C</button>
+            <button type="button" id="ls3Lat1" class="ls3d-btn ls3d-btn-primary" ${state.latexStep !== 0 ? "disabled" : ""}><span>💧 1. Tambah 2 cm³ CH₃COOH (A) &amp; 2 cm³ NH₃ (B) lalu Kacau<span class="bi-en">1. Add 2 cm³ CH₃COOH (A) &amp; 2 cm³ NH₃ (B) then Stir</span></span></button>
+            <button type="button" id="ls3Lat2" class="ls3d-btn ls3d-btn-amber" ${state.latexStep !== 1 ? "disabled" : ""}><span>⏱️ 2. Biarkan Semalaman (Langkau 24 Jam) untuk Bikar C<span class="bi-en">2. Leave Overnight (Skip 24 Hours) for Beaker C</span></span></button>
           </div>
         `;
         actionCard.querySelector("#ls3Lat1").addEventListener("click", () => {
@@ -348,7 +348,7 @@
           clumpA.visible = true;
           bA.setLiquidState(0.56, new THREE.Color(0xe0f2fe), 0.34);
           setCameraPreset("beakers");
-          setFeedback("warn", "⚡ <strong>Serta-merta:</strong> <strong>Bikar A (+ CH₃COOH) menggumpal serta-merta</strong> menjadi pepejal putih! <strong>Bikar B (+ NH₃) kekal cecair</strong>.");
+          setFeedback("warn", `⚡ <strong>Serta-merta:</strong> <strong>Bikar A (+ CH₃COOH) menggumpal serta-merta</strong> menjadi pepejal putih! <strong>Bikar B (+ NH₃) kekal cecair</strong>.<span class="bi-en">Immediately: Beaker A (+ CH₃COOH) coagulates immediately into a white solid! Beaker B (+ NH₃) remains liquid.</span>`);
           renderUI();
         });
         actionCard.querySelector("#ls3Lat2").addEventListener("click", () => {
@@ -356,33 +356,33 @@
           clumpC.visible = true;
           bC.setLiquidState(0.56, new THREE.Color(0xe0f2fe), 0.34);
           autoHand.pulse(bC.group, 1.15, { offset: [0.32, 0.85, 0.08], rot: [0.08, 0.14, -0.06], pose: "grip" });
-          setFeedback("success", "⏱️ <strong>Selepas 24 Jam:</strong> <strong>Bikar C (Kawalan) menggumpal perlahan</strong> akibat asid laktik daripada bakteria; <strong>Bikar B (+ NH₃) tetap kekal cecair</strong>!");
+          setFeedback("success", `⏱️ <strong>Selepas 24 Jam:</strong> <strong>Bikar C (Kawalan) menggumpal perlahan</strong> akibat asid laktik daripada bakteria; <strong>Bikar B (+ NH₃) tetap kekal cecair</strong>!<span class="bi-en">After 24 Hours: Beaker C (Control) coagulates slowly due to lactic acid produced by bacteria; Beaker B (+ NH₃) remains liquid!</span>`);
           renderUI();
         });
 
         summarySlot.innerHTML = state.latexStep >= 2 ? `
           <div class="ls3d-summary">
-            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan Mekanisme Penggumpalan Lateks (KSSM Bab 4)</h4>
+            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan Mekanisme Penggumpalan Lateks (KSSM Bab 4)<span class="bi-en">Summary of Latex Coagulation Mechanism (KSSM Ch.4)</span></h4>
             <table class="ls3d-table">
-              <thead><tr><th>Bikar</th><th>Pemerhatian</th><th>Penerangan Ionik (Kata Kunci Esei SPM)</th></tr></thead>
+              <thead><tr><th>Bikar<span class="bi-en">Beaker</span></th><th>Pemerhatian<span class="bi-en">Observation</span></th><th>Penerangan Ionik (Kata Kunci Esei SPM)<span class="bi-en">Ionic Explanation (SPM Essay Keywords)</span></th></tr></thead>
               <tbody>
-                <tr><td><strong>A (+ CH₃COOH)</strong></td><td>Menggumpal serta-merta</td><td>Ion <strong>H⁺</strong> daripada asid <strong>meneutralkan cas negatif</strong> pada membran protein → zarah getah berlanggar &amp; membran pecah → rantai polimer terbebas dan berbelit-belit lalu menggumpal.</td></tr>
-                <tr><td><strong>B (+ NH₃)</strong></td><td>Kekal cecair</td><td>Ion <strong>OH⁻</strong> daripada ammonia <strong>meneutralkan asid laktik</strong> hasil bakteria → cas negatif membran protein dikekalkan → zarah getah saling menolak.</td></tr>
-                <tr><td><strong>C (Kawalan)</strong></td><td>Menggumpal selepas 24 jam</td><td>Bakteria dari udara bertindak ke atas protein lateks menghasilkan <strong>asid laktik (ion H⁺)</strong> secara perlahan.</td></tr>
+                <tr><td><strong>A (+ CH₃COOH)</strong></td><td>Menggumpal serta-merta<span class="bi-en">Coagulates immediately</span></td><td>Ion <strong>H⁺</strong> daripada asid <strong>meneutralkan cas negatif</strong> pada membran protein → zarah getah berlanggar &amp; membran pecah → rantai polimer terbebas dan berbelit-belit lalu menggumpal.<span class="bi-en">H⁺ ions from the acid neutralise the negative charges on the protein membrane → rubber particles collide &amp; membranes break → polymer chains are freed, entangle and coagulate.</span></td></tr>
+                <tr><td><strong>B (+ NH₃)</strong></td><td>Kekal cecair<span class="bi-en">Remains liquid</span></td><td>Ion <strong>OH⁻</strong> daripada ammonia <strong>meneutralkan asid laktik</strong> hasil bakteria → cas negatif membran protein dikekalkan → zarah getah saling menolak.<span class="bi-en">OH⁻ ions from ammonia neutralise the lactic acid produced by bacteria → negative charges on protein membranes are maintained → rubber particles repel one another.</span></td></tr>
+                <tr><td><strong>C (Kawalan <em class="bi-en-inline">Control</em>)</strong></td><td>Menggumpal selepas 24 jam<span class="bi-en">Coagulates after 24 hours</span></td><td>Bakteria dari udara bertindak ke atas protein lateks menghasilkan <strong>asid laktik (ion H⁺)</strong> secara perlahan.<span class="bi-en">Bacteria from the air act on latex proteins to slowly produce lactic acid (H⁺ ions).</span></td></tr>
               </tbody>
             </table>
           </div>
         ` : "";
       } else {
-        hudK.textContent = "MODUL 2 • KONSUMER (BAB 5)";
-        hudV.textContent = state.soapStep >= 1 ? "Sabun: Kekat | Detergen: Bersih" : "50 cm³ Air Liat (MgSO₄ 1.0 M)";
-        lblSoap1.setText("Bikar 1: Sabun", state.soapStep >= 1 ? "KEKAT • Kotoran Kekal" : "Air Liat (MgSO₄ 1.0 M)", state.soapStep >= 1 ? "#f43f5e" : "#f59e0b");
-        lblSoap2.setText("Bikar 2: Detergen", state.soapStep >= 1 ? "BUIH • Kain Bersih!" : "Air Liat (MgSO₄ 1.0 M)", "#34d399");
+        hudK.textContent = "MODUL 2 • KONSUMER (BAB 5) / MODULE 2 • CONSUMER";
+        hudV.textContent = state.soapStep >= 1 ? "Sabun: Kekat/Scum | Detergen: Bersih/Clean" : "50 cm³ Air Liat / Hard Water (MgSO₄ 1.0 M)";
+        lblSoap1.setText("Bikar 1: Sabun / Soap", state.soapStep >= 1 ? "KEKAT / SCUM • Kotor/Dirty" : "Air Liat / Hard Water (MgSO₄ 1.0 M)", state.soapStep >= 1 ? "#f43f5e" : "#f59e0b");
+        lblSoap2.setText("Bikar 2: Detergen / Detergent", state.soapStep >= 1 ? "BUIH / LATHER • Bersih/Clean!" : "Air Liat / Hard Water (MgSO₄ 1.0 M)", "#34d399");
         actionCard.innerHTML = `
-          <h4>Modul 2: Sabun vs Detergen dalam Air Liat (SP 13.2.3)</h4>
-          <p>Rendam kain berminyak ke dalam 50 cm³ air liat (larutan MgSO₄ 1.0 mol dm⁻³) bersama <strong>Sabun (Bikar 1)</strong> dan <strong>Detergen (Bikar 2)</strong> lalu kacau.</p>
+          <h4>Modul 2: Sabun vs Detergen dalam Air Liat (SP 13.2.3)<span class="bi-en">Module 2: Soap vs Detergent in Hard Water (SP 13.2.3)</span></h4>
+          <p>Rendam kain berminyak ke dalam 50 cm³ air liat (larutan MgSO₄ 1.0 mol dm⁻³) bersama <strong>Sabun (Bikar 1)</strong> dan <strong>Detergen (Bikar 2)</strong> lalu kacau.<span class="bi-en">Immerse oily cloth into 50 cm³ of hard water (1.0 mol dm⁻³ MgSO₄ solution) with <strong>Soap (Beaker 1)</strong> and <strong>Detergent (Beaker 2)</strong>, then stir.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
-            <button type="button" id="ls3Soap1" class="ls3d-btn ls3d-btn-primary" ${state.soapStep !== 0 ? "disabled" : ""}>🧼 1. Masukkan Kain Berminyak &amp; Kacau dalam Sabun vs Detergen</button>
+            <button type="button" id="ls3Soap1" class="ls3d-btn ls3d-btn-primary" ${state.soapStep !== 0 ? "disabled" : ""}><span>🧼 1. Masukkan Kain Berminyak &amp; Kacau dalam Sabun vs Detergen<span class="bi-en">1. Immerse Oily Cloth &amp; Stir in Soap vs Detergent</span></span></button>
           </div>
         `;
         actionCard.querySelector("#ls3Soap1").addEventListener("click", () => {
@@ -393,22 +393,22 @@
           scumGroup.visible = true;
           foamGroup.visible = true;
           setCameraPreset("beakers");
-          setFeedback("success", "🧼 <strong>Bikar 1 (Sabun):</strong> Mendakan putih <strong>kekat (scum)</strong> terbentuk, tiada buih &amp; kotoran kekal! <strong>Bikar 2 (Detergen):</strong> Tiada kekat, <strong>banyak buih</strong> &amp; kain bersih sepenuhnya!");
+          setFeedback("success", `🧼 <strong>Bikar 1 (Sabun):</strong> Mendakan putih <strong>kekat (scum)</strong> terbentuk, tiada buih &amp; kotoran kekal! <strong>Bikar 2 (Detergen):</strong> Tiada kekat, <strong>banyak buih</strong> &amp; kain bersih sepenuhnya!<span class="bi-en">Beaker 1 (Soap): White precipitate of scum forms, no lather &amp; stain remains! Beaker 2 (Detergent): No scum, abundant lather &amp; cloth is completely clean!</span>`);
           renderUI();
         });
 
         summarySlot.innerHTML = state.soapStep >= 1 ? `
           <div class="ls3d-summary">
-            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan Sabun vs Detergen dalam Air Liat (SP 13.2.3)</h4>
+            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan Sabun vs Detergen dalam Air Liat (SP 13.2.3)<span class="bi-en">Summary of Soap vs Detergent in Hard Water (SP 13.2.3)</span></h4>
             <table class="ls3d-table">
-              <thead><tr><th>Aspek</th><th>Sabun (Bikar 1)</th><th>Detergen (Bikar 2)</th></tr></thead>
+              <thead><tr><th>Aspek<span class="bi-en">Aspect</span></th><th>Sabun (Bikar 1)<span class="bi-en">Soap (Beaker 1)</span></th><th>Detergen (Bikar 2)<span class="bi-en">Detergent (Beaker 2)</span></th></tr></thead>
               <tbody>
-                <tr><td><strong>Pembentukan Kekat &amp; Buih</strong></td><td>Membentuk <strong>mendakan putih tak larut (kekat)</strong>; tiada buih.</td><td><strong>Tiada kekat</strong> terbentuk (garam Mg²⁺/Ca²⁺ detergen larut); <strong>banyak buih</strong>.</td></tr>
-                <tr><td><strong>Kesan Kotoran Minyak</strong></td><td>Kotoran berminyak <strong>kekal</strong> pada kain (kurang berkesan).</td><td>Kotoran berminyak <strong>tanggal sepenuhnya</strong> (sangat berkesan).</td></tr>
+                <tr><td><strong>Pembentukan Kekat &amp; Buih</strong><span class="bi-en">Formation of Scum &amp; Lather</span></td><td>Membentuk <strong>mendakan putih tak larut (kekat)</strong>; tiada buih.<span class="bi-en">Forms an insoluble white precipitate (scum); no lather.</span></td><td><strong>Tiada kekat</strong> terbentuk (garam Mg²⁺/Ca²⁺ detergen larut); <strong>banyak buih</strong>.<span class="bi-en">No scum formed (Mg²⁺/Ca²⁺ salts of detergent are soluble); abundant lather.</span></td></tr>
+                <tr><td><strong>Kesan Kotoran Minyak</strong><span class="bi-en">Effect on Oil Stain</span></td><td>Kotoran berminyak <strong>kekal</strong> pada kain (kurang berkesan).<span class="bi-en">Oily stain remains on the cloth (less effective).</span></td><td>Kotoran berminyak <strong>tanggal sepenuhnya</strong> (sangat berkesan).<span class="bi-en">Oily stain is completely removed (very effective).</span></td></tr>
               </tbody>
             </table>
             <div class="ls3d-alert warn" style="margin-top:9px;font-family:'JetBrains Mono',monospace;">
-              Persamaan Ion Pembentukan Kekat (Scum): <strong>2RCOO⁻(ak) + Mg²⁺(ak) → (RCOO)₂Mg(p)</strong>
+              Persamaan Ion Pembentukan Kekat (Scum) <em class="bi-en-inline">Ionic Equation for Scum Formation</em>: <strong>2RCOO⁻(ak/aq) + Mg²⁺(ak/aq) → (RCOO)₂Mg(p/s)</strong>
             </div>
           </div>
         ` : "";
@@ -428,8 +428,8 @@
       scumGroup.visible = false; foamGroup.visible = false;
       setCameraPreset("overview");
       setFeedback("info", state.mod === "latex"
-        ? "🌳 <strong>Modul 1 (Lateks):</strong> Tambah asid etanoik ke Bikar A &amp; ammonia ke Bikar B lalu kacau."
-        : "🧼 <strong>Modul 2 (Air Liat):</strong> Masukkan kain berminyak ke Bikar 1 (Sabun) &amp; Bikar 2 (Detergen) lalu kacau.");
+        ? `🌳 <strong>Modul 1 (Lateks):</strong> Tambah asid etanoik ke Bikar A &amp; ammonia ke Bikar B lalu kacau.<span class="bi-en">Module 1 (Latex): Add ethanoic acid to Beaker A &amp; ammonia solution to Beaker B, then stir.</span>`
+        : `🧼 <strong>Modul 2 (Air Liat):</strong> Masukkan kain berminyak ke Bikar 1 (Sabun) &amp; Bikar 2 (Detergen) lalu kacau.<span class="bi-en">Module 2 (Hard Water): Immerse oily cloth into Beaker 1 (Soap) &amp; Beaker 2 (Detergent), then stir.</span>`);
       renderUI();
     }
 

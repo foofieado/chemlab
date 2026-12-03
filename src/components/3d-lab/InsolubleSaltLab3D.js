@@ -19,39 +19,55 @@
       id: "BaSO4",
       formula: "BaSO₄",
       name: "Barium sulfat",
+      nameEn: "Barium sulphate",
       reag1: "BaCl₂",
       reag1Name: "Barium klorida",
+      reag1NameEn: "Barium chloride",
       reag2: "Na₂SO₄",
       reag2Name: "Natrium sulfat",
+      reag2NameEn: "Sodium sulphate",
       concLabel: "2.0 M",
       concUnit: "2.0 mol dm⁻³",
       filtrateFormula: "NaCl(ak)",
+      filtrateFormulaEn: "NaCl(aq)",
       filtrateIons: "ion Na⁺ dan Cl⁻",
+      filtrateIonsEn: "Na⁺ and Cl⁻ ions",
       precipColorName: "Mendakan putih",
+      precipColorNameEn: "White precipitate",
       precipHex: 0xf8fafc,
       mixtureHex: 0xf1f5f9,
       accent: "#38bdf8",
       chemEq: "BaCl₂(ak) + Na₂SO₄(ak) → BaSO₄(p) + 2NaCl(ak)",
-      ionicEq: "Ba²⁺(ak) + SO₄²⁻(ak) → BaSO₄(p)"
+      chemEqEn: "BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq)",
+      ionicEq: "Ba²⁺(ak) + SO₄²⁻(ak) → BaSO₄(p)",
+      ionicEqEn: "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)"
     },
     PbI2: {
       id: "PbI2",
       formula: "PbI₂",
       name: "Plumbum(II) iodida",
+      nameEn: "Lead(II) iodide",
       reag1: "Pb(NO₃)₂",
       reag1Name: "Plumbum(II) nitrat",
+      reag1NameEn: "Lead(II) nitrate",
       reag2: "KI",
       reag2Name: "Kalium iodida",
+      reag2NameEn: "Potassium iodide",
       concLabel: "0.5 M",
       concUnit: "0.5 mol dm⁻³",
       filtrateFormula: "KNO₃(ak)",
+      filtrateFormulaEn: "KNO₃(aq)",
       filtrateIons: "ion K⁺ dan NO₃⁻",
+      filtrateIonsEn: "K⁺ and NO₃⁻ ions",
       precipColorName: "Mendakan kuning terang",
+      precipColorNameEn: "Bright yellow precipitate",
       precipHex: 0xfacc15,
       mixtureHex: 0xfde047,
       accent: "#f59e0b",
       chemEq: "Pb(NO₃)₂(ak) + 2KI(ak) → PbI₂(p) + 2KNO₃(ak)",
-      ionicEq: "Pb²⁺(ak) + 2I⁻(ak) → PbI₂(p)"
+      chemEqEn: "Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq)",
+      ionicEq: "Pb²⁺(ak) + 2I⁻(ak) → PbI₂(p)",
+      ionicEqEn: "Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)"
     }
   };
 
@@ -185,7 +201,7 @@
   function mountInsolubleSaltLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="isl3d-shell"><div class="isl3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="isl3d-shell"><div class="isl3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -198,8 +214,8 @@
       animT: 0,
       feedback: {
         kind: "info",
-        title: "Langkah 1: Sukat 25.0 cm³ Larutan Garam Pertama ke dalam Bikar",
-        text: "Pilih garam tak terlarutkan (BaSO₄ atau PbI₂) di atas, kemudian tuang 25.0 cm³ larutan pertama daripada Silinder Penyukat 1 ke dalam bikar."
+        title: "Langkah 1: Sukat 25.0 cm³ Larutan Garam Pertama ke dalam Bikar<span class=\"bi-en\">Step 1: Measure 25.0 cm³ of First Salt Solution into Beaker</span>",
+        text: "Pilih garam tak terlarutkan (BaSO₄ atau PbI₂) di atas, kemudian tuang 25.0 cm³ larutan pertama daripada Silinder Penyukat 1 ke dalam bikar.<span class=\"bi-en\">Select an insoluble salt (BaSO₄ or PbI₂) above, then pour 25.0 cm³ of the first solution from Measuring Cylinder 1 into the beaker.</span>"
       }
     };
 
@@ -207,14 +223,14 @@
       <div class="isl3d-shell">
         <div class="isl3d-head">
           <div>
-            <span class="isl3d-pill">Aktiviti 6.24 • T4 Bab 6 • Simulasi 3D (SP 6.9.3)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Penyediaan Garam Tak Terlarutkan (Tindak Balas Pemendakan)</h3>
+            <span class="isl3d-pill">Aktiviti 6.24 • T4 Bab 6 • Simulasi 3D (SP 6.9.3) <em class="bi-en-inline">Activity 6.24 • F4 Ch. 6 • 3D Simulation</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Penyediaan Garam Tak Terlarutkan (Tindak Balas Pemendakan)<span class="bi-en">Preparation of Insoluble Salts (Precipitation Reaction)</span></h3>
           </div>
           <div class="isl3d-cam-bar">
-            <button type="button" class="isl3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="isl3d-cam-btn" data-cam="beaker">🧪 Zum Bikar</button>
-            <button type="button" class="isl3d-cam-btn" data-cam="filter">⏳ Zum Penurasan</button>
-            <button type="button" class="isl3d-cam-btn" data-cam="dry">📄 Zum Pengeringan</button>
+            <button type="button" class="isl3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="isl3d-cam-btn" data-cam="beaker">🧪 Zum Bikar <em class="bi-en-inline">Zoom Beaker</em></button>
+            <button type="button" class="isl3d-cam-btn" data-cam="filter">⏳ Zum Penurasan <em class="bi-en-inline">Zoom Filtration</em></button>
+            <button type="button" class="isl3d-cam-btn" data-cam="dry">📄 Zum Pengeringan <em class="bi-en-inline">Zoom Drying</em></button>
           </div>
         </div>
 
@@ -224,10 +240,10 @@
           <div class="isl3d-stage" id="isl3dStage">
             <div class="isl3d-badge-left" id="isl3dLeftBadge"></div>
             <div class="isl3d-hud">
-              <div style="font-size:0.62rem;color:#fde68a;font-weight:800;" id="isl3dHudK">LANGKAH AKTIF</div>
-              <div id="isl3dHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">Sedia (Langkah 1)</div>
+              <div style="font-size:0.62rem;color:#fde68a;font-weight:800;" id="isl3dHudK">LANGKAH AKTIF / ACTIVE STEP</div>
+              <div id="isl3dHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">Sedia (Langkah 1) / Ready (Step 1)</div>
             </div>
-            <div class="isl3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikuti 5 langkah KSSM: Sukat → Campur &amp; Kacau → Turas → Bilas → Keringkan</div>
+            <div class="isl3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikuti 5 langkah KSSM: Sukat → Campur &amp; Kacau → Turas → Bilas → Keringkan <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Follow 5 KSSM steps: Measure → Mix &amp; Stir → Filter → Rinse → Dry</em></div>
           </div>
 
           <div class="isl3d-panel">
@@ -235,8 +251,8 @@
             <div id="isl3dFeedback"></div>
             <div class="isl3d-card" id="isl3dActionCard"></div>
             <div class="isl3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.75rem;color:#cbd5e1;">Set semula penyediaan garam semasa</span>
-              <button type="button" id="isl3dResetBtn" class="isl3d-btn isl3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.75rem;color:#cbd5e1;">Set semula penyediaan garam semasa <em class="bi-en-inline">Reset current salt preparation</em></span>
+              <button type="button" id="isl3dResetBtn" class="isl3d-btn isl3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -326,7 +342,7 @@
     }
 
     // Bikar tindak balas (tengah-kiri)
-    const beaker = APP.createBeaker("Bikar", "250 cm³", 0xe0f2fe);
+    const beaker = APP.createBeaker("Bikar / Beaker", "250 cm³", 0xe0f2fe);
     const beakerHome = new THREE.Vector3(-1.05, 0.0, 0.25);
     const cylPourPos = new THREE.Vector3(-2.64, 0.55, 0.25);
     const beakerPourPos = new THREE.Vector3(-0.57, 2.16, 0.0);
@@ -356,7 +372,7 @@
     scene.add(filterPaper.group);
 
     // Botol pencuci air suling (untuk bilas baki turasan)
-    const washBottle = APP.createWashBottle("Air Suling");
+    const washBottle = APP.createWashBottle("Air Suling / Distilled Water");
     const wbHome = new THREE.Vector3(2.35, 0.0, -0.78);
     const wbSprayPos = new THREE.Vector3(1.75, 0.95, 0.0);
     washBottle.group.position.copy(wbHome);
@@ -383,17 +399,17 @@
     lblCyls.mesh.rotation.x = -0.26;
     scene.add(lblCyls.mesh);
 
-    const lblBeaker = APP.createLabelSign("Bikar Pemendakan", "Mendakan BaSO₄", { width: 1.34, height: 0.36, borderColor: "#38bdf8" });
+    const lblBeaker = APP.createLabelSign("Bikar / Beaker", "Mendakan / Precipitate BaSO₄", { width: 1.34, height: 0.36, borderColor: "#38bdf8" });
     lblBeaker.mesh.position.set(-1.05, 0.18, 1.08);
     lblBeaker.mesh.rotation.x = -0.26;
     scene.add(lblBeaker.mesh);
 
-    const lblFilter = APP.createLabelSign("Set Penurasan", "Baki BaSO₄ / NaCl(ak)", { width: 1.44, height: 0.36, borderColor: "#38bdf8" });
+    const lblFilter = APP.createLabelSign("Penurasan / Filtration", "BaSO₄ / NaCl(ak)", { width: 1.44, height: 0.36, borderColor: "#38bdf8" });
     lblFilter.mesh.position.set(0.75, 0.18, 0.96);
     lblFilter.mesh.rotation.x = -0.26;
     scene.add(lblFilter.mesh);
 
-    const lblDry = APP.createLabelSign("Kertas Turas Kering", "Keringkan BaSO₄", { width: 1.38, height: 0.36, borderColor: "#34d399" });
+    const lblDry = APP.createLabelSign("Pengeringan / Drying", "BaSO₄", { width: 1.38, height: 0.36, borderColor: "#34d399" });
     lblDry.mesh.position.set(2.35, 0.18, 1.15);
     lblDry.mesh.rotation.x = -0.26;
     scene.add(lblDry.mesh);
@@ -487,9 +503,9 @@
       dryStation.setSaltColor(salt.precipHex);
 
       lblCyls.setText(`${salt.reag1} & ${salt.reag2}`, `25.0 cm³ (${salt.concLabel})`, salt.accent);
-      lblBeaker.setText("Bikar Pemendakan", `Mendakan ${salt.formula}`, salt.accent);
-      lblFilter.setText("Set Penurasan", `Baki ${salt.formula} / ${salt.filtrateFormula}`, "#38bdf8");
-      lblDry.setText("Kertas Turas Kering", `Keringkan ${salt.formula}`, "#34d399");
+      lblBeaker.setText("Bikar / Beaker", `Mendakan / Precipitate ${salt.formula}`, salt.accent);
+      lblFilter.setText("Penurasan / Filtration", `${salt.formula} / ${salt.filtrateFormula}`, "#38bdf8");
+      lblDry.setText("Pengeringan / Drying", `${salt.formula}`, "#34d399");
 
       beaker.group.position.copy(beakerHome);
       beaker.group.rotation.set(0, 0, 0);
@@ -510,8 +526,8 @@
 
       state.feedback = {
         kind: "info",
-        title: `Langkah 1 (${salt.formula}): Sukat 25.0 cm³ ${salt.reag1} ${salt.concUnit}`,
-        text: `Tuangkan 25.0 cm³ larutan ${salt.reag1Name} (${salt.reag1}) ${salt.concUnit} daripada Silinder Penyukat 1 ke dalam bikar tindak balas.`
+        title: `Langkah 1 (${salt.formula}): Sukat 25.0 cm³ ${salt.reag1} ${salt.concUnit}<span class="bi-en">Step 1 (${salt.formula}): Measure 25.0 cm³ of ${salt.reag1} ${salt.concUnit}</span>`,
+        text: `Tuangkan 25.0 cm³ larutan ${salt.reag1Name} (${salt.reag1}) ${salt.concUnit} daripada Silinder Penyukat 1 ke dalam bikar tindak balas.<span class="bi-en">Pour 25.0 cm³ of ${salt.reag1NameEn.toLowerCase()} (${salt.reag1}) ${salt.concUnit} solution from Measuring Cylinder 1 into the reaction beaker.</span>`
       };
       setCameraPreset("overview");
       renderUI();
@@ -527,36 +543,36 @@
         setCameraPreset("beaker");
         state.feedback = {
           kind: "info",
-          title: `Langkah 1: Menuang 25.0 cm³ ${salt.reag1} ${salt.concUnit}...`,
-          text: `Larutan ${salt.reag1} ${salt.concUnit} yang tidak berwarna dituang ke dalam bikar.`
+          title: `Langkah 1: Menuang 25.0 cm³ ${salt.reag1} ${salt.concUnit}...<span class="bi-en">Step 1: Pouring 25.0 cm³ of ${salt.reag1} ${salt.concUnit}...</span>`,
+          text: `Larutan ${salt.reag1} ${salt.concUnit} yang tidak berwarna dituang ke dalam bikar.<span class="bi-en">Colourless ${salt.reag1} ${salt.concUnit} solution is poured into the beaker.</span>`
         };
       } else if (stepNum === 2) {
         setCameraPreset("beaker");
         state.feedback = {
           kind: "warn",
-          title: `Langkah 2: Menambah 25.0 cm³ ${salt.reag2} ${salt.concUnit} & Mengacau...`,
-          text: `Tindak balas penguraian ganda dua berlaku serta-merta menghasilkan ${salt.precipColorName.toLowerCase()} ${salt.formula}!`
+          title: `Langkah 2: Menambah 25.0 cm³ ${salt.reag2} ${salt.concUnit} & Mengacau...<span class="bi-en">Step 2: Adding 25.0 cm³ of ${salt.reag2} ${salt.concUnit} & Stirring...</span>`,
+          text: `Tindak balas penguraian ganda dua berlaku serta-merta menghasilkan ${salt.precipColorName.toLowerCase()} ${salt.formula}!<span class="bi-en">A double decomposition reaction occurs immediately producing a ${salt.precipColorNameEn.toLowerCase()} of ${salt.formula}!</span>`
         };
       } else if (stepNum === 3) {
         setCameraPreset("filter");
         state.feedback = {
           kind: "info",
-          title: `Langkah 3 (Penurasan): Menuras Campuran ${salt.formula}...`,
-          text: `Mendakan ${salt.formula} terperangkap pada kertas turas sebagai baki turasan manakala larutan jernih ${salt.filtrateFormula} menitis sebagai hasil turasan.`
+          title: `Langkah 3 (Penurasan): Menuras Campuran ${salt.formula}...<span class="bi-en">Step 3 (Filtration): Filtering ${salt.formula} Mixture...</span>`,
+          text: `Mendakan ${salt.formula} terperangkap pada kertas turas sebagai baki turasan manakala larutan jernih ${salt.filtrateFormula} menitis sebagai hasil turasan.<span class="bi-en">${salt.formula} precipitate is trapped on the filter paper as the residue while clear ${salt.filtrateFormulaEn} solution drips into the conical flask as the filtrate.</span>`
         };
       } else if (stepNum === 4) {
         setCameraPreset("filter");
         state.feedback = {
           kind: "info",
-          title: "Langkah 4 (Bilas Baki Turasan): Membilas dengan Air Suling...",
-          text: `Menyembur air suling ke atas mendakan ${salt.formula} untuk menyingkirkan bendasing ${salt.filtrateIons}.`
+          title: `Langkah 4 (Bilas Baki Turasan): Membilas dengan Air Suling...<span class="bi-en">Step 4 (Rinse Residue): Rinsing with Distilled Water...</span>`,
+          text: `Menyembur air suling ke atas mendakan ${salt.formula} untuk menyingkirkan bendasing ${salt.filtrateIons}.<span class="bi-en">Spraying distilled water onto the ${salt.formula} precipitate to remove ${salt.filtrateIonsEn} impurities.</span>`
         };
       } else if (stepNum === 5) {
         setCameraPreset("dry");
         state.feedback = {
           kind: "success",
-          title: "Langkah 5: Mengeringkan Garam antara Dua Kertas Turas...",
-          text: `Baki turasan ${salt.formula} ditekan perlahan di antara dua helai kertas turas kering untuk menghasilkan garam tulen kering.`
+          title: `Langkah 5: Mengeringkan Garam antara Dua Kertas Turas...<span class="bi-en">Step 5: Drying Salt between Two Filter Papers...</span>`,
+          text: `Baki turasan ${salt.formula} ditekan perlahan di antara dua helai kertas turas kering untuk menghasilkan garam tulen kering.<span class="bi-en">The ${salt.formula} residue is gently pressed between two sheets of dry filter paper to obtain pure dry salt.</span>`
         };
       }
       renderUI();
@@ -574,8 +590,8 @@
         return `
           <button type="button" class="isl3d-salt-btn ${state.saltId === id ? "active" : ""} ${done ? "done" : ""}" data-salt="${id}">
             <div>
-              <div>${s.formula} — ${s.name} ${done ? "✅" : ""}</div>
-              <div style="font-size:0.66rem;opacity:0.86;margin-top:2px;">${s.reag1} + ${s.reag2} → ${s.precipColorName}</div>
+              <div>${s.formula} — ${s.name} <em class="bi-en-inline">${s.nameEn}</em> ${done ? "✅" : ""}</div>
+              <div style="font-size:0.66rem;opacity:0.86;margin-top:2px;">${s.reag1} + ${s.reag2} → ${s.precipColorName} <em class="bi-en-inline">${s.precipColorNameEn}</em></div>
             </div>
             <span class="isl3d-swatch" style="background:${swCol};"></span>
           </button>
@@ -589,11 +605,17 @@
       });
 
       leftBadge.innerHTML = `
-        <div style="font-weight:800;color:#f8fafc;">${salt.formula} (${salt.precipColorName})</div>
+        <div style="font-weight:800;color:#f8fafc;">${salt.formula} (${salt.precipColorName} <em class="bi-en-inline">${salt.precipColorNameEn}</em>)</div>
         <div style="font-size:0.67rem;color:#fde68a;">25.0 cm³ ${salt.reag1} + 25.0 cm³ ${salt.reag2} (${salt.concUnit})</div>
       `;
 
-      const tagNames = ["L1: Sukat", "L2: Mendak", "L3: Turas", "L4: Bilas", "L5: Kering"];
+      const tagNames = [
+        "L1: Sukat <em class=\"bi-en-inline\">Measure</em>",
+        "L2: Mendak <em class=\"bi-en-inline\">Precipitate</em>",
+        "L3: Turas <em class=\"bi-en-inline\">Filter</em>",
+        "L4: Bilas <em class=\"bi-en-inline\">Rinse</em>",
+        "L5: Kering <em class=\"bi-en-inline\">Dry</em>"
+      ];
       stepTags.innerHTML = tagNames.map((nm, idx) => {
         const n = idx + 1;
         const cls = state.step >= n ? "done" : (state.step === n - 1 ? "active" : "");
@@ -610,28 +632,28 @@
       const otherId = state.saltId === "BaSO4" ? "PbI2" : "BaSO4";
 
       actionCard.innerHTML = `
-        <h4>Prosedur 5 Langkah KSSM: Penyediaan ${salt.formula}</h4>
+        <h4>Prosedur 5 Langkah KSSM: Penyediaan ${salt.formula}<span class="bi-en">5-Step KSSM Procedure: Preparation of ${salt.formula}</span></h4>
         <div class="isl3d-btn-stack">
           <button type="button" data-step="1" class="isl3d-btn ${state.step >= 1 ? "isl3d-btn-primary" : "isl3d-btn-blue"}" ${busy || state.step !== 0 ? "disabled" : ""}>
-            ${state.step >= 1 ? "✅" : "1️⃣"} Langkah 1: Sukat 25.0 cm³ ${salt.reag1} (${salt.concLabel}) ke Bikar
+            <span>${state.step >= 1 ? "✅" : "1️⃣"} Langkah 1: Sukat 25.0 cm³ ${salt.reag1} (${salt.concLabel}) ke Bikar <em class="bi-en-inline">Step 1: Measure 25.0 cm³ ${salt.reag1} (${salt.concLabel}) into Beaker</em></span>
           </button>
           <button type="button" data-step="2" class="isl3d-btn ${state.step >= 2 ? "isl3d-btn-primary" : "isl3d-btn-amber"}" ${busy || state.step !== 1 ? "disabled" : ""}>
-            ${state.step >= 2 ? "✅" : "2️⃣"} Langkah 2: Tambah 25.0 cm³ ${salt.reag2} (${salt.concLabel}) &amp; Kacau (Pemendakan)
+            <span>${state.step >= 2 ? "✅" : "2️⃣"} Langkah 2: Tambah 25.0 cm³ ${salt.reag2} (${salt.concLabel}) &amp; Kacau <em class="bi-en-inline">Step 2: Add 25.0 cm³ ${salt.reag2} (${salt.concLabel}) &amp; Stir (Precipitation)</em></span>
           </button>
           <button type="button" data-step="3" class="isl3d-btn ${state.step >= 3 ? "isl3d-btn-primary" : "isl3d-btn-blue"}" ${busy || state.step !== 2 ? "disabled" : ""}>
-            ${state.step >= 3 ? "✅" : "3️⃣"} Langkah 3: Penurasan (Asingkan Baki &amp; Hasil Turasan)
+            <span>${state.step >= 3 ? "✅" : "3️⃣"} Langkah 3: Penurasan (Asingkan Baki &amp; Hasil Turasan) <em class="bi-en-inline">Step 3: Filtration (Separate Residue &amp; Filtrate)</em></span>
           </button>
           <button type="button" data-step="4" class="isl3d-btn ${state.step >= 4 ? "isl3d-btn-primary" : "isl3d-btn-blue"}" ${busy || state.step !== 3 ? "disabled" : ""}>
-            ${state.step >= 4 ? "✅" : "4️⃣"} Langkah 4: Bilas Baki Turasan dengan Air Suling
+            <span>${state.step >= 4 ? "✅" : "4️⃣"} Langkah 4: Bilas Baki Turasan dengan Air Suling <em class="bi-en-inline">Step 4: Rinse Residue with Distilled Water</em></span>
           </button>
           <button type="button" data-step="5" class="isl3d-btn ${state.step >= 5 ? "isl3d-btn-primary" : "isl3d-btn-amber"}" ${busy || state.step !== 4 ? "disabled" : ""}>
-            ${state.step >= 5 ? "✅" : "5️⃣"} Langkah 5: Keringkan antara Dua Kertas Turas
+            <span>${state.step >= 5 ? "✅" : "5️⃣"} Langkah 5: Keringkan antara Dua Kertas Turas <em class="bi-en-inline">Step 5: Dry between Two Filter Papers</em></span>
           </button>
         </div>
         ${state.step === 5 ? `
           <div class="isl3d-btn-stack">
             <button type="button" id="isl3dSwitchBtn" class="isl3d-btn isl3d-btn-blue">
-              🔄 Cuba Sediakan Garam Lain: ${SALTS[otherId].formula} (${SALTS[otherId].precipColorName})
+              <span>🔄 Cuba Sediakan Garam Lain: ${SALTS[otherId].formula} (${SALTS[otherId].precipColorName}) <em class="bi-en-inline">Try Preparing Another Salt: ${SALTS[otherId].formula} (${SALTS[otherId].precipColorNameEn})</em></span>
             </button>
           </div>
         ` : ""}
@@ -647,20 +669,21 @@
         const showSalt = state.step === 5 ? salt : SALTS[Object.keys(state.completed)[0]];
         summarySlot.innerHTML = `
           <div class="isl3d-summary">
-            <strong style="color:#6ee7b7;font-size:0.94rem;">🏆 Rumusan &amp; Persamaan Kimia Seimbang: Penyediaan ${showSalt.formula} (${showSalt.name})</strong>
+            <strong style="color:#6ee7b7;font-size:0.94rem;">🏆 Rumusan &amp; Persamaan Kimia Seimbang: Penyediaan ${showSalt.formula} (${showSalt.name})<span class="bi-en">Summary &amp; Balanced Chemical Equations: Preparation of ${showSalt.formula} (${showSalt.nameEn})</span></strong>
             <div class="isl3d-eq-grid">
               <div class="isl3d-eq-box">
-                <div style="font-size:0.72rem;color:#94a3b8;font-weight:700;">PERSAMAAN KIMIA SEIMBANG (PENGURAIAN GANDA DUA)</div>
-                <span class="isl3d-eq-code">${showSalt.chemEq}</span>
+                <div style="font-size:0.72rem;color:#94a3b8;font-weight:700;">PERSAMAAN KIMIA SEIMBANG (PENGURAIAN GANDA DUA)<span class="bi-en">BALANCED CHEMICAL EQUATION (DOUBLE DECOMPOSITION)</span></div>
+                <span class="isl3d-eq-code">${showSalt.chemEq} <em class="bi-en-inline" style="color:#cbd5e1;font-weight:600;">(${showSalt.chemEqEn})</em></span>
               </div>
               <div class="isl3d-eq-box">
-                <div style="font-size:0.72rem;color:#94a3b8;font-weight:700;">PERSAMAAN ION</div>
-                <span class="isl3d-eq-code">${showSalt.ionicEq}</span>
+                <div style="font-size:0.72rem;color:#94a3b8;font-weight:700;">PERSAMAAN ION<span class="bi-en">IONIC EQUATION</span></div>
+                <span class="isl3d-eq-code">${showSalt.ionicEq} <em class="bi-en-inline" style="color:#cbd5e1;font-weight:600;">(${showSalt.ionicEqEn})</em></span>
               </div>
             </div>
             <div class="isl3d-alert info" style="margin-top:10px;">
-              <strong>📌 Konsep Penting KSSM (SP 6.9.3):</strong>
+              <strong>📌 Konsep Penting KSSM (SP 6.9.3): <em class="bi-en-inline">Key KSSM Concept (LS 6.9.3)</em></strong>
               Garam tak terlarutkan disediakan dengan mencampurkan <strong>dua larutan akueus garam terlarutkan</strong> (satu mengandungi kation, satu mengandungi anion garam sasaran). <strong>Baki turasan</strong> ialah mendakan ${showSalt.formula} (${showSalt.precipColorName.toLowerCase()}), manakala <strong>hasil turasan</strong> ialah larutan jernih ${showSalt.filtrateFormula}. Baki turasan mesti <strong>dibilas dengan air suling</strong> untuk menyingkirkan bendasing ${showSalt.filtrateIons} sebelum dikeringkan di antara dua helai kertas turas.
+              <span class="bi-en">An insoluble salt is prepared by mixing <strong>two aqueous solutions of soluble salts</strong> (one containing the cation, one containing the anion of the target salt). The <strong>residue</strong> is the ${showSalt.formula} precipitate (${showSalt.precipColorNameEn.toLowerCase()}), while the <strong>filtrate</strong> is clear ${showSalt.filtrateFormulaEn} solution. The residue must be <strong>rinsed with distilled water</strong> to remove ${showSalt.filtrateIonsEn} impurities before drying between two sheets of filter paper.</span>
             </div>
           </div>
         `;
@@ -714,14 +737,14 @@
             beaker.setLiquidState(0.42, clearColor, 0.44);
             state.feedback = {
               kind: "success",
-              title: `Langkah 1 Selesai: 25.0 cm³ ${salt.reag1} (${salt.concUnit}) di dalam Bikar`,
-              text: `Teruskan ke Langkah 2 untuk menambahkan 25.0 cm³ ${salt.reag2} (${salt.concUnit}) dan mengacau campuran.`
+              title: `Langkah 1 Selesai: 25.0 cm³ ${salt.reag1} (${salt.concUnit}) di dalam Bikar<span class="bi-en">Step 1 Complete: 25.0 cm³ of ${salt.reag1} (${salt.concUnit}) in Beaker</span>`,
+              text: `Teruskan ke Langkah 2 untuk menambahkan 25.0 cm³ ${salt.reag2} (${salt.concUnit}) dan mengacau campuran.<span class="bi-en">Proceed to Step 2 to add 25.0 cm³ of ${salt.reag2} (${salt.concUnit}) and stir the mixture.</span>`
             };
             renderUI();
           }
         }
-        hudK.textContent = "LANGKAH 1 • SUKAT";
-        hudV.textContent = `Tuang ${salt.reag1}`;
+        hudK.textContent = "LANGKAH 1 • SUKAT / STEP 1 • MEASURE";
+        hudV.textContent = `Tuang / Pour ${salt.reag1}`;
       }
 
       if (state.activeAnim === "step2") {
@@ -779,14 +802,14 @@
             beaker.setExcessPowder(1.0);
             state.feedback = {
               kind: "success",
-              title: `Pemendakan Berlaku: ${salt.precipColorName} ${salt.formula} Terbentuk!`,
-              text: `Campuran menjadi pekat kerana ${salt.formula}(p) tidak larut dalam air. Teruskan ke Langkah 3 untuk menuras campuran.`
+              title: `Pemendakan Berlaku: ${salt.precipColorName} ${salt.formula} Terbentuk!<span class="bi-en">Precipitation Occurred: ${salt.precipColorNameEn} ${salt.formula} Formed!</span>`,
+              text: `Campuran menjadi pekat kerana ${salt.formula}(p) tidak larut dalam air. Teruskan ke Langkah 3 untuk menuras campuran.<span class="bi-en">The mixture becomes cloudy/thick because ${salt.formula}(s) is insoluble in water. Proceed to Step 3 to filter the mixture.</span>`
             };
             renderUI();
           }
         }
-        hudK.textContent = "LANGKAH 2 • PEMENDAKAN";
-        hudV.textContent = `${salt.precipColorName} ${salt.formula}`;
+        hudK.textContent = "LANGKAH 2 • PEMENDAKAN / STEP 2 • PRECIPITATION";
+        hudV.textContent = `${salt.precipColorName} / ${salt.precipColorNameEn} (${salt.formula})`;
       }
 
       if (state.activeAnim === "step3") {
@@ -832,14 +855,14 @@
             flask.setLiquidVolume(42);
             state.feedback = {
               kind: "success",
-              title: `Penurasan Selesai: Baki Turasan ${salt.formula} Terperangkap!`,
-              text: `${salt.precipColorName} ${salt.formula} kekal pada kertas turas manakala larutan jernih ${salt.filtrateFormula} menitis ke dalam kelalang kon. Seterusnya, bilas baki turasan dengan air suling (Langkah 4).`
+              title: `Penurasan Selesai: Baki Turasan ${salt.formula} Terperangkap!<span class="bi-en">Filtration Complete: ${salt.formula} Residue Trapped!</span>`,
+              text: `${salt.precipColorName} ${salt.formula} kekal pada kertas turas manakala larutan jernih ${salt.filtrateFormula} menitis ke dalam kelalang kon. Seterusnya, bilas baki turasan dengan air suling (Langkah 4).<span class="bi-en">${salt.precipColorNameEn} ${salt.formula} remains on the filter paper while clear ${salt.filtrateFormulaEn} solution drips into the conical flask. Next, rinse the residue with distilled water (Step 4).</span>`
             };
             renderUI();
           }
         }
-        hudK.textContent = "LANGKAH 3 • PENURASAN";
-        hudV.textContent = "Turas Baki & Hasil";
+        hudK.textContent = "LANGKAH 3 • PENURASAN / STEP 3 • FILTRATION";
+        hudV.textContent = "Turas Baki & Hasil / Filter Residue & Filtrate";
       }
 
       if (state.activeAnim === "step4") {
@@ -869,14 +892,14 @@
             flask.setLiquidVolume(56);
             state.feedback = {
               kind: "success",
-              title: "Langkah 4 Selesai: Bendasing Terlarut Disingkirkan!",
-              text: `Air bilasan telah menyingkirkan sisa ${salt.filtrateIons}. Klik Langkah 5 untuk memindahkan dan mengeringkan mendakan ${salt.formula} di antara dua helai kertas turas.`
+              title: "Langkah 4 Selesai: Bendasing Terlarut Disingkirkan!<span class=\"bi-en\">Step 4 Complete: Soluble Impurities Removed!</span>",
+              text: `Air bilasan telah menyingkirkan sisa ${salt.filtrateIons}. Klik Langkah 5 untuk memindahkan dan mengeringkan mendakan ${salt.formula} di antara dua helai kertas turas.<span class="bi-en">Rinsing water has removed remaining ${salt.filtrateIonsEn}. Click Step 5 to transfer and dry the ${salt.formula} precipitate between two sheets of filter paper.</span>`
             };
             renderUI();
           }
         }
-        hudK.textContent = "LANGKAH 4 • BILAS";
-        hudV.textContent = "Sembur Air Suling";
+        hudK.textContent = "LANGKAH 4 • BILAS / STEP 4 • RINSE";
+        hudV.textContent = "Sembur Air Suling / Spray Distilled Water";
       }
 
       if (state.activeAnim === "step5") {
@@ -898,19 +921,19 @@
             state.completed[salt.id] = true;
             state.feedback = {
               kind: "success",
-              title: `Tahniah! Garam Tulen Kering ${salt.formula} Berjaya Disediakan!`,
-              text: `${salt.precipColorName} ${salt.formula} telah dikeringkan sepenuhnya. Semak persamaan kimia dan persamaan ion seimbang di bahagian rumusan di bawah.`
+              title: `Tahniah! Garam Tulen Kering ${salt.formula} Berjaya Disediakan!<span class="bi-en">Congratulations! Pure Dry ${salt.formula} Salt Successfully Prepared!</span>`,
+              text: `${salt.precipColorName} ${salt.formula} telah dikeringkan sepenuhnya. Semak persamaan kimia dan persamaan ion seimbang di bahagian rumusan di bawah.<span class="bi-en">${salt.precipColorNameEn} ${salt.formula} has been completely dried. Review the balanced chemical and ionic equations in the summary below.</span>`
             };
             renderUI();
           }
         }
-        hudK.textContent = "LANGKAH 5 • KERINGKAN";
-        hudV.textContent = `Tekan Kertas Turas (${salt.formula})`;
+        hudK.textContent = "LANGKAH 5 • KERINGKAN / STEP 5 • DRY";
+        hudV.textContent = `Tekan Kertas Turas / Press Filter Paper (${salt.formula})`;
       }
 
       if (state.activeAnim === "none") {
-        hudK.textContent = `PENYEDIAAN ${salt.formula}`;
-        hudV.textContent = state.step === 5 ? "Selesai (5/5)" : `Langkah ${state.step + 1} / 5`;
+        hudK.textContent = `PENYEDIAAN / PREPARATION: ${salt.formula}`;
+        hudV.textContent = state.step === 5 ? "Selesai / Complete (5/5)" : `Langkah / Step ${state.step + 1} / 5`;
       }
 
       if (camLerp) {

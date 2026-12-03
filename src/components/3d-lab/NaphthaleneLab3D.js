@@ -19,28 +19,28 @@
 
   // Jadual suhu realistik setiap 30 saat (plateau tepat pada 80.0 °C selama 3 sela!)
   const HEAT_DATA = [
-    { t: 0, T: 60.0, phase: "Pepejal" },
-    { t: 30, T: 66.5, phase: "Pepejal" },
-    { t: 60, T: 73.5, phase: "Pepejal" },
-    { t: 90, T: 80.0, phase: "Pepejal + Cecair (Melebur)" },
-    { t: 120, T: 80.0, phase: "Pepejal + Cecair (Melebur)" },
-    { t: 150, T: 80.0, phase: "Pepejal + Cecair (Melebur)" },
-    { t: 180, T: 80.0, phase: "Pepejal + Cecair (Selesai)" },
-    { t: 210, T: 85.0, phase: "Cecair" },
-    { t: 240, T: 90.0, phase: "Cecair" }
+    { t: 0, T: 60.0, phase: "Pepejal / Solid" },
+    { t: 30, T: 66.5, phase: "Pepejal / Solid" },
+    { t: 60, T: 73.5, phase: "Pepejal / Solid" },
+    { t: 90, T: 80.0, phase: "Pepejal + Cecair (Melebur) / Solid + Liquid (Melting)" },
+    { t: 120, T: 80.0, phase: "Pepejal + Cecair (Melebur) / Solid + Liquid (Melting)" },
+    { t: 150, T: 80.0, phase: "Pepejal + Cecair (Melebur) / Solid + Liquid (Melting)" },
+    { t: 180, T: 80.0, phase: "Pepejal + Cecair (Selesai) / Solid + Liquid (Complete)" },
+    { t: 210, T: 85.0, phase: "Cecair / Liquid" },
+    { t: 240, T: 90.0, phase: "Cecair / Liquid" }
   ];
 
   const COOL_DATA = [
-    { t: 0, T: 90.0, phase: "Cecair" },
-    { t: 30, T: 85.0, phase: "Cecair" },
-    { t: 60, T: 80.0, phase: "Cecair + Pepejal (Membeku)" },
-    { t: 90, T: 80.0, phase: "Cecair + Pepejal (Membeku)" },
-    { t: 120, T: 80.0, phase: "Cecair + Pepejal (Membeku)" },
-    { t: 150, T: 80.0, phase: "Cecair + Pepejal (Selesai)" },
-    { t: 180, T: 74.0, phase: "Pepejal" },
-    { t: 210, T: 69.0, phase: "Pepejal" },
-    { t: 240, T: 64.5, phase: "Pepejal" },
-    { t: 270, T: 60.0, phase: "Pepejal" }
+    { t: 0, T: 90.0, phase: "Cecair / Liquid" },
+    { t: 30, T: 85.0, phase: "Cecair / Liquid" },
+    { t: 60, T: 80.0, phase: "Cecair + Pepejal (Membeku) / Liquid + Solid (Freezing)" },
+    { t: 90, T: 80.0, phase: "Cecair + Pepejal (Membeku) / Liquid + Solid (Freezing)" },
+    { t: 120, T: 80.0, phase: "Cecair + Pepejal (Membeku) / Liquid + Solid (Freezing)" },
+    { t: 150, T: 80.0, phase: "Cecair + Pepejal (Selesai) / Liquid + Solid (Complete)" },
+    { t: 180, T: 74.0, phase: "Pepejal / Solid" },
+    { t: 210, T: 69.0, phase: "Pepejal / Solid" },
+    { t: 240, T: 64.5, phase: "Pepejal / Solid" },
+    { t: 270, T: 60.0, phase: "Pepejal / Solid" }
   ];
 
   function injectStyles() {
@@ -86,7 +86,7 @@
   function mountNaphthaleneLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="n3d-shell"><div class="n3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="n3d-shell"><div class="n3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -108,29 +108,29 @@
       <div class="n3d-shell">
         <div class="n3d-head">
           <div>
-            <span class="n3d-pill">Eksperimen Wajib T4 Bab 2 • 3D (SP 2.1.3)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Takat Lebur &amp; Takat Beku Naftalena, C₁₀H₈ (80.0 °C)</h3>
+            <span class="n3d-pill">Eksperimen Wajib T4 Bab 2 • 3D (SP 2.1.3) <em class="bi-en-inline">Compulsory Experiment F4 Ch. 2 • 3D (LS 2.1.3)</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Takat Lebur &amp; Takat Beku Naftalena, C₁₀H₈ (80.0 °C)<span class="bi-en">Melting Point &amp; Freezing Point of Naphthalene, C₁₀H₈ (80.0 °C)</span></h3>
           </div>
           <div class="n3d-cam-bar">
-            <button type="button" class="n3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="n3d-cam-btn" data-cam="thermometer">🌡️ Zum Termometer</button>
-            <button type="button" class="n3d-cam-btn" data-cam="naphthalene">🧪 Zum Keadaan Naftalena</button>
+            <button type="button" class="n3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="n3d-cam-btn" data-cam="thermometer">🌡️ Zum Termometer <em class="bi-en-inline">Zoom Thermometer</em></button>
+            <button type="button" class="n3d-cam-btn" data-cam="naphthalene">🧪 Zum Keadaan Naftalena <em class="bi-en-inline">Zoom Naphthalene State</em></button>
           </div>
         </div>
 
         <div class="n3d-modes">
-          <button type="button" id="n3ModeHeat" class="n3d-mode-btn active">🔥 Bahagian A: Pemanasan Naftalena (Takat Lebur ~80.0 °C)</button>
-          <button type="button" id="n3ModeCool" class="n3d-mode-btn">❄️ Bahagian B: Penyejukan Naftalena (Takat Beku ~80.0 °C)</button>
+          <button type="button" id="n3ModeHeat" class="n3d-mode-btn active">🔥 Bahagian A: Pemanasan Naftalena (Takat Lebur ~80.0 °C)<span class="bi-en">Part A: Heating of Naphthalene (Melting Point ~80.0 °C)</span></button>
+          <button type="button" id="n3ModeCool" class="n3d-mode-btn">❄️ Bahagian B: Penyejukan Naftalena (Takat Beku ~80.0 °C)<span class="bi-en">Part B: Cooling of Naphthalene (Freezing Point ~80.0 °C)</span></button>
         </div>
 
         <div class="n3d-grid">
           <div class="n3d-stage" id="n3StageWrap">
             <div class="n3d-hud">
-              <div style="font-size:0.63rem;color:#fda4af;font-weight:800;">SUHU • MASA • KEADAAN</div>
+              <div style="font-size:0.63rem;color:#fda4af;font-weight:800;">SUHU • MASA • KEADAAN <em class="bi-en-inline">TEMP • TIME • STATE</em></div>
               <div id="n3HudVal" style="font-family:'JetBrains Mono',monospace;font-size:0.96rem;font-weight:800;color:#f8fafc;">60.0 °C • 0 s</div>
-              <div id="n3PhaseVal" style="font-size:0.72rem;color:#7dd3fc;font-weight:700;">Pepejal Putih</div>
+              <div id="n3PhaseVal" style="font-size:0.72rem;color:#7dd3fc;font-weight:700;">Pepejal Putih / White Solid</div>
             </div>
-            <div class="n3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Rekod suhu setiap 30 saat &amp; perhati bahagian mendatar 80.0 °C</div>
+            <div class="n3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Rekod suhu setiap 30 saat &amp; perhati bahagian mendatar 80.0 °C <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Record temperature every 30 s &amp; observe the flat plateau at 80.0 °C</em></div>
           </div>
 
           <div class="n3d-panel">
@@ -138,8 +138,8 @@
             <div class="n3d-card" id="n3ActionCard"></div>
             <div class="n3d-card">
               <div style="display:flex;justify-content:space-between;align-items:center;">
-                <h4 style="margin:0;font-size:0.84rem;color:#fde68a;">BACAAN SUHU SETIAP 30 SAAT</h4>
-                <button type="button" id="n3ResetBtn" class="n3d-btn n3d-btn-ghost">🔄 Set Semula</button>
+                <h4 style="margin:0;font-size:0.84rem;color:#fde68a;">BACAAN SUHU SETIAP 30 SAAT <em class="bi-en-inline">TEMPERATURE READINGS EVERY 30 s</em></h4>
+                <button type="button" id="n3ResetBtn" class="n3d-btn n3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
               </div>
               <div id="n3DataStrip" style="display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:0.72rem;"></div>
             </div>
@@ -148,8 +148,8 @@
 
         <div class="n3d-graph-card">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
-            <h4 style="margin:0;color:#7dd3fc;font-size:0.94rem;">📈 Graf Lengkung Pemanasan &amp; Penyejukan Naftalena (Suhu °C melawan Masa s)</h4>
-            <span class="n3d-pill">Takat Lebur = Takat Beku = 80.0 °C</span>
+            <h4 style="margin:0;color:#7dd3fc;font-size:0.94rem;">📈 Graf Lengkung Pemanasan &amp; Penyejukan Naftalena (Suhu °C melawan Masa s)<span class="bi-en">Heating &amp; Cooling Curves of Naphthalene (Temperature °C vs Time s)</span></h4>
+            <span class="n3d-pill">Takat Lebur = Takat Beku = 80.0 °C <em class="bi-en-inline">Melting Point = Freezing Point = 80.0 °C</em></span>
           </div>
           <canvas id="n3GraphCanvas" width="760" height="260"></canvas>
           <div id="n3ExplainSlot" style="margin-top:10px;"></div>
@@ -214,7 +214,7 @@
     scene.add(burner.group);
 
     // Kukus air (Beaker) — boleh diletakkan atas kasa dawai atau di sisi
-    const waterBath = APP.createBeaker("Kukus Air", "H₂O", 0x7dd3fc);
+    const waterBath = APP.createBeaker("Kukus Air / Water Bath", "H₂O", 0x7dd3fc);
     waterBath.group.scale.set(1.22, 1.18, 1.22);
     waterBath.setLiquidState(0.78, new THREE.Color(0x7dd3fc), 0.36);
     const BATH_SIDE = new THREE.Vector3(2.15, 0.0, 0.25);
@@ -263,7 +263,7 @@
     scene.add(sw3d.group);
 
     // Papan Label 3D Jelas untuk Semua Stesen & Radas
-    const bathSign = APP.createLabelSign("Kukus Air (Bikar 250 cm³)", "Air Separuh Penuh • Haba Sekata", {
+    const bathSign = APP.createLabelSign("Kukus Air / Water Bath (250 cm³)", "Air Separuh Penuh / Half Full • Sekata / Even", {
       width: 1.56,
       height: 0.38,
       borderColor: "#38bdf8"
@@ -272,7 +272,7 @@
     bathSign.mesh.rotation.x = -0.42;
     scene.add(bathSign.mesh);
 
-    const centerSign = APP.createLabelSign("Tungku & Penunu Bunsen", "Pemanasan 60.0 → 90.0 °C", {
+    const centerSign = APP.createLabelSign("Tungku & Penunu / Tripod & Burner", "Pemanasan / Heating 60.0 → 90.0 °C", {
       width: 1.58,
       height: 0.38,
       borderColor: "#f97316"
@@ -281,7 +281,7 @@
     centerSign.mesh.rotation.x = -0.42;
     scene.add(centerSign.mesh);
 
-    const tubeSign = APP.createLabelSign("Tabung Didih + Naftalena", "C₁₀H₈ (1/3 Penuh) • Termometer", {
+    const tubeSign = APP.createLabelSign("Tabung Didih / Boiling Tube", "Naftalena / Naphthalene C₁₀H₈ • Termometer", {
       width: 1.54,
       height: 0.38,
       borderColor: "#fde047"
@@ -289,7 +289,7 @@
     tubeSign.mesh.position.set(1.38, tripod.topY + 1.45, 0.0);
     scene.add(tubeSign.mesh);
 
-    const swSign = APP.createLabelSign("Jam Randik", "Rekod Setiap 30 Saat", {
+    const swSign = APP.createLabelSign("Jam Randik / Stopwatch", "Rekod Setiap 30s / Every 30s", {
       width: 1.15,
       height: 0.34,
       borderColor: "#a7f3d0"
@@ -356,7 +356,9 @@
       gctx.setLineDash([]);
       gctx.fillStyle = "#fde047";
       gctx.font = "800 12px 'JetBrains Mono', monospace";
-      gctx.fillText("80.0 °C (Takat Lebur / Beku)", W - 210, yOf(80) - 6);
+      gctx.textAlign = "right";
+      gctx.fillText("80.0 °C (Takat Lebur/Beku / M.P./F.P.)", W - padR - 4, yOf(80) - 6);
+      gctx.textAlign = "left";
 
       // Paksi X & Y
       gctx.strokeStyle = "#64748b"; gctx.lineWidth = 2;
@@ -386,8 +388,8 @@
 
       // Legenda
       gctx.textAlign = "left"; gctx.font = "800 12px 'Plus Jakarta Sans', sans-serif";
-      gctx.fillStyle = "#fb7185"; gctx.fillText("● Lengkung Pemanasan", padL + 12, padT + 14);
-      gctx.fillStyle = "#7dd3fc"; gctx.fillText("● Lengkung Penyejukan", padL + 185, padT + 14);
+      gctx.fillStyle = "#fb7185"; gctx.fillText("● Pemanasan / Heating", padL + 12, padT + 14);
+      gctx.fillStyle = "#7dd3fc"; gctx.fillText("● Penyejukan / Cooling", padL + 195, padT + 14);
     }
 
     function setFeedback(type, html) {
@@ -407,39 +409,39 @@
       boilGroup.position.y = isHeat ? tripod.topY + 0.22 : 0.25;
       tubeSign.mesh.position.y = boilGroup.position.y + 1.25;
       centerSign.setText(
-        isHeat ? "Tungku & Penunu Bunsen" : "Kelalang Kon (Jaket Udara)",
-        isHeat ? "Pemanasan 60.0 → 90.0 °C" : "Penyejukan Sekata 90.0 → 60.0 °C",
+        isHeat ? "Tungku & Penunu / Tripod & Burner" : "Kelalang Kon / Conical Flask (Jaket Udara / Air Jacket)",
+        isHeat ? "Pemanasan / Heating 60.0 → 90.0 °C" : "Penyejukan / Cooling 90.0 → 60.0 °C",
         isHeat ? "#f97316" : "#38bdf8"
       );
 
       const list = isHeat ? state.heatRecorded : state.coolRecorded;
       dataStrip.innerHTML = list.length
         ? list.map((p) => `<span style="padding:3px 6px;border-radius:6px;background:rgba(30,41,59,0.9);border:1px solid ${p.T === 80 ? "#facc15" : "rgba(148,163,184,0.25)"};color:${p.T === 80 ? "#fde047" : "#e2e8f0"};">${p.t}s: ${p.T.toFixed(1)}°C</span>`).join("")
-        : `<span style="color:#94a3b8;">Belum ada bacaan direkodkan.</span>`;
+        : `<span style="color:#94a3b8;">Belum ada bacaan direkodkan. <em class="bi-en-inline">No readings recorded yet.</em></span>`;
 
       const doneHeat = state.heatRecorded.length >= HEAT_DATA.length;
       const doneCool = state.coolRecorded.length >= COOL_DATA.length;
 
       if (isHeat) {
         actionCard.innerHTML = `
-          <h4>Bahagian A: Pemanasan Naftalena dalam Kukus Air (Aktiviti 2.2)</h4>
-          <p>Tabung didih diisi <strong>1/3 penuh naftalena</strong> dan direndam dalam <strong>bikar 250 cm³ air (separuh penuh, paras naftalena di bawah paras air)</strong>. Kacau perlahan dengan termometer dan rekod suhu setiap 30 saat (60.0 °C → 90.0 °C).</p>
+          <h4>Bahagian A: Pemanasan Naftalena dalam Kukus Air (Aktiviti 2.2)<span class="bi-en">Part A: Heating of Naphthalene in a Water Bath (Activity 2.2)</span></h4>
+          <p>Tabung didih diisi <strong>1/3 penuh naftalena</strong> dan direndam dalam <strong>bikar 250 cm³ air (separuh penuh, paras naftalena di bawah paras air)</strong>. Kacau perlahan dengan termometer dan rekod suhu setiap 30 saat (60.0 °C → 90.0 °C).<span class="bi-en">The boiling tube is filled <strong>1/3 full with naphthalene</strong> and immersed in a <strong>250 cm³ beaker of water (half-full, naphthalene level below water level)</strong>. Stir gently with a thermometer and record temperature every 30 seconds (60.0 °C → 90.0 °C).</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
-            <button type="button" id="n3PlaceBathBtn" class="n3d-btn n3d-btn-primary" ${state.waterBathPlaced ? "disabled" : ""}>💧 1. Pasang Kukus Air (Bikar 250 cm³) di Atas Kasa Dawai</button>
-            <button type="button" id="n3StartHeatBtn" class="n3d-btn n3d-btn-rose" ${state.running || doneHeat ? "disabled" : ""}>🔥 2. Nyalakan Penunu Bunsen &amp; Rekod Setiap 30 s</button>
-            ${doneHeat ? `<button type="button" id="n3SwitchCoolBtn" class="n3d-btn n3d-btn-amber">❄️ Pindah ke Kelalang Kon (Bahagian B: Penyejukan)</button>` : ""}
+            <button type="button" id="n3PlaceBathBtn" class="n3d-btn n3d-btn-primary" ${state.waterBathPlaced ? "disabled" : ""}><span>💧 1. Pasang Kukus Air (Bikar 250 cm³) di Atas Kasa Dawai <em class="bi-en-inline">Place Water Bath (250 cm³ Beaker) on Wire Gauze</em></span></button>
+            <button type="button" id="n3StartHeatBtn" class="n3d-btn n3d-btn-rose" ${state.running || doneHeat ? "disabled" : ""}><span>🔥 2. Nyalakan Penunu Bunsen &amp; Rekod Setiap 30 s <em class="bi-en-inline">Light Bunsen Burner &amp; Record Every 30 s</em></span></button>
+            ${doneHeat ? `<button type="button" id="n3SwitchCoolBtn" class="n3d-btn n3d-btn-amber"><span>❄️ Pindah ke Kelalang Kon (Bahagian B: Penyejukan) <em class="bi-en-inline">Move to Conical Flask (Part B: Cooling)</em></span></button>` : ""}
           </div>
         `;
         actionCard.querySelector("#n3PlaceBathBtn").addEventListener("click", () => {
           state.waterBathPlaced = true;
           autoHand.pulse(waterBath.group, 1.35);
           setCameraPreset("overview");
-          setFeedback("success", "💧 Kukus air telah dipasang! Pemanasan secara sekata &amp; selamat daripada nyalaan terus.");
+          setFeedback("success", "💧 Kukus air telah dipasang! Pemanasan secara sekata &amp; selamat daripada nyalaan terus.<span class=\"bi-en\">Water bath has been set up! Heating is uniform &amp; safe from direct flame.</span>");
           renderUI();
         });
         actionCard.querySelector("#n3StartHeatBtn").addEventListener("click", () => {
           if (!state.waterBathPlaced) {
-            setFeedback("warn", "⚠️ <strong>SEKATAN KESELAMATAN:</strong> Naftalena mudah terbakar dan pemanasan terus menyebabkan suhu meningkat tidak sekata! Sila pasang <strong>Kukus Air</strong> terlebih dahulu.");
+            setFeedback("warn", "⚠️ <strong>SEKATAN KESELAMATAN:</strong> Naftalena mudah terbakar dan pemanasan terus menyebabkan suhu meningkat tidak sekata! Sila pasang <strong>Kukus Air</strong> terlebih dahulu.<span class=\"bi-en\"><strong>SAFETY INTERLOCK:</strong> Naphthalene is flammable and direct heating causes uneven temperature rise! Please place the <strong>Water Bath</strong> first.</span>");
             return;
           }
           state.running = true;
@@ -453,17 +455,17 @@
           setCameraPreset("naphthalene");
           state.heatRecorded = [HEAT_DATA[0]];
           state.heatIdx = 0;
-          setFeedback("info", "🔥 Memanaskan naftalena sambil mengacau berterusan. Perhatikan suhu <strong>malar pada 80.0 °C</strong> semasa melebur!");
+          setFeedback("info", "🔥 Memanaskan naftalena sambil mengacau berterusan. Perhatikan suhu <strong>malar pada 80.0 °C</strong> semasa melebur!<span class=\"bi-en\">Heating naphthalene while stirring continuously. Observe the temperature remaining <strong>constant at 80.0 °C</strong> during melting!</span>");
           renderUI();
         });
         const sc = actionCard.querySelector("#n3SwitchCoolBtn");
         if (sc) sc.addEventListener("click", () => switchMode("cool"));
       } else {
         actionCard.innerHTML = `
-          <h4>Bahagian B: Penyejukan Naftalena dalam Kelalang Kon (Aktiviti 2.2)</h4>
-          <p>Permukaan luar tabung didih dikeringkan lalu diletakkan ke dalam kelalang kon kosong (jaket udara) supaya menyejuk sekata sambil dikacau berterusan (mengelakkan penyejukan lampau) hingga 60.0 °C.</p>
+          <h4>Bahagian B: Penyejukan Naftalena dalam Kelalang Kon (Aktiviti 2.2)<span class="bi-en">Part B: Cooling of Naphthalene in a Conical Flask (Activity 2.2)</span></h4>
+          <p>Permukaan luar tabung didih dikeringkan lalu diletakkan ke dalam kelalang kon kosong (jaket udara) supaya menyejuk sekata sambil dikacau berterusan (mengelakkan penyejukan lampau) hingga 60.0 °C.<span class="bi-en">The outer surface of the boiling tube is dried and placed into an empty conical flask (air jacket) to cool uniformly while being stirred continuously (to avoid supercooling) down to 60.0 °C.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
-            <button type="button" id="n3StartCoolBtn" class="n3d-btn n3d-btn-primary" ${state.running || doneCool ? "disabled" : ""}>❄️ 3. Keringkan Luar Tabung &amp; Mula Penyejukan (90.0 °C → 60.0 °C)</button>
+            <button type="button" id="n3StartCoolBtn" class="n3d-btn n3d-btn-primary" ${state.running || doneCool ? "disabled" : ""}><span>❄️ 3. Keringkan Luar Tabung &amp; Mula Penyejukan (90.0 °C → 60.0 °C) <em class="bi-en-inline">Dry Tube Exterior &amp; Start Cooling (90.0 °C → 60.0 °C)</em></span></button>
           </div>
         `;
         actionCard.querySelector("#n3StartCoolBtn").addEventListener("click", () => {
@@ -472,7 +474,7 @@
           setCameraPreset("naphthalene");
           state.coolRecorded = [COOL_DATA[0]];
           state.coolIdx = 0;
-          setFeedback("info", "❄️ Menyejukkan naftalena dalam kelalang kon sambil mengacau. Perhatikan cecair jernih menghablur semula pada <strong>80.0 °C</strong>!");
+          setFeedback("info", "❄️ Menyejukkan naftalena dalam kelalang kon sambil mengacau. Perhatikan cecair jernih menghablur semula pada <strong>80.0 °C</strong>!<span class=\"bi-en\">Cooling naphthalene in the conical flask while stirring. Observe the clear liquid crystallising back at <strong>80.0 °C</strong>!</span>");
           renderUI();
         });
       }
@@ -480,9 +482,9 @@
       if (doneHeat || doneCool) {
         explainSlot.innerHTML = `
           <div class="n3d-alert success">
-            <strong>💡 Penerangan KSSM (Bahagian Mendatar 80.0 °C):</strong><br/>
-            • <strong>Semasa Pemanasan (Takat Lebur = 80.0 °C):</strong> Suhu kekal malar kerana <strong>tenaga haba yang diserap</strong> digunakan untuk <strong>mengatasi daya tarikan antara molekul</strong> naftalena pepejal supaya berubah kepada cecair.<br/>
-            • <strong>Semasa Penyejukan (Takat Beku = 80.0 °C):</strong> Suhu kekal malar kerana <strong>tenaga haba yang dibebaskan</strong> apabila zarah menarik antara satu sama lain untuk membentuk pepejal <strong>mengimbangi haba yang hilang ke persekitaran</strong>. Mengacau berterusan mengelakkan <em>penyejukan lampau (supercooling)</em>.
+            <strong>💡 Penerangan KSSM (Bahagian Mendatar 80.0 °C): <em class="bi-en-inline">KSSM Explanation (Flat Plateau at 80.0 °C)</em></strong><br/>
+            • <strong>Semasa Pemanasan (Takat Lebur = 80.0 °C):</strong> Suhu kekal malar kerana <strong>tenaga haba yang diserap</strong> digunakan untuk <strong>mengatasi daya tarikan antara molekul</strong> naftalena pepejal supaya berubah kepada cecair.<span class="bi-en"><strong>During Heating (Melting Point = 80.0 °C):</strong> Temperature remains constant because <strong>heat energy absorbed</strong> is used to <strong>overcome the intermolecular forces of attraction</strong> between solid naphthalene molecules to change into liquid.</span><br/>
+            • <strong>Semasa Penyejukan (Takat Beku = 80.0 °C):</strong> Suhu kekal malar kerana <strong>tenaga haba yang dibebaskan</strong> apabila zarah menarik antara satu sama lain untuk membentuk pepejal <strong>mengimbangi haba yang hilang ke persekitaran</strong>. Mengacau berterusan mengelakkan <em>penyejukan lampau (supercooling)</em>.<span class="bi-en"><strong>During Cooling (Freezing Point = 80.0 °C):</strong> Temperature remains constant because <strong>heat energy released</strong> as particles attract each other to form a solid <strong>balances the heat lost to the surroundings</strong>. Continuous stirring prevents <em>supercooling</em>.</span>
           </div>
         `;
       } else {
@@ -501,7 +503,7 @@
       thermo.setTemperature(state.currentTemp);
       sw3d.setTime(0, false);
       hudVal.textContent = `${state.currentTemp.toFixed(1)} °C • 0 s`;
-      phaseVal.textContent = m === "heat" ? "Pepejal Putih" : "Cecair Jernih";
+      phaseVal.textContent = m === "heat" ? "Pepejal Putih / White Solid" : "Cecair Jernih / Clear Liquid";
       setCameraPreset("overview");
       renderUI();
     }
@@ -513,7 +515,7 @@
       state.heatRecorded = [];
       state.coolRecorded = [];
       switchMode("heat");
-      setFeedback("info", "🧪 Mulakan <strong>Langkah 1</strong>: Pasang kukus air sebelum menyalakan penunu Bunsen.");
+      setFeedback("info", "🧪 Mulakan <strong>Langkah 1</strong>: Pasang kukus air sebelum menyalakan penunu Bunsen.<span class=\"bi-en\">Start <strong>Step 1</strong>: Place the water bath before lighting the Bunsen burner.</span>");
     });
 
     let rafId = 0, disposed = false, lastTs = performance.now(), elapsed = 0, stepAccum = 0;
@@ -555,7 +557,7 @@
                 state.running = false;
                 burner.setLit(false);
                 sw3d.setTime(d.t, false);
-                setFeedback("success", "✅ Lengkung Pemanasan selesai! Takat lebur naftalena = <strong>80.0 °C</strong>. Teruskan ke <strong>Bahagian B (Penyejukan)</strong>.");
+                setFeedback("success", "✅ Lengkung Pemanasan selesai! Takat lebur naftalena = <strong>80.0 °C</strong>. Teruskan ke <strong>Bahagian B (Penyejukan)</strong>.<span class=\"bi-en\">Heating curve complete! Melting point of naphthalene = <strong>80.0 °C</strong>. Proceed to <strong>Part B (Cooling)</strong>.</span>");
               }
               renderUI();
             }
@@ -574,7 +576,7 @@
               if (state.coolIdx === COOL_DATA.length - 1) {
                 state.running = false;
                 sw3d.setTime(d.t, false);
-                setFeedback("success", "✅ Lengkung Penyejukan selesai! Takat beku naftalena = <strong>80.0 °C</strong> (sama dengan takat lebur).");
+                setFeedback("success", "✅ Lengkung Penyejukan selesai! Takat beku naftalena = <strong>80.0 °C</strong> (sama dengan takat lebur).<span class=\"bi-en\">Cooling curve complete! Freezing point of naphthalene = <strong>80.0 °C</strong> (same as the melting point).</span>");
               }
               renderUI();
             }
@@ -605,7 +607,7 @@
     if (ro) ro.observe(stageWrap);
     window.addEventListener("resize", onResize);
 
-    setFeedback("info", "🧪 <strong>Langkah 1:</strong> Pasang kukus air di atas kasa dawai (pemanasan terus disekat demi keselamatan).");
+    setFeedback("info", "🧪 <strong>Langkah 1:</strong> Pasang kukus air di atas kasa dawai (pemanasan terus disekat demi keselamatan).<span class=\"bi-en\"><strong>Step 1:</strong> Place the water bath on the wire gauze (direct heating is blocked for safety).</span>");
     renderUI();
     rafId = requestAnimationFrame(animate);
 

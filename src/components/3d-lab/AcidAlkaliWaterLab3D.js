@@ -17,42 +17,68 @@
     acid: {
       id: "acid",
       code: "Eksperimen 6.1",
+      codeEn: "Experiment 6.1",
       title: "Peranan Air dalam Sifat Keasidan",
+      titleEn: "Role of Water in Showing Acidic Properties",
       substance: "Pepejal Asid Oksalik, C₂H₂O₄ / H₂C₂O₄ (atau Asid Etanoik Glasial dalam Propanon)",
+      substanceEn: "Solid Oxalic Acid, C₂H₂O₄ / H₂C₂O₄ (or Glacial Ethanoic Acid in Propanone)",
       shortSub: "Asid Oksalik (C₂H₂O₄ / H₂C₂O₄)",
+      shortSubEn: "Oxalic Acid (C₂H₂O₄ / H₂C₂O₄)",
       litmusType: "Kertas Litmus Biru Kering",
+      litmusTypeEn: "Dry Blue Litmus Paper",
       litmusInitHex: 0x2563eb,
       litmusReactHex: 0xef4444,
       litmusInitName: "Biru",
+      litmusInitNameEn: "Blue",
       litmusReactName: "Merah",
+      litmusReactNameEn: "Red",
       ionLabel: "Ion Hidrogen, H⁺(ak)",
+      ionLabelEn: "Hydrogen Ion, H⁺(aq)",
       ionColorHex: 0xfb7185,
       dryObs: "Kertas litmus biru KEKAL BIRU (tiada perubahan warna).",
+      dryObsEn: "Blue litmus paper REMAINS BLUE (no colour change).",
       dryReason: "Tanpa air, pepejal asid oksalik (C₂H₂O₄ / H₂C₂O₄) wujud sebagai molekul neutral — tidak mengion dan tiada ion hidrogen (H⁺) bebas.",
+      dryReasonEn: "Without water, solid oxalic acid (C₂H₂O₄ / H₂C₂O₄) exists as neutral molecules — does not ionise and no free hydrogen ions (H⁺) are present.",
       wetObs: "Pepejal asid oksalik melarut; kertas litmus biru bertukar menjadi MERAH!",
+      wetObsEn: "Solid oxalic acid dissolves; blue litmus paper turns RED!",
       wetReason: "Dengan kehadiran air, asid mengion menghasilkan ion hidrogen (H⁺) yang bebas bergerak untuk menunjukkan sifat keasidan.",
+      wetReasonEn: "In the presence of water, acid ionises to produce freely moving hydrogen ions (H⁺) to show acidic properties.",
       ionicEq: "H₂C₂O₄(ak) → 2H⁺(ak) + C₂O₄²⁻(ak)",
-      altEq: "CH₃COOH(ak) ⇌ H⁺(ak) + CH₃COO⁻(ak) (Asid etanoik dalam air)"
+      altEq: "CH₃COOH(ak) ⇌ H⁺(ak) + CH₃COO⁻(ak) (Asid etanoik dalam air)",
+      altEqEn: "Ethanoic acid in water"
     },
     alkali: {
       id: "alkali",
       code: "Eksperimen 6.2",
+      codeEn: "Experiment 6.2",
       title: "Peranan Air dalam Sifat Kealkalian",
+      titleEn: "Role of Water in Showing Alkaline Properties",
       substance: "Dua Pelet Natrium Hidroksida Kering, NaOH (atau Gas NH₃ Kering dalam Propanon)",
+      substanceEn: "Two Dry Sodium Hydroxide Pellets, NaOH (or Dry NH₃ Gas in Propanone)",
       shortSub: "Dua Pelet NaOH Kering",
+      shortSubEn: "Two Dry NaOH Pellets",
       litmusType: "Kertas Litmus Merah Kering",
+      litmusTypeEn: "Dry Red Litmus Paper",
       litmusInitHex: 0xef4444,
       litmusReactHex: 0x2563eb,
       litmusInitName: "Merah",
+      litmusInitNameEn: "Red",
       litmusReactName: "Biru",
+      litmusReactNameEn: "Blue",
       ionLabel: "Ion Hidroksida, OH⁻(ak)",
+      ionLabelEn: "Hydroxide Ion, OH⁻(aq)",
       ionColorHex: 0x38bdf8,
       dryObs: "Kertas litmus merah KEKAL MERAH (tiada perubahan warna).",
+      dryObsEn: "Red litmus paper REMAINS RED (no colour change).",
       dryReason: "Dalam keadaan pepejal kering, ion Na⁺ dan OH⁻ terikat kuat dalam kekisi ion dan tidak bebas bergerak (tiada ion OH⁻ bebas).",
+      dryReasonEn: "In the dry solid state, Na⁺ and OH⁻ ions are strongly held in the ionic lattice and are not free to move (no free OH⁻ ions).",
       wetObs: "Pelet NaOH melarut dalam air; kertas litmus merah bertukar menjadi BIRU!",
+      wetObsEn: "NaOH pellets dissolve in water; red litmus paper turns BLUE!",
       wetReason: "Dengan kehadiran air, alkali mengion menghasilkan ion hidroksida (OH⁻) yang bebas bergerak untuk menunjukkan sifat kealkalian.",
+      wetReasonEn: "In the presence of water, alkali dissociates to produce freely moving hydroxide ions (OH⁻) to show alkaline properties.",
       ionicEq: "NaOH(p) —(H₂O)→ Na⁺(ak) + OH⁻(ak)",
-      altEq: "NH₃(g) + H₂O(ce) ⇌ NH₄⁺(ak) + OH⁻(ak) (Gas ammonia dalam air)"
+      altEq: "NH₃(g) + H₂O(ce) ⇌ NH₄⁺(ak) + OH⁻(ak) (Gas ammonia dalam air)",
+      altEqEn: "Ammonia gas in water"
     }
   };
 
@@ -168,14 +194,14 @@
 
     const pA = new THREE.Mesh(
       new THREE.PlaneGeometry(0.92, 0.16),
-      new THREE.MeshBasicMaterial({ map: createRackPlateTex("Tabung A", "Kering (Tiada Air)", "#f59e0b") })
+      new THREE.MeshBasicMaterial({ map: createRackPlateTex("Tabung A / Tube A", "Kering / Dry", "#f59e0b") })
     );
     pA.position.set(-0.52, 0.09, 0.405);
     group.add(pA);
 
     const pB = new THREE.Mesh(
       new THREE.PlaneGeometry(0.92, 0.16),
-      new THREE.MeshBasicMaterial({ map: createRackPlateTex("Tabung B", "+ Air Suling", "#38bdf8") })
+      new THREE.MeshBasicMaterial({ map: createRackPlateTex("Tabung B / Tube B", "+ Air / Dist. Water", "#38bdf8") })
     );
     pB.position.set(0.52, 0.09, 0.405);
     group.add(pB);
@@ -306,7 +332,7 @@
   function mountAcidAlkaliWaterLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="aaw-shell"><div class="aaw-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="aaw-shell"><div class="aaw-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -321,8 +347,8 @@
       completed: { acid: false, alkali: false },
       feedback: {
         kind: "info",
-        title: "Eksperimen 6.1 — Langkah 1: Uji Tanpa Air (Tabung Uji A)",
-        text: "Letakkan kertas litmus biru kering ke atas pepejal asid oksalik kering (tanpa air) dan perhatikan sama ada berlaku perubahan warna."
+        title: "Eksperimen 6.1 — Langkah 1: Uji Tanpa Air (Tabung Uji A)<span class=\"bi-en\">Experiment 6.1 — Step 1: Test Without Water (Test Tube A)</span>",
+        text: "Letakkan kertas litmus biru kering ke atas pepejal asid oksalik kering (tanpa air) dan perhatikan sama ada berlaku perubahan warna.<span class=\"bi-en\">Place dry blue litmus paper onto dry solid oxalic acid (without water) and observe whether any colour change occurs.</span>"
       }
     };
 
@@ -330,12 +356,12 @@
       <div class="aaw-shell">
         <div class="aaw-head">
           <div>
-            <span class="aaw-pill">Eksperimen Wajib 6.1 &amp; 6.2 • T4 Bab 6 • Simulasi 3D (SP 6.1.3)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Peranan Air dalam Menunjukkan Sifat Keasidan &amp; Kealkalian</h3>
+            <span class="aaw-pill">Eksperimen Wajib 6.1 &amp; 6.2 • T4 Bab 6 • Simulasi 3D (SP 6.1.3) <em class="bi-en-inline">Compulsory Experiments 6.1 &amp; 6.2 • F4 Ch. 6</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Peranan Air dalam Menunjukkan Sifat Keasidan &amp; Kealkalian<span class="bi-en">Role of Water in Showing Acidic &amp; Alkaline Properties</span></h3>
           </div>
           <div class="aaw-cam-bar">
-            <button type="button" class="aaw-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="aaw-cam-btn" data-cam="litmus">📄 Zum Kertas Litmus</button>
+            <button type="button" class="aaw-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="aaw-cam-btn" data-cam="litmus">📄 Zum Kertas Litmus <em class="bi-en-inline">Zoom Litmus Paper</em></button>
           </div>
         </div>
 
@@ -345,10 +371,10 @@
           <div class="aaw-stage" id="aawStageWrap">
             <div class="aaw-badge-left" id="aawLeftBadge"></div>
             <div class="aaw-hud">
-              <div style="font-size:0.62rem;color:#7dd3fc;font-weight:800;" id="aawHudK">KEADAAN SAMPEL</div>
-              <div id="aawHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Kering (Tanpa Air)</div>
+              <div style="font-size:0.62rem;color:#7dd3fc;font-weight:800;" id="aawHudK">KEADAAN SAMPEL / SAMPLE STATE</div>
+              <div id="aawHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Kering / Dry</div>
             </div>
-            <div class="aaw-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Bandingkan Tabung Uji A (Tanpa Air) vs Tabung Uji B (+ Air Suling)</div>
+            <div class="aaw-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Bandingkan Tabung Uji A (Tanpa Air) vs Tabung Uji B (+ Air Suling) <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Compare Test Tube A (Without Water) vs Test Tube B (+ Distilled Water)</em></div>
           </div>
 
           <div class="aaw-panel">
@@ -356,8 +382,8 @@
             <div id="aawFeedbackSlot"></div>
             <div class="aaw-card" id="aawActionCard"></div>
             <div class="aaw-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula eksperimen semasa</span>
-              <button type="button" id="aawResetBtn" class="aaw-btn aaw-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula eksperimen semasa <em class="bi-en-inline">Reset current experiment</em></span>
+              <button type="button" id="aawResetBtn" class="aaw-btn aaw-btn-ghost">🔄 <span>Set Semula <em class="bi-en-inline">Reset</em></span></button>
             </div>
           </div>
         </div>
@@ -439,7 +465,7 @@
     scene.add(litmusB.group);
 
     // 4. Botol Penitis Air Suling (Kiri, x = -2.15)
-    const dropper = APP.createDropperBottle("Air Suling", "H₂O", 0x38bdf8);
+    const dropper = APP.createDropperBottle("Air Suling / Water", "H₂O", 0x38bdf8);
     dropper.group.position.set(-2.15, 0.0, 0.22);
     scene.add(dropper.group);
 
@@ -480,21 +506,21 @@
     dish.group.add(dishPellets);
 
     // 6. Papan Label 3D Berkontras Tinggi (APP.createLabelSign)
-    const dropperSign = APP.createLabelSign("AIR SULING (H₂O)", "4.0 cm³ ke Tabung B", {
+    const dropperSign = APP.createLabelSign("AIR SULING / WATER (H₂O)", "4.0 cm³ → Tabung/Tube B", {
       width: 1.32, height: 0.36, borderColor: "#38bdf8"
     });
     dropperSign.mesh.position.set(-2.15, 0.22, 1.02);
     dropperSign.mesh.rotation.x = -0.36;
     scene.add(dropperSign.mesh);
 
-    const rackSign = APP.createLabelSign("EKSPERIMEN 6.1: ASID", "Tabung A (Kering) vs B (+ Air)", {
+    const rackSign = APP.createLabelSign("EKSP. 6.1: ASID / ACID", "A (Kering/Dry) vs B (+H₂O)", {
       width: 1.92, height: 0.38, borderColor: "#f59e0b"
     });
     rackSign.mesh.position.set(-0.10, 0.22, 0.96);
     rackSign.mesh.rotation.x = -0.36;
     scene.add(rackSign.mesh);
 
-    const dishSign = APP.createLabelSign("STOK PEPEJAL KERING", "Hablur Asid Oksalik (C₂H₂O₄)", {
+    const dishSign = APP.createLabelSign("STOK KERING / DRY STOCK", "Asid Oksalik / Oxalic Acid", {
       width: 1.48, height: 0.36, borderColor: "#a78bfa"
     });
     dishSign.mesh.position.set(2.05, 0.22, 1.06);
@@ -580,30 +606,30 @@
       dishPellets.visible = isAlkali;
 
       rackSign.setText(
-        isAlkali ? "EKSPERIMEN 6.2: ALKALI" : "EKSPERIMEN 6.1: ASID",
-        isAlkali ? "NaOH Kering (A) vs + Air (B)" : "C₂H₂O₄ Kering (A) vs + Air (B)",
+        isAlkali ? "EKSP. 6.2: ALKALI" : "EKSP. 6.1: ASID / ACID",
+        isAlkali ? "NaOH Kering/Dry (A) vs +H₂O (B)" : "C₂H₂O₄ Kering/Dry (A) vs +H₂O (B)",
         isAlkali ? "#38bdf8" : "#f59e0b"
       );
       dishSign.setText(
-        "STOK PEPEJAL KERING",
-        isAlkali ? "Pelet NaOH Kontang" : "Hablur Asid Oksalik (C₂H₂O₄)",
+        "STOK KERING / DRY STOCK",
+        isAlkali ? "Pelet/Pellets NaOH" : "Asid Oksalik / Oxalic Acid",
         isAlkali ? "#38bdf8" : "#a78bfa"
       );
 
       litmusA.group.visible = false;
       litmusA.group.position.set(homePosA.x, 2.75, 0.0);
       litmusA.setOriginalColor(exp.litmusInitHex);
-      litmusA.setTag(`LITMUS ${exp.litmusInitName.toUpperCase()}`, exp.litmusInitHex === 0x2563eb ? "#60a5fa" : "#f87171");
+      litmusA.setTag(`LITMUS ${exp.litmusInitName.toUpperCase()}/${exp.litmusInitNameEn.toUpperCase()}`, exp.litmusInitHex === 0x2563eb ? "#60a5fa" : "#f87171");
 
       litmusB.group.visible = false;
       litmusB.group.position.set(homePosB.x, 2.75, 0.0);
       litmusB.setOriginalColor(exp.litmusInitHex);
-      litmusB.setTag(`LITMUS ${exp.litmusInitName.toUpperCase()}`, exp.litmusInitHex === 0x2563eb ? "#60a5fa" : "#f87171");
+      litmusB.setTag(`LITMUS ${exp.litmusInitName.toUpperCase()}/${exp.litmusInitNameEn.toUpperCase()}`, exp.litmusInitHex === 0x2563eb ? "#60a5fa" : "#f87171");
 
       state.feedback = {
         kind: "info",
-        title: `${exp.code} — Langkah 1: Uji Tanpa Air (Tabung Uji A)`,
-        text: `Tabung Uji A mengandungi ${exp.shortSub} kering tanpa air. Klik Langkah 1 untuk meletakkan ${exp.litmusType.toLowerCase()} ke atas sampel kering tersebut.`
+        title: `${exp.code} — Langkah 1: Uji Tanpa Air (Tabung Uji A)<span class="bi-en">${exp.codeEn} — Step 1: Test Without Water (Test Tube A)</span>`,
+        text: `Tabung Uji A mengandungi ${exp.shortSub} kering tanpa air. Klik Langkah 1 untuk meletakkan ${exp.litmusType.toLowerCase()} ke atas sampel kering tersebut.<span class="bi-en">Test Tube A contains dry ${exp.shortSubEn} without water. Click Step 1 to place ${exp.litmusTypeEn.toLowerCase()} onto the dry sample.</span>`
       };
       renderUI();
     }
@@ -615,12 +641,12 @@
       state.animT = 0.001;
       litmusA.group.visible = true;
       litmusA.setOriginalColor(exp.litmusInitHex);
-      litmusA.setTag(`LITMUS ${exp.litmusInitName.toUpperCase()}`, exp.litmusInitHex === 0x2563eb ? "#60a5fa" : "#f87171");
+      litmusA.setTag(`LITMUS ${exp.litmusInitName.toUpperCase()}/${exp.litmusInitNameEn.toUpperCase()}`, exp.litmusInitHex === 0x2563eb ? "#60a5fa" : "#f87171");
       setCameraPreset("litmus");
       state.feedback = {
         kind: "info",
-        title: `Menguji ${exp.shortSub} Kering dengan ${exp.litmusType}...`,
-        text: "Memasukkan kertas litmus kering menyentuh sampel pepejal kontang dalam Tabung Uji A..."
+        title: `Menguji ${exp.shortSub} Kering dengan ${exp.litmusType}...<span class="bi-en">Testing Dry ${exp.shortSubEn} with ${exp.litmusTypeEn}...</span>`,
+        text: `Memasukkan kertas litmus kering menyentuh sampel pepejal kontang dalam Tabung Uji A...<span class="bi-en">Inserting dry litmus paper to touch the anhydrous solid sample in Test Tube A...</span>`
       };
       renderUI();
     }
@@ -634,8 +660,8 @@
       setCameraPreset("overview");
       state.feedback = {
         kind: "warn",
-        title: `Langkah 2: Menambah Air Suling, Menggoncang & Menguji dengan ${exp.litmusType}...`,
-        text: `Menitiskan 4.0 cm³ air suling ke dalam Tabung Uji B untuk melarutkan ${exp.shortSub}, kemudian mencelupkan kertas litmus.`
+        title: `Langkah 2: Menambah Air Suling, Menggoncang & Menguji dengan ${exp.litmusType}...<span class="bi-en">Step 2: Adding Distilled Water, Shaking & Testing with ${exp.litmusTypeEn}...</span>`,
+        text: `Menitiskan 4.0 cm³ air suling ke dalam Tabung Uji B untuk melarutkan ${exp.shortSub}, kemudian mencelupkan kertas litmus.<span class="bi-en">Adding 4.0 cm³ of distilled water into Test Tube B to dissolve ${exp.shortSubEn}, then dipping the litmus paper.</span>`
       };
       renderUI();
     }
@@ -647,25 +673,25 @@
 
       modeBar.innerHTML = `
         <button type="button" id="aawBtnAcid" class="aaw-mode-btn ${state.mode === "acid" ? "active" : ""} ${state.completed.acid ? "done" : ""}">
-          🍋 Eksperimen 6.1: Asid (Asid Oksalik, C₂H₂O₄ / H₂C₂O₄) ${state.completed.acid ? "✅" : ""}
+          🍋 Eksperimen 6.1: Asid (Asid Oksalik, C₂H₂O₄ / H₂C₂O₄) ${state.completed.acid ? "✅" : ""}<span class="bi-en">Experiment 6.1: Acid (Oxalic Acid, C₂H₂O₄ / H₂C₂O₄)</span>
         </button>
         <button type="button" id="aawBtnAlkali" class="aaw-mode-btn ${state.mode === "alkali" ? "active" : ""} ${state.completed.alkali ? "done" : ""}">
-          🧼 Eksperimen 6.2: Alkali (Dua Pelet NaOH) ${state.completed.alkali ? "✅" : ""}
+          🧼 Eksperimen 6.2: Alkali (Dua Pelet NaOH) ${state.completed.alkali ? "✅" : ""}<span class="bi-en">Experiment 6.2: Alkali (Two NaOH Pellets)</span>
         </button>
       `;
       modeBar.querySelector("#aawBtnAcid").addEventListener("click", () => resetMode("acid"));
       modeBar.querySelector("#aawBtnAlkali").addEventListener("click", () => resetMode("alkali"));
 
       leftBadge.innerHTML = `
-        <div style="font-weight:800;color:#f8fafc;">${exp.code}: ${exp.shortSub}</div>
-        <div style="font-size:0.67rem;color:#93c5fd;">Ujian: ${exp.litmusType}</div>
+        <div style="font-weight:800;color:#f8fafc;">${exp.code}: ${exp.shortSub} <em class="bi-en-inline">${exp.codeEn}: ${exp.shortSubEn}</em></div>
+        <div style="font-size:0.67rem;color:#93c5fd;">Ujian: ${exp.litmusType} <em class="bi-en-inline">Test: ${exp.litmusTypeEn}</em></div>
       `;
 
       const t1 = state.step1Done ? "done" : "active";
       const t2 = state.step2Done ? "done" : (state.step1Done ? "active" : "");
       stepTags.innerHTML = `
-        <div class="aaw-step-tag ${t1}">L1: Uji Kering (Tanpa Air)</div>
-        <div class="aaw-step-tag ${t2}">L2: + Air Suling &amp; Uji Litmus</div>
+        <div class="aaw-step-tag ${t1}">L1: Uji Kering (Tanpa Air) <em class="bi-en-inline">S1: Dry Test</em></div>
+        <div class="aaw-step-tag ${t2}">L2: + Air Suling &amp; Uji Litmus <em class="bi-en-inline">S2: + Water &amp; Litmus</em></div>
       `;
 
       feedbackSlot.innerHTML = `
@@ -680,25 +706,25 @@
       const otherExp = EXPERIMENTS[otherMode];
 
       actionCard.innerHTML = `
-        <h4>${exp.code}: ${exp.title}</h4>
-        <p>${exp.substance}</p>
+        <h4>${exp.code}: ${exp.title}<span class="bi-en">${exp.codeEn}: ${exp.titleEn}</span></h4>
+        <p>${exp.substance}<span class="bi-en">${exp.substanceEn}</span></p>
         <div class="aaw-btn-stack">
           <button type="button" id="aawStep1Btn" class="aaw-btn ${state.step1Done ? "aaw-btn-primary" : "aaw-btn-amber"}" ${busy || state.step1Done ? "disabled" : ""}>
-            ${state.step1Done ? "✅" : "📄"} Langkah 1: Uji ${exp.litmusType} pada Sampel Kering (Tabung A)
+            <span>${state.step1Done ? "✅" : "📄"} Langkah 1: Uji ${exp.litmusType} pada Sampel Kering (Tabung A) <em class="bi-en-inline">Step 1: Test ${exp.litmusTypeEn} on Dry Sample (Tube A)</em></span>
           </button>
           <button type="button" id="aawStep2Btn" class="aaw-btn ${state.step2Done ? "aaw-btn-primary" : "aaw-btn-blue"}" ${busy || !state.step1Done || state.step2Done ? "disabled" : ""}>
-            ${state.step2Done ? "✅" : "💧"} Langkah 2: Tambah Air Suling, Goncang &amp; Celup Litmus (Tabung B)
+            <span>${state.step2Done ? "✅" : "💧"} Langkah 2: Tambah Air Suling, Goncang &amp; Celup Litmus (Tabung B) <em class="bi-en-inline">Step 2: Add Distilled Water, Shake &amp; Dip Litmus (Tube B)</em></span>
           </button>
         </div>
         <ul class="aaw-obs-list">
-          ${state.step1Done ? `<li><strong>Tabung A (Tanpa Air):</strong> ${exp.dryObs}<br/><span style="color:#94a3b8;">Sebab: ${exp.dryReason}</span></li>` : ""}
-          ${state.step2Done ? `<li><strong>Tabung B (+ Air Suling):</strong> ${exp.wetObs}<br/><span style="color:#6ee7b7;">Persamaan Pengionan: <code>${exp.ionicEq}</code></span></li>` : ""}
+          ${state.step1Done ? `<li><strong>Tabung A (Tanpa Air) <em class="bi-en-inline">Tube A (Without Water)</em>:</strong> ${exp.dryObs}<span class="bi-en">${exp.dryObsEn}</span><span style="color:#94a3b8;display:block;margin-top:3px;">Sebab <em class="bi-en-inline">Reason</em>: ${exp.dryReason}<span class="bi-en">${exp.dryReasonEn}</span></span></li>` : ""}
+          ${state.step2Done ? `<li><strong>Tabung B (+ Air Suling) <em class="bi-en-inline">Tube B (+ Distilled Water)</em>:</strong> ${exp.wetObs}<span class="bi-en">${exp.wetObsEn}</span><span style="color:#6ee7b7;display:block;margin-top:3px;">Persamaan Pengionan <em class="bi-en-inline">Ionisation Equation</em>: <code>${exp.ionicEq}</code></span></li>` : ""}
         </ul>
         ${state.step2Done ? `
           <div class="aaw-btn-stack">
             ${!state.completed[otherMode]
-              ? `<button type="button" id="aawSwitchNext" class="aaw-btn aaw-btn-blue">➡️ Jalankan ${otherExp.code}: ${otherExp.title}</button>`
-              : `<div class="aaw-alert success"><strong>🏆 Tahniah!</strong> Kedua-dua Eksperimen 6.1 (Asid) &amp; 6.2 (Alkali) telah lengkap!</div>`
+              ? `<button type="button" id="aawSwitchNext" class="aaw-btn aaw-btn-blue"><span>➡️ Jalankan ${otherExp.code}: ${otherExp.title} <em class="bi-en-inline">Run ${otherExp.codeEn}: ${otherExp.titleEn}</em></span></button>`
+              : `<div class="aaw-alert success"><strong>🏆 Tahniah! <em class="bi-en-inline">Congratulations!</em></strong> Kedua-dua Eksperimen 6.1 (Asid) &amp; 6.2 (Alkali) telah lengkap!<span class="bi-en">Both Experiment 6.1 (Acid) &amp; 6.2 (Alkali) are complete!</span></div>`
             }
           </div>
         ` : ""}
@@ -715,32 +741,33 @@
           const done = !!state.completed[k];
           return `
             <tr style="${done ? "" : "opacity:0.48;"}">
-              <td><strong>${item.code}</strong><br/>${item.shortSub}</td>
-              <td>${done ? item.dryObs : "<em>Belum diuji</em>"}</td>
-              <td>${done ? `<strong style="color:#6ee7b7;">${item.wetObs}</strong>` : "<em>Belum diuji</em>"}</td>
-              <td>${done ? `<strong>${item.ionLabel}</strong>` : "<em>—</em>"}</td>
-              <td>${done ? `<code>${item.ionicEq}</code><br/><span style="font-size:0.68rem;color:#94a3b8;">${item.altEq}</span>` : "<em>—</em>"}</td>
+              <td><strong>${item.code}</strong> <em class="bi-en-inline">${item.codeEn}</em><br/>${item.shortSub}<span class="bi-en">${item.shortSubEn}</span></td>
+              <td>${done ? `${item.dryObs}<span class="bi-en">${item.dryObsEn}</span>` : `<em>Belum diuji / Not tested</em>`}</td>
+              <td>${done ? `<strong style="color:#6ee7b7;">${item.wetObs}</strong><span class="bi-en">${item.wetObsEn}</span>` : `<em>Belum diuji / Not tested</em>`}</td>
+              <td>${done ? `<strong>${item.ionLabel}</strong><span class="bi-en">${item.ionLabelEn}</span>` : "<em>—</em>"}</td>
+              <td>${done ? `<code>${item.ionicEq}</code><br/><span style="font-size:0.68rem;color:#94a3b8;">${item.altEq}<span class="bi-en">${item.altEqEn}</span></span>` : "<em>—</em>"}</td>
             </tr>
           `;
         }).join("");
 
         summarySlot.innerHTML = `
           <div class="aaw-summary">
-            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan Persamaan Pengionan &amp; Peranan Air (SP 6.1.3)</strong>
+            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan Persamaan Pengionan &amp; Peranan Air (SP 6.1.3)<span class="bi-en">Summary of Ionisation Equations &amp; Role of Water (LS 6.1.3)</span></strong>
             <table class="aaw-table">
               <thead>
                 <tr>
-                  <th>Eksperimen &amp; Bahan</th>
-                  <th>Tanpa Air (Kontang)</th>
-                  <th>Dengan Air Suling (Akueus)</th>
-                  <th>Ion Bebas Bertanggungjawab</th>
-                  <th>Persamaan Pengionan KSSM</th>
+                  <th>Eksperimen &amp; Bahan<span class="bi-en">Experiment &amp; Substance</span></th>
+                  <th>Tanpa Air (Kontang)<span class="bi-en">Without Water (Anhydrous)</span></th>
+                  <th>Dengan Air Suling (Akueus)<span class="bi-en">With Distilled Water (Aqueous)</span></th>
+                  <th>Ion Bebas Bertanggungjawab<span class="bi-en">Responsible Free Ions</span></th>
+                  <th>Persamaan Pengionan KSSM<span class="bi-en">KSSM Ionisation Equation</span></th>
                 </tr>
               </thead>
               <tbody>${rows}</tbody>
             </table>
             <div class="aaw-alert info" style="margin-top:10px;">
-              <strong>📌 Kesimpulan Utama SPM (SP 6.1.3):</strong> Asid hanya menunjukkan sifat keasidan apabila dilarutkan dalam air untuk mengion menghasilkan <strong>ion hidrogen, H⁺</strong> yang bebas bergerak. Alkali hanya menunjukkan sifat kealkalian apabila dilarutkan dalam air untuk mengion menghasilkan <strong>ion hidroksida, OH⁻</strong> yang bebas bergerak. Tanpa air (atau dalam pelarut organik seperti propanon/metilbenzena), pengionan tidak berlaku.
+              <strong>📌 Kesimpulan Utama SPM (SP 6.1.3) <em class="bi-en-inline">Key SPM Conclusion (LS 6.1.3)</em>:</strong> Asid hanya menunjukkan sifat keasidan apabila dilarutkan dalam air untuk mengion menghasilkan <strong>ion hidrogen, H⁺</strong> yang bebas bergerak. Alkali hanya menunjukkan sifat kealkalian apabila dilarutkan dalam air untuk mengion menghasilkan <strong>ion hidroksida, OH⁻</strong> yang bebas bergerak. Tanpa air (atau dalam pelarut organik seperti propanon/metilbenzena), pengionan tidak berlaku.
+              <span class="bi-en">An acid only shows its acidic properties when dissolved in water to ionise and produce freely moving hydrogen ions, H⁺. An alkali only shows its alkaline properties when dissolved in water to dissociate and produce freely moving hydroxide ions, OH⁻. Without water (or in organic solvents such as propanone/methylbenzene), ionisation does not occur.</span>
             </div>
           </div>
         `;
@@ -773,11 +800,11 @@
         if (p >= 1) {
           state.activeAnim = "none";
           state.step1Done = true;
-          litmusA.setTag(`KEKAL ${exp.litmusInitName.toUpperCase()}`, "#facc15");
+          litmusA.setTag(`KEKAL/${exp.litmusInitNameEn.toUpperCase()}`, "#facc15");
           state.feedback = {
             kind: "warn",
-            title: `Keputusan Tabung A (Tanpa Air): ${exp.dryObs}`,
-            text: `${exp.dryReason} Sekarang jalankan Langkah 2 untuk menambah air suling ke Tabung Uji B.`
+            title: `Keputusan Tabung A (Tanpa Air): ${exp.dryObs}<span class="bi-en">Tube A Result (Without Water): ${exp.dryObsEn}</span>`,
+            text: `${exp.dryReason} Sekarang jalankan Langkah 2 untuk menambah air suling ke Tabung Uji B.<span class="bi-en">${exp.dryReasonEn} Now perform Step 2 to add distilled water to Test Tube B.</span>`
           };
           renderUI();
         }
@@ -847,7 +874,7 @@
             litmusB.setReactionProgress(cK, exp.litmusReactHex);
             if (cK > 0.25) {
               litmusB.setTag(
-                `${exp.litmusInitName.toUpperCase()} → ${exp.litmusReactName.toUpperCase()}!`,
+                `${exp.litmusInitName.toUpperCase()} → ${exp.litmusReactName.toUpperCase()} (${exp.litmusReactNameEn.toUpperCase()})!`,
                 exp.litmusReactHex === 0xef4444 ? "#f87171" : "#60a5fa"
               );
             }
@@ -860,13 +887,13 @@
             state.completed[state.mode] = true;
             litmusB.setReactionProgress(1, exp.litmusReactHex);
             litmusB.setTag(
-              `${exp.litmusInitName.toUpperCase()} → ${exp.litmusReactName.toUpperCase()}!`,
+              `${exp.litmusInitName.toUpperCase()} → ${exp.litmusReactName.toUpperCase()} (${exp.litmusReactNameEn.toUpperCase()})!`,
               exp.litmusReactHex === 0xef4444 ? "#f87171" : "#60a5fa"
             );
             state.feedback = {
               kind: "success",
-              title: `Keputusan Tabung B (+ Air Suling): ${exp.wetObs}`,
-              text: `${exp.wetReason} Persamaan: ${exp.ionicEq}.`
+              title: `Keputusan Tabung B (+ Air Suling): ${exp.wetObs}<span class="bi-en">Tube B Result (+ Distilled Water): ${exp.wetObsEn}</span>`,
+              text: `${exp.wetReason} Persamaan: ${exp.ionicEq}.<span class="bi-en">${exp.wetReasonEn} Equation: ${exp.ionicEq}.</span>`
             };
             renderUI();
           }
@@ -889,14 +916,14 @@
 
       // HUD dinamik
       if (state.step2Done) {
-        hudK.textContent = "ION BEBAS HADIR";
-        hudV.textContent = exp.ionLabel;
+        hudK.textContent = "ION BEBAS / FREE IONS";
+        hudV.textContent = `${exp.ionLabel} / ${exp.ionLabelEn}`;
       } else if (state.step1Done) {
-        hudK.textContent = "TABUNG A (KERING)";
-        hudV.textContent = `Litmus Kekal ${exp.litmusInitName}`;
+        hudK.textContent = "TABUNG A (KERING / DRY)";
+        hudV.textContent = `Kekal ${exp.litmusInitName} / Remains ${exp.litmusInitNameEn}`;
       } else {
-        hudK.textContent = "KEADAAN SAMPEL";
-        hudV.textContent = "Kering (Tanpa Air)";
+        hudK.textContent = "KEADAAN SAMPEL / STATE";
+        hudV.textContent = "Kering / Dry (No Water)";
       }
 
       // Pratetap kamera licin

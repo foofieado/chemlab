@@ -65,7 +65,7 @@
   function mountEmpFormulaLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="e3d-shell"><div class="e3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="e3d-shell"><div class="e3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -99,29 +99,29 @@
       <div class="e3d-shell">
         <div class="e3d-head">
           <div>
-            <span class="e3d-pill">Eksperimen Wajib T4 Bab 3 • 3D (Aktiviti 3.12 &amp; 3.13)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Formula Empirik Magnesium Oksida (MgO) &amp; Kuprum(II) Oksida (CuO)</h3>
+            <span class="e3d-pill">Eksperimen Wajib T4 Bab 3 • 3D (Aktiviti 3.12 &amp; 3.13) <em class="bi-en-inline">Compulsory Experiment F4 Ch.3</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Formula Empirik Magnesium Oksida (MgO) &amp; Kuprum(II) Oksida (CuO)<span class="bi-en">Empirical Formula of Magnesium Oxide (MgO) &amp; Copper(II) Oxide (CuO)</span></h3>
           </div>
           <div class="e3d-cam-bar">
-            <button type="button" class="e3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="e3d-cam-btn" data-cam="balance">⚖️ Zum Penimbang Elektronik</button>
-            <button type="button" class="e3d-cam-btn" data-cam="reaction">🔥 Zum Tindak Balas</button>
+            <button type="button" class="e3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="e3d-cam-btn" data-cam="balance">⚖️ Zum Penimbang Elektronik <em class="bi-en-inline">Zoom Electronic Balance</em></button>
+            <button type="button" class="e3d-cam-btn" data-cam="reaction">🔥 Zum Tindak Balas <em class="bi-en-inline">Zoom Reaction</em></button>
           </div>
         </div>
 
         <div class="e3d-modes">
-          <button type="button" id="e3ModeMgO" class="e3d-mode-btn active">🔥 Kaedah A: Magnesium Oksida, MgO (Aktiviti 3.12)</button>
-          <button type="button" id="e3ModeCuO" class="e3d-mode-btn">💨 Kaedah B: Kuprum(II) Oksida, CuO (Aktiviti 3.13)</button>
+          <button type="button" id="e3ModeMgO" class="e3d-mode-btn active">🔥 Kaedah A: Magnesium Oksida, MgO (Aktiviti 3.12) <em class="bi-en-inline">Method A: Magnesium Oxide</em></button>
+          <button type="button" id="e3ModeCuO" class="e3d-mode-btn">💨 Kaedah B: Kuprum(II) Oksida, CuO (Aktiviti 3.13) <em class="bi-en-inline">Method B: Copper(II) Oxide</em></button>
         </div>
 
         <div class="e3d-grid">
           <div class="e3d-stage" id="e3StageWrap">
             <div class="e3d-hud">
-              <div style="font-size:0.63rem;color:#6ee7b7;font-weight:800;" id="e3HudLbl">PENIMBANG ELEKTRONIK</div>
+              <div style="font-size:0.63rem;color:#6ee7b7;font-weight:800;" id="e3HudLbl">PENIMBANG ELEKTRONIK / ELECTRONIC BALANCE</div>
               <div id="e3HudMass" style="font-family:'JetBrains Mono',monospace;font-size:1.04rem;font-weight:800;color:#f8fafc;">0.00 g</div>
-              <div id="e3HudSub" style="font-size:0.7rem;color:#7dd3fc;font-weight:700;">Sedia untuk Langkah 1</div>
+              <div id="e3HudSub" style="font-size:0.7rem;color:#7dd3fc;font-weight:700;">Sedia untuk Langkah 1 / Ready for Step 1</div>
             </div>
-            <div class="e3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Radas berpindah secara realistik antara penimbang &amp; stesen pemanasan</div>
+            <div class="e3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Radas berpindah secara realistik antara penimbang &amp; stesen pemanasan<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • Apparatus moves realistically between the electronic balance &amp; heating station</span></div>
           </div>
 
           <div class="e3d-panel">
@@ -129,8 +129,8 @@
             <div class="e3d-card" id="e3ActionCard"></div>
             <div class="e3d-card">
               <div style="display:flex;justify-content:space-between;align-items:center;">
-                <h4 style="margin:0;font-size:0.84rem;color:#fde68a;">REKOD JISIM PENIMBANGAN (KSSM)</h4>
-                <button type="button" id="e3ResetBtn" class="e3d-btn e3d-btn-ghost">🔄 Set Semula</button>
+                <h4 style="margin:0;font-size:0.84rem;color:#fde68a;">REKOD JISIM PENIMBANGAN (KSSM) <em class="bi-en-inline">Mass Weighing Record</em></h4>
+                <button type="button" id="e3ResetBtn" class="e3d-btn e3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
               </div>
               <table class="e3d-table"><tbody id="e3MassBody"></tbody></table>
             </div>
@@ -185,7 +185,7 @@
     balance.group.position.set(-2.15, 0.0, 0.22);
     scene.add(balance.group);
 
-    const balSign = APP.createLabelSign("Penimbang Elektronik", "Ketepatan 0.01 g", {
+    const balSign = APP.createLabelSign("Penimbang Elektronik / Balance", "Ketepatan / Precision 0.01 g", {
       width: 1.32,
       height: 0.36,
       borderColor: "#34d399"
@@ -229,7 +229,7 @@
       triGroup.add(sleeve);
     }
     mgoStation.add(triGroup);
-    const mgoSign = APP.createLabelSign("Mangkuk Pijar & Segi Tiga", "10 cm Pita Mg → Abu MgO", {
+    const mgoSign = APP.createLabelSign("Mangkuk Pijar / Crucible", "10 cm Pita Mg → Abu MgO", {
       width: 1.52,
       height: 0.38,
       borderColor: "#f97316"
@@ -403,7 +403,7 @@
     cuoTubeUnit.position.copy(CUO_BAL);
     cuoRig.add(cuoTubeUnit);
 
-    const znGenSign = APP.createLabelSign("Penjana H₂", "Zn + HCl 1.0 M", {
+    const znGenSign = APP.createLabelSign("Penjana H₂ / H₂ Generator", "Zn + HCl 1.0 M", {
       width: 0.80,
       height: 0.30,
       borderColor: "#38bdf8"
@@ -412,7 +412,7 @@
     znGenSign.mesh.rotation.x = -0.42;
     cuoRig.add(znGenSign.mesh);
 
-    const trapSign = APP.createLabelSign("Perangkap Air", "2/3 Air Suling", {
+    const trapSign = APP.createLabelSign("Perangkap Air / Water Trap", "2/3 Air Suling / Water", {
       width: 0.76,
       height: 0.30,
       borderColor: "#7dd3fc"
@@ -421,7 +421,7 @@
     trapSign.mesh.rotation.x = -0.42;
     cuoRig.add(trapSign.mesh);
 
-    const cuoSign = APP.createLabelSign("Salur Kaca 12 cm", "Serbuk CuO → Cu + H₂O", {
+    const cuoSign = APP.createLabelSign("Salur Kaca 12 cm / Glass Tube", "CuO → Cu + H₂O", {
       width: 1.42,
       height: 0.38,
       borderColor: "#f59e0b"
@@ -486,31 +486,31 @@
       if (isMgO) {
         calcSlot.innerHTML = `
           <div class="e3d-calc">
-            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Jadual Pengiraan Formula Empirik Magnesium Oksida (Aktiviti 3.12)</h4>
+            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Jadual Pengiraan Formula Empirik Magnesium Oksida (Aktiviti 3.12)<span class="bi-en">Calculation Table for Empirical Formula of Magnesium Oxide (Activity 3.12)</span></h4>
             <table class="e3d-table">
-              <thead><tr><th>Unsur</th><th>Magnesium (Mg)</th><th>Oksigen (O)</th></tr></thead>
+              <thead><tr><th>Unsur<span class="bi-en">Element</span></th><th>Magnesium (Mg)</th><th>Oksigen (O)<span class="bi-en">Oxygen (O)</span></th></tr></thead>
               <tbody>
-                <tr><td>Jisim (g)</td><td>26.50 − 24.10 = <strong>2.40 g</strong></td><td>28.10 − 26.50 = <strong>1.60 g</strong></td></tr>
-                <tr><td>Bilangan mol (Jisim ÷ JAR)</td><td>2.40 ÷ 24 = <strong>0.10 mol</strong></td><td>1.60 ÷ 16 = <strong>0.10 mol</strong></td></tr>
-                <tr><td>Nisbah mol teringkas</td><td>0.10 ÷ 0.10 = <strong>1</strong></td><td>0.10 ÷ 0.10 = <strong>1</strong></td></tr>
+                <tr><td>Jisim (g)<span class="bi-en">Mass (g)</span></td><td>26.50 − 24.10 = <strong>2.40 g</strong></td><td>28.10 − 26.50 = <strong>1.60 g</strong></td></tr>
+                <tr><td>Bilangan mol (Jisim ÷ JAR)<span class="bi-en">Number of moles (Mass ÷ RAM)</span></td><td>2.40 ÷ 24 = <strong>0.10 mol</strong></td><td>1.60 ÷ 16 = <strong>0.10 mol</strong></td></tr>
+                <tr><td>Nisbah mol teringkas<span class="bi-en">Simplest mole ratio</span></td><td>0.10 ÷ 0.10 = <strong>1</strong></td><td>0.10 ÷ 0.10 = <strong>1</strong></td></tr>
               </tbody>
             </table>
-            <div class="e3d-alert success" style="margin-top:9px;"><strong>Kesimpulan:</strong> Formula Empirik Magnesium Oksida ialah <strong>MgO</strong> (2Mg + O₂ → 2MgO). Langkah membuka penutup sekali-sekala membenarkan O₂ masuk manakala menutup semula menghalang wasap putih MgO terlepas; ulangan hingga <strong>jisim malar</strong> memastikan semua Mg bertindak balas lengkap.</div>
+            <div class="e3d-alert success" style="margin-top:9px;"><strong>Kesimpulan:</strong> Formula Empirik Magnesium Oksida ialah <strong>MgO</strong> (2Mg + O₂ → 2MgO). Langkah membuka penutup sekali-sekala membenarkan O₂ masuk manakala menutup semula menghalang wasap putih MgO terlepas; ulangan hingga <strong>jisim malar</strong> memastikan semua Mg bertindak balas lengkap.<span class="bi-en">Conclusion: The empirical formula of magnesium oxide is MgO (2Mg + O₂ → 2MgO). Opening the lid occasionally allows O₂ to enter while closing it prevents white MgO fumes from escaping; repeating until a constant mass ensures all Mg reacts completely.</span></div>
           </div>
         `;
       } else {
         calcSlot.innerHTML = `
           <div class="e3d-calc">
-            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Jadual Pengiraan Formula Empirik Kuprum(II) Oksida (Aktiviti 3.13)</h4>
+            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Jadual Pengiraan Formula Empirik Kuprum(II) Oksida (Aktiviti 3.13)<span class="bi-en">Calculation Table for Empirical Formula of Copper(II) Oxide (Activity 3.13)</span></h4>
             <table class="e3d-table">
-              <thead><tr><th>Unsur</th><th>Kuprum (Cu)</th><th>Oksigen (O)</th></tr></thead>
+              <thead><tr><th>Unsur<span class="bi-en">Element</span></th><th>Kuprum (Cu)<span class="bi-en">Copper (Cu)</span></th><th>Oksigen (O)<span class="bi-en">Oxygen (O)</span></th></tr></thead>
               <tbody>
-                <tr><td>Jisim (g)</td><td>38.40 − 32.00 = <strong>6.40 g</strong></td><td>40.00 − 38.40 = <strong>1.60 g</strong></td></tr>
-                <tr><td>Bilangan mol (Jisim ÷ JAR)</td><td>6.40 ÷ 64 = <strong>0.10 mol</strong></td><td>1.60 ÷ 16 = <strong>0.10 mol</strong></td></tr>
-                <tr><td>Nisbah mol teringkas</td><td>0.10 ÷ 0.10 = <strong>1</strong></td><td>0.10 ÷ 0.10 = <strong>1</strong></td></tr>
+                <tr><td>Jisim (g)<span class="bi-en">Mass (g)</span></td><td>38.40 − 32.00 = <strong>6.40 g</strong></td><td>40.00 − 38.40 = <strong>1.60 g</strong></td></tr>
+                <tr><td>Bilangan mol (Jisim ÷ JAR)<span class="bi-en">Number of moles (Mass ÷ RAM)</span></td><td>6.40 ÷ 64 = <strong>0.10 mol</strong></td><td>1.60 ÷ 16 = <strong>0.10 mol</strong></td></tr>
+                <tr><td>Nisbah mol teringkas<span class="bi-en">Simplest mole ratio</span></td><td>0.10 ÷ 0.10 = <strong>1</strong></td><td>0.10 ÷ 0.10 = <strong>1</strong></td></tr>
               </tbody>
             </table>
-            <div class="e3d-alert success" style="margin-top:9px;"><strong>Kesimpulan:</strong> Formula Empirik Kuprum(II) Oksida ialah <strong>CuO</strong> (CuO + H₂ → Cu + H₂O). Aliran gas H₂ selama 10 saat menyingkirkan udara (elak letupan) dan aliran H₂ berterusan semasa penyejukan mengelakkan kuprum panas teroksida semula.</div>
+            <div class="e3d-alert success" style="margin-top:9px;"><strong>Kesimpulan:</strong> Formula Empirik Kuprum(II) Oksida ialah <strong>CuO</strong> (CuO + H₂ → Cu + H₂O). Aliran gas H₂ selama 10 saat menyingkirkan udara (elak letupan) dan aliran H₂ berterusan semasa penyejukan mengelakkan kuprum panas teroksida semula.<span class="bi-en">Conclusion: The empirical formula of copper(II) oxide is CuO (CuO + H₂ → Cu + H₂O). Flowing H₂ gas for 10 seconds removes air (prevents explosion) and continuous H₂ flow during cooling prevents hot copper from re-oxidising.</span></div>
           </div>
         `;
       }
@@ -527,58 +527,58 @@
 
       if (isMgO) {
         massBody.innerHTML = `
-          <tr><td>Mangkuk pijar + penutup kosong (<em>m</em>₁)</td><td style="font-family:'JetBrains Mono',monospace;">${state.mgoStep >= 1 ? "24.10 g" : "—"}</td></tr>
-          <tr><td>+ 10 cm pita Mg bergelung (<em>m</em>₂)</td><td style="font-family:'JetBrains Mono',monospace;">${state.mgoStep >= 2 ? "26.50 g" : "—"}</td></tr>
-          <tr><td>Selepas pemanasan 1 (sejuk)</td><td style="font-family:'JetBrains Mono',monospace;">${state.mgoStep >= 7 ? "28.02 g" : "—"}</td></tr>
-          <tr><td>Ulang hingga jisim malar (<em>m</em>₃)</td><td style="font-family:'JetBrains Mono',monospace;color:#6ee7b7;"><strong>${state.mgoStep >= 8 ? "28.10 g (Malar)" : "—"}</strong></td></tr>
+          <tr><td>Mangkuk pijar + penutup kosong (<em>m</em>₁)<span class="bi-en">Empty crucible + lid</span></td><td style="font-family:'JetBrains Mono',monospace;">${state.mgoStep >= 1 ? "24.10 g" : "—"}</td></tr>
+          <tr><td>+ 10 cm pita Mg bergelung (<em>m</em>₂)<span class="bi-en">+ 10 cm coiled Mg ribbon</span></td><td style="font-family:'JetBrains Mono',monospace;">${state.mgoStep >= 2 ? "26.50 g" : "—"}</td></tr>
+          <tr><td>Selepas pemanasan 1 (sejuk)<span class="bi-en">After 1st heating (cooled)</span></td><td style="font-family:'JetBrains Mono',monospace;">${state.mgoStep >= 7 ? "28.02 g" : "—"}</td></tr>
+          <tr><td>Ulang hingga jisim malar (<em>m</em>₃)<span class="bi-en">Repeat until constant mass</span></td><td style="font-family:'JetBrains Mono',monospace;color:#6ee7b7;"><strong>${state.mgoStep >= 8 ? "28.10 g (Malar / Constant)" : "—"}</strong></td></tr>
         `;
         const nextBtn = (() => {
           switch (state.mgoStep) {
-            case 0: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">⚖️ Langkah 1: Timbang Mangkuk Pijar + Penutup Kosong (24.10 g)</button>`;
-            case 1: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">🧽 Langkah 2–3: Gosok 10 cm Pita Mg, Gulung &amp; Timbang (26.50 g)</button>`;
-            case 2: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-rose">🔥 Langkah 4: Letak atas Segi Tiga Tanah Liat &amp; Panas TANPA Penutup</button>`;
-            case 3: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-amber">🛡️ Langkah 5: Pita Mg Mula Terbakar! Tutup Penutup Segera</button>`;
-            case 4: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-blue">🫧 Langkah 6: Buka Penutup Sedikit Sekali-sekala &amp; Tutup Cepat</button>`;
-            case 5: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-rose">🔥 Langkah 7: Pembakaran Lengkap — Buka Penutup &amp; Panas Kuat 1–2 Min</button>`;
-            case 6: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-blue">⚖️ Langkah 8: Tutup, Sejukkan ke Suhu Bilik &amp; Timbang 1 (28.02 g)</button>`;
-            case 7: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">⚖️ Langkah 9: Ulang Panas, Sejuk &amp; Timbang hingga Jisim Malar (28.10 g)</button>`;
-            default: return `<div class="e3d-alert success">✅ Semua 9 langkah Aktiviti 3.12 (MgO) selesai! Rujuk jadual pengiraan nisbah mol di bawah.</div>`;
+            case 0: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">⚖️ Langkah 1: Timbang Mangkuk Pijar + Penutup Kosong (24.10 g) <em class="bi-en-inline">Step 1: Weigh Empty Crucible + Lid</em></button>`;
+            case 1: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">🧽 Langkah 2–3: Gosok 10 cm Pita Mg, Gulung &amp; Timbang (26.50 g) <em class="bi-en-inline">Step 2–3: Sand 10 cm Mg Ribbon, Coil &amp; Weigh</em></button>`;
+            case 2: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-rose">🔥 Langkah 4: Letak atas Segi Tiga Tanah Liat &amp; Panas TANPA Penutup <em class="bi-en-inline">Step 4: Place on Pipeclay Triangle &amp; Heat WITHOUT Lid</em></button>`;
+            case 3: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-amber">🛡️ Langkah 5: Pita Mg Mula Terbakar! Tutup Penutup Segera <em class="bi-en-inline">Step 5: Mg Starts Burning! Close Lid Immediately</em></button>`;
+            case 4: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-blue">🫧 Langkah 6: Buka Penutup Sedikit Sekali-sekala &amp; Tutup Cepat <em class="bi-en-inline">Step 6: Lift Lid Slightly &amp; Close Quickly</em></button>`;
+            case 5: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-rose">🔥 Langkah 7: Pembakaran Lengkap — Buka Penutup &amp; Panas Kuat 1–2 Min <em class="bi-en-inline">Step 7: Complete Combustion — Remove Lid &amp; Heat Strongly 1–2 Min</em></button>`;
+            case 6: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-blue">⚖️ Langkah 8: Tutup, Sejukkan ke Suhu Bilik &amp; Timbang 1 (28.02 g) <em class="bi-en-inline">Step 8: Close, Cool to Room Temp &amp; 1st Weighing</em></button>`;
+            case 7: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">⚖️ Langkah 9: Ulang Panas, Sejuk &amp; Timbang hingga Jisim Malar (28.10 g) <em class="bi-en-inline">Step 9: Repeat Heating, Cooling &amp; Weighing to Constant Mass</em></button>`;
+            default: return `<div class="e3d-alert success">✅ Semua 9 langkah Aktiviti 3.12 (MgO) selesai! Rujuk jadual pengiraan nisbah mol di bawah.<span class="bi-en">All 9 steps of Activity 3.12 (MgO) completed! Refer to the mole ratio calculation table below.</span></div>`;
           }
         })();
         actionCard.innerHTML = `
-          <h4>Aktiviti 3.12 (MgO) — Langkah ${Math.min(9, state.mgoStep + 1)} / 9</h4>
-          <p>Ikut urutan rasmi KSSM: timbang kosong, gosok 10 cm pita Mg, panas tanpa penutup dahulu, tutup semasa menyala, buka-tutup seketika, panas kuat 1–2 minit, sejuk &amp; ulang hingga jisim malar.</p>
+          <h4>Aktiviti 3.12 (MgO) — Langkah ${Math.min(9, state.mgoStep + 1)} / 9 <em class="bi-en-inline">Activity 3.12 • Step ${Math.min(9, state.mgoStep + 1)} / 9</em></h4>
+          <p>Ikut urutan rasmi KSSM: timbang kosong, gosok 10 cm pita Mg, panas tanpa penutup dahulu, tutup semasa menyala, buka-tutup seketika, panas kuat 1–2 minit, sejuk &amp; ulang hingga jisim malar.<span class="bi-en">Follow the official KSSM sequence: weigh empty, sand 10 cm Mg ribbon, heat without lid first, cover once burning, open-close briefly, heat strongly 1–2 min, cool &amp; repeat until constant mass.</span></p>
           <div style="margin-top:10px;">${nextBtn}</div>
         `;
         const nb = actionCard.querySelector("#e3NextBtn");
         if (nb) nb.addEventListener("click", advanceMgO);
       } else {
         massBody.innerHTML = `
-          <tr><td>Salur kaca 12 cm kosong (<em>m</em>₁)</td><td style="font-family:'JetBrains Mono',monospace;">${state.cuoStep >= 1 ? "32.00 g" : "—"}</td></tr>
-          <tr><td>+ Serbuk hitam CuO (<em>m</em>₂)</td><td style="font-family:'JetBrains Mono',monospace;">${state.cuoStep >= 2 ? "40.00 g" : "—"}</td></tr>
-          <tr><td>Selepas penurunan 1 (sejuk dlm H₂)</td><td style="font-family:'JetBrains Mono',monospace;">${state.cuoStep >= 7 ? "38.46 g" : "—"}</td></tr>
-          <tr><td>Ulang hingga jisim malar (<em>m</em>₃)</td><td style="font-family:'JetBrains Mono',monospace;color:#6ee7b7;"><strong>${state.cuoStep >= 8 ? "38.40 g (Malar)" : "—"}</strong></td></tr>
+          <tr><td>Salur kaca 12 cm kosong (<em>m</em>₁)<span class="bi-en">Empty 12 cm glass tube</span></td><td style="font-family:'JetBrains Mono',monospace;">${state.cuoStep >= 1 ? "32.00 g" : "—"}</td></tr>
+          <tr><td>+ Serbuk hitam CuO (<em>m</em>₂)<span class="bi-en">+ Black CuO powder</span></td><td style="font-family:'JetBrains Mono',monospace;">${state.cuoStep >= 2 ? "40.00 g" : "—"}</td></tr>
+          <tr><td>Selepas penurunan 1 (sejuk dlm H₂)<span class="bi-en">After 1st reduction (cooled in H₂)</span></td><td style="font-family:'JetBrains Mono',monospace;">${state.cuoStep >= 7 ? "38.46 g" : "—"}</td></tr>
+          <tr><td>Ulang hingga jisim malar (<em>m</em>₃)<span class="bi-en">Repeat until constant mass</span></td><td style="font-family:'JetBrains Mono',monospace;color:#6ee7b7;"><strong>${state.cuoStep >= 8 ? "38.40 g (Malar / Constant)" : "—"}</strong></td></tr>
         `;
         const nextBtn = (() => {
           switch (state.cuoStep) {
-            case 0: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">⚖️ Langkah 1: Timbang Salur Kaca 12 cm Kosong (32.00 g)</button>`;
-            case 1: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">⚫ Langkah 2: Isi Serbuk Hitam CuO di Tengah Salur &amp; Timbang (40.00 g)</button>`;
-            case 2: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-blue">🔧 Langkah 3–4: Pasang Salur Kaca pada Penjana H₂ (Zn+HCl &amp; Perangkap Air)</button>`;
+            case 0: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">⚖️ Langkah 1: Timbang Salur Kaca 12 cm Kosong (32.00 g) <em class="bi-en-inline">Step 1: Weigh Empty 12 cm Glass Tube</em></button>`;
+            case 1: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">⚫ Langkah 2: Isi Serbuk Hitam CuO di Tengah Salur &amp; Timbang (40.00 g) <em class="bi-en-inline">Step 2: Add Black CuO Powder &amp; Weigh</em></button>`;
+            case 2: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-blue">🔧 Langkah 3–4: Pasang Salur Kaca pada Penjana H₂ (Zn+HCl &amp; Perangkap Air) <em class="bi-en-inline">Step 3–4: Connect to H₂ Generator &amp; Water Trap</em></button>`;
             case 3: return `
               <div style="display:flex;flex-direction:column;gap:7px;">
-                <button type="button" id="e3FlushBtn" class="e3d-btn e3d-btn-blue" ${state.h2Flushing ? "disabled" : ""}>💨 Langkah 5: Alirkan Gas H₂ Kering Selama 10 Saat (Singkir Udara)</button>
-                <button type="button" id="e3BlockHeatBtn" class="e3d-btn e3d-btn-rose">🔥 Cuba Nyalakan Api Sekarang (Uji Keselamatan)</button>
+                <button type="button" id="e3FlushBtn" class="e3d-btn e3d-btn-blue" ${state.h2Flushing ? "disabled" : ""}>💨 Langkah 5: Alirkan Gas H₂ Kering Selama 10 Saat (Singkir Udara) <em class="bi-en-inline">Step 5: Flow Dry H₂ Gas for 10 s (Remove Air)</em></button>
+                <button type="button" id="e3BlockHeatBtn" class="e3d-btn e3d-btn-rose">🔥 Cuba Nyalakan Api Sekarang (Uji Keselamatan) <em class="bi-en-inline">Try Lighting Flame Now (Safety Test)</em></button>
               </div>`;
-            case 4: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-rose">🔥 Langkah 6–7: Panaskan Serbuk CuO dalam Aliran H₂ → Kuprum Perang</button>`;
-            case 5: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-amber">❄️ Langkah 8: Henti Pemanasan &amp; Teruskan Aliran H₂ hingga Sejuk</button>`;
-            case 6: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-blue">⚖️ Langkah 9A: Timbang Salur Kaca + Kuprum Kali Pertama (38.46 g)</button>`;
-            case 7: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">⚖️ Langkah 9B: Ulang Panas, Sejuk dlm H₂ &amp; Timbang Jisim Malar (38.40 g)</button>`;
-            default: return `<div class="e3d-alert success">✅ Semua 9 langkah Aktiviti 3.13 (CuO) selesai! Rujuk jadual pengiraan nisbah mol di bawah.</div>`;
+            case 4: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-rose">🔥 Langkah 6–7: Panaskan Serbuk CuO dalam Aliran H₂ → Kuprum Perang <em class="bi-en-inline">Step 6–7: Heat CuO Powder in H₂ Flow → Brown Copper</em></button>`;
+            case 5: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-amber">❄️ Langkah 8: Henti Pemanasan &amp; Teruskan Aliran H₂ hingga Sejuk <em class="bi-en-inline">Step 8: Stop Heating &amp; Continue H₂ Flow until Cool</em></button>`;
+            case 6: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-blue">⚖️ Langkah 9A: Timbang Salur Kaca + Kuprum Kali Pertama (38.46 g) <em class="bi-en-inline">Step 9A: 1st Weighing of Glass Tube + Copper</em></button>`;
+            case 7: return `<button type="button" id="e3NextBtn" class="e3d-btn e3d-btn-primary">⚖️ Langkah 9B: Ulang Panas, Sejuk dlm H₂ &amp; Timbang Jisim Malar (38.40 g) <em class="bi-en-inline">Step 9B: Repeat until Constant Mass</em></button>`;
+            default: return `<div class="e3d-alert success">✅ Semua 9 langkah Aktiviti 3.13 (CuO) selesai! Rujuk jadual pengiraan nisbah mol di bawah.<span class="bi-en">All 9 steps of Activity 3.13 (CuO) completed! Refer to the mole ratio calculation table below.</span></div>`;
           }
         })();
         actionCard.innerHTML = `
-          <h4>Aktiviti 3.13 (CuO) — Langkah ${Math.min(9, state.cuoStep + 1)} / 9</h4>
-          <p>Ikut urutan rasmi KSSM: timbang salur kaca, tambah CuO, pasang pada penjana gas H₂ (Zn+HCl + perangkap 2/3 air), alirkan H₂ 10 saat, panaskan → kuprum perang, sejuk dalam H₂ &amp; ulang hingga jisim malar.</p>
+          <h4>Aktiviti 3.13 (CuO) — Langkah ${Math.min(9, state.cuoStep + 1)} / 9 <em class="bi-en-inline">Activity 3.13 • Step ${Math.min(9, state.cuoStep + 1)} / 9</em></h4>
+          <p>Ikut urutan rasmi KSSM: timbang salur kaca, tambah CuO, pasang pada penjana gas H₂ (Zn+HCl + perangkap 2/3 air), alirkan H₂ 10 saat, panaskan → kuprum perang, sejuk dalam H₂ &amp; ulang hingga jisim malar.<span class="bi-en">Follow the official KSSM sequence: weigh glass tube, add CuO, connect to H₂ generator (Zn+HCl + 2/3 water trap), flow H₂ for 10 s, heat → brown copper, cool in H₂ &amp; repeat until constant mass.</span></p>
           <div style="margin-top:10px;">${nextBtn}</div>
         `;
         const nb = actionCard.querySelector("#e3NextBtn");
@@ -587,7 +587,7 @@
         if (fb) fb.addEventListener("click", startH2Flush);
         const bb = actionCard.querySelector("#e3BlockHeatBtn");
         if (bb) bb.addEventListener("click", () => {
-          setFeedback("warn", "⚠️ <strong>SEKATAN KESELAMATAN:</strong> Campuran gas hidrogen dan udara (oksigen) <strong>MELETUP</strong> apabila dinyalakan! Sila alirkan gas H₂ kering selama 10 saat dahulu (Langkah 5).");
+          setFeedback("warn", "⚠️ <strong>SEKATAN KESELAMATAN:</strong> Campuran gas hidrogen dan udara (oksigen) <strong>MELETUP</strong> apabila dinyalakan! Sila alirkan gas H₂ kering selama 10 saat dahulu (Langkah 5).<span class=\"bi-en\">SAFETY INTERLOCK: A mixture of hydrogen gas and air (oxygen) EXPLODES when ignited! Please flow dry H₂ gas for 10 seconds first (Step 5).</span>");
         });
       }
       renderCalcCard(isMgO);
@@ -598,15 +598,15 @@
       if (state.mgoStep === 1) {
         state.lidMode = "closed";
         autoHand.pulse(crucibleOnly, 1.2);
-        setMassDisplay(24.10, "m₁: Mangkuk pijar + penutup");
+        setMassDisplay(24.10, "m₁: Mangkuk pijar + penutup / Crucible + lid");
         setCameraPreset("balance");
-        setFeedback("info", "⚖️ <strong>Langkah 1:</strong> Mangkuk pijar &amp; penutup kosong ditimbang di atas penimbang elektronik (segi tiga tanah liat kekal di atas tungku!): <strong>m₁ = 24.10 g</strong>.");
+        setFeedback("info", "⚖️ <strong>Langkah 1:</strong> Mangkuk pijar &amp; penutup kosong ditimbang di atas penimbang elektronik (segi tiga tanah liat kekal di atas tungku!): <strong>m₁ = 24.10 g</strong>.<span class=\"bi-en\">Step 1: Empty crucible &amp; lid are weighed on the electronic balance (pipeclay triangle remains on the tripod!): m₁ = 24.10 g.</span>");
       } else if (state.mgoStep === 2) {
         mgCoil.visible = true;
         autoHand.pulse(crucibleOnly, 1.25);
-        setMassDisplay(26.50, "m₂: + 10 cm pita Mg berkilat");
+        setMassDisplay(26.50, "m₂: + 10 cm pita Mg / Mg ribbon");
         setCameraPreset("balance");
-        setFeedback("info", "✨ <strong>Langkah 2–3:</strong> 10 cm pita Mg digosok berkilat dengan kertas pasir, digulung ke dalam mangkuk pijar &amp; ditimbang: <strong>m₂ = 26.50 g</strong> (Jisim Mg = 2.40 g).");
+        setFeedback("info", "✨ <strong>Langkah 2–3:</strong> 10 cm pita Mg digosok berkilat dengan kertas pasir, digulung ke dalam mangkuk pijar &amp; ditimbang: <strong>m₂ = 26.50 g</strong> (Jisim Mg = 2.40 g).<span class=\"bi-en\">Step 2–3: 10 cm Mg ribbon is sanded shiny with sandpaper, coiled into the crucible &amp; weighed: m₂ = 26.50 g (Mass of Mg = 2.40 g).</span>");
       } else if (state.mgoStep === 3) {
         state.lidMode = "side"; // Panas TANPA penutup dahulu!
         burner.setLit(true);
@@ -617,23 +617,23 @@
           pose: "press",
           scale: 0.82
         });
-        setMassDisplay(0.0, "Memanas TANPA penutup...");
+        setMassDisplay(0.0, "Memanas TANPA penutup / Heating WITHOUT lid...");
         setCameraPreset("reaction");
-        setFeedback("warn", "🔥 <strong>Langkah 4:</strong> Mangkuk pijar dipanaskan <strong>tanpa penutup</strong> dahulu. Pita magnesium mula menyala putih terang — segera tutup penutup!");
+        setFeedback("warn", "🔥 <strong>Langkah 4:</strong> Mangkuk pijar dipanaskan <strong>tanpa penutup</strong> dahulu. Pita magnesium mula menyala putih terang — segera tutup penutup!<span class=\"bi-en\">Step 4: Crucible is heated without its lid first. Magnesium ribbon begins to burn with a bright white flame — close the lid immediately!</span>");
       } else if (state.mgoStep === 4) {
         state.lidMode = "closed";
         state.mgoGlow = 0.55;
         autoHand.pulse(lidGroup, 1.3);
-        hudSub.textContent = "Penutup ditutup (elak wasap MgO)";
-        setFeedback("info", "🛡️ <strong>Langkah 5:</strong> Penutup ditutup sebaik Mg terbakar untuk menghalang wasap putih MgO daripada terlepas keluar.");
+        hudSub.textContent = "Penutup ditutup / Lid closed (elak wasap MgO)";
+        setFeedback("info", "🛡️ <strong>Langkah 5:</strong> Penutup ditutup sebaik Mg terbakar untuk menghalang wasap putih MgO daripada terlepas keluar.<span class=\"bi-en\">Step 5: The lid is closed as soon as Mg ignites to prevent white MgO fumes from escaping.</span>");
       } else if (state.mgoStep === 5) {
         state.lidPulse = 1.0;
         state.mgoGlow = 1.0;
         state.mgoBurnedFrac = 0.7;
         autoHand.pulse(lidGroup, 1.5);
         setCameraPreset("reaction");
-        hudSub.textContent = "Buka-tutup penutup (O₂ masuk)";
-        setFeedback("info", "🫧 <strong>Langkah 6:</strong> Penutup dibuka sedikit sekali-sekala menggunakan penyepit &amp; ditutup cepat supaya oksigen masuk bertindak balas lengkap.");
+        hudSub.textContent = "Buka-tutup penutup / Lift lid briefly (O₂ enters)";
+        setFeedback("info", "🫧 <strong>Langkah 6:</strong> Penutup dibuka sedikit sekali-sekala menggunakan penyepit &amp; ditutup cepat supaya oksigen masuk bertindak balas lengkap.<span class=\"bi-en\">Step 6: The lid is lifted slightly at intervals with tongs &amp; closed quickly to let oxygen enter for complete reaction.</span>");
       } else if (state.mgoStep === 6) {
         state.lidMode = "side";
         state.mgoGlow = 0.25;
@@ -641,21 +641,21 @@
         mgCoil.visible = false;
         mgoAsh.visible = true;
         autoHand.pulse(lidGroup, 1.3);
-        hudSub.textContent = "Panas kuat 1–2 minit (Abu MgO)";
-        setFeedback("success", "🔥 <strong>Langkah 7:</strong> Pembakaran lengkap membentuk pepejal putih <strong>MgO</strong>! Penutup dibuka dan dipanaskan kuat 1–2 minit.");
+        hudSub.textContent = "Panas kuat 1–2 min / Heat strongly (MgO ash)";
+        setFeedback("success", "🔥 <strong>Langkah 7:</strong> Pembakaran lengkap membentuk pepejal putih <strong>MgO</strong>! Penutup dibuka dan dipanaskan kuat 1–2 minit.<span class=\"bi-en\">Step 7: Complete combustion forms white solid MgO! Lid is removed and heated strongly for 1–2 minutes.</span>");
       } else if (state.mgoStep === 7) {
         state.lidMode = "closed";
         burner.setLit(false);
         state.mgoGlow = 0;
         autoHand.pulse(crucibleOnly, 1.3);
-        setMassDisplay(28.02, "Penimbangan 1 (Sejuk)");
+        setMassDisplay(28.02, "Penimbangan 1 / 1st Weighing (Cooled)");
         setCameraPreset("balance");
-        setFeedback("info", "⚖️ <strong>Langkah 8:</strong> Mangkuk pijar ditutup, disejukkan ke suhu bilik &amp; ditimbang: <strong>28.02 g</strong>. Ulang sekali lagi untuk pastikan jisim malar!");
+        setFeedback("info", "⚖️ <strong>Langkah 8:</strong> Mangkuk pijar ditutup, disejukkan ke suhu bilik &amp; ditimbang: <strong>28.02 g</strong>. Ulang sekali lagi untuk pastikan jisim malar!<span class=\"bi-en\">Step 8: Crucible is covered, cooled to room temperature &amp; weighed: 28.02 g. Repeat once more to ensure constant mass!</span>");
       } else if (state.mgoStep === 8) {
         autoHand.pulse(crucibleOnly, 1.2);
-        setMassDisplay(28.10, "m₃ = 28.10 g (Jisim Malar!)");
+        setMassDisplay(28.10, "m₃ = 28.10 g (Jisim Malar / Constant Mass!)");
         setCameraPreset("balance");
-        setFeedback("success", "✅ <strong>Langkah 9:</strong> Ulangan pemanasan, penyejukan &amp; penimbangan mencapai <strong>jisim malar m₃ = 28.10 g</strong> (Jisim O = 1.60 g). Formula Empirik = <strong>MgO</strong>!");
+        setFeedback("success", "✅ <strong>Langkah 9:</strong> Ulangan pemanasan, penyejukan &amp; penimbangan mencapai <strong>jisim malar m₃ = 28.10 g</strong> (Jisim O = 1.60 g). Formula Empirik = <strong>MgO</strong>!<span class=\"bi-en\">Step 9: Repeated heating, cooling &amp; weighing achieves constant mass m₃ = 28.10 g (Mass of O = 1.60 g). Empirical Formula = MgO!</span>");
       }
       renderUI();
     }
@@ -670,9 +670,9 @@
         pose: "pinch",
         scale: 0.84
       });
-      hudLbl.textContent = "⏱ ALIRAN GAS H₂ (SINGKIR UDARA)";
+      hudLbl.textContent = "⏱ ALIRAN GAS H₂ / H₂ GAS FLOW";
       setCameraPreset("overview");
-      setFeedback("info", "💨 <strong>Langkah 5:</strong> Mengalirkan gas hidrogen (Zn + HCl melalui perangkap air) selama <strong>10 saat</strong> untuk menyingkirkan semua udara...");
+      setFeedback("info", "💨 <strong>Langkah 5:</strong> Mengalirkan gas hidrogen (Zn + HCl melalui perangkap air) selama <strong>10 saat</strong> untuk menyingkirkan semua udara...<span class=\"bi-en\">Step 5: Flowing hydrogen gas (Zn + HCl through water trap) for 10 seconds to flush out all air...</span>");
       renderUI();
     }
 
@@ -680,20 +680,20 @@
       state.cuoStep++;
       if (state.cuoStep === 1) {
         autoHand.pulse(cuoTubeUnit, 1.2);
-        setMassDisplay(32.00, "m₁: Salur kaca 12 cm kosong");
+        setMassDisplay(32.00, "m₁: Salur kaca 12 cm / Empty glass tube");
         setCameraPreset("balance");
-        setFeedback("info", "⚖️ <strong>Langkah 1:</strong> Salur kaca 12 cm kosong ditimbang di atas penimbang elektronik: <strong>m₁ = 32.00 g</strong>.");
+        setFeedback("info", "⚖️ <strong>Langkah 1:</strong> Salur kaca 12 cm kosong ditimbang di atas penimbang elektronik: <strong>m₁ = 32.00 g</strong>.<span class=\"bi-en\">Step 1: Empty 12 cm glass tube is weighed on the electronic balance: m₁ = 32.00 g.</span>");
       } else if (state.cuoStep === 2) {
         cuoPowder.visible = true;
         autoHand.pulse(cuoTubeUnit, 1.25);
-        setMassDisplay(40.00, "m₂: + Serbuk hitam CuO");
+        setMassDisplay(40.00, "m₂: + Serbuk hitam / Black CuO powder");
         setCameraPreset("balance");
-        setFeedback("info", "⚫ <strong>Langkah 2:</strong> Serbuk hitam kuprum(II) oksida diisi di tengah salur kaca &amp; ditimbang: <strong>m₂ = 40.00 g</strong> (Jisim CuO = 8.00 g).");
+        setFeedback("info", "⚫ <strong>Langkah 2:</strong> Serbuk hitam kuprum(II) oksida diisi di tengah salur kaca &amp; ditimbang: <strong>m₂ = 40.00 g</strong> (Jisim CuO = 8.00 g).<span class=\"bi-en\">Step 2: Black copper(II) oxide powder is placed at the centre of the glass tube &amp; weighed: m₂ = 40.00 g (Mass of CuO = 8.00 g).</span>");
       } else if (state.cuoStep === 3) {
         autoHand.pulse(cuoTubeUnit, 1.35);
-        setMassDisplay(0.0, "Dipasang pada Penjana H₂");
+        setMassDisplay(0.0, "Dipasang pada Penjana H₂ / Connected to H₂ Gen");
         setCameraPreset("overview");
-        setFeedback("info", "🔧 <strong>Langkah 3–4:</strong> Salur kaca diapit pada kaki retort dan disambungkan kepada penjana gas H₂ (ketulan Zn + HCl 1.0 M) &amp; tabung perangkap 2/3 air.");
+        setFeedback("info", "🔧 <strong>Langkah 3–4:</strong> Salur kaca diapit pada kaki retort dan disambungkan kepada penjana gas H₂ (ketulan Zn + HCl 1.0 M) &amp; tabung perangkap 2/3 air.<span class=\"bi-en\">Step 3–4: Glass tube is clamped to the retort stand and connected to the H₂ gas generator (Zn granules + 1.0 M HCl) &amp; 2/3 water trap tube.</span>");
       } else if (state.cuoStep === 5) {
         burner.setLit(true);
         autoHand.pulse(burner.group, 1.0, {
@@ -702,10 +702,10 @@
           pose: "press",
           scale: 0.82
         });
-        hudLbl.textContent = "🔥 PENURUNAN CuO → Cu";
-        hudSub.textContent = "Hitam → Perang berkilat + H₂O";
+        hudLbl.textContent = "🔥 PENURUNAN / REDUCTION CuO → Cu";
+        hudSub.textContent = "Hitam → Perang berkilat / Black → Shiny brown";
         setCameraPreset("reaction");
-        setFeedback("warn", "🔥 <strong>Langkah 6–7:</strong> Serbuk hitam CuO dipanaskan dalam aliran H₂ berterusan → bertukar menjadi <strong>pepejal kuprum perang berkilat</strong> dan titisan air terpeluwap di hujung salur!");
+        setFeedback("warn", "🔥 <strong>Langkah 6–7:</strong> Serbuk hitam CuO dipanaskan dalam aliran H₂ berterusan → bertukar menjadi <strong>pepejal kuprum perang berkilat</strong> dan titisan air terpeluwap di hujung salur!<span class=\"bi-en\">Step 6–7: Black CuO powder is heated in a continuous flow of H₂ → turns into shiny brown copper solid and water droplets condense at the end of the tube!</span>");
       } else if (state.cuoStep === 6) {
         burner.setLit(false);
         autoHand.pulse(burner.group, 0.9, {
@@ -714,21 +714,21 @@
           pose: "press",
           scale: 0.82
         });
-        hudSub.textContent = "Menyejuk DLM aliran gas H₂";
+        hudSub.textContent = "Menyejuk dlm H₂ / Cooling in H₂ flow";
         setCameraPreset("reaction");
-        setFeedback("info", "❄️ <strong>Langkah 8:</strong> Pemanasan dihentikan tetapi aliran gas H₂ diteruskan sehingga salur kaca sejuk ke suhu bilik (mengelakkan kuprum panas teroksida semula menjadi CuO hitam!).");
+        setFeedback("info", "❄️ <strong>Langkah 8:</strong> Pemanasan dihentikan tetapi aliran gas H₂ diteruskan sehingga salur kaca sejuk ke suhu bilik (mengelakkan kuprum panas teroksida semula menjadi CuO hitam!).<span class=\"bi-en\">Step 8: Heating is stopped while H₂ gas flow continues until the glass tube cools to room temperature (prevents hot copper from re-oxidising back into black CuO!).</span>");
       } else if (state.cuoStep === 7) {
         state.h2Flowing = false;
         autoHand.pulse(cuoTubeUnit, 1.3);
-        hudLbl.textContent = "PENIMBANG ELEKTRONIK";
-        setMassDisplay(38.46, "Penimbangan 1 (Sejuk)");
+        hudLbl.textContent = "PENIMBANG ELEKTRONIK / ELECTRONIC BALANCE";
+        setMassDisplay(38.46, "Penimbangan 1 / 1st Weighing (Cooled)");
         setCameraPreset("balance");
-        setFeedback("info", "⚖️ <strong>Langkah 9A:</strong> Salur kaca + kuprum ditimbang kali pertama: <strong>38.46 g</strong>. Ulang pemanasan, penyejukan dalam H₂ &amp; penimbangan hingga jisim malar!");
+        setFeedback("info", "⚖️ <strong>Langkah 9A:</strong> Salur kaca + kuprum ditimbang kali pertama: <strong>38.46 g</strong>. Ulang pemanasan, penyejukan dalam H₂ &amp; penimbangan hingga jisim malar!<span class=\"bi-en\">Step 9A: Glass tube + copper is weighed first time: 38.46 g. Repeat heating, cooling in H₂ &amp; weighing until constant mass!</span>");
       } else if (state.cuoStep === 8) {
         autoHand.pulse(cuoTubeUnit, 1.2);
-        setMassDisplay(38.40, "m₃ = 38.40 g (Jisim Malar!)");
+        setMassDisplay(38.40, "m₃ = 38.40 g (Jisim Malar / Constant Mass!)");
         setCameraPreset("balance");
-        setFeedback("success", "✅ <strong>Langkah 9B:</strong> Jisim malar dicapai: <strong>m₃ = 38.40 g</strong> (Jisim Cu = 6.40 g, Jisim O = 1.60 g). Formula Empirik = <strong>CuO</strong>!");
+        setFeedback("success", "✅ <strong>Langkah 9B:</strong> Jisim malar dicapai: <strong>m₃ = 38.40 g</strong> (Jisim Cu = 6.40 g, Jisim O = 1.60 g). Formula Empirik = <strong>CuO</strong>!<span class=\"bi-en\">Step 9B: Constant mass achieved: m₃ = 38.40 g (Mass of Cu = 6.40 g, Mass of O = 1.60 g). Empirical Formula = CuO!</span>");
       }
       renderUI();
     }
@@ -741,10 +741,10 @@
       cuoPowder.visible = false; cuoPowderMat.color.setHex(0x111827); waterDropsMat.opacity = 0;
       crucibleOnly.position.copy(CRUC_BAL);
       cuoTubeUnit.position.copy(CUO_BAL);
-      hudLbl.textContent = "PENIMBANG ELEKTRONIK";
-      setMassDisplay(0.0, "Sedia untuk Langkah 1");
+      hudLbl.textContent = "PENIMBANG ELEKTRONIK / ELECTRONIC BALANCE";
+      setMassDisplay(0.0, "Sedia untuk Langkah 1 / Ready for Step 1");
       setCameraPreset("overview");
-      setFeedback("info", "⚖️ Mulakan <strong>Langkah 1</strong> untuk menimbang mangkuk pijar atau salur kaca kosong pada penimbang elektronik.");
+      setFeedback("info", "⚖️ Mulakan <strong>Langkah 1</strong> untuk menimbang mangkuk pijar atau salur kaca kosong pada penimbang elektronik.<span class=\"bi-en\">Start Step 1 to weigh the empty crucible or glass tube on the electronic balance.</span>");
       renderUI();
     }
 
@@ -811,13 +811,13 @@
         if (state.h2Flushing) {
           state.h2FlushSec = Math.min(10, state.h2FlushSec + dt * 5.2);
           hudMass.textContent = `${state.h2FlushSec.toFixed(1)} / 10.0 s`;
-          hudSub.textContent = "Menyingkirkan oksigen udara...";
+          hudSub.textContent = "Menyingkirkan O₂ udara / Removing air...";
           if (state.h2FlushSec >= 10) {
             state.h2Flushing = false;
             state.cuoStep = 4;
             hudMass.textContent = "10.0 s ✓";
-            hudSub.textContent = "Selamat dipanaskan (Tiada O₂)";
-            setFeedback("success", "✅ <strong>10 saat aliran gas H₂ selesai!</strong> Semua udara telah disingkirkan — kini selamat untuk menyalakan api (Langkah 6).");
+            hudSub.textContent = "Selamat dipanaskan / Safe to heat (No O₂)";
+            setFeedback("success", "✅ <strong>10 saat aliran gas H₂ selesai!</strong> Semua udara telah disingkirkan — kini selamat untuk menyalakan api (Langkah 6).<span class=\"bi-en\">10 seconds of H₂ gas flow completed! All air has been flushed out — now safe to light the burner (Step 6).</span>");
             renderUI();
           }
         }

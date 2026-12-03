@@ -69,7 +69,7 @@
   function mountNylonSynthesisLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="ny3d-shell"><div class="ny3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="ny3d-shell"><div class="ny3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -90,14 +90,14 @@
       <div class="ny3d-shell">
         <div class="ny3d-head">
           <div>
-            <span class="ny3d-pill">T5 Bab 4 • Polimer • SP 12.1.2 (Aktiviti 4A)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Pempolimeran Kondensasi: Penghasilan Benang Nilon (Nilon-6,10)</h3>
+            <span class="ny3d-pill">T5 Bab 4 • Polimer • SP 12.1.2 (Aktiviti 4A) <em class="bi-en-inline">F5 Ch. 4 • Polymers • LS 12.1.2 (Activity 4A)</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Pempolimeran Kondensasi: Penghasilan Benang Nilon (Nilon-6,10)<span class="bi-en">Condensation Polymerisation: Synthesis of Nylon Thread (Nylon-6,10)</span></h3>
           </div>
           <div class="ny3d-cam-bar">
-            <button type="button" class="ny3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="ny3d-cam-btn" data-cam="interface">🧪 Zum Antara Muka</button>
-            <button type="button" class="ny3d-cam-btn" data-cam="rod">🧵 Zum Gulungan Rod</button>
-            <button type="button" class="ny3d-cam-btn" data-cam="tensile">💪 Zum Regangan</button>
+            <button type="button" class="ny3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="ny3d-cam-btn" data-cam="interface">🧪 Zum Antara Muka <em class="bi-en-inline">Zoom Interface</em></button>
+            <button type="button" class="ny3d-cam-btn" data-cam="rod">🧵 Zum Gulungan Rod <em class="bi-en-inline">Zoom Rod Winding</em></button>
+            <button type="button" class="ny3d-cam-btn" data-cam="tensile">💪 Zum Regangan <em class="bi-en-inline">Zoom Tensile Test</em></button>
           </div>
         </div>
 
@@ -106,18 +106,18 @@
         <div class="ny3d-grid">
           <div class="ny3d-stage" id="ny3StageWrap">
             <div class="ny3d-hud">
-              <div style="font-size:0.63rem;color:#d8b4fe;font-weight:800;" id="ny3HudK">PROSES SINTESIS</div>
-              <div id="ny3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Bikar Kosong</div>
+              <div style="font-size:0.63rem;color:#d8b4fe;font-weight:800;" id="ny3HudK">PROSES SINTESIS / SYNTHESIS PROCESS</div>
+              <div id="ny3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Bikar Kosong / Empty Beaker</div>
             </div>
-            <div class="ny3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Perhatikan <strong>2 lapisan tak bercampur</strong> &amp; <strong>benang nilon</strong> tergulung pada rod kaca</div>
+            <div class="ny3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Perhatikan <strong>2 lapisan tak bercampur</strong> &amp; <strong>benang nilon</strong> tergulung pada rod kaca <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Observe 2 immiscible layers &amp; nylon thread wound onto the glass rod</em></div>
           </div>
 
           <div class="ny3d-panel">
             <div id="ny3FeedbackSlot"></div>
             <div class="ny3d-card" id="ny3ActionCard"></div>
             <div class="ny3d-card" style="display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula eksperimen sintesis nilon</span>
-              <button type="button" id="ny3ResetBtn" class="ny3d-btn ny3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula eksperimen sintesis nilon <em class="bi-en-inline">Reset nylon synthesis experiment</em></span>
+              <button type="button" id="ny3ResetBtn" class="ny3d-btn ny3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -171,7 +171,7 @@
 
     // 1. Bikar Kecil Tindak Balas di tengah (skala 1.24 supaya 2 lapisan & filem nilon sangat jelas)
     const BEAKER_SCALE = 1.24;
-    const reactionBeaker = APP.createBeaker("Bikar 100 cm³", "Nilon-6,10", 0xbae6fd);
+    const reactionBeaker = APP.createBeaker("Bikar 100 cm³ / Beaker", "Nilon-6,10 / Nylon-6,10", 0xbae6fd);
     reactionBeaker.group.scale.setScalar(BEAKER_SCALE);
     reactionBeaker.group.position.set(0, 0, 0);
     reactionBeaker.setLiquidState(0, new THREE.Color(0xbae6fd), 0.45);
@@ -216,7 +216,7 @@
     reactionBeaker.group.add(filmGroup);
 
     // 2. Silinder Penyukat 10 cm³ (Kiri: 1,6-Heksanadiamina akueus + NaOH)
-    const cylAq = APP.createMeasuringCylinder(10, "1,6-Heksanadiamina", "ak + NaOH", 0x7dd3fc);
+    const cylAq = APP.createMeasuringCylinder(10, "1,6-Heksanadiamina / 1,6-Hexanediamine", "ak/aq + NaOH", 0x7dd3fc);
     const AQ_REST = new THREE.Vector3(-1.82, 0, 0.22);
     const AQ_POUR = new THREE.Vector3(-1.92, 1.05, 0.02);
     cylAq.group.position.copy(AQ_REST);
@@ -224,7 +224,7 @@
     scene.add(cylAq.group);
 
     // 3. Silinder Penyukat 10 cm³ (Kanan: Dekanadioil Diklorida dalam sikloheksana)
-    const cylOrg = APP.createMeasuringCylinder(10, "Dekanadioil Diklorida", "sikloheksana", 0xfde047);
+    const cylOrg = APP.createMeasuringCylinder(10, "Dekanadioil Diklorida / Decanedioyl Dichloride", "sikloheksana / cyclohexane", 0xfde047);
     const ORG_REST = new THREE.Vector3(1.82, 0, 0.22);
     const ORG_POUR = new THREE.Vector3(2.02, 1.06, 0.02);
     cylOrg.group.position.copy(ORG_REST);
@@ -311,7 +311,7 @@
     scene.add(nylonThreadMesh);
 
     // 6. Botol Pencuci Air Suling (untuk Langkah 4: bilas benang nilon tepat pada z = 0.0)
-    const washBottle = APP.createWashBottle("Air Suling");
+    const washBottle = APP.createWashBottle("Air Suling / Distilled Water");
     washBottle.group.position.set(1.22, 0.82, 0.0);
     washBottle.group.visible = false;
     scene.add(washBottle.group);
@@ -334,7 +334,7 @@
     leftGrip.position.x = -0.58;
     rightGrip.position.x = 0.58;
     tensileGroup.add(leftGrip, rightGrip, sampleStrand);
-    const lblTensile = APP.createLabelSign("Ujian Regangan", "Nilon Kuat & Kenyal", {
+    const lblTensile = APP.createLabelSign("Ujian Regangan / Tensile Test", "Nilon Kuat & Kenyal / Strong & Elastic", {
       width: 1.18,
       height: 0.34,
       borderColor: "#34d399"
@@ -345,7 +345,7 @@
     scene.add(tensileGroup);
 
     // Papan label 3D 512px berkontras tinggi bagi setiap stesen utama
-    const lblBeaker = APP.createLabelSign("Bikar Tindak Balas", "2 Lapisan → Nilon-6,10", {
+    const lblBeaker = APP.createLabelSign("Bikar / Reaction Beaker", "2 Lapisan / Layers → Nilon-6,10", {
       width: 1.36,
       height: 0.38,
       borderColor: "#a855f7"
@@ -354,7 +354,7 @@
     lblBeaker.mesh.rotation.x = -0.36;
     scene.add(lblBeaker.mesh);
 
-    const lblAq = APP.createLabelSign("Larutan B (Akueus)", "1,6-Diaminoheksana+NaOH", {
+    const lblAq = APP.createLabelSign("Larutan B (Akueus) / Aqueous", "1,6-Diaminoheksana + NaOH", {
       width: 1.36,
       height: 0.38,
       borderColor: "#38bdf8"
@@ -363,7 +363,7 @@
     lblAq.mesh.rotation.x = -0.36;
     scene.add(lblAq.mesh);
 
-    const lblOrg = APP.createLabelSign("Larutan A (Organik)", "Dekanadioil Diklorida", {
+    const lblOrg = APP.createLabelSign("Larutan A (Organik) / Organic", "Dekanadioil Diklorida / Decanedioyl Dichloride", {
       width: 1.36,
       height: 0.38,
       borderColor: "#facc15"
@@ -372,7 +372,7 @@
     lblOrg.mesh.rotation.x = -0.36;
     scene.add(lblOrg.mesh);
 
-    const lblRod = APP.createLabelSign("Rod Kaca Penggulung", "Benang Nilon-6,10", {
+    const lblRod = APP.createLabelSign("Rod Kaca / Glass Rod", "Benang Nilon-6,10 / Nylon Thread", {
       width: 1.32,
       height: 0.36,
       borderColor: "#c084fc"
@@ -450,10 +450,10 @@
 
     function renderUI() {
       const stepTitles = [
-        "1. Lapisan Akueus",
-        "2. Lapisan Organik",
-        "3. Gulung Nilon",
-        "4. Bilas & Uji"
+        "1. Lapisan Akueus <em class=\"bi-en-inline\">Aqueous Layer</em>",
+        "2. Lapisan Organik <em class=\"bi-en-inline\">Organic Layer</em>",
+        "3. Gulung Nilon <em class=\"bi-en-inline\">Wind Nylon</em>",
+        "4. Bilas & Uji <em class=\"bi-en-inline\">Rinse & Test</em>"
       ];
       stepBar.innerHTML = stepTitles.map((t, i) => {
         const done = (i < 2 && state.step > i) || (i === 2 && state.windProgress >= 0.75) || (i === 3 && state.tensileTested);
@@ -463,39 +463,39 @@
       }).join("");
 
       const pct = Math.round(state.windProgress * 100);
-      hudK.textContent = "PEMPOLIMERAN KONDENSASI";
+      hudK.textContent = "PEMPOLIMERAN KONDENSASI / CONDENSATION POLYMERISATION";
       hudV.textContent =
-        state.tensileTested ? "Nilon Kuat & Kenyal" :
-        state.rinsed ? "Sedia Uji Regangan" :
-        state.step >= 3 ? `Gulungan Benang: ${pct}%` :
-        state.step === 2 ? "2 Lapisan + Filem Nilon" :
-        state.step === 1 ? "Lapisan Akueus (10 cm³)" : "Bikar Kosong";
+        state.tensileTested ? "Nilon Kuat & Kenyal / Strong & Elastic" :
+        state.rinsed ? "Sedia Uji Regangan / Ready for Tensile Test" :
+        state.step >= 3 ? `Gulungan Benang / Thread Wound: ${pct}%` :
+        state.step === 2 ? "2 Lapisan + Filem Nilon / 2 Layers + Film" :
+        state.step === 1 ? "Lapisan Akueus / Aqueous Layer (10 cm³)" : "Bikar Kosong / Empty Beaker";
 
       const pouringAq = state.pourAqAnim > 0;
       const pouringOrg = state.pourOrgAnim > 0;
 
       actionCard.innerHTML = `
-        <h4>Prosedur Aktiviti 4A: Penghasilan Nilon (SP 12.1.2)</h4>
-        <p>Sintesiskan poliamida <strong>Nilon-6,10</strong> pada antara muka dua cecair tak bercampur melalui pempolimeran kondensasi.</p>
+        <h4>Prosedur Aktiviti 4A: Penghasilan Nilon (SP 12.1.2)<span class="bi-en">Activity 4A Procedure: Synthesis of Nylon (LS 12.1.2)</span></h4>
+        <p>Sintesiskan poliamida <strong>Nilon-6,10</strong> pada antara muka dua cecair tak bercampur melalui pempolimeran kondensasi.<span class="bi-en">Synthesise polyamide <strong>Nylon-6,10</strong> at the interface of two immiscible liquids via condensation polymerisation.</span></p>
         <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
           <button type="button" id="ny3S1" class="ny3d-btn ny3d-btn-blue" ${state.step !== 0 ? "disabled" : ""}>
-            💧 Langkah 1: Tuang 10.0 cm³ 1,6-Heksanadiamina (ak + NaOH)
+            <span>💧 Langkah 1: Tuang 10.0 cm³ 1,6-Heksanadiamina (ak + NaOH) <em class="bi-en-inline">Step 1: Pour 10.0 cm³ 1,6-Hexanediamine (aq + NaOH)</em></span>
           </button>
           <button type="button" id="ny3S2" class="ny3d-btn ny3d-btn-amber" ${state.step !== 1 || pouringAq ? "disabled" : ""}>
-            ${pouringAq ? "⏳ Menuang Lapisan Akueus..." : "🧪 Langkah 2: Tuang Perlahan 10.0 cm³ Dekanadioil Diklorida di Dinding Bikar / Rod Kaca"}
+            <span>${pouringAq ? "⏳ Menuang Lapisan Akueus... <em class=\"bi-en-inline\">Pouring Aqueous Layer...</em>" : "🧪 Langkah 2: Tuang Perlahan 10.0 cm³ Dekanadioil Diklorida di Dinding Bikar <em class=\"bi-en-inline\">Step 2: Slowly Pour 10.0 cm³ Decanedioyl Dichloride Down Wall</em>"}</span>
           </button>
           <button type="button" id="ny3S3" class="ny3d-btn ny3d-btn-purple" ${state.step < 2 || state.step >= 4 || pouringOrg ? "disabled" : ""}>
-            ${pouringOrg ? "⏳ Menuang Lapisan Organik..." : state.winding ? "⏸️ Henti Putar Rod Kaca" : state.windProgress >= 1 ? "✅ Gulungan Benang Nilon Selesai (100%)" : "🧵 Langkah 3: Angkat Filem dengan Penyepit / Forsep & Putar Rod Kaca"}
+            <span>${pouringOrg ? "⏳ Menuang Lapisan Organik... <em class=\"bi-en-inline\">Pouring Organic Layer...</em>" : state.winding ? "⏸️ Henti Putar Rod Kaca <em class=\"bi-en-inline\">Pause Winding Glass Rod</em>" : state.windProgress >= 1 ? "✅ Gulungan Benang Nilon Selesai (100%) <em class=\"bi-en-inline\">Nylon Thread Winding Complete</em>" : "🧵 Langkah 3: Angkat Filem dengan Forsep & Putar Rod Kaca <em class=\"bi-en-inline\">Step 3: Lift Film with Forceps & Wind onto Glass Rod</em>"}</span>
           </button>
           ${state.step >= 3 ? `
             <div style="font-size:0.72rem;color:#cbd5e1;display:flex;justify-content:space-between;">
-              <span>Panjang Benang Tergulung pada Rod Kaca</span>
+              <span>Panjang Benang Tergulung pada Rod Kaca <em class="bi-en-inline">Length of Thread Wound on Glass Rod</em></span>
               <strong style="color:#d8b4fe;font-family:'JetBrains Mono',monospace;">${(state.windProgress * 45).toFixed(0)} cm</strong>
             </div>
             <div class="ny3d-meter"><div class="ny3d-meter-fill" style="width:${pct}%"></div></div>
           ` : ""}
           <button type="button" id="ny3S4" class="ny3d-btn ny3d-btn-primary" ${state.windProgress < 0.75 || state.tensileTested ? "disabled" : ""}>
-            ${!state.rinsed ? "🚿 Langkah 4a: Bilas Benang Nilon dengan Air Suling" : "💪 Langkah 4b: Uji Kekuatan Regangan Benang Nilon"}
+            <span>${!state.rinsed ? "🚿 Langkah 4a: Bilas Benang Nilon dengan Air Suling <em class=\"bi-en-inline\">Step 4a: Rinse Nylon Thread with Distilled Water</em>" : "💪 Langkah 4b: Uji Kekuatan Regangan Benang Nilon <em class=\"bi-en-inline\">Step 4b: Test Tensile Strength of Nylon Thread</em>"}</span>
           </button>
         </div>
       `;
@@ -506,7 +506,7 @@
         streamAq.visible = true;
         autoHand.pulse(cylAq.group, 1.0);
         setCameraPreset("overview");
-        setFeedback("info", "💧 <strong>Langkah 1 (Larutan B):</strong> Larutan akueus <strong>1,6-diaminoheksana + NaOH</strong> (daripada 3 cm³ + 1 g NaOH dalam 50 cm³ air suling) dituangkan membentuk lapisan bawah.");
+        setFeedback("info", "💧 <strong>Langkah 1 (Larutan B):</strong> Larutan akueus <strong>1,6-diaminoheksana + NaOH</strong> (daripada 3 cm³ + 1 g NaOH dalam 50 cm³ air suling) dituangkan membentuk lapisan bawah.<span class=\"bi-en\"><strong>Step 1 (Solution B):</strong> Aqueous <strong>1,6-diaminohexane + NaOH</strong> solution (from 3 cm³ + 1 g NaOH in 50 cm³ distilled water) is poured to form the lower layer.</span>");
         renderUI();
       });
 
@@ -516,7 +516,7 @@
         streamOrg.visible = true;
         autoHand.pulse(cylOrg.group, 1.0);
         setCameraPreset("interface");
-        setFeedback("warn", "✨ <strong>Langkah 2 (Larutan A):</strong> Larutan organik <strong>dekanadioil diklorida dalam heksana</strong> (daripada 2 cm³ dalam 50 cm³ heksana) dituang perlahan di sepanjang dinding bikar / rod kaca supaya tidak bercampur → terbentuk <strong>dua lapisan cecair tak bercampur</strong> dengan <strong>filem nilon putih lut cahaya</strong> serta-merta di antara muka!");
+        setFeedback("warn", "✨ <strong>Langkah 2 (Larutan A):</strong> Larutan organik <strong>dekanadioil diklorida dalam heksana</strong> (daripada 2 cm³ dalam 50 cm³ heksana) dituang perlahan di sepanjang dinding bikar / rod kaca supaya tidak bercampur → terbentuk <strong>dua lapisan cecair tak bercampur</strong> dengan <strong>filem nilon putih lut cahaya</strong> serta-merta di antara muka!<span class=\"bi-en\"><strong>Step 2 (Solution A):</strong> Organic <strong>decanedioyl dichloride in hexane</strong> (from 2 cm³ in 50 cm³ hexane) is poured slowly down the beaker wall / glass rod so they do not mix → forming <strong>two immiscible liquid layers</strong> with a <strong>translucent white nylon film</strong> immediately at the interface!</span>");
         renderUI();
       });
 
@@ -531,8 +531,8 @@
         if (state.winding) autoHand.pulse(turnKnob, 1.0);
         setCameraPreset("rod");
         setFeedback("info", state.winding
-          ? "🧵 <strong>Langkah 3:</strong> Filem putih pada antara muka dicubit dan diangkat perlahan menggunakan <strong>penyepit / forsep</strong> lalu dililit pada <strong>Rod Kaca</strong> yang diputar berterusan! Perhatikan benang nilon tertarik tanpa putus dan bergulung kemas."
-          : "⏸️ Putaran rod kaca dijeda. Klik semula untuk menyambung gulungan benang nilon sehingga sekurang-kurangnya 75%.");
+          ? "🧵 <strong>Langkah 3:</strong> Filem putih pada antara muka dicubit dan diangkat perlahan menggunakan <strong>penyepit / forsep</strong> lalu dililit pada <strong>Rod Kaca</strong> yang diputar berterusan! Perhatikan benang nilon tertarik tanpa putus dan bergulung kemas.<span class=\"bi-en\"><strong>Step 3:</strong> The white film at the interface is pinched and gently lifted using <strong>forceps</strong>, then wound onto the continuously rotating <strong>Glass Rod</strong>! Observe the continuous nylon thread being drawn out smoothly.</span>"
+          : "⏸️ Putaran rod kaca dijeda. Klik semula untuk menyambung gulungan benang nilon sehingga sekurang-kurangnya 75%.<span class=\"bi-en\">Glass rod rotation paused. Click again to continue winding the nylon thread up to at least 75%.</span>");
         renderUI();
       });
 
@@ -546,7 +546,7 @@
           washBottle.setSpraying(true);
           autoHand.pulse(washBottle.group, 1.2);
           setCameraPreset("rod");
-          setFeedback("info", "🚿 <strong>Langkah 4a:</strong> Benang nilon dibilas dengan air suling untuk menyingkirkan sisa bahan tindak balas dan asid HCl. Kini klik <strong>Uji Kekuatan Regangan</strong>!");
+          setFeedback("info", "🚿 <strong>Langkah 4a:</strong> Benang nilon dibilas dengan air suling untuk menyingkirkan sisa bahan tindak balas dan asid HCl. Kini klik <strong>Uji Kekuatan Regangan</strong>!<span class=\"bi-en\"><strong>Step 4a:</strong> The nylon thread is rinsed with distilled water to remove unreacted chemicals and HCl acid. Now click <strong>Test Tensile Strength</strong>!</span>");
           renderUI();
         } else {
           state.tensileTested = true;
@@ -556,34 +556,36 @@
           tensileGroup.visible = true;
           autoHand.pulse(rightGrip, 1.2);
           setCameraPreset("tensile");
-          setFeedback("success", "💪 <strong>Langkah 4b (Ujian Regangan):</strong> Benang nilon didapati <strong>sangat kuat, kenyal dan tahan lasak</strong> apabila ditarik! Persamaan pempolimeran kondensasi telah dibuka kunci di bawah.");
+          setFeedback("success", "💪 <strong>Langkah 4b (Ujian Regangan):</strong> Benang nilon didapati <strong>sangat kuat, kenyal dan tahan lasak</strong> apabila ditarik! Persamaan pempolimeran kondensasi telah dibuka kunci di bawah.<span class=\"bi-en\"><strong>Step 4b (Tensile Test):</strong> The nylon thread is found to be <strong>very strong, elastic, and durable</strong> when pulled! The condensation polymerisation equation has been unlocked below.</span>");
           renderUI();
         }
       });
 
       summarySlot.innerHTML = state.tensileTested ? `
         <div class="ny3d-summary">
-          <h4 style="margin:0 0 6px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan &amp; Persamaan Pempolimeran Kondensasi (Nilon-6,10)</h4>
+          <h4 style="margin:0 0 6px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan &amp; Persamaan Pempolimeran Kondensasi (Nilon-6,10)<span class="bi-en">Summary &amp; Condensation Polymerisation Equation (Nylon-6,10)</span></h4>
           <p style="margin:0;font-size:0.78rem;color:#cbd5e1;">
             Pempolimeran kondensasi melibatkan <strong>sekurang-kurangnya dua monomer berlainan</strong> yang masing-masing mempunyai dua kumpulan berfungsi. Penggabungan monomer menghasilkan rantai polimer panjang serta <strong>menyingkirkan molekul kecil seperti HCl atau H₂O</strong>.
+            <span class="bi-en">Condensation polymerisation involves <strong>at least two different monomers</strong>, each having two functional groups. Joining of the monomers produces a long polymer chain while <strong>eliminating small molecules such as HCl or H₂O</strong>.</span>
           </p>
           <div class="ny3d-eq">
             n H₂N–(CH₂)₆–NH₂  +  n ClOC–(CH₂)₈–COCl<br/>
-            (1,6-Heksanadiamina)      (Dekanadioil diklorida)<br/>
+            (1,6-Heksanadiamina / 1,6-Hexanediamine)      (Dekanadioil diklorida / Decanedioyl dichloride)<br/>
             <span style="color:#6ee7b7;font-weight:800;">───▶  –[–HN–(CH₂)₆–NH–CO–(CH₂)₈–CO–]<sub>n</sub>–  +  2n HCl</span><br/>
-            <span style="color:#d8b4fe;">             (Nilon-6,10 — Poliamida)         (Molekul kecil disingkirkan)</span>
+            <span style="color:#d8b4fe;">             (Nilon-6,10 / Nylon-6,10 — Poliamida / Polyamide)         (Molekul kecil disingkirkan / Small molecule eliminated)</span>
           </div>
           <table class="ny3d-table">
-            <thead><tr><th>Pemerhatian Eksperimen</th><th>Penerangan Kimia (KSSM SPM)</th></tr></thead>
+            <thead><tr><th>Pemerhatian Eksperimen<span class="bi-en">Experimental Observation</span></th><th>Penerangan Kimia (KSSM SPM)<span class="bi-en">Chemical Explanation (KSSM SPM)</span></th></tr></thead>
             <tbody>
-              <tr><td><strong>Dua lapisan cecair tak bercampur</strong></td><td>Pelarut organik sikloheksana tak larut dalam air dan kurang tumpat daripada larutan akueus, maka ia terapung di lapisan atas.</td></tr>
-              <tr><td><strong>Filem putih pada antara muka</strong></td><td>Tindak balas pempolimeran berlaku hanya di sempadan sentuhan kedua-dua monomer membentuk filem nilon.</td></tr>
-              <tr><td><strong>Benang ditarik berterusan</strong></td><td>Apabila filem diangkat dengan <strong>penyepit / forsep</strong> dan digulung pada rod kaca, lebih banyak molekul monomer bersentuhan di antara muka lalu menghasilkan nilon baharu secara berterusan.</td></tr>
-              <tr><td><strong>Sifat benang nilon</strong></td><td><strong>Kuat, kenyal, tahan lasak</strong> — sesuai untuk membuat tali, jala ikan, berus gigi dan pakaian sintetik.</td></tr>
+              <tr><td><strong>Dua lapisan cecair tak bercampur</strong><span class="bi-en">Two immiscible liquid layers</span></td><td>Pelarut organik sikloheksana tak larut dalam air dan kurang tumpat daripada larutan akueus, maka ia terapung di lapisan atas.<span class="bi-en">The organic solvent cyclohexane is insoluble in water and less dense than the aqueous solution, so it floats as the upper layer.</span></td></tr>
+              <tr><td><strong>Filem putih pada antara muka</strong><span class="bi-en">White film at the interface</span></td><td>Tindak balas pempolimeran berlaku hanya di sempadan sentuhan kedua-dua monomer membentuk filem nilon.<span class="bi-en">The polymerisation reaction occurs only at the boundary where both monomers meet, forming a nylon film.</span></td></tr>
+              <tr><td><strong>Benang ditarik berterusan</strong><span class="bi-en">Thread drawn continuously</span></td><td>Apabila filem diangkat dengan <strong>penyepit / forsep</strong> dan digulung pada rod kaca, lebih banyak molekul monomer bersentuhan di antara muka lalu menghasilkan nilon baharu secara berterusan.<span class="bi-en">When the film is lifted with <strong>forceps</strong> and wound onto the glass rod, more monomer molecules come into contact at the interface, continuously producing new nylon.</span></td></tr>
+              <tr><td><strong>Sifat benang nilon</strong><span class="bi-en">Properties of nylon thread</span></td><td><strong>Kuat, kenyal, tahan lasak</strong> — sesuai untuk membuat tali, jala ikan, berus gigi dan pakaian sintetik.<span class="bi-en"><strong>Strong, elastic, durable</strong> — suitable for making ropes, fishing nets, toothbrushes, and synthetic clothing.</span></td></tr>
             </tbody>
           </table>
           <div class="ny3d-alert warn" style="margin-top:10px;">
-            <strong>⚠️ Langkah Keselamatan &amp; Pelupusan (KSSM SP 12.1.2):</strong> Jalankan aktiviti di dalam <strong>kebuk wasap</strong> sambil memakai <strong>sarung tangan</strong> dan gogal kerana 1,6-heksanadiamina serta dekanadioil diklorida bersifat mengakis dan merengsa. Selepas eksperimen, <strong>kacau baki larutan A + B</strong> dalam bikar supaya tindak balas selesai membentuk gumpalan pepejal nilon sebelum dibuang ke dalam bekas sisa pepejal makmal (jangan tuang terus ke singki!).
+            <strong>⚠️ Langkah Keselamatan &amp; Pelupusan (KSSM SP 12.1.2): <em class="bi-en-inline">Safety &amp; Disposal Precautions (KSSM LS 12.1.2)</em></strong> Jalankan aktiviti di dalam <strong>kebuk wasap</strong> sambil memakai <strong>sarung tangan</strong> dan gogal kerana 1,6-heksanadiamina serta dekanadioil diklorida bersifat mengakis dan merengsa. Selepas eksperimen, <strong>kacau baki larutan A + B</strong> dalam bikar supaya tindak balas selesai membentuk gumpalan pepejal nilon sebelum dibuang ke dalam bekas sisa pepejal makmal (jangan tuang terus ke singki!).
+            <span class="bi-en">Carry out the activity inside a <strong>fume chamber</strong> while wearing <strong>gloves</strong> and goggles as 1,6-hexanediamine and decanedioyl dichloride are corrosive and irritating. After the experiment, <strong>stir the remaining A + B solutions</strong> in the beaker so the reaction completes into a solid nylon lump before disposing of it in the laboratory solid waste bin (do not pour directly down the sink!).</span>
           </div>
         </div>
       ` : "";
@@ -629,7 +631,7 @@
       tensileGroup.visible = false;
 
       setCameraPreset("overview");
-      setFeedback("info", "🧪 <strong>Langkah 1:</strong> Mulakan dengan menuang 10.0 cm³ larutan akueus <strong>1,6-heksanadiamina</strong> (mengandungi NaOH) ke dalam bikar kecil.");
+      setFeedback("info", "🧪 <strong>Langkah 1:</strong> Mulakan dengan menuang 10.0 cm³ larutan akueus <strong>1,6-heksanadiamina</strong> (mengandungi NaOH) ke dalam bikar kecil.<span class=\"bi-en\"><strong>Step 1:</strong> Start by pouring 10.0 cm³ of aqueous <strong>1,6-hexanediamine</strong> solution (containing NaOH) into the small beaker.</span>");
       renderUI();
     }
 
@@ -720,10 +722,10 @@
           // Kemas kini bar meter secara lancar
           const fillEl = actionCard.querySelector(".ny3d-meter-fill");
           if (fillEl) fillEl.style.width = `${Math.round(state.windProgress * 100)}%`;
-          hudV.textContent = `Gulungan Benang: ${Math.round(state.windProgress * 100)}%`;
+          hudV.textContent = `Gulungan Benang / Thread Wound: ${Math.round(state.windProgress * 100)}%`;
           if (state.windProgress >= 1) {
             state.winding = false;
-            setFeedback("success", "🧵 <strong>Gulungan Benang Nilon Selesai!</strong> Benang nilon panjang berterusan telah tergulung kemas pada rod kaca. Teruskan ke <strong>Langkah 4</strong> untuk membilas dan menguji kekuatannya.");
+            setFeedback("success", "🧵 <strong>Gulungan Benang Nilon Selesai!</strong> Benang nilon panjang berterusan telah tergulung kemas pada rod kaca. Teruskan ke <strong>Langkah 4</strong> untuk membilas dan menguji kekuatannya.<span class=\"bi-en\"><strong>Nylon Thread Winding Complete!</strong> A continuous long nylon thread has been wound neatly onto the glass rod. Proceed to <strong>Step 4</strong> to rinse and test its strength.</span>");
             renderUI();
           } else if (state.windProgress >= 0.75) {
             const btn4 = actionCard.querySelector("#ny3S4");

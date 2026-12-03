@@ -69,7 +69,7 @@
   function mountStdSolutionLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP || typeof APP.createVolumetricFlask !== "function" || typeof APP.createWashBottle !== "function") {
-      container.innerHTML = `<div class="ss3-shell"><div class="ss3-alert warn">Enjin 3D atau ApparatusLibrary (VolumetricFlask / WashBottle) tidak ditemui. Sila muat semula (Ctrl+F5).</div></div>`;
+      container.innerHTML = `<div class="ss3-shell"><div class="ss3-alert warn">Enjin 3D atau ApparatusLibrary (VolumetricFlask / WashBottle) tidak ditemui. Sila muat semula (Ctrl+F5).<span class="bi-en">3D Engine or ApparatusLibrary (VolumetricFlask / WashBottle) not found. Please reload (Ctrl+F5).</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -100,8 +100,8 @@
       completed: { solid: false, dilution: false },
       feedback: {
         kind: "info",
-        title: "Aktiviti 6.7 — Langkah 1: Timbang 1.06 g Pepejal Na₂CO₃",
-        text: "Hitung jisim Na₂CO₃ diperlukan untuk menyediakan 100 cm³ larutan 0.1 mol dm⁻³ (1.06 g), kemudian timbang di dalam bikar di atas penimbang elektronik."
+        title: "Aktiviti 6.7 — Langkah 1: Timbang 1.06 g Pepejal Na₂CO₃<span class=\"bi-en\">Activity 6.7 — Step 1: Weigh 1.06 g of Solid Na₂CO₃</span>",
+        text: "Hitung jisim Na₂CO₃ diperlukan untuk menyediakan 100 cm³ larutan 0.1 mol dm⁻³ (1.06 g), kemudian timbang di dalam bikar di atas penimbang elektronik.<span class=\"bi-en\">Calculate the mass of Na₂CO₃ required to prepare 100 cm³ of 0.1 mol dm⁻³ solution (1.06 g), then weigh it in a beaker on the electronic balance.</span>"
       }
     };
 
@@ -109,13 +109,13 @@
       <div class="ss3-shell">
         <div class="ss3-head">
           <div>
-            <span class="ss3-pill">Aktiviti Wajib 6.7 &amp; 6.8 • T4 Bab 6 • Simulasi 3D (SP 6.6.2)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Penyediaan Larutan Piawai Na₂CO₃ (Daripada Pepejal &amp; Kaedah Pencairan)</h3>
+            <span class="ss3-pill">Aktiviti Wajib 6.7 &amp; 6.8 • T4 Bab 6 • Simulasi 3D (SP 6.6.2) <em class="bi-en-inline">Compulsory Activities 6.7 &amp; 6.8 • F4 Ch. 6</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Penyediaan Larutan Piawai Na₂CO₃ (Daripada Pepejal &amp; Kaedah Pencairan)<span class="bi-en">Preparation of Standard Solution of Na₂CO₃ (From Solid &amp; Dilution Method)</span></h3>
           </div>
           <div class="ss3-cam-bar">
-            <button type="button" class="ss3-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="ss3-cam-btn" data-cam="meniscus">🎯 Zum Tanda Senggatan</button>
-            <button type="button" class="ss3-cam-btn" data-cam="balance">⚖️ Zum Penimbang</button>
+            <button type="button" class="ss3-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="ss3-cam-btn" data-cam="meniscus">🎯 Zum Tanda Senggatan <em class="bi-en-inline">Zoom Calibration Mark</em></button>
+            <button type="button" class="ss3-cam-btn" data-cam="balance">⚖️ Zum Penimbang <em class="bi-en-inline">Zoom Balance</em></button>
           </div>
         </div>
 
@@ -125,18 +125,18 @@
           <div class="ss3-stage" id="ss3StageWrap">
             <div class="ss3-badge-left" id="ss3LeftBadge"></div>
             <div class="ss3-hud">
-              <div style="font-size:0.62rem;color:#7dd3fc;font-weight:800;" id="ss3HudK">KELALANG VOLUMETRIK</div>
+              <div style="font-size:0.62rem;color:#7dd3fc;font-weight:800;" id="ss3HudK">KELALANG VOLUMETRIK / VOLUMETRIC FLASK</div>
               <div id="ss3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.94rem;font-weight:800;color:#f8fafc;">0.0 cm³ / 100.0 cm³</div>
             </div>
-            <div class="ss3-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Gunakan 'Zum Tanda Senggatan' untuk menepatkan dasar meniskus pada 100.0 cm³</div>
+            <div class="ss3-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Gunakan 'Zum Tanda Senggatan' untuk menepatkan dasar meniskus pada 100.0 cm³ <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Use 'Zoom Calibration Mark' to align the bottom of the meniscus at 100.0 cm³</em></div>
           </div>
 
           <div class="ss3-panel">
             <div id="ss3FeedbackSlot"></div>
             <div class="ss3-card" id="ss3ActionCard"></div>
             <div class="ss3-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula aktiviti semasa</span>
-              <button type="button" id="ss3ResetBtn" class="ss3-btn ss3-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula aktiviti semasa <em class="bi-en-inline">Reset current activity</em></span>
+              <button type="button" id="ss3ResetBtn" class="ss3-btn ss3-btn-ghost">🔄 <span>Set Semula <em class="bi-en-inline">Reset</em></span></button>
             </div>
           </div>
         </div>
@@ -208,14 +208,14 @@
     scene.add(funnel.group);
 
     // 3. Botol Pencuci Air Suling (Kanan, x = 2.05)
-    const washBottle = APP.createWashBottle("Air Suling");
+    const washBottle = APP.createWashBottle("Air Suling / Distilled Water");
     const washHomePos = new THREE.Vector3(2.05, 0.0, 0.20);
     const washFillPos = new THREE.Vector3(1.18, 1.55, 0.0);
     washBottle.group.position.copy(washHomePos);
     scene.add(washBottle.group);
 
     // 4. Botol Penitis Air Suling (Kanan belakang, x = 2.95) + Titisan
-    const dropper = APP.createDropperBottle("Air Suling", "H₂O", 0x38bdf8);
+    const dropper = APP.createDropperBottle("Air Suling / Distilled Water", "H₂O", 0x38bdf8);
     dropper.group.position.set(2.95, 0.0, 0.45);
     scene.add(dropper.group);
     const droplet = APP.createDropletMesh(0x38bdf8, 0.028);
@@ -257,7 +257,7 @@
 
     // 6. Stesen Aktiviti 6.8 (Kiri): Bikar Stok 1.0 M + Pipet 25.0 cm³ & Rak
     const dilGroup = new THREE.Group();
-    const stockBeaker = APP.createBeaker("Stok Na₂CO₃", "1.0 M", 0x7dd3fc);
+    const stockBeaker = APP.createBeaker("Stok / Stock Na₂CO₃", "1.0 M", 0x7dd3fc);
     stockBeaker.group.scale.setScalar(1.06);
     stockBeaker.group.position.set(-1.55, 0.0, 0.22);
     stockBeaker.setLiquidState(0.75, new THREE.Color(0x7dd3fc), 0.56);
@@ -277,32 +277,32 @@
     scene.add(dilGroup);
 
     // ======================== CRISP 512px 3D STATION LABELS ========================
-    const lblFlask = APP.createLabelSign("Kelalang Volumetrik", "100.0 cm³ (Meniskus)", { width: 1.42, height: 0.36, borderColor: "#38bdf8" });
+    const lblFlask = APP.createLabelSign("Kelalang Volumetrik / Volumetric Flask", "100.0 cm³ (Meniskus / Meniscus)", { width: 1.42, height: 0.36, borderColor: "#38bdf8" });
     lblFlask.mesh.position.set(0.15, 0.18, 1.36);
     lblFlask.mesh.rotation.x = -0.28;
     scene.add(lblFlask.mesh);
 
-    const lblWash = APP.createLabelSign("Botol Pencuci", "Air Suling (H₂O)", { width: 1.20, height: 0.34, borderColor: "#38bdf8" });
+    const lblWash = APP.createLabelSign("Botol Pencuci / Wash Bottle", "Air Suling / Distilled Water (H₂O)", { width: 1.20, height: 0.34, borderColor: "#38bdf8" });
     lblWash.mesh.position.set(2.05, 0.18, 1.06);
     lblWash.mesh.rotation.x = -0.26;
     scene.add(lblWash.mesh);
 
-    const lblDropper = APP.createLabelSign("Penitis Air", "Tepatkan 100 cm³", { width: 1.18, height: 0.34, borderColor: "#a78bfa" });
+    const lblDropper = APP.createLabelSign("Penitis Air / Water Dropper", "Tepatkan / Adjust 100 cm³", { width: 1.18, height: 0.34, borderColor: "#a78bfa" });
     lblDropper.mesh.position.set(2.98, 0.18, 1.06);
     lblDropper.mesh.rotation.x = -0.26;
     scene.add(lblDropper.mesh);
 
-    const lblBal = APP.createLabelSign("Penimbang Elektronik", "1.06 g Na₂CO₃", { width: 1.42, height: 0.36, borderColor: "#34d399" });
+    const lblBal = APP.createLabelSign("Penimbang Elektronik / Electronic Balance", "1.06 g Na₂CO₃", { width: 1.42, height: 0.36, borderColor: "#34d399" });
     lblBal.mesh.position.set(-2.05, 0.18, 1.18);
     lblBal.mesh.rotation.x = -0.26;
     solidGroup.add(lblBal.mesh);
 
-    const lblStock = APP.createLabelSign("Stok Na₂CO₃", "1.0 mol dm⁻³", { width: 1.18, height: 0.34, borderColor: "#38bdf8" });
+    const lblStock = APP.createLabelSign("Stok / Stock Na₂CO₃", "1.0 mol dm⁻³", { width: 1.18, height: 0.34, borderColor: "#38bdf8" });
     lblStock.mesh.position.set(-1.55, 0.18, 1.04);
     lblStock.mesh.rotation.x = -0.26;
     dilGroup.add(lblStock.mesh);
 
-    const lblPip = APP.createLabelSign("Pipet 25.0 cm³", "Bilas dgn Stok", { width: 1.20, height: 0.34, borderColor: "#fbbf24" });
+    const lblPip = APP.createLabelSign("Pipet / Pipette 25.0 cm³", "Bilas dgn Stok / Rinse w/ Stock", { width: 1.20, height: 0.34, borderColor: "#fbbf24" });
     lblPip.mesh.position.set(-2.75, 0.18, 0.48);
     lblPip.mesh.rotation.x = -0.26;
     dilGroup.add(lblPip.mesh);
@@ -418,14 +418,14 @@
       if (state.mode === "solid") {
         state.feedback = {
           kind: "info",
-          title: "Aktiviti 6.7 — Langkah 1: Timbang 1.06 g Pepejal Na₂CO₃",
-          text: "Sediakan 100.0 cm³ larutan piawai Na₂CO₃ 0.1 mol dm⁻³. Klik Langkah 1 untuk menimbang tepat 1.06 g pepejal Na₂CO₃ di dalam bikar."
+          title: "Aktiviti 6.7 — Langkah 1: Timbang 1.06 g Pepejal Na₂CO₃<span class=\"bi-en\">Activity 6.7 — Step 1: Weigh 1.06 g of Solid Na₂CO₃</span>",
+          text: "Sediakan 100.0 cm³ larutan piawai Na₂CO₃ 0.1 mol dm⁻³. Klik Langkah 1 untuk menimbang tepat 1.06 g pepejal Na₂CO₃ di dalam bikar.<span class=\"bi-en\">Prepare 100.0 cm³ of 0.1 mol dm⁻³ Na₂CO₃ standard solution. Click Step 1 to weigh exactly 1.06 g of solid Na₂CO₃ in the beaker.</span>"
         };
       } else {
         state.feedback = {
           kind: "info",
-          title: "Aktiviti 6.8 — Langkah 1: Hitung Isi Padu Stok V₁ (M₁V₁ = M₂V₂)",
-          text: "Hitung isi padu (V₁) larutan stok Na₂CO₃ 1.0 mol dm⁻³ yang diperlukan untuk menyediakan 100.0 cm³ larutan 0.25 mol dm⁻³."
+          title: "Aktiviti 6.8 — Langkah 1: Hitung Isi Padu Stok V₁ (M₁V₁ = M₂V₂)<span class=\"bi-en\">Activity 6.8 — Step 1: Calculate Stock Volume V₁ (M₁V₁ = M₂V₂)</span>",
+          text: "Hitung isi padu (V₁) larutan stok Na₂CO₃ 1.0 mol dm⁻³ yang diperlukan untuk menyediakan 100.0 cm³ larutan 0.25 mol dm⁻³.<span class=\"bi-en\">Calculate the volume (V₁) of 1.0 mol dm⁻³ Na₂CO₃ stock solution required to prepare 100.0 cm³ of 0.25 mol dm⁻³ solution.</span>"
         };
       }
       setCameraPreset("overview");
@@ -448,8 +448,8 @@
       if (state.flaskVol < 100.0) {
         startAnim("dropper1ml", {
           kind: "info",
-          title: `Menitiskan Air Suling (${Math.min(100, state.flaskVol + 1).toFixed(1)} cm³ / 100.0 cm³)...`,
-          text: "Perhatikan dasar meniskus cekung naik perlahan-lahan ke arah gelang tanda senggatan 100 cm³!"
+          title: `Menitiskan Air Suling (${Math.min(100, state.flaskVol + 1).toFixed(1)} cm³ / 100.0 cm³)...<span class="bi-en">Adding Distilled Water Dropwise (${Math.min(100, state.flaskVol + 1).toFixed(1)} cm³ / 100.0 cm³)...</span>`,
+          text: "Perhatikan dasar meniskus cekung naik perlahan-lahan ke arah gelang tanda senggatan 100 cm³!<span class=\"bi-en\">Observe the bottom of the concave meniscus rising slowly towards the 100 cm³ calibration mark!</span>"
         });
       }
     }
@@ -460,18 +460,18 @@
 
       modeBar.innerHTML = `
         <button type="button" id="ss3BtnSolid" class="ss3-mode-btn ${state.mode === "solid" ? "active" : ""} ${state.completed.solid ? "done" : ""}">
-          ⚖️ Aktiviti 6.7: Daripada Pepejal (1.06 g Na₂CO₃ → 0.1 M) ${state.completed.solid ? "✅" : ""}
+          ⚖️ Aktiviti 6.7: Daripada Pepejal (1.06 g Na₂CO₃ → 0.1 M) ${state.completed.solid ? "✅" : ""}<span class="bi-en">Activity 6.7: From Solid (1.06 g Na₂CO₃ → 0.1 M)</span>
         </button>
         <button type="button" id="ss3BtnDil" class="ss3-mode-btn ${state.mode === "dilution" ? "active" : ""} ${state.completed.dilution ? "done" : ""}">
-          🧪 Aktiviti 6.8: Kaedah Pencairan (M₁V₁ = M₂V₂) ${state.completed.dilution ? "✅" : ""}
+          🧪 Aktiviti 6.8: Kaedah Pencairan (M₁V₁ = M₂V₂) ${state.completed.dilution ? "✅" : ""}<span class="bi-en">Activity 6.8: Dilution Method (M₁V₁ = M₂V₂)</span>
         </button>
       `;
       modeBar.querySelector("#ss3BtnSolid").addEventListener("click", () => resetMode("solid"));
       modeBar.querySelector("#ss3BtnDil").addEventListener("click", () => resetMode("dilution"));
 
       leftBadge.innerHTML = state.mode === "solid"
-        ? `<div style="font-weight:800;color:#f8fafc;">Aktiviti 6.7: 100 cm³ Na₂CO₃ 0.1 M</div><div style="font-size:0.67rem;color:#6ee7b7;">Jisim sasaran = 1.06 g • Bilasan: ${state.rinseCount}/3</div>`
-        : `<div style="font-weight:800;color:#f8fafc;">Aktiviti 6.8: Pencairan 1.0 M → 0.25 M</div><div style="font-size:0.67rem;color:#7dd3fc;">Isi padu sasaran = 100.0 cm³ • V₁ = 25.0 cm³</div>`;
+        ? `<div style="font-weight:800;color:#f8fafc;">Aktiviti 6.7: 100 cm³ Na₂CO₃ 0.1 M <em class="bi-en-inline">Activity 6.7</em></div><div style="font-size:0.67rem;color:#6ee7b7;">Jisim sasaran = 1.06 g • Bilasan: ${state.rinseCount}/3 <em class="bi-en-inline">Target mass • Rinses</em></div>`
+        : `<div style="font-weight:800;color:#f8fafc;">Aktiviti 6.8: Pencairan 1.0 M → 0.25 M <em class="bi-en-inline">Activity 6.8: Dilution</em></div><div style="font-size:0.67rem;color:#7dd3fc;">Isi padu sasaran = 100.0 cm³ • V₁ = 25.0 cm³ <em class="bi-en-inline">Target volume</em></div>`;
 
       feedbackSlot.innerHTML = `
         <div class="ss3-alert ${state.feedback.kind}">
@@ -483,30 +483,30 @@
       if (state.mode === "solid") {
         let ctrlHtml = "";
         if (state.step === 0) {
-          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}>⚖️ Langkah 1: Timbang 1.06 g Pepejal Na₂CO₃</button>`;
+          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}><span>⚖️ Langkah 1: Timbang 1.06 g Pepejal Na₂CO₃ <em class="bi-en-inline">Step 1: Weigh 1.06 g Solid Na₂CO₃</em></span></button>`;
         } else if (state.step === 1) {
-          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}>🌀 Langkah 2: Tambah Air Suling &amp; Kacau hingga Larut</button>`;
+          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}><span>🌀 Langkah 2: Tambah Air Suling &amp; Kacau hingga Larut <em class="bi-en-inline">Step 2: Add Distilled Water &amp; Stir Until Dissolved</em></span></button>`;
         } else if (state.step === 2) {
-          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}>🧪 Langkah 3a: Pindahkan Larutan ke Kelalang Volumetrik</button>`;
+          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}><span>🧪 Langkah 3a: Pindahkan Larutan ke Kelalang Volumetrik <em class="bi-en-inline">Step 3a: Transfer Solution into Volumetric Flask</em></span></button>`;
         } else if (state.step === 3) {
-          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-amber" ${busy ? "disabled" : ""}>🚿 Langkah 3b: Bilas Bikar &amp; Rod Kaca dengan Botol Pencuci (${state.rinseCount + 1}/3)</button>`;
+          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-amber" ${busy ? "disabled" : ""}><span>🚿 Langkah 3b: Bilas Bikar &amp; Rod Kaca dengan Botol Pencuci (${state.rinseCount + 1}/3) <em class="bi-en-inline">Step 3b: Rinse Beaker &amp; Glass Rod with Wash Bottle</em></span></button>`;
         } else if (state.step === 4) {
-          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}>💧 Langkah 4a: Tambah Air Suling hingga 96.0 cm³ &amp; Zum Senggatan</button>`;
+          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}><span>💧 Langkah 4a: Tambah Air Suling hingga 96.0 cm³ &amp; Zum Senggatan <em class="bi-en-inline">Step 4a: Add Distilled Water to 96.0 cm³ &amp; Zoom Mark</em></span></button>`;
         } else if (state.step === 5) {
           const dropsLeft = Math.max(0, Math.round(100 - state.flaskVol));
-          ctrlHtml = `<button type="button" id="ss3Drop" class="ss3-btn ss3-btn-purple" ${busy ? "disabled" : ""}>🎯 Langkah 4b: Titis Air Suling (Penitis) → ${Math.min(100, state.flaskVol + 1).toFixed(1)} cm³ (Baki ${dropsLeft} titisan)</button>`;
+          ctrlHtml = `<button type="button" id="ss3Drop" class="ss3-btn ss3-btn-purple" ${busy ? "disabled" : ""}><span>🎯 Langkah 4b: Titis Air Suling (Penitis) → ${Math.min(100, state.flaskVol + 1).toFixed(1)} cm³ (Baki ${dropsLeft} titisan) <em class="bi-en-inline">Step 4b: Add Dropwise (Dropper) • ${dropsLeft} drops left</em></span></button>`;
         } else if (state.step === 6) {
-          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-primary" ${busy ? "disabled" : ""}>🔄 Langkah 5: Tutup Penyumbat &amp; Telangkupkan Kelalang</button>`;
+          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-primary" ${busy ? "disabled" : ""}><span>🔄 Langkah 5: Tutup Penyumbat &amp; Telangkupkan Kelalang <em class="bi-en-inline">Step 5: Stopper &amp; Invert Flask</em></span></button>`;
         } else {
-          ctrlHtml = `<button type="button" id="ss3ToDil" class="ss3-btn ss3-btn-blue">➡️ Teruskan ke Aktiviti 6.8 (Kaedah Pencairan M₁V₁ = M₂V₂)</button>`;
+          ctrlHtml = `<button type="button" id="ss3ToDil" class="ss3-btn ss3-btn-blue"><span>➡️ Teruskan ke Aktiviti 6.8 (Kaedah Pencairan M₁V₁ = M₂V₂) <em class="bi-en-inline">Proceed to Activity 6.8 (Dilution Method)</em></span></button>`;
         }
 
         actionCard.innerHTML = `
-          <h4>Prosedur Aktiviti 6.7 (Daripada Pepejal)</h4>
+          <h4>Prosedur Aktiviti 6.7 (Daripada Pepejal)<span class="bi-en">Activity 6.7 Procedure (From Solid)</span></h4>
           <div class="ss3-calc-box">
             n = MV / 1000 = (0.1 × 100) / 1000 = <strong>0.01 mol</strong><br/>
-            Jisim molar Na₂CO₃ = 2(23) + 12 + 3(16) = <strong>106 g mol⁻¹</strong><br/>
-            Jisim Na₂CO₃ = 0.01 × 106 = <strong style="color:#6ee7b7;">1.06 g</strong>
+            Jisim molar / Molar mass Na₂CO₃ = 2(23) + 12 + 3(16) = <strong>106 g mol⁻¹</strong><br/>
+            Jisim / Mass Na₂CO₃ = 0.01 × 106 = <strong style="color:#6ee7b7;">1.06 g</strong>
           </div>
           <div class="ss3-btn-stack">${ctrlHtml}</div>
         `;
@@ -517,19 +517,19 @@
             if (state.step === 0) {
               setCameraPreset("balance");
               autoHand.pulse(weighBeaker.group, 1.45, { offset: [0.10, 0.86, 0.08], rot: [0.22, 0.18, -0.24], pose: "pinch", scale: 0.72 });
-              startAnim("weigh", { kind: "info", title: "Menimbang 1.06 g Pepejal Na₂CO₃...", text: "Penimbang elektronik membaca jisim sehingga tepat 1.06 g." });
+              startAnim("weigh", { kind: "info", title: "Menimbang 1.06 g Pepejal Na₂CO₃...<span class=\"bi-en\">Weighing 1.06 g of Solid Na₂CO₃...</span>", text: "Penimbang elektronik membaca jisim sehingga tepat 1.06 g.<span class=\"bi-en\">The electronic balance reads the mass up to exactly 1.06 g.</span>" });
             } else if (state.step === 1) {
               setCameraPreset("overview");
-              startAnim("dissolve", { kind: "info", title: "Melarutkan 1.06 g Na₂CO₃ dalam Air Suling...", text: "Mengacau larutan dengan rod kaca sehingga semua pepejal melarut sepenuhnya." });
+              startAnim("dissolve", { kind: "info", title: "Melarutkan 1.06 g Na₂CO₃ dalam Air Suling...<span class=\"bi-en\">Dissolving 1.06 g of Na₂CO₃ in Distilled Water...</span>", text: "Mengacau larutan dengan rod kaca sehingga semua pepejal melarut sepenuhnya.<span class=\"bi-en\">Stirring the solution with a glass rod until all the solid dissolves completely.</span>" });
             } else if (state.step === 2) {
-              startAnim("transfer", { kind: "info", title: "Memindahkan Larutan ke Kelalang Volumetrik...", text: "Menuang larutan Na₂CO₃ melalui corong turas kaca dengan cermat." });
+              startAnim("transfer", { kind: "info", title: "Memindahkan Larutan ke Kelalang Volumetrik...<span class=\"bi-en\">Transferring Solution into Volumetric Flask...</span>", text: "Menuang larutan Na₂CO₃ melalui corong turas kaca dengan cermat.<span class=\"bi-en\">Pouring the Na₂CO₃ solution carefully through the glass filter funnel.</span>" });
             } else if (state.step === 3) {
-              startAnim("rinse", { kind: "info", title: `Membilas Bikar & Rod Kaca (Bilasan ${state.rinseCount + 1}/3)...`, text: "Menyembur air suling dengan botol pencuci dan memindahkan air bilasan supaya tiada baki Na₂CO₃ tertinggal." });
+              startAnim("rinse", { kind: "info", title: `Membilas Bikar & Rod Kaca (Bilasan ${state.rinseCount + 1}/3)...<span class="bi-en">Rinsing Beaker & Glass Rod (Rinse ${state.rinseCount + 1}/3)...</span>`, text: "Menyembur air suling dengan botol pencuci dan memindahkan air bilasan supaya tiada baki Na₂CO₃ tertinggal.<span class=\"bi-en\">Spraying distilled water from the wash bottle and transferring the rinsings so no Na₂CO₃ residue remains.</span>" });
             } else if (state.step === 4) {
-              startAnim("fill96", { kind: "info", title: "Menambah Air Suling hingga ~2 cm di Bawah Tanda Senggatan...", text: "Menanggalkan corong turas dan menzum aras mata tepat pada tanda senggatan 100 cm³." });
+              startAnim("fill96", { kind: "info", title: "Menambah Air Suling hingga ~2 cm di Bawah Tanda Senggatan...<span class=\"bi-en\">Adding Distilled Water to ~2 cm Below the Calibration Mark...</span>", text: "Menanggalkan corong turas dan menzum aras mata tepat pada tanda senggatan 100 cm³.<span class=\"bi-en\">Removing the filter funnel and zooming eye level onto the 100 cm³ calibration mark.</span>" });
             } else if (state.step === 6) {
               setCameraPreset("overview");
-              startAnim("invert", { kind: "warn", title: "Menutup Penyumbat & Menelangkupkan Kelalang Volumetrik...", text: "Menelangkupkan kelalang beberapa kali supaya kepekatan larutan seragam sepenuhnya." });
+              startAnim("invert", { kind: "warn", title: "Menutup Penyumbat & Menelangkupkan Kelalang Volumetrik...<span class=\"bi-en\">Stoppering & Inverting the Volumetric Flask...</span>", text: "Menelangkupkan kelalang beberapa kali supaya kepekatan larutan seragam sepenuhnya.<span class=\"bi-en\">Inverting the flask several times so the concentration of the solution is completely uniform.</span>" });
             }
           });
         }
@@ -544,24 +544,24 @@
           ctrlHtml = `
             <div class="ss3-input-row">
               <input id="ss3V1Input" class="ss3-input" type="number" step="0.5" placeholder="Masukkan V₁ (cm³), cth: 25" value="25" />
-              <button type="button" id="ss3CheckV1" class="ss3-btn ss3-btn-primary" style="width:auto;">Semak V₁</button>
+              <button type="button" id="ss3CheckV1" class="ss3-btn ss3-btn-primary" style="width:auto;"><span>Semak V₁ <em class="bi-en-inline">Check V₁</em></span></button>
             </div>
           `;
         } else if (state.step === 1) {
-          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}>🧪 Langkah 2: Pipet 25.0 cm³ Larutan Stok ke Kelalang Volumetrik</button>`;
+          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}><span>🧪 Langkah 2: Pipet 25.0 cm³ Larutan Stok ke Kelalang Volumetrik <em class="bi-en-inline">Step 2: Pipette 25.0 cm³ Stock Solution into Volumetric Flask</em></span></button>`;
         } else if (state.step === 2) {
-          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}>💧 Langkah 3a: Tambah Air Suling hingga 96.0 cm³ &amp; Zum Senggatan</button>`;
+          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-blue" ${busy ? "disabled" : ""}><span>💧 Langkah 3a: Tambah Air Suling hingga 96.0 cm³ &amp; Zum Senggatan <em class="bi-en-inline">Step 3a: Add Distilled Water to 96.0 cm³ &amp; Zoom Mark</em></span></button>`;
         } else if (state.step === 3) {
           const dropsLeft = Math.max(0, Math.round(100 - state.flaskVol));
-          ctrlHtml = `<button type="button" id="ss3Drop" class="ss3-btn ss3-btn-purple" ${busy ? "disabled" : ""}>🎯 Langkah 3b: Titis Air Suling (Penitis) → ${Math.min(100, state.flaskVol + 1).toFixed(1)} cm³ (Baki ${dropsLeft} titisan)</button>`;
+          ctrlHtml = `<button type="button" id="ss3Drop" class="ss3-btn ss3-btn-purple" ${busy ? "disabled" : ""}><span>🎯 Langkah 3b: Titis Air Suling (Penitis) → ${Math.min(100, state.flaskVol + 1).toFixed(1)} cm³ (Baki ${dropsLeft} titisan) <em class="bi-en-inline">Step 3b: Add Dropwise (Dropper) • ${dropsLeft} drops left</em></span></button>`;
         } else if (state.step === 4) {
-          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-primary" ${busy ? "disabled" : ""}>🔄 Langkah 4: Tutup Penyumbat &amp; Telangkupkan Kelalang</button>`;
+          ctrlHtml = `<button type="button" id="ss3Go" class="ss3-btn ss3-btn-primary" ${busy ? "disabled" : ""}><span>🔄 Langkah 4: Tutup Penyumbat &amp; Telangkupkan Kelalang <em class="bi-en-inline">Step 4: Stopper &amp; Invert Flask</em></span></button>`;
         } else {
-          ctrlHtml = `<div class="ss3-alert success"><strong>🏆 Aktiviti 6.8 Selesai!</strong> 100.0 cm³ larutan piawai Na₂CO₃ 0.25 mol dm⁻³ berjaya disediakan melalui kaedah pencairan!</div>`;
+          ctrlHtml = `<div class="ss3-alert success"><strong>🏆 Aktiviti 6.8 Selesai! <em class="bi-en-inline">Activity 6.8 Complete!</em></strong> 100.0 cm³ larutan piawai Na₂CO₃ 0.25 mol dm⁻³ berjaya disediakan melalui kaedah pencairan!<span class="bi-en">100.0 cm³ of 0.25 mol dm⁻³ Na₂CO₃ standard solution has been successfully prepared via the dilution method!</span></div>`;
         }
 
         actionCard.innerHTML = `
-          <h4>Prosedur Aktiviti 6.8 (Kaedah Pencairan)</h4>
+          <h4>Prosedur Aktiviti 6.8 (Kaedah Pencairan)<span class="bi-en">Activity 6.8 Procedure (Dilution Method)</span></h4>
           <div class="ss3-calc-box">
             M₁V₁ = M₂V₂<br/>
             (1.0 mol dm⁻³) × V₁ = (0.25 mol dm⁻³) × 100.0 cm³<br/>
@@ -577,10 +577,10 @@
             const val = parseFloat(inp.value);
             if (Math.abs(val - 25.0) < 0.05) {
               state.step = 1;
-              state.feedback = { kind: "success", title: "✅ Tepat! V₁ = 25.0 cm³", text: "Sekarang gunakan pipet 25.0 cm³ untuk menyedut dan memindahkan 25.0 cm³ larutan stok 1.0 M ke dalam kelalang volumetrik." };
+              state.feedback = { kind: "success", title: "✅ Tepat! V₁ = 25.0 cm³<span class=\"bi-en\">Correct! V₁ = 25.0 cm³</span>", text: "Sekarang gunakan pipet 25.0 cm³ untuk menyedut dan memindahkan 25.0 cm³ larutan stok 1.0 M ke dalam kelalang volumetrik.<span class=\"bi-en\">Now use the 25.0 cm³ pipette to draw and transfer 25.0 cm³ of 1.0 M stock solution into the volumetric flask.</span>" };
               renderUI();
             } else {
-              state.feedback = { kind: "warn", title: "Semak Semula Pengiraan M₁V₁ = M₂V₂", text: "Petunjuk: V₁ = (0.25 × 100) ÷ 1.0 = 25.0 cm³. Cuba masukkan 25." };
+              state.feedback = { kind: "warn", title: "Semak Semula Pengiraan M₁V₁ = M₂V₂<span class=\"bi-en\">Recheck M₁V₁ = M₂V₂ Calculation</span>", text: "Petunjuk: V₁ = (0.25 × 100) ÷ 1.0 = 25.0 cm³. Cuba masukkan 25.<span class=\"bi-en\">Hint: V₁ = (0.25 × 100) ÷ 1.0 = 25.0 cm³. Try entering 25.</span>" };
               renderUI();
             }
           });
@@ -589,12 +589,12 @@
         if (goBtn) {
           goBtn.addEventListener("click", () => {
             if (state.step === 1) {
-              startAnim("pipette", { kind: "info", title: "Menyedut & Memindahkan 25.0 cm³ Larutan Stok...", text: "Pipet 25.0 cm³ (telah dibilas dengan larutan stok, bukan air suling) memindahkan 25.0 cm³ larutan stok ke kelalang volumetrik." });
+              startAnim("pipette", { kind: "info", title: "Menyedut & Memindahkan 25.0 cm³ Larutan Stok...<span class=\"bi-en\">Pipetting & Transferring 25.0 cm³ of Stock Solution...</span>", text: "Pipet 25.0 cm³ (telah dibilas dengan larutan stok, bukan air suling) memindahkan 25.0 cm³ larutan stok ke kelalang volumetrik.<span class=\"bi-en\">The 25.0 cm³ pipette (rinsed with stock solution, not distilled water) transfers 25.0 cm³ of stock solution into the volumetric flask.</span>" });
             } else if (state.step === 2) {
-              startAnim("fill96", { kind: "info", title: "Menambah Air Suling hingga 96.0 cm³...", text: "Botol pencuci mengisi air suling hampir ke tanda senggatan lalu menzum tepat pada leher kelalang." });
+              startAnim("fill96", { kind: "info", title: "Menambah Air Suling hingga 96.0 cm³...<span class=\"bi-en\">Adding Distilled Water up to 96.0 cm³...</span>", text: "Botol pencuci mengisi air suling hampir ke tanda senggatan lalu menzum tepat pada leher kelalang.<span class=\"bi-en\">The wash bottle fills distilled water close to the calibration mark then zooms onto the flask neck.</span>" });
             } else if (state.step === 4) {
               setCameraPreset("overview");
-              startAnim("invert", { kind: "warn", title: "Menutup Penyumbat & Menelangkupkan Kelalang...", text: "Menelangkupkan kelalang beberapa kali untuk menyebatikan kepekatan larutan cair 0.25 mol dm⁻³." });
+              startAnim("invert", { kind: "warn", title: "Menutup Penyumbat & Menelangkupkan Kelalang...<span class=\"bi-en\">Stoppering & Inverting the Flask...</span>", text: "Menelangkupkan kelalang beberapa kali untuk menyebatikan kepekatan larutan cair 0.25 mol dm⁻³.<span class=\"bi-en\">Inverting the flask several times to make the concentration of the 0.25 mol dm⁻³ diluted solution uniform.</span>" });
             }
           });
         }
@@ -605,13 +605,13 @@
       if (state.completed.solid || state.completed.dilution) {
         summarySlot.innerHTML = `
           <div class="ss3-summary">
-            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Langkah Berjaga-jaga Wajib SPM — Penyediaan Larutan Piawai (SP 6.6.2)</strong>
+            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Langkah Berjaga-jaga Wajib SPM — Penyediaan Larutan Piawai (SP 6.6.2)<span class="bi-en">Compulsory SPM Precautions — Preparation of Standard Solution</span></strong>
             <div style="font-size:0.76rem;color:#cbd5e1;line-height:1.56;margin-top:6px;">
-              1. <strong>Bilas bikar &amp; rod kaca sekurang-kurangnya 3 kali:</strong> Memastikan <em>semua</em> jisim pepejal terlarut (1.06 g Na₂CO₃) dipindahkan ke dalam kelalang volumetrik tanpa kehilangan mol.<br/>
-              2. <strong>Gunakan penitis apabila hampir tanda senggatan:</strong> Mengelakkan isi padu melebihi tanda senggatan 100 cm³ (jika melebihi, larutan menjadi terlalu cair dan mesti diulang dari awal).<br/>
-              3. <strong>Aras mata sejajar dasar meniskus cekung:</strong> Mengelakkan ralat paralaks semasa membaca tanda senggatan.<br/>
-              4. <strong>Telangkupkan kelalang bertutup beberapa kali:</strong> Menghasilkan larutan piawai yang homogen (kepekatan sekata di seluruh larutan).<br/>
-              5. <strong>Kaedah pencairan (Aktiviti 6.8):</strong> <em>Bilas pipet 25.0 cm³ dengan larutan stok (bukan air suling) sebelum menyedut larutan stok</em> supaya kepekatan larutan stok tidak tercair.
+              1. <strong>Bilas bikar &amp; rod kaca sekurang-kurangnya 3 kali <em class="bi-en-inline">Rinse beaker &amp; glass rod at least 3 times</em>:</strong> Memastikan <em>semua</em> jisim pepejal terlarut (1.06 g Na₂CO₃) dipindahkan ke dalam kelalang volumetrik tanpa kehilangan mol.<span class="bi-en">Ensures <em>all</em> mass of dissolved solid (1.06 g Na₂CO₃) is transferred into the volumetric flask without loss of moles.</span>
+              2. <strong>Gunakan penitis apabila hampir tanda senggatan <em class="bi-en-inline">Use a dropper near the calibration mark</em>:</strong> Mengelakkan isi padu melebihi tanda senggatan 100 cm³ (jika melebihi, larutan menjadi terlalu cair dan mesti diulang dari awal).<span class="bi-en">Prevents the volume from exceeding the 100 cm³ calibration mark (if exceeded, the solution becomes too dilute and must be repeated from scratch).</span>
+              3. <strong>Aras mata sejajar dasar meniskus cekung <em class="bi-en-inline">Eye level aligned with the bottom of concave meniscus</em>:</strong> Mengelakkan ralat paralaks semasa membaca tanda senggatan.<span class="bi-en">Avoids parallax error when reading the calibration mark.</span>
+              4. <strong>Telangkupkan kelalang bertutup beberapa kali <em class="bi-en-inline">Invert the stoppered flask several times</em>:</strong> Menghasilkan larutan piawai yang homogen (kepekatan sekata di seluruh larutan).<span class="bi-en">Produces a homogeneous standard solution (uniform concentration throughout the solution).</span>
+              5. <strong>Kaedah pencairan (Aktiviti 6.8) <em class="bi-en-inline">Dilution method (Activity 6.8)</em>:</strong> <em>Bilas pipet 25.0 cm³ dengan larutan stok (bukan air suling) sebelum menyedut larutan stok</em> supaya kepekatan larutan stok tidak tercair.<span class="bi-en"><em>Rinse the 25.0 cm³ pipette with stock solution (not distilled water) before drawing stock solution</em> so the stock solution is not diluted.</span>
             </div>
           </div>
         `;
@@ -646,7 +646,7 @@
             balance.setMass(1.06);
             state.animKind = "none";
             state.step = 1;
-            state.feedback = { kind: "success", title: "1.06 g Pepejal Na₂CO₃ Selesai Ditimbang!", text: "Klik Langkah 2 untuk menambah air suling dan melarutkan pepejal menggunakan rod kaca." };
+            state.feedback = { kind: "success", title: "1.06 g Pepejal Na₂CO₃ Selesai Ditimbang!<span class=\"bi-en\">1.06 g of Solid Na₂CO₃ Weighed!</span>", text: "Klik Langkah 2 untuk menambah air suling dan melarutkan pepejal menggunakan rod kaca.<span class=\"bi-en\">Click Step 2 to add distilled water and dissolve the solid using the glass rod.</span>" };
             renderUI();
           }
         } else if (state.animKind === "dissolve") {
@@ -693,7 +693,7 @@
             saltPowder.visible = false;
             state.animKind = "none";
             state.step = 2;
-            state.feedback = { kind: "success", title: "Pepejal Na₂CO₃ Larut Sepenuhnya!", text: "Klik Langkah 3a untuk memindahkan larutan melalui corong turas ke dalam kelalang volumetrik 100 cm³." };
+            state.feedback = { kind: "success", title: "Pepejal Na₂CO₃ Larut Sepenuhnya!<span class=\"bi-en\">Solid Na₂CO₃ Dissolved Completely!</span>", text: "Klik Langkah 3a untuk memindahkan larutan melalui corong turas ke dalam kelalang volumetrik 100 cm³.<span class=\"bi-en\">Click Step 3a to transfer the solution through the filter funnel into the 100 cm³ volumetric flask.</span>" };
             renderUI();
           }
         } else if (state.animKind === "transfer") {
@@ -721,7 +721,7 @@
             volFlask.setVolumeCm3(40.0, solColor);
             state.animKind = "none";
             state.step = 3;
-            state.feedback = { kind: "info", title: "Larutan Dipindahkan — Sekarang Bilas Bikar & Rod Kaca 3 Kali!", text: "Gunakan botol pencuci air suling untuk membilas bikar dan memindahkan air bilasan ke kelalang volumetrik (3 kali)." };
+            state.feedback = { kind: "info", title: "Larutan Dipindahkan — Sekarang Bilas Bikar & Rod Kaca 3 Kali!<span class=\"bi-en\">Solution Transferred — Now Rinse Beaker & Glass Rod 3 Times!</span>", text: "Gunakan botol pencuci air suling untuk membilas bikar dan memindahkan air bilasan ke kelalang volumetrik (3 kali).<span class=\"bi-en\">Use the distilled water wash bottle to rinse the beaker and transfer the rinsings into the volumetric flask (3 times).</span>" };
             renderUI();
           }
         } else if (state.animKind === "rinse") {
@@ -775,9 +775,9 @@
             state.animKind = "none";
             if (state.rinseCount >= 3) {
               state.step = 4;
-              state.feedback = { kind: "success", title: "✅ Bilasan 3/3 Selesai! Semua Na₂CO₃ Berjaya Dipindahkan.", text: "Sekarang tambah air suling dengan botol pencuci sehingga 96.0 cm³ (~2 cm di bawah tanda senggatan)." };
+              state.feedback = { kind: "success", title: "✅ Bilasan 3/3 Selesai! Semua Na₂CO₃ Berjaya Dipindahkan.<span class=\"bi-en\">Rinse 3/3 Complete! All Na₂CO₃ Transferred.</span>", text: "Sekarang tambah air suling dengan botol pencuci sehingga 96.0 cm³ (~2 cm di bawah tanda senggatan).<span class=\"bi-en\">Now add distilled water with the wash bottle up to 96.0 cm³ (~2 cm below the calibration mark).</span>" };
             } else {
-              state.feedback = { kind: "info", title: `Bilasan ${state.rinseCount}/3 Selesai!`, text: `Teruskan bilasan ke-${state.rinseCount + 1}/3 untuk memastikan tiada baki garam tertinggal.` };
+              state.feedback = { kind: "info", title: `Bilasan ${state.rinseCount}/3 Selesai!<span class="bi-en">Rinse ${state.rinseCount}/3 Complete!</span>`, text: `Teruskan bilasan ke-${state.rinseCount + 1}/3 untuk memastikan tiada baki garam tertinggal.<span class="bi-en">Proceed with rinse ${state.rinseCount + 1}/3 to ensure no salt residue remains.</span>` };
             }
             renderUI();
           }
@@ -830,7 +830,7 @@
             volFlask.setVolumeCm3(25.0, dilColor);
             state.animKind = "none";
             state.step = 2;
-            state.feedback = { kind: "success", title: "25.0 cm³ Larutan Stok Dipipet ke Kelalang Volumetrik!", text: "Sekarang tambah air suling dengan botol pencuci hingga 96.0 cm³ (~2 cm di bawah tanda senggatan)." };
+            state.feedback = { kind: "success", title: "25.0 cm³ Larutan Stok Dipipet ke Kelalang Volumetrik!<span class=\"bi-en\">25.0 cm³ of Stock Solution Pipetted into Volumetric Flask!</span>", text: "Sekarang tambah air suling dengan botol pencuci hingga 96.0 cm³ (~2 cm di bawah tanda senggatan).<span class=\"bi-en\">Now add distilled water with the wash bottle up to 96.0 cm³ (~2 cm below the calibration mark).</span>" };
             renderUI();
           }
         } else if (state.animKind === "fill96") {
@@ -858,7 +858,7 @@
             state.animKind = "none";
             state.step = state.mode === "solid" ? 5 : 3;
             setCameraPreset("meniscus");
-            state.feedback = { kind: "warn", title: "🎯 Zum Tanda Senggatan (96.0 cm³) — Gunakan Penitis!", text: "Klik butang Penitis untuk menambah air suling titis demi titis sehingga dasar meniskus cekung tepat pada garis 100.0 cm³." };
+            state.feedback = { kind: "warn", title: "🎯 Zum Tanda Senggatan (96.0 cm³) — Gunakan Penitis!<span class=\"bi-en\">Zoom Calibration Mark (96.0 cm³) — Use the Dropper!</span>", text: "Klik butang Penitis untuk menambah air suling titis demi titis sehingga dasar meniskus cekung tepat pada garis 100.0 cm³.<span class=\"bi-en\">Click the Dropper button to add distilled water dropwise until the bottom of the concave meniscus aligns with the 100.0 cm³ mark.</span>" };
             renderUI();
           }
         } else if (state.animKind === "dropper1ml") {
@@ -875,7 +875,7 @@
             if (targetV >= 100.0) {
               dropper.dropperGroup.position.set(0, 1.08, 0);
               state.step = state.mode === "solid" ? 6 : 4;
-              state.feedback = { kind: "success", title: "✅ TEPAT 100.0 cm³! Dasar Meniskus Sejajar Tanda Senggatan.", text: "Sekarang tutup kelalang volumetrik dengan penyumbat dan telangkupkan beberapa kali untuk menyebatikan larutan." };
+              state.feedback = { kind: "success", title: "✅ TEPAT 100.0 cm³! Dasar Meniskus Sejajar Tanda Senggatan.<span class=\"bi-en\">EXACTLY 100.0 cm³! Bottom of Meniscus Aligned with Calibration Mark.</span>", text: "Sekarang tutup kelalang volumetrik dengan penyumbat dan telangkupkan beberapa kali untuk menyebatikan larutan.<span class=\"bi-en\">Now stopper the volumetric flask and invert it several times to homogenise the solution.</span>" };
             }
             renderUI();
           }
@@ -892,11 +892,11 @@
             if (state.mode === "solid") {
               state.step = 7;
               state.completed.solid = true;
-              state.feedback = { kind: "success", title: "🏆 Larutan Piawai 100.0 cm³ Na₂CO₃ 0.1 mol dm⁻³ Selesai!", text: "Larutan telah sebati sepenuhnya. Cuba jalankan Aktiviti 6.8 (Kaedah Pencairan M₁V₁ = M₂V₂)!" };
+              state.feedback = { kind: "success", title: "🏆 Larutan Piawai 100.0 cm³ Na₂CO₃ 0.1 mol dm⁻³ Selesai!<span class=\"bi-en\">100.0 cm³ of 0.1 mol dm⁻³ Na₂CO₃ Standard Solution Complete!</span>", text: "Larutan telah sebati sepenuhnya. Cuba jalankan Aktiviti 6.8 (Kaedah Pencairan M₁V₁ = M₂V₂)!<span class=\"bi-en\">The solution is completely homogeneous. Try Activity 6.8 (Dilution Method M₁V₁ = M₂V₂)!</span>" };
             } else {
               state.step = 5;
               state.completed.dilution = true;
-              state.feedback = { kind: "success", title: "🏆 Larutan Piawai 100.0 cm³ Na₂CO₃ 0.25 mol dm⁻³ Selesai!", text: "Kaedah pencairan (M₁V₁ = M₂V₂) berjaya dilengkapkan dengan tepat!" };
+              state.feedback = { kind: "success", title: "🏆 Larutan Piawai 100.0 cm³ Na₂CO₃ 0.25 mol dm⁻³ Selesai!<span class=\"bi-en\">100.0 cm³ of 0.25 mol dm⁻³ Na₂CO₃ Standard Solution Complete!</span>", text: "Kaedah pencairan (M₁V₁ = M₂V₂) berjaya dilengkapkan dengan tepat!<span class=\"bi-en\">The dilution method (M₁V₁ = M₂V₂) has been completed accurately!</span>" };
             }
             renderUI();
           }
@@ -904,7 +904,7 @@
       }
 
       // HUD
-      hudK.textContent = state.flaskVol >= 99.95 ? "MENISKUS TEPAT!" : "ISI PADU KELALANG";
+      hudK.textContent = state.flaskVol >= 99.95 ? "MENISKUS TEPAT / MENISCUS ALIGNED!" : "ISI PADU KELALANG / FLASK VOLUME";
       hudV.textContent = `${state.flaskVol.toFixed(1)} cm³ / 100.0 cm³`;
 
       if (camLerp) {

@@ -21,49 +21,69 @@
   // Konfigurasi 5 Tabung Uji (P–T mengikut KSSM SP 9.6.2 Eksperimen 1E)
   const TUBES_DATA = [
     {
-      code: "P", x: -1.68, metal: "Mg", metalName: "Magnesium (Mg)", e0: "−2.38 V",
+      code: "P", x: -1.68, metal: "Mg", metalName: "Magnesium (Mg)", metalNameEn: "Magnesium (Mg)", e0: "−2.38 V",
       coilHex: 0xe2e8f0, label: "P: Fe+Mg", border: "#34d399",
       blueIntensity: 0.0, pinkIntensity: 0.96,
-      blueText: "Tiada", pinkText: "Tinggi (Merah jambu pekat)",
+      blueText: "Tiada", blueTextEn: "None",
+      pinkText: "Tinggi (Merah jambu pekat)", pinkTextEn: "High (Dark pink)",
       effect: "Pengaratan besi DICEGAH (Perlindungan Logam Korban)",
+      effectEn: "Rusting of iron is PREVENTED (Sacrificial Metal Protection)",
       oxEq: "Mg(p) → Mg²⁺(ak) + 2e⁻ (Mg teroksida menggantikan Fe)",
-      redEq: "O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)"
+      oxEqEn: "Mg(s) → Mg²⁺(aq) + 2e⁻ (Mg is oxidised instead of Fe)",
+      redEq: "O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)",
+      redEqEn: "O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)"
     },
     {
-      code: "Q", x: -0.84, metal: "Zn", metalName: "Zink (Zn)", e0: "−0.76 V",
+      code: "Q", x: -0.84, metal: "Zn", metalName: "Zink (Zn)", metalNameEn: "Zinc (Zn)", e0: "−0.76 V",
       coilHex: 0x94a3b8, label: "Q: Fe+Zn", border: "#34d399",
       blueIntensity: 0.0, pinkIntensity: 0.88,
-      blueText: "Tiada", pinkText: "Tinggi (Merah jambu pekat)",
+      blueText: "Tiada", blueTextEn: "None",
+      pinkText: "Tinggi (Merah jambu pekat)", pinkTextEn: "High (Dark pink)",
       effect: "Pengaratan besi DICEGAH (Perlindungan Logam Korban)",
+      effectEn: "Rusting of iron is PREVENTED (Sacrificial Metal Protection)",
       oxEq: "Zn(p) → Zn²⁺(ak) + 2e⁻ (Zn teroksida menggantikan Fe)",
-      redEq: "O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)"
+      oxEqEn: "Zn(s) → Zn²⁺(aq) + 2e⁻ (Zn is oxidised instead of Fe)",
+      redEq: "O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)",
+      redEqEn: "O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)"
     },
     {
-      code: "R", x: 0.0, metal: "Sn", metalName: "Stanum / Timah (Sn)", e0: "−0.14 V",
+      code: "R", x: 0.0, metal: "Sn", metalName: "Stanum / Timah (Sn)", metalNameEn: "Tin (Sn)", e0: "−0.14 V",
       coilHex: 0xd6d3d1, label: "R: Fe+Sn", border: "#fb7185",
       blueIntensity: 0.86, pinkIntensity: 0.25,
-      blueText: "Tinggi (Biru tua pekat)", pinkText: "Sedikit di sekitar Sn",
+      blueText: "Tinggi (Biru tua pekat)", blueTextEn: "High (Deep dark blue)",
+      pinkText: "Sedikit di sekitar Sn", pinkTextEn: "Slight around Sn",
       effect: "Pengaratan besi DIPERCEPAT",
+      effectEn: "Rusting of iron is ACCELERATED",
       oxEq: "Fe(p) → Fe²⁺(ak) + 2e⁻ (Fe lebih mudah teroksida daripada Sn)",
-      redEq: "O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)"
+      oxEqEn: "Fe(s) → Fe²⁺(aq) + 2e⁻ (Fe is more easily oxidised than Sn)",
+      redEq: "O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)",
+      redEqEn: "O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)"
     },
     {
-      code: "S", x: 0.84, metal: "Cu", metalName: "Kuprum (Cu)", e0: "+0.34 V",
+      code: "S", x: 0.84, metal: "Cu", metalName: "Kuprum (Cu)", metalNameEn: "Copper (Cu)", e0: "+0.34 V",
       coilHex: 0xd97706, label: "S: Fe+Cu", border: "#f43f5e",
       blueIntensity: 1.0, pinkIntensity: 0.28,
-      blueText: "Sangat tinggi (Biru tua sangat pekat)", pinkText: "Sedikit di sekitar Cu",
+      blueText: "Sangat tinggi (Biru tua sangat pekat)", blueTextEn: "Very high (Very deep dark blue)",
+      pinkText: "Sedikit di sekitar Cu", pinkTextEn: "Slight around Cu",
       effect: "Pengaratan besi SANGAT DIPERCEPAT",
+      effectEn: "Rusting of iron is GREATLY ACCELERATED",
       oxEq: "Fe(p) → Fe²⁺(ak) + 2e⁻ (Fe jauh lebih elektropositif daripada Cu)",
-      redEq: "O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)"
+      oxEqEn: "Fe(s) → Fe²⁺(aq) + 2e⁻ (Fe is much more electropositive than Cu)",
+      redEq: "O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)",
+      redEqEn: "O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)"
     },
     {
-      code: "T", x: 1.68, metal: null, metalName: "Tiada (Kawalan)", e0: "Fe: −0.44 V",
-      coilHex: null, label: "T: Kawalan", border: "#38bdf8",
+      code: "T", x: 1.68, metal: null, metalName: "Tiada (Kawalan)", metalNameEn: "None (Control)", e0: "Fe: −0.44 V",
+      coilHex: null, label: "T: Kawalan/Ctrl", border: "#38bdf8",
       blueIntensity: 0.36, pinkIntensity: 0.30,
-      blueText: "Sedikit tompok biru tua", pinkText: "Sedikit tompok merah jambu",
+      blueText: "Sedikit tompok biru tua", blueTextEn: "Slight dark blue spots",
+      pinkText: "Sedikit tompok merah jambu", pinkTextEn: "Slight pink spots",
       effect: "Pengaratan perlahan (Kawalan)",
+      effectEn: "Slow rusting (Control)",
       oxEq: "Fe(p) → Fe²⁺(ak) + 2e⁻",
-      redEq: "O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)"
+      oxEqEn: "Fe(s) → Fe²⁺(aq) + 2e⁻",
+      redEq: "O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)",
+      redEqEn: "O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)"
     }
   ];
 
@@ -265,7 +285,7 @@
   function mountRustingLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="r3d-shell"><div class="r3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui. Sila muat semula halaman (Ctrl+F5).</div></div>`;
+      container.innerHTML = `<div class="r3d-shell"><div class="r3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui. Sila muat semula halaman (Ctrl+F5).<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found. Please reload the page (Ctrl+F5).</span></div></div>`;
       return () => {};
     }
 
@@ -291,38 +311,38 @@
         <div class="r3d-header">
           <div>
             <div class="r3d-badges">
-              <span class="r3d-pill">Eksperimen Wajib T5 Bab 1 • 3D (SP 9.6.2)</span>
-              <span id="r3StepBadge" class="r3d-step-pill">Langkah 1 / 5</span>
+              <span class="r3d-pill">Eksperimen Wajib T5 Bab 1 • 3D (SP 9.6.2) <em class="bi-en-inline">Compulsory Exp F5 Ch 1 (LS 9.6.2)</em></span>
+              <span id="r3StepBadge" class="r3d-step-pill">Langkah 1 / 5 <em class="bi-en-inline">Step 1 / 5</em></span>
             </div>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kesan Logam Lain (Mg, Zn, Sn, Cu) terhadap Pengaratan Besi</h3>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kesan Logam Lain (Mg, Zn, Sn, Cu) terhadap Pengaratan Besi<span class="bi-en">Effect of Other Metals (Mg, Zn, Sn, Cu) on Rusting of Iron</span></h3>
           </div>
           <div class="r3d-cam-bar">
-            <button type="button" class="r3d-cam-btn active" data-cam="rack">🧪 Pandangan Rak (P–T)</button>
-            <button type="button" class="r3d-cam-btn" data-cam="protect">🛡️ Zum Tabung P &amp; Q (Perlindungan)</button>
-            <button type="button" class="r3d-cam-btn" data-cam="rust">🔥 Zum Tabung R &amp; S (Pengaratan)</button>
+            <button type="button" class="r3d-cam-btn active" data-cam="rack">🧪 Pandangan Rak (P–T) <em class="bi-en-inline">Rack View</em></button>
+            <button type="button" class="r3d-cam-btn" data-cam="protect">🛡️ Zum Tabung P &amp; Q <em class="bi-en-inline">Protection</em></button>
+            <button type="button" class="r3d-cam-btn" data-cam="rust">🔥 Zum Tabung R &amp; S <em class="bi-en-inline">Rusting</em></button>
           </div>
         </div>
 
         <div class="r3d-stepper" id="r3Stepper">
-          <div class="r3d-chip active" data-s="1"><span class="n">1</span><span>Gosok Paku</span></div>
-          <div class="r3d-chip" data-s="2"><span class="n">2</span><span>Lilit &amp; Masuk</span></div>
-          <div class="r3d-chip" data-s="3"><span class="n">3</span><span>Agar-agar</span></div>
-          <div class="r3d-chip" data-s="4"><span class="n">4</span><span>Selang 24 Jam</span></div>
-          <div class="r3d-chip" data-s="5"><span class="n">5</span><span>Jadual SPM</span></div>
+          <div class="r3d-chip active" data-s="1"><span class="n">1</span><span>Gosok Paku <em class="bi-en-inline">Clean Nails</em></span></div>
+          <div class="r3d-chip" data-s="2"><span class="n">2</span><span>Lilit &amp; Masuk <em class="bi-en-inline">Coil &amp; Insert</em></span></div>
+          <div class="r3d-chip" data-s="3"><span class="n">3</span><span>Agar-agar <em class="bi-en-inline">Agar</em></span></div>
+          <div class="r3d-chip" data-s="4"><span class="n">4</span><span>Selang 24 Jam <em class="bi-en-inline">24 Hrs</em></span></div>
+          <div class="r3d-chip" data-s="5"><span class="n">5</span><span>Jadual SPM <em class="bi-en-inline">SPM Table</em></span></div>
         </div>
 
         <div class="r3d-grid">
           <div>
             <div class="r3d-stage" id="r3StageWrap">
               <div class="r3d-hud">
-                <div class="r3d-hud-k" id="r3HudK">⏱ TEMPOH EKSPERIMEN</div>
-                <div class="r3d-hud-v" id="r3HudV">0.0 / 24.0 Jam</div>
+                <div class="r3d-hud-k" id="r3HudK">⏱ TEMPOH / DURATION</div>
+                <div class="r3d-hud-v" id="r3HudV">0.0 / 24.0 Jam / hrs</div>
               </div>
-              <div class="r3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik kertas pasir atau bikar agar-agar dalam ruang 3D</div>
+              <div class="r3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik kertas pasir atau bikar agar-agar dalam ruang 3D <em class="bi-en-inline">Drag to orbit • Scroll/Pinch to zoom • Click sandpaper or agar beaker in 3D</em></div>
             </div>
             <div class="r3d-legend">
-              <span><i class="r3d-dot" style="background:#1d4ed8;"></i><strong>Tompok Biru Tua:</strong> Kehadiran ion <strong>Fe²⁺</strong> (K₃[Fe(CN)₆]) → Besi berkarat</span>
-              <span><i class="r3d-dot" style="background:#ec4899;"></i><strong>Warna Merah Jambu:</strong> Kehadiran ion <strong>OH⁻</strong> (Fenolftalein) → Penurunan O₂</span>
+              <span><i class="r3d-dot" style="background:#1d4ed8;"></i><strong>Tompok Biru Tua:</strong> Kehadiran ion <strong>Fe²⁺</strong> (K₃[Fe(CN)₆]) → Besi berkarat <em class="bi-en-inline">Dark Blue Spots: Fe²⁺ ions → Iron rusts</em></span>
+              <span><i class="r3d-dot" style="background:#ec4899;"></i><strong>Warna Merah Jambu:</strong> Kehadiran ion <strong>OH⁻</strong> (Fenolftalein) → Penurunan O₂ <em class="bi-en-inline">Pink Colour: OH⁻ ions → O₂ reduction</em></span>
             </div>
           </div>
 
@@ -331,16 +351,16 @@
             <div class="r3d-card" id="r3ActionCard"></div>
             <div class="r3d-card">
               <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-                <h4 style="margin:0;font-size:0.84rem;color:#fde68a;">RINGKASAN TABUNG UJI P – T</h4>
-                <button type="button" id="r3ResetBtn" class="r3d-btn r3d-btn-ghost">🔄 Set Semula</button>
+                <h4 style="margin:0;font-size:0.84rem;color:#fde68a;">RINGKASAN TABUNG UJI P – T <em class="bi-en-inline">TEST TUBES P – T SUMMARY</em></h4>
+                <button type="button" id="r3ResetBtn" class="r3d-btn r3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
               </div>
               <table class="r3d-table">
                 <thead>
                   <tr>
-                    <th>Tabung</th>
-                    <th>Pasangan</th>
-                    <th>Biru (Fe²⁺)</th>
-                    <th>Merah Jambu (OH⁻)</th>
+                    <th>Tabung<span class="bi-en">Tube</span></th>
+                    <th>Pasangan<span class="bi-en">Pair</span></th>
+                    <th>Biru (Fe²⁺)<span class="bi-en">Blue</span></th>
+                    <th>Merah Jambu (OH⁻)<span class="bi-en">Pink</span></th>
                   </tr>
                 </thead>
                 <tbody id="r3MiniBody"></tbody>
@@ -552,14 +572,14 @@
     scene.add(sandpaper);
 
     // 5. Bikar Larutan Agar-agar Panas + Penunjuk (Reuse Beaker daripada ApparatusLibrary)
-    const agarBeaker = APP.createBeaker("Agar-agar", "K₃Fe(CN)₆+Fenol.", 0xfef08a);
+    const agarBeaker = APP.createBeaker("Agar / Agar-agar", "K₃Fe(CN)₆+Phenol.", 0xfef08a);
     const BEAKER_HOME = new THREE.Vector3(2.82, 0.0, 0.38);
     agarBeaker.group.position.copy(BEAKER_HOME);
     agarBeaker.setLiquidState(0.82, new THREE.Color(0xfef08a), 0.52);
     scene.add(agarBeaker.group);
 
     // 6. Papan Label 3D untuk Kertas Pasir & Bikar Agar-agar Panas
-    const sandpaperSign = APP.createLabelSign("Kertas Pasir", "Singkir Lapisan Oksida", {
+    const sandpaperSign = APP.createLabelSign("Kertas Pasir / Sandpaper", "Singkir Oksida / Remove Oxide", {
       width: 1.16,
       height: 0.34,
       borderColor: "#f59e0b"
@@ -568,7 +588,7 @@
     sandpaperSign.mesh.rotation.x = -0.45;
     scene.add(sandpaperSign.mesh);
 
-    const agarSign = APP.createLabelSign("Agar-agar Panas", "K₃[Fe(CN)₆] + Fenolftalein", {
+    const agarSign = APP.createLabelSign("Agar Panas / Hot Agar", "K₃[Fe(CN)₆] + Phenolphthalein", {
       width: 1.46,
       height: 0.38,
       borderColor: "#facc15"
@@ -633,9 +653,9 @@
       miniBody.innerHTML = TUBES_DATA.map((td) => `
         <tr>
           <td><strong>${td.code}</strong></td>
-          <td>${td.metal ? `Fe + ${td.metal}` : "Fe sahaja"}</td>
-          <td style="color:${done && td.blueIntensity > 0.2 ? "#60a5fa" : "#94a3b8"};">${done ? td.blueText : "—"}</td>
-          <td style="color:${done && td.pinkIntensity > 0.5 ? "#f472b6" : "#94a3b8"};">${done ? td.pinkText : "—"}</td>
+          <td>${td.metal ? `Fe + ${td.metal}` : `Fe sahaja <em class="bi-en-inline">Fe only</em>`}</td>
+          <td style="color:${done && td.blueIntensity > 0.2 ? "#60a5fa" : "#94a3b8"};">${done ? `${td.blueText}<span class="bi-en">${td.blueTextEn}</span>` : "—"}</td>
+          <td style="color:${done && td.pinkIntensity > 0.5 ? "#f472b6" : "#94a3b8"};">${done ? `${td.pinkText}<span class="bi-en">${td.pinkTextEn}</span>` : "—"}</td>
         </tr>
       `).join("");
     }
@@ -648,39 +668,40 @@
       analysisSlot.innerHTML = `
         <div class="r3d-analysis">
           <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
-            <h4 style="margin:0;color:#6ee7b7;font-size:0.96rem;">✅ Jadual Pemerhatian, Inferens &amp; Persamaan Setengah (KSSM SP 9.6.2)</h4>
-            <span class="r3d-step-pill">Eksperimen Lengkap • 24 Jam</span>
+            <h4 style="margin:0;color:#6ee7b7;font-size:0.96rem;">✅ Jadual Pemerhatian, Inferens &amp; Persamaan Setengah (KSSM SP 9.6.2)<span class="bi-en">Observation, Inference &amp; Half-Equations Table (KSSM LS 9.6.2)</span></h4>
+            <span class="r3d-step-pill">Eksperimen Lengkap • 24 Jam <em class="bi-en-inline">Experiment Complete • 24 Hrs</em></span>
           </div>
           <table class="r3d-table">
             <thead>
               <tr>
-                <th>Tabung &amp; Logam</th>
-                <th>Pemerhatian (24 Jam)</th>
-                <th>Kesan ke atas Pengaratan Besi</th>
-                <th>Persamaan Setengah Pengoksidaan &amp; Penurunan</th>
+                <th>Tabung &amp; Logam<span class="bi-en">Tube &amp; Metal</span></th>
+                <th>Pemerhatian (24 Jam)<span class="bi-en">Observation (24 Hours)</span></th>
+                <th>Kesan ke atas Pengaratan Besi<span class="bi-en">Effect on Rusting of Iron</span></th>
+                <th>Persamaan Setengah Pengoksidaan &amp; Penurunan<span class="bi-en">Oxidation &amp; Reduction Half-Equations</span></th>
               </tr>
             </thead>
             <tbody>
               ${TUBES_DATA.map((td) => `
                 <tr>
-                  <td><strong>${td.code}: ${td.metal ? `Fe + ${td.metal}` : "Fe (Kawalan)"}</strong><br/><span class="r3d-mono" style="color:#94a3b8;">E° ${td.e0}</span></td>
-                  <td>• Biru tua (Fe²⁺): <strong>${td.blueText}</strong><br/>• Merah jambu (OH⁻): <strong>${td.pinkText}</strong></td>
-                  <td style="color:${td.blueIntensity === 0 ? "#6ee7b7" : td.blueIntensity > 0.7 ? "#fda4af" : "#fde68a"};"><strong>${td.effect}</strong></td>
-                  <td class="r3d-mono">Anod (Ox): ${td.oxEq}<br/>Katod (Red): ${td.redEq}</td>
+                  <td><strong>${td.code}: ${td.metal ? `Fe + ${td.metal}` : "Fe (Kawalan / Control)"}</strong><br/><span class="r3d-mono" style="color:#94a3b8;">E° ${td.e0}</span></td>
+                  <td>• Biru tua (Fe²⁺): <strong>${td.blueText}</strong> <em class="bi-en-inline">${td.blueTextEn}</em><br/>• Merah jambu (OH⁻): <strong>${td.pinkText}</strong> <em class="bi-en-inline">${td.pinkTextEn}</em></td>
+                  <td style="color:${td.blueIntensity === 0 ? "#6ee7b7" : td.blueIntensity > 0.7 ? "#fda4af" : "#fde68a"};"><strong>${td.effect}</strong><span class="bi-en">${td.effectEn}</span></td>
+                  <td class="r3d-mono">Anod (Ox) <em class="bi-en-inline">Anode</em>: ${td.oxEq}<span class="bi-en">${td.oxEqEn}</span><br/>Katod (Red) <em class="bi-en-inline">Cathode</em>: ${td.redEq}<span class="bi-en">${td.redEqEn}</span></td>
                 </tr>
               `).join("")}
             </tbody>
           </table>
           <div class="r3d-alert warn" style="margin-top:10px;">
-            <strong>🎯 Tip Skor A+ SPM (Pengaratan Besi T5 Bab 1):</strong> (1) Apabila besi bersentuhan dengan logam <strong>lebih elektropositif / nilai E° lebih negatif</strong> (<strong>Mg, Zn</strong>), logam tersebut lebih mudah menderma elektron lalu teroksida menggantikan besi (<strong>perlindungan logam korban</strong>) → tiada ion Fe²⁺, keamatan merah jambu (OH⁻) tinggi. (2) Apabila besi bersentuhan dengan logam <strong>kurang elektropositif / nilai E° lebih positif</strong> (<strong>Sn, Cu</strong>), atom besi lebih mudah menderma elektron (<strong>Fe → Fe²⁺ + 2e⁻</strong>) → pengaratan dipercepat &amp; keamatan biru tua tinggi.
+            <strong>🎯 Tip Skor A+ SPM (Pengaratan Besi T5 Bab 1) <em class="bi-en-inline">SPM A+ Tips (Rusting of Iron F5 Ch 1)</em>:</strong> (1) Apabila besi bersentuhan dengan logam <strong>lebih elektropositif / nilai E° lebih negatif</strong> (<strong>Mg, Zn</strong>), logam tersebut lebih mudah menderma elektron lalu teroksida menggantikan besi (<strong>perlindungan logam korban</strong>) → tiada ion Fe²⁺, keamatan merah jambu (OH⁻) tinggi. (2) Apabila besi bersentuhan dengan logam <strong>kurang elektropositif / nilai E° lebih positif</strong> (<strong>Sn, Cu</strong>), atom besi lebih mudah menderma elektron (<strong>Fe → Fe²⁺ + 2e⁻</strong>) → pengaratan dipercepat &amp; keamatan biru tua tinggi.
+            <span class="bi-en">(1) When iron is in contact with a <strong>more electropositive metal / more negative E° value</strong> (<strong>Mg, Zn</strong>), that metal donates electrons more readily and is oxidised instead of iron (<strong>sacrificial metal protection</strong>) → no Fe²⁺ ions, high pink intensity (OH⁻). (2) When iron is in contact with a <strong>less electropositive metal / more positive E° value</strong> (<strong>Sn, Cu</strong>), iron atoms donate electrons more readily (<strong>Fe → Fe²⁺ + 2e⁻</strong>) → rusting is accelerated &amp; high dark blue intensity.</span>
           </div>
         </div>
       `;
     }
 
     function renderUI() {
-      stepBadge.textContent = `Langkah ${state.step} / 5`;
-      hudV.textContent = `${state.hoursElapsed.toFixed(1)} / 24.0 Jam`;
+      stepBadge.innerHTML = `Langkah ${state.step} / 5 <em class="bi-en-inline">Step ${state.step} / 5</em>`;
+      hudV.textContent = `${state.hoursElapsed.toFixed(1)} / 24.0 Jam / hrs`;
 
       container.querySelectorAll("#r3Stepper .r3d-chip").forEach((ch) => {
         const s = Number(ch.getAttribute("data-s"));
@@ -696,19 +717,19 @@
       renderAnalysisTable();
 
       if (state.step === 1) {
-        hudK.textContent = "🛠️ PENYEDIAAN LOGAM";
+        hudK.textContent = "🛠️ PENYEDIAAN / PREP";
         actionCard.innerHTML = `
-          <div style="font-size:0.7rem;color:#fda4af;font-weight:800;margin-bottom:4px;">LANGKAH 1 DARIPADA 5</div>
-          <h4>Bersihkan 5 Paku Besi &amp; 4 Jalur Logam (Kertas Pasir)</h4>
-          <p>Gosok kelima-lima paku besi serta pita <strong>Mg</strong>, jalur <strong>Zn</strong>, jalur <strong>Sn</strong> dan jalur <strong>Cu</strong> menggunakan kertas pasir untuk menyingkirkan lapisan oksida di permukaan logam.</p>
+          <div style="font-size:0.7rem;color:#fda4af;font-weight:800;margin-bottom:4px;">LANGKAH 1 DARIPADA 5 <em class="bi-en-inline">STEP 1 OF 5</em></div>
+          <h4>Bersihkan 5 Paku Besi &amp; 4 Jalur Logam (Kertas Pasir)<span class="bi-en">Clean 5 Iron Nails &amp; 4 Metal Strips (Sandpaper)</span></h4>
+          <p>Gosok kelima-lima paku besi serta pita <strong>Mg</strong>, jalur <strong>Zn</strong>, jalur <strong>Sn</strong> dan jalur <strong>Cu</strong> menggunakan kertas pasir untuk menyingkirkan lapisan oksida di permukaan logam.<span class="bi-en">Rub all five iron nails as well as the <strong>Mg</strong> ribbon, <strong>Zn</strong>, <strong>Sn</strong> and <strong>Cu</strong> strips using sandpaper to remove the oxide layer on the metal surfaces.</span></p>
           <div class="r3d-prog"><div id="r3PolBar" class="r3d-prog-fill" style="width:${(state.polishProg * 100).toFixed(0)}%;"></div></div>
           <div style="margin-top:10px;">
             ${
               !state.polishing && !state.polished
-                ? `<button type="button" id="r3PolishBtn" class="r3d-btn r3d-btn-primary">🧽 1. Gosok Paku Besi &amp; Logam dengan Kertas Pasir</button>`
+                ? `<button type="button" id="r3PolishBtn" class="r3d-btn r3d-btn-primary"><span>🧽 1. Gosok Paku Besi &amp; Logam dengan Kertas Pasir <em class="bi-en-inline">Clean Iron Nails &amp; Metals with Sandpaper</em></span></button>`
                 : !state.polished
-                  ? `<button type="button" class="r3d-btn r3d-btn-amber" disabled>✨ Menggosok lapisan oksida...</button>`
-                  : `<button type="button" id="r3GoStep2Btn" class="r3d-btn r3d-btn-primary">✓ Selesai Berkilat → Langkah 2 (Lilit Logam)</button>`
+                  ? `<button type="button" id="r3PolishBtnDis" class="r3d-btn r3d-btn-amber" disabled><span>✨ Menggosok lapisan oksida... <em class="bi-en-inline">Removing oxide layer...</em></span></button>`
+                  : `<button type="button" id="r3GoStep2Btn" class="r3d-btn r3d-btn-primary"><span>✓ Selesai Berkilat → Langkah 2 (Lilit Logam) <em class="bi-en-inline">Shiny &amp; Clean → Step 2 (Coil Metals)</em></span></button>`
             }
           </div>
         `;
@@ -717,16 +738,16 @@
         const bg2 = actionCard.querySelector("#r3GoStep2Btn");
         if (bg2) bg2.addEventListener("click", () => { state.step = 2; renderUI(); });
       } else if (state.step === 2) {
-        hudK.textContent = "🔩 LILITAN LOGAM P–T";
+        hudK.textContent = "🔩 LILITAN / COILING P–T";
         actionCard.innerHTML = `
-          <div style="font-size:0.7rem;color:#7dd3fc;font-weight:800;margin-bottom:4px;">LANGKAH 2 DARIPADA 5</div>
-          <h4>Lilit Paku Besi &amp; Masukkan ke Tabung Uji P – T</h4>
-          <p>Lilit 4 paku besi dengan <strong>pita Mg (P)</strong>, <strong>jalur Zn (Q)</strong>, <strong>jalur Sn (R)</strong>, <strong>jalur Cu (S)</strong> dan masukkan paku <strong>T</strong> tanpa lilitan sebagai <em>kawalan</em> ke dalam rak tabung uji.</p>
+          <div style="font-size:0.7rem;color:#7dd3fc;font-weight:800;margin-bottom:4px;">LANGKAH 2 DARIPADA 5 <em class="bi-en-inline">STEP 2 OF 5</em></div>
+          <h4>Lilit Paku Besi &amp; Masukkan ke Tabung Uji P – T<span class="bi-en">Coil Iron Nails &amp; Place into Test Tubes P – T</span></h4>
+          <p>Lilit 4 paku besi dengan <strong>pita Mg (P)</strong>, <strong>jalur Zn (Q)</strong>, <strong>jalur Sn (R)</strong>, <strong>jalur Cu (S)</strong> dan masukkan paku <strong>T</strong> tanpa lilitan sebagai <em>kawalan</em> ke dalam rak tabung uji.<span class="bi-en">Coil 4 iron nails with <strong>Mg ribbon (P)</strong>, <strong>Zn strip (Q)</strong>, <strong>Sn strip (R)</strong>, <strong>Cu strip (S)</strong> and place nail <strong>T</strong> without coiling as a <em>control</em> into the test tube rack.</span></p>
           <div style="margin-top:10px;">
             ${
               !state.coiled
-                ? `<button type="button" id="r3CoilBtn" class="r3d-btn r3d-btn-primary">🌀 2. Lilit Logam &amp; Masukkan ke Tabung Uji P–T</button>`
-                : `<button type="button" id="r3GoStep3Btn" class="r3d-btn r3d-btn-primary">✓ Semua Paku Sedia → Langkah 3 (Tuang Agar-agar)</button>`
+                ? `<button type="button" id="r3CoilBtn" class="r3d-btn r3d-btn-primary"><span>🌀 2. Lilit Logam &amp; Masukkan ke Tabung Uji P–T <em class="bi-en-inline">Coil Metals &amp; Insert into Tubes P–T</em></span></button>`
+                : `<button type="button" id="r3GoStep3Btn" class="r3d-btn r3d-btn-primary"><span>✓ Semua Paku Sedia → Langkah 3 (Tuang Agar-agar) <em class="bi-en-inline">All Nails Ready → Step 3 (Pour Agar)</em></span></button>`
             }
           </div>
         `;
@@ -735,19 +756,19 @@
         const bg3 = actionCard.querySelector("#r3GoStep3Btn");
         if (bg3) bg3.addEventListener("click", () => { state.step = 3; renderUI(); });
       } else if (state.step === 3) {
-        hudK.textContent = "🧪 MEDIUM AGAR-AGAR";
+        hudK.textContent = "🧪 AGAR-AGAR / AGAR";
         actionCard.innerHTML = `
-          <div style="font-size:0.7rem;color:#fde68a;font-weight:800;margin-bottom:4px;">LANGKAH 3 DARIPADA 5</div>
-          <h4>Tuang Larutan Agar-agar Panas + Penunjuk</h4>
-          <p>Tuangkan larutan agar-agar panas yang mengandungi <strong>K₃[Fe(CN)₆]</strong> (mengesan Fe²⁺ → biru tua) dan <strong>fenolftalein</strong> (mengesan OH⁻ → merah jambu) hingga semua paku terendam sepenuhnya.</p>
+          <div style="font-size:0.7rem;color:#fde68a;font-weight:800;margin-bottom:4px;">LANGKAH 3 DARIPADA 5 <em class="bi-en-inline">STEP 3 OF 5</em></div>
+          <h4>Tuang Larutan Agar-agar Panas + Penunjuk<span class="bi-en">Pour Hot Agar Solution + Indicators</span></h4>
+          <p>Tuangkan larutan agar-agar panas yang mengandungi <strong>K₃[Fe(CN)₆]</strong> (mengesan Fe²⁺ → biru tua) dan <strong>fenolftalein</strong> (mengesan OH⁻ → merah jambu) hingga semua paku terendam sepenuhnya.<span class="bi-en">Pour hot agar solution containing <strong>K₃[Fe(CN)₆]</strong> (detects Fe²⁺ → dark blue) and <strong>phenolphthalein</strong> (detects OH⁻ → pink) until all nails are completely immersed.</span></p>
           <div class="r3d-prog"><div id="r3PourBar" class="r3d-prog-fill" style="width:${(state.pourProg * 100).toFixed(0)}%;"></div></div>
           <div style="margin-top:10px;">
             ${
               !state.pouring && !state.poured
-                ? `<button type="button" id="r3PourBtn" class="r3d-btn r3d-btn-amber">🫗 3. Tuang Agar-agar Panas ke Tabung Uji P–T</button>`
+                ? `<button type="button" id="r3PourBtn" class="r3d-btn r3d-btn-amber"><span>🫗 3. Tuang Agar-agar Panas ke Tabung Uji P–T <em class="bi-en-inline">Pour Hot Agar into Test Tubes P–T</em></span></button>`
                 : !state.poured
-                  ? `<button type="button" class="r3d-btn r3d-btn-amber" disabled>⏳ Menuang agar-agar ke dalam 5 tabung uji...</button>`
-                  : `<button type="button" id="r3GoStep4Btn" class="r3d-btn r3d-btn-primary">✓ Paku Terendam → Langkah 4 (Selang Masa 24 Jam)</button>`
+                  ? `<button type="button" id="r3PourBtnDis" class="r3d-btn r3d-btn-amber" disabled><span>⏳ Menuang agar-agar ke dalam 5 tabung uji... <em class="bi-en-inline">Pouring agar into 5 test tubes...</em></span></button>`
+                  : `<button type="button" id="r3GoStep4Btn" class="r3d-btn r3d-btn-primary"><span>✓ Paku Terendam → Langkah 4 (Selang Masa 24 Jam) <em class="bi-en-inline">Nails Immersed → Step 4 (24-Hour Timelapse)</em></span></button>`
             }
           </div>
         `;
@@ -756,19 +777,19 @@
         const bg4 = actionCard.querySelector("#r3GoStep4Btn");
         if (bg4) bg4.addEventListener("click", () => { state.step = 4; renderUI(); });
       } else if (state.step === 4) {
-        hudK.textContent = "⏱ SIMULASI SELANG MASA";
+        hudK.textContent = "⏱ SELANG MASA / TIMELAPSE";
         actionCard.innerHTML = `
-          <div style="font-size:0.7rem;color:#6ee7b7;font-weight:800;margin-bottom:4px;">LANGKAH 4 DARIPADA 5</div>
-          <h4>Biarkan Selama 1 Hari (24 Jam) &amp; Perhati Warna</h4>
-          <p>Klik <strong>Langkau Masa (24 Jam)</strong> untuk memerhatikan tompokan biru tua (Fe²⁺) dan merah jambu (OH⁻) yang terbentuk dalam gel agar-agar pejal di sekeliling setiap paku.</p>
+          <div style="font-size:0.7rem;color:#6ee7b7;font-weight:800;margin-bottom:4px;">LANGKAH 4 DARIPADA 5 <em class="bi-en-inline">STEP 4 OF 5</em></div>
+          <h4>Biarkan Selama 1 Hari (24 Jam) &amp; Perhati Warna<span class="bi-en">Leave for 1 Day (24 Hours) &amp; Observe Colour</span></h4>
+          <p>Klik <strong>Langkau Masa (24 Jam)</strong> untuk memerhatikan tompokan biru tua (Fe²⁺) dan merah jambu (OH⁻) yang terbentuk dalam gel agar-agar pejal di sekeliling setiap paku.<span class="bi-en">Click <strong>Skip Time (24 Hours)</strong> to observe the dark blue spots (Fe²⁺) and pink colouration (OH⁻) formed in the solid agar gel around each nail.</span></p>
           <div class="r3d-prog"><div id="r3TimeBar" class="r3d-prog-fill" style="width:${((state.hoursElapsed / 24) * 100).toFixed(0)}%;"></div></div>
           <div style="margin-top:10px;">
             ${
               !state.timelapseRunning && !state.timelapseDone
-                ? `<button type="button" id="r3Skip24Btn" class="r3d-btn r3d-btn-blue">⏩ 4. Langkau Masa (24 Jam / 1 Hari)</button>`
+                ? `<button type="button" id="r3Skip24Btn" class="r3d-btn r3d-btn-blue"><span>⏩ 4. Langkau Masa (24 Jam / 1 Hari) <em class="bi-en-inline">Skip Time (24 Hours / 1 Day)</em></span></button>`
                 : !state.timelapseDone
-                  ? `<button type="button" class="r3d-btn r3d-btn-blue" disabled>⏳ Selang masa sedang berjalan...</button>`
-                  : `<button type="button" id="r3UnlockStep5Btn" class="r3d-btn r3d-btn-primary">📊 5. Buka Jadual Pemerhatian, Inferens &amp; Persamaan Setengah</button>`
+                  ? `<button type="button" id="r3Skip24BtnDis" class="r3d-btn r3d-btn-blue" disabled><span>⏳ Selang masa sedang berjalan... <em class="bi-en-inline">Timelapse running...</em></span></button>`
+                  : `<button type="button" id="r3UnlockStep5Btn" class="r3d-btn r3d-btn-primary"><span>📊 5. Buka Jadual Pemerhatian, Inferens &amp; Persamaan Setengah <em class="bi-en-inline">Open Observation &amp; Half-Equations Table</em></span></button>`
             }
           </div>
         `;
@@ -777,13 +798,13 @@
         const bu5 = actionCard.querySelector("#r3UnlockStep5Btn");
         if (bu5) bu5.addEventListener("click", unlockAnalysis);
       } else {
-        hudK.textContent = "✅ EKSPERIMEN LENGKAP";
+        hudK.textContent = "✅ LENGKAP / COMPLETE";
         actionCard.innerHTML = `
-          <div style="font-size:0.7rem;color:#6ee7b7;font-weight:800;margin-bottom:4px;">LANGKAH 5 DARIPADA 5</div>
-          <h4>Analisis Lengkap Pengaratan Besi (SP 9.6.2)</h4>
-          <p>Gunakan butang zum kamera di atas untuk membandingkan <strong>Tabung P &amp; Q (Perlindungan — merah jambu pekat, tiada biru)</strong> dengan <strong>Tabung R &amp; S (Pengaratan dipercepat — biru tua pekat)</strong>.</p>
+          <div style="font-size:0.7rem;color:#6ee7b7;font-weight:800;margin-bottom:4px;">LANGKAH 5 DARIPADA 5 <em class="bi-en-inline">STEP 5 OF 5</em></div>
+          <h4>Analisis Lengkap Pengaratan Besi (SP 9.6.2)<span class="bi-en">Complete Analysis of Rusting of Iron (LS 9.6.2)</span></h4>
+          <p>Gunakan butang zum kamera di atas untuk membandingkan <strong>Tabung P &amp; Q (Perlindungan — merah jambu pekat, tiada biru)</strong> dengan <strong>Tabung R &amp; S (Pengaratan dipercepat — biru tua pekat)</strong>.<span class="bi-en">Use the camera zoom buttons above to compare <strong>Tubes P &amp; Q (Protection — deep pink, no blue)</strong> with <strong>Tubes R &amp; S (Accelerated rusting — deep dark blue)</strong>.</span></p>
           <div class="r3d-alert success" style="margin-top:9px;">
-            ✅ Jadual Pemerhatian, Inferens &amp; Persamaan Setengah telah dibuka di bawah!
+            ✅ Jadual Pemerhatian, Inferens &amp; Persamaan Setengah telah dibuka di bawah!<span class="bi-en">Observation, Inference &amp; Half-Equations Table has been unlocked below!</span>
           </div>
         `;
       }
@@ -794,7 +815,7 @@
       state.polishing = true;
       autoHand.pulse(sandpaper, 1.5);
       setCameraPreset("rack");
-      setFeedback("info", "🧽 Menggosok 5 paku besi &amp; 4 jalur logam (Mg, Zn, Sn, Cu) dengan kertas pasir...");
+      setFeedback("info", "🧽 Menggosok 5 paku besi &amp; 4 jalur logam (Mg, Zn, Sn, Cu) dengan kertas pasir...<span class=\"bi-en\">Polishing 5 iron nails &amp; 4 metal strips (Mg, Zn, Sn, Cu) with sandpaper...</span>");
       renderUI();
     }
 
@@ -806,7 +827,7 @@
       });
       autoHand.pulse(tubeActors[2].nailAssembly, 1.3);
       setCameraPreset("rack");
-      setFeedback("success", "🌀 Paku besi telah dililit kemas dengan Mg (P), Zn (Q), Sn (R), Cu (S) &amp; Kawalan (T) lalu dimasukkan ke dalam rak tabung uji!");
+      setFeedback("success", "🌀 Paku besi telah dililit kemas dengan Mg (P), Zn (Q), Sn (R), Cu (S) &amp; Kawalan (T) lalu dimasukkan ke dalam rak tabung uji!<span class=\"bi-en\">Iron nails have been tightly coiled with Mg (P), Zn (Q), Sn (R), Cu (S) &amp; Control (T) and placed into the test tube rack!</span>");
       renderUI();
     }
 
@@ -815,7 +836,7 @@
       state.pouring = true;
       autoHand.pulse(agarBeaker.group, 1.8);
       setCameraPreset("rack");
-      setFeedback("info", "🫗 Menuangkan larutan agar-agar panas berpenunjuk K₃[Fe(CN)₆] &amp; fenolftalein ke dalam tabung uji P–T...");
+      setFeedback("info", "🫗 Menuangkan larutan agar-agar panas berpenunjuk K₃[Fe(CN)₆] &amp; fenolftalein ke dalam tabung uji P–T...<span class=\"bi-en\">Pouring hot agar solution with K₃[Fe(CN)₆] &amp; phenolphthalein indicators into test tubes P–T...</span>");
       renderUI();
     }
 
@@ -823,14 +844,14 @@
       if (state.step !== 4 || state.timelapseRunning || state.timelapseDone) return;
       state.timelapseRunning = true;
       setCameraPreset("rack");
-      setFeedback("warn", "⏩ Selang masa <strong>24 jam</strong> sedang berjalan — perhatikan perbezaan warna biru tua dan merah jambu pada Tabung P–T!");
+      setFeedback("warn", "⏩ Selang masa <strong>24 jam</strong> sedang berjalan — perhatikan perbezaan warna biru tua dan merah jambu pada Tabung P–T!<span class=\"bi-en\"><strong>24-hour</strong> timelapse is running — observe the difference in dark blue and pink colouration in Tubes P–T!</span>");
       renderUI();
     }
 
     function unlockAnalysis() {
       state.step = 5;
       state.analysisUnlocked = true;
-      setFeedback("success", "✅ <strong>Mg &amp; Zn mencegah pengaratan</strong> (merah jambu pekat, tiada biru); <strong>Sn &amp; Cu mempercepat pengaratan</strong> (biru tua pekat ion Fe²⁺)!");
+      setFeedback("success", "✅ <strong>Mg &amp; Zn mencegah pengaratan</strong> (merah jambu pekat, tiada biru); <strong>Sn &amp; Cu mempercepat pengaratan</strong> (biru tua pekat ion Fe²⁺)!<span class=\"bi-en\"><strong>Mg &amp; Zn prevent rusting</strong> (deep pink, no blue); <strong>Sn &amp; Cu accelerate rusting</strong> (deep dark blue Fe²⁺ ions)!</span>");
       renderUI();
     }
 
@@ -871,7 +892,7 @@
         a.pinkMat.opacity = 0;
       });
       setCameraPreset("rack");
-      setFeedback("info", "🛠️ Mulakan <strong>Langkah 1</strong>: Klik butang hijau atau kertas pasir di meja untuk menggosok 5 paku besi &amp; 4 jalur logam.");
+      setFeedback("info", "🛠️ Mulakan <strong>Langkah 1</strong>: Klik butang hijau atau kertas pasir di meja untuk menggosok 5 paku besi &amp; 4 jalur logam.<span class=\"bi-en\">Start <strong>Step 1</strong>: Click the green button or sandpaper on the bench to polish the 5 iron nails &amp; 4 metal strips.</span>");
       renderUI();
     }
 
@@ -949,7 +970,7 @@
           state.polishing = false;
           state.polished = true;
           sandpaper.position.copy(SP_HOME);
-          setFeedback("success", "✨ Semua 5 paku besi &amp; 4 jalur logam kini berkilat tanpa lapisan oksida! Teruskan ke <strong>Langkah 2</strong>.");
+          setFeedback("success", "✨ Semua 5 paku besi &amp; 4 jalur logam kini berkilat tanpa lapisan oksida! Teruskan ke <strong>Langkah 2</strong>.<span class=\"bi-en\">All 5 iron nails &amp; 4 metal strips are now shiny without oxide layers! Proceed to <strong>Step 2</strong>.</span>");
           renderUI();
         }
       }
@@ -986,7 +1007,7 @@
         if (state.pourProg >= 1) {
           state.pouring = false;
           state.poured = true;
-          setFeedback("success", "🧪 Semua paku dalam Tabung P–T telah terendam sepenuhnya dalam larutan agar-agar berpenunjuk! Teruskan ke <strong>Langkah 4</strong>.");
+          setFeedback("success", "🧪 Semua paku dalam Tabung P–T telah terendam sepenuhnya dalam larutan agar-agar berpenunjuk! Teruskan ke <strong>Langkah 4</strong>.<span class=\"bi-en\">All nails in Tubes P–T are completely immersed in the agar indicator solution! Proceed to <strong>Step 4</strong>.</span>");
           renderUI();
         }
       } else if (state.poured) {
@@ -998,7 +1019,7 @@
       if (state.timelapseRunning && !state.timelapseDone) {
         state.hoursElapsed = Math.min(24, state.hoursElapsed + dt * 13.5);
         const frac = state.hoursElapsed / 24;
-        hudV.textContent = `${state.hoursElapsed.toFixed(1)} / 24.0 Jam`;
+        hudV.textContent = `${state.hoursElapsed.toFixed(1)} / 24.0 Jam / hrs`;
         const bar = actionCard.querySelector("#r3TimeBar");
         if (bar) bar.style.width = `${(frac * 100).toFixed(0)}%`;
 
@@ -1017,7 +1038,7 @@
         if (state.hoursElapsed >= 24) {
           state.timelapseRunning = false;
           state.timelapseDone = true;
-          setFeedback("success", "⏱️ <strong>24 Jam berlalu!</strong> Perhatikan <strong>P &amp; Q merah jambu pekat (tiada biru)</strong> manakala <strong>R &amp; S biru tua pekat</strong>. Klik Langkah 5 untuk Jadual Analisis SPM.");
+          setFeedback("success", "⏱️ <strong>24 Jam berlalu!</strong> Perhatikan <strong>P &amp; Q merah jambu pekat (tiada biru)</strong> manakala <strong>R &amp; S biru tua pekat</strong>. Klik Langkah 5 untuk Jadual Analisis SPM.<span class=\"bi-en\"><strong>24 Hours elapsed!</strong> Observe <strong>P &amp; Q deep pink (no blue)</strong> while <strong>R &amp; S deep dark blue</strong>. Click Step 5 for the SPM Analysis Table.</span>");
           renderUI();
         }
       }
@@ -1043,7 +1064,7 @@
     }
     window.addEventListener("resize", handleResize);
 
-    setFeedback("info", "🛠️ Mulakan <strong>Langkah 1</strong>: Klik butang hijau atau kertas pasir di meja untuk menggosok 5 paku besi &amp; 4 jalur logam.");
+    setFeedback("info", "🛠️ Mulakan <strong>Langkah 1</strong>: Klik butang hijau atau kertas pasir di meja untuk menggosok 5 paku besi &amp; 4 jalur logam.<span class=\"bi-en\">Start <strong>Step 1</strong>: Click the green button or sandpaper on the bench to polish the 5 iron nails &amp; 4 metal strips.</span>");
     renderUI();
     rafId = requestAnimationFrame(animate);
 

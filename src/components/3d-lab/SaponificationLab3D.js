@@ -12,10 +12,10 @@
   const APP = global.KIMIA_APPARATUS_3D;
 
   const SCENTS = [
-    { id: "lavender", name: "Lavender", scent: "Minyak Pati Lavender", hex: 0xa78bfa, css: "#a78bfa", text: "#f5f3ff" },
-    { id: "pandan", name: "Pandan", scent: "Ekstrak Daun Pandan", hex: 0x4ade80, css: "#4ade80", text: "#052e16" },
-    { id: "ros", name: "Ros", scent: "Minyak Pati Kelopak Ros", hex: 0xfb7185, css: "#fb7185", text: "#fff1f2" },
-    { id: "lemon", name: "Lemon", scent: "Minyak Pati Limau Lemon", hex: 0xfacc15, css: "#facc15", text: "#422006" }
+    { id: "lavender", name: "Lavender", nameEn: "Lavender", scent: "Minyak Pati Lavender", scentEn: "Lavender Essential Oil", hex: 0xa78bfa, css: "#a78bfa", text: "#f5f3ff" },
+    { id: "pandan", name: "Pandan", nameEn: "Pandan", scent: "Ekstrak Daun Pandan", scentEn: "Pandan Leaf Extract", hex: 0x4ade80, css: "#4ade80", text: "#052e16" },
+    { id: "ros", name: "Ros", nameEn: "Rose", scent: "Minyak Pati Kelopak Ros", scentEn: "Rose Petal Essential Oil", hex: 0xfb7185, css: "#fb7185", text: "#fff1f2" },
+    { id: "lemon", name: "Lemon", nameEn: "Lemon", scent: "Minyak Pati Limau Lemon", scentEn: "Lemon Essential Oil", hex: 0xfacc15, css: "#facc15", text: "#422006" }
   ];
 
   const CAM_PRESETS = {
@@ -80,7 +80,7 @@
   function mountSaponificationLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="sp3d-shell"><div class="sp3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="sp3d-shell"><div class="sp3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -99,14 +99,14 @@
       <div class="sp3d-shell">
         <div class="sp3d-head">
           <div>
-            <span class="sp3d-pill">T5 Bab 5 • Kimia Konsumer &amp; Industri • SP 13.2.2</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Penyediaan Sabun Komersial melalui Proses Saponifikasi</h3>
+            <span class="sp3d-pill">T5 Bab 5 • Kimia Konsumer &amp; Industri • SP 13.2.2 <em class="bi-en-inline">F5 Ch. 5 • Consumer &amp; Industrial Chemistry</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Penyediaan Sabun Komersial melalui Proses Saponifikasi<span class="bi-en">Preparation of Commercial Soap through the Saponification Process</span></h3>
           </div>
           <div class="sp3d-cam-bar">
-            <button type="button" class="sp3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="sp3d-cam-btn" data-cam="heating">🔥 Zum Pemanasan</button>
-            <button type="button" class="sp3d-cam-btn" data-cam="filter">⏳ Zum Turasan</button>
-            <button type="button" class="sp3d-cam-btn" data-cam="mold">🧼 Zum Acuan &amp; Ujian</button>
+            <button type="button" class="sp3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="sp3d-cam-btn" data-cam="heating">🔥 Zum Pemanasan <em class="bi-en-inline">Zoom Heating</em></button>
+            <button type="button" class="sp3d-cam-btn" data-cam="filter">⏳ Zum Turasan <em class="bi-en-inline">Zoom Filtration</em></button>
+            <button type="button" class="sp3d-cam-btn" data-cam="mold">🧼 Zum Acuan &amp; Ujian <em class="bi-en-inline">Zoom Mould &amp; Test</em></button>
           </div>
         </div>
 
@@ -115,18 +115,18 @@
         <div class="sp3d-grid">
           <div class="sp3d-stage" id="sp3StageWrap">
             <div class="sp3d-hud">
-              <div style="font-size:0.63rem;color:#fde68a;font-weight:800;" id="sp3HudK">PROSES SAPONIFIKASI</div>
-              <div id="sp3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">Radas Sedia</div>
+              <div style="font-size:0.63rem;color:#fde68a;font-weight:800;" id="sp3HudK">PROSES SAPONIFIKASI / SAPONIFICATION PROCESS</div>
+              <div id="sp3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">Radas Sedia / Apparatus Ready</div>
             </div>
-            <div class="sp3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikuti 6 langkah lengkap hingga menghasilkan buku sabun komersial &amp; uji buih</div>
+            <div class="sp3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikuti 6 langkah lengkap hingga menghasilkan buku sabun komersial &amp; uji buih <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Follow all 6 steps to produce a commercial soap bar &amp; test lathering</em></div>
           </div>
 
           <div class="sp3d-panel">
             <div id="sp3FeedbackSlot"></div>
             <div class="sp3d-card" id="sp3ActionCard"></div>
             <div class="sp3d-card" style="display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:0.75rem;color:#cbd5e1;">Set semula semua 6 langkah saponifikasi</span>
-              <button type="button" id="sp3ResetBtn" class="sp3d-btn sp3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.75rem;color:#cbd5e1;">Set semula semua 6 langkah saponifikasi <em class="bi-en-inline">Reset all 6 saponification steps</em></span>
+              <button type="button" id="sp3ResetBtn" class="sp3d-btn sp3d-btn-ghost">🔄 <span>Set Semula <em class="bi-en-inline">Reset</em></span></button>
             </div>
           </div>
         </div>
@@ -189,7 +189,7 @@
     bunsen.setLit(false);
     scene.add(bunsen.group);
 
-    const rxBeaker = APP.createBeaker("Bikar Saponifikasi", "Minyak + NaOH", 0xe0f2fe);
+    const rxBeaker = APP.createBeaker("Bikar Saponifikasi / Saponification", "Minyak + NaOH / Oil + NaOH", 0xe0f2fe);
     rxBeaker.group.scale.setScalar(1.12);
     const BEAKER_BENCH_POS = new THREE.Vector3(X_HEAT, 0, 1.32);
     const BEAKER_TRIPOD_POS = new THREE.Vector3(X_HEAT, tripod.topY, 0);
@@ -361,9 +361,9 @@
       barCtx.fillStyle = "rgba(15,23,42,0.78)";
       barCtx.font = "800 34px 'Space Grotesk', sans-serif";
       barCtx.textAlign = "center";
-      barCtx.fillText("SABUN KSSM", 128, 56);
+      barCtx.fillText("SABUN / SOAP", 128, 56);
       barCtx.font = "700 22px 'Plus Jakarta Sans', sans-serif";
-      barCtx.fillText(sc.name.toUpperCase(), 128, 92);
+      barCtx.fillText(`${sc.name.toUpperCase()}`, 128, 92);
       barTex.needsUpdate = true;
     }
     updateSoapBarStamp();
@@ -380,7 +380,7 @@
     const TUBE_BASE_POS = new THREE.Vector3(X_MOLD, 0.08, -0.62);
     tubeRig.position.copy(TUBE_BASE_POS);
 
-    const testTube = APP.createInvertedTestTube("Ujian Buih");
+    const testTube = APP.createInvertedTestTube("Ujian Buih / Foam Test");
     testTube.group.position.set(0, 1.66, 0);
     testTube.group.rotation.z = Math.PI; // Mulut di atas, kubah tertutup di bawah!
     testTube.group.traverse((c) => {
@@ -430,7 +430,7 @@
     scene.add(tubeRig);
 
     // Papan label 3D 512px berkontras tinggi bagi setiap stesen utama
-    const lblHeat = APP.createLabelSign("Stesen Pemanasan", "Minyak + NaOH 5.0 M", {
+    const lblHeat = APP.createLabelSign("Stesen Pemanasan / Heating Station", "Minyak + NaOH 5.0 M / Oil + NaOH 5.0 M", {
       width: 1.42,
       height: 0.40,
       borderColor: "#fb923c"
@@ -438,7 +438,7 @@
     lblHeat.mesh.position.set(X_HEAT, 2.75, -0.78);
     scene.add(lblHeat.mesh);
 
-    const lblFilter = APP.createLabelSign("Stesen Penurasan", "Baki: Pepejal Sabun", {
+    const lblFilter = APP.createLabelSign("Stesen Penurasan / Filtration Station", "Baki: Pepejal Sabun / Residue: Solid Soap", {
       width: 1.38,
       height: 0.40,
       borderColor: "#38bdf8"
@@ -446,7 +446,7 @@
     lblFilter.mesh.position.set(X_FILT, 2.75, -0.78);
     scene.add(lblFilter.mesh);
 
-    const lblTube = APP.createLabelSign("Tabung Ujian Buih", "Sabun + Air Suling", {
+    const lblTube = APP.createLabelSign("Tabung Ujian Buih / Foam Test Tube", "Sabun + Air Suling / Soap + Distilled Water", {
       width: 1.32,
       height: 0.38,
       borderColor: "#34d399"
@@ -454,7 +454,7 @@
     lblTube.mesh.position.set(X_MOLD, 2.28, -0.62);
     scene.add(lblTube.mesh);
 
-    const lblMold = APP.createLabelSign("Acuan Sabun 3D", "Pewangi & Pewarna", {
+    const lblMold = APP.createLabelSign("Acuan Sabun 3D / 3D Soap Mould", "Pewangi & Pewarna / Fragrance & Dye", {
       width: 1.24,
       height: 0.36,
       borderColor: "#c084fc"
@@ -545,12 +545,12 @@
 
     function renderUI() {
       const labels = [
-        "1. Minyak+NaOH",
-        "2. Didih 10m",
-        "3. Tambah NaCl",
-        "4. Turas & Bilas",
-        "5. Wangian+Acu",
-        "6. Uji Buih"
+        "1. Minyak+NaOH <em class=\"bi-en-inline\">Oil+NaOH</em>",
+        "2. Didih 10m <em class=\"bi-en-inline\">Boil 10m</em>",
+        "3. Tambah NaCl <em class=\"bi-en-inline\">Add NaCl</em>",
+        "4. Turas &amp; Bilas <em class=\"bi-en-inline\">Filter &amp; Rinse</em>",
+        "5. Wangian+Acu <em class=\"bi-en-inline\">Scent+Mould</em>",
+        "6. Uji Buih <em class=\"bi-en-inline\">Foam Test</em>"
       ];
       stepBar.innerHTML = labels.map((lbl, i) => {
         const done = state.step > i;
@@ -559,60 +559,60 @@
       }).join("");
 
       const sc = getScent();
-      hudK.textContent = "SAPONIFIKASI KOMERSIAL";
+      hudK.textContent = "SAPONIFIKASI KOMERSIAL / COMMERCIAL SAPONIFICATION";
       hudV.textContent =
-        state.phase === "boil" ? `Mendidih: ${state.boilMin.toFixed(1)} / 10.0 min` :
-        state.phase === "salt" ? "Memendakkan Sabun (+NaCl)" :
-        state.phase === "filter" ? "Menuras Baki Sabun..." :
-        state.phase === "mold" ? `Mencetak Sabun ${sc.name}` :
-        state.phase === "shake" ? "Menggoncang Tabung Uji..." :
-        state.step >= 6 ? "Banyak Buih & Licin!" :
-        state.step === 5 ? `Sabun ${sc.name} Siap` :
-        state.step === 4 ? "Baki Pepejal Sabun Putih" :
-        state.step === 3 ? "Mendakan Sabun Terbentuk" :
-        state.step === 2 ? "Pes Berkrim Seragam" :
-        state.step === 1 ? "Minyak Sawit + NaOH Pekat" : "Radas Sedia";
+        state.phase === "boil" ? `Mendidih / Boiling: ${state.boilMin.toFixed(1)} / 10.0 min` :
+        state.phase === "salt" ? "Memendakkan Sabun / Salting Out (+NaCl)" :
+        state.phase === "filter" ? "Menuras Baki Sabun / Filtering Soap..." :
+        state.phase === "mold" ? `Mencetak Sabun / Moulding ${sc.name} Soap` :
+        state.phase === "shake" ? "Menggoncang Tabung Uji / Shaking Tube..." :
+        state.step >= 6 ? "Banyak Buih & Licin / Abundant Foam & Slippery!" :
+        state.step === 5 ? `Sabun ${sc.name} Siap / ${sc.nameEn} Soap Ready` :
+        state.step === 4 ? "Baki Pepejal Sabun Putih / White Soap Residue" :
+        state.step === 3 ? "Mendakan Sabun Terbentuk / Soap Precipitate Formed" :
+        state.step === 2 ? "Pes Berkrim Seragam / Uniform Creamy Paste" :
+        state.step === 1 ? "Minyak Sawit + NaOH Pekat / Palm Oil + Conc. NaOH" : "Radas Sedia / Apparatus Ready";
 
       const busy = state.phase !== "idle";
 
       actionCard.innerHTML = `
-        <h4>Prosedur Saponifikasi 6 Langkah (SP 13.2.2)</h4>
-        <p>Sediakan <strong>buku sabun komersial</strong> daripada 10.0 cm³ minyak sawit dan 50.0 cm³ larutan NaOH 5.0 mol dm⁻³.</p>
+        <h4>Prosedur Saponifikasi 6 Langkah (SP 13.2.2)<span class="bi-en">6-Step Saponification Procedure</span></h4>
+        <p>Sediakan <strong>buku sabun komersial</strong> daripada 10.0 cm³ minyak sawit dan 50.0 cm³ larutan NaOH 5.0 mol dm⁻³.<span class="bi-en">Prepare a <strong>commercial soap bar</strong> from 10.0 cm³ of palm oil and 50.0 cm³ of 5.0 mol dm⁻³ NaOH solution.</span></p>
         <div style="margin-top:9px;display:flex;flex-direction:column;gap:6px;">
           <button type="button" id="sp3S1" class="sp3d-btn sp3d-btn-amber" ${state.step !== 0 || busy ? "disabled" : ""}>
-            🛢️ Langkah 1: Tuang 10 cm³ Minyak Sawit &amp; 50 cm³ NaOH (5.0 mol dm⁻³)
+            <span>🛢️ Langkah 1: Tuang 10 cm³ Minyak Sawit &amp; 50 cm³ NaOH (5.0 mol dm⁻³) <em class="bi-en-inline">Step 1: Pour 10 cm³ Palm Oil &amp; 50 cm³ NaOH</em></span>
           </button>
           <button type="button" id="sp3S2" class="sp3d-btn sp3d-btn-rose" ${state.step !== 1 || busy ? "disabled" : ""}>
-            🔥 Langkah 2: Didih atas Tungku Kaki Tiga &amp; Kacau (10 Minit Pantas)
+            <span>🔥 Langkah 2: Didih atas Tungku Kaki Tiga &amp; Kacau (10 Minit Pantas) <em class="bi-en-inline">Step 2: Boil on Tripod Stand &amp; Stir (10 Min Fast)</em></span>
           </button>
           ${state.phase === "boil" ? `
             <div style="font-size:0.71rem;color:#fde68a;display:flex;justify-content:space-between;">
-              <span>Masa Pendidihan Saponifikasi</span>
+              <span>Masa Pendidihan Saponifikasi <em class="bi-en-inline">Saponification Boiling Time</em></span>
               <strong id="sp3BoilTxt" style="font-family:'JetBrains Mono',monospace;">${state.boilMin.toFixed(1)} / 10.0 min</strong>
             </div>
             <div class="sp3d-meter"><div class="sp3d-meter-fill" id="sp3BoilBar" style="width:${(state.boilMin / 10) * 100}%"></div></div>
           ` : ""}
           <button type="button" id="sp3S3" class="sp3d-btn sp3d-btn-blue" ${state.step !== 2 || busy ? "disabled" : ""}>
-            🧂 Langkah 3: Tambah 50 cm³ Air Suling &amp; 3 Spatula NaCl, Didihkan Lagi Seketika lalu Sejukkan
+            <span>🧂 Langkah 3: Tambah 50 cm³ Air Suling &amp; 3 Spatula NaCl, Didihkan Lagi Seketika lalu Sejukkan <em class="bi-en-inline">Step 3: Add 50 cm³ Distilled Water &amp; 3 Spatulas NaCl, Boil Briefly then Cool</em></span>
           </button>
           <button type="button" id="sp3S4" class="sp3d-btn sp3d-btn-primary" ${state.step !== 3 || busy ? "disabled" : ""}>
-            ⏳ Langkah 4: Turas, Bilas &amp; Keringkan Baki Sabun di Antara Kertas Turas
+            <span>⏳ Langkah 4: Turas, Bilas &amp; Keringkan Baki Sabun di Antara Kertas Turas <em class="bi-en-inline">Step 4: Filter, Rinse &amp; Dry Soap Residue Between Filter Papers</em></span>
           </button>
           ${state.step >= 4 ? `
             <div style="background:rgba(30,41,59,0.72);border:1px solid rgba(148,163,184,0.22);border-radius:10px;padding:8px;">
-              <div style="font-size:0.72rem;font-weight:700;color:#e2e8f0;margin-bottom:4px;">🌸 Pilih Minyak Pati (Pewangi) &amp; Pewarna Komersial:</div>
+              <div style="font-size:0.72rem;font-weight:700;color:#e2e8f0;margin-bottom:4px;">🌸 Pilih Minyak Pati (Pewangi) &amp; Pewarna Komersial: <em class="bi-en-inline">Choose Essential Oil (Fragrance) &amp; Commercial Dye:</em></div>
               <div class="sp3d-scents">
                 ${SCENTS.map((s, idx) => `
                   <button type="button" class="sp3d-scent-btn ${idx === state.scentIdx ? "active" : ""}" data-scent="${idx}" style="background:${s.css};color:${s.text};">${s.name}</button>
                 `).join("")}
               </div>
               <button type="button" id="sp3S5" class="sp3d-btn sp3d-btn-purple" ${state.step !== 4 || busy ? "disabled" : ""}>
-                🧼 Langkah 5: Gaul ${sc.scent} &amp; Tekan ke Acuan Sabun 3D
+                <span>🧼 Langkah 5: Gaul ${sc.scent} &amp; Tekan ke Acuan Sabun 3D <em class="bi-en-inline">Step 5: Mix ${sc.scentEn} &amp; Press into 3D Soap Mould</em></span>
               </button>
             </div>
           ` : ""}
           <button type="button" id="sp3S6" class="sp3d-btn sp3d-btn-primary" ${state.step !== 5 || busy ? "disabled" : ""}>
-            🫧 Langkah 6: Goncang Cebisan Sabun dalam Air Suling (Uji Buih)
+            <span>🫧 Langkah 6: Goncang Cebisan Sabun dalam Air Suling (Uji Buih) <em class="bi-en-inline">Step 6: Shake Soap Piece in Distilled Water (Foam Test)</em></span>
           </button>
         </div>
       `;
@@ -623,7 +623,7 @@
         oilLayerMesh.visible = true;
         autoHand.pulse(rxBeaker.group, 1.0);
         setCameraPreset("overview");
-        setFeedback("info", "🛢️ <strong>Langkah 1:</strong> 10.0 cm³ <strong>minyak sawit</strong> (kuning keemasan) terapung di atas 50.0 cm³ larutan <strong>NaOH pekat (5.0 mol dm⁻³)</strong> kerana minyak tak larut dalam air.");
+        setFeedback("info", "🛢️ <strong>Langkah 1 <em class=\"bi-en-inline\">Step 1</em>:</strong> 10.0 cm³ <strong>minyak sawit</strong> (kuning keemasan) terapung di atas 50.0 cm³ larutan <strong>NaOH pekat (5.0 mol dm⁻³)</strong> kerana minyak tak larut dalam air.<span class=\"bi-en\">10.0 cm³ of <strong>palm oil</strong> (golden yellow) floats above 50.0 cm³ of <strong>concentrated NaOH solution (5.0 mol dm⁻³)</strong> because oil is insoluble in water.</span>");
         renderUI();
       });
 
@@ -637,7 +637,7 @@
         steamGroup.visible = true;
         autoHand.pulse(bunsen.group, 0.75);
         setCameraPreset("heating");
-        setFeedback("warn", "🔥 <strong>Langkah 2:</strong> Campuran dididihkan perlahan sambil dikacau (10 minit). Minyak sawit dihidrolisiskan oleh alkali pekat (<strong>saponifikasi</strong>) sehingga lapisan minyak hilang menjadi <strong>pes berkrim seragam</strong>!");
+        setFeedback("warn", "🔥 <strong>Langkah 2 <em class=\"bi-en-inline\">Step 2</em>:</strong> Campuran dididihkan perlahan sambil dikacau (10 minit). Minyak sawit dihidrolisiskan oleh alkali pekat (<strong>saponifikasi</strong>) sehingga lapisan minyak hilang menjadi <strong>pes berkrim seragam</strong>!<span class=\"bi-en\">The mixture is boiled gently while stirring (10 minutes). Palm oil is hydrolysed by the concentrated alkali (<strong>saponification</strong>) until the oil layer disappears into a <strong>uniform creamy paste</strong>!</span>");
         renderUI();
       });
 
@@ -654,7 +654,7 @@
           scale: 0.82
         });
         setCameraPreset("heating");
-        setFeedback("info", "🧂 <strong>Langkah 3:</strong> 50.0 cm³ air suling dan <strong>3 spatula pepejal NaCl</strong> ditambah, <strong>didihkan lagi seketika (5 minit)</strong> lalu disejukkan. <strong>NaCl menurunkan keterlarutan sabun dalam air dan memendakkannya</strong> sebagai pepejal putih!");
+        setFeedback("info", "🧂 <strong>Langkah 3 <em class=\"bi-en-inline\">Step 3</em>:</strong> 50.0 cm³ air suling dan <strong>3 spatula pepejal NaCl</strong> ditambah, <strong>didihkan lagi seketika (5 minit)</strong> lalu disejukkan. <strong>NaCl menurunkan keterlarutan sabun dalam air dan memendakkannya</strong> sebagai pepejal putih!<span class=\"bi-en\">50.0 cm³ of distilled water and <strong>3 spatulas of solid NaCl</strong> are added, <strong>boiled again briefly (5 minutes)</strong> then cooled. <strong>NaCl reduces the solubility of soap in water and precipitates it</strong> as a white solid!</span>");
         renderUI();
       });
 
@@ -666,7 +666,7 @@
         filterStream.visible = false;
         autoHand.pulse(rxBeaker.group, 1.0);
         setCameraPreset("filter");
-        setFeedback("info", "⏳ <strong>Langkah 4:</strong> Campuran dituras melalui <strong>corong turas &amp; kertas turas</strong> ke dalam kelalang kon. Pepejal putih sabun tertinggal sebagai <strong>baki turasan</strong>, dibilas dengan sedikit air suling, lalu <strong>ditekan dan dikeringkan di antara dua helai kertas turas</strong>.");
+        setFeedback("info", "⏳ <strong>Langkah 4 <em class=\"bi-en-inline\">Step 4</em>:</strong> Campuran dituras melalui <strong>corong turas &amp; kertas turas</strong> ke dalam kelalang kon. Pepejal putih sabun tertinggal sebagai <strong>baki turasan</strong>, dibilas dengan sedikit air suling, lalu <strong>ditekan dan dikeringkan di antara dua helai kertas turas</strong>.<span class=\"bi-en\">The mixture is filtered through a <strong>filter funnel &amp; filter paper</strong> into a conical flask. White solid soap remains as the <strong>residue</strong>, rinsed with a little distilled water, then <strong>pressed and dried between two sheets of filter paper</strong>.</span>");
         renderUI();
       });
 
@@ -688,7 +688,7 @@
           pressLid.visible = true;
           autoHand.pulse(pressLid, 1.0);
           setCameraPreset("mold");
-          setFeedback("info", `🧼 <strong>Langkah 5:</strong> Baki sabun digaul bersama <strong>${getScent().scent}</strong> &amp; pewarna lalu ditekan padat ke dalam acuan 3D untuk membentuk buku sabun komersial!`);
+          setFeedback("info", `🧼 <strong>Langkah 5 <em class="bi-en-inline">Step 5</em>:</strong> Baki sabun digaul bersama <strong>${getScent().scent}</strong> &amp; pewarna lalu ditekan padat ke dalam acuan 3D untuk membentuk buku sabun komersial!<span class="bi-en">The soap residue is mixed with <strong>${getScent().scentEn}</strong> &amp; dye then pressed firmly into the 3D mould to form a commercial soap bar!</span>`);
           renderUI();
         });
       }
@@ -701,27 +701,27 @@
         latherGroup.scale.set(1, 0.05, 1);
         autoHand.pulse(tubeRig, 1.0);
         setCameraPreset("mold");
-        setFeedback("info", "🫧 <strong>Langkah 6:</strong> Cebisan kecil sabun komersial digoncang kuat di dalam tabung uji berisi air suling...");
+        setFeedback("info", "🫧 <strong>Langkah 6 <em class=\"bi-en-inline\">Step 6</em>:</strong> Cebisan kecil sabun komersial digoncang kuat di dalam tabung uji berisi air suling...<span class=\"bi-en\">A small piece of commercial soap is shaken vigorously in a test tube containing distilled water...</span>");
         renderUI();
       });
 
       summarySlot.innerHTML = state.step >= 6 ? `
         <div class="sp3d-summary">
-          <h4 style="margin:0 0 6px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan Proses Saponifikasi &amp; Penghasilan Sabun Komersial (SP 13.2.2)</h4>
+          <h4 style="margin:0 0 6px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan Proses Saponifikasi &amp; Penghasilan Sabun Komersial (SP 13.2.2)<span class="bi-en">Summary of Saponification Process &amp; Commercial Soap Production</span></h4>
           <p style="margin:0;font-size:0.78rem;color:#cbd5e1;">
-            <strong>Saponifikasi</strong> ialah proses hidrolisis ester (minyak atau lemak) secara beralkali (larutan NaOH atau KOH pekat) bagi menghasilkan <strong>garam asid lemak (sabun)</strong> dan <strong>gliserol</strong>.
+            <strong>Saponifikasi</strong> ialah proses hidrolisis ester (minyak atau lemak) secara beralkali (larutan NaOH atau KOH pekat) bagi menghasilkan <strong>garam asid lemak (sabun)</strong> dan <strong>gliserol</strong>.<span class="bi-en"><strong>Saponification</strong> is the alkaline hydrolysis of esters (oil or fat) using concentrated NaOH or KOH solution to produce <strong>fatty acid salts (soap)</strong> and <strong>glycerol</strong>.</span>
           </p>
           <div class="sp3d-eq">
-            <strong>Persamaan Perkataan Saponifikasi:</strong><br/>
-            <span style="color:#fde68a;">Minyak / Lemak (Ester)</span>  +  <span style="color:#7dd3fc;">Alkali (NaOH / KOH)</span>  <span style="color:#6ee7b7;font-weight:800;">──(Panaskan)──▶  Garam Asid Lemak (Sabun)  +  Gliserol</span>
+            <strong>Persamaan Perkataan Saponifikasi <em class="bi-en-inline">Saponification Word Equation</em>:</strong><br/>
+            <span style="color:#fde68a;">Minyak / Lemak (Ester) <em class="bi-en-inline">Oil / Fat</em></span>  +  <span style="color:#7dd3fc;">Alkali (NaOH / KOH)</span>  <span style="color:#6ee7b7;font-weight:800;">──(Panaskan / Heat)──▶  Garam Asid Lemak (Sabun) / Fatty Acid Salt (Soap)  +  Gliserol / Glycerol</span>
           </div>
           <table class="sp3d-table">
-            <thead><tr><th>Langkah / Bahan Tambahan</th><th>Tujuan &amp; Kata Kunci Esei SPM</th></tr></thead>
+            <thead><tr><th>Langkah / Bahan Tambahan<span class="bi-en">Step / Additive</span></th><th>Tujuan &amp; Kata Kunci Esei SPM<span class="bi-en">Purpose &amp; SPM Essay Keywords</span></th></tr></thead>
             <tbody>
-              <tr><td><strong>Natrium Klorida (NaCl)</strong></td><td><strong>Menurunkan keterlarutan sabun dalam air</strong> supaya pepejal sabun termendak keluar dan mudah dituras (pengasinan / <em>salting out</em>).</td></tr>
-              <tr><td><strong>Bilas &amp; Tekan Kering dengan Kertas Turas</strong></td><td>Membilas dengan sedikit air suling menyingkirkan <strong>sisa NaOH pekat</strong> (mengakis kulit) dan garam NaCl berlebihan, lalu baki sabun <strong>ditekan dan dikeringkan di antara dua helai kertas turas</strong>.</td></tr>
-              <tr><td><strong>Bahan Tambahan Komersial (${sc.name})</strong></td><td><strong>Minyak pati (pewangi)</strong> &amp; <strong>pewarna</strong> menjadikan sabun komersial lebih harum, menarik serta lembut pada kulit.</td></tr>
-              <tr><td><strong>Ujian Buih dalam Air Suling</strong></td><td><strong>Banyak buih terbentuk</strong> dan larutan sabun <strong>berasa licin</strong> kerana sifat alkali lemah garam natrium asid lemak.</td></tr>
+              <tr><td><strong>Natrium Klorida (NaCl)<span class="bi-en">Sodium Chloride (NaCl)</span></strong></td><td><strong>Menurunkan keterlarutan sabun dalam air</strong> supaya pepejal sabun termendak keluar dan mudah dituras (pengasinan).<span class="bi-en"><strong>Reduces the solubility of soap in water</strong> so solid soap precipitates out and is easily filtered (salting out).</span></td></tr>
+              <tr><td><strong>Bilas &amp; Tekan Kering dengan Kertas Turas<span class="bi-en">Rinse &amp; Press Dry with Filter Paper</span></strong></td><td>Membilas dengan sedikit air suling menyingkirkan <strong>sisa NaOH pekat</strong> (mengakis kulit) dan garam NaCl berlebihan, lalu baki sabun <strong>ditekan dan dikeringkan di antara dua helai kertas turas</strong>.<span class="bi-en">Rinsing with a little distilled water removes <strong>excess concentrated NaOH</strong> (corrosive) and NaCl salt, then the soap residue is <strong>pressed and dried between two sheets of filter paper</strong>.</span></td></tr>
+              <tr><td><strong>Bahan Tambahan Komersial (${sc.name})<span class="bi-en">Commercial Additives (${sc.nameEn})</span></strong></td><td><strong>Minyak pati (pewangi)</strong> &amp; <strong>pewarna</strong> menjadikan sabun komersial lebih harum, menarik serta lembut pada kulit.<span class="bi-en"><strong>Essential oil (fragrance)</strong> &amp; <strong>dye</strong> make commercial soap more fragrant, attractive and gentle on the skin.</span></td></tr>
+              <tr><td><strong>Ujian Buih dalam Air Suling<span class="bi-en">Foam Test in Distilled Water</span></strong></td><td><strong>Banyak buih terbentuk</strong> dan larutan sabun <strong>berasa licin</strong> kerana sifat alkali lemah garam natrium asid lemak.<span class="bi-en"><strong>Abundant lather/foam forms</strong> and the soap solution <strong>feels slippery</strong> due to the weakly alkaline nature of sodium fatty acid salts.</span></td></tr>
             </tbody>
           </table>
         </div>
@@ -763,7 +763,7 @@
       latherGroup.visible = false;
 
       setCameraPreset("overview");
-      setFeedback("info", "🛢️ <strong>Langkah 1:</strong> Mulakan dengan menuang 10.0 cm³ <strong>minyak sawit</strong> dan 50.0 cm³ larutan <strong>NaOH pekat (5.0 mol dm⁻³)</strong> ke dalam bikar tindak balas.");
+      setFeedback("info", "🛢️ <strong>Langkah 1 <em class=\"bi-en-inline\">Step 1</em>:</strong> Mulakan dengan menuang 10.0 cm³ <strong>minyak sawit</strong> dan 50.0 cm³ larutan <strong>NaOH pekat (5.0 mol dm⁻³)</strong> ke dalam bikar tindak balas.<span class=\"bi-en\">Start by pouring 10.0 cm³ of <strong>palm oil</strong> and 50.0 cm³ of <strong>concentrated NaOH solution (5.0 mol dm⁻³)</strong> into the reaction beaker.</span>");
       renderUI();
     }
 
@@ -823,12 +823,12 @@
         const bar = actionCard.querySelector("#sp3BoilBar");
         if (txt) txt.textContent = `${state.boilMin.toFixed(1)} / 10.0 min`;
         if (bar) bar.style.width = `${p * 100}%`;
-        hudV.textContent = `Mendidih: ${state.boilMin.toFixed(1)} / 10.0 min`;
+        hudV.textContent = `Mendidih / Boiling: ${state.boilMin.toFixed(1)} / 10.0 min`;
 
         if (p >= 1) {
           state.phase = "idle";
           state.step = 2;
-          setFeedback("success", "🔥 <strong>Pendidihan 10 Minit Selesai!</strong> Lapisan minyak telah hilang sepenuhnya membentuk <strong>pes berkrim pekat yang seragam</strong>. Teruskan ke <strong>Langkah 3</strong> untuk menambah air suling &amp; NaCl lalu didihkan lagi seketika.");
+          setFeedback("success", "🔥 <strong>Pendidihan 10 Minit Selesai! <em class=\"bi-en-inline\">10-Minute Boiling Complete!</em></strong> Lapisan minyak telah hilang sepenuhnya membentuk <strong>pes berkrim pekat yang seragam</strong>. Teruskan ke <strong>Langkah 3</strong> untuk menambah air suling &amp; NaCl lalu didihkan lagi seketika.<span class=\"bi-en\">The oil layer has completely disappeared forming a <strong>uniform thick creamy paste</strong>. Proceed to <strong>Step 3</strong> to add distilled water &amp; NaCl and boil briefly again.</span>");
           renderUI();
         }
       }
@@ -845,7 +845,7 @@
             g.mesh.position.set(Math.cos(g.seed * 12) * 0.16, y, Math.sin(g.seed * 12) * 0.16);
             g.mesh.rotation.x += dt * 5;
           });
-          hudV.textContent = "Menambah Air & NaCl...";
+          hudV.textContent = "Menambah Air & NaCl / Adding Water & NaCl...";
         } else if (p < 0.72) {
           saltGroup.visible = false;
           bunsen.setLit(true);
@@ -860,11 +860,11 @@
             tripod.topY + 0.18,
             Math.cos(elapsed * 10) * 0.14
           );
-          hudV.textContent = "Didihkan Lagi (+NaCl)...";
+          hudV.textContent = "Didihkan Lagi / Boil Again (+NaCl)...";
         } else {
           bunsen.setLit(false);
           steamGroup.visible = false;
-          hudV.textContent = "Menyejukkan & Memendak...";
+          hudV.textContent = "Menyejukkan & Memendak / Cooling & Precipitating...";
         }
         if (p > 0.42) {
           curdsGroup.visible = true;
@@ -878,7 +878,7 @@
           steamGroup.visible = false;
           state.phase = "idle";
           state.step = 3;
-          setFeedback("success", "🧂 <strong>Pepejal Sabun Putih Termendak!</strong> Selepas dididihkan lagi dengan air suling &amp; NaCl lalu disejukkan, garam NaCl berjaya menurunkan keterlarutan sabun membentuk ketulan pepejal putih. Teruskan ke <strong>Langkah 4</strong> untuk menurasnya.");
+          setFeedback("success", "🧂 <strong>Pepejal Sabun Putih Termendak! <em class=\"bi-en-inline\">White Solid Soap Precipitated!</em></strong> Selepas dididihkan lagi dengan air suling &amp; NaCl lalu disejukkan, garam NaCl berjaya menurunkan keterlarutan sabun membentuk ketulan pepejal putih. Teruskan ke <strong>Langkah 4</strong> untuk menurasnya.<span class=\"bi-en\">After boiling again with distilled water &amp; NaCl then cooling, NaCl successfully lowered the soap's solubility to form white solid curds. Proceed to <strong>Step 4</strong> to filter it.</span>");
           renderUI();
         }
       }
@@ -904,7 +904,7 @@
           filterStream.visible = false;
           rxBeaker.group.rotation.z = 0;
           moveRxBeaker(BEAKER_BENCH_POS);
-          setFeedback("success", "⏳ <strong>Penurasan, Pembilasan &amp; Pengeringan Selesai!</strong> Pepejal putih <strong>sabun</strong> tertinggal pada kertas turas sebagai <strong>baki turasan</strong> lalu ditekan dan dikeringkan di antara dua helai kertas turas. Kini pilih <strong>pewangi &amp; pewarna komersial</strong> untuk Langkah 5!");
+          setFeedback("success", "⏳ <strong>Penurasan, Pembilasan &amp; Pengeringan Selesai! <em class=\"bi-en-inline\">Filtration, Rinsing &amp; Drying Complete!</em></strong> Pepejal putih <strong>sabun</strong> tertinggal pada kertas turas sebagai <strong>baki turasan</strong> lalu ditekan dan dikeringkan di antara dua helai kertas turas. Kini pilih <strong>pewangi &amp; pewarna komersial</strong> untuk Langkah 5!<span class=\"bi-en\">White solid <strong>soap</strong> remains on the filter paper as the <strong>residue</strong>, pressed and dried between two sheets of filter paper. Now select a <strong>commercial fragrance &amp; dye</strong> for Step 5!</span>");
           renderUI();
         }
       }
@@ -927,7 +927,7 @@
           pressLid.visible = false;
           state.phase = "idle";
           state.step = 5;
-          setFeedback("success", `🧼 <strong>Buku Sabun Komersial (${getScent().name}) Berjaya Dihasilkan!</strong> Kini uji kualiti sabun dengan menggoncang cebisan kecilnya dalam air suling pada <strong>Langkah 6</strong>.`);
+          setFeedback("success", `🧼 <strong>Buku Sabun Komersial (${getScent().name}) Berjaya Dihasilkan! <em class="bi-en-inline">Commercial Soap Bar (${getScent().nameEn}) Produced!</em></strong> Kini uji kualiti sabun dengan menggoncang cebisan kecilnya dalam air suling pada <strong>Langkah 6</strong>.<span class="bi-en">Now test the soap's quality by shaking a small piece of it in distilled water in <strong>Step 6</strong>.</span>`);
           renderUI();
         }
       }
@@ -950,7 +950,7 @@
           latherGroup.scale.set(1, 1, 1);
           state.phase = "idle";
           state.step = 6;
-          setFeedback("success", "🫧 <strong>Ujian Buih Berjaya!</strong> <strong>Banyak buih putih terbentuk</strong> dan larutan sabun <strong>berasa licin</strong>! Persamaan &amp; rumusan proses saponifikasi telah dibuka kunci di bawah.");
+          setFeedback("success", "🫧 <strong>Ujian Buih Berjaya! <em class=\"bi-en-inline\">Foam Test Successful!</em></strong> <strong>Banyak buih putih terbentuk</strong> dan larutan sabun <strong>berasa licin</strong>! Persamaan &amp; rumusan proses saponifikasi telah dibuka kunci di bawah.<span class=\"bi-en\"><strong>Abundant white lather forms</strong> and the soap solution <strong>feels slippery</strong>! The equation &amp; summary of the saponification process are unlocked below.</span>");
           renderUI();
         }
       }

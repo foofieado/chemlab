@@ -191,7 +191,7 @@
   function mountVulcanizationLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="v3d-shell"><div class="v3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui. Sila muat semula halaman (Ctrl+F5).</div></div>`;
+      container.innerHTML = `<div class="v3d-shell"><div class="v3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui. Sila muat semula halaman (Ctrl+F5).<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found. Please reload the page (Ctrl+F5).</span></div></div>`;
       return () => {};
     }
 
@@ -229,51 +229,51 @@
         <div class="v3d-header">
           <div>
             <div class="v3d-badge-row">
-              <span class="v3d-pill">Eksperimen Wajib T5 Bab 4 • 3D</span>
-              <span id="v3PartBadge" class="v3d-part-pill">Bahagian A: Pemvulkanan (SP 12.2.3)</span>
-              <span id="v3StepBadge" class="v3d-step-pill">Langkah 1 / 5</span>
+              <span class="v3d-pill">Eksperimen Wajib T5 Bab 4 • 3D <em class="bi-en-inline">Compulsory Experiment F5 Ch. 4</em></span>
+              <span id="v3PartBadge" class="v3d-part-pill">Bahagian A: Pemvulkanan (SP 12.2.3) / Part A: Vulcanisation</span>
+              <span id="v3StepBadge" class="v3d-step-pill">Langkah 1 / 5 • Step 1 / 5</span>
             </div>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Pemvulkanan Getah Asli (S₂Cl₂) &amp; Ujian Kekenyalan Getah</h3>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Pemvulkanan Getah Asli (S₂Cl₂) &amp; Ujian Kekenyalan Getah<span class="bi-en">Vulcanisation of Natural Rubber (S₂Cl₂) &amp; Elasticity Test of Rubber</span></h3>
           </div>
           <div class="v3d-cam-bar">
-            <button type="button" class="v3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="v3d-cam-btn" data-cam="beaker">🧪 Zum Bikar S₂Cl₂</button>
-            <button type="button" class="v3d-cam-btn" data-cam="ruler">📏 Zum Pembaris &amp; Jalur</button>
+            <button type="button" class="v3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="v3d-cam-btn" data-cam="beaker">🧪 Zum Bikar S₂Cl₂ <em class="bi-en-inline">Zoom S₂Cl₂ Beaker</em></button>
+            <button type="button" class="v3d-cam-btn" data-cam="ruler">📏 Zum Pembaris &amp; Jalur <em class="bi-en-inline">Zoom Ruler &amp; Strips</em></button>
           </div>
         </div>
 
         <div class="v3d-stepper" id="v3Stepper">
-          <div class="v3d-step-chip active" data-s="1"><span class="num">1</span><span>Rendam S₂Cl₂</span></div>
-          <div class="v3d-step-chip" data-s="2"><span class="num">2</span><span>Kering &amp; —S—S—</span></div>
-          <div class="v3d-step-chip" data-s="3"><span class="num">3</span><span>Ukur L₀ (5.0 cm)</span></div>
-          <div class="v3d-step-chip" data-s="4"><span class="num">4</span><span>Beban 50 g (L₁)</span></div>
-          <div class="v3d-step-chip" data-s="5"><span class="num">5</span><span>Alih Beban (L₂)</span></div>
+          <div class="v3d-step-chip active" data-s="1"><span class="num">1</span><span>Rendam S₂Cl₂ <em class="bi-en-inline">Dip S₂Cl₂</em></span></div>
+          <div class="v3d-step-chip" data-s="2"><span class="num">2</span><span>Kering &amp; —S—S— <em class="bi-en-inline">Dry</em></span></div>
+          <div class="v3d-step-chip" data-s="3"><span class="num">3</span><span>Ukur L₀ <em class="bi-en-inline">Measure L₀</em> (5.0 cm)</span></div>
+          <div class="v3d-step-chip" data-s="4"><span class="num">4</span><span>Beban 50 g <em class="bi-en-inline">Load 50 g</em> (L₁)</span></div>
+          <div class="v3d-step-chip" data-s="5"><span class="num">5</span><span>Alih Beban <em class="bi-en-inline">Remove Load</em> (L₂)</span></div>
         </div>
 
         <div class="v3d-grid">
           <div>
             <div class="v3d-stage-wrap" id="v3StageWrap">
               <div class="v3d-hud-top">
-                <div class="v3d-hud-lbl" id="v3HudLbl">⏱ MASA RENDAMAN S₂Cl₂</div>
+                <div class="v3d-hud-lbl" id="v3HudLbl">⏱ MASA RENDAMAN / IMMERSION TIME S₂Cl₂</div>
                 <div class="v3d-hud-val" id="v3HudVal">00:00 / 05:00</div>
               </div>
-              <div class="v3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus bikar, jalur getah atau pemberat 50 g dalam ruang 3D</div>
+              <div class="v3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus bikar, jalur getah atau pemberat 50 g dalam ruang 3D <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Click beaker, rubber strips or 50 g weights directly in 3D</em></div>
             </div>
 
             <div class="v3d-metrics">
               <div class="v3d-metric">
-                <div class="k">Getah Tak Tervulkan (Kiri)</div>
+                <div class="k">Getah Tak Tervulkan (Kiri) <em class="bi-en-inline">Unvulcanised Rubber (Left)</em></div>
                 <div class="v" id="v3MetricUnvulc" style="color:#fda4af;">5.0 cm</div>
               </div>
               <div class="v3d-metric">
-                <div class="k">Getah Tervulkan (Kanan)</div>
+                <div class="k">Getah Tervulkan (Kanan) <em class="bi-en-inline">Vulcanised Rubber (Right)</em></div>
                 <div class="v" id="v3MetricVulc" style="color:#6ee7b7;">5.0 cm</div>
               </div>
             </div>
 
             <div class="v3d-mol-dock" id="v3MolOverlay">
               <div class="v3d-mol-head">
-                <span id="v3MolTitle">🧬 Struktur Polimer Getah (Paparan Mikro)</span>
+                <span id="v3MolTitle">🧬 Struktur Polimer Getah / Rubber Polymer Structure (Paparan Mikro / Micro View)</span>
                 <span id="v3MolPct" style="color:#a7f3d0;">0% —S—S—</span>
               </div>
               <canvas id="v3MolCanvas" width="560" height="200"></canvas>
@@ -287,15 +287,15 @@
 
             <div class="v3d-card">
               <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-                <h4 style="margin:0;font-size:0.84rem;color:#fde68a;">JADUAL KEPUTUSAN UJIAN KEKENYALAN</h4>
-                <button type="button" id="v3ResetBtn" class="v3d-btn v3d-btn-ghost">🔄 Set Semula</button>
+                <h4 style="margin:0;font-size:0.84rem;color:#fde68a;">JADUAL KEPUTUSAN UJIAN KEKENYALAN<span class="bi-en">ELASTICITY TEST RESULTS TABLE</span></h4>
+                <button type="button" id="v3ResetBtn" class="v3d-btn v3d-btn-ghost">🔄 <span>Set Semula <em class="bi-en-inline">Reset</em></span></button>
               </div>
               <table class="v3d-table">
                 <thead>
                   <tr>
-                    <th>Pengukuran (cm)</th>
-                    <th style="text-align:center;">Tak Tervulkan</th>
-                    <th style="text-align:center;">Tervulkan</th>
+                    <th>Pengukuran (cm)<span class="bi-en">Measurement (cm)</span></th>
+                    <th style="text-align:center;">Tak Tervulkan<span class="bi-en">Unvulcanised</span></th>
+                    <th style="text-align:center;">Tervulkan<span class="bi-en">Vulcanised</span></th>
                   </tr>
                 </thead>
                 <tbody id="v3TableBody"></tbody>
@@ -390,7 +390,7 @@
     scene.add(mountBracket);
 
     // 3. Bikar Larutan Disulfur Diklorida (S₂Cl₂) dalam Metilbenzena daripada ApparatusLibrary
-    const s2cl2Beaker = APP.createBeaker("S₂Cl₂", "dlm metilbenzena", 0xfde047);
+    const s2cl2Beaker = APP.createBeaker("S₂Cl₂", "dlm metilbenzena / in methylbenzene", 0xfde047);
     s2cl2Beaker.group.position.set(1.75, 0.04, 0.20);
     s2cl2Beaker.setLiquidState(0.76, new THREE.Color(0xfde047), 0.56);
     scene.add(s2cl2Beaker.group);
@@ -405,7 +405,7 @@
     scene.add(trayMesh);
 
     // Papan label 3D jelas untuk setiap stesen & bahan
-    const beakerSign = APP.createLabelSign("Larutan S₂Cl₂", "dlm Metilbenzena • Kebuk Wasap", {
+    const beakerSign = APP.createLabelSign("Larutan / Solution S₂Cl₂", "dlm Metilbenzena / in Methylbenzene • Kebuk Wasap", {
       width: 1.62,
       height: 0.44,
       borderColor: "#facc15"
@@ -414,7 +414,7 @@
     beakerSign.mesh.rotation.x = -0.45;
     scene.add(beakerSign.mesh);
 
-    const stationSign = APP.createLabelSign("Kaki Retort & Pembaris", "Ujian Kekenyalan (SP 12.2.4)", {
+    const stationSign = APP.createLabelSign("Kaki Retort & Pembaris / Retort Stand & Ruler", "Ujian Kekenyalan / Elasticity Test (SP 12.2.4)", {
       width: 1.78,
       height: 0.42,
       borderColor: "#38bdf8"
@@ -422,7 +422,7 @@
     stationSign.mesh.position.set(0.0, barY + 0.34, 0.0);
     scene.add(stationSign.mesh);
 
-    const sampleSign = APP.createLabelSign("Sampel Lateks", "25 cm³ + CH₃COOH", {
+    const sampleSign = APP.createLabelSign("Sampel Lateks / Latex Sample", "25 cm³ + CH₃COOH", {
       width: 1.24,
       height: 0.36,
       borderColor: "#94a3b8"
@@ -431,7 +431,7 @@
     sampleSign.mesh.rotation.x = -0.45;
     scene.add(sampleSign.mesh);
 
-    const unvulcSign = APP.createLabelSign("Tak Tervulkan", "Getah Asli • Pemberat 50 g", {
+    const unvulcSign = APP.createLabelSign("Tak Tervulkan / Unvulcanised", "Getah Asli / Natural Rubber • 50 g", {
       width: 1.22,
       height: 0.36,
       borderColor: "#fb7185"
@@ -441,7 +441,7 @@
     unvulcSign.mesh.visible = false;
     scene.add(unvulcSign.mesh);
 
-    const vulcSign = APP.createLabelSign("Tervulkan", "Rangkai Silang —S—S— • 50 g", {
+    const vulcSign = APP.createLabelSign("Tervulkan / Vulcanised", "Rangkai Silang / Cross-link —S—S— • 50 g", {
       width: 1.22,
       height: 0.36,
       borderColor: "#34d399"
@@ -489,7 +489,7 @@
       cmScale: CM_SCALE,
       color: 0xf3e5ab,
       pointerSide: 1,
-      tagText: "Getah Asli"
+      tagText: "Getah Asli / Natural Rubber"
     });
     workStrip.setPointerVisible(false);
     workStrip.group.position.set(1.75, 2.55, 0.20);
@@ -520,7 +520,7 @@
       color: 0xf3e5ab,
       pointerSide: 1,
       pointerColor: 0xf43f5e,
-      tagText: "Tak Tervulkan",
+      tagText: "Tak Tervulkan / Unvulcanised",
       tagBorder: "#fb7185"
     });
     unvulcStrip.group.position.set(-0.66, TOP_HANG_Y, 0.0);
@@ -534,7 +534,7 @@
       color: 0xd99b52,
       pointerSide: -1,
       pointerColor: 0x10b981,
-      tagText: "Tervulkan",
+      tagText: "Tervulkan / Vulcanised",
       tagBorder: "#34d399"
     });
     vulcStrip.setVulcanizedVisual(1.0);
@@ -612,7 +612,7 @@
       if (state.step <= 2) {
         // Bahagian A: Pembentukan Rangkai Silang Sulfur (—S—S—) antara 3 rantai poliisoprena
         const crossProg = state.step === 1 ? (state.immerseElapsedSec / 300) * 0.25 : 0.25 + state.dryProgress * 0.75;
-        molTitle.textContent = "🧬 Pembentukan Rangkai Silang Sulfur";
+        molTitle.textContent = "🧬 Rangkai Silang Sulfur / Sulphur Cross-links";
         molPct.textContent = `${Math.round(crossProg * 100)}% —S—S—`;
 
         const rows = [42, 100, 158];
@@ -668,25 +668,25 @@
         });
 
         ctx.fillStyle = "#cbd5e1";
-        ctx.font = "700 13px 'Plus Jakarta Sans', sans-serif";
+        ctx.font = "700 12px 'Plus Jakarta Sans', sans-serif";
         ctx.textAlign = "left";
         ctx.fillText(
           crossProg >= 0.99
-            ? "✓ Rangkai silang —S—S— lengkap terbentuk!"
+            ? "✓ Rangkai silang —S—S— lengkap! / Complete —S—S— cross-links!"
             : state.immersed
-              ? "Atom S daripada S₂Cl₂ bertindak balas dengan C=C..."
-              : "Rantai poliisoprena bebas (tiada rangkai silang)",
+              ? "Atom S bertindak balas dgn C=C... / S atoms react with C=C..."
+              : "Rantai poliisoprena bebas / Free polyisoprene chains",
           14,
           H - 12
         );
       } else {
         // Bahagian B: Perbandingan Gelongsoran Rantai Polimer (Kiri: Tak Tervulkan vs Kanan: Tervulkan)
-        molTitle.textContent = "🧬 Tindak Balas Rantai Polimer";
+        molTitle.textContent = "🧬 Tindak Balas Rantai Polimer / Polymer Chain Behaviour";
         molPct.textContent = state.weightsHung
-          ? "Beban 50 g"
+          ? "Beban 50 g / 50 g Load"
           : state.weightsRemoved
-            ? "Beban Dialih"
-            : "Keadaan Awal";
+            ? "Beban Dialih / Load Removed"
+            : "Keadaan Awal / Initial State";
 
         const mid = W / 2;
         ctx.strokeStyle = "rgba(148,163,184,0.3)";
@@ -696,12 +696,12 @@
         ctx.lineTo(mid, H - 6);
         ctx.stroke();
 
-        ctx.font = "800 13px 'Plus Jakarta Sans', sans-serif";
+        ctx.font = "800 12px 'Plus Jakarta Sans', sans-serif";
         ctx.textAlign = "center";
         ctx.fillStyle = "#fda4af";
-        ctx.fillText("Tak Tervulkan", mid / 2, 20);
+        ctx.fillText("Tak Tervulkan / Unvulcanised", mid / 2, 20);
         ctx.fillStyle = "#6ee7b7";
-        ctx.fillText("Tervulkan (—S—S—)", mid + mid / 2, 20);
+        ctx.fillText("Tervulkan / Vulcanised (—S—S—)", mid + mid / 2, 20);
 
         const slipUnvulc = (state.unvulcLen - LEN_L0) / (LEN_UNVULC_L1 - LEN_L0); // 0..1
         const stretchVulc = (state.vulcLen - LEN_L0) / (LEN_VULC_L1 - LEN_L0); // 0..1
@@ -763,16 +763,16 @@
           ctx.fillText("S", b.x + (sxA + sxB) / 2, (rightRows[b.rA] + rightRows[b.rB]) / 2 + 3.5);
         });
 
-        ctx.font = "700 11.5px 'Plus Jakarta Sans', sans-serif";
+        ctx.font = "700 10.5px 'Plus Jakarta Sans', sans-serif";
         ctx.fillStyle = "#fecdd3";
         ctx.fillText(
-          state.weightsRemoved ? "Gelongsoran kekal (+0.8 cm)" : state.weightsHung ? "Rantai menggelongsor jauh" : "Tiada rangkai silang",
+          state.weightsRemoved ? "Gelongsoran kekal / Perm. slip (+0.8 cm)" : state.weightsHung ? "Rantai menggelongsor / Chains slip" : "Tiada rangkai silang / No cross-links",
           mid / 2,
           H - 12
         );
         ctx.fillStyle = "#a7f3d0";
         ctx.fillText(
-          state.weightsRemoved ? "Tarik kembali ke asal (5.0 cm)" : state.weightsHung ? "Ditahan rangkai silang S" : "Rangkai silang —S—S—",
+          state.weightsRemoved ? "Kembali ke asal / Returns (5.0 cm)" : state.weightsHung ? "Ditahan —S—S— / Held by —S—S—" : "Rangkai silang / Cross-linked —S—S—",
           mid + mid / 2,
           H - 12
         );
@@ -821,27 +821,27 @@
 
       tableBody.innerHTML = `
         <tr>
-          <td>Panjang awal, <em>L</em><sub>0</sub></td>
+          <td>Panjang awal, <em>L</em><sub>0</sub><span class="bi-en">Initial length, <em>L</em><sub>0</sub></span></td>
           <td class="mono">${fmt(LEN_L0, state.l0Recorded)}</td>
           <td class="mono">${fmt(LEN_L0, state.l0Recorded)}</td>
         </tr>
         <tr>
-          <td>Panjang dengan pemberat 50 g, <em>L</em><sub>1</sub></td>
+          <td>Panjang dengan pemberat 50 g, <em>L</em><sub>1</sub><span class="bi-en">Length with 50 g weight, <em>L</em><sub>1</sub></span></td>
           <td class="mono" style="color:${state.l1Recorded ? "#fda4af" : "#94a3b8"};">${fmt(LEN_UNVULC_L1, state.l1Recorded)}</td>
           <td class="mono" style="color:${state.l1Recorded ? "#6ee7b7" : "#94a3b8"};">${fmt(LEN_VULC_L1, state.l1Recorded)}</td>
         </tr>
         <tr>
-          <td>Pemanjangan, &Delta;<em>L</em> = <em>L</em><sub>1</sub> &minus; <em>L</em><sub>0</sub></td>
+          <td>Pemanjangan, &Delta;<em>L</em> = <em>L</em><sub>1</sub> &minus; <em>L</em><sub>0</sub><span class="bi-en">Extension, &Delta;<em>L</em> = <em>L</em><sub>1</sub> &minus; <em>L</em><sub>0</sub></span></td>
           <td class="mono">${extU}</td>
           <td class="mono">${extV}</td>
         </tr>
         <tr>
-          <td>Panjang selepas pemberat dialihkan, <em>L</em><sub>2</sub></td>
+          <td>Panjang selepas pemberat dialihkan, <em>L</em><sub>2</sub><span class="bi-en">Length after weight removed, <em>L</em><sub>2</sub></span></td>
           <td class="mono" style="color:${state.l2Recorded ? "#fda4af" : "#94a3b8"};">${fmt(LEN_UNVULC_L2, state.l2Recorded)}</td>
           <td class="mono" style="color:${state.l2Recorded ? "#6ee7b7" : "#94a3b8"};">${fmt(LEN_VULC_L2, state.l2Recorded)}</td>
         </tr>
         <tr>
-          <td>Pemanjangan kekal (<em>L</em><sub>2</sub> &minus; <em>L</em><sub>0</sub>)</td>
+          <td>Pemanjangan kekal (<em>L</em><sub>2</sub> &minus; <em>L</em><sub>0</sub>)<span class="bi-en">Permanent extension (<em>L</em><sub>2</sub> &minus; <em>L</em><sub>0</sub>)</span></td>
           <td class="mono" style="color:${state.l2Recorded ? "#fda4af" : "#94a3b8"};">${permU}</td>
           <td class="mono" style="color:${state.l2Recorded ? "#6ee7b7" : "#94a3b8"};">${permV}</td>
         </tr>
@@ -856,42 +856,42 @@
       compareSlot.innerHTML = `
         <div class="v3d-compare-card">
           <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
-            <h4 style="margin:0;color:#6ee7b7;font-size:0.98rem;">✅ Jadual Perbandingan Lengkap: Getah Tak Tervulkan vs Getah Tervulkan (KSSM)</h4>
-            <span class="v3d-step-pill">Eksperimen Lengkap • SP 12.2.3 &amp; 12.2.4</span>
+            <h4 style="margin:0;color:#6ee7b7;font-size:0.98rem;">✅ Jadual Perbandingan Lengkap: Getah Tak Tervulkan vs Getah Tervulkan (KSSM)<span class="bi-en">Complete Comparison Table: Unvulcanised Rubber vs Vulcanised Rubber</span></h4>
+            <span class="v3d-step-pill">Eksperimen Lengkap • SP 12.2.3 &amp; 12.2.4 <em class="bi-en-inline">Experiment Complete</em></span>
           </div>
           <table class="v3d-table">
             <thead>
               <tr>
-                <th>Aspek Perbandingan</th>
-                <th>Getah Tak Tervulkan (Getah Asli)</th>
-                <th>Getah Tervulkan</th>
+                <th>Aspek Perbandingan<span class="bi-en">Comparison Aspect</span></th>
+                <th>Getah Tak Tervulkan (Getah Asli)<span class="bi-en">Unvulcanised Rubber (Natural Rubber)</span></th>
+                <th>Getah Tervulkan<span class="bi-en">Vulcanised Rubber</span></th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Struktur Molekul</strong></td>
-                <td>Tiada rangkai silang sulfur antara rantai polimer poliisoprena; mempunyai banyak ikatan ganda dua C=C.</td>
-                <td>Mempunyai <strong>rangkai silang sulfur (—S—S—)</strong> antara rantai polimer; bilangan ikatan ganda dua C=C berkurang.</td>
+                <td><strong>Struktur Molekul<span class="bi-en">Molecular Structure</span></strong></td>
+                <td>Tiada rangkai silang sulfur antara rantai polimer poliisoprena; mempunyai banyak ikatan ganda dua C=C.<span class="bi-en">No sulphur cross-links between polyisoprene polymer chains; has many C=C double bonds.</span></td>
+                <td>Mempunyai <strong>rangkai silang sulfur (—S—S—)</strong> antara rantai polimer; bilangan ikatan ganda dua C=C berkurang.<span class="bi-en">Has <strong>sulphur cross-links (—S—S—)</strong> between polymer chains; number of C=C double bonds decreases.</span></td>
               </tr>
               <tr>
-                <td><strong>Panjang dengan Pemberat 50 g (<em>L</em><sub>1</sub>)</strong></td>
-                <td><strong>8.5 cm</strong> (pemanjangan besar: +3.5 cm) — rantai polimer mudah menggelongsor melepasi satu sama lain.</td>
-                <td><strong>6.2 cm</strong> (pemanjangan kecil: +1.2 cm) — rangkai silang sulfur mengehadkan gelongsoran rantai polimer.</td>
+                <td><strong>Panjang dengan Pemberat 50 g (<em>L</em><sub>1</sub>)<span class="bi-en">Length with 50 g Weight (<em>L</em><sub>1</sub>)</span></strong></td>
+                <td><strong>8.5 cm</strong> (pemanjangan besar: +3.5 cm) — rantai polimer mudah menggelongsor melepasi satu sama lain.<span class="bi-en"><strong>8.5 cm</strong> (large extension: +3.5 cm) — polymer chains easily slide past one another.</span></td>
+                <td><strong>6.2 cm</strong> (pemanjangan kecil: +1.2 cm) — rangkai silang sulfur mengehadkan gelongsoran rantai polimer.<span class="bi-en"><strong>6.2 cm</strong> (small extension: +1.2 cm) — sulphur cross-links restrict the sliding of polymer chains.</span></td>
               </tr>
               <tr>
-                <td><strong>Pemulihan Selepas Pemberat Dialihkan (<em>L</em><sub>2</sub>)</strong></td>
-                <td><strong>5.8 cm</strong> (kekal meregang +0.8 cm) — kurang kenyal.</td>
-                <td><strong>5.0 cm</strong> (kembali tepat ke panjang asal <em>L</em><sub>0</sub>) — <strong>lebih kenyal</strong> kerana rangkai silang sulfur menarik rantai kembali ke kedudukan asal.</td>
+                <td><strong>Pemulihan Selepas Pemberat Dialihkan (<em>L</em><sub>2</sub>)<span class="bi-en">Recovery After Weight Removed (<em>L</em><sub>2</sub>)</span></strong></td>
+                <td><strong>5.8 cm</strong> (kekal meregang +0.8 cm) — kurang kenyal.<span class="bi-en"><strong>5.8 cm</strong> (remains stretched +0.8 cm) — less elastic.</span></td>
+                <td><strong>5.0 cm</strong> (kembali tepat ke panjang asal <em>L</em><sub>0</sub>) — <strong>lebih kenyal</strong> kerana rangkai silang sulfur menarik rantai kembali ke kedudukan asal.<span class="bi-en"><strong>5.0 cm</strong> (returns exactly to original length <em>L</em><sub>0</sub>) — <strong>more elastic</strong> because sulphur cross-links pull the chains back to their original positions.</span></td>
               </tr>
               <tr>
-                <td><strong>Kekuatan, Kekerasan &amp; Ketahanan Haba</strong></td>
-                <td>Lebih lembut, kurang kuat, mudah melekit apabila dipanaskan dan mudah teroksida oleh oksigen udara.</td>
-                <td><strong>Lebih kuat, lebih keras, lebih tahan haba</strong> dan <strong>lebih tahan terhadap pengoksidaan</strong> (kurang C=C).</td>
+                <td><strong>Kekuatan, Kekerasan &amp; Ketahanan Haba<span class="bi-en">Strength, Hardness &amp; Heat Resistance</span></strong></td>
+                <td>Lebih lembut, kurang kuat, mudah melekit apabila dipanaskan dan mudah teroksida oleh oksigen udara.<span class="bi-en">Softer, weaker, turns sticky easily when heated and easily oxidised by oxygen in the air.</span></td>
+                <td><strong>Lebih kuat, lebih keras, lebih tahan haba</strong> dan <strong>lebih tahan terhadap pengoksidaan</strong> (kurang C=C).<span class="bi-en"><strong>Stronger, harder, more heat-resistant</strong> and <strong>more resistant to oxidation</strong> (fewer C=C bonds).</span></td>
               </tr>
             </tbody>
           </table>
           <div class="v3d-alert warn" style="margin-top:10px;">
-            <strong>🎯 Tip Skor A+ SPM (Polimer T5 Bab 4):</strong> Apabila menerangkan sebab getah tervulkan lebih kenyal dalam soalan esei, wajib tulis 3 kata kunci: <strong>(1) kehadiran rangkai silang sulfur (—S—S—)</strong> antara rantai polimer, <strong>(2) menghalang rantai polimer daripada menggelongsor</strong> melepasi satu sama lain apabila diregang, dan <strong>(3) menarik rantai polimer kembali ke kedudukan asal</strong> apabila daya regangan dialihkan.
+            <strong>🎯 Tip Skor A+ SPM (Polimer T5 Bab 4) <em class="bi-en-inline">SPM A+ Tip (Polymers F5 Ch. 4)</em>:</strong> Apabila menerangkan sebab getah tervulkan lebih kenyal dalam soalan esei, wajib tulis 3 kata kunci: <strong>(1) kehadiran rangkai silang sulfur (—S—S—)</strong> antara rantai polimer, <strong>(2) menghalang rantai polimer daripada menggelongsor</strong> melepasi satu sama lain apabila diregang, dan <strong>(3) menarik rantai polimer kembali ke kedudukan asal</strong> apabila daya regangan dialihkan.<span class="bi-en">When explaining why vulcanised rubber is more elastic in essay questions, state these 3 key points: <strong>(1) presence of sulphur cross-links (—S—S—)</strong> between polymer chains, <strong>(2) prevents polymer chains from sliding</strong> past each other when stretched, and <strong>(3) pulls polymer chains back to their original positions</strong> when the stretching force is removed.</span>
           </div>
         </div>
       `;
@@ -900,9 +900,9 @@
     function renderUI() {
       const inPartB = state.step >= 3;
       partBadge.textContent = inPartB
-        ? "Bahagian B: Ujian Kekenyalan (SP 12.2.4)"
-        : "Bahagian A: Pemvulkanan (SP 12.2.3)";
-      stepBadge.textContent = `Langkah ${state.step} / 5`;
+        ? "Bahagian B: Ujian Kekenyalan (SP 12.2.4) / Part B: Elasticity Test"
+        : "Bahagian A: Pemvulkanan (SP 12.2.3) / Part A: Vulcanisation";
+      stepBadge.textContent = `Langkah ${state.step} / 5 • Step ${state.step} / 5`;
 
       container.querySelectorAll("#v3Stepper .v3d-step-chip").forEach((chip) => {
         const s = Number(chip.getAttribute("data-s"));
@@ -915,21 +915,21 @@
       renderComparisonCard();
 
       if (state.step === 1) {
-        hudLbl.textContent = "⏱ MASA RENDAMAN S₂Cl₂";
+        hudLbl.textContent = "⏱ MASA RENDAMAN / IMMERSION TIME S₂Cl₂";
         hudVal.textContent = `${formatMinSec(state.immerseElapsedSec)} / 05:00`;
         const pct = Math.min(100, (state.immerseElapsedSec / 300) * 100);
         actionCard.innerHTML = `
-          <div style="font-size:0.7rem;color:#fde68a;font-weight:800;letter-spacing:0.05em;margin-bottom:4px;">BAHAGIAN A • LANGKAH 1 DARIPADA 5</div>
-          <h4>Rendam Jalur Getah Asli dalam Larutan S₂Cl₂ (5 Minit)</h4>
-          <p>Celupkan jalur getah asli (5.0 cm, daripada 25 cm³ lateks + 3–5 titis CH₃COOH yang dikeringkan atas jubin putih) ke dalam bikar berisi larutan <strong>disulfur diklorida (S₂Cl₂) dalam metilbenzena</strong> selama 5 minit di dalam kebuk wasap.</p>
+          <div style="font-size:0.7rem;color:#fde68a;font-weight:800;letter-spacing:0.05em;margin-bottom:4px;">BAHAGIAN A • LANGKAH 1 DARIPADA 5 <em class="bi-en-inline">PART A • STEP 1 OF 5</em></div>
+          <h4>Rendam Jalur Getah Asli dalam Larutan S₂Cl₂ (5 Minit)<span class="bi-en">Soak Natural Rubber Strip in S₂Cl₂ Solution (5 Minutes)</span></h4>
+          <p>Celupkan jalur getah asli (5.0 cm, daripada 25 cm³ lateks + 3–5 titis CH₃COOH yang dikeringkan atas jubin putih) ke dalam bikar berisi larutan <strong>disulfur diklorida (S₂Cl₂) dalam metilbenzena</strong> selama 5 minit di dalam kebuk wasap.<span class="bi-en">Dip the natural rubber strip (5.0 cm, from 25 cm³ latex + 3–5 drops CH₃COOH dried on a white tile) into the beaker containing <strong>disulphur dichloride (S₂Cl₂) solution in methylbenzene</strong> for 5 minutes in a fume chamber.</span></p>
           <div class="v3d-progress-track"><div id="v3ImmerseBar" class="v3d-progress-fill" style="width:${pct.toFixed(1)}%;"></div></div>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
             ${
               !state.immersed
-                ? `<button type="button" id="v3ImmerseBtn" class="v3d-btn v3d-btn-primary">🧪 1A. Rendam Jalur Getah ke dalam Larutan S₂Cl₂</button>`
+                ? `<button type="button" id="v3ImmerseBtn" class="v3d-btn v3d-btn-primary"><span>🧪 1A. Rendam Jalur Getah ke dalam Larutan S₂Cl₂ <em class="bi-en-inline">Soak Rubber Strip in S₂Cl₂ Solution</em></span></button>`
                 : !state.immerseDone
-                  ? `<button type="button" id="v3FastFwdBtn" class="v3d-btn v3d-btn-amber">⏩ Percepat Masa Rendaman (5 Minit)</button>`
-                  : `<button type="button" id="v3GoStep2Btn" class="v3d-btn v3d-btn-primary">✓ 1B. Selesai 5 Minit → Langkah 2 (Keringkan)</button>`
+                  ? `<button type="button" id="v3FastFwdBtn" class="v3d-btn v3d-btn-amber"><span>⏩ Percepat Masa Rendaman (5 Minit) <em class="bi-en-inline">Fast-Forward Soaking Time (5 Min)</em></span></button>`
+                  : `<button type="button" id="v3GoStep2Btn" class="v3d-btn v3d-btn-primary"><span>✓ 1B. Selesai 5 Minit → Langkah 2 (Keringkan) <em class="bi-en-inline">5 Min Complete → Step 2 (Dry)</em></span></button>`
             }
           </div>
         `;
@@ -940,20 +940,20 @@
         const b2 = actionCard.querySelector("#v3GoStep2Btn");
         if (b2) b2.addEventListener("click", goToStep2);
       } else if (state.step === 2) {
-        hudLbl.textContent = "☀️ PENGERINGAN & —S—S—";
+        hudLbl.textContent = "☀️ PENGERINGAN & —S—S— / DRYING";
         hudVal.textContent = `${Math.round(state.dryProgress * 100)}%`;
         actionCard.innerHTML = `
-          <div style="font-size:0.7rem;color:#fde68a;font-weight:800;letter-spacing:0.05em;margin-bottom:4px;">BAHAGIAN A • LANGKAH 2 DARIPADA 5</div>
-          <h4>Keluarkan &amp; Gantung Jalur Getah pada Kaki Retort</h4>
-          <p>Keluarkan jalur getah daripada bikar S₂Cl₂ dan gantung pada kaki retort hingga kering. Perhatikan <strong>rangkai silang sulfur (—S—S—)</strong> terbentuk dalam paparan mikro molekul.</p>
+          <div style="font-size:0.7rem;color:#fde68a;font-weight:800;letter-spacing:0.05em;margin-bottom:4px;">BAHAGIAN A • LANGKAH 2 DARIPADA 5 <em class="bi-en-inline">PART A • STEP 2 OF 5</em></div>
+          <h4>Keluarkan &amp; Gantung Jalur Getah pada Kaki Retort<span class="bi-en">Remove &amp; Hang Rubber Strip on Retort Stand</span></h4>
+          <p>Keluarkan jalur getah daripada bikar S₂Cl₂ dan gantung pada kaki retort hingga kering. Perhatikan <strong>rangkai silang sulfur (—S—S—)</strong> terbentuk dalam paparan mikro molekul.<span class="bi-en">Remove the rubber strip from the S₂Cl₂ beaker and hang it on the retort stand until dry. Observe the <strong>sulphur cross-links (—S—S—)</strong> forming in the molecular micro view.</span></p>
           <div class="v3d-progress-track"><div id="v3DryBar" class="v3d-progress-fill" style="width:${(state.dryProgress * 100).toFixed(1)}%;"></div></div>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
             ${
               !state.hangingDry
-                ? `<button type="button" id="v3HangDryBtn" class="v3d-btn v3d-btn-primary">🪝 2A. Keluarkan &amp; Gantung untuk Dikeringkan</button>`
+                ? `<button type="button" id="v3HangDryBtn" class="v3d-btn v3d-btn-primary"><span>🪝 2A. Keluarkan &amp; Gantung untuk Dikeringkan <em class="bi-en-inline">Remove &amp; Hang to Dry</em></span></button>`
                 : !state.dryDone
-                  ? `<button type="button" class="v3d-btn v3d-btn-amber" disabled>⏳ Mengering &amp; Membentuk Rangkai Silang —S—S—...</button>`
-                  : `<button type="button" id="v3GoPartBBtn" class="v3d-btn v3d-btn-primary">✓ 2B. Teruskan ke Bahagian B: Ujian Kekenyalan</button>`
+                  ? `<button type="button" class="v3d-btn v3d-btn-amber" disabled><span>⏳ Mengering &amp; Membentuk Rangkai Silang —S—S—... <em class="bi-en-inline">Drying &amp; Forming Cross-links...</em></span></button>`
+                  : `<button type="button" id="v3GoPartBBtn" class="v3d-btn v3d-btn-primary"><span>✓ 2B. Teruskan ke Bahagian B: Ujian Kekenyalan <em class="bi-en-inline">Proceed to Part B: Elasticity Test</em></span></button>`
             }
           </div>
         `;
@@ -962,29 +962,29 @@
         const bg = actionCard.querySelector("#v3GoPartBBtn");
         if (bg) bg.addEventListener("click", goToStep3);
       } else if (state.step === 3) {
-        hudLbl.textContent = "📏 BACAAN PEMBARIS (L₀)";
+        hudLbl.textContent = "📏 BACAAN PEMBARIS / RULER READING (L₀)";
         hudVal.textContent = `5.0 cm | 5.0 cm`;
         actionCard.innerHTML = `
-          <div style="font-size:0.7rem;color:#7dd3fc;font-weight:800;letter-spacing:0.05em;margin-bottom:4px;">BAHAGIAN B • LANGKAH 3 DARIPADA 5</div>
-          <h4>Gantung Kedua-dua Jalur &amp; Rekod Panjang Awal (<em>L</em><sub>0</sub>)</h4>
-          <p>Jalur <strong>getah tak tervulkan</strong> (kiri) dan <strong>getah tervulkan</strong> (kanan) digantung dengan <strong>klip bulldog</strong> bersebelahan pembaris meter menegak. Sahkan kedua-dua penunjuk berada tepat pada tanda <strong>5.0 cm</strong>.</p>
+          <div style="font-size:0.7rem;color:#7dd3fc;font-weight:800;letter-spacing:0.05em;margin-bottom:4px;">BAHAGIAN B • LANGKAH 3 DARIPADA 5 <em class="bi-en-inline">PART B • STEP 3 OF 5</em></div>
+          <h4>Gantung Kedua-dua Jalur &amp; Rekod Panjang Awal (<em>L</em><sub>0</sub>)<span class="bi-en">Hang Both Strips &amp; Record Initial Length (<em>L</em><sub>0</sub>)</span></h4>
+          <p>Jalur <strong>getah tak tervulkan</strong> (kiri) dan <strong>getah tervulkan</strong> (kanan) digantung dengan <strong>klip bulldog</strong> bersebelahan pembaris meter menegak. Sahkan kedua-dua penunjuk berada tepat pada tanda <strong>5.0 cm</strong>.<span class="bi-en">The <strong>unvulcanised rubber</strong> strip (left) and <strong>vulcanised rubber</strong> strip (right) are hung with <strong>bulldog clips</strong> beside a vertical metre ruler. Verify both pointers align at the <strong>5.0 cm</strong> mark.</span></p>
           <div style="margin-top:10px;">
-            <button type="button" id="v3RecL0Btn" class="v3d-btn v3d-btn-primary">📏 3. Rekod Panjang Awal (L₀ = 5.0 cm) → Langkah 4</button>
+            <button type="button" id="v3RecL0Btn" class="v3d-btn v3d-btn-primary"><span>📏 3. Rekod Panjang Awal (L₀ = 5.0 cm) → Langkah 4 <em class="bi-en-inline">Record Initial Length → Step 4</em></span></button>
           </div>
         `;
         actionCard.querySelector("#v3RecL0Btn").addEventListener("click", recordL0);
       } else if (state.step === 4) {
-        hudLbl.textContent = "⚖️ BACAAN BEBAN 50 g (L₁)";
+        hudLbl.textContent = "⚖️ BACAAN BEBAN 50 g / 50 g LOAD READING (L₁)";
         hudVal.textContent = `${state.unvulcLen.toFixed(1)} cm | ${state.vulcLen.toFixed(1)} cm`;
         actionCard.innerHTML = `
-          <div style="font-size:0.7rem;color:#7dd3fc;font-weight:800;letter-spacing:0.05em;margin-bottom:4px;">BAHAGIAN B • LANGKAH 4 DARIPADA 5</div>
-          <h4>Gantung Pemberat 50 g pada Kedua-dua Jalur Getah</h4>
-          <p>Gantungkan pemberat <strong>50 g</strong> pada klip bawah setiap jalur dan bandingkan pemanjangan pada skala pembaris milimeter.</p>
+          <div style="font-size:0.7rem;color:#7dd3fc;font-weight:800;letter-spacing:0.05em;margin-bottom:4px;">BAHAGIAN B • LANGKAH 4 DARIPADA 5 <em class="bi-en-inline">PART B • STEP 4 OF 5</em></div>
+          <h4>Gantung Pemberat 50 g pada Kedua-dua Jalur Getah<span class="bi-en">Hang 50 g Weights on Both Rubber Strips</span></h4>
+          <p>Gantungkan pemberat <strong>50 g</strong> pada klip bawah setiap jalur dan bandingkan pemanjangan pada skala pembaris milimeter.<span class="bi-en">Hang a <strong>50 g weight</strong> on the bottom clip of each strip and compare the extension on the millimetre ruler scale.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
             ${
               !state.weightsHung
-                ? `<button type="button" id="v3HangWeightsBtn" class="v3d-btn v3d-btn-amber">⚖️ 4A. Gantung Pemberat 50 g pada Kedua-dua Jalur</button>`
-                : `<button type="button" id="v3RecL1Btn" class="v3d-btn v3d-btn-primary">✓ 4B. Rekod Panjang Semasa Beban (8.5 cm vs 6.2 cm)</button>`
+                ? `<button type="button" id="v3HangWeightsBtn" class="v3d-btn v3d-btn-amber"><span>⚖️ 4A. Gantung Pemberat 50 g pada Kedua-dua Jalur <em class="bi-en-inline">Hang 50 g Weights on Both Strips</em></span></button>`
+                : `<button type="button" id="v3RecL1Btn" class="v3d-btn v3d-btn-primary"><span>✓ 4B. Rekod Panjang Semasa Beban (8.5 cm vs 6.2 cm) <em class="bi-en-inline">Record Loaded Length</em></span></button>`
             }
           </div>
         `;
@@ -993,19 +993,19 @@
         const br = actionCard.querySelector("#v3RecL1Btn");
         if (br) br.addEventListener("click", recordL1);
       } else if (state.step === 5) {
-        hudLbl.textContent = "📐 PEMULIHAN AKHIR (L₂)";
+        hudLbl.textContent = "📐 PEMULIHAN AKHIR / FINAL RECOVERY (L₂)";
         hudVal.textContent = `${state.unvulcLen.toFixed(1)} cm | ${state.vulcLen.toFixed(1)} cm`;
         actionCard.innerHTML = `
-          <div style="font-size:0.7rem;color:#6ee7b7;font-weight:800;letter-spacing:0.05em;margin-bottom:4px;">BAHAGIAN B • LANGKAH 5 DARIPADA 5</div>
-          <h4>Tanggalkan Pemberat 50 g &amp; Bandingkan Kekenyalan</h4>
-          <p>Alihkan kedua-dua pemberat 50 g dan perhatikan sama ada jalur getah kembali kepada panjang asal <strong>5.0 cm</strong>.</p>
+          <div style="font-size:0.7rem;color:#6ee7b7;font-weight:800;letter-spacing:0.05em;margin-bottom:4px;">BAHAGIAN B • LANGKAH 5 DARIPADA 5 <em class="bi-en-inline">PART B • STEP 5 OF 5</em></div>
+          <h4>Tanggalkan Pemberat 50 g &amp; Bandingkan Kekenyalan<span class="bi-en">Remove 50 g Weights &amp; Compare Elasticity</span></h4>
+          <p>Alihkan kedua-dua pemberat 50 g dan perhatikan sama ada jalur getah kembali kepada panjang asal <strong>5.0 cm</strong>.<span class="bi-en">Remove both 50 g weights and observe whether the rubber strips return to their original length of <strong>5.0 cm</strong>.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
             ${
               !state.weightsRemoved
-                ? `<button type="button" id="v3RemoveWeightsBtn" class="v3d-btn v3d-btn-blue">↩️ 5A. Tanggalkan Pemberat 50 g &amp; Perhati Pemulihan</button>`
+                ? `<button type="button" id="v3RemoveWeightsBtn" class="v3d-btn v3d-btn-blue"><span>↩️ 5A. Tanggalkan Pemberat 50 g &amp; Perhati Pemulihan <em class="bi-en-inline">Remove 50 g Weights &amp; Observe Recovery</em></span></button>`
                 : !state.l2Recorded
-                  ? `<button type="button" id="v3RecL2Btn" class="v3d-btn v3d-btn-primary">✓ 5B. Rekod Panjang Akhir (L₂) &amp; Buka Jadual Perbandingan</button>`
-                  : `<div class="v3d-alert success">✅ Eksperimen selesai! Rujuk <strong>Jadual Perbandingan Lengkap</strong> di bawah untuk ulang kaji kata kunci SPM.</div>`
+                  ? `<button type="button" id="v3RecL2Btn" class="v3d-btn v3d-btn-primary"><span>✓ 5B. Rekod Panjang Akhir (L₂) &amp; Buka Jadual Perbandingan <em class="bi-en-inline">Record Final Length (L₂) &amp; Open Comparison</em></span></button>`
+                  : `<div class="v3d-alert success">✅ Eksperimen selesai! Rujuk <strong>Jadual Perbandingan Lengkap</strong> di bawah untuk ulang kaji kata kunci SPM.<span class="bi-en">Experiment complete! Refer to the <strong>Complete Comparison Table</strong> below to review SPM keywords.</span></div>`
             }
           </div>
         `;
@@ -1021,21 +1021,21 @@
       state.immersed = true;
       autoHand.pulse(workStrip.group, 1.6);
       setCameraPreset("beaker");
-      setFeedback("info", "🧪 Jalur getah asli sedang direndam dalam larutan <strong>S₂Cl₂ dalam metilbenzena</strong>. Klik <em>Percepat Masa</em> untuk melengkapkan 5 minit dengan segera.");
+      setFeedback("info", "🧪 Jalur getah asli sedang direndam dalam larutan <strong>S₂Cl₂ dalam metilbenzena</strong>. Klik <em>Percepat Masa</em> untuk melengkapkan 5 minit dengan segera.<span class=\"bi-en\">The natural rubber strip is being soaked in <strong>S₂Cl₂ solution in methylbenzene</strong>. Click <em>Fast-Forward</em> to complete the 5 minutes immediately.</span>");
       renderUI();
     }
 
     function enableFastForward() {
       if (state.step !== 1 || !state.immersed || state.immerseDone) return;
       state.fastForward = true;
-      setFeedback("warn", "⏩ Mempercepat tempoh rendaman 5 minit dalam larutan S₂Cl₂...");
+      setFeedback("warn", "⏩ Mempercepat tempoh rendaman 5 minit dalam larutan S₂Cl₂...<span class=\"bi-en\">Fast-forwarding the 5-minute soaking period in S₂Cl₂ solution...</span>");
     }
 
     function goToStep2() {
       if (!state.immerseDone) return;
       state.step = 2;
       setCameraPreset("overview");
-      setFeedback("info", "🪝 Sedia untuk Langkah 2: Keluarkan jalur getah dan gantung pada kaki retort untuk mengeringkan pelarut metilbenzena.");
+      setFeedback("info", "🪝 Sedia untuk Langkah 2: Keluarkan jalur getah dan gantung pada kaki retort untuk mengeringkan pelarut metilbenzena.<span class=\"bi-en\">Ready for Step 2: Remove the rubber strip and hang it on the retort stand to dry off the methylbenzene solvent.</span>");
       renderUI();
     }
 
@@ -1043,7 +1043,7 @@
       if (state.step !== 2 || state.hangingDry) return;
       state.hangingDry = true;
       autoHand.pulse(workStrip.group, 1.6);
-      setFeedback("info", "☀️ Jalur getah digantung pada kaki retort. Perhatikan pembentukan <strong>rangkai silang sulfur (—S—S—)</strong> dalam paparan mikro!");
+      setFeedback("info", "☀️ Jalur getah digantung pada kaki retort. Perhatikan pembentukan <strong>rangkai silang sulfur (—S—S—)</strong> dalam paparan mikro!<span class=\"bi-en\">The rubber strip is hung on the retort stand. Observe the formation of <strong>sulphur cross-links (—S—S—)</strong> in the micro view!</span>");
       renderUI();
     }
 
@@ -1059,7 +1059,7 @@
       weightUnvulc.group.position.copy(W_REST_L);
       weightVulc.group.position.copy(W_REST_R);
       setCameraPreset("ruler");
-      setFeedback("info", "📏 Bahagian B: Kedua-dua jalur getah kini digantung bersebelahan pembaris milimeter. Rekod panjang awal <em>L</em><sub>0</sub> = <strong>5.0 cm</strong>.");
+      setFeedback("info", "📏 Bahagian B: Kedua-dua jalur getah kini digantung bersebelahan pembaris milimeter. Rekod panjang awal <em>L</em><sub>0</sub> = <strong>5.0 cm</strong>.<span class=\"bi-en\">Part B: Both rubber strips are now hung beside the millimetre ruler. Record initial length <em>L</em><sub>0</sub> = <strong>5.0 cm</strong>.</span>");
       renderUI();
     }
 
@@ -1067,7 +1067,7 @@
       if (state.step !== 3) return;
       state.l0Recorded = true;
       state.step = 4;
-      setFeedback("success", "✓ Panjang awal <em>L</em><sub>0</sub> = <strong>5.0 cm</strong> direkodkan bagi kedua-dua jalur. Kini gantungkan pemberat <strong>50 g</strong> pada setiap jalur.");
+      setFeedback("success", "✓ Panjang awal <em>L</em><sub>0</sub> = <strong>5.0 cm</strong> direkodkan bagi kedua-dua jalur. Kini gantungkan pemberat <strong>50 g</strong> pada setiap jalur.<span class=\"bi-en\">Initial length <em>L</em><sub>0</sub> = <strong>5.0 cm</strong> recorded for both strips. Now hang a <strong>50 g</strong> weight on each strip.</span>");
       renderUI();
     }
 
@@ -1078,7 +1078,7 @@
       state.targetVulcLen = LEN_VULC_L1; // 6.2 cm
       autoHand.pulse(weightVulc.group, 1.4);
       setCameraPreset("ruler");
-      setFeedback("warn", "⚖️ Pemberat <strong>50 g</strong> digantung! Perhatikan getah tak tervulkan memanjang lebih jauh (<strong>8.5 cm</strong>) berbanding getah tervulkan (<strong>6.2 cm</strong>).");
+      setFeedback("warn", "⚖️ Pemberat <strong>50 g</strong> digantung! Perhatikan getah tak tervulkan memanjang lebih jauh (<strong>8.5 cm</strong>) berbanding getah tervulkan (<strong>6.2 cm</strong>).<span class=\"bi-en\"><strong>50 g</strong> weights hung! Notice the unvulcanised rubber stretches much further (<strong>8.5 cm</strong>) than the vulcanised rubber (<strong>6.2 cm</strong>).</span>");
       renderUI();
     }
 
@@ -1086,7 +1086,7 @@
       if (state.step !== 4 || !state.weightsHung) return;
       state.l1Recorded = true;
       state.step = 5;
-      setFeedback("success", "✓ Bacaan <em>L</em><sub>1</sub> direkodkan (Tak Tervulkan: <strong>8.5 cm</strong>; Tervulkan: <strong>6.2 cm</strong>). Kini tanggalkan pemberat 50 g untuk menguji kekenyalan.");
+      setFeedback("success", "✓ Bacaan <em>L</em><sub>1</sub> direkodkan (Tak Tervulkan: <strong>8.5 cm</strong>; Tervulkan: <strong>6.2 cm</strong>). Kini tanggalkan pemberat 50 g untuk menguji kekenyalan.<span class=\"bi-en\">Readings <em>L</em><sub>1</sub> recorded (Unvulcanised: <strong>8.5 cm</strong>; Vulcanised: <strong>6.2 cm</strong>). Now remove the 50 g weights to test elasticity.</span>");
       renderUI();
     }
 
@@ -1097,14 +1097,14 @@
       state.targetVulcLen = LEN_VULC_L2; // 5.0 cm (kembali tepat ke asal)
       autoHand.pulse(weightUnvulc.group, 1.4);
       setCameraPreset("ruler");
-      setFeedback("info", "↩️ Pemberat dialihkan! <strong>Getah tervulkan</strong> kembali tepat ke <strong>5.0 cm</strong>, manakala <strong>getah tak tervulkan</strong> kekal meregang pada <strong>5.8 cm</strong>.");
+      setFeedback("info", "↩️ Pemberat dialihkan! <strong>Getah tervulkan</strong> kembali tepat ke <strong>5.0 cm</strong>, manakala <strong>getah tak tervulkan</strong> kekal meregang pada <strong>5.8 cm</strong>.<span class=\"bi-en\">Weights removed! <strong>Vulcanised rubber</strong> returns exactly to <strong>5.0 cm</strong>, while <strong>unvulcanised rubber</strong> remains stretched at <strong>5.8 cm</strong>.</span>");
       renderUI();
     }
 
     function recordL2() {
       if (state.step !== 5 || !state.weightsRemoved) return;
       state.l2Recorded = true;
-      setFeedback("success", "✅ Keputusan lengkap! <strong>Getah tervulkan lebih kenyal</strong> kerana rangkai silang sulfur (—S—S—) menarik rantai polimer kembali ke kedudukan asal.");
+      setFeedback("success", "✅ Keputusan lengkap! <strong>Getah tervulkan lebih kenyal</strong> kerana rangkai silang sulfur (—S—S—) menarik rantai polimer kembali ke kedudukan asal.<span class=\"bi-en\">Results complete! <strong>Vulcanised rubber is more elastic</strong> because sulphur cross-links (—S—S—) pull the polymer chains back to their original positions.</span>");
       renderUI();
     }
 
@@ -1133,7 +1133,7 @@
       weightUnvulc.group.position.copy(W_REST_L);
       weightVulc.group.position.copy(W_REST_R);
       setCameraPreset("overview");
-      setFeedback("info", "🧪 Mulakan <strong>Bahagian A (Langkah 1)</strong>: Klik butang hijau atau klik terus bikar S₂Cl₂ untuk merendam jalur getah asli.");
+      setFeedback("info", "🧪 Mulakan <strong>Bahagian A (Langkah 1)</strong>: Klik butang hijau atau klik terus bikar S₂Cl₂ untuk merendam jalur getah asli.<span class=\"bi-en\">Start <strong>Part A (Step 1)</strong>: Click the green button or click the S₂Cl₂ beaker directly to soak the natural rubber strip.</span>");
       renderUI();
     }
 
@@ -1231,7 +1231,7 @@
 
           if (state.immerseElapsedSec >= 300) {
             state.immerseDone = true;
-            setFeedback("success", "✅ Rendaman <strong>5 minit</strong> dalam larutan S₂Cl₂ selesai! Klik <strong>Langkah 2</strong> untuk mengeluarkan dan mengeringkan jalur getah.");
+            setFeedback("success", "✅ Rendaman <strong>5 minit</strong> dalam larutan S₂Cl₂ selesai! Klik <strong>Langkah 2</strong> untuk mengeluarkan dan mengeringkan jalur getah.<span class=\"bi-en\"><strong>5-minute</strong> soaking in S₂Cl₂ solution complete! Click <strong>Step 2</strong> to remove and dry the rubber strip.</span>");
             renderUI();
           }
         }
@@ -1266,7 +1266,7 @@
 
           if (state.dryProgress >= 1) {
             state.dryDone = true;
-            setFeedback("success", "✅ Jalur getah telah kering dan menjadi <strong>getah tervulkan</strong> dengan rangkai silang sulfur (—S—S—)! Teruskan ke <strong>Bahagian B</strong>.");
+            setFeedback("success", "✅ Jalur getah telah kering dan menjadi <strong>getah tervulkan</strong> dengan rangkai silang sulfur (—S—S—)! Teruskan ke <strong>Bahagian B</strong>.<span class=\"bi-en\">The rubber strip has dried and become <strong>vulcanised rubber</strong> with sulphur cross-links (—S—S—)! Proceed to <strong>Part B</strong>.</span>");
             renderUI();
           }
         }
@@ -1324,7 +1324,7 @@
     window.addEventListener("resize", handleResize);
 
     // Mulakan keadaan awal
-    setFeedback("info", "🧪 Mulakan <strong>Bahagian A (Langkah 1)</strong>: Klik butang hijau atau klik terus bikar S₂Cl₂ untuk merendam jalur getah asli.");
+    setFeedback("info", "🧪 Mulakan <strong>Bahagian A (Langkah 1)</strong>: Klik butang hijau atau klik terus bikar S₂Cl₂ untuk merendam jalur getah asli.<span class=\"bi-en\">Start <strong>Part A (Step 1)</strong>: Click the green button or click the S₂Cl₂ beaker directly to soak the natural rubber strip.</span>");
     renderUI();
     rafId = requestAnimationFrame(animate);
 

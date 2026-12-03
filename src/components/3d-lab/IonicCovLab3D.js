@@ -78,7 +78,7 @@
   function mountIonicCovLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="i3d-shell"><div class="i3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="i3d-shell"><div class="i3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -100,32 +100,32 @@
       <div class="i3d-shell">
         <div class="i3d-head">
           <div>
-            <span class="i3d-pill">Eksperimen Wajib 5.1 • T4 Bab 5 (SP 5.7.1)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Perbandingan Sifat Sebatian Ion (PbBr₂ / MgCl₂) vs Sebatian Kovalen (Naftalena)</h3>
+            <span class="i3d-pill">Eksperimen Wajib 5.1 • T4 Bab 5 (SP 5.7.1) <em class="bi-en-inline">Compulsory Experiment 5.1 • F4 Ch. 5</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Perbandingan Sifat Sebatian Ion (PbBr₂ / MgCl₂) vs Sebatian Kovalen (Naftalena)<span class="bi-en">Comparison of Properties of Ionic Compounds (PbBr₂ / MgCl₂) vs Covalent Compound (Naphthalene)</span></h3>
           </div>
           <div class="i3d-cam-bar">
-            <button type="button" class="i3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="i3d-cam-btn" data-cam="meter">💡 Zum Litar &amp; Mentol</button>
-            <button type="button" class="i3d-cam-btn" data-cam="solubility">🧪 Zum Keterlarutan</button>
+            <button type="button" class="i3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="i3d-cam-btn" data-cam="meter">💡 Zum Litar &amp; Mentol <em class="bi-en-inline">Zoom Circuit &amp; Bulbs</em></button>
+            <button type="button" class="i3d-cam-btn" data-cam="solubility">🧪 Zum Keterlarutan <em class="bi-en-inline">Zoom Solubility</em></button>
           </div>
         </div>
 
         <div class="i3d-stepper" id="i3Stepper">
-          <div class="i3d-chip active" data-s="1">1. Uji Pepejal</div>
-          <div class="i3d-chip" data-s="2">2. Matikan Suis &amp; Panas</div>
-          <div class="i3d-chip" data-s="3">3. Uji Leburan</div>
-          <div class="i3d-chip" data-s="4">4. Keterlarutan</div>
+          <div class="i3d-chip active" data-s="1">1. Uji Pepejal <em class="bi-en-inline">Test Solid</em></div>
+          <div class="i3d-chip" data-s="2">2. Matikan Suis &amp; Panas <em class="bi-en-inline">Switch Off &amp; Heat</em></div>
+          <div class="i3d-chip" data-s="3">3. Uji Leburan <em class="bi-en-inline">Test Molten</em></div>
+          <div class="i3d-chip" data-s="4">4. Keterlarutan <em class="bi-en-inline">Solubility</em></div>
         </div>
 
         <div class="i3d-grid">
           <div class="i3d-stage" id="i3StageWrap">
-            <div class="i3d-hood-badge">🛡️ Kebuk Wasap Aktif (Gas Br₂ Beracun)</div>
+            <div class="i3d-hood-badge">🛡️ Kebuk Wasap Aktif (Gas Br₂ Beracun) <em class="bi-en-inline">Fume Chamber Active (Toxic Br₂ Gas)</em></div>
             <div class="i3d-hud">
-              <div style="font-size:0.63rem;color:#fde68a;font-weight:800;">AMMETER PbBr₂ • NAFTALENA</div>
+              <div style="font-size:0.63rem;color:#fde68a;font-weight:800;">AMMETER PbBr₂ • NAFTALENA <em class="bi-en-inline">NAPHTHALENE</em></div>
               <div id="i3HudVal" style="font-family:'JetBrains Mono',monospace;font-size:0.94rem;font-weight:800;color:#f8fafc;">0.00 A | 0.00 A</div>
-              <div id="i3HudTemp" style="font-size:0.72rem;color:#7dd3fc;font-weight:700;">Suhu: 28 °C (Pepejal)</div>
+              <div id="i3HudTemp" style="font-size:0.72rem;color:#7dd3fc;font-weight:700;">Suhu / Temp: 28 °C (Pepejal / Solid)</div>
             </div>
-            <div class="i3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik suis pisau 3D atau butang panel untuk mengawal litar</div>
+            <div class="i3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik suis pisau 3D atau butang panel untuk mengawal litar <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Click the 3D knife switch or panel buttons to control circuit</em></div>
           </div>
 
           <div class="i3d-panel">
@@ -133,11 +133,11 @@
             <div class="i3d-card" id="i3ActionCard"></div>
             <div class="i3d-card">
               <div style="display:flex;justify-content:space-between;align-items:center;">
-                <h4 style="margin:0;font-size:0.84rem;color:#7dd3fc;">KEPUTUSAN EKSPERIMEN 5.1</h4>
-                <button type="button" id="i3ResetBtn" class="i3d-btn i3d-btn-ghost">🔄 Set Semula</button>
+                <h4 style="margin:0;font-size:0.84rem;color:#7dd3fc;">KEPUTUSAN EKSPERIMEN 5.1 <em class="bi-en-inline">EXPERIMENT 5.1 RESULTS</em></h4>
+                <button type="button" id="i3ResetBtn" class="i3d-btn i3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
               </div>
               <table class="i3d-table">
-                <thead><tr><th>Ujian</th><th>Sebatian Ion (PbBr₂ / MgCl₂)</th><th>Kovalen (Naftalena)</th></tr></thead>
+                <thead><tr><th>Ujian<span class="bi-en">Test</span></th><th>Sebatian Ion (PbBr₂ / MgCl₂)<span class="bi-en">Ionic Compound</span></th><th>Kovalen (Naftalena)<span class="bi-en">Covalent (Naphthalene)</span></th></tr></thead>
                 <tbody id="i3MiniBody"></tbody>
               </table>
             </div>
@@ -207,7 +207,7 @@
     el1b.group.scale.setScalar(0.80);
     scene.add(el1b.group);
 
-    const lblSt1 = makeSignMesh("PbBr₂ (Sebatian Ion)", "Takat Lebur: 373 °C", "#f59e0b", 1.56, 0.44);
+    const lblSt1 = makeSignMesh("PbBr₂ (Sebatian Ion / Ionic)", "Takat Lebur / M.P.: 373 °C", "#f59e0b", 1.56, 0.44);
     lblSt1.position.set(X1, 3.62, Z_ST);
     scene.add(lblSt1);
 
@@ -241,7 +241,7 @@
     el2b.group.scale.setScalar(0.80);
     scene.add(el2b.group);
 
-    const lblSt2 = makeSignMesh("Naftalena (Kovalen)", "Takat Lebur: 80 °C", "#38bdf8", 1.56, 0.44);
+    const lblSt2 = makeSignMesh("Naftalena / Naphthalene", "Takat Lebur / M.P.: 80 °C", "#38bdf8", 1.56, 0.44);
     lblSt2.position.set(X2, 3.62, Z_ST);
     scene.add(lblSt2);
 
@@ -324,8 +324,8 @@
       };
     }
 
-    const bulbIonic = makeBulb(-2.35, 1.52, "Mentol PbBr₂", "#f59e0b");
-    const bulbCov = makeBulb(1.22, 1.52, "Mentol Naft.", "#38bdf8");
+    const bulbIonic = makeBulb(-2.35, 1.52, "Mentol PbBr₂ / Bulb", "#f59e0b");
+    const bulbCov = makeBulb(1.22, 1.52, "Mentol Naft. / Naphth.", "#38bdf8");
 
     // ======================== WAYAR PENYAMBUNG LITAR PENUH (8 WAYAR) ========================
     scene.updateMatrixWorld(true);
@@ -455,13 +455,13 @@
       return { group: grp, solidGroup, baseX: localX };
     }
 
-    const solWaterIonic = makeSolTube(-0.81, 0xbae6fd, "MgCl₂", "+ Air", "#38bdf8");
-    const solOrgIonic = makeSolTube(-0.27, 0xfef3c7, "MgCl₂", "+ Siklo.", "#f59e0b");
-    const solWaterCov = makeSolTube(0.27, 0xbae6fd, "Naft.", "+ Air", "#38bdf8");
-    const solOrgCov = makeSolTube(0.81, 0xfef3c7, "Naft.", "+ Siklo.", "#f59e0b");
+    const solWaterIonic = makeSolTube(-0.81, 0xbae6fd, "MgCl₂", "+ Air/Water", "#38bdf8");
+    const solOrgIonic = makeSolTube(-0.27, 0xfef3c7, "MgCl₂", "+ Siklo./Cyclo.", "#f59e0b");
+    const solWaterCov = makeSolTube(0.27, 0xbae6fd, "Naft./Naphth.", "+ Air/Water", "#38bdf8");
+    const solOrgCov = makeSolTube(0.81, 0xfef3c7, "Naft./Naphth.", "+ Siklo./Cyclo.", "#f59e0b");
     const solTubes = [solWaterIonic, solOrgIonic, solWaterCov, solOrgCov];
 
-    const lblRack = makeSignMesh("Ujian Keterlarutan (Bahagian B)", "Air Suling vs Sikloheksana", "#34d399", 1.82, 0.42);
+    const lblRack = makeSignMesh("Ujian Keterlarutan / Solubility Test", "Air Suling vs Sikloheksana / Water vs Cyclohexane", "#34d399", 1.82, 0.42);
     lblRack.position.set(0, 2.26, 0);
     rackGroup.add(lblRack);
 
@@ -525,7 +525,7 @@
       bulbIonic.setLit(false);
       bulbCov.setLit(false);
       setCameraPreset("meter");
-      setFeedback("info", "⚡ <strong>Keadaan Pepejal (Langkah 3 Prosedur):</strong> Suis dihidupkan, tetapi kedua-dua mentol <strong>TIDAK menyala (0.00 A)</strong>. Ion Pb²⁺ dan Br⁻ terikat pada kedudukan tetap dalam kekisi pepejal; naftalena pula terdiri daripada molekul neutral.");
+      setFeedback("info", "⚡ <strong>Keadaan Pepejal (Langkah 3 Prosedur):</strong> Suis dihidupkan, tetapi kedua-dua mentol <strong>TIDAK menyala (0.00 A)</strong>. Ion Pb²⁺ dan Br⁻ terikat pada kedudukan tetap dalam kekisi pepejal; naftalena pula terdiri daripada molekul neutral.<span class=\"bi-en\"><strong>Solid State (Procedure Step 3):</strong> The switch is closed, but both bulbs <strong>DO NOT light up (0.00 A)</strong>. Pb²⁺ and Br⁻ ions are held in fixed positions in the solid lattice; naphthalene consists of neutral molecules.</span>");
       renderUI();
     }
 
@@ -538,7 +538,7 @@
       bulbCov.setLit(false);
       hudVal.textContent = "1.45 A | 0.00 A";
       setCameraPreset("meter");
-      setFeedback("success", "💡 <strong>Keadaan Leburan (Langkah 5 Prosedur):</strong> Mentol <strong>PbBr₂ menyala terang (1.45 A)</strong> kerana ion Pb²⁺ &amp; Br⁻ bebas bergerak (gas perang Br₂ di anod &amp; globul Pb kelabu di katod). Leburan <strong>Naftalena kekal padam (0.00 A)</strong> kerana terdiri daripada molekul neutral.");
+      setFeedback("success", "💡 <strong>Keadaan Leburan (Langkah 5 Prosedur):</strong> Mentol <strong>PbBr₂ menyala terang (1.45 A)</strong> kerana ion Pb²⁺ &amp; Br⁻ bebas bergerak (gas perang Br₂ di anod &amp; globul Pb kelabu di katod). Leburan <strong>Naftalena kekal padam (0.00 A)</strong> kerana terdiri daripada molekul neutral.<span class=\"bi-en\"><strong>Molten State (Procedure Step 5):</strong> The <strong>PbBr₂ bulb lights up brightly (1.45 A)</strong> because Pb²⁺ &amp; Br⁻ ions move freely (brown Br₂ gas at the anode &amp; grey Pb globules at the cathode). Molten <strong>Naphthalene stays unlit (0.00 A)</strong> as it consists of neutral molecules.</span>");
       renderUI();
     }
 
@@ -552,20 +552,20 @@
       batSw.setHighlight((state.step === 1 && !state.solidTested) || (state.step === 3 && !state.moltenTested));
 
       miniBody.innerHTML = `
-        <tr><td>Kekonduksian Pepejal</td><td>${state.solidTested ? "Mentol padam (0.00 A)" : "—"}</td><td>${state.solidTested ? "Mentol padam (0.00 A)" : "—"}</td></tr>
-        <tr><td>Takat Lebur</td><td style="color:${state.pbbr2Melted ? "#fde047" : "#94a3b8"};">${state.pbbr2Melted ? "Tinggi (PbBr₂ 373 °C / MgCl₂ 714 °C)" : "—"}</td><td style="color:${state.naphMelted ? "#7dd3fc" : "#94a3b8"};">${state.naphMelted ? "Rendah (Naftalena 80 °C — cepat lebur)" : "—"}</td></tr>
-        <tr><td>Kekonduksian Leburan</td><td style="color:${state.moltenTested ? "#6ee7b7" : "#94a3b8"};">${state.moltenTested ? "Mentol menyala terang (1.45 A)" : "—"}</td><td>${state.moltenTested ? "Mentol padam (0.00 A)" : "—"}</td></tr>
-        <tr><td>Keterlarutan (Bahagian B)</td><td>${state.solubilityDone ? "MgCl₂ larut dlm air, tak larut sikloheksana" : "—"}</td><td>${state.solubilityDone ? "Tak larut dlm air, larut dlm sikloheksana" : "—"}</td></tr>
+        <tr><td>Kekonduksian Pepejal<span class="bi-en">Solid Conductivity</span></td><td>${state.solidTested ? "Mentol padam (0.00 A)<span class=\"bi-en\">Bulb off (0.00 A)</span>" : "—"}</td><td>${state.solidTested ? "Mentol padam (0.00 A)<span class=\"bi-en\">Bulb off (0.00 A)</span>" : "—"}</td></tr>
+        <tr><td>Takat Lebur<span class="bi-en">Melting Point</span></td><td style="color:${state.pbbr2Melted ? "#fde047" : "#94a3b8"};">${state.pbbr2Melted ? "Tinggi (PbBr₂ 373 °C / MgCl₂ 714 °C)<span class=\"bi-en\">High (PbBr₂ 373 °C / MgCl₂ 714 °C)</span>" : "—"}</td><td style="color:${state.naphMelted ? "#7dd3fc" : "#94a3b8"};">${state.naphMelted ? "Rendah (Naftalena 80 °C — cepat lebur)<span class=\"bi-en\">Low (Naphthalene 80 °C — melts quickly)</span>" : "—"}</td></tr>
+        <tr><td>Kekonduksian Leburan<span class="bi-en">Molten Conductivity</span></td><td style="color:${state.moltenTested ? "#6ee7b7" : "#94a3b8"};">${state.moltenTested ? "Mentol menyala terang (1.45 A)<span class=\"bi-en\">Bulb lights up brightly (1.45 A)</span>" : "—"}</td><td>${state.moltenTested ? "Mentol padam (0.00 A)<span class=\"bi-en\">Bulb off (0.00 A)</span>" : "—"}</td></tr>
+        <tr><td>Keterlarutan (Bahagian B)<span class="bi-en">Solubility (Part B)</span></td><td>${state.solubilityDone ? "MgCl₂ larut dlm air, tak larut sikloheksana<span class=\"bi-en\">MgCl₂ soluble in water, insoluble in cyclohexane</span>" : "—"}</td><td>${state.solubilityDone ? "Tak larut dlm air, larut dlm sikloheksana<span class=\"bi-en\">Insoluble in water, soluble in cyclohexane</span>" : "—"}</td></tr>
       `;
 
       if (state.step === 1) {
         actionCard.innerHTML = `
-          <h4>Langkah 1 (Bahagian A): Uji Kekonduksian Keadaan Pepejal</h4>
-          <p>Serbuk PbBr₂ dan serbuk naftalena diisi separuh penuh dalam mangkuk pijar (di dalam kebuk wasap). Dua elektrod karbon disambungkan dengan wayar ke bateri 6V, suis, ammeter dan mentol. Hidupkan suis untuk menguji keadaan pepejal.</p>
+          <h4>Langkah 1 (Bahagian A): Uji Kekonduksian Keadaan Pepejal<span class="bi-en">Step 1 (Part A): Test Electrical Conductivity in Solid State</span></h4>
+          <p>Serbuk PbBr₂ dan serbuk naftalena diisi separuh penuh dalam mangkuk pijar (di dalam kebuk wasap). Dua elektrod karbon disambungkan dengan wayar ke bateri 6V, suis, ammeter dan mentol. Hidupkan suis untuk menguji keadaan pepejal.<span class="bi-en">PbBr₂ powder and naphthalene powder are half-filled in crucibles (inside the fume chamber). Two carbon electrodes are connected by wires to a 6V battery, switch, ammeter, and bulbs. Turn on the switch to test the solid state.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
             ${!state.solidTested
-              ? `<button type="button" id="i3TestSolidBtn" class="i3d-btn i3d-btn-primary">⚡ 1. Hidupkan Suis (Uji Pepejal PbBr₂ &amp; Naftalena)</button>`
-              : `<button type="button" id="i3Go2Btn" class="i3d-btn i3d-btn-amber">✓ Kedua-dua Padam (0.00 A) → Langkah 2 (Matikan Suis &amp; Panas)</button>`}
+              ? `<button type="button" id="i3TestSolidBtn" class="i3d-btn i3d-btn-primary"><span>⚡ 1. Hidupkan Suis (Uji Pepejal PbBr₂ &amp; Naftalena) <em class="bi-en-inline">Turn On Switch (Test Solid PbBr₂ &amp; Naphthalene)</em></span></button>`
+              : `<button type="button" id="i3Go2Btn" class="i3d-btn i3d-btn-amber"><span>✓ Kedua-dua Padam (0.00 A) → Langkah 2 (Matikan Suis &amp; Panas) <em class="bi-en-inline">Both Off (0.00 A) → Step 2 (Switch Off &amp; Heat)</em></span></button>`}
           </div>
         `;
         const b1 = actionCard.querySelector("#i3TestSolidBtn");
@@ -576,19 +576,19 @@
           batSw.setSwitchClosed(false);
           autoHand.pulse(batSw.switchHitObject, 1.0, { offset: [0.36, 0.36, 0.08], rot: [0.16, 0.14, -0.18], pose: "press" });
           setCameraPreset("overview");
-          setFeedback("info", "🔌 <strong>Suis dimatikan (Langkah 4 Prosedur).</strong> Kini nyalakan penunu Bunsen untuk memanaskan serbuk sehingga melebur sepenuhnya.");
+          setFeedback("info", "🔌 <strong>Suis dimatikan (Langkah 4 Prosedur).</strong> Kini nyalakan penunu Bunsen untuk memanaskan serbuk sehingga melebur sepenuhnya.<span class=\"bi-en\"><strong>Switch turned off (Procedure Step 4).</strong> Now light the Bunsen burners to heat the powders until completely molten.</span>");
           renderUI();
         });
       } else if (state.step === 2) {
         actionCard.innerHTML = `
-          <h4>Langkah 2: Matikan Suis &amp; Panaskan Hingga Lebur (Banding Takat Lebur)</h4>
-          <p>Suis telah dimatikan. Panaskan kedua-dua mangkuk pijar untuk meleburkan sepenuhnya PbBr₂ serta membandingkan takat lebur sebatian ion (tinggi) dengan naftalena (rendah).</p>
+          <h4>Langkah 2: Matikan Suis &amp; Panaskan Hingga Lebur (Banding Takat Lebur)<span class="bi-en">Step 2: Switch Off &amp; Heat Until Molten (Compare Melting Points)</span></h4>
+          <p>Suis telah dimatikan. Panaskan kedua-dua mangkuk pijar untuk meleburkan sepenuhnya PbBr₂ serta membandingkan takat lebur sebatian ion (tinggi) dengan naftalena (rendah).<span class="bi-en">The switch has been turned off. Heat both crucibles to completely melt PbBr₂ and compare the melting point of an ionic compound (high) with naphthalene (low).</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
             ${!state.heating && !state.pbbr2Melted
-              ? `<button type="button" id="i3HeatBtn" class="i3d-btn i3d-btn-rose">🔥 2. Nyalakan Penunu Bunsen (Panaskan Hingga Lebur)</button>`
+              ? `<button type="button" id="i3HeatBtn" class="i3d-btn i3d-btn-rose"><span>🔥 2. Nyalakan Penunu Bunsen (Panaskan Hingga Lebur) <em class="bi-en-inline">Light Bunsen Burners (Heat Until Molten)</em></span></button>`
               : !state.pbbr2Melted
-                ? `<button type="button" class="i3d-btn i3d-btn-amber" disabled>⏳ Memanaskan... (Naftalena lebur 80 °C, PbBr₂ 373 °C)</button>`
-                : `<button type="button" id="i3Go3Btn" class="i3d-btn i3d-btn-primary">✓ Kedua-dua Lebur Sepenuhnya → Langkah 3 (Uji Leburan)</button>`}
+                ? `<button type="button" class="i3d-btn i3d-btn-amber" disabled><span>⏳ Memanaskan... (Naftalena lebur 80 °C, PbBr₂ 373 °C) <em class="bi-en-inline">Heating... (Naphthalene melts 80 °C, PbBr₂ 373 °C)</em></span></button>`
+                : `<button type="button" id="i3Go3Btn" class="i3d-btn i3d-btn-primary"><span>✓ Kedua-dua Lebur Sepenuhnya → Langkah 3 (Uji Leburan) <em class="bi-en-inline">Both Completely Molten → Step 3 (Test Molten)</em></span></button>`}
           </div>
         `;
         const bh = actionCard.querySelector("#i3HeatBtn");
@@ -599,23 +599,23 @@
           burner2.setLit(true);
           autoHand.pulse(burner2.group, 1.35, { offset: [0.18, 0.44, 0.12], rot: [0.12, 0.14, -0.08], pose: "pinch" });
           setCameraPreset("overview");
-          setFeedback("warn", "🔥 <strong>Naftalena melebur pantas pada 80 °C</strong> (daya tarikan van der Waals lemah), manakala <strong>PbBr₂ memerlukan haba kuat 373 °C</strong> (daya tarikan elektrostatik kuat antara ion)!");
+          setFeedback("warn", "🔥 <strong>Naftalena melebur pantas pada 80 °C</strong> (daya tarikan van der Waals lemah), manakala <strong>PbBr₂ memerlukan haba kuat 373 °C</strong> (daya tarikan elektrostatik kuat antara ion)!<span class=\"bi-en\"><strong>Naphthalene melts rapidly at 80 °C</strong> (weak van der Waals forces of attraction), whereas <strong>PbBr₂ requires strong heating to 373 °C</strong> (strong electrostatic forces of attraction between ions)!</span>");
           renderUI();
         });
         const g3 = actionCard.querySelector("#i3Go3Btn");
         if (g3) g3.addEventListener("click", () => {
           state.step = 3;
-          setFeedback("info", "💡 Kedua-dua bahan telah melebur sepenuhnya. <strong>Hidupkan suis semula</strong> untuk menguji kekonduksian elektrik dalam keadaan leburan.");
+          setFeedback("info", "💡 Kedua-dua bahan telah melebur sepenuhnya. <strong>Hidupkan suis semula</strong> untuk menguji kekonduksian elektrik dalam keadaan leburan.<span class=\"bi-en\">Both substances are completely molten. <strong>Turn the switch back on</strong> to test electrical conductivity in the molten state.</span>");
           renderUI();
         });
       } else if (state.step === 3) {
         actionCard.innerHTML = `
-          <h4>Langkah 3: Hidupkan Suis Semula (Uji Keadaan Leburan)</h4>
-          <p>Hidupkan suis pisau semasa kedua-dua PbBr₂ dan naftalena berada dalam keadaan leburan serta perhatikan nyalaan mentol, pesongan jarum ammeter dan hasil di elektrod.</p>
+          <h4>Langkah 3: Hidupkan Suis Semula (Uji Keadaan Leburan)<span class="bi-en">Step 3: Turn Switch Back On (Test Molten State)</span></h4>
+          <p>Hidupkan suis pisau semasa kedua-dua PbBr₂ dan naftalena berada dalam keadaan leburan serta perhatikan nyalaan mentol, pesongan jarum ammeter dan hasil di elektrod.<span class="bi-en">Close the knife switch while both PbBr₂ and naphthalene are molten, and observe the bulbs, ammeter needle deflection, and products at the electrodes.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
             ${!state.moltenTested
-              ? `<button type="button" id="i3TestMoltenBtn" class="i3d-btn i3d-btn-amber">💡 3. Hidupkan Suis (Uji Leburan PbBr₂ &amp; Naftalena)</button>`
-              : `<button type="button" id="i3Go4Btn" class="i3d-btn i3d-btn-primary">✓ PbBr₂ Mengkonduksi (1.45 A) → Langkah 4 (Keterlarutan)</button>`}
+              ? `<button type="button" id="i3TestMoltenBtn" class="i3d-btn i3d-btn-amber"><span>💡 3. Hidupkan Suis (Uji Leburan PbBr₂ &amp; Naftalena) <em class="bi-en-inline">Turn On Switch (Test Molten PbBr₂ &amp; Naphthalene)</em></span></button>`
+              : `<button type="button" id="i3Go4Btn" class="i3d-btn i3d-btn-primary"><span>✓ PbBr₂ Mengkonduksi (1.45 A) → Langkah 4 (Keterlarutan) <em class="bi-en-inline">PbBr₂ Conducts (1.45 A) → Step 4 (Solubility)</em></span></button>`}
           </div>
         `;
         const bm = actionCard.querySelector("#i3TestMoltenBtn");
@@ -629,15 +629,15 @@
           bulbIonic.setLit(false);
           ammeter.setTargetCurrent(0);
           setCameraPreset("solubility");
-          setFeedback("info", "🧪 <strong>Bahagian B (Langkah 7 Prosedur):</strong> Goncangkan 4 tabung uji untuk membandingkan keterlarutan pepejal <strong>MgCl₂</strong> (ion) dan <strong>naftalena</strong> (kovalen) dalam air suling vs sikloheksana.");
+          setFeedback("info", "🧪 <strong>Bahagian B (Langkah 7 Prosedur):</strong> Goncangkan 4 tabung uji untuk membandingkan keterlarutan pepejal <strong>MgCl₂</strong> (ion) dan <strong>naftalena</strong> (kovalen) dalam air suling vs sikloheksana.<span class=\"bi-en\"><strong>Part B (Procedure Step 7):</strong> Shake the 4 test tubes to compare the solubility of solid <strong>MgCl₂</strong> (ionic) and <strong>naphthalene</strong> (covalent) in distilled water vs cyclohexane.</span>");
           renderUI();
         });
       } else {
         actionCard.innerHTML = `
-          <h4>Langkah 4 (Bahagian B): Ujian Keterlarutan Air Suling vs Sikloheksana</h4>
-          <p>Uji keterlarutan pepejal magnesium klorida (<strong>MgCl₂</strong>, sebatian ion) dan <strong>naftalena</strong> (sebatian kovalen) dalam air suling serta pelarut organik (sikloheksana).</p>
+          <h4>Langkah 4 (Bahagian B): Ujian Keterlarutan Air Suling vs Sikloheksana<span class="bi-en">Step 4 (Part B): Solubility Test in Distilled Water vs Cyclohexane</span></h4>
+          <p>Uji keterlarutan pepejal magnesium klorida (<strong>MgCl₂</strong>, sebatian ion) dan <strong>naftalena</strong> (sebatian kovalen) dalam air suling serta pelarut organik (sikloheksana).<span class="bi-en">Test the solubility of solid magnesium chloride (<strong>MgCl₂</strong>, ionic compound) and <strong>naphthalene</strong> (covalent compound) in distilled water and an organic solvent (cyclohexane).</span></p>
           <div style="margin-top:10px;">
-            <button type="button" id="i3SolBtn" class="i3d-btn i3d-btn-blue" ${(state.solubilityDone || state.solubilityShaking) ? "disabled" : ""}>${state.solubilityShaking ? "⏳ Menggoncang tabung uji..." : "🧪 4. Goncang Tabung Uji & Rekod Keterlarutan"}</button>
+            <button type="button" id="i3SolBtn" class="i3d-btn i3d-btn-blue" ${(state.solubilityDone || state.solubilityShaking) ? "disabled" : ""}><span>${state.solubilityShaking ? "⏳ Menggoncang tabung uji... <em class=\"bi-en-inline\">Shaking test tubes...</em>" : "🧪 4. Goncang Tabung Uji & Rekod Keterlarutan <em class=\"bi-en-inline\">Shake Test Tubes & Record Solubility</em>"}</span></button>
           </div>
         `;
         const bs = actionCard.querySelector("#i3SolBtn");
@@ -646,7 +646,7 @@
           state.solShakeT = 0;
           autoHand.pulse(solOrgCov.group, 1.5);
           setCameraPreset("solubility");
-          setFeedback("info", "🧪 Menggoncang keempat-empat tabung uji dengan cermat...");
+          setFeedback("info", "🧪 Menggoncang keempat-empat tabung uji dengan cermat...<span class=\"bi-en\">Shaking all four test tubes carefully...</span>");
           renderUI();
         });
       }
@@ -654,17 +654,17 @@
       if (state.solubilityDone) {
         summarySlot.innerHTML = `
           <div class="i3d-summary">
-            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Jadual Rumusan Eksperimen 5.1: Sebatian Ion vs Sebatian Kovalen (KSSM SP 5.7.1)</h4>
+            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Jadual Rumusan Eksperimen 5.1: Sebatian Ion vs Sebatian Kovalen (KSSM SP 5.7.1)<span class="bi-en">Summary Table for Experiment 5.1: Ionic vs Covalent Compounds (KSSM LS 5.7.1)</span></h4>
             <table class="i3d-table">
-              <thead><tr><th>Sifat Fizik</th><th>Sebatian Ion (PbBr₂ / MgCl₂)</th><th>Sebatian Kovalen Ringkas (Naftalena)</th></tr></thead>
+              <thead><tr><th>Sifat Fizik<span class="bi-en">Physical Property</span></th><th>Sebatian Ion (PbBr₂ / MgCl₂)<span class="bi-en">Ionic Compound (PbBr₂ / MgCl₂)</span></th><th>Sebatian Kovalen Ringkas (Naftalena)<span class="bi-en">Simple Covalent Compound (Naphthalene)</span></th></tr></thead>
               <tbody>
-                <tr><td><strong>Zarah Binaan &amp; Daya</strong></td><td>Ion positif &amp; negatif; <strong>daya tarikan elektrostatik yang kuat</strong>.</td><td>Molekul neutral; <strong>daya tarikan van der Waals yang lemah</strong>.</td></tr>
-                <tr><td><strong>Kekonduksian Elektrik</strong></td><td>Pepejal: <strong>Tidak</strong> (ion tetap). Leburan: <strong>Ya (1.45 A, mentol menyala)</strong> kerana ion bebas bergerak.</td><td>Pepejal &amp; Leburan: <strong>Tidak mengkonduksi (0.00 A)</strong> kerana terdiri daripada molekul neutral.</td></tr>
-                <tr><td><strong>Takat Lebur &amp; Didih</strong></td><td><strong>Tinggi</strong> (PbBr₂ 373 °C, MgCl₂ 714 °C — banyak haba diperlukan mengatasi daya elektrostatik kuat).</td><td><strong>Rendah</strong> (Naftalena 80 °C — sedikit haba diperlukan mengatasi daya van der Waals lemah).</td></tr>
-                <tr><td><strong>Keterlarutan</strong></td><td><strong>MgCl₂ larut dalam air suling</strong>; tidak larut dalam sikloheksana.</td><td>Tidak larut dalam air suling; <strong>larut dalam pelarut organik (sikloheksana)</strong>.</td></tr>
+                <tr><td><strong>Zarah Binaan &amp; Daya</strong><span class="bi-en">Constituent Particles &amp; Forces</span></td><td>Ion positif &amp; negatif; <strong>daya tarikan elektrostatik yang kuat</strong>.<span class="bi-en">Positive &amp; negative ions; <strong>strong electrostatic forces of attraction</strong>.</span></td><td>Molekul neutral; <strong>daya tarikan van der Waals yang lemah</strong>.<span class="bi-en">Neutral molecules; <strong>weak van der Waals forces of attraction</strong>.</span></td></tr>
+                <tr><td><strong>Kekonduksian Elektrik</strong><span class="bi-en">Electrical Conductivity</span></td><td>Pepejal: <strong>Tidak</strong> (ion tetap). Leburan: <strong>Ya (1.45 A, mentol menyala)</strong> kerana ion bebas bergerak.<span class="bi-en">Solid: <strong>No</strong> (fixed ions). Molten: <strong>Yes (1.45 A, bulb lights up)</strong> as ions move freely.</span></td><td>Pepejal &amp; Leburan: <strong>Tidak mengkonduksi (0.00 A)</strong> kerana terdiri daripada molekul neutral.<span class="bi-en">Solid &amp; Molten: <strong>Does not conduct (0.00 A)</strong> as it consists of neutral molecules.</span></td></tr>
+                <tr><td><strong>Takat Lebur &amp; Didih</strong><span class="bi-en">Melting &amp; Boiling Points</span></td><td><strong>Tinggi</strong> (PbBr₂ 373 °C, MgCl₂ 714 °C — banyak haba diperlukan mengatasi daya elektrostatik kuat).<span class="bi-en"><strong>High</strong> (PbBr₂ 373 °C, MgCl₂ 714 °C — large heat energy needed to overcome strong electrostatic forces).</span></td><td><strong>Rendah</strong> (Naftalena 80 °C — sedikit haba diperlukan mengatasi daya van der Waals lemah).<span class="bi-en"><strong>Low</strong> (Naphthalene 80 °C — small heat energy needed to overcome weak van der Waals forces).</span></td></tr>
+                <tr><td><strong>Keterlarutan</strong><span class="bi-en">Solubility</span></td><td><strong>MgCl₂ larut dalam air suling</strong>; tidak larut dalam sikloheksana.<span class="bi-en"><strong>MgCl₂ dissolves in distilled water</strong>; insoluble in cyclohexane.</span></td><td>Tidak larut dalam air suling; <strong>larut dalam pelarut organik (sikloheksana)</strong>.<span class="bi-en">Insoluble in distilled water; <strong>dissolves in organic solvent (cyclohexane)</strong>.</span></td></tr>
               </tbody>
             </table>
-            <p style="margin:8px 0 0 0;font-size:0.74rem;color:#fde68a;">⚠️ <strong>Langkah Berjaga-jaga:</strong> Elektrolisis leburan PbBr₂ dijalankan dalam <strong>kebuk wasap</strong> kerana gas bromin (Br₂) yang terbebas di anod bersifat beracun dan mengakis.</p>
+            <p style="margin:8px 0 0 0;font-size:0.74rem;color:#fde68a;">⚠️ <strong>Langkah Berjaga-jaga:</strong> Elektrolisis leburan PbBr₂ dijalankan dalam <strong>kebuk wasap</strong> kerana gas bromin (Br₂) yang terbebas di anod bersifat beracun dan mengakis.<span class="bi-en"><strong>Safety Precaution:</strong> Electrolysis of molten PbBr₂ is carried out in a <strong>fume chamber</strong> because bromine gas (Br₂) released at the anode is toxic and corrosive.</span></p>
           </div>
         `;
       } else {
@@ -701,9 +701,9 @@
         st.solidGroup.scale.set(1, 1, 1);
       });
       hudVal.textContent = "0.00 A | 0.00 A";
-      hudTemp.textContent = "Suhu: 28 °C (Pepejal)";
+      hudTemp.textContent = "Suhu / Temp: 28 °C (Pepejal / Solid)";
       setCameraPreset("overview");
-      setFeedback("info", "⚡ Mulakan <strong>Langkah 1</strong>: Hidupkan suis (klik suis pisau 3D atau butang) untuk menguji kekonduksian elektrik keadaan pepejal.");
+      setFeedback("info", "⚡ Mulakan <strong>Langkah 1</strong>: Hidupkan suis (klik suis pisau 3D atau butang) untuk menguji kekonduksian elektrik keadaan pepejal.<span class=\"bi-en\">Start <strong>Step 1</strong>: Close the switch (click the 3D knife switch or button) to test electrical conductivity in the solid state.</span>");
       renderUI();
     });
 
@@ -730,7 +730,7 @@
         if (state.tempC >= 80 && !state.naphMelted) { state.naphMelted = true; renderUI(); }
         cruc2.setMeltFraction(Math.min(1, Math.max(0, (state.tempC - 60) / 38)));
         cruc1.setMeltFraction(Math.min(1, Math.max(0, (state.tempC - 300) / 74)));
-        hudTemp.textContent = `Suhu: ${Math.round(state.tempC)} °C (${state.tempC >= 373 ? "Kedua-dua Lebur" : state.tempC >= 80 ? "Naftalena Lebur!" : "Memanas..."})`;
+        hudTemp.textContent = `Suhu / Temp: ${Math.round(state.tempC)} °C (${state.tempC >= 373 ? "Kedua-dua Lebur / Both Molten" : state.tempC >= 80 ? "Naftalena Lebur! / Naphthalene Melted!" : "Memanas... / Heating..."})`;
         if (state.tempC >= 375) {
           state.pbbr2Melted = true;
           state.heating = false;
@@ -790,7 +790,7 @@
           });
           solWaterIonic.solidGroup.visible = false;
           solOrgCov.solidGroup.visible = false;
-          setFeedback("success", "✅ <strong>Keputusan Keterlarutan (Bahagian B):</strong> Pepejal <strong>MgCl₂ (ion)</strong> larut dalam air suling tetapi tidak larut dalam sikloheksana; manakala <strong>naftalena (kovalen)</strong> larut dalam sikloheksana tetapi tidak larut dalam air suling!");
+          setFeedback("success", "✅ <strong>Keputusan Keterlarutan (Bahagian B):</strong> Pepejal <strong>MgCl₂ (ion)</strong> larut dalam air suling tetapi tidak larut dalam sikloheksana; manakala <strong>naftalena (kovalen)</strong> larut dalam sikloheksana tetapi tidak larut dalam air suling!<span class=\"bi-en\"><strong>Solubility Results (Part B):</strong> Solid <strong>MgCl₂ (ionic)</strong> dissolves in distilled water but is insoluble in cyclohexane; whereas <strong>naphthalene (covalent)</strong> dissolves in cyclohexane but is insoluble in distilled water!</span>");
           renderUI();
         }
       }
@@ -815,7 +815,7 @@
     if (ro) ro.observe(stageWrap);
     window.addEventListener("resize", onResize);
 
-    setFeedback("info", "⚡ Mulakan <strong>Langkah 1</strong>: Hidupkan suis (klik suis pisau 3D atau butang) untuk menguji kekonduksian elektrik keadaan pepejal.");
+    setFeedback("info", "⚡ Mulakan <strong>Langkah 1</strong>: Hidupkan suis (klik suis pisau 3D atau butang) untuk menguji kekonduksian elektrik keadaan pepejal.<span class=\"bi-en\">Start <strong>Step 1</strong>: Close the switch (click the 3D knife switch or button) to test electrical conductivity in the solid state.</span>");
     renderUI();
     rafId = requestAnimationFrame(animate);
 

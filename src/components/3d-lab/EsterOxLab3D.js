@@ -65,7 +65,7 @@
   function mountEsterOxLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="es3d-shell"><div class="es3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="es3d-shell"><div class="es3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -88,37 +88,37 @@
       <div class="es3d-shell">
         <div class="es3d-head">
           <div>
-            <span class="es3d-pill">Eksperimen Wajib T5 Bab 2 • 3D (Aktiviti 2C &amp; 2E • SP 10.3.2)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Pengoksidaan Etanol (C₂H₅OH) &amp; Penyediaan Ester (Etil Etanoat)</h3>
+            <span class="es3d-pill">Eksperimen Wajib T5 Bab 2 • 3D (Aktiviti 2C &amp; 2E • SP 10.3.2) <em class="bi-en-inline">Compulsory Experiment F5 Ch.2</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Pengoksidaan Etanol (C₂H₅OH) &amp; Penyediaan Ester (Etil Etanoat)<span class="bi-en">Oxidation of Ethanol (C₂H₅OH) &amp; Preparation of Ester (Ethyl Ethanoate)</span></h3>
           </div>
           <div class="es3d-cam-bar">
-            <button type="button" class="es3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="es3d-cam-btn" data-cam="tube">🧪 Zum Tabung Didih</button>
-            <button type="button" class="es3d-cam-btn" data-cam="ester">🍏 Zum Lapisan Ester</button>
+            <button type="button" class="es3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="es3d-cam-btn" data-cam="tube">🧪 Zum Tabung Didih <em class="bi-en-inline">Zoom Boiling Tube</em></button>
+            <button type="button" class="es3d-cam-btn" data-cam="ester">🍏 Zum Lapisan Ester <em class="bi-en-inline">Zoom Ester Layer</em></button>
           </div>
         </div>
 
         <div class="es3d-modes">
-          <button type="button" id="es3PartOx" class="es3d-mode-btn active">🧪 Bahagian A: Pengoksidaan Etanol → Asid Etanoik (Akt 2C)</button>
-          <button type="button" id="es3PartEst" class="es3d-mode-btn">🍏 Bahagian B: Pengesteran → Etil Etanoat (Akt 2E)</button>
+          <button type="button" id="es3PartOx" class="es3d-mode-btn active">🧪 Bahagian A: Pengoksidaan Etanol → Asid Etanoik (Akt 2C) <em class="bi-en-inline">Part A: Oxidation of Ethanol → Ethanoic Acid</em></button>
+          <button type="button" id="es3PartEst" class="es3d-mode-btn">🍏 Bahagian B: Pengesteran → Etil Etanoat (Akt 2E) <em class="bi-en-inline">Part B: Esterification → Ethyl Ethanoate</em></button>
         </div>
 
         <div class="es3d-grid">
           <div class="es3d-stage" id="es3StageWrap">
-            <div class="es3d-aroma" id="es3AromaBadge">🍏 Bau Wangi Buah-buahan (Etil Etanoat)</div>
+            <div class="es3d-aroma" id="es3AromaBadge">🍏 Bau Wangi Buah-buahan (Etil Etanoat) <em class="bi-en-inline">Sweet Fruity Smell (Ethyl Ethanoate)</em></div>
             <div class="es3d-hud">
-              <div style="font-size:0.63rem;color:#fde68a;font-weight:800;" id="es3HudK">PROSES AKTIF</div>
-              <div id="es3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Pengoksidaan Etanol</div>
+              <div style="font-size:0.63rem;color:#fde68a;font-weight:800;" id="es3HudK">PROSES AKTIF / ACTIVE PROCESS</div>
+              <div id="es3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Pengoksidaan Etanol / Ethanol Oxidation</div>
             </div>
-            <div class="es3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikut langkah penyulingan &amp; pengesteran KSSM</div>
+            <div class="es3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikut langkah penyulingan &amp; pengesteran KSSM<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • Follow the KSSM distillation &amp; esterification steps</span></div>
           </div>
 
           <div class="es3d-panel">
             <div id="es3FeedbackSlot"></div>
             <div class="es3d-card" id="es3ActionCard"></div>
             <div class="es3d-card" style="display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:0.78rem;color:#cbd5e1;">Set semula radas eksperimen semasa</span>
-              <button type="button" id="es3ResetBtn" class="es3d-btn es3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.78rem;color:#cbd5e1;">Set semula radas eksperimen semasa<span class="bi-en">Reset current experiment apparatus</span></span>
+              <button type="button" id="es3ResetBtn" class="es3d-btn es3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -192,7 +192,7 @@
     scene.add(boilPivot);
 
     // 2. Bikar Air Sejuk + Tabung Uji Penerima Hasil Sulingan (Kanan, x = 1.65)
-    const coldBeaker = APP.createBeaker("Air Sejuk", "H₂O", 0xbae6fd);
+    const coldBeaker = APP.createBeaker("Air Sejuk / Cold Water", "H₂O", 0xbae6fd);
     coldBeaker.group.scale.set(1.22, 1.12, 1.22);
     coldBeaker.group.position.set(1.65, 0.0, 0.0);
     coldBeaker.setLiquidState(0.72, new THREE.Color(0xbae6fd), 0.42);
@@ -264,21 +264,21 @@
     scene.add(delivery.group);
 
     // Botol Penitis H₂SO₄ Pekat (Bahagian B)
-    const dropper = APP.createDropperBottle("H₂SO₄ Pekat", "Mangkin", 0xf59e0b);
+    const dropper = APP.createDropperBottle("H₂SO₄ Pekat / Conc.", "Mangkin / Catalyst", 0xf59e0b);
     dropper.group.position.set(0.35, 0.0, 1.05);
     scene.add(dropper.group);
 
     // Papan Label 3D Berkontras Tinggi
-    const lblBoil = APP.createLabelSign("Tabung Didih", "Etanol + KMnO₄", { width: 1.56, height: 0.44, borderColor: "#c084fc" });
+    const lblBoil = APP.createLabelSign("Tabung Didih / Boiling Tube", "Etanol / Ethanol + KMnO₄", { width: 1.56, height: 0.44, borderColor: "#c084fc" });
     lblBoil.mesh.position.set(-2.08, 2.48, 0.05);
     scene.add(lblBoil.mesh);
 
-    const lblRecv = APP.createLabelSign("Hasil Sulingan", "Air Sejuk (Uji Litmus)", { width: 1.62, height: 0.42, borderColor: "#38bdf8" });
+    const lblRecv = APP.createLabelSign("Hasil Sulingan / Distillate", "Air Sejuk / Cold Water (Litmus)", { width: 1.62, height: 0.42, borderColor: "#38bdf8" });
     lblRecv.mesh.position.set(1.65, 0.22, 0.96);
     lblRecv.mesh.rotation.x = -0.42;
     scene.add(lblRecv.mesh);
 
-    const lblEsterLayer = APP.createLabelSign("Lapisan Etil Etanoat", "Kurang Tumpat • Bau Buah", { width: 1.72, height: 0.42, borderColor: "#34d399" });
+    const lblEsterLayer = APP.createLabelSign("Lapisan Ester / Ethyl Ethanoate", "Kurang Tumpat / Less Dense • Fruity", { width: 1.72, height: 0.42, borderColor: "#34d399" });
     lblEsterLayer.mesh.position.set(1.65, 1.72, 0.0);
     lblEsterLayer.mesh.visible = false;
     scene.add(lblEsterLayer.mesh);
@@ -323,25 +323,27 @@
       dropper.group.visible = !isOx;
       lblEsterLayer.mesh.visible = !isOx && state.estStep >= 4;
       aromaBadge.style.display = (!isOx && state.estStep >= 4) || (isOx && state.oxStep >= 3) ? "block" : "none";
-      aromaBadge.textContent = isOx ? "🍶 Bau Cuka Tajam (Asid Etanoik, CH₃COOH)" : "🍏 Bau Wangi Buah-buahan (Etil Etanoat)";
+      aromaBadge.innerHTML = isOx
+        ? "🍶 Bau Cuka Tajam (Asid Etanoik, CH₃COOH) <em class=\"bi-en-inline\">Sharp Vinegar Smell (Ethanoic Acid)</em>"
+        : "🍏 Bau Wangi Buah-buahan (Etil Etanoat) <em class=\"bi-en-inline\">Sweet Fruity Smell (Ethyl Ethanoate)</em>";
 
       if (isOx) {
         const isKm = state.oxidizer === "KMnO4";
-        lblBoil.setText("Tabung Didih", isKm ? "5cm³ KMnO₄ + 3cm³ Etanol" : "5cm³ K₂Cr₂O₇ + 3cm³ Etanol", isKm ? "#c084fc" : "#fb923c");
-        lblRecv.setText("Hasil Sulingan", state.oxStep >= 3 ? "Litmus: Biru → Merah" : "Air Sejuk (CH₃COOH)", state.oxStep >= 3 ? "#f87171" : "#38bdf8");
-        hudK.textContent = "BAHAGIAN A • PENGOKSIDAAN";
-        hudV.textContent = isKm ? "KMnO₄ Berasid (Ungu → Jernih)" : "K₂Cr₂O₇ Berasid (Jingga → Hijau)";
+        lblBoil.setText("Tabung Didih / Boiling Tube", isKm ? "5cm³ KMnO₄ + 3cm³ C₂H₅OH" : "5cm³ K₂Cr₂O₇ + 3cm³ C₂H₅OH", isKm ? "#c084fc" : "#fb923c");
+        lblRecv.setText("Hasil Sulingan / Distillate", state.oxStep >= 3 ? "Litmus: Biru→Merah / Blue→Red" : "Air Sejuk / Cold Water (CH₃COOH)", state.oxStep >= 3 ? "#f87171" : "#38bdf8");
+        hudK.textContent = "BAHAGIAN A / PART A • PENGOKSIDAAN / OXIDATION";
+        hudV.textContent = isKm ? "KMnO₄ Berasid (Ungu→Jernih / Purple→Colourless)" : "K₂Cr₂O₇ Berasid (Jingga→Hijau / Orange→Green)";
         actionCard.innerHTML = `
-          <h4>Bahagian A: Pengoksidaan Etanol → Asid Etanoik (Aktiviti 2C)</h4>
-          <p>Campurkan 5.0 cm³ agen pengoksidaan berasid (+ 10 titis H₂SO₄ pekat) dengan 3.0 cm³ etanol, panaskan secara penyulingan untuk mengumpul hasil sulingan, lalu uji dengan kertas litmus biru.</p>
+          <h4>Bahagian A: Pengoksidaan Etanol → Asid Etanoik (Aktiviti 2C)<span class="bi-en">Part A: Oxidation of Ethanol → Ethanoic Acid (Activity 2C)</span></h4>
+          <p>Campurkan 5.0 cm³ agen pengoksidaan berasid (+ 10 titis H₂SO₄ pekat) dengan 3.0 cm³ etanol, panaskan secara penyulingan untuk mengumpul hasil sulingan, lalu uji dengan kertas litmus biru.<span class="bi-en">Mix 5.0 cm³ of acidified oxidising agent (+ 10 drops of concentrated H₂SO₄) with 3.0 cm³ of ethanol, heat by distillation to collect the distillate, then test with blue litmus paper.</span></p>
           <div class="es3d-chips">
-            <button type="button" class="es3d-chip ${isKm ? "active" : ""}" data-ox="KMnO4">KMnO₄ Berasid (Ungu)</button>
-            <button type="button" class="es3d-chip ${!isKm ? "active" : ""}" data-ox="K2Cr2O7">K₂Cr₂O₇ Berasid (Jingga)</button>
+            <button type="button" class="es3d-chip ${isKm ? "active" : ""}" data-ox="KMnO4">KMnO₄ Berasid (Ungu) <em class="bi-en-inline">Acidified (Purple)</em></button>
+            <button type="button" class="es3d-chip ${!isKm ? "active" : ""}" data-ox="K2Cr2O7">K₂Cr₂O₇ Berasid (Jingga) <em class="bi-en-inline">Acidified (Orange)</em></button>
           </div>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
-            <button type="button" id="es3Ox1" class="es3d-btn es3d-btn-primary" ${state.oxStep !== 0 ? "disabled" : ""}>🧪 1. Tambah 5.0 cm³ ${state.oxidizer} Berasid + 3.0 cm³ Etanol</button>
-            <button type="button" id="es3Ox2" class="es3d-btn es3d-btn-rose" ${state.oxStep !== 1 ? "disabled" : ""}>🔥 2. Panaskan Perlahan &amp; Kumpul Hasil Sulingan</button>
-            <button type="button" id="es3Ox3" class="es3d-btn es3d-btn-blue" ${state.oxStep !== 2 ? "disabled" : ""}>📜 3. Celup Kertas Litmus Biru ke dalam Hasil Sulingan</button>
+            <button type="button" id="es3Ox1" class="es3d-btn es3d-btn-primary" ${state.oxStep !== 0 ? "disabled" : ""}>🧪 1. Tambah 5.0 cm³ ${state.oxidizer} Berasid + 3.0 cm³ Etanol <em class="bi-en-inline">Add Acidified ${state.oxidizer} + Ethanol</em></button>
+            <button type="button" id="es3Ox2" class="es3d-btn es3d-btn-rose" ${state.oxStep !== 1 ? "disabled" : ""}>🔥 2. Panaskan Perlahan &amp; Kumpul Hasil Sulingan <em class="bi-en-inline">Heat Gently &amp; Collect Distillate</em></button>
+            <button type="button" id="es3Ox3" class="es3d-btn es3d-btn-blue" ${state.oxStep !== 2 ? "disabled" : ""}>📜 3. Celup Kertas Litmus Biru ke dalam Hasil Sulingan <em class="bi-en-inline">Dip Blue Litmus Paper into Distillate</em></button>
           </div>
         `;
         actionCard.querySelectorAll("[data-ox]").forEach((b) => b.addEventListener("click", () => {
@@ -354,7 +356,7 @@
           boilLiqMat.opacity = 0.82;
           autoHand.pulse(boilPivot, 1.15);
           setCameraPreset("tube");
-          setFeedback("info", `🧪 Campuran 5.0 cm³ <strong>${state.oxidizer} berasid</strong> + 3.0 cm³ etanol disediakan dalam tabung didih. Panaskan perlahan-lahan untuk penyulingan.`);
+          setFeedback("info", `🧪 Campuran 5.0 cm³ <strong>${state.oxidizer} berasid</strong> + 3.0 cm³ etanol disediakan dalam tabung didih. Panaskan perlahan-lahan untuk penyulingan.<span class="bi-en">Mixture of 5.0 cm³ acidified ${state.oxidizer} + 3.0 cm³ ethanol is prepared in the boiling tube. Heat gently for distillation.</span>`);
           renderUI();
         });
         actionCard.querySelector("#es3Ox2").addEventListener("click", () => {
@@ -363,8 +365,8 @@
           autoHand.pulse(burner.group, 1.2, { offset: [0.16, 0.46, 0.12], rot: [0.12, 0.14, -0.08], pose: "pinch" });
           setCameraPreset("overview");
           setFeedback("warn", isKm
-            ? "🔥 <strong>Warna ungu KMnO₄ berasid bertukar tidak berwarna!</strong> Hasil sulingan asid etanoik sedang terkumpul dalam tabung uji air sejuk."
-            : "🔥 <strong>Warna jingga K₂Cr₂O₇ berasid bertukar hijau (ion Cr³⁺)!</strong> Hasil sulingan sedang terkumpul.");
+            ? "🔥 <strong>Warna ungu KMnO₄ berasid bertukar tidak berwarna!</strong> Hasil sulingan asid etanoik sedang terkumpul dalam tabung uji air sejuk.<span class=\"bi-en\">Purple colour of acidified KMnO₄ turns colourless! Ethanoic acid distillate is collecting in the cold-water test tube.</span>"
+            : "🔥 <strong>Warna jingga K₂Cr₂O₇ berasid bertukar hijau (ion Cr³⁺)!</strong> Hasil sulingan sedang terkumpul.<span class=\"bi-en\">Orange colour of acidified K₂Cr₂O₇ turns green (Cr³⁺ ions)! The distillate is collecting.</span>");
           renderUI();
         });
         actionCard.querySelector("#es3Ox3").addEventListener("click", () => {
@@ -374,32 +376,32 @@
           litmusStrip.visible = true;
           litmusStrip.position.y = LITMUS_HIGH_Y;
           litmus.setOriginalColor("blue");
-          litmus.setTag("LITMUS BIRU", "#60a5fa");
+          litmus.setTag("LITMUS BIRU / BLUE", "#60a5fa");
           setCameraPreset("ester");
-          setFeedback("success", "📜 <strong>Kertas litmus biru dicelup → bertukar MERAH!</strong> Bau cuka tajam mengesahkan hasil sulingan ialah <strong>asid etanoik (CH₃COOH)</strong>.");
+          setFeedback("success", "📜 <strong>Kertas litmus biru dicelup → bertukar MERAH!</strong> Bau cuka tajam mengesahkan hasil sulingan ialah <strong>asid etanoik (CH₃COOH)</strong>.<span class=\"bi-en\">Blue litmus paper dipped → turns RED! Sharp vinegar smell confirms the distillate is ethanoic acid (CH₃COOH).</span>");
           renderUI();
         });
 
         summarySlot.innerHTML = state.oxStep >= 3 ? `
           <div class="es3d-summary">
-            <h4 style="margin:0 0 6px 0;color:#6ee7b7;">✅ Rumusan Pengoksidaan Etanol (Aktiviti Makmal 2C)</h4>
+            <h4 style="margin:0 0 6px 0;color:#6ee7b7;">✅ Rumusan Pengoksidaan Etanol (Aktiviti Makmal 2C)<span class="bi-en">Summary of Oxidation of Ethanol (Laboratory Activity 2C)</span></h4>
             <div class="es3d-eq">C₂H₅OH(ce) + 2[O] → CH₃COOH(ak) + H₂O(ce)</div>
-            <p style="margin:8px 0 0 0;font-size:0.78rem;color:#cbd5e1;">Etanol dioksidakan oleh agen pengoksidaan berasid (KMnO₄ ungu → tidak berwarna; K₂Cr₂O₇ jingga → hijau) menghasilkan <strong>asid etanoik</strong> yang bersifat asid (menukarkan kertas litmus biru kepada merah) dan berbau cuka.</p>
+            <p style="margin:8px 0 0 0;font-size:0.78rem;color:#cbd5e1;">Etanol dioksidakan oleh agen pengoksidaan berasid (KMnO₄ ungu → tidak berwarna; K₂Cr₂O₇ jingga → hijau) menghasilkan <strong>asid etanoik</strong> yang bersifat asid (menukarkan kertas litmus biru kepada merah) dan berbau cuka.<span class="bi-en">Ethanol is oxidised by an acidified oxidising agent (purple KMnO₄ → colourless; orange K₂Cr₂O₇ → green) to produce ethanoic acid which is acidic (turns blue litmus paper red) and has a vinegar smell.</span></p>
           </div>
         ` : "";
       } else {
-        lblBoil.setText("Tabung Didih", "2cm³ CH₃COOH + 4cm³ C₂H₅OH", "#f59e0b");
-        lblRecv.setText("Bikar Air Sejuk", state.estStep >= 4 ? "Ester Terapung di Atas!" : "Tuang Hasil Pengesteran", state.estStep >= 4 ? "#34d399" : "#38bdf8");
-        hudK.textContent = "BAHAGIAN B • PENGESTERAN";
-        hudV.textContent = "Etanol + Asid Etanoik → Etil Etanoat";
+        lblBoil.setText("Tabung Didih / Boiling Tube", "2cm³ CH₃COOH + 4cm³ C₂H₅OH", "#f59e0b");
+        lblRecv.setText("Bikar Air Sejuk / Cold Water", state.estStep >= 4 ? "Ester Terapung / Floating Ester!" : "Tuang Hasil / Pour Product", state.estStep >= 4 ? "#34d399" : "#38bdf8");
+        hudK.textContent = "BAHAGIAN B / PART B • PENGESTERAN / ESTERIFICATION";
+        hudV.textContent = "Etanol + Asid Etanoik → Etil Etanoat / Ethyl Ethanoate";
         actionCard.innerHTML = `
-          <h4>Bahagian B: Penyediaan Ester Etil Etanoat (Aktiviti 2E)</h4>
-          <p>Campurkan 2.0 cm³ asid etanoik glasial + 4.0 cm³ etanol mutlak, tambah 5 titis mangkin <strong>H₂SO₄ pekat</strong>, panaskan perlahan 2–3 minit dan tuang ke dalam bikar berisi air separuh penuh.</p>
+          <h4>Bahagian B: Penyediaan Ester Etil Etanoat (Aktiviti 2E)<span class="bi-en">Part B: Preparation of Ethyl Ethanoate Ester (Activity 2E)</span></h4>
+          <p>Campurkan 2.0 cm³ asid etanoik glasial + 4.0 cm³ etanol mutlak, tambah 5 titis mangkin <strong>H₂SO₄ pekat</strong>, panaskan perlahan 2–3 minit dan tuang ke dalam bikar berisi air separuh penuh.<span class="bi-en">Mix 2.0 cm³ glacial ethanoic acid + 4.0 cm³ absolute ethanol, add 5 drops of concentrated H₂SO₄ catalyst, heat gently for 2–3 minutes and pour into a beaker half-filled with water.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
-            <button type="button" id="es3E1" class="es3d-btn es3d-btn-primary" ${state.estStep !== 0 ? "disabled" : ""}>🧪 1. Campur 2.0 cm³ Asid Etanoik Glasial + 4.0 cm³ Etanol Mutlak</button>
-            <button type="button" id="es3E2" class="es3d-btn es3d-btn-amber" ${state.estStep !== 1 ? "disabled" : ""}>💧 2. Tambah 5 Titis Asid Sulfurik Pekat (Mangkin H₂SO₄)</button>
-            <button type="button" id="es3E3" class="es3d-btn es3d-btn-rose" ${state.estStep !== 2 ? "disabled" : ""}>🔥 3A. Panaskan Perlahan-lahan Selama 2–3 Minit</button>
-            <button type="button" id="es3E4" class="es3d-btn es3d-btn-blue" ${state.estStep !== 3 ? "disabled" : ""}>🍏 3B. Tuang Campuran ke dalam Bikar Berisi Air</button>
+            <button type="button" id="es3E1" class="es3d-btn es3d-btn-primary" ${state.estStep !== 0 ? "disabled" : ""}>🧪 1. Campur 2.0 cm³ Asid Etanoik Glasial + 4.0 cm³ Etanol Mutlak <em class="bi-en-inline">Mix Glacial Ethanoic Acid + Absolute Ethanol</em></button>
+            <button type="button" id="es3E2" class="es3d-btn es3d-btn-amber" ${state.estStep !== 1 ? "disabled" : ""}>💧 2. Tambah 5 Titis Asid Sulfurik Pekat (Mangkin H₂SO₄) <em class="bi-en-inline">Add 5 Drops Conc. H₂SO₄ Catalyst</em></button>
+            <button type="button" id="es3E3" class="es3d-btn es3d-btn-rose" ${state.estStep !== 2 ? "disabled" : ""}>🔥 3A. Panaskan Perlahan-lahan Selama 2–3 Minit <em class="bi-en-inline">Heat Gently for 2–3 Minutes</em></button>
+            <button type="button" id="es3E4" class="es3d-btn es3d-btn-blue" ${state.estStep !== 3 ? "disabled" : ""}>🍏 3B. Tuang Campuran ke dalam Bikar Berisi Air <em class="bi-en-inline">Pour Mixture into Beaker of Water</em></button>
           </div>
         `;
         actionCard.querySelector("#es3E1").addEventListener("click", () => {
@@ -408,14 +410,14 @@
           boilLiqMat.opacity = 0.46;
           autoHand.pulse(boilPivot, 1.15);
           setCameraPreset("tube");
-          setFeedback("info", "🧪 2.0 cm³ asid etanoik glasial dan 4.0 cm³ etanol mutlak dicampurkan dalam tabung didih.");
+          setFeedback("info", "🧪 2.0 cm³ asid etanoik glasial dan 4.0 cm³ etanol mutlak dicampurkan dalam tabung didih.<span class=\"bi-en\">2.0 cm³ of glacial ethanoic acid and 4.0 cm³ of absolute ethanol are mixed in the boiling tube.</span>");
           renderUI();
         });
         actionCard.querySelector("#es3E2").addEventListener("click", () => {
           state.estStep = 2;
           state.dropAnim = 0.001;
           setCameraPreset("overview");
-          setFeedback("warn", "💧 5 titis <strong>asid sulfurik pekat (H₂SO₄)</strong> ditambah sebagai <strong>mangkin</strong> (dan agen pendehidratan) bagi mempercepat pengesteran.");
+          setFeedback("warn", "💧 5 titis <strong>asid sulfurik pekat (H₂SO₄)</strong> ditambah sebagai <strong>mangkin</strong> (dan agen pendehidratan) bagi mempercepat pengesteran.<span class=\"bi-en\">5 drops of concentrated sulphuric acid (H₂SO₄) are added as a catalyst (and dehydrating agent) to speed up esterification.</span>");
           renderUI();
         });
         actionCard.querySelector("#es3E3").addEventListener("click", () => {
@@ -423,7 +425,7 @@
           burner.setLit(true);
           autoHand.pulse(burner.group, 1.2, { offset: [0.16, 0.46, 0.12], rot: [0.12, 0.14, -0.08], pose: "pinch" });
           setCameraPreset("tube");
-          setFeedback("info", "🔥 Memanaskan campuran perlahan-lahan selama 2–3 minit — tindak balas pengesteran menghasilkan ester etil etanoat &amp; air.");
+          setFeedback("info", "🔥 Memanaskan campuran perlahan-lahan selama 2–3 minit — tindak balas pengesteran menghasilkan ester etil etanoat &amp; air.<span class=\"bi-en\">Heating the mixture gently for 2–3 minutes — esterification produces ethyl ethanoate ester &amp; water.</span>");
           renderUI();
         });
         actionCard.querySelector("#es3E4").addEventListener("click", () => {
@@ -433,15 +435,15 @@
           esterLayer.visible = true;
           boilLiqMat.opacity = 0.0;
           setCameraPreset("ester");
-          setFeedback("success", "🍏 <strong>Lapisan cecair berminyak tidak berwarna terapung di atas air!</strong> Ester <strong>etil etanoat</strong> tidak larut, kurang tumpat daripada air &amp; berbau wangi buah-buahan.");
+          setFeedback("success", "🍏 <strong>Lapisan cecair berminyak tidak berwarna terapung di atas air!</strong> Ester <strong>etil etanoat</strong> tidak larut, kurang tumpat daripada air &amp; berbau wangi buah-buahan.<span class=\"bi-en\">A colourless oily liquid layer floats on top of the water! Ethyl ethanoate ester is insoluble, less dense than water &amp; has a sweet fruity smell.</span>");
           renderUI();
         });
 
         summarySlot.innerHTML = state.estStep >= 4 ? `
           <div class="es3d-summary">
-            <h4 style="margin:0 0 6px 0;color:#6ee7b7;">✅ Persamaan Kimia &amp; Ciri Ester Etil Etanoat (SP 10.3.2)</h4>
-            <div class="es3d-eq">CH₃COOH(ce) + C₂H₅OH(ce) ⇌ CH₃COOC₂H₅(ce) + H₂O(ce)   [Mangkin: H₂SO₄ pekat, Haba]</div>
-            <p style="margin:8px 0 0 0;font-size:0.78rem;color:#cbd5e1;"><strong>Sifat Fizik Etil Etanoat:</strong> Cecair tidak berwarna, <strong>berbau wangi buah-buahan</strong>, <strong>tidak larut</strong> dalam air dan <strong>kurang tumpat daripada air</strong> (membentuk lapisan berminyak di permukaan air).</p>
+            <h4 style="margin:0 0 6px 0;color:#6ee7b7;">✅ Persamaan Kimia &amp; Ciri Ester Etil Etanoat (SP 10.3.2)<span class="bi-en">Chemical Equation &amp; Properties of Ethyl Ethanoate Ester (SP 10.3.2)</span></h4>
+            <div class="es3d-eq">CH₃COOH(ce) + C₂H₅OH(ce) ⇌ CH₃COOC₂H₅(ce) + H₂O(ce)   [Mangkin / Catalyst: H₂SO₄ pekat / conc., Haba / Heat]</div>
+            <p style="margin:8px 0 0 0;font-size:0.78rem;color:#cbd5e1;"><strong>Sifat Fizik Etil Etanoat:</strong> Cecair tidak berwarna, <strong>berbau wangi buah-buahan</strong>, <strong>tidak larut</strong> dalam air dan <strong>kurang tumpat daripada air</strong> (membentuk lapisan berminyak di permukaan air).<span class="bi-en">Physical Properties of Ethyl Ethanoate: Colourless liquid, sweet fruity smell, insoluble in water and less dense than water (forms an oily layer floating on the water surface).</span></p>
           </div>
         ` : "";
       }
@@ -457,15 +459,15 @@
       litmusAnimT = 0;
       litmusStrip.position.y = LITMUS_HIGH_Y;
       litmus.setOriginalColor("blue");
-      litmus.setTag("LITMUS BIRU", "#60a5fa");
+      litmus.setTag("LITMUS BIRU / BLUE", "#60a5fa");
       esterLayer.visible = false; esterLayerMat.opacity = 0.0;
       lblEsterLayer.mesh.visible = false;
       dropper.dropperGroup.position.set(0, 1.08, 0);
       boilPivot.position.set(-0.85, 1.48, 0.0); boilPivot.rotation.z = 0;
       setCameraPreset("overview");
       setFeedback("info", state.part === "ox"
-        ? "🧪 Mulakan <strong>Bahagian A (Langkah 1)</strong>: Pilih KMnO₄ atau K₂Cr₂O₇ berasid dan campurkan dengan etanol."
-        : "🍏 Mulakan <strong>Bahagian B (Langkah 1)</strong>: Campurkan asid etanoik glasial dan etanol mutlak.");
+        ? "🧪 Mulakan <strong>Bahagian A (Langkah 1)</strong>: Pilih KMnO₄ atau K₂Cr₂O₇ berasid dan campurkan dengan etanol.<span class=\"bi-en\">Start Part A (Step 1): Choose acidified KMnO₄ or K₂Cr₂O₇ and mix with ethanol.</span>"
+        : "🍏 Mulakan <strong>Bahagian B (Langkah 1)</strong>: Campurkan asid etanoik glasial dan etanol mutlak.<span class=\"bi-en\">Start Part B (Step 1): Mix glacial ethanoic acid and absolute ethanol.</span>");
       renderUI();
     }
 
@@ -522,7 +524,7 @@
         if (litmusAnimT > 0.40) {
           const cK = Math.min(1, (litmusAnimT - 0.40) / 0.60);
           litmus.setReactionProgress(cK, "red");
-          if (cK > 0.25) litmus.setTag("BIRU → MERAH (ASID)!", "#f87171");
+          if (cK > 0.25) litmus.setTag("BIRU→MERAH / RED (ASID)!", "#f87171");
         }
       }
 

@@ -141,7 +141,7 @@
   function mountAlkaneAlkeneLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="a3d-shell"><div class="a3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="a3d-shell"><div class="a3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -174,29 +174,29 @@
       <div class="a3d-shell">
         <div class="a3d-head">
           <div>
-            <span class="a3d-pill">Eksperimen Wajib T5 Bab 2 • 3D (SP 10.3.1)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Perbandingan Sifat Kimia Alkana (Heksana, C₆H₁₄) vs Alkena (Heksena, C₆H₁₂)</h3>
+            <span class="a3d-pill">Eksperimen Wajib T5 Bab 2 • 3D (SP 10.3.1) <em class="bi-en-inline">Compulsory Experiment F5 Ch. 2</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Perbandingan Sifat Kimia Alkana (Heksana, C₆H₁₄) vs Alkena (Heksena, C₆H₁₂)<span class="bi-en">Comparison of Chemical Properties of Alkane (Hexane, C₆H₁₄) vs Alkene (Hexene, C₆H₁₂)</span></h3>
           </div>
           <div class="a3d-cam-bar">
-            <button type="button" class="a3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="a3d-cam-btn" data-cam="soot">🔥 Zum Ujian Kejelagaan</button>
-            <button type="button" class="a3d-cam-btn" data-cam="rack">🧪 Zum Rak Tabung Uji</button>
+            <button type="button" class="a3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="a3d-cam-btn" data-cam="soot">🔥 Zum Ujian Kejelagaan <em class="bi-en-inline">Zoom Soot Test</em></button>
+            <button type="button" class="a3d-cam-btn" data-cam="rack">🧪 Zum Rak Tabung Uji <em class="bi-en-inline">Zoom Test Tube Rack</em></button>
           </div>
         </div>
 
         <div class="a3d-tabs">
-          <button type="button" id="a3Tab1" class="a3d-tab active">🔥 Ujian 1: Kejelagaan Nyalaan</button>
-          <button type="button" id="a3Tab2" class="a3d-tab">🧪 Ujian 2: Larutan Br₂ (1,1,1-trikloroetana)</button>
-          <button type="button" id="a3Tab3" class="a3d-tab">🟣 Ujian 3: KMnO₄ Berasid</button>
+          <button type="button" id="a3Tab1" class="a3d-tab active">🔥 Ujian 1: Kejelagaan Nyalaan <em class="bi-en-inline">Test 1: Sootiness of Flame</em></button>
+          <button type="button" id="a3Tab2" class="a3d-tab">🧪 Ujian 2: Larutan Br₂ (1,1,1-trikloroetana) <em class="bi-en-inline">Test 2: Br₂ Solution</em></button>
+          <button type="button" id="a3Tab3" class="a3d-tab">🟣 Ujian 3: KMnO₄ Berasid <em class="bi-en-inline">Test 3: Acidified KMnO₄</em></button>
         </div>
 
         <div class="a3d-grid">
           <div class="a3d-stage" id="a3StageWrap">
             <div class="a3d-hud">
-              <div style="font-size:0.63rem;color:#fde68a;font-weight:800;">STATUS UJIAN</div>
-              <div id="a3HudVal" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">0 / 3 Ujian Lengkap</div>
+              <div style="font-size:0.63rem;color:#fde68a;font-weight:800;">STATUS UJIAN / TEST STATUS</div>
+              <div id="a3HudVal" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">0 / 3 Ujian / Tests</div>
             </div>
-            <div class="a3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Bandingkan Heksana (Kiri) vs Heksena (Kanan)</div>
+            <div class="a3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Bandingkan Heksana (Kiri) vs Heksena (Kanan) <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Compare Hexane (Left) vs Hexene (Right)</em></div>
           </div>
 
           <div class="a3d-panel">
@@ -204,11 +204,11 @@
             <div class="a3d-card" id="a3ActionCard"></div>
             <div class="a3d-card">
               <div style="display:flex;justify-content:space-between;align-items:center;">
-                <h4 style="margin:0;font-size:0.84rem;color:#7dd3fc;">REKOD PEMERHATIAN LANGSUNG</h4>
-                <button type="button" id="a3ResetBtn" class="a3d-btn a3d-btn-ghost">🔄 Set Semula</button>
+                <h4 style="margin:0;font-size:0.84rem;color:#7dd3fc;">REKOD PEMERHATIAN LANGSUNG <em class="bi-en-inline">Live Observation Log</em></h4>
+                <button type="button" id="a3ResetBtn" class="a3d-btn a3d-btn-ghost">🔄 <span>Set Semula <em class="bi-en-inline">Reset</em></span></button>
               </div>
               <table class="a3d-table">
-                <thead><tr><th>Ujian</th><th>Heksana (C₆H₁₄)</th><th>Heksena (C₆H₁₂)</th></tr></thead>
+                <thead><tr><th>Ujian<span class="bi-en">Test</span></th><th>Heksana (C₆H₁₄)<span class="bi-en">Hexane</span></th><th>Heksena (C₆H₁₂)<span class="bi-en">Hexene</span></th></tr></thead>
                 <tbody id="a3MiniBody"></tbody>
               </table>
             </div>
@@ -262,7 +262,7 @@
     dishA.group.position.set(-2.30, 0.02, 0.25);
     dishA.setLiquidLevel(0);
     scene.add(dishA.group);
-    const lblDishA = APP.createLabelSign("A: Heksana (C₆H₁₄)", "2 cm³ • Alkana Tepu", {
+    const lblDishA = APP.createLabelSign("A: Heksana/Hexane (C₆H₁₄)", "2 cm³ • Alkana/Alkane", {
       width: 1.24,
       height: 0.36,
       borderColor: "#38bdf8"
@@ -275,7 +275,7 @@
     dishB.group.position.set(-0.72, 0.02, 0.25);
     dishB.setLiquidLevel(0);
     scene.add(dishB.group);
-    const lblDishB = APP.createLabelSign("B: Heksena (C₆H₁₂)", "2 cm³ • Alkena Tak Tepu", {
+    const lblDishB = APP.createLabelSign("B: Heksena/Hexene (C₆H₁₂)", "2 cm³ • Alkena/Alkene", {
       width: 1.24,
       height: 0.36,
       borderColor: "#f59e0b"
@@ -284,7 +284,7 @@
     lblDishB.mesh.rotation.x = -0.42;
     scene.add(lblDishB.mesh);
 
-    const lblSootHeader = APP.createLabelSign("Kertas Turas Pengumpul Jelaga", "Bandingkan Kejelagaan (A vs B)", {
+    const lblSootHeader = APP.createLabelSign("Kertas Turas / Soot Filter Paper", "Bandingkan / Compare (A vs B)", {
       width: 1.78,
       height: 0.38,
       borderColor: "#fde047"
@@ -338,7 +338,7 @@
     scene.add(paperB.mesh);
 
     // Silinder penyukat kecil untuk animasi menuang 2.0 cm³ ke Piring A & B (dipegang tangan 3D)
-    const pourCyl = APP.createMeasuringCylinder(10, "Heksana / Heksena", "2.0 cm³", 0xe0f2fe);
+    const pourCyl = APP.createMeasuringCylinder(10, "C₆H₁₄ / C₆H₁₂", "2.0 cm³", 0xe0f2fe);
     pourCyl.group.scale.setScalar(0.58);
     pourCyl.setFillFraction(0.55);
     pourCyl.group.position.set(-1.51, 1.35, 0.25);
@@ -371,7 +371,7 @@
     const rTop = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.09, 0.52), woodMat);
     rTop.position.set(0, 1.10, 0);
     rackGroup.add(rTop);
-    const lblTA = APP.createLabelSign("A: Heksana", "2 cm³ (C₆H₁₄)", {
+    const lblTA = APP.createLabelSign("A: Heksana/Hexane", "2 cm³ (C₆H₁₄)", {
       width: 0.82,
       height: 0.30,
       borderColor: "#38bdf8"
@@ -379,7 +379,7 @@
     lblTA.mesh.position.set(-0.46, 0.18, 0.54);
     lblTA.mesh.rotation.x = -0.35;
     rackGroup.add(lblTA.mesh);
-    const lblTB = APP.createLabelSign("B: Heksena", "2 cm³ (C₆H₁₂)", {
+    const lblTB = APP.createLabelSign("B: Heksena/Hexene", "2 cm³ (C₆H₁₂)", {
       width: 0.82,
       height: 0.30,
       borderColor: "#f59e0b"
@@ -417,7 +417,7 @@
     const fallingDrop = APP.createDropletMesh(0xb45309, 0.036);
     scene.add(fallingDrop);
 
-    const lblDropper = APP.createLabelSign("Botol Reagen", "Br₂ dlm 1,1,1-trikloroetana", {
+    const lblDropper = APP.createLabelSign("Reagen / Reagent", "Br₂ (1,1,1-trikloroetana)", {
       width: 1.35,
       height: 0.36,
       borderColor: "#f59e0b"
@@ -469,7 +469,7 @@
 
     function renderUI() {
       const doneCount = (state.t1Done ? 1 : 0) + (state.t2Done ? 1 : 0) + (state.t3Done ? 1 : 0);
-      hudVal.textContent = `${doneCount} / 3 Ujian Lengkap`;
+      hudVal.textContent = `${doneCount} / 3 Ujian / Tests`;
       [1, 2, 3].forEach((n) => {
         const el = container.querySelector(`#a3Tab${n}`);
         el.classList.toggle("active", state.activeTest === n);
@@ -477,24 +477,24 @@
       });
 
       miniBody.innerHTML = `
-        <tr><td>1. Kejelagaan</td><td>${state.t1Done ? "Nyalaan kuning, kurang jelaga" : "—"}</td><td style="color:${state.t1Done ? "#fde047" : "#94a3b8"};">${state.t1Done ? "Nyalaan sangat kuning & lebih berjelaga" : "—"}</td></tr>
-        <tr><td>2. Larutan Br₂</td><td>${state.t2Done ? "Perang kemerahan kekal" : "—"}</td><td style="color:${state.t2Done ? "#6ee7b7" : "#94a3b8"};">${state.t2Done ? "Dinyahwarnakan serta-merta (tidak berwarna)" : "—"}</td></tr>
-        <tr><td>3. KMnO₄ Berasid</td><td>${state.t3Done ? "Warna ungu kekal" : "—"}</td><td style="color:${state.t3Done ? "#6ee7b7" : "#94a3b8"};">${state.t3Done ? "Warna ungu dinyahwarnakan serta-merta" : "—"}</td></tr>
+        <tr><td>1. Kejelagaan<span class="bi-en">Sootiness</span></td><td>${state.t1Done ? `Nyalaan kuning, kurang jelaga<span class="bi-en">Yellow flame, less soot</span>` : "—"}</td><td style="color:${state.t1Done ? "#fde047" : "#94a3b8"};">${state.t1Done ? `Nyalaan sangat kuning &amp; lebih berjelaga<span class="bi-en">Very yellow &amp; sootier flame</span>` : "—"}</td></tr>
+        <tr><td>2. Larutan Br₂<span class="bi-en">Br₂ Solution</span></td><td>${state.t2Done ? `Perang kemerahan kekal<span class="bi-en">Reddish-brown remains</span>` : "—"}</td><td style="color:${state.t2Done ? "#6ee7b7" : "#94a3b8"};">${state.t2Done ? `Dinyahwarnakan serta-merta (tidak berwarna)<span class="bi-en">Decolourised immediately (colourless)</span>` : "—"}</td></tr>
+        <tr><td>3. KMnO₄ Berasid<span class="bi-en">Acidified KMnO₄</span></td><td>${state.t3Done ? `Warna ungu kekal<span class="bi-en">Purple colour remains</span>` : "—"}</td><td style="color:${state.t3Done ? "#6ee7b7" : "#94a3b8"};">${state.t3Done ? `Warna ungu dinyahwarnakan serta-merta<span class="bi-en">Purple colour decolourised immediately</span>` : "—"}</td></tr>
       `;
 
       lblDropper.setText(
-        "Botol Reagen",
-        state.activeTest === 3 ? "KMnO₄ Berasid (Ungu)" : "Br₂ dlm 1,1,1-trikloroetana",
+        "Reagen / Reagent",
+        state.activeTest === 3 ? "KMnO₄ Berasid / Acidified" : "Br₂ (1,1,1-trikloroetana)",
         state.activeTest === 3 ? "#c084fc" : "#f59e0b"
       );
 
       if (state.activeTest === 1) {
         actionCard.innerHTML = `
-          <h4>Ujian 1: Kejelagaan Nyalaan (Pembakaran dalam Udara)</h4>
-          <p>Tuang 2.0 cm³ <strong>heksana</strong> (Piring A) dan 2.0 cm³ <strong>heksena</strong> (Piring B), nyalakan dengan kayu uji menyala serta pegang kertas turas di atas nyalaan untuk mengumpul jelaga.</p>
+          <h4>Ujian 1: Kejelagaan Nyalaan (Pembakaran dalam Udara)<span class="bi-en">Test 1: Sootiness of Flame (Combustion in Air)</span></h4>
+          <p>Tuang 2.0 cm³ <strong>heksana</strong> (Piring A) dan 2.0 cm³ <strong>heksena</strong> (Piring B), nyalakan dengan kayu uji menyala serta pegang kertas turas di atas nyalaan untuk mengumpul jelaga.<span class="bi-en">Pour 2.0 cm³ of hexane (Dish A) and 2.0 cm³ of hexene (Dish B), ignite with a burning wooden splinter and hold filter paper above the flames to collect soot.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
-            <button type="button" id="a3Pour1Btn" class="a3d-btn a3d-btn-primary" ${state.t1Poured ? "disabled" : ""}>💧 1A. Tuang 2.0 cm³ Heksana &amp; Heksena ke Piring A &amp; B</button>
-            <button type="button" id="a3Ignite1Btn" class="a3d-btn a3d-btn-amber" ${!state.t1Poured || state.t1Lit ? "disabled" : ""}>🔥 1B. Nyalakan dengan Kayu Uji &amp; Pegang Kertas Turas</button>
+            <button type="button" id="a3Pour1Btn" class="a3d-btn a3d-btn-primary" ${state.t1Poured ? "disabled" : ""}><span>💧 1A. Tuang 2.0 cm³ Heksana &amp; Heksena ke Piring A &amp; B <em class="bi-en-inline">Pour 2.0 cm³ Hexane &amp; Hexene into Dishes A &amp; B</em></span></button>
+            <button type="button" id="a3Ignite1Btn" class="a3d-btn a3d-btn-amber" ${!state.t1Poured || state.t1Lit ? "disabled" : ""}><span>🔥 1B. Nyalakan dengan Kayu Uji &amp; Pegang Kertas Turas <em class="bi-en-inline">Ignite with Splinter &amp; Hold Filter Paper</em></span></button>
           </div>
         `;
         actionCard.querySelector("#a3Pour1Btn").addEventListener("click", () => {
@@ -502,7 +502,7 @@
           state.pourAnim = 0.001;
           pourCyl.group.visible = true;
           setCameraPreset("soot");
-          setFeedback("info", "💧 Menuang 2.0 cm³ heksana dan heksena ke dalam Piring Penyejat A dan B...");
+          setFeedback("info", `💧 Menuang 2.0 cm³ heksana dan heksena ke dalam Piring Penyejat A dan B...<span class="bi-en">Pouring 2.0 cm³ of hexane and hexene into Evaporating Dishes A and B...</span>`);
           renderUI();
         });
         actionCard.querySelector("#a3Ignite1Btn").addEventListener("click", () => {
@@ -511,16 +511,16 @@
           splint.group.position.copy(SPLINT_ENTRY);
           splint.group.visible = true;
           setCameraPreset("soot");
-          setFeedback("warn", "🔥 <strong>Menyalakan heksana &amp; heksena dengan kayu uji menyala</strong>, lalu memegang kertas turas di atas kedua-dua nyalaan untuk membandingkan kejelagaan!");
+          setFeedback("warn", `🔥 <strong>Menyalakan heksana &amp; heksena dengan kayu uji menyala</strong>, lalu memegang kertas turas di atas kedua-dua nyalaan untuk membandingkan kejelagaan!<span class="bi-en">Igniting hexane &amp; hexene with a burning wooden splinter, then holding filter paper above both flames to compare sootiness!</span>`);
           renderUI();
         });
       } else if (state.activeTest === 2) {
         actionCard.innerHTML = `
-          <h4>Ujian 2: Tindak Balas dengan Larutan Bromin (Br₂ dlm 1,1,1-trikloroetana)</h4>
-          <p>Tambahkan 2–3 titis larutan bromin dalam 1,1,1-trikloroetana (perang kemerahan) ke dalam 2 cm³ heksana (Tabung A) dan 2 cm³ heksena (Tabung B), kemudian goncangkan.</p>
+          <h4>Ujian 2: Tindak Balas dengan Larutan Bromin (Br₂ dlm 1,1,1-trikloroetana)<span class="bi-en">Test 2: Reaction with Bromine Solution (Br₂ in 1,1,1-trichloroethane)</span></h4>
+          <p>Tambahkan 2–3 titis larutan bromin dalam 1,1,1-trikloroetana (perang kemerahan) ke dalam 2 cm³ heksana (Tabung A) dan 2 cm³ heksena (Tabung B), kemudian goncangkan.<span class="bi-en">Add 2–3 drops of bromine solution in 1,1,1-trichloroethane (reddish-brown) into 2 cm³ of hexane (Tube A) and 2 cm³ of hexene (Tube B), then shake.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
-            <button type="button" id="a3DropBrBtn" class="a3d-btn a3d-btn-amber" ${state.t2Dropped ? "disabled" : ""}>💧 2A. Titis Larutan Br₂ (2–3 Titis) ke Tabung Uji A &amp; B</button>
-            <button type="button" id="a3ShakeBrBtn" class="a3d-btn a3d-btn-primary" ${!state.t2Dropped || state.t2Shaken ? "disabled" : ""}>🤝 2B. Goncang Kedua-dua Tabung Uji</button>
+            <button type="button" id="a3DropBrBtn" class="a3d-btn a3d-btn-amber" ${state.t2Dropped ? "disabled" : ""}><span>💧 2A. Titis Larutan Br₂ (2–3 Titis) ke Tabung Uji A &amp; B <em class="bi-en-inline">Add 2–3 Drops of Br₂ Solution to Tubes A &amp; B</em></span></button>
+            <button type="button" id="a3ShakeBrBtn" class="a3d-btn a3d-btn-primary" ${!state.t2Dropped || state.t2Shaken ? "disabled" : ""}><span>🤝 2B. Goncang Kedua-dua Tabung Uji <em class="bi-en-inline">Shake Both Test Tubes</em></span></button>
           </div>
         `;
         actionCard.querySelector("#a3DropBrBtn").addEventListener("click", () => {
@@ -531,7 +531,7 @@
           state.tubeAColor.setHex(0xb45309); state.tubeAOp = 0.78;
           state.tubeBColor.setHex(0xb45309); state.tubeBOp = 0.78;
           setCameraPreset("rack");
-          setFeedback("info", "💧 Larutan bromin perang kemerahan ditambah ke kedua-dua tabung uji. Klik <strong>Goncang</strong> untuk melihat tindak balas.");
+          setFeedback("info", `💧 Larutan bromin perang kemerahan ditambah ke kedua-dua tabung uji. Klik <strong>Goncang</strong> untuk melihat tindak balas.<span class="bi-en">Reddish-brown bromine solution added to both test tubes. Click Shake to observe the reaction.</span>`);
           renderUI();
         });
         actionCard.querySelector("#a3ShakeBrBtn").addEventListener("click", () => {
@@ -542,16 +542,16 @@
           setCameraPreset("rack");
           state.tubeAColor.setHex(0xb45309); state.tubeAOp = 0.78; // Heksana: kekal perang
           state.tubeBColor.setHex(0xe0f2fe); state.tubeBOp = 0.36; // Heksena: dinyahwarnakan!
-          setFeedback("success", "✅ <strong>Heksena menyahwarnakan larutan bromin serta-merta</strong> (tindak balas penambahan pada C=C: C₆H₁₂ + Br₂ → C₆H₁₂Br₂); <strong>Heksana kekal perang kemerahan</strong>!");
+          setFeedback("success", `✅ <strong>Heksena menyahwarnakan larutan bromin serta-merta</strong> (tindak balas penambahan pada C=C: C₆H₁₂ + Br₂ → C₆H₁₂Br₂); <strong>Heksana kekal perang kemerahan</strong>!<span class="bi-en">Hexene decolourises bromine solution immediately (addition reaction at C=C: C₆H₁₂ + Br₂ → C₆H₁₂Br₂); Hexane remains reddish-brown!</span>`);
           renderUI();
         });
       } else {
         actionCard.innerHTML = `
-          <h4>Ujian 3: Tindak Balas dengan Larutan KMnO₄ Berasid</h4>
-          <p>Tambahkan 2–3 titis larutan kalium manganat(VII) berasid (ungu) ke dalam 2 cm³ heksana (Tabung A) dan 2 cm³ heksena (Tabung B), kemudian goncangkan.</p>
+          <h4>Ujian 3: Tindak Balas dengan Larutan KMnO₄ Berasid<span class="bi-en">Test 3: Reaction with Acidified KMnO₄ Solution</span></h4>
+          <p>Tambahkan 2–3 titis larutan kalium manganat(VII) berasid (ungu) ke dalam 2 cm³ heksana (Tabung A) dan 2 cm³ heksena (Tabung B), kemudian goncangkan.<span class="bi-en">Add 2–3 drops of acidified potassium manganate(VII) solution (purple) into 2 cm³ of hexane (Tube A) and 2 cm³ of hexene (Tube B), then shake.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
-            <button type="button" id="a3DropKmBtn" class="a3d-btn a3d-btn-blue" ${state.t3Dropped ? "disabled" : ""}>💧 3A. Titis KMnO₄ Berasid (2–3 Titis) ke Tabung Uji A &amp; B</button>
-            <button type="button" id="a3ShakeKmBtn" class="a3d-btn a3d-btn-primary" ${!state.t3Dropped || state.t3Shaken ? "disabled" : ""}>🤝 3B. Goncang Kedua-dua Tabung Uji</button>
+            <button type="button" id="a3DropKmBtn" class="a3d-btn a3d-btn-blue" ${state.t3Dropped ? "disabled" : ""}><span>💧 3A. Titis KMnO₄ Berasid (2–3 Titis) ke Tabung Uji A &amp; B <em class="bi-en-inline">Add 2–3 Drops of Acidified KMnO₄ to Tubes A &amp; B</em></span></button>
+            <button type="button" id="a3ShakeKmBtn" class="a3d-btn a3d-btn-primary" ${!state.t3Dropped || state.t3Shaken ? "disabled" : ""}><span>🤝 3B. Goncang Kedua-dua Tabung Uji <em class="bi-en-inline">Shake Both Test Tubes</em></span></button>
           </div>
         `;
         actionCard.querySelector("#a3DropKmBtn").addEventListener("click", () => {
@@ -562,7 +562,7 @@
           state.tubeAColor.setHex(0x7e22ce); state.tubeAOp = 0.84;
           state.tubeBColor.setHex(0x7e22ce); state.tubeBOp = 0.84;
           setCameraPreset("rack");
-          setFeedback("info", "💧 Larutan KMnO₄ berasid ungu ditambah. Klik <strong>Goncang</strong> untuk melihat hasil tindak balas pengoksidaan.");
+          setFeedback("info", `💧 Larutan KMnO₄ berasid ungu ditambah. Klik <strong>Goncang</strong> untuk melihat hasil tindak balas pengoksidaan.<span class="bi-en">Purple acidified KMnO₄ solution added. Click Shake to observe the oxidation reaction.</span>`);
           renderUI();
         });
         actionCard.querySelector("#a3ShakeKmBtn").addEventListener("click", () => {
@@ -573,7 +573,7 @@
           setCameraPreset("rack");
           state.tubeAColor.setHex(0x7e22ce); state.tubeAOp = 0.84; // Heksana: ungu kekal
           state.tubeBColor.setHex(0xe0f2fe); state.tubeBOp = 0.36; // Heksena: ungu dinyahwarnakan!
-          setFeedback("success", "✅ <strong>Heksena menyahwarnakan larutan KMnO₄ berasid serta-merta</strong> (membentuk diol C₆H₁₂(OH)₂); <strong>Heksana kekal ungu</strong>!");
+          setFeedback("success", `✅ <strong>Heksena menyahwarnakan larutan KMnO₄ berasid serta-merta</strong> (membentuk diol C₆H₁₂(OH)₂); <strong>Heksana kekal ungu</strong>!<span class="bi-en">Hexene decolourises acidified KMnO₄ solution immediately (forming diol C₆H₁₂(OH)₂); Hexane remains purple!</span>`);
           renderUI();
         });
       }
@@ -581,13 +581,13 @@
       if (state.t1Done && state.t2Done && state.t3Done) {
         summarySlot.innerHTML = `
           <div class="a3d-summary">
-            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.96rem;">✅ Rumusan Pasca-Makmal: Alkana (Heksana) vs Alkena (Heksena)</h4>
+            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.96rem;">✅ Rumusan Pasca-Makmal: Alkana (Heksana) vs Alkena (Heksena)<span class="bi-en">Post-Lab Summary: Alkane (Hexane) vs Alkene (Hexene)</span></h4>
             <table class="a3d-table">
-              <thead><tr><th>Ujian</th><th>Heksana, C₆H₁₄ (Alkana Tepu)</th><th>Heksena, C₆H₁₂ (Alkena Tak Tepu)</th><th>Persamaan Kimia &amp; Pengiraan</th></tr></thead>
+              <thead><tr><th>Ujian<span class="bi-en">Test</span></th><th>Heksana, C₆H₁₄ (Alkana Tepu)<span class="bi-en">Hexane, C₆H₁₄ (Saturated Alkane)</span></th><th>Heksena, C₆H₁₂ (Alkena Tak Tepu)<span class="bi-en">Hexene, C₆H₁₂ (Unsaturated Alkene)</span></th><th>Persamaan Kimia &amp; Pengiraan<span class="bi-en">Chemical Equation &amp; Calculation</span></th></tr></thead>
               <tbody>
-                <tr><td><strong>Kejelagaan Nyalaan</strong></td><td>Nyalaan kuning, <strong>kurang jelaga</strong> (% C lebih rendah).</td><td>Nyalaan sangat kuning &amp; <strong>lebih berjelaga</strong> (% C lebih tinggi).</td><td style="font-family:'JetBrains Mono',monospace;">%C(C₆H₁₄) = 72/86 × 100% = <strong>83.7%</strong><br/>%C(C₆H₁₂) = 72/84 × 100% = <strong>85.7%</strong></td></tr>
-                <tr><td><strong>Air Bromin (Br₂)</strong></td><td>Warna perang kemerahan kekal (tiada C=C).</td><td>Warna perang kemerahan <strong>dinyahwarnakan</strong>.</td><td style="font-family:'JetBrains Mono',monospace;">C₆H₁₂ + Br₂ → C₆H₁₂Br₂ (Penambahan)</td></tr>
-                <tr><td><strong>KMnO₄ Berasid</strong></td><td>Warna ungu kekal (tiada tindak balas).</td><td>Warna ungu <strong>dinyahwarnakan</strong> menjadi tidak berwarna.</td><td style="font-family:'JetBrains Mono',monospace;">C₆H₁₂ + H₂O + [O] → C₆H₁₂(OH)₂ (Pengoksidaan)</td></tr>
+                <tr><td><strong>Kejelagaan Nyalaan</strong><span class="bi-en">Sootiness of Flame</span></td><td>Nyalaan kuning, <strong>kurang jelaga</strong> (% C lebih rendah).<span class="bi-en">Yellow flame, less soot (lower % of C).</span></td><td>Nyalaan sangat kuning &amp; <strong>lebih berjelaga</strong> (% C lebih tinggi).<span class="bi-en">Very yellow &amp; sootier flame (higher % of C).</span></td><td style="font-family:'JetBrains Mono',monospace;">%C(C₆H₁₄) = 72/86 × 100% = <strong>83.7%</strong><br/>%C(C₆H₁₂) = 72/84 × 100% = <strong>85.7%</strong></td></tr>
+                <tr><td><strong>Air Bromin (Br₂)</strong><span class="bi-en">Bromine Solution (Br₂)</span></td><td>Warna perang kemerahan kekal (tiada C=C).<span class="bi-en">Reddish-brown colour remains (no C=C bond).</span></td><td>Warna perang kemerahan <strong>dinyahwarnakan</strong>.<span class="bi-en">Reddish-brown colour is decolourised.</span></td><td style="font-family:'JetBrains Mono',monospace;">C₆H₁₂ + Br₂ → C₆H₁₂Br₂ (Penambahan / Addition)</td></tr>
+                <tr><td><strong>KMnO₄ Berasid</strong><span class="bi-en">Acidified KMnO₄</span></td><td>Warna ungu kekal (tiada tindak balas).<span class="bi-en">Purple colour remains (no reaction).</span></td><td>Warna ungu <strong>dinyahwarnakan</strong> menjadi tidak berwarna.<span class="bi-en">Purple colour decolourised to colourless.</span></td><td style="font-family:'JetBrains Mono',monospace;">C₆H₁₂ + H₂O + [O] → C₆H₁₂(OH)₂ (Pengoksidaan / Oxidation)</td></tr>
               </tbody>
             </table>
           </div>
@@ -632,7 +632,7 @@
       fallingDrop.visible = false;
       state.tubeAColor.setHex(0xe0f2fe); state.tubeBColor.setHex(0xe0f2fe); state.tubeAOp = 0.38; state.tubeBOp = 0.38;
       setCameraPreset("overview");
-      setFeedback("info", "🔬 Mulakan dengan <strong>Ujian 1 (Kejelagaan)</strong>, diikuti Ujian 2 (Br₂) dan Ujian 3 (KMnO₄).");
+      setFeedback("info", `🔬 Mulakan dengan <strong>Ujian 1 (Kejelagaan)</strong>, diikuti Ujian 2 (Br₂) dan Ujian 3 (KMnO₄).<span class="bi-en">Start with Test 1 (Sootiness), followed by Test 2 (Br₂) and Test 3 (KMnO₄).</span>`);
       renderUI();
     });
 
@@ -728,7 +728,7 @@
         if (flameB.visible) flameB.scale.set(1 + Math.cos(elapsed * 24) * 0.1, 1 + Math.sin(elapsed * 30) * 0.16, 1);
         if (state.t1BurnProg >= 1 && !state.t1Done) {
           state.t1Done = true;
-          setFeedback("warn", "🔥 <strong>Heksena membakar dengan nyalaan lebih berjelaga!</strong> Perhatikan jelaga hitam tebal pada kertas turas B berbanding A (peratus karbon heksena 85.7% > heksana 83.7%).");
+          setFeedback("warn", `🔥 <strong>Heksena membakar dengan nyalaan lebih berjelaga!</strong> Perhatikan jelaga hitam tebal pada kertas turas B berbanding A (peratus karbon heksena 85.7% &gt; heksana 83.7%).<span class="bi-en">Hexene burns with a sootier flame! Observe the thick black soot on filter paper B compared to A (percentage of carbon in hexene 85.7% &gt; hexane 83.7%).</span>`);
           renderUI();
         }
       } else {
@@ -802,7 +802,7 @@
     if (ro) ro.observe(stageWrap);
     window.addEventListener("resize", onResize);
 
-    setFeedback("info", "🔥 Mulakan <strong>Ujian 1 (Kejelagaan)</strong>: Tuang heksana &amp; heksena ke dalam Piring Penyejat A &amp; B.");
+    setFeedback("info", `🔥 Mulakan <strong>Ujian 1 (Kejelagaan)</strong>: Tuang heksana &amp; heksena ke dalam Piring Penyejat A &amp; B.<span class="bi-en">Start Test 1 (Sootiness): Pour hexane &amp; hexene into Evaporating Dishes A &amp; B.</span>`);
     renderUI();
     rafId = requestAnimationFrame(animate);
 

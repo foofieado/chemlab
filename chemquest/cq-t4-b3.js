@@ -11,40 +11,40 @@
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SarawakSet-02-02",
-      slot: "ChemQuest 2025 • 3.1 Jisim Atom Relatif dan Jisim Molekul Relatif",
-      question: "Manakah antara pernyataan yang berikut adalah sebab karbon-12 telah dipilih sebagai rujukan piawai untuk jisim atom relatif dan jisim molekul relatif?",
+      slot: "ChemQuest 2025 • 3.1 Jisim Atom Relatif dan Jisim Molekul Relatif§§ChemQuest 2025 • 3.1 Relative Atomic Mass and Relative Molecular Mass",
+      question: "Manakah antara pernyataan yang berikut adalah sebab karbon-12 telah dipilih sebagai rujukan piawai untuk jisim atom relatif dan jisim molekul relatif?§§Which of the following statements is the reason why carbon-12 was chosen as the standard reference for relative atomic mass and relative molecular mass?",
       options: [
-        "Karbon mempunyai tiga isotop.",
-        "Karbon merupakan unsur bukan logam.",
-        "Karbon adalah pepejal dan lebih senang dikendalikan.",
-        "Karbon terletak dalam Kumpulan 14 dalam Jadual Berkala Unsur."
+        "Karbon mempunyai tiga isotop.§§Carbon has three isotopes.",
+        "Karbon merupakan unsur bukan logam.§§Carbon is a non-metal element.",
+        "Karbon adalah pepejal dan lebih senang dikendalikan.§§Carbon is a solid and easier to handle.",
+        "Karbon terletak dalam Kumpulan 14 dalam Jadual Berkala Unsur.§§Carbon is located in Group 14 in the Periodic Table of Elements."
       ],
       correctIndex: 2,
-      explanation: "Karbon-12 dipilih sebagai piawai rujukan kerana ia wujud sebagai pepejal pada suhu bilik sehingga mudah dikendalikan, mudah bergabung dengan unsur lain, dan banyak didapati secara semula jadi."
+      explanation: "Karbon-12 dipilih sebagai piawai rujukan kerana ia wujud sebagai pepejal pada suhu bilik sehingga mudah dikendalikan, mudah bergabung dengan unsur lain, dan banyak didapati secara semula jadi.§§Carbon-12 was chosen as the reference standard because it exists as a solid at room temperature making it easy to handle, combines easily with other elements, and is abundant in nature."
     },
     {
       id: "cq25-t4-b3-02",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Kedah-11",
-      slot: "ChemQuest 2025 • 3.1 Jisim Atom Relatif dan Jisim Molekul Relatif",
-      question: "Jisim atom relatif suatu unsur ialah bilangan kali jisim satu...",
+      slot: "ChemQuest 2025 • 3.1 Jisim Atom Relatif dan Jisim Molekul Relatif§§ChemQuest 2025 • 3.1 Relative Atomic Mass and Relative Molecular Mass",
+      question: "Jisim atom relatif suatu unsur ialah bilangan kali jisim satu...§§The relative atomic mass of an element is the number of times the mass of one...",
       options: [
-        "atom unsur lebih besar daripada jisim satu atom karbon-12",
-        "atom unsur lebih besar daripada jisim satu atom oksigen",
-        "atom unsur lebih besar daripada 1/12 jisim satu atom karbon-12",
-        "molekul unsur lebih besar daripada 1/12 jisim satu atom karbon-12"
+        "atom unsur lebih besar daripada jisim satu atom karbon-12§§atom of the element is heavier than the mass of one carbon-12 atom",
+        "atom unsur lebih besar daripada jisim satu atom oksigen§§atom of the element is heavier than the mass of one oxygen atom",
+        "atom unsur lebih besar daripada 1/12 jisim satu atom karbon-12§§atom of the element is heavier than 1/12 of the mass of one carbon-12 atom",
+        "molekul unsur lebih besar daripada 1/12 jisim satu atom karbon-12§§molecule of the element is heavier than 1/12 of the mass of one carbon-12 atom"
       ],
       correctIndex: 2,
-      explanation: "Jisim atom relatif (JAR) suatu unsur ditakrifkan sebagai jisim purata satu atom unsur berbanding dengan 1/12 daripada jisim satu atom karbon-12."
+      explanation: "Jisim atom relatif (JAR) suatu unsur ditakrifkan sebagai jisim purata satu atom unsur berbanding dengan 1/12 daripada jisim satu atom karbon-12.§§The relative atomic mass (RAM) of an element is defined as the average mass of one atom of the element compared to 1/12 of the mass of one carbon-12 atom."
     },
     {
       id: "cq25-t4-b3-03",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SarawakSet-01-03",
-      slot: "ChemQuest 2025 • 3.1 Jisim Atom Relatif dan Jisim Molekul Relatif",
-      question: "Satu atom unsur Y adalah empat kali lebih berat daripada 1/12 jisim satu atom karbon-12. Apakah jisim atom relatif bagi unsur Y?",
+      slot: "ChemQuest 2025 • 3.1 Jisim Atom Relatif dan Jisim Molekul Relatif§§ChemQuest 2025 • 3.1 Relative Atomic Mass and Relative Molecular Mass",
+      question: "Satu atom unsur Y adalah empat kali lebih berat daripada 1/12 jisim satu atom karbon-12. Apakah jisim atom relatif bagi unsur Y?§§One atom of element Y is four times heavier than 1/12 of the mass of one carbon-12 atom. What is the relative atomic mass of element Y?",
       options: [
         "4",
         "16",
@@ -52,15 +52,15 @@
         "48"
       ],
       correctIndex: 0,
-      explanation: "JAR unsur Y = (Jisim satu atom Y) ÷ (1/12 × jisim satu atom karbon-12) = [4 × (1/12 jisim karbon-12)] ÷ (1/12 jisim karbon-12) = 4."
+      explanation: "JAR unsur Y = (Jisim satu atom Y) ÷ (1/12 × jisim satu atom karbon-12) = [4 × (1/12 jisim karbon-12)] ÷ (1/12 jisim karbon-12) = 4.§§RAM of element Y = (Mass of one atom of Y) ÷ (1/12 × mass of one carbon-12 atom) = [4 × (1/12 mass of carbon-12)] ÷ (1/12 mass of carbon-12) = 4."
     },
     {
       id: "cq25-t4-b3-04",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SarawakSet-02-30",
-      slot: "ChemQuest 2025 • 3.1 Jisim Atom Relatif dan Jisim Molekul Relatif",
-      question: "Jisim molekul relatif bagi ammonium sulfat, (NH₄)₂SO₄ adalah tiga kali ganda lebih berat daripada karbon dioksida. Apakah jisim atom relatif bagi sulfur dalam ammonium sulfat?\n[Jisim atom relatif: H = 1, C = 12, N = 14, O = 16]",
+      slot: "ChemQuest 2025 • 3.1 Jisim Atom Relatif dan Jisim Molekul Relatif§§ChemQuest 2025 • 3.1 Relative Atomic Mass and Relative Molecular Mass",
+      question: "Jisim molekul relatif bagi ammonium sulfat, (NH₄)₂SO₄ adalah tiga kali ganda lebih berat daripada karbon dioksida. Apakah jisim atom relatif bagi sulfur dalam ammonium sulfat?§§The relative molecular mass of ammonium sulphate, (NH₄)₂SO₄ is three times heavier than carbon dioxide. What is the relative atomic mass of sulphur in ammonium sulphate?\n[Jisim atom relatif: H = 1, C = 12, N = 14, O = 16]§§[Relative atomic mass: H = 1, C = 12, N = 14, O = 16]",
       options: [
         "32",
         "40",
@@ -68,15 +68,15 @@
         "64"
       ],
       correctIndex: 0,
-      explanation: "JMR CO₂ = 12 + 2(16) = 44.\nJMR (NH₄)₂SO₄ = 3 × 44 = 132.\n2(14 + 4×1) + S + 4(16) = 132 → 36 + S + 64 = 132 → S = 132 − 100 = 32."
+      explanation: "JMR CO₂ = 12 + 2(16) = 44.§§RMM of CO₂ = 12 + 2(16) = 44.\nJMR (NH₄)₂SO₄ = 3 × 44 = 132.§§RMM of (NH₄)₂SO₄ = 3 × 44 = 132.\n2(14 + 4×1) + S + 4(16) = 132 → 36 + S + 64 = 132 → S = 132 − 100 = 32."
     },
     {
       id: "cq25-t4-b3-05",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-MRSM-17",
-      slot: "ChemQuest 2025 • 3.1 Jisim Atom Relatif dan Jisim Molekul Relatif",
-      question: "Rajah 5 menunjukkan perbandingan jisim atom ferum dengan atom nitrogen.",
+      slot: "ChemQuest 2025 • 3.1 Jisim Atom Relatif dan Jisim Molekul Relatif§§ChemQuest 2025 • 3.1 Relative Atomic Mass and Relative Molecular Mass",
+      question: "Rajah 5 menunjukkan perbandingan jisim atom ferum dengan atom nitrogen.§§Diagram 5 shows the comparison of the mass of an iron atom with nitrogen atoms.",
       svg: `<svg viewBox="0 0 420 150" class="cq-svg" role="img" aria-label="Perbandingan jisim 1 atom Fe dengan 4 atom N pada neraca seimbang">
         <rect x="0" y="0" width="420" height="150" rx="10" fill="#ffffff"/>
         <!-- Tapak tuas seimbang -->
@@ -96,39 +96,39 @@
         <circle cx="326" cy="52" r="17" fill="#f8fafc" stroke="#0f172a" stroke-width="1.8"/>
         <text x="326" y="57" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">N</text>
       </svg>`,
-      questionAfter: "Antara berikut, manakah yang dapat menggantikan atom nitrogen, N?\n[Jisim atom relatif: Li = 7, N = 14, Mg = 24, Si = 28, S = 32]\nI  2 atom silikon\nII  3 atom magnesium\nIII  4 atom sulfur\nIV  8 atom litium",
+      questionAfter: "Antara berikut, manakah yang dapat menggantikan atom nitrogen, N?§§Which of the following can replace the nitrogen atoms, N?\n[Jisim atom relatif: Li = 7, N = 14, Mg = 24, Si = 28, S = 32]§§[Relative atomic mass: Li = 7, N = 14, Mg = 24, Si = 28, S = 32]\nI  2 atom silikon§§I  2 silicon atoms\nII  3 atom magnesium§§II  3 magnesium atoms\nIII  4 atom sulfur§§III  4 sulphur atoms\nIV  8 atom litium§§IV  8 lithium atoms",
       options: [
-        "I dan II",
-        "I dan IV",
-        "II dan III",
-        "III dan IV"
+        "I dan II§§I and II",
+        "I dan IV§§I and IV",
+        "II dan III§§II and III",
+        "III dan IV§§III and IV"
       ],
       correctIndex: 1,
-      explanation: "Jisim 1 atom Fe = jisim 4 atom N = 4 × 14 = 56.\nSemak pilihan:\n• I: 2 atom Si = 2 × 28 = 56 (Betul)\n• II: 3 atom Mg = 3 × 24 = 72 (Salah)\n• III: 4 atom S = 4 × 32 = 128 (Salah)\n• IV: 8 atom Li = 8 × 7 = 56 (Betul)\nMaka jawapannya ialah I dan IV."
+      explanation: "Jisim 1 atom Fe = jisim 4 atom N = 4 × 14 = 56.§§Mass of 1 Fe atom = mass of 4 N atoms = 4 × 14 = 56.\nSemak pilihan:§§Check the options:\n• I: 2 atom Si = 2 × 28 = 56 (Betul)§§• I: 2 Si atoms = 2 × 28 = 56 (Correct)\n• II: 3 atom Mg = 3 × 24 = 72 (Salah)§§• II: 3 Mg atoms = 3 × 24 = 72 (Incorrect)\n• III: 4 atom S = 4 × 32 = 128 (Salah)§§• III: 4 S atoms = 4 × 32 = 128 (Incorrect)\n• IV: 8 atom Li = 8 × 7 = 56 (Betul)§§• IV: 8 Li atoms = 8 × 7 = 56 (Correct)\nMaka jawapannya ialah I dan IV.§§Hence, the answer is I and IV."
     },
     {
       id: "cq25-t4-b3-06",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Perlis-02",
-      slot: "ChemQuest 2025 • 3.2 Konsep Mol",
-      question: "Apakah yang dimaksudkan dengan pemalar Avogadro?",
+      slot: "ChemQuest 2025 • 3.2 Konsep Mol§§ChemQuest 2025 • 3.2 Mole Concept",
+      question: "Apakah yang dimaksudkan dengan pemalar Avogadro?§§What is meant by Avogadro constant?",
       options: [
-        "Bilangan zarah dalam satu mol bahan",
-        "Tekanan bagi satu mol bahan",
-        "Isi padu yang dipenuhi oleh satu mol gas",
-        "Jisim bagi satu mol bahan"
+        "Bilangan zarah dalam satu mol bahan§§The number of particles in one mole of a substance",
+        "Tekanan bagi satu mol bahan§§The pressure of one mole of a substance",
+        "Isi padu yang dipenuhi oleh satu mol gas§§The volume occupied by one mole of a gas",
+        "Jisim bagi satu mol bahan§§The mass of one mole of a substance"
       ],
       correctIndex: 0,
-      explanation: "Pemalar Avogadro (Nₐ = 6.02 × 10²³ mol⁻¹) ialah bilangan zarah (atom, molekul atau ion) yang terkandung di dalam satu mol sesuatu bahan."
+      explanation: "Pemalar Avogadro (Nₐ = 6.02 × 10²³ mol⁻¹) ialah bilangan zarah (atom, molekul atau ion) yang terkandung di dalam satu mol sesuatu bahan.§§Avogadro constant (Nₐ = 6.02 × 10²³ mol⁻¹) is the number of particles (atoms, molecules or ions) contained in one mole of a substance."
     },
     {
       id: "cq25-t4-b3-07",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-JUJ-Set01-17",
-      slot: "ChemQuest 2025 • 3.2 Konsep Mol",
-      question: "Sebatian ion aluminium oksida mempunyai formula Al₂O₃. Berapakah bilangan ion yang terdapat dalam 1 mol sebatian itu?\n[Pemalar Avogadro = 6.02 × 10²³ mol⁻¹]",
+      slot: "ChemQuest 2025 • 3.2 Konsep Mol§§ChemQuest 2025 • 3.2 Mole Concept",
+      question: "Sebatian ion aluminium oksida mempunyai formula Al₂O₃. Berapakah bilangan ion yang terdapat dalam 1 mol sebatian itu?§§The ionic compound aluminium oxide has the formula Al₂O₃. How many ions are present in 1 mole of the compound?\n[Pemalar Avogadro = 6.02 × 10²³ mol⁻¹]§§[Avogadro constant = 6.02 × 10²³ mol⁻¹]",
       options: [
         "1 × 6.02 × 10²³",
         "1 × 6.02 × 10²³ × 2",
@@ -136,15 +136,15 @@
         "1 × 6.02 × 10²³ × 3"
       ],
       correctIndex: 2,
-      explanation: "Satu unit formula Al₂O₃ mengandungi 2 ion Al³⁺ dan 3 ion O²⁻, iaitu jumlah 5 ion.\nBilangan ion dalam 1 mol Al₂O₃ = 1 × 6.02 × 10²³ × 5."
+      explanation: "Satu unit formula Al₂O₃ mengandungi 2 ion Al³⁺ dan 3 ion O²⁻, iaitu jumlah 5 ion.§§One formula unit of Al₂O₃ contains 2 Al³⁺ ions and 3 O²⁻ ions, making a total of 5 ions.\nBilangan ion dalam 1 mol Al₂O₃ = 1 × 6.02 × 10²³ × 5.§§Number of ions in 1 mol of Al₂O₃ = 1 × 6.02 × 10²³ × 5."
     },
     {
       id: "cq25-t4-b3-08",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SarawakSet-02-10",
-      slot: "ChemQuest 2025 • 3.2 Konsep Mol",
-      question: "Suatu sampel klorin mengandungi 7.224 × 10²⁴ atom. Berapakah bilangan mol molekul klorin?\n[Pemalar Avogadro = 6.02 × 10²³ mol⁻¹]",
+      slot: "ChemQuest 2025 • 3.2 Konsep Mol§§ChemQuest 2025 • 3.2 Mole Concept",
+      question: "Suatu sampel klorin mengandungi 7.224 × 10²⁴ atom. Berapakah bilangan mol molekul klorin?§§A sample of chlorine contains 7.224 × 10²⁴ atoms. What is the number of moles of chlorine molecules?\n[Pemalar Avogadro = 6.02 × 10²³ mol⁻¹]§§[Avogadro constant = 6.02 × 10²³ mol⁻¹]",
       options: [
         "2",
         "3",
@@ -152,63 +152,63 @@
         "12"
       ],
       correctIndex: 2,
-      explanation: "Bilangan mol atom Cl = (7.224 × 10²⁴) ÷ (6.02 × 10²³) = 12 mol atom Cl.\nKlorin wujud sebagai molekul dwiatom Cl₂ (2 atom per molekul).\nBilangan mol molekul Cl₂ = 12 ÷ 2 = 6 mol."
+      explanation: "Bilangan mol atom Cl = (7.224 × 10²⁴) ÷ (6.02 × 10²³) = 12 mol atom Cl.§§Number of moles of Cl atoms = (7.224 × 10²⁴) ÷ (6.02 × 10²³) = 12 mol of Cl atoms.\nKlorin wujud sebagai molekul dwiatom Cl₂ (2 atom per molekul).§§Chlorine exists as diatomic molecules Cl₂ (2 atoms per molecule).\nBilangan mol molekul Cl₂ = 12 ÷ 2 = 6 mol.§§Number of moles of Cl₂ molecules = 12 ÷ 2 = 6 mol."
     },
     {
       id: "cq25-t4-b3-09",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Terengganu-17",
-      slot: "ChemQuest 2025 • 3.2 Konsep Mol",
-      question: "Antara zarah yang berikut, yang manakah bersamaan dengan 1 mol?\n[Jisim atom relatif: H = 1; Pemalar Avogadro, Nₐ = 6.02 × 10²³ mol⁻¹]",
+      slot: "ChemQuest 2025 • 3.2 Konsep Mol§§ChemQuest 2025 • 3.2 Mole Concept",
+      question: "Antara zarah yang berikut, yang manakah bersamaan dengan 1 mol?§§Which of the following particles is equal to 1 mole?\n[Jisim atom relatif: H = 1; Pemalar Avogadro, Nₐ = 6.02 × 10²³ mol⁻¹]§§[Relative atomic mass: H = 1; Avogadro constant, Nₐ = 6.02 × 10²³ mol⁻¹]",
       options: [
-        "6.02 × 10²³ molekul hidrogen dalam gas hidrogen",
-        "6.02 × 10²³ atom hidrogen dalam gas hidrogen",
-        "Bilangan molekul dalam 1 g gas hidrogen",
-        "Bilangan atom dalam 1 g gas hidrogen"
+        "6.02 × 10²³ molekul hidrogen dalam gas hidrogen§§6.02 × 10²³ hydrogen molecules in hydrogen gas",
+        "6.02 × 10²³ atom hidrogen dalam gas hidrogen§§6.02 × 10²³ hydrogen atoms in hydrogen gas",
+        "Bilangan molekul dalam 1 g gas hidrogen§§Number of molecules in 1 g of hydrogen gas",
+        "Bilangan atom dalam 1 g gas hidrogen§§Number of atoms in 1 g of hydrogen gas"
       ],
       correctIndex: 0,
-      explanation: "Gas hidrogen terdiri daripada molekul dwiatom H₂. Maka 1 mol gas hidrogen mengandungi tepat 6.02 × 10²³ molekul hidrogen (H₂). 1 g gas H₂ hanya bersamaan dengan 0.5 mol molekul H₂."
+      explanation: "Gas hidrogen terdiri daripada molekul dwiatom H₂. Maka 1 mol gas hidrogen mengandungi tepat 6.02 × 10²³ molekul hidrogen (H₂). 1 g gas H₂ hanya bersamaan dengan 0.5 mol molekul H₂.§§Hydrogen gas consists of diatomic H₂ molecules. Thus, 1 mol of hydrogen gas contains exactly 6.02 × 10²³ hydrogen molecules (H₂). 1 g of H₂ gas is only equivalent to 0.5 mol of H₂ molecules."
     },
     {
       id: "cq25-t4-b3-10",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-MRSM-02",
-      slot: "ChemQuest 2025 • 3.2 Konsep Mol",
-      question: "Antara pernyataan berikut, yang manakah benar bagi 0.5 mol gas oksigen?\n[Jisim atom relatif: O = 16; Pemalar Avogadro = 6.02 × 10²³ mol⁻¹; Isi padu molar gas pada keadaan bilik = 24 dm³ mol⁻¹]",
+      slot: "ChemQuest 2025 • 3.2 Konsep Mol§§ChemQuest 2025 • 3.2 Mole Concept",
+      question: "Antara pernyataan berikut, yang manakah benar bagi 0.5 mol gas oksigen?§§Which of the following statements is true for 0.5 mole of oxygen gas?\n[Jisim atom relatif: O = 16; Pemalar Avogadro = 6.02 × 10²³ mol⁻¹; Isi padu molar gas pada keadaan bilik = 24 dm³ mol⁻¹]§§[Relative atomic mass: O = 16; Avogadro constant = 6.02 × 10²³ mol⁻¹; Molar volume of gas at room conditions = 24 dm³ mol⁻¹]",
       options: [
-        "Jisim molekul relatif ialah 16",
-        "Bilangan molekul adalah 6.02 × 10²³",
-        "Menempati isi padu 24 cm³ pada keadaan bilik",
-        "Mempunyai bilangan atom yang sama dengan satu mol gas helium"
+        "Jisim molekul relatif ialah 16§§The relative molecular mass is 16",
+        "Bilangan molekul adalah 6.02 × 10²³§§The number of molecules is 6.02 × 10²³",
+        "Menempati isi padu 24 cm³ pada keadaan bilik§§Occupies a volume of 24 cm³ at room conditions",
+        "Mempunyai bilangan atom yang sama dengan satu mol gas helium§§Has the same number of atoms as one mole of helium gas"
       ],
       correctIndex: 3,
-      explanation: "Gas oksigen ialah molekul dwiatom O₂ (JMR = 32).\n• 0.5 mol O₂ mengandungi 0.5 × 2 = 1.0 mol atom O (6.02 × 10²³ atom).\n• 1 mol gas helium (monoatom, He) juga mengandungi 1.0 mol atom He (6.02 × 10²³ atom).\nIsi padunya pada keadaan bilik ialah 0.5 × 24 = 12 dm³ dan bilangan molekulnya ialah 3.01 × 10²³."
+      explanation: "Gas oksigen ialah molekul dwiatom O₂ (JMR = 32).§§Oxygen gas is a diatomic molecule O₂ (RMM = 32).\n• 0.5 mol O₂ mengandungi 0.5 × 2 = 1.0 mol atom O (6.02 × 10²³ atom).§§• 0.5 mol of O₂ contains 0.5 × 2 = 1.0 mol of O atoms (6.02 × 10²³ atoms).\n• 1 mol gas helium (monoatom, He) juga mengandungi 1.0 mol atom He (6.02 × 10²³ atom).§§• 1 mol of helium gas (monoatomic, He) also contains 1.0 mol of He atoms (6.02 × 10²³ atoms).\nIsi padunya pada keadaan bilik ialah 0.5 × 24 = 12 dm³ dan bilangan molekulnya ialah 3.01 × 10²³.§§Its volume at room conditions is 0.5 × 24 = 12 dm³ and its number of molecules is 3.01 × 10²³."
     },
     {
       id: "cq25-t4-b3-11",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Pahang-17",
-      slot: "ChemQuest 2025 • 3.2 Konsep Mol",
-      question: "Antara yang berikut, yang manakah mempunyai bilangan atom yang sama dengan 0.5 mol helium?",
+      slot: "ChemQuest 2025 • 3.2 Konsep Mol§§ChemQuest 2025 • 3.2 Mole Concept",
+      question: "Antara yang berikut, yang manakah mempunyai bilangan atom yang sama dengan 0.5 mol helium?§§Which of the following has the same number of atoms as 0.5 mole of helium?",
       options: [
-        "0.1 mol metana, CH₄",
-        "0.1 mol metanol, CH₃OH",
-        "0.1 mol sulfur trioksida, SO₃",
-        "0.1 mol karbon dioksida, CO₂"
+        "0.1 mol metana, CH₄§§0.1 mol methane, CH₄",
+        "0.1 mol metanol, CH₃OH§§0.1 mol methanol, CH₃OH",
+        "0.1 mol sulfur trioksida, SO₃§§0.1 mol sulphur trioxide, SO₃",
+        "0.1 mol karbon dioksida, CO₂§§0.1 mol carbon dioxide, CO₂"
       ],
       correctIndex: 0,
-      explanation: "0.5 mol helium (monoatom, He) mengandungi 0.5 mol atom.\n• A: 0.1 mol CH₄ (5 atom/molekul) → 0.1 × 5 = 0.5 mol atom (Sama!).\n• B: 0.1 mol CH₃OH (6 atom/molekul) → 0.6 mol atom.\n• C: 0.1 mol SO₃ (4 atom/molekul) → 0.4 mol atom.\n• D: 0.1 mol CO₂ (3 atom/molekul) → 0.3 mol atom."
+      explanation: "0.5 mol helium (monoatom, He) mengandungi 0.5 mol atom.§§0.5 mol of helium (monoatomic, He) contains 0.5 mol of atoms.\n• A: 0.1 mol CH₄ (5 atom/molekul) → 0.1 × 5 = 0.5 mol atom (Sama!).§§• A: 0.1 mol CH₄ (5 atoms/molecule) → 0.1 × 5 = 0.5 mol of atoms (Same!).\n• B: 0.1 mol CH₃OH (6 atom/molekul) → 0.6 mol atom.§§• B: 0.1 mol CH₃OH (6 atoms/molecule) → 0.6 mol of atoms.\n• C: 0.1 mol SO₃ (4 atom/molekul) → 0.4 mol atom.§§• C: 0.1 mol SO₃ (4 atoms/molecule) → 0.4 mol of atoms.\n• D: 0.1 mol CO₂ (3 atom/molekul) → 0.3 mol atom.§§• D: 0.1 mol CO₂ (3 atoms/molecule) → 0.3 mol of atoms."
     },
     {
       id: "cq25-t4-b3-12",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-KL-18",
-      slot: "ChemQuest 2025 • 3.2 Konsep Mol",
-      question: "Berapakah jisim sulfur di dalam 3.45 × 10²² molekul sulfur dioksida, SO₂?\n[Jisim atom relatif: O = 16, S = 32; Nₐ = 6.02 × 10²³ mol⁻¹]",
+      slot: "ChemQuest 2025 • 3.2 Konsep Mol§§ChemQuest 2025 • 3.2 Mole Concept",
+      question: "Berapakah jisim sulfur di dalam 3.45 × 10²² molekul sulfur dioksida, SO₂?§§What is the mass of sulphur in 3.45 × 10²² molecules of sulphur dioxide, SO₂?\n[Jisim atom relatif: O = 16, S = 32; Nₐ = 6.02 × 10²³ mol⁻¹]§§[Relative atomic mass: O = 16, S = 32; Nₐ = 6.02 × 10²³ mol⁻¹]",
       options: [
         "1.83 g",
         "1.93 g",
@@ -216,31 +216,31 @@
         "3.66 g"
       ],
       correctIndex: 0,
-      explanation: "Bilangan mol molekul SO₂ = (3.45 × 10²²) ÷ (6.02 × 10²³) = 0.05731 mol.\nSetiap 1 molekul SO₂ mengandungi 1 atom S, maka bilangan mol S = 0.05731 mol.\nJisim sulfur = 0.05731 mol × 32 g mol⁻¹ = 1.83 g."
+      explanation: "Bilangan mol molekul SO₂ = (3.45 × 10²²) ÷ (6.02 × 10²³) = 0.05731 mol.§§Number of moles of SO₂ molecules = (3.45 × 10²²) ÷ (6.02 × 10²³) = 0.05731 mol.\nSetiap 1 molekul SO₂ mengandungi 1 atom S, maka bilangan mol S = 0.05731 mol.§§Each 1 molecule of SO₂ contains 1 S atom, so number of moles of S = 0.05731 mol.\nJisim sulfur = 0.05731 mol × 32 g mol⁻¹ = 1.83 g.§§Mass of sulphur = 0.05731 mol × 32 g mol⁻¹ = 1.83 g."
     },
     {
       id: "cq25-t4-b3-13",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SBP-27",
-      slot: "ChemQuest 2025 • 3.2 Konsep Mol",
-      question: "Antara yang berikut, yang manakah adalah sama bagi 1 mol gas sulfur dioksida, SO₂ dan 1 mol gas sulfur trioksida, SO₃?",
+      slot: "ChemQuest 2025 • 3.2 Konsep Mol§§ChemQuest 2025 • 3.2 Mole Concept",
+      question: "Antara yang berikut, yang manakah adalah sama bagi 1 mol gas sulfur dioksida, SO₂ dan 1 mol gas sulfur trioksida, SO₃?§§Which of the following is the same for 1 mole of sulphur dioxide gas, SO₂ and 1 mole of sulphur trioxide gas, SO₃?",
       options: [
-        "Jisim",
-        "Bilangan atom",
-        "Bilangan molekul",
-        "Bilangan elektron"
+        "Jisim§§Mass",
+        "Bilangan atom§§Number of atoms",
+        "Bilangan molekul§§Number of molecules",
+        "Bilangan elektron§§Number of electrons"
       ],
       correctIndex: 2,
-      explanation: "1 mol mana-mana bahan molekul sentiasa mengandungi bilangan molekul yang sama, iaitu 6.02 × 10²³ molekul. Jisim (64 g berbanding 80 g), bilangan atom (3 mol berbanding 4 mol) dan bilangan elektron adalah berbeza."
+      explanation: "1 mol mana-mana bahan molekul sentiasa mengandungi bilangan molekul yang sama, iaitu 6.02 × 10²³ molekul. Jisim (64 g berbanding 80 g), bilangan atom (3 mol berbanding 4 mol) dan bilangan elektron adalah berbeza.§§1 mole of any molecular substance always contains the same number of molecules, which is 6.02 × 10²³ molecules. The mass (64 g versus 80 g), number of atoms (3 mol versus 4 mol) and number of electrons are different."
     },
     {
       id: "cq25-t4-b3-14",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-MRSM-31",
-      slot: "ChemQuest 2025 • 3.2 Konsep Mol",
-      question: "Rajah 17 menunjukkan formula struktur bagi molekul asetamida.",
+      slot: "ChemQuest 2025 • 3.2 Konsep Mol§§ChemQuest 2025 • 3.2 Mole Concept",
+      question: "Rajah 17 menunjukkan formula struktur bagi molekul asetamida.§§Diagram 17 shows the structural formula of an acetamide molecule.",
       svg: `<svg viewBox="0 0 340 165" class="cq-svg" role="img" aria-label="Formula struktur molekul asetamida CH3CONH2">
         <rect x="0" y="0" width="340" height="165" rx="10" fill="#ffffff"/>
         <!-- Ikatan kovalen -->
@@ -274,7 +274,7 @@
           <text x="285" y="92">H</text>
         </g>
       </svg>`,
-      questionAfter: "Berapakah bilangan atom karbon di dalam 14.75 g asetamida?\n[Jisim atom relatif: H = 1, C = 12, N = 14, O = 16; Pemalar Avogadro = 6.02 × 10²³ mol⁻¹]",
+      questionAfter: "Berapakah bilangan atom karbon di dalam 14.75 g asetamida?§§What is the number of carbon atoms in 14.75 g of acetamide?\n[Jisim atom relatif: H = 1, C = 12, N = 14, O = 16; Pemalar Avogadro = 6.02 × 10²³ mol⁻¹]§§[Relative atomic mass: H = 1, C = 12, N = 14, O = 16; Avogadro constant = 6.02 × 10²³ mol⁻¹]",
       options: [
         "1.5 × 10²³",
         "3.0 × 10²³",
@@ -282,63 +282,63 @@
         "1.4 × 10²⁴"
       ],
       correctIndex: 1,
-      explanation: "Daripada formula struktur, formula molekul asetamida ialah C₂H₅NO.\nJisim molar C₂H₅NO = 2(12) + 5(1) + 14 + 16 = 59 g mol⁻¹.\nBilangan mol asetamida = 14.75 ÷ 59 = 0.25 mol.\nSetiap molekul mengandungi 2 atom karbon:\nBilangan atom C = 0.25 × 2 × 6.02 × 10²³ = 3.01 × 10²³ ≈ 3.0 × 10²³."
+      explanation: "Daripada formula struktur, formula molekul asetamida ialah C₂H₅NO.§§From the structural formula, the molecular formula of acetamide is C₂H₅NO.\nJisim molar C₂H₅NO = 2(12) + 5(1) + 14 + 16 = 59 g mol⁻¹.§§Molar mass of C₂H₅NO = 2(12) + 5(1) + 14 + 16 = 59 g mol⁻¹.\nBilangan mol asetamida = 14.75 ÷ 59 = 0.25 mol.§§Number of moles of acetamide = 14.75 ÷ 59 = 0.25 mol.\nSetiap molekul mengandungi 2 atom karbon:§§Each molecule contains 2 carbon atoms:\nBilangan atom C = 0.25 × 2 × 6.02 × 10²³ = 3.01 × 10²³ ≈ 3.0 × 10²³.§§Number of C atoms = 0.25 × 2 × 6.02 × 10²³ = 3.01 × 10²³ ≈ 3.0 × 10²³."
     },
     {
       id: "cq25-t4-b3-15",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Melaka-19",
-      slot: "ChemQuest 2025 • 3.2 Konsep Mol",
-      question: "Antara yang berikut, yang manakah mempunyai bilangan atom yang sama dengan 12 dm³ gas ammonia pada suhu bilik?\n[Pemalar Avogadro = 6.02 × 10²³ mol⁻¹; Jisim atom relatif: H = 1, C = 12, N = 14, O = 16, S = 32; Isi padu molar gas pada keadaan bilik = 24 dm³ mol⁻¹]",
+      slot: "ChemQuest 2025 • 3.2 Konsep Mol§§ChemQuest 2025 • 3.2 Mole Concept",
+      question: "Antara yang berikut, yang manakah mempunyai bilangan atom yang sama dengan 12 dm³ gas ammonia pada suhu bilik?§§Which of the following has the same number of atoms as 12 dm³ of ammonia gas at room temperature?\n[Pemalar Avogadro = 6.02 × 10²³ mol⁻¹; Jisim atom relatif: H = 1, C = 12, N = 14, O = 16, S = 32; Isi padu molar gas pada keadaan bilik = 24 dm³ mol⁻¹]§§[Avogadro constant = 6.02 × 10²³ mol⁻¹; Relative atomic mass: H = 1, C = 12, N = 14, O = 16, S = 32; Molar volume of gas at room conditions = 24 dm³ mol⁻¹]",
       options: [
-        "44 g gas karbon dioksida, CO₂",
-        "40 g gas sulfur trioksida, SO₃",
-        "2.8 g gas nitrogen, N₂",
-        "1.0 g gas hidrogen, H₂"
+        "44 g gas karbon dioksida, CO₂§§44 g of carbon dioxide gas, CO₂",
+        "40 g gas sulfur trioksida, SO₃§§40 g of sulphur trioxide gas, SO₃",
+        "2.8 g gas nitrogen, N₂§§2.8 g of nitrogen gas, N₂",
+        "1.0 g gas hidrogen, H₂§§1.0 g of hydrogen gas, H₂"
       ],
       correctIndex: 1,
-      explanation: "Bilangan mol NH₃ = 12 ÷ 24 = 0.5 mol.\nBilangan mol atom dalam NH₃ (4 atom/molekul) = 0.5 × 4 = 2.0 mol atom.\nSemak setiap pilihan:\n• A: 44 g CO₂ (JMR 44) = 1.0 mol → 1.0 × 3 = 3.0 mol atom.\n• B: 40 g SO₃ (JMR 80) = 0.5 mol → 0.5 × 4 = 2.0 mol atom (Sama!).\n• C: 2.8 g N₂ (JMR 28) = 0.1 mol → 0.1 × 2 = 0.2 mol atom.\n• D: 1.0 g H₂ (JMR 2) = 0.5 mol → 0.5 × 2 = 1.0 mol atom."
+      explanation: "Bilangan mol NH₃ = 12 ÷ 24 = 0.5 mol.§§Number of moles of NH₃ = 12 ÷ 24 = 0.5 mol.\nBilangan mol atom dalam NH₃ (4 atom/molekul) = 0.5 × 4 = 2.0 mol atom.§§Number of moles of atoms in NH₃ (4 atoms/molecule) = 0.5 × 4 = 2.0 mol of atoms.\nSemak setiap pilihan:§§Check each option:\n• A: 44 g CO₂ (JMR 44) = 1.0 mol → 1.0 × 3 = 3.0 mol atom.§§• A: 44 g CO₂ (RMM 44) = 1.0 mol → 1.0 × 3 = 3.0 mol of atoms.\n• B: 40 g SO₃ (JMR 80) = 0.5 mol → 0.5 × 4 = 2.0 mol atom (Sama!).§§• B: 40 g SO₃ (RMM 80) = 0.5 mol → 0.5 × 4 = 2.0 mol of atoms (Same!).\n• C: 2.8 g N₂ (JMR 28) = 0.1 mol → 0.1 × 2 = 0.2 mol atom.§§• C: 2.8 g N₂ (RMM 28) = 0.1 mol → 0.1 × 2 = 0.2 mol of atoms.\n• D: 1.0 g H₂ (JMR 2) = 0.5 mol → 0.5 × 2 = 1.0 mol atom.§§• D: 1.0 g H₂ (RMM 2) = 0.5 mol → 0.5 × 2 = 1.0 mol of atoms."
     },
     {
       id: "cq25-t4-b3-16",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-JUJ-Set02-04",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Maklumat yang manakah diperlukan untuk menentukan formula empirik suatu sebatian?\nI  Jisim atom relatif unsur\nII  Jisim molekul relatif\nIII  Jisim unsur dalam sebatian\nIV  Nombor proton bagi atom unsur",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Maklumat yang manakah diperlukan untuk menentukan formula empirik suatu sebatian?§§Which information is required to determine the empirical formula of a compound?\nI  Jisim atom relatif unsur§§I  Relative atomic mass of the elements\nII  Jisim molekul relatif§§II  Relative molecular mass\nIII  Jisim unsur dalam sebatian§§III  Mass of elements in the compound\nIV  Nombor proton bagi atom unsur§§IV  Proton number of the atoms of the elements",
       options: [
-        "I dan II",
-        "I dan III",
-        "II dan IV",
-        "III dan IV"
+        "I dan II§§I and II",
+        "I dan III§§I and III",
+        "II dan IV§§II and IV",
+        "III dan IV§§III and IV"
       ],
       correctIndex: 1,
-      explanation: "Formula empirik diperoleh dengan menentukan nisbah mol paling ringkas bagi atom setiap unsur menggunakan: Bilangan mol = Jisim unsur (III) ÷ Jisim atom relatif unsur (I). Jisim molekul relatif hanya diperlukan untuk mencari formula molekul."
+      explanation: "Formula empirik diperoleh dengan menentukan nisbah mol paling ringkas bagi atom setiap unsur menggunakan: Bilangan mol = Jisim unsur (III) ÷ Jisim atom relatif unsur (I). Jisim molekul relatif hanya diperlukan untuk mencari formula molekul.§§The empirical formula is obtained by determining the simplest mole ratio of atoms of each element using: Number of moles = Mass of element (III) ÷ Relative atomic mass of element (I). Relative molecular mass is only needed to find the molecular formula."
     },
     {
       id: "cq25-t4-b3-17",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SBP-15",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Satu eksperimen telah dijalankan untuk menentukan formula empirik bagi satu oksida kuprum. Gas hidrogen dialirkan berterusan sehingga salur kaca disejukkan kepada suhu bilik setelah pemanasan dihentikan. Antara yang berikut, pernyataan manakah yang menerangkan mengapa langkah itu diambil?",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Satu eksperimen telah dijalankan untuk menentukan formula empirik bagi satu oksida kuprum. Gas hidrogen dialirkan berterusan sehingga salur kaca disejukkan kepada suhu bilik setelah pemanasan dihentikan. Antara yang berikut, pernyataan manakah yang menerangkan mengapa langkah itu diambil?§§An experiment was carried out to determine the empirical formula of a copper oxide. Hydrogen gas was passed continuously until the glass tube cooled down to room temperature after heating was stopped. Which of the following statements explains why this step was taken?",
       options: [
-        "Mengelakkan kuprum teroksida",
-        "Mengeluarkan udara dari salur kaca",
-        "Memastikan tindak balas telah lengkap",
-        "Mengelakkan titisan air terbentuk pada dinding salur kaca"
+        "Mengelakkan kuprum teroksida§§To prevent copper from being oxidised",
+        "Mengeluarkan udara dari salur kaca§§To remove air from the glass tube",
+        "Memastikan tindak balas telah lengkap§§To ensure the reaction is complete",
+        "Mengelakkan titisan air terbentuk pada dinding salur kaca§§To prevent water droplets from forming on the walls of the glass tube"
       ],
       correctIndex: 0,
-      explanation: "Logam kuprum yang masih panas boleh bertindak balas semula dengan oksigen di udara untuk membentuk kuprum(II) oksida. Aliran gas hidrogen yang berterusan semasa penyejukan menghalang udara masuk ke dalam salur kaca dan mengelakkan kuprum panas daripada teroksida semula."
+      explanation: "Logam kuprum yang masih panas boleh bertindak balas semula dengan oksigen di udara untuk membentuk kuprum(II) oksida. Aliran gas hidrogen yang berterusan semasa penyejukan menghalang udara masuk ke dalam salur kaca dan mengelakkan kuprum panas daripada teroksida semula.§§Hot copper metal can react again with oxygen in the air to form copper(II) oxide. Continuous flow of hydrogen gas during cooling prevents air from entering the glass tube and prevents hot copper from being re-oxidised."
     },
     {
       id: "cq25-t4-b3-18",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Kedah-29",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Rajah 9 menunjukkan susunan radas untuk menentukan formula empirik bagi magnesium oksida.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Rajah 9 menunjukkan susunan radas untuk menentukan formula empirik bagi magnesium oksida.§§Diagram 9 shows the apparatus set-up to determine the empirical formula of magnesium oxide.",
       svg: `<svg viewBox="0 0 420 195" class="cq-svg" role="img" aria-label="Susunan radas mangkuk pijar, penutup dan pita magnesium di atas tungku kaki tiga">
         <rect x="0" y="0" width="420" height="195" rx="10" fill="#ffffff"/>
         <!-- Tungku kaki tiga -->
@@ -366,23 +366,23 @@
         <line x1="227" y1="84" x2="286" y2="118" stroke="#0f172a" stroke-width="1.3"/>
         <text x="292" y="122" font-size="12" font-weight="700" fill="#0f172a">Mangkuk pijar</text>
       </svg>`,
-      questionAfter: "Apakah tujuan penutup diangkat dan ditutup dengan cepat sekali sekala semasa pemanasan?",
+      questionAfter: "Apakah tujuan penutup diangkat dan ditutup dengan cepat sekali sekala semasa pemanasan?§§What is the purpose of lifting and closing the lid quickly from time to time during heating?",
       options: [
-        "Untuk mengelak tekanan dalam mangkuk pijar",
-        "Untuk mengelak mangkuk pijar dari retak",
-        "Untuk mengelak wasap putih daripada terbebas keluar",
-        "Untuk mengelak wap air daripada memasuki mangkuk pijar"
+        "Untuk mengelak tekanan dalam mangkuk pijar§§To prevent pressure in the crucible",
+        "Untuk mengelak mangkuk pijar dari retak§§To prevent the crucible from cracking",
+        "Untuk mengelak wasap putih daripada terbebas keluar§§To prevent white fumes from escaping",
+        "Untuk mengelak wap air daripada memasuki mangkuk pijar§§To prevent water vapour from entering the crucible"
       ],
       correctIndex: 2,
-      explanation: "Penutup mangkuk pijar dibuka sekali-sekala untuk membenarkan oksigen masuk bagi memastikan pembakaran lengkap pita magnesium, dan ditutup semula dengan cepat untuk mengelakkan wasap putih magnesium oksida (MgO) daripada terbebas keluar."
+      explanation: "Penutup mangkuk pijar dibuka sekali-sekala untuk membenarkan oksigen masuk bagi memastikan pembakaran lengkap pita magnesium, dan ditutup semula dengan cepat untuk mengelakkan wasap putih magnesium oksida (MgO) daripada terbebas keluar.§§The crucible lid is opened occasionally to allow oxygen to enter to ensure complete combustion of the magnesium ribbon, and closed again quickly to prevent white fumes of magnesium oxide (MgO) from escaping."
     },
     {
       id: "cq25-t4-b3-19",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Kelantan-04",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Rajah 2 menunjukkan sebahagian susunan radas yang digunakan untuk menentukan formula empirik bagi oksida logam Y. Hasil tindak balas tersebut ialah kuprum dan air.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Rajah 2 menunjukkan sebahagian susunan radas yang digunakan untuk menentukan formula empirik bagi oksida logam Y. Hasil tindak balas tersebut ialah kuprum dan air.§§Diagram 2 shows part of the apparatus set-up used to determine the empirical formula of oxide of metal Y. The products of the reaction are copper and water.",
       svg: `<svg viewBox="0 0 430 190" class="cq-svg" role="img" aria-label="Salur kaca mengandungi oksida logam Y dipanaskan dengan aliran gas hidrogen">
         <rect x="0" y="0" width="430" height="190" rx="10" fill="#ffffff"/>
         <!-- Salur kaca -->
@@ -407,23 +407,23 @@
         <line x1="330" y1="114" x2="330" y2="140" stroke="#0f172a" stroke-width="1.4"/>
         <text x="330" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Salur kaca</text>
       </svg>`,
-      questionAfter: "Antara berikut, yang manakah benar tentang tindak balas yang ditunjukkan?",
+      questionAfter: "Antara berikut, yang manakah benar tentang tindak balas yang ditunjukkan?§§Which of the following is true about the reaction shown?",
       options: [
-        "Oksida logam Y berwarna biru",
-        "Oksida logam Y mengalami tindak balas pengoksidaan",
-        "2 mol kuprum dan 2 mol air terhasil pada akhir tindak balas",
-        "Pepejal berwarna perang tertinggal sebagai baki pada akhir tindak balas"
+        "Oksida logam Y berwarna biru§§Oxide of metal Y is blue in colour",
+        "Oksida logam Y mengalami tindak balas pengoksidaan§§Oxide of metal Y undergoes oxidation reaction",
+        "2 mol kuprum dan 2 mol air terhasil pada akhir tindak balas§§2 moles of copper and 2 moles of water are produced at the end of the reaction",
+        "Pepejal berwarna perang tertinggal sebagai baki pada akhir tindak balas§§A brown solid remains as residue at the end of the reaction"
       ],
       correctIndex: 3,
-      explanation: "Oksida logam Y ialah kuprum(II) oksida, CuO (pepejal hitam). Apabila dipanaskan dengan gas hidrogen: CuO(p) + H₂(g) → Cu(p) + H₂O(ce). CuO mengalami penurunan (kehilangan oksigen) menghasilkan logam kuprum, iaitu pepejal berwarna perang yang tertinggal sebagai baki."
+      explanation: "Oksida logam Y ialah kuprum(II) oksida, CuO (pepejal hitam). Apabila dipanaskan dengan gas hidrogen: CuO(p) + H₂(g) → Cu(p) + H₂O(ce). CuO mengalami penurunan (kehilangan oksigen) menghasilkan logam kuprum, iaitu pepejal berwarna perang yang tertinggal sebagai baki.§§Oxide of metal Y is copper(II) oxide, CuO (black solid). When heated with hydrogen gas: CuO(s) + H₂(g) → Cu(s) + H₂O(l). CuO undergoes reduction (loss of oxygen) to produce copper metal, which is a brown solid left as residue."
     },
     {
       id: "cq25-t4-b3-20",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Perlis-39",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Rajah 16 menunjukkan susunan radas untuk menentukan formula empirik dua jenis oksida logam.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Rajah 16 menunjukkan susunan radas untuk menentukan formula empirik dua jenis oksida logam.§§Diagram 16 shows the apparatus set-up to determine the empirical formulae of two types of metal oxides.",
       svg: `<svg viewBox="0 0 460 350" class="cq-svg" role="img" aria-label="Kaedah I menggunakan mangkuk pijar dengan magnesium dan Kaedah II menggunakan penurunan kuprum(II) oksida dengan gas hidrogen">
         <rect x="0" y="0" width="460" height="350" rx="10" fill="#ffffff"/>
         <!-- ===== KAEDAH I ===== -->
@@ -498,30 +498,30 @@
         <text x="354" y="299" font-size="10" font-weight="600" fill="#0f172a">Ketulan zink</text>
         <text x="230" y="335" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Kaedah II</text>
       </svg>`,
-      questionAfter: "Antara berikut yang manakah pernyataan yang terbaik menghuraikan tindak balas logam yang digunakan?",
+      questionAfter: "Antara berikut yang manakah pernyataan yang terbaik menghuraikan tindak balas logam yang digunakan?§§Which of the following statements best describes the reactions of the metals used?",
       options: [
-        "Kaedah I: Magnesium lebih reaktif terhadap oksigen | Kaedah II: Kuprum lebih reaktif terhadap oksigen",
-        "Kaedah I: Magnesium mudah terbakar | Kaedah II: Kuprum tidak mudah terbakar",
-        "Kaedah I: Magnesium lebih reaktif terhadap oksigen | Kaedah II: Kuprum kurang reaktif terhadap oksigen",
-        "Kaedah I: Magnesium kurang reaktif terhadap hidrogen | Kaedah II: Kuprum lebih reaktif terhadap hidrogen"
+        "Kaedah I: Magnesium lebih reaktif terhadap oksigen | Kaedah II: Kuprum lebih reaktif terhadap oksigen§§Method I: Magnesium is more reactive towards oxygen | Method II: Copper is more reactive towards oxygen",
+        "Kaedah I: Magnesium mudah terbakar | Kaedah II: Kuprum tidak mudah terbakar§§Method I: Magnesium is easily flammable | Method II: Copper is not easily flammable",
+        "Kaedah I: Magnesium lebih reaktif terhadap oksigen | Kaedah II: Kuprum kurang reaktif terhadap oksigen§§Method I: Magnesium is more reactive towards oxygen | Method II: Copper is less reactive towards oxygen",
+        "Kaedah I: Magnesium kurang reaktif terhadap hidrogen | Kaedah II: Kuprum lebih reaktif terhadap hidrogen§§Method I: Magnesium is less reactive towards hydrogen | Method II: Copper is more reactive towards hydrogen"
       ],
-      optionTableHeaders: ["Kaedah I", "Kaedah II"],
+      optionTableHeaders: ["Kaedah I§§Method I", "Kaedah II§§Method II"],
       optionTableRows: [
-        ["Magnesium lebih reaktif terhadap oksigen", "Kuprum lebih reaktif terhadap oksigen"],
-        ["Magnesium mudah terbakar", "Kuprum tidak mudah terbakar"],
-        ["Magnesium lebih reaktif terhadap oksigen", "Kuprum kurang reaktif terhadap oksigen"],
-        ["Magnesium kurang reaktif terhadap hidrogen", "Kuprum lebih reaktif terhadap hidrogen"]
+        ["Magnesium lebih reaktif terhadap oksigen§§Magnesium is more reactive towards oxygen", "Kuprum lebih reaktif terhadap oksigen§§Copper is more reactive towards oxygen"],
+        ["Magnesium mudah terbakar§§Magnesium is easily flammable", "Kuprum tidak mudah terbakar§§Copper is not easily flammable"],
+        ["Magnesium lebih reaktif terhadap oksigen§§Magnesium is more reactive towards oxygen", "Kuprum kurang reaktif terhadap oksigen§§Copper is less reactive towards oxygen"],
+        ["Magnesium kurang reaktif terhadap hidrogen§§Magnesium is less reactive towards hydrogen", "Kuprum lebih reaktif terhadap hidrogen§§Copper is more reactive towards hydrogen"]
       ],
       correctIndex: 2,
-      explanation: "Kaedah I (pembakaran terus dalam udara/oksigen) digunakan bagi logam reaktif seperti magnesium yang lebih reaktif terhadap oksigen daripada hidrogen. Kaedah II (penurunan oksida logam oleh gas hidrogen) digunakan bagi logam kurang reaktif seperti kuprum yang kurang reaktif terhadap oksigen daripada hidrogen."
+      explanation: "Kaedah I (pembakaran terus dalam udara/oksigen) digunakan bagi logam reaktif seperti magnesium yang lebih reaktif terhadap oksigen daripada hidrogen. Kaedah II (penurunan oksida logam oleh gas hidrogen) digunakan bagi logam kurang reaktif seperti kuprum yang kurang reaktif terhadap oksigen daripada hidrogen.§§Method I (direct combustion in air/oxygen) is used for reactive metals like magnesium which are more reactive towards oxygen than hydrogen. Method II (reduction of metal oxide by hydrogen gas) is used for less reactive metals like copper which are less reactive towards oxygen than hydrogen."
     },
     {
       id: "cq25-t4-b3-21",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SarawakSet-01-04",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Rajah 2 menunjukkan dua kaedah untuk menentukan formula empirik oksida logam.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Rajah 2 menunjukkan dua kaedah untuk menentukan formula empirik oksida logam.§§Diagram 2 shows two methods to determine the empirical formula of metal oxides.",
       svg: `<svg viewBox="0 0 460 190" class="cq-svg" role="img" aria-label="Kaedah X dengan mangkuk pijar dan Gas Z serta Kaedah Y dengan W oksida dan Gas Q daripada zink dan asid hidroklorik">
         <rect x="0" y="0" width="460" height="190" rx="10" fill="#ffffff"/>
         <!-- Sempadan jadual 2 panel -->
@@ -572,23 +572,23 @@
         <text x="236" y="138" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">Zink +</text>
         <text x="236" y="151" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">Asid hidroklorik</text>
       </svg>`,
-      questionAfter: "Antara yang berikut, pernyataan manakah yang betul?\nI  Logam M kurang reaktif terhadap oksigen\nII  Logam W kurang reaktif daripada hidrogen\nIII  Gas Z ialah gas hidrogen manakala gas Q ialah gas oksigen\nIV  Logam M bertindak balas dengan gas Z untuk membentuk oksida logam manakala W oksida bertindak balas dengan gas Q untuk membentuk logam",
+      questionAfter: "Antara yang berikut, pernyataan manakah yang betul?§§Which of the following statements are correct?\nI  Logam M kurang reaktif terhadap oksigen§§I  Metal M is less reactive towards oxygen\nII  Logam W kurang reaktif daripada hidrogen§§II  Metal W is less reactive than hydrogen\nIII  Gas Z ialah gas hidrogen manakala gas Q ialah gas oksigen§§III  Gas Z is hydrogen gas while gas Q is oxygen gas\nIV  Logam M bertindak balas dengan gas Z untuk membentuk oksida logam manakala W oksida bertindak balas dengan gas Q untuk membentuk logam§§IV  Metal M reacts with gas Z to form metal oxide while W oxide reacts with gas Q to form metal",
       options: [
-        "I dan II",
-        "I dan III",
-        "II dan IV",
-        "III dan IV"
+        "I dan II§§I and II",
+        "I dan III§§I and III",
+        "II dan IV§§II and IV",
+        "III dan IV§§III and IV"
       ],
       correctIndex: 2,
-      explanation: "Kaedah X memanaskan logam reaktif M (lebih reaktif daripada hidrogen) dengan gas oksigen (Gas Z) membentuk M oksida. Kaedah Y mengalirkan gas hidrogen (Gas Q hasil tindak balas zink + asid hidroklorik) ke atas W oksida yang dipanaskan untuk menurunkannya kepada logam W kerana W kurang reaktif daripada hidrogen. Maka pernyataan II dan IV adalah betul."
+      explanation: "Kaedah X memanaskan logam reaktif M (lebih reaktif daripada hidrogen) dengan gas oksigen (Gas Z) membentuk M oksida. Kaedah Y mengalirkan gas hidrogen (Gas Q hasil tindak balas zink + asid hidroklorik) ke atas W oksida yang dipanaskan untuk menurunkannya kepada logam W kerana W kurang reaktif daripada hidrogen. Maka pernyataan II dan IV adalah betul.§§Method X heats reactive metal M (more reactive than hydrogen) with oxygen gas (Gas Z) to form M oxide. Method Y passes hydrogen gas (Gas Q produced from zinc + hydrochloric acid) over heated W oxide to reduce it to metal W because W is less reactive than hydrogen. Thus statements II and IV are correct."
     },
     {
       id: "cq25-t4-b3-22",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Selangor-26",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Rajah 8 menunjukkan jenis gula yang terdapat di dalam madu.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Rajah 8 menunjukkan jenis gula yang terdapat di dalam madu.§§Diagram 8 shows the type of sugar found in honey.",
       svg: `<svg viewBox="0 0 430 190" class="cq-svg" role="img" aria-label="Balang madu dan formula struktur molekul glukosa C6H12O6">
         <rect x="0" y="0" width="430" height="190" rx="10" fill="#ffffff"/>
         <!-- Balang madu di sebelah kiri -->
@@ -643,7 +643,7 @@
           <text x="362" y="142">H</text>
         </g>
       </svg>`,
-      questionAfter: "Apakah formula empirik bagi gula dalam Rajah 8?",
+      questionAfter: "Apakah formula empirik bagi gula dalam Rajah 8?§§What is the empirical formula of the sugar in Diagram 8?",
       options: [
         "CHO",
         "C₂HO",
@@ -651,15 +651,15 @@
         "CHO₂"
       ],
       correctIndex: 2,
-      explanation: "Daripada struktur molekul glukosa dalam Rajah 8, bilangan atom ialah 6 karbon (C), 12 hidrogen (H) dan 6 oksigen (O), iaitu formula molekul C₆H₁₂O₆.\nNisbah teringkas C : H : O = 6 : 12 : 6 = 1 : 2 : 1.\nMaka formula empiriknya ialah CH₂O."
+      explanation: "Daripada struktur molekul glukosa dalam Rajah 8, bilangan atom ialah 6 karbon (C), 12 hidrogen (H) dan 6 oksigen (O), iaitu formula molekul C₆H₁₂O₆.§§From the molecular structure of glucose in Diagram 8, the number of atoms is 6 carbon (C), 12 hydrogen (H) and 6 oxygen (O), giving the molecular formula C₆H₁₂O₆.\nNisbah teringkas C : H : O = 6 : 12 : 6 = 1 : 2 : 1.§§Simplest ratio of C : H : O = 6 : 12 : 6 = 1 : 2 : 1.\nMaka formula empiriknya ialah CH₂O.§§Therefore, its empirical formula is CH₂O."
     },
     {
       id: "cq25-t4-b3-23",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Pahang-10",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Rajah 4 menunjukkan formula struktur propena.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Rajah 4 menunjukkan formula struktur propena.§§Diagram 4 shows the structural formula of propene.",
       svg: `<svg viewBox="0 0 320 165" class="cq-svg" role="img" aria-label="Formula struktur propena C3H6">
         <rect x="0" y="0" width="320" height="165" rx="10" fill="#ffffff"/>
         <g stroke="#0f172a" stroke-width="2.4" stroke-linecap="round">
@@ -691,7 +691,7 @@
           <text x="282" y="92">H</text>
         </g>
       </svg>`,
-      questionAfter: "Apakah formula empirik bagi propena?",
+      questionAfter: "Apakah formula empirik bagi propena?§§What is the empirical formula of propene?",
       options: [
         "CH",
         "CH₂",
@@ -699,15 +699,15 @@
         "C₃H₈"
       ],
       correctIndex: 1,
-      explanation: "Formula molekul propena ialah C₃H₆.\nNisbah paling ringkas bagi atom C : H = 3 : 6 = 1 : 2.\nMaka formula empirik bagi propena ialah CH₂."
+      explanation: "Formula molekul propena ialah C₃H₆.§§The molecular formula of propene is C₃H₆.\nNisbah paling ringkas bagi atom C : H = 3 : 6 = 1 : 2.§§The simplest ratio of C : H atoms = 3 : 6 = 1 : 2.\nMaka formula empirik bagi propena ialah CH₂.§§Therefore, the empirical formula of propene is CH₂."
     },
     {
       id: "cq25-t4-b3-24",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SarawakSet-01-32",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Satu sampel 5.04 g oksida bagi fosforus mengandungi 2.48 g fosforus. Jisim molekul relatif oksida itu ialah 126. Apakah formula molekul oksida bagi fosforus?\n[Jisim atom relatif: O = 16, P = 31]",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Satu sampel 5.04 g oksida bagi fosforus mengandungi 2.48 g fosforus. Jisim molekul relatif oksida itu ialah 126. Apakah formula molekul oksida bagi fosforus?§§A 5.04 g sample of an oxide of phosphorus contains 2.48 g of phosphorus. The relative molecular mass of the oxide is 126. What is the molecular formula of the oxide of phosphorus?\n[Jisim atom relatif: O = 16, P = 31]§§[Relative atomic mass: O = 16, P = 31]",
       options: [
         "PO₂",
         "P₂O₅",
@@ -715,15 +715,15 @@
         "P₄O₁₀"
       ],
       correctIndex: 2,
-      explanation: "Jisim P = 2.48 g; Jisim O = 5.04 − 2.48 = 2.56 g.\nBilangan mol P = 2.48 ÷ 31 = 0.08 mol.\nBilangan mol O = 2.56 ÷ 16 = 0.16 mol.\nNisbah mol P : O = 0.08 : 0.16 = 1 : 2 → Formula empirik = PO₂.\n(PO₂)ₙ = 126 → (31 + 2×16)n = 126 → 63n = 126 → n = 2.\nFormula molekul = (PO₂)₂ = P₂O₄."
+      explanation: "Jisim P = 2.48 g; Jisim O = 5.04 − 2.48 = 2.56 g.§§Mass of P = 2.48 g; Mass of O = 5.04 − 2.48 = 2.56 g.\nBilangan mol P = 2.48 ÷ 31 = 0.08 mol.§§Number of moles of P = 2.48 ÷ 31 = 0.08 mol.\nBilangan mol O = 2.56 ÷ 16 = 0.16 mol.§§Number of moles of O = 2.56 ÷ 16 = 0.16 mol.\nNisbah mol P : O = 0.08 : 0.16 = 1 : 2 → Formula empirik = PO₂.§§Mole ratio of P : O = 0.08 : 0.16 = 1 : 2 → Empirical formula = PO₂.\n(PO₂)ₙ = 126 → (31 + 2×16)n = 126 → 63n = 126 → n = 2.\nFormula molekul = (PO₂)₂ = P₂O₄.§§Molecular formula = (PO₂)₂ = P₂O₄."
     },
     {
       id: "cq25-t4-b3-25",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-KL-03",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "0.40 g logam P bertindak balas dengan fluorin untuk menghasilkan 0.78 g P fluorida. Apakah formula empirik bagi P fluorida?\n[Jisim atom relatif: F = 19, P = 40]",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "0.40 g logam P bertindak balas dengan fluorin untuk menghasilkan 0.78 g P fluorida. Apakah formula empirik bagi P fluorida?§§0.40 g of metal P reacts with fluorine to produce 0.78 g of P fluoride. What is the empirical formula of P fluoride?\n[Jisim atom relatif: F = 19, P = 40]§§[Relative atomic mass: F = 19, P = 40]",
       options: [
         "PF",
         "PF₂",
@@ -731,15 +731,15 @@
         "PF₄"
       ],
       correctIndex: 1,
-      explanation: "Jisim P = 0.40 g; Jisim F = 0.78 − 0.40 = 0.38 g.\nBilangan mol P = 0.40 ÷ 40 = 0.01 mol.\nBilangan mol F = 0.38 ÷ 19 = 0.02 mol.\nNisbah mol P : F = 0.01 : 0.02 = 1 : 2.\nMaka formula empirik bagi P fluorida ialah PF₂."
+      explanation: "Jisim P = 0.40 g; Jisim F = 0.78 − 0.40 = 0.38 g.§§Mass of P = 0.40 g; Mass of F = 0.78 − 0.40 = 0.38 g.\nBilangan mol P = 0.40 ÷ 40 = 0.01 mol.§§Number of moles of P = 0.40 ÷ 40 = 0.01 mol.\nBilangan mol F = 0.38 ÷ 19 = 0.02 mol.§§Number of moles of F = 0.38 ÷ 19 = 0.02 mol.\nNisbah mol P : F = 0.01 : 0.02 = 1 : 2.§§Mole ratio of P : F = 0.01 : 0.02 = 1 : 2.\nMaka formula empirik bagi P fluorida ialah PF₂.§§Thus, the empirical formula of P fluoride is PF₂."
     },
     {
       id: "cq25-t4-b3-26",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Terengganu-31",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Rajah 31 menunjukkan sebotol minyak wangi yang mengandungi 50 g bahan termasuk ester X. Ester X merupakan pelarut bagi minyak wangi tersebut. 44% daripada jisim bahan tersebut adalah ester X.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Rajah 31 menunjukkan sebotol minyak wangi yang mengandungi 50 g bahan termasuk ester X. Ester X merupakan pelarut bagi minyak wangi tersebut. 44% daripada jisim bahan tersebut adalah ester X.§§Diagram 31 shows a bottle of perfume containing 50 g of substances including ester X. Ester X is the solvent for the perfume. 44% of the mass of the substance is ester X.",
       svg: `<svg viewBox="0 0 430 165" class="cq-svg" role="img" aria-label="Sebotol minyak wangi dengan komposisi ester X iaitu C 12.00 g, H 2.00 g dan O Y g">
         <rect x="0" y="0" width="430" height="165" rx="10" fill="#ffffff"/>
         <!-- Botol minyak wangi -->
@@ -760,7 +760,7 @@
         <text x="218" y="104" font-size="13" font-weight="600" fill="#0f172a">H : 2.00 g</text>
         <text x="218" y="125" font-size="13" font-weight="600" fill="#0f172a">O : Y g</text>
       </svg>`,
-      questionAfter: "Jisim molekul relatif bagi ester X adalah 88. Apakah formula molekul ester X?\n[Jisim atom relatif: H = 1, C = 12, O = 16]",
+      questionAfter: "Jisim molekul relatif bagi ester X adalah 88. Apakah formula molekul ester X?§§The relative molecular mass of ester X is 88. What is the molecular formula of ester X?\n[Jisim atom relatif: H = 1, C = 12, O = 16]§§[Relative atomic mass: H = 1, C = 12, O = 16]",
       options: [
         "C₂H₄O",
         "C₄H₄O",
@@ -768,15 +768,15 @@
         "C₄H₈O₂"
       ],
       correctIndex: 3,
-      explanation: "Jisim ester X = (44/100) × 50 g = 22.00 g.\nJisim oksigen, Y = 22.00 − 12.00 − 2.00 = 8.00 g.\nBilangan mol:\n• C = 12.00 ÷ 12 = 1.00 mol\n• H = 2.00 ÷ 1 = 2.00 mol\n• O = 8.00 ÷ 16 = 0.50 mol\nNisbah mol C : H : O = 1.00 : 2.00 : 0.50 = 2 : 4 : 1 → Formula empirik = C₂H₄O.\n(C₂H₄O)ₙ = 88 → (24 + 4 + 16)n = 88 → 44n = 88 → n = 2.\nFormula molekul ester X = C₄H₈O₂."
+      explanation: "Jisim ester X = (44/100) × 50 g = 22.00 g.§§Mass of ester X = (44/100) × 50 g = 22.00 g.\nJisim oksigen, Y = 22.00 − 12.00 − 2.00 = 8.00 g.§§Mass of oxygen, Y = 22.00 − 12.00 − 2.00 = 8.00 g.\nBilangan mol:§§Number of moles:\n• C = 12.00 ÷ 12 = 1.00 mol\n• H = 2.00 ÷ 1 = 2.00 mol\n• O = 8.00 ÷ 16 = 0.50 mol\nNisbah mol C : H : O = 1.00 : 2.00 : 0.50 = 2 : 4 : 1 → Formula empirik = C₂H₄O.§§Mole ratio of C : H : O = 1.00 : 2.00 : 0.50 = 2 : 4 : 1 → Empirical formula = C₂H₄O.\n(C₂H₄O)ₙ = 88 → (24 + 4 + 16)n = 88 → 44n = 88 → n = 2.\nFormula molekul ester X = C₄H₈O₂.§§Molecular formula of ester X = C₄H₈O₂."
     },
     {
       id: "cq25-t4-b3-27",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SarawakSet-02-36",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Seorang ahli kimia menganalisis sebatian Y yang memberi bau pisang yang matang sepenuhnya. Rajah 14 menunjukkan peratusan bagi unsur-unsur yang terkandung dalam sebatian Y.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Seorang ahli kimia menganalisis sebatian Y yang memberi bau pisang yang matang sepenuhnya. Rajah 14 menunjukkan peratusan bagi unsur-unsur yang terkandung dalam sebatian Y.§§A chemist analysed compound Y which gives the smell of a fully ripe banana. Diagram 14 shows the percentages of the elements contained in compound Y.",
       svg: `<svg viewBox="0 0 320 185" class="cq-svg" role="img" aria-label="Carta pai peratusan unsur dalam sebatian Y: C 64.62%, O 24.61%, H selebihnya">
         <rect x="0" y="0" width="320" height="185" rx="10" fill="#ffffff"/>
         <!-- Carta pai pusat (160, 92), jejari 74 -->
@@ -793,14 +793,14 @@
         <text x="122" y="112" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">24.61%</text>
         <text x="145" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">H</text>
       </svg>`,
-      questionAfter: "Tentukan formula empirik dan formula molekul untuk sebatian Y diberi jisim molarnya ialah 130 g mol⁻¹.\n[Jisim atom relatif: H = 1, C = 12, O = 16]",
+      questionAfter: "Tentukan formula empirik dan formula molekul untuk sebatian Y diberi jisim molarnya ialah 130 g mol⁻¹.§§Determine the empirical formula and molecular formula for compound Y given its molar mass is 130 g mol⁻¹.\n[Jisim atom relatif: H = 1, C = 12, O = 16]§§[Relative atomic mass: H = 1, C = 12, O = 16]",
       options: [
-        "Formula empirik: CH₂O₂ | Formula molekul: C₂H₄O₄",
-        "Formula empirik: C₇H₁₄O₂ | Formula molekul: C₇H₁₄O₂",
-        "Formula empirik: C₇H₇O | Formula molekul: C₇H₁₄O₂",
-        "Formula empirik: C₇H₁₄O₂ | Formula molekul: C₁₄H₂₈O₄"
+        "Formula empirik: CH₂O₂ | Formula molekul: C₂H₄O₄§§Empirical formula: CH₂O₂ | Molecular formula: C₂H₄O₄",
+        "Formula empirik: C₇H₁₄O₂ | Formula molekul: C₇H₁₄O₂§§Empirical formula: C₇H₁₄O₂ | Molecular formula: C₇H₁₄O₂",
+        "Formula empirik: C₇H₇O | Formula molekul: C₇H₁₄O₂§§Empirical formula: C₇H₇O | Molecular formula: C₇H₁₄O₂",
+        "Formula empirik: C₇H₁₄O₂ | Formula molekul: C₁₄H₂₈O₄§§Empirical formula: C₇H₁₄O₂ | Molecular formula: C₁₄H₂₈O₄"
       ],
-      optionTableHeaders: ["Formula empirik", "Formula molekul"],
+      optionTableHeaders: ["Formula empirik§§Empirical formula", "Formula molekul§§Molecular formula"],
       optionTableRows: [
         ["CH₂O₂", "C₂H₄O₄"],
         ["C₇H₁₄O₂", "C₇H₁₄O₂"],
@@ -808,15 +808,15 @@
         ["C₇H₁₄O₂", "C₁₄H₂₈O₄"]
       ],
       correctIndex: 1,
-      explanation: "Peratus H = 100% − 64.62% − 24.61% = 10.77%.\nBilangan mol (andaikan 100 g sebatian):\n• C = 64.62 ÷ 12 = 5.385 mol\n• H = 10.77 ÷ 1 = 10.77 mol\n• O = 24.61 ÷ 16 = 1.538 mol\nBahagi dengan 1.538: C = 3.5, H = 7, O = 1.\nDarab 2 untuk nombor bulat: C : H : O = 7 : 14 : 2 → Formula empirik = C₇H₁₄O₂.\nJisim molar C₇H₁₄O₂ = 7(12) + 14(1) + 2(16) = 130 g mol⁻¹ → n = 130 ÷ 130 = 1.\nMaka formula molekul = C₇H₁₄O₂."
+      explanation: "Peratus H = 100% − 64.62% − 24.61% = 10.77%.§§Percentage of H = 100% − 64.62% − 24.61% = 10.77%.\nBilangan mol (andaikan 100 g sebatian):§§Number of moles (assuming 100 g of compound):\n• C = 64.62 ÷ 12 = 5.385 mol\n• H = 10.77 ÷ 1 = 10.77 mol\n• O = 24.61 ÷ 16 = 1.538 mol\nBahagi dengan 1.538: C = 3.5, H = 7, O = 1.§§Divide by 1.538: C = 3.5, H = 7, O = 1.\nDarab 2 untuk nombor bulat: C : H : O = 7 : 14 : 2 → Formula empirik = C₇H₁₄O₂.§§Multiply by 2 for whole numbers: C : H : O = 7 : 14 : 2 → Empirical formula = C₇H₁₄O₂.\nJisim molar C₇H₁₄O₂ = 7(12) + 14(1) + 2(16) = 130 g mol⁻¹ → n = 130 ÷ 130 = 1.§§Molar mass of C₇H₁₄O₂ = 7(12) + 14(1) + 2(16) = 130 g mol⁻¹ → n = 130 ÷ 130 = 1.\nMaka formula molekul = C₇H₁₄O₂.§§Therefore, the molecular formula = C₇H₁₄O₂."
     },
     {
       id: "cq25-t4-b3-28",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-NegeriSembilan-28",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Rajah 12 menunjukkan struktur molekul bagi vitamin B yang dikenali sebagai tiamina.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Rajah 12 menunjukkan struktur molekul bagi vitamin B yang dikenali sebagai tiamina.§§Diagram 12 shows the molecular structure of vitamin B known as thiamine.",
       svg: `<svg viewBox="0 0 460 185" class="cq-svg" role="img" aria-label="Struktur molekul vitamin B tiamina C12H17N4SO+">
         <rect x="0" y="0" width="460" height="185" rx="10" fill="#ffffff"/>
         <!-- Gelang pirimidina (kiri) -->
@@ -881,7 +881,7 @@
           <text x="276" y="144">CH</text>
         </g>
       </svg>`,
-      questionAfter: "Antara berikut yang manakah formula empirik bagi tiamina?",
+      questionAfter: "Antara berikut yang manakah formula empirik bagi tiamina?§§Which of the following is the empirical formula of thiamine?",
       options: [
         "C₁₂H₁₇N₄SO",
         "C₁₂H₁₆N₄SO",
@@ -889,15 +889,15 @@
         "C₁₃H₁₇N₃SO"
       ],
       correctIndex: 0,
-      explanation: "Kira jumlah setiap atom dalam struktur tiamina:\n• C = 1 (H₃C) + 4 (gelang kiri) + 1 (CH₂) + 1 (CH₃) + 3 (gelang kanan) + 2 (CH₂CH₂OH) = 12\n• H = 3 + 2 + 1 + 2 + 3 + 1 + 5 = 17\n• N = 2 + 1 + 1 = 4\n• S = 1, O = 1\nFormula molekul ialah C₁₂H₁₇N₄SO. Oleh kerana nisbah 12:17:4:1:1 tidak boleh diringkaskan lagi, formula empiriknya juga ialah C₁₂H₁₇N₄SO."
+      explanation: "Kira jumlah setiap atom dalam struktur tiamina:§§Count the total of each atom in the thiamine structure:\n• C = 1 (H₃C) + 4 (gelang kiri) + 1 (CH₂) + 1 (CH₃) + 3 (gelang kanan) + 2 (CH₂CH₂OH) = 12§§• C = 1 (H₃C) + 4 (left ring) + 1 (CH₂) + 1 (CH₃) + 3 (right ring) + 2 (CH₂CH₂OH) = 12\n• H = 3 + 2 + 1 + 2 + 3 + 1 + 5 = 17\n• N = 2 + 1 + 1 = 4\n• S = 1, O = 1\nFormula molekul ialah C₁₂H₁₇N₄SO. Oleh kerana nisbah 12:17:4:1:1 tidak boleh diringkaskan lagi, formula empiriknya juga ialah C₁₂H₁₇N₄SO.§§The molecular formula is C₁₂H₁₇N₄SO. Since the ratio 12:17:4:1:1 cannot be simplified further, its empirical formula is also C₁₂H₁₇N₄SO."
     },
     {
       id: "cq25-t4-b3-29",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Terengganu MPP2-31",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "2.8 g unsur X bertindak balas dengan 8 g unsur Y untuk membentuk sebatian yang mempunyai formula XY₂. Berapakah jisim atom relatif bagi unsur X?\n[Jisim atom relatif: Y = 80]",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "2.8 g unsur X bertindak balas dengan 8 g unsur Y untuk membentuk sebatian yang mempunyai formula XY₂. Berapakah jisim atom relatif bagi unsur X?§§2.8 g of element X reacts with 8 g of element Y to form a compound with the formula XY₂. What is the relative atomic mass of element X?\n[Jisim atom relatif: Y = 80]§§[Relative atomic mass: Y = 80]",
       options: [
         "14",
         "28",
@@ -905,15 +905,15 @@
         "100"
       ],
       correctIndex: 2,
-      explanation: "Bilangan mol Y = 8 ÷ 80 = 0.10 mol.\nBerdasarkan formula XY₂, nisbah mol X : Y = 1 : 2.\nMaka bilangan mol X = 0.10 ÷ 2 = 0.05 mol.\nJisim atom relatif X = Jisim X ÷ Bilangan mol X = 2.8 ÷ 0.05 = 56."
+      explanation: "Bilangan mol Y = 8 ÷ 80 = 0.10 mol.§§Number of moles of Y = 8 ÷ 80 = 0.10 mol.\nBerdasarkan formula XY₂, nisbah mol X : Y = 1 : 2.§§Based on the formula XY₂, the mole ratio of X : Y = 1 : 2.\nMaka bilangan mol X = 0.10 ÷ 2 = 0.05 mol.§§Thus, the number of moles of X = 0.10 ÷ 2 = 0.05 mol.\nJisim atom relatif X = Jisim X ÷ Bilangan mol X = 2.8 ÷ 0.05 = 56.§§Relative atomic mass of X = Mass of X ÷ Number of moles of X = 2.8 ÷ 0.05 = 56."
     },
     {
       id: "cq25-t4-b3-30",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-KL-14",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Jisim molekul relatif bagi M₂(SO₄)₃ ialah 342. Berapakah jisim atom relatif bagi unsur M?\n[Jisim atom relatif: O = 16, S = 32]",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Jisim molekul relatif bagi M₂(SO₄)₃ ialah 342. Berapakah jisim atom relatif bagi unsur M?§§The relative molecular mass of M₂(SO₄)₃ is 342. What is the relative atomic mass of element M?\n[Jisim atom relatif: O = 16, S = 32]§§[Relative atomic mass: O = 16, S = 32]",
       options: [
         "27",
         "54",
@@ -921,15 +921,15 @@
         "123"
       ],
       correctIndex: 0,
-      explanation: "JMR M₂(SO₄)₃ = 2M + 3[32 + 4(16)] = 342.\n2M + 3(96) = 342 → 2M + 288 = 342 → 2M = 54 → M = 27."
+      explanation: "JMR M₂(SO₄)₃ = 2M + 3[32 + 4(16)] = 342.§§RMM of M₂(SO₄)₃ = 2M + 3[32 + 4(16)] = 342.\n2M + 3(96) = 342 → 2M + 288 = 342 → 2M = 54 → M = 27."
     },
     {
       id: "cq25-t4-b3-31",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Melaka-17",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Suatu sebatian mengandungi unsur P dan unsur Q. Peratus jisim unsur P dalam sebatian itu ialah 25.26%. Formula empirik sebatian itu ialah PQ₂. Jika jisim atom relatif bagi unsur P ialah 24, berapakah jisim atom relatif bagi unsur Q?",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Suatu sebatian mengandungi unsur P dan unsur Q. Peratus jisim unsur P dalam sebatian itu ialah 25.26%. Formula empirik sebatian itu ialah PQ₂. Jika jisim atom relatif bagi unsur P ialah 24, berapakah jisim atom relatif bagi unsur Q?§§A compound contains element P and element Q. The percentage by mass of element P in the compound is 25.26%. The empirical formula of the compound is PQ₂. If the relative atomic mass of element P is 24, what is the relative atomic mass of element Q?",
       options: [
         "35.5",
         "36",
@@ -937,15 +937,15 @@
         "37"
       ],
       correctIndex: 0,
-      explanation: "Peratus jisim Q = 100% − 25.26% = 74.74%.\nAndaikan 100 g sebatian: Mol P = 25.26 ÷ 24 = 1.0525 mol.\nKerana formula empirik ialah PQ₂, mol Q = 2 × 1.0525 = 2.105 mol.\nJisim atom relatif Q = 74.74 ÷ 2.105 = 35.5."
+      explanation: "Peratus jisim Q = 100% − 25.26% = 74.74%.§§Percentage by mass of Q = 100% − 25.26% = 74.74%.\nAndaikan 100 g sebatian: Mol P = 25.26 ÷ 24 = 1.0525 mol.§§Assume 100 g of compound: Moles of P = 25.26 ÷ 24 = 1.0525 mol.\nKerana formula empirik ialah PQ₂, mol Q = 2 × 1.0525 = 2.105 mol.§§Since the empirical formula is PQ₂, moles of Q = 2 × 1.0525 = 2.105 mol.\nJisim atom relatif Q = 74.74 ÷ 2.105 = 35.5.§§Relative atomic mass of Q = 74.74 ÷ 2.105 = 35.5."
     },
     {
       id: "cq25-t4-b3-32",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-JUJ-Set01-34",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Formula empirik oksida logam adalah MO₂. Jika oksida logam mengandungi 60% logam M, berapakah jisim atom relatif logam M?\n[Jisim atom relatif: O = 16]",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Formula empirik oksida logam adalah MO₂. Jika oksida logam mengandungi 60% logam M, berapakah jisim atom relatif logam M?§§The empirical formula of a metal oxide is MO₂. If the metal oxide contains 60% of metal M, what is the relative atomic mass of metal M?\n[Jisim atom relatif: O = 16]§§[Relative atomic mass: O = 16]",
       options: [
         "24",
         "40",
@@ -953,15 +953,15 @@
         "120"
       ],
       correctIndex: 2,
-      explanation: "Peratus M dalam MO₂ = [M ÷ (M + 2×16)] × 100% = 60%.\nM ÷ (M + 32) = 0.6 → M = 0.6M + 19.2 → 0.4M = 19.2 → M = 48."
+      explanation: "Peratus M dalam MO₂ = [M ÷ (M + 2×16)] × 100% = 60%.§§Percentage of M in MO₂ = [M ÷ (M + 2×16)] × 100% = 60%.\nM ÷ (M + 32) = 0.6 → M = 0.6M + 19.2 → 0.4M = 19.2 → M = 48."
     },
     {
       id: "cq25-t4-b3-33",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Kelantan-32",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "5.6 g unsur M telah mengalami pengoksidaan dengan menerima 2.4 g oksigen dan membentuk sebatian oksida M dengan formula M₂O₃. Apakah jisim atom relatif bagi M?\n[Jisim atom relatif: O = 16]",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "5.6 g unsur M telah mengalami pengoksidaan dengan menerima 2.4 g oksigen dan membentuk sebatian oksida M dengan formula M₂O₃. Apakah jisim atom relatif bagi M?§§5.6 g of element M underwent oxidation by gaining 2.4 g of oxygen and formed an oxide compound of M with the formula M₂O₃. What is the relative atomic mass of M?\n[Jisim atom relatif: O = 16]§§[Relative atomic mass: O = 16]",
       options: [
         "24",
         "48",
@@ -969,15 +969,15 @@
         "112"
       ],
       correctIndex: 2,
-      explanation: "Bilangan mol O = 2.4 ÷ 16 = 0.15 mol.\nDaripada formula M₂O₃, nisbah mol M : O = 2 : 3.\nBilangan mol M = (2/3) × 0.15 = 0.10 mol.\nJisim atom relatif M = 5.6 ÷ 0.10 = 56."
+      explanation: "Bilangan mol O = 2.4 ÷ 16 = 0.15 mol.§§Number of moles of O = 2.4 ÷ 16 = 0.15 mol.\nDaripada formula M₂O₃, nisbah mol M : O = 2 : 3.§§From the formula M₂O₃, the mole ratio of M : O = 2 : 3.\nBilangan mol M = (2/3) × 0.15 = 0.10 mol.§§Number of moles of M = (2/3) × 0.15 = 0.10 mol.\nJisim atom relatif M = 5.6 ÷ 0.10 = 56.§§Relative atomic mass of M = 5.6 ÷ 0.10 = 56."
     },
     {
       id: "cq25-t4-b3-34",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SarawakSet-01-35",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Urea, CO(NH₂)₂ ialah baja yang kaya dengan nitrogen. Hitung peratus jisim nitrogen dalam urea, CO(NH₂)₂.\n[Jisim atom relatif: H = 1, C = 12, N = 14, O = 16]",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Urea, CO(NH₂)₂ ialah baja yang kaya dengan nitrogen. Hitung peratus jisim nitrogen dalam urea, CO(NH₂)₂.§§Urea, CO(NH₂)₂ is a fertiliser rich in nitrogen. Calculate the percentage by mass of nitrogen in urea, CO(NH₂)₂.\n[Jisim atom relatif: H = 1, C = 12, N = 14, O = 16]§§[Relative atomic mass: H = 1, C = 12, N = 14, O = 16]",
       options: [
         "16.24%",
         "28.00%",
@@ -985,15 +985,15 @@
         "46.67%"
       ],
       correctIndex: 3,
-      explanation: "JMR CO(NH₂)₂ = 12 + 16 + 2(14 + 2×1) = 28 + 32 = 60.\nJumlah jisim N dalam 1 molekul urea = 2 × 14 = 28.\nPeratus jisim N = (28 ÷ 60) × 100% = 46.67%."
+      explanation: "JMR CO(NH₂)₂ = 12 + 16 + 2(14 + 2×1) = 28 + 32 = 60.§§RMM of CO(NH₂)₂ = 12 + 16 + 2(14 + 2×1) = 28 + 32 = 60.\nJumlah jisim N dalam 1 molekul urea = 2 × 14 = 28.§§Total mass of N in 1 molecule of urea = 2 × 14 = 28.\nPeratus jisim N = (28 ÷ 60) × 100% = 46.67%.§§Percentage by mass of N = (28 ÷ 60) × 100% = 46.67%."
     },
     {
       id: "cq25-t4-b3-35",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Kedah-18",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Antara formula kimia berikut, yang manakah betul?",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Antara formula kimia berikut, yang manakah betul?§§Which of the following chemical formulae is correct?",
       options: [
         "Li₂O",
         "KBr₂",
@@ -1001,15 +1001,15 @@
         "MgNO₃"
       ],
       correctIndex: 0,
-      explanation: "Ion litium (Li⁺) dan ion oksida (O²⁻) bergabung membentuk Li₂O yang neutral secara elektrik. Formula yang betul bagi pilihan lain ialah KBr, AlCl₃ dan Mg(NO₃)₂."
+      explanation: "Ion litium (Li⁺) dan ion oksida (O²⁻) bergabung membentuk Li₂O yang neutral secara elektrik. Formula yang betul bagi pilihan lain ialah KBr, AlCl₃ dan Mg(NO₃)₂.§§Lithium ion (Li⁺) and oxide ion (O²⁻) combine to form electrically neutral Li₂O. The correct formulae for the other options are KBr, AlCl₃ and Mg(NO₃)₂."
     },
     {
       id: "cq25-t4-b3-36",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Selangor-24",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Formula untuk ion sulfat ialah SO₄²⁻ dan ion nitrat ialah NO₃⁻. Jika ion Y dan ion sulfat membentuk sebatian dengan formula YSO₄, nyatakan formula untuk sebatian yang terbentuk oleh ion Y dan ion nitrat.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Formula untuk ion sulfat ialah SO₄²⁻ dan ion nitrat ialah NO₃⁻. Jika ion Y dan ion sulfat membentuk sebatian dengan formula YSO₄, nyatakan formula untuk sebatian yang terbentuk oleh ion Y dan ion nitrat.§§The formula for sulphate ion is SO₄²⁻ and nitrate ion is NO₃⁻. If ion Y and sulphate ion form a compound with the formula YSO₄, state the formula of the compound formed by ion Y and nitrate ion.",
       options: [
         "YNO₃",
         "Y₂NO",
@@ -1017,15 +1017,15 @@
         "Y(NO₃)₂"
       ],
       correctIndex: 3,
-      explanation: "Dalam YSO₄, cas ion SO₄²⁻ ialah −2, maka cas ion Y mestilah +2 (Y²⁺) supaya sebatian neutral.\nApabila Y²⁺ bergabung dengan ion nitrat NO₃⁻, formula sebatian yang terbentuk ialah Y(NO₃)₂."
+      explanation: "Dalam YSO₄, cas ion SO₄²⁻ ialah −2, maka cas ion Y mestilah +2 (Y²⁺) supaya sebatian neutral.§§In YSO₄, the charge of SO₄²⁻ ion is −2, so the charge of ion Y must be +2 (Y²⁺) for the compound to be neutral.\nApabila Y²⁺ bergabung dengan ion nitrat NO₃⁻, formula sebatian yang terbentuk ialah Y(NO₃)₂.§§When Y²⁺ combines with nitrate ion NO₃⁻, the formula of the compound formed is Y(NO₃)₂."
     },
     {
       id: "cq25-t4-b3-37",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Terengganu-32",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Formula bagi ion sulfat adalah SO₄²⁻ dan ion nitrat adalah NO₃⁻. Jika formula garam sulfat bagi T ialah TSO₄, apakah formula garam nitrat bagi T?",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Formula bagi ion sulfat adalah SO₄²⁻ dan ion nitrat adalah NO₃⁻. Jika formula garam sulfat bagi T ialah TSO₄, apakah formula garam nitrat bagi T?§§The formula for sulphate ion is SO₄²⁻ and nitrate ion is NO₃⁻. If the formula of the sulphate salt of T is TSO₄, what is the formula of the nitrate salt of T?",
       options: [
         "T(NO₃)₃",
         "T(NO₃)₂",
@@ -1033,15 +1033,15 @@
         "TNO₃"
       ],
       correctIndex: 1,
-      explanation: "Daripada formula TSO₄ dengan ion sulfat SO₄²⁻, cas bagi ion logam T ialah +2 (T²⁺).\nApabila T²⁺ bergabung dengan ion nitrat NO₃⁻, formula garam nitratnya ialah T(NO₃)₂."
+      explanation: "Daripada formula TSO₄ dengan ion sulfat SO₄²⁻, cas bagi ion logam T ialah +2 (T²⁺).§§From the formula TSO₄ with sulphate ion SO₄²⁻, the charge of metal ion T is +2 (T²⁺).\nApabila T²⁺ bergabung dengan ion nitrat NO₃⁻, formula garam nitratnya ialah T(NO₃)₂.§§When T²⁺ combines with nitrate ion NO₃⁻, the formula of its nitrate salt is T(NO₃)₂."
     },
     {
       id: "cq25-t4-b3-38",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-JUJ-Set02-23",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Formula ion bagi unsur Y dan unsur Z adalah seperti berikut.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Formula ion bagi unsur Y dan unsur Z adalah seperti berikut.§§The ionic formulae of element Y and element Z are as follows.",
       svg: `<svg viewBox="0 0 320 76" class="cq-svg" role="img" aria-label="Formula ion Y3+ dan Z2-">
         <rect x="0" y="0" width="320" height="76" rx="10" fill="#ffffff"/>
         <rect x="36" y="14" width="248" height="48" rx="4" fill="#f8fafc" stroke="#0f172a" stroke-width="1.6"/>
@@ -1049,7 +1049,7 @@
         <text x="98" y="47" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Y<tspan dy="-9" font-size="14">3+</tspan></text>
         <text x="222" y="47" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Z<tspan dy="-9" font-size="14">2−</tspan></text>
       </svg>`,
-      questionAfter: "Antara formula kimia berikut, yang manakah mewakili tindak balas antara Y dan Z?",
+      questionAfter: "Antara formula kimia berikut, yang manakah mewakili tindak balas antara Y dan Z?§§Which of the following chemical formulae represents the reaction between Y and Z?",
       options: [
         "YZ",
         "Y₃Z₂",
@@ -1057,15 +1057,15 @@
         "YZ₂"
       ],
       correctIndex: 2,
-      explanation: "Menggunakan kaedah silang cas antara ion Y³⁺ (cas +3) dan ion Z²⁻ (cas −2): 2 ion Y³⁺ (+6) menyeimbangkan 3 ion Z²⁻ (−6). Maka formula kimia sebatian ialah Y₂Z₃."
+      explanation: "Menggunakan kaedah silang cas antara ion Y³⁺ (cas +3) dan ion Z²⁻ (cas −2): 2 ion Y³⁺ (+6) menyeimbangkan 3 ion Z²⁻ (−6). Maka formula kimia sebatian ialah Y₂Z₃.§§Using the cross-exchange method between ion Y³⁺ (charge +3) and ion Z²⁻ (charge −2): 2 Y³⁺ ions (+6) balance 3 Z²⁻ ions (−6). Therefore, the chemical formula of the compound is Y₂Z₃."
     },
     {
       id: "cq25-t4-b3-39",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-JUJ-Set01-16",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Oksida bagi logam Q mempunyai formula kimia Q₂O₃ dan kalium fosfat mempunyai formula kimia K₃PO₄. Apakah formula fosfat bagi logam Q?",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Oksida bagi logam Q mempunyai formula kimia Q₂O₃ dan kalium fosfat mempunyai formula kimia K₃PO₄. Apakah formula fosfat bagi logam Q?§§The oxide of metal Q has the chemical formula Q₂O₃ and potassium phosphate has the chemical formula K₃PO₄. What is the formula of the phosphate of metal Q?",
       options: [
         "QPO₄",
         "Q₂PO₄",
@@ -1073,15 +1073,15 @@
         "Q(PO₄)₃"
       ],
       correctIndex: 0,
-      explanation: "Daripada Q₂O₃ (dengan O²⁻), cas ion logam Q ialah +3 (Q³⁺).\nDaripada K₃PO₄ (dengan K⁺), cas ion fosfat ialah −3 (PO₄³⁻).\nKerana magnitud cas adalah sama (3+ dan 3−), formula fosfat bagi logam Q ialah QPO₄."
+      explanation: "Daripada Q₂O₃ (dengan O²⁻), cas ion logam Q ialah +3 (Q³⁺).§§From Q₂O₃ (with O²⁻), the charge of metal ion Q is +3 (Q³⁺).\nDaripada K₃PO₄ (dengan K⁺), cas ion fosfat ialah −3 (PO₄³⁻).§§From K₃PO₄ (with K⁺), the charge of phosphate ion is −3 (PO₄³⁻).\nKerana magnitud cas adalah sama (3+ dan 3−), formula fosfat bagi logam Q ialah QPO₄.§§Since the magnitudes of charges are equal (3+ and 3−), the formula of the phosphate of metal Q is QPO₄."
     },
     {
       id: "cq25-t4-b3-40",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-NegeriSembilan-15",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Sebatian Z terdiri daripada ion plumbum(II) dan ion hidroksida. Antara yang berikut, yang manakah merupakan formula sebatian Z?",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Sebatian Z terdiri daripada ion plumbum(II) dan ion hidroksida. Antara yang berikut, yang manakah merupakan formula sebatian Z?§§Compound Z consists of lead(II) ions and hydroxide ions. Which of the following is the formula of compound Z?",
       options: [
         "PbOH",
         "PbOH₂",
@@ -1089,24 +1089,24 @@
         "Pb(OH)₂"
       ],
       correctIndex: 3,
-      explanation: "Ion plumbum(II) ialah Pb²⁺ dan ion hidroksida ialah OH⁻. Dua ion OH⁻ diperlukan untuk menyeimbangkan satu ion Pb²⁺, maka formulanya ialah Pb(OH)₂."
+      explanation: "Ion plumbum(II) ialah Pb²⁺ dan ion hidroksida ialah OH⁻. Dua ion OH⁻ diperlukan untuk menyeimbangkan satu ion Pb²⁺, maka formulanya ialah Pb(OH)₂.§§Lead(II) ion is Pb²⁺ and hydroxide ion is OH⁻. Two OH⁻ ions are needed to balance one Pb²⁺ ion, so its formula is Pb(OH)₂."
     },
     {
       id: "cq25-t4-b3-41",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Pahang-23",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "Jadual 1 menunjukkan maklumat bagi atom unsur P dan Q.",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "Jadual 1 menunjukkan maklumat bagi atom unsur P dan Q.§§Table 1 shows information for atoms of elements P and Q.",
       table: {
-        caption: "Jadual 1",
-        headers: ["Unsur", "Nombor proton", "Nombor nukleon"],
+        caption: "Jadual 1§§Table 1",
+        headers: ["Unsur§§Element", "Nombor proton§§Proton number", "Nombor nukleon§§Nucleon number"],
         rows: [
           ["P", "5", "11"],
           ["Q", "8", "16"]
         ]
       },
-      questionAfter: "Apakah formula sebatian yang terbentuk antara unsur P dan Q?",
+      questionAfter: "Apakah formula sebatian yang terbentuk antara unsur P dan Q?§§What is the formula of the compound formed between elements P and Q?",
       options: [
         "PQ₂",
         "P₂Q",
@@ -1114,15 +1114,15 @@
         "PQ"
       ],
       correctIndex: 2,
-      explanation: "Atom P (nombor proton 5) mempunyai susunan elektron 2.3 (valensi 3).\nAtom Q (nombor proton 8) mempunyai susunan elektron 2.6 (valensi 2).\nDengan menyilang valensi P (3) dan Q (2), formula sebatian yang terbentuk ialah P₂Q₃."
+      explanation: "Atom P (nombor proton 5) mempunyai susunan elektron 2.3 (valensi 3).§§Atom P (proton number 5) has an electron arrangement of 2.3 (valency 3).\nAtom Q (nombor proton 8) mempunyai susunan elektron 2.6 (valensi 2).§§Atom Q (proton number 8) has an electron arrangement of 2.6 (valency 2).\nDengan menyilang valensi P (3) dan Q (2), formula sebatian yang terbentuk ialah P₂Q₃.§§By crossing the valencies of P (3) and Q (2), the formula of the compound formed is P₂Q₃."
     },
     {
       id: "cq25-t4-b3-42",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Kelantan-06",
-      slot: "ChemQuest 2025 • 3.3 Formula Kimia",
-      question: "J adalah unsur Kumpulan 1. Apakah formula kimia yang terbentuk apabila J bertindak balas dengan unsur M?\n[Nombor proton M = 16]",
+      slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
+      question: "J adalah unsur Kumpulan 1. Apakah formula kimia yang terbentuk apabila J bertindak balas dengan unsur M?§§J is a Group 1 element. What is the chemical formula formed when J reacts with element M?\n[Nombor proton M = 16]§§[Proton number of M = 16]",
       options: [
         "JM",
         "JM₂",
@@ -1130,15 +1130,15 @@
         "J₂M₃"
       ],
       correctIndex: 2,
-      explanation: "Unsur J (Kumpulan 1) mempunyai 1 elektron valens dan mendermakan 1 elektron membentuk ion J⁺.\nUnsur M (nombor proton 16) mempunyai susunan elektron 2.8.6 dan menerima 2 elektron membentuk ion M²⁻.\nMaka formula kimia sebatian yang terbentuk ialah J₂M."
+      explanation: "Unsur J (Kumpulan 1) mempunyai 1 elektron valens dan mendermakan 1 elektron membentuk ion J⁺.§§Element J (Group 1) has 1 valence electron and donates 1 electron to form ion J⁺.\nUnsur M (nombor proton 16) mempunyai susunan elektron 2.8.6 dan menerima 2 elektron membentuk ion M²⁻.§§Element M (proton number 16) has an electron arrangement of 2.8.6 and gains 2 electrons to form ion M²⁻.\nMaka formula kimia sebatian yang terbentuk ialah J₂M.§§Thus, the chemical formula of the compound formed is J₂M."
     },
     {
       id: "cq25-t4-b3-43",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Perlis-22",
-      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia",
-      question: "Persamaan kimia manakah yang seimbang?",
+      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia§§ChemQuest 2025 • 3.4 Chemical Equation",
+      question: "Persamaan kimia manakah yang seimbang?§§Which chemical equation is balanced?",
       options: [
         "CaCO₃ → CaO + 2CO₂",
         "Zn + 2HCl → ZnCl₂ + H₂",
@@ -1146,15 +1146,15 @@
         "NaOH + H₂SO₄ → Na₂SO₄ + H₂O"
       ],
       correctIndex: 1,
-      explanation: "Semakan bilangan atom di kiri dan kanan:\n• B: Zn + 2HCl → ZnCl₂ + H₂ mempunyai 1 Zn, 2 H dan 2 Cl di kedua-dua belah (Seimbang!).\n• A tidak seimbang (C: 1 vs 2), C tidak seimbang (O: 6 vs 7), D tidak seimbang (Na: 1 vs 2)."
+      explanation: "Semakan bilangan atom di kiri dan kanan:§§Check the number of atoms on the left and right:\n• B: Zn + 2HCl → ZnCl₂ + H₂ mempunyai 1 Zn, 2 H dan 2 Cl di kedua-dua belah (Seimbang!).§§• B: Zn + 2HCl → ZnCl₂ + H₂ has 1 Zn, 2 H and 2 Cl on both sides (Balanced!).\n• A tidak seimbang (C: 1 vs 2), C tidak seimbang (O: 6 vs 7), D tidak seimbang (Na: 1 vs 2).§§• A is unbalanced (C: 1 vs 2), C is unbalanced (O: 6 vs 7), D is unbalanced (Na: 1 vs 2)."
     },
     {
       id: "cq25-t4-b3-44",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Terengganu MPP2-17",
-      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia",
-      question: "Persamaan kimia yang manakah seimbang?",
+      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia§§ChemQuest 2025 • 3.4 Chemical Equation",
+      question: "Persamaan kimia yang manakah seimbang?§§Which chemical equation is balanced?",
       options: [
         "2H₂O₂ → H₂O + 2O₂",
         "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O",
@@ -1162,24 +1162,24 @@
         "2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + Cl₂ + 8H₂O"
       ],
       correctIndex: 1,
-      explanation: "Semakan setiap persamaan:\n• B: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O mempunyai C = 4, H = 12 dan O = 14 di kedua-dua belah (Seimbang!).\n• A tidak seimbang (O: 4 vs 5).\n• C tidak seimbang (O: 36 vs 32; sepatutnya 3O₂).\n• D tidak seimbang (Cl: 16 vs 8; sepatutnya 5Cl₂)."
+      explanation: "Semakan setiap persamaan:§§Check each equation:\n• B: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O mempunyai C = 4, H = 12 dan O = 14 di kedua-dua belah (Seimbang!).§§• B: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O has C = 4, H = 12 and O = 14 on both sides (Balanced!).\n• A tidak seimbang (O: 4 vs 5).§§• A is unbalanced (O: 4 vs 5).\n• C tidak seimbang (O: 36 vs 32; sepatutnya 3O₂).§§• C is unbalanced (O: 36 vs 32; should be 3O₂).\n• D tidak seimbang (Cl: 16 vs 8; sepatutnya 5Cl₂).§§• D is unbalanced (Cl: 16 vs 8; should be 5Cl₂)."
     },
     {
       id: "cq25-t4-b3-45",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-JUJ-Set02-31",
-      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia",
-      question: "Jadual 5 menunjukkan dua atom unsur dan susunan elektronnya. Huruf yang digunakan bukan simbol sebenar bagi unsur tersebut.",
+      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia§§ChemQuest 2025 • 3.4 Chemical Equation",
+      question: "Jadual 5 menunjukkan dua atom unsur dan susunan elektronnya. Huruf yang digunakan bukan simbol sebenar bagi unsur tersebut.§§Table 5 shows two atoms of elements and their electron arrangements. The letters used are not the actual symbols of the elements.",
       table: {
-        caption: "Jadual 5",
-        headers: ["Atom unsur", "Susunan elektron"],
+        caption: "Jadual 5§§Table 5",
+        headers: ["Atom unsur§§Atom of element", "Susunan elektron§§Electron arrangement"],
         rows: [
           ["M", "2.8.1"],
           ["N", "2.6"]
         ]
       },
-      questionAfter: "Manakah antara berikut merupakan persamaan kimia yang seimbang bagi tindak balas antara unsur M dan N?",
+      questionAfter: "Manakah antara berikut merupakan persamaan kimia yang seimbang bagi tindak balas antara unsur M dan N?§§Which of the following is the balanced chemical equation for the reaction between elements M and N?",
       options: [
         "M + N₂ → M₂N",
         "2M + N₂ → 2MN",
@@ -1187,15 +1187,15 @@
         "4M + 2N → 2M₂N"
       ],
       correctIndex: 2,
-      explanation: "M (2.8.1, logam Kumpulan 1) wujud sebagai atom tunggal M dan membentuk ion M⁺. N (2.6, seperti oksigen) wujud sebagai molekul dwiatom N₂ dan membentuk ion N²⁻.\nFormula sebatian ialah M₂N.\nPersamaan kimia seimbang: 4M + N₂ → 2M₂N."
+      explanation: "M (2.8.1, logam Kumpulan 1) wujud sebagai atom tunggal M dan membentuk ion M⁺. N (2.6, seperti oksigen) wujud sebagai molekul dwiatom N₂ dan membentuk ion N²⁻.§§M (2.8.1, Group 1 metal) exists as a single atom M and forms ion M⁺. N (2.6, like oxygen) exists as diatomic molecules N₂ and forms ion N²⁻.\nFormula sebatian ialah M₂N.§§The formula of the compound is M₂N.\nPersamaan kimia seimbang: 4M + N₂ → 2M₂N.§§Balanced chemical equation: 4M + N₂ → 2M₂N."
     },
     {
       id: "cq25-t4-b3-46",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-JUJ-Set01-35",
-      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia",
-      question: "Rajah 11 menunjukkan susunan elektron bagi atom P dan atom Q.",
+      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia§§ChemQuest 2025 • 3.4 Chemical Equation",
+      question: "Rajah 11 menunjukkan susunan elektron bagi atom P dan atom Q.§§Diagram 11 shows the electron arrangements of atom P and atom Q.",
       svg: `<svg viewBox="0 0 420 185" class="cq-svg" role="img" aria-label="Susunan elektron atom P (2.8.1) dan atom Q (2.6)">
         <rect x="0" y="0" width="420" height="185" rx="10" fill="#ffffff"/>
         <!-- Atom P (2.8.1) pusat (115, 92) -->
@@ -1228,7 +1228,7 @@
         <circle cx="286" cy="42" r="4.5" fill="#0f172a"/><circle cx="277" cy="50" r="4.5" fill="#0f172a"/>
         <circle cx="260" cy="110" r="4.5" fill="#0f172a"/><circle cx="266" cy="121" r="4.5" fill="#0f172a"/>
       </svg>`,
-      questionAfter: "Antara berikut, yang manakah mewakili persamaan kimia bagi pembentukan sebatian bagi atom P dan Q?",
+      questionAfter: "Antara berikut, yang manakah mewakili persamaan kimia bagi pembentukan sebatian bagi atom P dan Q?§§Which of the following represents the chemical equation for the formation of the compound of atoms P and Q?",
       options: [
         "P + 2Q → PQ₂",
         "2P + Q → P₂Q",
@@ -1236,31 +1236,31 @@
         "4P + Q₂ → 2P₂Q"
       ],
       correctIndex: 3,
-      explanation: "Atom P mempunyai susunan elektron 2.8.1 (logam Kumpulan 1, membentuk ion P⁺). Atom Q mempunyai susunan elektron 2.6 (bukan logam seperti oksigen, wujud sebagai molekul dwiatom Q₂ dan membentuk ion Q²⁻).\nSebatian yang terbentuk ialah P₂Q.\nPersamaan kimia seimbang: 4P + Q₂ → 2P₂Q."
+      explanation: "Atom P mempunyai susunan elektron 2.8.1 (logam Kumpulan 1, membentuk ion P⁺). Atom Q mempunyai susunan elektron 2.6 (bukan logam seperti oksigen, wujud sebagai molekul dwiatom Q₂ dan membentuk ion Q²⁻).§§Atom P has an electron arrangement of 2.8.1 (Group 1 metal, forms ion P⁺). Atom Q has an electron arrangement of 2.6 (non-metal like oxygen, exists as diatomic molecules Q₂ and forms ion Q²⁻).\nSebatian yang terbentuk ialah P₂Q.§§The compound formed is P₂Q.\nPersamaan kimia seimbang: 4P + Q₂ → 2P₂Q.§§Balanced chemical equation: 4P + Q₂ → 2P₂Q."
     },
     {
       id: "cq25-t4-b3-47",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SarawakSet-01-05",
-      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia",
-      question: "Persamaan berikut mewakili satu tindak balas kimia:\nK₂CO₃(ak) + Ca(NO₃)₂(ak) → CaCO₃(p) + 2KNO₃(ak)\nAntara yang berikut, pernyataan manakah yang betul?",
+      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia§§ChemQuest 2025 • 3.4 Chemical Equation",
+      question: "Persamaan berikut mewakili satu tindak balas kimia:§§The following equation represents a chemical reaction:\nK₂CO₃(ak) + Ca(NO₃)₂(ak) → CaCO₃(p) + 2KNO₃(ak)§§K₂CO₃(aq) + Ca(NO₃)₂(aq) → CaCO₃(s) + 2KNO₃(aq)\nAntara yang berikut, pernyataan manakah yang betul?§§Which of the following statements is correct?",
       options: [
-        "Dua mol kalium karbonat bertindak balas dengan satu mol kalsium nitrat",
-        "Bahan tindak balas ialah pepejal kalium karbonat dan larutan kalsium nitrat",
-        "Hasil tindak balas ialah mendakan kalsium karbonat dan larutan kalium nitrat",
-        "Dua mol kalsium karbonat dan satu mol kalium nitrat terbentuk"
+        "Dua mol kalium karbonat bertindak balas dengan satu mol kalsium nitrat§§Two moles of potassium carbonate react with one mole of calcium nitrate",
+        "Bahan tindak balas ialah pepejal kalium karbonat dan larutan kalsium nitrat§§The reactants are solid potassium carbonate and calcium nitrate solution",
+        "Hasil tindak balas ialah mendakan kalsium karbonat dan larutan kalium nitrat§§The products are calcium carbonate precipitate and potassium nitrate solution",
+        "Dua mol kalsium karbonat dan satu mol kalium nitrat terbentuk§§Two moles of calcium carbonate and one mole of potassium nitrate are formed"
       ],
       correctIndex: 2,
-      explanation: "Berdasarkan simbol keadaan fizik dalam persamaan:\n• Bahan tindak balas: 1 mol larutan akueus K₂CO₃(ak) + 1 mol larutan akueus Ca(NO₃)₂(ak).\n• Hasil tindak balas: 1 mol mendakan pepejal kalsium karbonat, CaCO₃(p) + 2 mol larutan akueus kalium nitrat, KNO₃(ak)."
+      explanation: "Berdasarkan simbol keadaan fizik dalam persamaan:§§Based on the physical state symbols in the equation:\n• Bahan tindak balas: 1 mol larutan akueus K₂CO₃(ak) + 1 mol larutan akueus Ca(NO₃)₂(ak).§§• Reactants: 1 mol of aqueous solution K₂CO₃(aq) + 1 mol of aqueous solution Ca(NO₃)₂(aq).\n• Hasil tindak balas: 1 mol mendakan pepejal kalsium karbonat, CaCO₃(p) + 2 mol larutan akueus kalium nitrat, KNO₃(ak).§§• Products: 1 mol of solid calcium carbonate precipitate, CaCO₃(s) + 2 mol of aqueous potassium nitrate solution, KNO₃(aq)."
     },
     {
       id: "cq25-t4-b3-48",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SBP-18",
-      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia",
-      question: "Rajah 18 menunjukkan pembentukan ammonium klorida.",
+      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia§§ChemQuest 2025 • 3.4 Chemical Equation",
+      question: "Rajah 18 menunjukkan pembentukan ammonium klorida.§§Diagram 18 shows the formation of ammonium chloride.",
       svg: `<svg viewBox="0 0 430 165" class="cq-svg" role="img" aria-label="Dua tabung didih mengandungi gas hidrogen klorida dan gas ammonia bertemu membentuk wasap putih ammonium klorida">
         <rect x="0" y="0" width="430" height="165" rx="10" fill="#ffffff"/>
         <!-- Awan wasap putih di pertemuan mulut tabung -->
@@ -1279,23 +1279,23 @@
         <line x1="242" y1="68" x2="284" y2="68" stroke="#0f172a" stroke-width="1.3"/>
         <text x="290" y="72" font-size="12" font-weight="700" fill="#0f172a">Gas ammonia</text>
       </svg>`,
-      questionAfter: "Antara yang berikut, pernyataan manakah yang betul tentang tindak balas itu?",
+      questionAfter: "Antara yang berikut, pernyataan manakah yang betul tentang tindak balas itu?§§Which of the following statements is correct about the reaction?",
       options: [
-        "1 unit hidrogen klorida bertindak balas dengan 1 unit ammonia menghasilkan 1 unit ammonium klorida",
-        "1 mol molekul hidrogen klorida bertindak balas dengan 1 mol molekul ammonia menghasilkan 1 mol ammonium klorida",
-        "1 molekul hidrogen klorida bertindak balas dengan 1 molekul ammonia menghasilkan 1 molekul ammonium klorida",
-        "0.5 mol molekul hidrogen klorida bertindak balas dengan 1 mol molekul ammonia menghasilkan 1.5 mol ammonium klorida"
+        "1 unit hidrogen klorida bertindak balas dengan 1 unit ammonia menghasilkan 1 unit ammonium klorida§§1 unit of hydrogen chloride reacts with 1 unit of ammonia to produce 1 unit of ammonium chloride",
+        "1 mol molekul hidrogen klorida bertindak balas dengan 1 mol molekul ammonia menghasilkan 1 mol ammonium klorida§§1 mole of hydrogen chloride molecules reacts with 1 mole of ammonia molecules to produce 1 mole of ammonium chloride",
+        "1 molekul hidrogen klorida bertindak balas dengan 1 molekul ammonia menghasilkan 1 molekul ammonium klorida§§1 molecule of hydrogen chloride reacts with 1 molecule of ammonia to produce 1 molecule of ammonium chloride",
+        "0.5 mol molekul hidrogen klorida bertindak balas dengan 1 mol molekul ammonia menghasilkan 1.5 mol ammonium klorida§§0.5 mole of hydrogen chloride molecules reacts with 1 mole of ammonia molecules to produce 1.5 moles of ammonium chloride"
       ],
       correctIndex: 1,
-      explanation: "Persamaan kimia: HCl(g) + NH₃(g) → NH₄Cl(p).\nSecara kuantitatif, 1 mol molekul hidrogen klorida bertindak balas dengan 1 mol molekul ammonia menghasilkan 1 mol ammonium klorida. (Pilihan C salah kerana ammonium klorida ialah sebatian ion yang terdiri daripada unit formula/ion, bukan molekul)."
+      explanation: "Persamaan kimia: HCl(g) + NH₃(g) → NH₄Cl(p).§§Chemical equation: HCl(g) + NH₃(g) → NH₄Cl(s).\nSecara kuantitatif, 1 mol molekul hidrogen klorida bertindak balas dengan 1 mol molekul ammonia menghasilkan 1 mol ammonium klorida. (Pilihan C salah kerana ammonium klorida ialah sebatian ion yang terdiri daripada unit formula/ion, bukan molekul).§§Quantitatively, 1 mole of hydrogen chloride molecules reacts with 1 mole of ammonia molecules to produce 1 mole of ammonium chloride. (Option C is incorrect because ammonium chloride is an ionic compound consisting of formula units/ions, not molecules)."
     },
     {
       id: "cq25-t4-b3-49",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Melaka-37",
-      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia",
-      question: "Aiman sedang menyiapkan eksperimen untuk projek sainsnya. Dia membakar jalur logam magnesium dalam udara menggunakan penunu Bunsen. Selepas pembakaran lengkap, dia mendapati serbuk putih telah terbentuk. Dia menggunakan 24 g magnesium semasa eksperimen tersebut.\nBerdasarkan situasi di atas, kira jisim magnesium oksida yang terbentuk.\n[Jisim atom relatif: Mg = 24, O = 16]",
+      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia§§ChemQuest 2025 • 3.4 Chemical Equation",
+      question: "Aiman sedang menyiapkan eksperimen untuk projek sainsnya. Dia membakar jalur logam magnesium dalam udara menggunakan penunu Bunsen. Selepas pembakaran lengkap, dia mendapati serbuk putih telah terbentuk. Dia menggunakan 24 g magnesium semasa eksperimen tersebut.§§Aiman is carrying out an experiment for his science project. He burns a strip of magnesium metal in air using a Bunsen burner. After complete combustion, he finds that a white powder is formed. He used 24 g of magnesium during the experiment.\nBerdasarkan situasi di atas, kira jisim magnesium oksida yang terbentuk.§§Based on the situation above, calculate the mass of magnesium oxide formed.\n[Jisim atom relatif: Mg = 24, O = 16]§§[Relative atomic mass: Mg = 24, O = 16]",
       options: [
         "80 g",
         "32 g",
@@ -1303,15 +1303,15 @@
         "40 g"
       ],
       correctIndex: 3,
-      explanation: "Persamaan kimia: 2Mg + O₂ → 2MgO.\nBilangan mol Mg = 24 ÷ 24 = 1.0 mol.\nDaripada nisbah stoikiometri 2 mol Mg : 2 mol MgO, bilangan mol MgO = 1.0 mol.\nJisim molar MgO = 24 + 16 = 40 g mol⁻¹.\nJisim MgO terbentuk = 1.0 mol × 40 g mol⁻¹ = 40 g."
+      explanation: "Persamaan kimia: 2Mg + O₂ → 2MgO.§§Chemical equation: 2Mg + O₂ → 2MgO.\nBilangan mol Mg = 24 ÷ 24 = 1.0 mol.§§Number of moles of Mg = 24 ÷ 24 = 1.0 mol.\nDaripada nisbah stoikiometri 2 mol Mg : 2 mol MgO, bilangan mol MgO = 1.0 mol.§§From the stoichiometric ratio 2 mol Mg : 2 mol MgO, number of moles of MgO = 1.0 mol.\nJisim molar MgO = 24 + 16 = 40 g mol⁻¹.§§Molar mass of MgO = 24 + 16 = 40 g mol⁻¹.\nJisim MgO terbentuk = 1.0 mol × 40 g mol⁻¹ = 40 g.§§Mass of MgO formed = 1.0 mol × 40 g mol⁻¹ = 40 g."
     },
     {
       id: "cq25-t4-b3-50",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Perlis-32",
-      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia",
-      question: "Rajah 12 menunjukkan perwakilan piawai bagi unsur Q dan R.",
+      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia§§ChemQuest 2025 • 3.4 Chemical Equation",
+      question: "Rajah 12 menunjukkan perwakilan piawai bagi unsur Q dan R.§§Diagram 12 shows the standard representations of elements Q and R.",
       svg: `<svg viewBox="0 0 320 110" class="cq-svg" role="img" aria-label="Perwakilan piawai unsur Q dengan nombor nukleon 24 nombor proton 12 dan unsur R dengan nombor nukleon 16 nombor proton 8">
         <rect x="0" y="0" width="320" height="110" rx="10" fill="#ffffff"/>
         <!-- Unsur Q -->
@@ -1323,7 +1323,7 @@
         <text x="210" y="84" text-anchor="end" font-size="16" font-weight="700" fill="#0f172a">8</text>
         <text x="218" y="76" font-size="52" font-weight="700" fill="#0f172a" font-family="Georgia, serif">R</text>
       </svg>`,
-      questionAfter: "0.5 mol unsur Q bertindak balas dengan unsur R membentuk sebatian QR. Berapakah jisim QR yang terbentuk daripada tindak balas tersebut?",
+      questionAfter: "0.5 mol unsur Q bertindak balas dengan unsur R membentuk sebatian QR. Berapakah jisim QR yang terbentuk daripada tindak balas tersebut?§§0.5 mole of element Q reacts with element R to form compound QR. What is the mass of QR formed from the reaction?",
       options: [
         "10.0 g",
         "16.0 g",
@@ -1331,15 +1331,15 @@
         "24.0 g"
       ],
       correctIndex: 2,
-      explanation: "Daripada perwakilan piawai: JAR Q = 24 dan JAR R = 16.\nPersamaan tindak balas: 2Q + R₂ → 2QR (nisbah 1 mol Q : 1 mol QR).\nMaka 0.5 mol Q menghasilkan 0.5 mol QR.\nJisim molar QR = 24 + 16 = 40 g mol⁻¹.\nJisim QR = 0.5 mol × 40 g mol⁻¹ = 20.0 g."
+      explanation: "Daripada perwakilan piawai: JAR Q = 24 dan JAR R = 16.§§From the standard representations: RAM of Q = 24 and RAM of R = 16.\nPersamaan tindak balas: 2Q + R₂ → 2QR (nisbah 1 mol Q : 1 mol QR).§§Reaction equation: 2Q + R₂ → 2QR (ratio 1 mol Q : 1 mol QR).\nMaka 0.5 mol Q menghasilkan 0.5 mol QR.§§Thus, 0.5 mol of Q produces 0.5 mol of QR.\nJisim molar QR = 24 + 16 = 40 g mol⁻¹.§§Molar mass of QR = 24 + 16 = 40 g mol⁻¹.\nJisim QR = 0.5 mol × 40 g mol⁻¹ = 20.0 g.§§Mass of QR = 0.5 mol × 40 g mol⁻¹ = 20.0 g."
     },
     {
       id: "cq25-t4-b3-51",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-SBP-32",
-      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia",
-      question: "Formula empirik bagi sebatian P adalah CH₂O. Berapakah isi padu gas hidrogen yang terbebas apabila 20 cm³ sebatian P 0.5 mol dm⁻³ bertindak balas dengan zink berlebihan?\n[Jisim atom relatif: H = 1, C = 12, O = 16; Jisim molar sebatian P = 60 g mol⁻¹; Isi padu molar gas = 24 dm³ mol⁻¹ pada keadaan bilik]",
+      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia§§ChemQuest 2025 • 3.4 Chemical Equation",
+      question: "Formula empirik bagi sebatian P adalah CH₂O. Berapakah isi padu gas hidrogen yang terbebas apabila 20 cm³ sebatian P 0.5 mol dm⁻³ bertindak balas dengan zink berlebihan?§§The empirical formula of compound P is CH₂O. What is the volume of hydrogen gas released when 20 cm³ of 0.5 mol dm⁻³ compound P reacts with excess zinc?\n[Jisim atom relatif: H = 1, C = 12, O = 16; Jisim molar sebatian P = 60 g mol⁻¹; Isi padu molar gas = 24 dm³ mol⁻¹ pada keadaan bilik]§§[Relative atomic mass: H = 1, C = 12, O = 16; Molar mass of compound P = 60 g mol⁻¹; Molar volume of gas = 24 dm³ mol⁻¹ at room conditions]",
       options: [
         "120 cm³",
         "240 cm³",
@@ -1347,15 +1347,15 @@
         "2400 cm³"
       ],
       correctIndex: 0,
-      explanation: "(CH₂O)ₙ = 60 → (12 + 2 + 16)n = 60 → 30n = 60 → n = 2.\nFormula molekul sebatian P ialah C₂H₄O₂, iaitu asid etanoik (CH₃COOH).\nPersamaan: 2CH₃COOH + Zn → (CH₃COO)₂Zn + H₂.\nBilangan mol CH₃COOH = (0.5 × 20) ÷ 1000 = 0.01 mol.\nDaripada nisbah 2 mol CH₃COOH : 1 mol H₂, bilangan mol H₂ = 0.01 ÷ 2 = 0.005 mol.\nIsi padu gas H₂ = 0.005 mol × 24 dm³ mol⁻¹ = 0.12 dm³ = 120 cm³."
+      explanation: "(CH₂O)ₙ = 60 → (12 + 2 + 16)n = 60 → 30n = 60 → n = 2.\nFormula molekul sebatian P ialah C₂H₄O₂, iaitu asid etanoik (CH₃COOH).§§The molecular formula of compound P is C₂H₄O₂, which is ethanoic acid (CH₃COOH).\nPersamaan: 2CH₃COOH + Zn → (CH₃COO)₂Zn + H₂.§§Equation: 2CH₃COOH + Zn → (CH₃COO)₂Zn + H₂.\nBilangan mol CH₃COOH = (0.5 × 20) ÷ 1000 = 0.01 mol.§§Number of moles of CH₃COOH = (0.5 × 20) ÷ 1000 = 0.01 mol.\nDaripada nisbah 2 mol CH₃COOH : 1 mol H₂, bilangan mol H₂ = 0.01 ÷ 2 = 0.005 mol.§§From the ratio 2 mol CH₃COOH : 1 mol H₂, number of moles of H₂ = 0.01 ÷ 2 = 0.005 mol.\nIsi padu gas H₂ = 0.005 mol × 24 dm³ mol⁻¹ = 0.12 dm³ = 120 cm³.§§Volume of H₂ gas = 0.005 mol × 24 dm³ mol⁻¹ = 0.12 dm³ = 120 cm³."
     },
     {
       id: "cq25-t4-b3-52",
       chapterId: "T4-B3",
       source: "ChemQuest 2025",
       paperRef: "2025-Terengganu MPP2-33",
-      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia",
-      question: "Rajah 33 menunjukkan eksperimen penentuan formula empirik plumbum(II) oksida.",
+      slot: "ChemQuest 2025 • 3.4 Persamaan Kimia§§ChemQuest 2025 • 3.4 Chemical Equation",
+      question: "Rajah 33 menunjukkan eksperimen penentuan formula empirik plumbum(II) oksida.§§Diagram 33 shows an experiment to determine the empirical formula of lead(II) oxide.",
       svg: `<svg viewBox="0 0 460 220" class="cq-svg" role="img" aria-label="Susunan radas penurunan 11.15 g plumbum(II) oksida oleh gas hidrogen daripada ketulan zink dan asid hidroklorik 1.0 mol dm-3">
         <rect x="0" y="0" width="460" height="220" rx="10" fill="#ffffff"/>
         <!-- Tabung didih kiri (Air) -->
@@ -1401,7 +1401,7 @@
         <text x="348" y="185" font-size="10.5" font-weight="600" fill="#0f172a">Ketulan zink</text>
         <text x="228" y="210" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Rajah 33</text>
       </svg>`,
-      questionAfter: "Hitung jisim logam kelabu yang terhasil daripada eksperimen ini.\n[Jisim atom relatif: H = 1, O = 16, Pb = 207]",
+      questionAfter: "Hitung jisim logam kelabu yang terhasil daripada eksperimen ini.§§Calculate the mass of grey metal produced from this experiment.\n[Jisim atom relatif: H = 1, O = 16, Pb = 207]§§[Relative atomic mass: H = 1, O = 16, Pb = 207]",
       options: [
         "0.05 g",
         "0.90 g",
@@ -1409,7 +1409,7 @@
         "11.15 g"
       ],
       correctIndex: 2,
-      explanation: "Persamaan tindak balas penurunan: PbO + H₂ → Pb + H₂O.\nJisim molar PbO = 207 + 16 = 223 g mol⁻¹.\nBilangan mol PbO = 11.15 ÷ 223 = 0.05 mol.\nDaripada nisbah 1 mol PbO : 1 mol Pb, bilangan mol logam kelabu (Pb) = 0.05 mol.\nJisim plumbum (Pb) = 0.05 mol × 207 g mol⁻¹ = 10.35 g."
+      explanation: "Persamaan tindak balas penurunan: PbO + H₂ → Pb + H₂O.§§Reduction reaction equation: PbO + H₂ → Pb + H₂O.\nJisim molar PbO = 207 + 16 = 223 g mol⁻¹.§§Molar mass of PbO = 207 + 16 = 223 g mol⁻¹.\nBilangan mol PbO = 11.15 ÷ 223 = 0.05 mol.§§Number of moles of PbO = 11.15 ÷ 223 = 0.05 mol.\nDaripada nisbah 1 mol PbO : 1 mol Pb, bilangan mol logam kelabu (Pb) = 0.05 mol.§§From the ratio 1 mol PbO : 1 mol Pb, number of moles of grey metal (Pb) = 0.05 mol.\nJisim plumbum (Pb) = 0.05 mol × 207 g mol⁻¹ = 10.35 g.§§Mass of lead (Pb) = 0.05 mol × 207 g mol⁻¹ = 10.35 g."
     }
   );
 })();

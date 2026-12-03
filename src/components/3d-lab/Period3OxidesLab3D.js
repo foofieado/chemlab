@@ -19,130 +19,190 @@
       id: "Na2O",
       formula: "Na₂O",
       name: "Natrium oksida",
+      nameEn: "Sodium oxide",
       state: "Pepejal putih",
+      stateEn: "White solid",
       isGas: false,
       category: "Oksida Bes",
+      categoryEn: "Basic Oxide",
       catColor: "#8b5cf6",
       // Langkah 1: Air + Penunjuk Semesta
       waterSol: "Melarut sepenuhnya",
+      waterSolEn: "Dissolves completely",
       waterResidualFrac: 0.0,
       phRange: "pH 13–14",
       phColorHex: 0x7c3aed,
       phColorName: "Ungu (Alkali kuat)",
+      phColorNameEn: "Purple (Strong alkali)",
       waterEq: "Na₂O(p) + H₂O(ce) → 2NaOH(ak)",
+      waterEqEn: "Na₂O(s) + H₂O(l) → 2NaOH(aq)",
       // Langkah 2: HNO3 2.0 M
       reactsAcid: true,
       acidObs: "Pepejal putih Na₂O melarut sepenuhnya membentuk larutan tidak berwarna (NaNO₃).",
+      acidObsEn: "White solid Na₂O dissolves completely to form a colourless solution (NaNO₃).",
       acidEq: "Na₂O(p) + 2HNO₃(ak) → 2NaNO₃(ak) + H₂O(ce)",
+      acidEqEn: "Na₂O(s) + 2HNO₃(aq) → 2NaNO₃(aq) + H₂O(l)",
       // Langkah 3: NaOH 2.0 M
       reactsAlkali: false,
       alkaliObs: "Tiada tindak balas kimia dengan alkali NaOH (kedua-duanya bersifat bes).",
-      alkaliEq: "Tiada tindak balas dengan NaOH"
+      alkaliObsEn: "No chemical reaction with NaOH alkali (both are basic).",
+      alkaliEq: "Tiada tindak balas dengan NaOH",
+      alkaliEqEn: "No reaction with NaOH"
     },
     MgO: {
       id: "MgO",
       formula: "MgO",
       name: "Magnesium oksida",
+      nameEn: "Magnesium oxide",
       state: "Pepejal putih",
+      stateEn: "White solid",
       isGas: false,
       category: "Oksida Bes",
+      categoryEn: "Basic Oxide",
       catColor: "#3b82f6",
       waterSol: "Sedikit larut",
+      waterSolEn: "Slightly soluble",
       waterResidualFrac: 0.42,
       phRange: "pH 9–10",
       phColorHex: 0x2563eb,
       phColorName: "Biru (Alkali lemah)",
+      phColorNameEn: "Blue (Weak alkali)",
       waterEq: "MgO(p) + H₂O(ce) → Mg(OH)₂(ak)",
+      waterEqEn: "MgO(s) + H₂O(l) → Mg(OH)₂(aq)",
       reactsAcid: true,
       acidObs: "Pepejal putih MgO melarut sepenuhnya apabila dipanaskan perlahan membentuk larutan tidak berwarna (Mg(NO₃)₂).",
+      acidObsEn: "White solid MgO dissolves completely when heated gently to form a colourless solution (Mg(NO₃)₂).",
       acidEq: "MgO(p) + 2HNO₃(ak) → Mg(NO₃)₂(ak) + H₂O(ce)",
+      acidEqEn: "MgO(s) + 2HNO₃(aq) → Mg(NO₃)₂(aq) + H₂O(l)",
       reactsAlkali: false,
       alkaliObs: "Tiada tindak balas — pepejal putih MgO kekal tidak terlarut di dasar tabung uji.",
-      alkaliEq: "Tiada tindak balas dengan NaOH"
+      alkaliObsEn: "No reaction — white solid MgO remains insoluble at the bottom of the test tube.",
+      alkaliEq: "Tiada tindak balas dengan NaOH",
+      alkaliEqEn: "No reaction with NaOH"
     },
     Al2O3: {
       id: "Al2O3",
       formula: "Al₂O₃",
       name: "Aluminium oksida",
+      nameEn: "Aluminium oxide",
       state: "Pepejal putih",
+      stateEn: "White solid",
       isGas: false,
       category: "Oksida Amfoterik",
+      categoryEn: "Amphoteric Oxide",
       catColor: "#10b981",
       waterSol: "Tidak larut",
+      waterSolEn: "Insoluble",
       waterResidualFrac: 1.0,
       phRange: "pH 7",
       phColorHex: 0x16a34a,
       phColorName: "Hijau (Neutral)",
+      phColorNameEn: "Green (Neutral)",
       waterEq: "Tidak larut dalam air",
+      waterEqEn: "Insoluble in water",
       reactsAcid: true,
       acidObs: "Pepejal putih Al₂O₃ melarut apabila dipanaskan perlahan membentuk larutan tidak berwarna (Al(NO₃)₃).",
+      acidObsEn: "White solid Al₂O₃ dissolves when heated gently to form a colourless solution (Al(NO₃)₃).",
       acidEq: "Al₂O₃(p) + 6HNO₃(ak) → 2Al(NO₃)₃(ak) + 3H₂O(ce)",
+      acidEqEn: "Al₂O₃(s) + 6HNO₃(aq) → 2Al(NO₃)₃(aq) + 3H₂O(l)",
       reactsAlkali: true,
       alkaliObs: "Pepejal putih Al₂O₃ melarut apabila dipanaskan perlahan membentuk larutan tidak berwarna (NaAlO₂).",
-      alkaliEq: "Al₂O₃(p) + 2NaOH(ak) → 2NaAlO₂(ak) + H₂O(ce)"
+      alkaliObsEn: "White solid Al₂O₃ dissolves when heated gently to form a colourless solution (NaAlO₂).",
+      alkaliEq: "Al₂O₃(p) + 2NaOH(ak) → 2NaAlO₂(ak) + H₂O(ce)",
+      alkaliEqEn: "Al₂O₃(s) + 2NaOH(aq) → 2NaAlO₂(aq) + H₂O(l)"
     },
     SiO2: {
       id: "SiO2",
       formula: "SiO₂",
       name: "Silikon(IV) oksida",
+      nameEn: "Silicon(IV) oxide",
       state: "Pepejal putih",
+      stateEn: "White solid",
       isGas: false,
       category: "Oksida Asid",
+      categoryEn: "Acidic Oxide",
       catColor: "#f59e0b",
       waterSol: "Tidak larut",
+      waterSolEn: "Insoluble",
       waterResidualFrac: 1.0,
       phRange: "pH 7",
       phColorHex: 0x16a34a,
       phColorName: "Hijau (Neutral)",
+      phColorNameEn: "Green (Neutral)",
       waterEq: "Tidak larut dalam air (struktur kovalen gergasi)",
+      waterEqEn: "Insoluble in water (giant covalent structure)",
       reactsAcid: false,
       acidObs: "Tiada tindak balas — pepejal putih SiO₂ kekal tidak terlarut di dasar tabung uji.",
+      acidObsEn: "No reaction — white solid SiO₂ remains insoluble at the bottom of the test tube.",
       acidEq: "Tiada tindak balas dengan HNO₃",
+      acidEqEn: "No reaction with HNO₃",
       reactsAlkali: true,
       alkaliObs: "Pepejal putih SiO₂ melarut apabila dipanaskan perlahan dengan NaOH membentuk larutan tidak berwarna (Na₂SiO₃).",
-      alkaliEq: "SiO₂(p) + 2NaOH(ak) → Na₂SiO₃(ak) + H₂O(ce)"
+      alkaliObsEn: "White solid SiO₂ dissolves when heated gently with NaOH to form a colourless solution (Na₂SiO₃).",
+      alkaliEq: "SiO₂(p) + 2NaOH(ak) → Na₂SiO₃(ak) + H₂O(ce)",
+      alkaliEqEn: "SiO₂(s) + 2NaOH(aq) → Na₂SiO₃(aq) + H₂O(l)"
     },
     P4O10: {
       id: "P4O10",
       formula: "P₄O₁₀",
       name: "Fosforus(V) oksida",
+      nameEn: "Phosphorus(V) oxide",
       state: "Pepejal putih",
+      stateEn: "White solid",
       isGas: false,
       category: "Oksida Asid",
+      categoryEn: "Acidic Oxide",
       catColor: "#ef4444",
       waterSol: "Melarut sepenuhnya",
+      waterSolEn: "Dissolves completely",
       waterResidualFrac: 0.0,
       phRange: "pH 1–2",
       phColorHex: 0xef4444,
       phColorName: "Merah (Asid kuat/sederhana)",
+      phColorNameEn: "Red (Strong/moderate acid)",
       waterEq: "P₄O₁₀(p) + 6H₂O(ce) → 4H₃PO₄(ak)",
+      waterEqEn: "P₄O₁₀(s) + 6H₂O(l) → 4H₃PO₄(aq)",
       reactsAcid: false,
       acidObs: "Tiada tindak balas dengan asid HNO₃ (P₄O₁₀ ialah oksida asid).",
+      acidObsEn: "No reaction with HNO₃ acid (P₄O₁₀ is an acidic oxide).",
       acidEq: "Tiada tindak balas dengan HNO₃",
+      acidEqEn: "No reaction with HNO₃",
       reactsAlkali: true,
       alkaliObs: "Pepejal P₄O₁₀ bertindak balas dan melarut dalam NaOH membentuk larutan garam tidak berwarna (Na₃PO₄).",
-      alkaliEq: "P₄O₁₀(p) + 12NaOH(ak) → 4Na₃PO₄(ak) + 6H₂O(ce)"
+      alkaliObsEn: "Solid P₄O₁₀ reacts and dissolves in NaOH to form a colourless salt solution (Na₃PO₄).",
+      alkaliEq: "P₄O₁₀(p) + 12NaOH(ak) → 4Na₃PO₄(ak) + 6H₂O(ce)",
+      alkaliEqEn: "P₄O₁₀(s) + 12NaOH(aq) → 4Na₃PO₄(aq) + 6H₂O(l)"
     },
     SO2: {
       id: "SO2",
       formula: "SO₂",
       name: "Sulfur dioksida",
+      nameEn: "Sulphur dioxide",
       state: "Gas tidak berwarna",
+      stateEn: "Colourless gas",
       isGas: true,
       category: "Oksida Asid",
+      categoryEn: "Acidic Oxide",
       catColor: "#f97316",
       waterSol: "Gas larut dalam air",
+      waterSolEn: "Gas dissolves in water",
       waterResidualFrac: 0.0,
       phRange: "pH 2–3",
       phColorHex: 0xf97316,
       phColorName: "Merah / Jingga (Asid)",
+      phColorNameEn: "Red / Orange (Acidic)",
       waterEq: "SO₂(g) + H₂O(ce) → H₂SO₃(ak)",
+      waterEqEn: "SO₂(g) + H₂O(l) → H₂SO₃(aq)",
       reactsAcid: false,
       acidObs: "Tiada tindak balas dengan asid HNO₃ (gas SO₂ bersifat asid).",
+      acidObsEn: "No reaction with HNO₃ acid (SO₂ gas is acidic).",
       acidEq: "Tiada tindak balas dengan HNO₃",
+      acidEqEn: "No reaction with HNO₃",
       reactsAlkali: true,
       alkaliObs: "Gas SO₂ melarut dan bertindak balas cergas dengan NaOH membentuk larutan tidak berwarna (Na₂SO₃).",
-      alkaliEq: "SO₂(g) + 2NaOH(ak) → Na₂SO₃(ak) + H₂O(ce)"
+      alkaliObsEn: "SO₂ gas dissolves and reacts vigorously with NaOH to form a colourless solution (Na₂SO₃).",
+      alkaliEq: "SO₂(g) + 2NaOH(ak) → Na₂SO₃(ak) + H₂O(ce)",
+      alkaliEqEn: "SO₂(g) + 2NaOH(aq) → Na₂SO₃(aq) + H₂O(l)"
     }
   };
 
@@ -278,9 +338,9 @@
 
     // Label hadapan rata pada tapak rak untuk 3 slot tabung uji (A: Air + pH, B: HNO3, C: NaOH)
     const labels = [
-      { x: -0.86, title: "Tabung A", sub: "10 cm³ H₂O", col: "#38bdf8" },
-      { x: 0.0, title: "Tabung B", sub: "5 cm³ HNO₃", col: "#f97316" },
-      { x: 0.86, title: "Tabung C", sub: "5 cm³ NaOH", col: "#a78bfa" }
+      { x: -0.86, title: "Tabung A / Tube A", sub: "10 cm³ H₂O", col: "#38bdf8" },
+      { x: 0.0, title: "Tabung B / Tube B", sub: "5 cm³ HNO₃", col: "#f97316" },
+      { x: 0.86, title: "Tabung C / Tube C", sub: "5 cm³ NaOH", col: "#a78bfa" }
     ];
     labels.forEach((lb) => {
       const tex = createRackLabelTexture(lb.title, lb.sub, lb.col);
@@ -376,7 +436,7 @@
   function mountPeriod3OxidesLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="p3o-shell"><div class="p3o-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="p3o-shell"><div class="p3o-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -391,8 +451,8 @@
       completed: {}, // { Na2O: true, ... }
       feedback: {
         kind: "info",
-        title: "Langkah 1: Uji Keterlarutan dalam Air & Nilai pH",
-        text: "Pilih salah satu daripada 6 oksida unsur Kala 3 di atas, kemudian uji keterlarutan dalam air suling + Penunjuk Semesta pada Tabung A."
+        title: "Langkah 1: Uji Keterlarutan dalam Air & Nilai pH<span class=\"bi-en\">Step 1: Test Solubility in Water & pH Value</span>",
+        text: "Pilih salah satu daripada 6 oksida unsur Kala 3 di atas, kemudian uji keterlarutan dalam air suling + Penunjuk Semesta pada Tabung A.<span class=\"bi-en\">Select one of the 6 Period 3 oxides above, then test its solubility in distilled water + Universal Indicator in Tube A.</span>"
       }
     };
 
@@ -400,13 +460,13 @@
       <div class="p3o-shell">
         <div class="p3o-head">
           <div>
-            <span class="p3o-pill">Eksperimen Wajib 4.2 • T4 Bab 4 • Simulasi 3D (SP 4.6.2)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Sifat Kimia Oksida Unsur Merentasi Kala 3 (Na₂O → SO₂)</h3>
+            <span class="p3o-pill">Eksperimen Wajib 4.2 • T4 Bab 4 • Simulasi 3D (SP 4.6.2) <em class="bi-en-inline">Compulsory Experiment 4.2 • F4 Ch. 4 • 3D Simulation</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Sifat Kimia Oksida Unsur Merentasi Kala 3 (Na₂O → SO₂)<span class="bi-en">Chemical Properties of Oxides of Elements Across Period 3 (Na₂O → SO₂)</span></h3>
           </div>
           <div class="p3o-cam-bar">
-            <button type="button" class="p3o-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="p3o-cam-btn" data-cam="rack">🧪 Zum Rak Tabung Uji</button>
-            <button type="button" class="p3o-cam-btn" data-cam="burner">🔥 Zum Penunu Bunsen</button>
+            <button type="button" class="p3o-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="p3o-cam-btn" data-cam="rack">🧪 Zum Rak Tabung Uji <em class="bi-en-inline">Zoom Test Tube Rack</em></button>
+            <button type="button" class="p3o-cam-btn" data-cam="burner">🔥 Zum Penunu Bunsen <em class="bi-en-inline">Zoom Bunsen Burner</em></button>
           </div>
         </div>
 
@@ -416,10 +476,10 @@
           <div class="p3o-stage" id="p3oStageWrap">
             <div class="p3o-badge-left" id="p3oLeftBadge"></div>
             <div class="p3o-hud">
-              <div style="font-size:0.62rem;color:#c4b5fd;font-weight:800;" id="p3oHudK">UJIAN AKTIF</div>
-              <div id="p3oHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Sedia (Langkah 1)</div>
+              <div style="font-size:0.62rem;color:#c4b5fd;font-weight:800;" id="p3oHudK">UJIAN AKTIF / ACTIVE TEST</div>
+              <div id="p3oHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Sedia (Langkah 1) / Ready (Step 1)</div>
             </div>
-            <div class="p3o-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Jalankan 3 ujian KSSM (Air + pH, HNO₃ 2.0 M, NaOH 2.0 M) bagi setiap oksida</div>
+            <div class="p3o-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Jalankan 3 ujian KSSM (Air + pH, HNO₃ 2.0 M, NaOH 2.0 M) bagi setiap oksida <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Run all 3 KSSM tests (Water + pH, 2.0 M HNO₃, 2.0 M NaOH) for each oxide</em></div>
           </div>
 
           <div class="p3o-panel">
@@ -427,8 +487,8 @@
             <div id="p3oFeedbackSlot"></div>
             <div class="p3o-card" id="p3oActionCard"></div>
             <div class="p3o-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula ujian oksida semasa</span>
-              <button type="button" id="p3oResetBtn" class="p3o-btn p3o-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula ujian oksida semasa <em class="bi-en-inline">Reset current oxide test</em></span>
+              <button type="button" id="p3oResetBtn" class="p3o-btn p3o-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -503,7 +563,7 @@
     scene.add(tubeC.pivot);
 
     // 3. Botol Penitis Penunjuk Semesta / Reagen (Kiri, x = -2.35)
-    const dropper = APP.createDropperBottle("Penunjuk", "Semesta pH", 0x16a34a);
+    const dropper = APP.createDropperBottle("Penunjuk / Indicator", "Semesta / Universal pH", 0x16a34a);
     dropper.group.position.set(-2.35, 0.0, 0.25);
     scene.add(dropper.group);
 
@@ -525,27 +585,27 @@
     scene.add(burner.group);
 
     // 6. Papan Label 3D Berkontras Tinggi (APP.createLabelSign)
-    const dropperSign = APP.createLabelSign("PENUNJUK SEMESTA", "Titis ke Tabung A (pH)", {
+    const dropperSign = APP.createLabelSign("PENUNJUK / UNIVERSAL IND.", "Titis ke Tabung A / Drop to Tube A", {
       width: 1.36, height: 0.36, borderColor: "#22c55e"
     });
     dropperSign.mesh.position.set(-2.35, 0.22, 1.04);
     dropperSign.mesh.rotation.x = -0.36;
     scene.add(dropperSign.mesh);
 
-    const rackSign = APP.createLabelSign("OKSIDA KALA 3: Na₂O", "Tabung A (H₂O) • B (HNO₃) • C (NaOH)", {
+    const rackSign = APP.createLabelSign("OKSIDA KALA 3 / PERIOD 3: Na₂O", "Tabung / Tube A (H₂O) • B (HNO₃) • C (NaOH)", {
       width: 2.15, height: 0.38, borderColor: "#a78bfa"
     });
     rackSign.mesh.position.set(-0.25, 0.22, 0.96);
     rackSign.mesh.rotation.x = -0.36;
     scene.add(rackSign.mesh);
 
-    const phResultSign = APP.createLabelSign("TABUNG A: pH", "Sedia Uji Air + Penunjuk", {
+    const phResultSign = APP.createLabelSign("TABUNG A / TUBE A: pH", "Sedia Uji / Ready to Test", {
       width: 1.32, height: 0.36, borderColor: "#38bdf8"
     });
     phResultSign.mesh.position.set(homePosA.x, 2.40, -0.34);
     scene.add(phResultSign.mesh);
 
-    const burnerSign = APP.createLabelSign("PENUNU BUNSEN", "Panaskan Tabung B & C", {
+    const burnerSign = APP.createLabelSign("PENUNU BUNSEN / BURNER", "Panaskan Tabung B & C / Heat Tubes B & C", {
       width: 1.32, height: 0.36, borderColor: "#f97316"
     });
     burnerSign.mesh.position.set(1.95, 0.22, 0.96);
@@ -650,13 +710,13 @@
         tu.gasBubbles.forEach((b) => { b.visible = false; });
       });
 
-      rackSign.setText(`OKSIDA KALA 3: ${ox.formula}`, `${ox.name} (${ox.state})`, ox.catColor);
-      phResultSign.setText(`TABUNG A (${ox.formula})`, "Sedia Uji Air + Penunjuk", "#38bdf8");
+      rackSign.setText(`OKSIDA KALA 3 / PERIOD 3: ${ox.formula}`, `${ox.name} / ${ox.nameEn}`, ox.catColor);
+      phResultSign.setText(`TABUNG A / TUBE A (${ox.formula})`, "Sedia Uji / Ready to Test", "#38bdf8");
 
       state.feedback = {
         kind: "info",
-        title: `Langkah 1 (${ox.formula}): Uji Keterlarutan dalam 10 cm³ Air & Nilai pH`,
-        text: `Sampel ${ox.name} (${ox.state.toLowerCase()}) disediakan dalam 3 tabung uji (10 cm³ air suling, 5 cm³ HNO₃ 2.0 M, 5 cm³ NaOH 2.0 M). Klik butang Langkah 1 untuk menitis Penunjuk Semesta ke dalam Tabung A dan mengacau.`
+        title: `Langkah 1 (${ox.formula}): Uji Keterlarutan dalam 10 cm³ Air & Nilai pH<span class="bi-en">Step 1 (${ox.formula}): Test Solubility in 10 cm³ Water & pH Value</span>`,
+        text: `Sampel ${ox.name} (${ox.state.toLowerCase()}) disediakan dalam 3 tabung uji (10 cm³ air suling, 5 cm³ HNO₃ 2.0 M, 5 cm³ NaOH 2.0 M). Klik butang Langkah 1 untuk menitis Penunjuk Semesta ke dalam Tabung A dan mengacau.<span class="bi-en">A sample of ${ox.nameEn.toLowerCase()} (${ox.stateEn.toLowerCase()}) is prepared in 3 test tubes (10 cm³ distilled water, 5 cm³ 2.0 M HNO₃, 5 cm³ 2.0 M NaOH). Click Step 1 to add Universal Indicator into Tube A and stir.</span>`
       };
       renderUI();
     }
@@ -669,8 +729,8 @@
       setCameraPreset("rack");
       state.feedback = {
         kind: "info",
-        title: `Menguji ${ox.formula} dalam 10 cm³ Air Suling + Penunjuk Semesta...`,
-        text: `Menitiskan Penunjuk Semesta ke dalam Tabung A (10 cm³ air suling) dan mengacau dengan rod kaca untuk menentukan keterlarutan serta bacaan pH digital.`
+        title: `Menguji ${ox.formula} dalam 10 cm³ Air Suling + Penunjuk Semesta...<span class="bi-en">Testing ${ox.formula} in 10 cm³ Distilled Water + Universal Indicator...</span>`,
+        text: `Menitiskan Penunjuk Semesta ke dalam Tabung A (10 cm³ air suling) dan mengacau dengan rod kaca untuk menentukan keterlarutan serta bacaan pH digital.<span class="bi-en">Adding Universal Indicator dropwise into Tube A (10 cm³ distilled water) and stirring with a glass rod to determine solubility and digital pH reading.</span>`
       };
       renderUI();
     }
@@ -684,8 +744,8 @@
       setCameraPreset("overview");
       state.feedback = {
         kind: "warn",
-        title: `Langkah 2: Menguji ${ox.formula} dengan 5 cm³ Asid Nitrik, HNO₃ 2.0 mol dm⁻³...`,
-        text: "Menambah 5 cm³ larutan HNO₃ 2.0 mol dm⁻³ ke dalam Tabung B dan memanaskan perlahan di atas nyalaan penunu Bunsen."
+        title: `Langkah 2: Menguji ${ox.formula} dengan 5 cm³ Asid Nitrik, HNO₃ 2.0 mol dm⁻³...<span class="bi-en">Step 2: Testing ${ox.formula} with 5 cm³ Nitric Acid, 2.0 mol dm⁻³ HNO₃...</span>`,
+        text: "Menambah 5 cm³ larutan HNO₃ 2.0 mol dm⁻³ ke dalam Tabung B dan memanaskan perlahan di atas nyalaan penunu Bunsen.<span class=\"bi-en\">Adding 5 cm³ of 2.0 mol dm⁻³ HNO₃ solution into Tube B and heating gently over the Bunsen burner flame.</span>"
       };
       renderUI();
     }
@@ -699,8 +759,8 @@
       setCameraPreset("overview");
       state.feedback = {
         kind: "warn",
-        title: `Langkah 3: Menguji ${ox.formula} dengan 5 cm³ Natrium Hidroksida, NaOH 2.0 mol dm⁻³...`,
-        text: "Menambah 5 cm³ larutan NaOH 2.0 mol dm⁻³ ke dalam Tabung C dan memanaskan perlahan di atas nyalaan penunu Bunsen."
+        title: `Langkah 3: Menguji ${ox.formula} dengan 5 cm³ Natrium Hidroksida, NaOH 2.0 mol dm⁻³...<span class="bi-en">Step 3: Testing ${ox.formula} with 5 cm³ Sodium Hydroxide, 2.0 mol dm⁻³ NaOH...</span>`,
+        text: "Menambah 5 cm³ larutan NaOH 2.0 mol dm⁻³ ke dalam Tabung C dan memanaskan perlahan di atas nyalaan penunu Bunsen.<span class=\"bi-en\">Adding 5 cm³ of 2.0 mol dm⁻³ NaOH solution into Tube C and heating gently over the Bunsen burner flame.</span>"
       };
       renderUI();
     }
@@ -718,7 +778,7 @@
         return `
           <button type="button" class="p3o-ox-btn ${isActive ? "active" : ""} ${isDone ? "done" : ""}" data-ox="${id}">
             <span>${item.formula} ${isDone ? "✅" : ""}</span>
-            <span class="p3o-ox-sub">${isDone ? item.category : item.state}</span>
+            <span class="p3o-ox-sub">${isDone ? `${item.category} <em class="bi-en-inline">${item.categoryEn}</em>` : `${item.state} <em class="bi-en-inline">${item.stateEn}</em>`}</span>
           </button>
         `;
       }).join("");
@@ -729,8 +789,8 @@
 
       // Badge kiri atas
       leftBadge.innerHTML = `
-        <div style="font-weight:800;color:#f8fafc;">${ox.formula} — ${ox.name}</div>
-        <div style="font-size:0.67rem;color:#7dd3fc;">Keadaan fizik: ${ox.state}</div>
+        <div style="font-weight:800;color:#f8fafc;">${ox.formula} — ${ox.name} <em class="bi-en-inline">${ox.nameEn}</em></div>
+        <div style="font-size:0.67rem;color:#7dd3fc;">Keadaan fizik <em class="bi-en-inline">Physical state</em>: ${ox.state} <em class="bi-en-inline">${ox.stateEn}</em></div>
       `;
 
       // Tag 3 langkah
@@ -738,7 +798,7 @@
       const s2 = state.step2Done ? "done" : (state.step1Done ? "active" : "");
       const s3 = state.step3Done ? "done" : (state.step2Done ? "active" : "");
       stepTags.innerHTML = `
-        <div class="p3o-step-tag ${s1}">L1: Air &amp; pH</div>
+        <div class="p3o-step-tag ${s1}">L1: Air &amp; pH <em class="bi-en-inline">Water &amp; pH</em></div>
         <div class="p3o-step-tag ${s2}">L2: HNO₃ 2.0M</div>
         <div class="p3o-step-tag ${s3}">L3: NaOH 2.0M</div>
       `;
@@ -771,11 +831,11 @@
       const phDigitalBadge = `
         <div class="p3o-ph-digital" aria-label="Bacaan Meter pH Digital">
           <div>
-            <div style="font-size:0.62rem;color:#94a3b8;font-weight:700;">BACAAN pH DIGITAL • PENUNJUK SEMESTA</div>
+            <div style="font-size:0.62rem;color:#94a3b8;font-weight:700;">BACAAN pH DIGITAL • PENUNJUK SEMESTA <em class="bi-en-inline">DIGITAL pH • UNIVERSAL IND.</em></div>
             <div style="font-size:0.74rem;color:#e2e8f0;margin-top:2px;">
               ${state.step1Done
-                ? `<span class="p3o-ph-swatch" style="background:${phHexStr};"></span>${ox.phColorName}`
-                : `<span class="p3o-ph-swatch" style="background:#16a34a;"></span>Menunggu ujian Tabung A (10 cm³ H₂O)`}
+                ? `<span class="p3o-ph-swatch" style="background:${phHexStr};"></span>${ox.phColorName} <em class="bi-en-inline">${ox.phColorNameEn}</em>`
+                : `<span class="p3o-ph-swatch" style="background:#16a34a;"></span>Menunggu ujian Tabung A (10 cm³ H₂O) <em class="bi-en-inline">Awaiting Tube A test</em>`}
             </div>
           </div>
           <strong style="font-size:1.0rem;color:${state.step1Done ? "#6ee7b7" : "#94a3b8"};white-space:nowrap;">
@@ -785,31 +845,31 @@
       `;
 
       actionCard.innerHTML = `
-        <h4>Prosedur Ujian 3 Langkah: ${ox.formula}</h4>
+        <h4>Prosedur Ujian 3 Langkah: ${ox.formula}<span class="bi-en">3-Step Test Procedure: ${ox.formula}</span></h4>
         <div class="p3o-btn-stack" style="margin-top:6px;">
           <button type="button" id="p3oBtn1" class="p3o-btn ${state.step1Done ? "p3o-btn-primary" : "p3o-btn-blue"}" ${busy || state.step1Done ? "disabled" : ""}>
-            ${state.step1Done ? "✅" : "💧"} Langkah 1: 10 cm³ Air Suling + Penunjuk Semesta &amp; Goncang
+            <span>${state.step1Done ? "✅" : "💧"} Langkah 1: 10 cm³ Air Suling + Penunjuk Semesta &amp; Goncang <em class="bi-en-inline">Step 1: 10 cm³ Distilled Water + Universal Indicator &amp; Shake</em></span>
           </button>
           <button type="button" id="p3oBtn2" class="p3o-btn ${state.step2Done ? "p3o-btn-primary" : "p3o-btn-flame"}" ${busy || !state.step1Done || state.step2Done ? "disabled" : ""}>
-            ${state.step2Done ? "✅" : "🔥"} Langkah 2: 5 cm³ HNO₃ 2.0 M &amp; Panaskan Perlahan
+            <span>${state.step2Done ? "✅" : "🔥"} Langkah 2: 5 cm³ HNO₃ 2.0 M &amp; Panaskan Perlahan <em class="bi-en-inline">Step 2: 5 cm³ 2.0 M HNO₃ &amp; Heat Gently</em></span>
           </button>
           <button type="button" id="p3oBtn3" class="p3o-btn ${state.step3Done ? "p3o-btn-primary" : "p3o-btn-purple"}" ${busy || !state.step2Done || state.step3Done ? "disabled" : ""}>
-            ${state.step3Done ? "✅" : "🧪"} Langkah 3: 5 cm³ NaOH 2.0 M &amp; Panaskan Perlahan
+            <span>${state.step3Done ? "✅" : "🧪"} Langkah 3: 5 cm³ NaOH 2.0 M &amp; Panaskan Perlahan <em class="bi-en-inline">Step 3: 5 cm³ 2.0 M NaOH &amp; Heat Gently</em></span>
           </button>
         </div>
         ${phDigitalBadge}
         ${phStripHtml}
         <ul class="p3o-obs-list">
-          ${state.step1Done ? `<li><strong>10 cm³ Air + pH:</strong> ${ox.waterSol} • <strong>${ox.phRange} (${ox.phColorName})</strong></li>` : ""}
-          ${state.step2Done ? `<li><strong>+ 5 cm³ HNO₃ 2.0 M:</strong> ${ox.acidObs}</li>` : ""}
-          ${state.step3Done ? `<li><strong>+ 5 cm³ NaOH 2.0 M:</strong> ${ox.alkaliObs}</li>` : ""}
-          ${state.step3Done ? `<li><strong>Pengelasan ${ox.formula}:</strong> <span class="p3o-cat-pill" style="background:${ox.catColor};">${ox.category}</span></li>` : ""}
+          ${state.step1Done ? `<li><strong>10 cm³ Air + pH <em class="bi-en-inline">Water + pH</em>:</strong> ${ox.waterSol} • <strong>${ox.phRange} (${ox.phColorName})</strong><span class="bi-en">${ox.waterSolEn} • ${ox.phRange} (${ox.phColorNameEn})</span></li>` : ""}
+          ${state.step2Done ? `<li><strong>+ 5 cm³ HNO₃ 2.0 M:</strong> ${ox.acidObs}<span class="bi-en">${ox.acidObsEn}</span></li>` : ""}
+          ${state.step3Done ? `<li><strong>+ 5 cm³ NaOH 2.0 M:</strong> ${ox.alkaliObs}<span class="bi-en">${ox.alkaliObsEn}</span></li>` : ""}
+          ${state.step3Done ? `<li><strong>Pengelasan ${ox.formula} <em class="bi-en-inline">Classification</em>:</strong> <span class="p3o-cat-pill" style="background:${ox.catColor};">${ox.category} <em class="bi-en-inline">${ox.categoryEn}</em></span></li>` : ""}
         </ul>
         ${state.step3Done ? `
           <div class="p3o-btn-stack">
             ${nextOx
-              ? `<button type="button" id="p3oNextOx" class="p3o-btn p3o-btn-blue">➡️ Uji Oksida Seterusnya: ${OXIDES[nextOx].formula} (${OXIDES[nextOx].name})</button>`
-              : `<div class="p3o-alert success"><strong>🏆 Tahniah!</strong> Kesemua 6 oksida unsur Kala 3 telah lengkap diuji dan dikelaskan!</div>`
+              ? `<button type="button" id="p3oNextOx" class="p3o-btn p3o-btn-blue"><span>➡️ Uji Oksida Seterusnya: ${OXIDES[nextOx].formula} (${OXIDES[nextOx].name}) <em class="bi-en-inline">Test Next Oxide: ${OXIDES[nextOx].formula} (${OXIDES[nextOx].nameEn})</em></span></button>`
+              : `<div class="p3o-alert success"><strong>🏆 Tahniah!</strong> Kesemua 6 oksida unsur Kala 3 telah lengkap diuji dan dikelaskan!<span class="bi-en"><strong>Congratulations!</strong> All 6 Period 3 oxides have been completely tested and classified!</span></div>`
             }
           </div>
         ` : ""}
@@ -828,37 +888,38 @@
           const done = !!state.completed[id];
           return `
             <tr style="${done ? "" : "opacity:0.46;"}">
-              <td><strong>${item.formula}</strong><br/><span style="font-size:0.67rem;color:#94a3b8;">${item.name}</span></td>
-              <td>${done ? `${item.waterSol}<br/><strong>${item.phRange}</strong> (${item.phColorName})` : "<em>Belum diuji</em>"}</td>
-              <td>${done ? (item.reactsAcid ? `<strong style="color:#6ee7b7;">Melarut</strong><br/><code>${item.acidEq}</code>` : `<span style="color:#fda4af;">Tidak bertindak balas</span>`) : "<em>—</em>"}</td>
-              <td>${done ? (item.reactsAlkali ? `<strong style="color:#6ee7b7;">Melarut</strong><br/><code>${item.alkaliEq}</code>` : `<span style="color:#fda4af;">Tidak bertindak balas</span>`) : "<em>—</em>"}</td>
-              <td>${done ? `<span class="p3o-cat-pill" style="background:${item.catColor};">${item.category}</span>` : "<em>—</em>"}</td>
+              <td><strong>${item.formula}</strong><br/><span style="font-size:0.67rem;color:#94a3b8;">${item.name} <em class="bi-en-inline">${item.nameEn}</em></span></td>
+              <td>${done ? `${item.waterSol}<br/><strong>${item.phRange}</strong> (${item.phColorName})<span class="bi-en">${item.waterSolEn} • ${item.phColorNameEn}</span>` : `<em>Belum diuji <span class="bi-en">Not tested yet</span></em>`}</td>
+              <td>${done ? (item.reactsAcid ? `<strong style="color:#6ee7b7;">Melarut <em class="bi-en-inline">Dissolves</em></strong><br/><code>${item.acidEq}</code><span class="bi-en"><code>${item.acidEqEn}</code></span>` : `<span style="color:#fda4af;">Tidak bertindak balas<span class="bi-en">Does not react</span></span>`) : "<em>—</em>"}</td>
+              <td>${done ? (item.reactsAlkali ? `<strong style="color:#6ee7b7;">Melarut <em class="bi-en-inline">Dissolves</em></strong><br/><code>${item.alkaliEq}</code><span class="bi-en"><code>${item.alkaliEqEn}</code></span>` : `<span style="color:#fda4af;">Tidak bertindak balas<span class="bi-en">Does not react</span></span>`) : "<em>—</em>"}</td>
+              <td>${done ? `<span class="p3o-cat-pill" style="background:${item.catColor};">${item.category}<span class="bi-en">${item.categoryEn}</span></span>` : "<em>—</em>"}</td>
             </tr>
           `;
         }).join("");
 
         summarySlot.innerHTML = `
           <div class="p3o-summary">
-            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Jadual Rumusan Pengelasan Sifat Kimia Oksida Merentasi Kala 3 (${doneCount}/6 Oksida)</strong>
+            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Jadual Rumusan Pengelasan Sifat Kimia Oksida Merentasi Kala 3 (${doneCount}/6 Oksida)<span class="bi-en">Summary Table: Classification of Chemical Properties of Oxides Across Period 3 (${doneCount}/6 Oxides)</span></strong>
             <div class="p3o-trend-bar">
-              <div class="p3o-trend-seg" style="background:linear-gradient(135deg,#7c3aed,#2563eb);">Oksida Bes (Na₂O, MgO)</div>
-              <div class="p3o-trend-seg" style="background:linear-gradient(135deg,#059669,#10b981);">Oksida Amfoterik (Al₂O₃)</div>
-              <div class="p3o-trend-seg" style="background:linear-gradient(135deg,#ea580c,#ef4444);">Oksida Asid (SiO₂, P₄O₁₀, SO₂)</div>
+              <div class="p3o-trend-seg" style="background:linear-gradient(135deg,#7c3aed,#2563eb);">Oksida Bes (Na₂O, MgO)<span class="bi-en">Basic Oxides</span></div>
+              <div class="p3o-trend-seg" style="background:linear-gradient(135deg,#059669,#10b981);">Oksida Amfoterik (Al₂O₃)<span class="bi-en">Amphoteric Oxide</span></div>
+              <div class="p3o-trend-seg" style="background:linear-gradient(135deg,#ea580c,#ef4444);">Oksida Asid (SiO₂, P₄O₁₀, SO₂)<span class="bi-en">Acidic Oxides</span></div>
             </div>
             <table class="p3o-table">
               <thead>
                 <tr>
-                  <th>Oksida Kala 3</th>
-                  <th>Keterlarutan Air &amp; Nilai pH</th>
-                  <th>Tindak Balas dengan HNO₃ (2.0 M)</th>
-                  <th>Tindak Balas dengan NaOH (2.0 M)</th>
-                  <th>Pengelasan Sifat</th>
+                  <th>Oksida Kala 3<span class="bi-en">Period 3 Oxide</span></th>
+                  <th>Keterlarutan Air &amp; Nilai pH<span class="bi-en">Water Solubility &amp; pH</span></th>
+                  <th>Tindak Balas dengan HNO₃ (2.0 M)<span class="bi-en">Reaction with HNO₃ (2.0 M)</span></th>
+                  <th>Tindak Balas dengan NaOH (2.0 M)<span class="bi-en">Reaction with NaOH (2.0 M)</span></th>
+                  <th>Pengelasan Sifat<span class="bi-en">Classification</span></th>
                 </tr>
               </thead>
               <tbody>${rows}</tbody>
             </table>
             <div class="p3o-alert info" style="margin-top:10px;">
-              <strong>📌 Rumusan Trend Kala 3 (KSSM SP 4.6.2):</strong> Merentasi Kala 3 dari kiri ke kanan, sifat oksida unsur berubah secara beransur-ansur daripada <strong>Oksida Bes</strong> (Na₂O, MgO — bertindak balas dengan asid) → <strong>Oksida Amfoterik</strong> (Al₂O₃ — bertindak balas dengan kedua-dua asid dan alkali) → <strong>Oksida Asid</strong> (SiO₂, P₄O₁₀, SO₂ — bertindak balas dengan alkali).
+              <strong>📌 Rumusan Trend Kala 3 (KSSM SP 4.6.2): <em class="bi-en-inline">Period 3 Trend Summary (KSSM LS 4.6.2)</em></strong> Merentasi Kala 3 dari kiri ke kanan, sifat oksida unsur berubah secara beransur-ansur daripada <strong>Oksida Bes</strong> (Na₂O, MgO — bertindak balas dengan asid) → <strong>Oksida Amfoterik</strong> (Al₂O₃ — bertindak balas dengan kedua-dua asid dan alkali) → <strong>Oksida Asid</strong> (SiO₂, P₄O₁₀, SO₂ — bertindak balas dengan alkali).
+              <span class="bi-en">Across Period 3 from left to right, the chemical properties of oxides change gradually from <strong>Basic Oxides</strong> (Na₂O, MgO — react with acids) → <strong>Amphoteric Oxide</strong> (Al₂O₃ — reacts with both acids and alkalis) → <strong>Acidic Oxides</strong> (SiO₂, P₄O₁₀, SO₂ — react with alkalis).</span>
             </div>
           </div>
         `;
@@ -980,11 +1041,11 @@
             state.step1Done = true;
             tubeA.setLiquidColor(ox.phColorHex, 0.72);
             tubeA.setSolidFraction(ox.isGas ? 0 : ox.waterResidualFrac);
-            phResultSign.setText(`${ox.formula}: ${ox.phRange}`, ox.phColorName, `#${ox.phColorHex.toString(16).padStart(6, "0")}`);
+            phResultSign.setText(`${ox.formula}: ${ox.phRange}`, `${ox.phColorName} / ${ox.phColorNameEn}`, `#${ox.phColorHex.toString(16).padStart(6, "0")}`);
             state.feedback = {
               kind: "success",
-              title: `Keputusan Langkah 1 (${ox.formula}): ${ox.phRange} — ${ox.phColorName}`,
-              text: `${ox.waterSol}. Persamaan: ${ox.waterEq}. Teruskan ke Langkah 2 (tindak balas dengan 5 cm³ asid HNO₃ 2.0 M).`
+              title: `Keputusan Langkah 1 (${ox.formula}): ${ox.phRange} — ${ox.phColorName}<span class="bi-en">Step 1 Result (${ox.formula}): ${ox.phRange} — ${ox.phColorNameEn}</span>`,
+              text: `${ox.waterSol}. Persamaan: ${ox.waterEq}. Teruskan ke Langkah 2 (tindak balas dengan 5 cm³ asid HNO₃ 2.0 M).<span class="bi-en">${ox.waterSolEn}. Equation: ${ox.waterEqEn}. Proceed to Step 2 (reaction with 5 cm³ 2.0 M HNO₃ acid).</span>`
             };
             renderUI();
           }
@@ -1068,16 +1129,16 @@
               state.step2Done = true;
               state.feedback = {
                 kind: reacts ? "success" : "info",
-                title: `Keputusan Langkah 2 (${ox.formula} + 5 cm³ HNO₃): ${reacts ? "Melarut!" : "Tiada Tindak Balas"}`,
-                text: `${ox.acidObs} Teruskan ke Langkah 3 (tindak balas dengan 5 cm³ alkali NaOH 2.0 M).`
+                title: `Keputusan Langkah 2 (${ox.formula} + 5 cm³ HNO₃): ${reacts ? "Melarut!" : "Tiada Tindak Balas"}<span class="bi-en">Step 2 Result (${ox.formula} + 5 cm³ HNO₃): ${reacts ? "Dissolves!" : "No Reaction"}</span>`,
+                text: `${ox.acidObs} Teruskan ke Langkah 3 (tindak balas dengan 5 cm³ alkali NaOH 2.0 M).<span class="bi-en">${ox.acidObsEn} Proceed to Step 3 (reaction with 5 cm³ 2.0 M NaOH alkali).</span>`
               };
             } else {
               state.step3Done = true;
               state.completed[ox.id] = true;
               state.feedback = {
                 kind: "success",
-                title: `Selesai (${ox.formula}): Dikelaskan sebagai ${ox.category}!`,
-                text: `${ox.alkaliObs} Jadual Rumusan Pengelasan Oksida Kala 3 di bawah telah dikemas kini.`
+                title: `Selesai (${ox.formula}): Dikelaskan sebagai ${ox.category}!<span class="bi-en">Complete (${ox.formula}): Classified as ${ox.categoryEn}!</span>`,
+                text: `${ox.alkaliObs} Jadual Rumusan Pengelasan Oksida Kala 3 di bawah telah dikemas kini.<span class="bi-en">${ox.alkaliObsEn} The Period 3 Oxides Classification Summary Table below has been updated.</span>`
               };
             }
             renderUI();
@@ -1087,23 +1148,23 @@
 
       // Kemas kini HUD
       if (state.activeAnim === "step1") {
-        hudK.textContent = "TABUNG A • AIR + pH";
-        hudV.textContent = `Menguji ${ox.formula}...`;
+        hudK.textContent = "TABUNG A • AIR + pH / TUBE A • WATER + pH";
+        hudV.textContent = `Menguji / Testing ${ox.formula}...`;
       } else if (state.activeAnim === "step2") {
-        hudK.textContent = "TABUNG B • HNO₃ 2.0 M";
-        hudV.textContent = "Memanaskan Perlahan";
+        hudK.textContent = "TABUNG B / TUBE B • HNO₃ 2.0 M";
+        hudV.textContent = "Memanaskan Perlahan / Heating Gently";
       } else if (state.activeAnim === "step3") {
-        hudK.textContent = "TABUNG C • NaOH 2.0 M";
-        hudV.textContent = "Memanaskan Perlahan";
+        hudK.textContent = "TABUNG C / TUBE C • NaOH 2.0 M";
+        hudV.textContent = "Memanaskan Perlahan / Heating Gently";
       } else if (state.step3Done) {
-        hudK.textContent = `PENGELASAN ${ox.formula}`;
-        hudV.textContent = ox.category;
+        hudK.textContent = `PENGELASAN / CLASS: ${ox.formula}`;
+        hudV.textContent = `${ox.category} / ${ox.categoryEn}`;
       } else if (state.step1Done) {
-        hudK.textContent = `NILAI pH ${ox.formula}`;
+        hudK.textContent = `NILAI pH / pH VALUE: ${ox.formula}`;
         hudV.textContent = ox.phRange;
       } else {
-        hudK.textContent = "UJIAN AKTIF";
-        hudV.textContent = `Sedia (${ox.formula})`;
+        hudK.textContent = "UJIAN AKTIF / ACTIVE TEST";
+        hudV.textContent = `Sedia / Ready (${ox.formula})`;
       }
 
       // Pratetap kamera licin

@@ -43,26 +43,38 @@
     {
       num: 1,
       short: "Sukat & Cairkan",
+      shortEn: "Measure & Dilute",
       title: "Langkah 1: Sukat Larutan Na₂S₂O₃ & Air Suling (Jumlah Isi Padu Malar)",
-      desc: "Pilih set kepekatan (Set 1–5), kemudian sukat larutan Na₂S₂O₃ 0.2 mol dm⁻³ dan air suling ke dalam kelalang kon di atas kertas putih bertanda 'X'."
+      titleEn: "Step 1: Measure Na₂S₂O₃ Solution & Distilled Water (Constant Total Volume)",
+      desc: "Pilih set kepekatan (Set 1–5), kemudian sukat larutan Na₂S₂O₃ 0.2 mol dm⁻³ dan air suling ke dalam kelalang kon di atas kertas putih bertanda 'X'.",
+      descEn: "Select a concentration set (Set 1–5), then measure 0.2 mol dm⁻³ Na₂S₂O₃ solution and distilled water into the conical flask on top of the white paper marked 'X'."
     },
     {
       num: 2,
       short: "Tuang H₂SO₄",
+      shortEn: "Pour H₂SO₄",
       title: "Langkah 2: Tambah 5.0 cm³ H₂SO₄ 1.0 mol dm⁻³, Goncang & Mula Jam Randik",
-      desc: "Klik Silinder Penyukat 10 cm³ (H₂SO₄) untuk menuangkan 5.0 cm³ asid sulfurik dengan pantas (jumlah isi padu = 50.0 cm³), goncangkan dan mulakan jam randik serta-merta."
+      titleEn: "Step 2: Add 5.0 cm³ of 1.0 mol dm⁻³ H₂SO₄, Swirl & Start Stopwatch",
+      desc: "Klik Silinder Penyukat 10 cm³ (H₂SO₄) untuk menuangkan 5.0 cm³ asid sulfurik dengan pantas (jumlah isi padu = 50.0 cm³), goncangkan dan mulakan jam randik serta-merta.",
+      descEn: "Click the 10 cm³ Measuring Cylinder (H₂SO₄) to pour 5.0 cm³ of sulphuric acid quickly (total volume = 50.0 cm³), swirl and start the stopwatch immediately."
     },
     {
       num: 3,
       short: "Perhati 'X' & Stop",
+      shortEn: "Observe 'X' & Stop",
       title: "Langkah 3: Perhatikan Tanda 'X' dari Atas & Hentikan Jam Randik",
-      desc: "Lihat secara menegak melalui kamera 'Pandangan Atas (Tanda X)'. Klik Hentikan Jam Randik sebaik sahaja mendakan kuning sulfur menutupi tanda 'X' sepenuhnya."
+      titleEn: "Step 3: Observe the 'X' Mark from Above & Stop the Stopwatch",
+      desc: "Lihat secara menegak melalui kamera 'Pandangan Atas (Tanda X)'. Klik Hentikan Jam Randik sebaik sahaja mendakan kuning sulfur menutupi tanda 'X' sepenuhnya.",
+      descEn: "View vertically using the 'Top View ('X' Mark)' camera. Click Stop Stopwatch as soon as the yellow sulphur precipitate completely obscures the 'X' mark."
     },
     {
       num: 4,
       short: "Graf & Rumusan",
+      shortEn: "Graph & Summary",
       title: "Langkah 4: Jadual Keputusan, Graf Linear Kepekatan vs 1/Masa & Teori Perlanggaran",
-      desc: "Bandingkan kepekatan (mol dm⁻³) dengan nilai 1/masa (s⁻¹) bagi kesemua 5 set pada graf linear langsung serta semak penerangan Teori Perlanggaran KSSM."
+      titleEn: "Step 4: Results Table, Linear Graph of Concentration vs 1/Time & Collision Theory",
+      desc: "Bandingkan kepekatan (mol dm⁻³) dengan nilai 1/masa (s⁻¹) bagi kesemua 5 set pada graf linear langsung serta semak penerangan Teori Perlanggaran KSSM.",
+      descEn: "Compare concentration (mol dm⁻³) with 1/time (s⁻¹) for all 5 sets on the live linear graph and review the KSSM Collision Theory explanation."
     }
   ];
 
@@ -80,8 +92,8 @@
       container.innerHTML = `
         <div class="sim-dark-stage stack-sm">
           <div class="tit3d-alert error">
-            <strong>⚠️ WebGL Tidak Disokong pada Pelayar Ini</strong>
-            <p>Sila aktifkan Hardware Acceleration atau gunakan pelayar moden untuk menjalankan Simulasi Makmal 3D.</p>
+            <strong>⚠️ WebGL Tidak Disokong pada Pelayar Ini<span class="bi-en">WebGL Is Not Supported on This Browser</span></strong>
+            <p>Sila aktifkan Hardware Acceleration atau gunakan pelayar moden untuk menjalankan Simulasi Makmal 3D.<span class="bi-en">Please enable Hardware Acceleration or use a modern browser to run the 3D Virtual Lab Simulation.</span></p>
           </div>
         </div>
       `;
@@ -104,22 +116,22 @@
         <div class="tit3d-topbar">
           <div class="tit3d-title-wrap">
             <div class="tit3d-badges">
-              <span class="hero-pill pill-lime">EKSPERIMEN 7.2 (SP 7.2.1) • 3D</span>
+              <span class="hero-pill pill-lime">EKSPERIMEN 7.2 (SP 7.2.1) • 3D <em class="bi-en-inline">EXP 7.2 (LS 7.2.1)</em></span>
               <span class="hero-pill pill-white" id="c3SetPill">Set 1 • 0.20 mol dm⁻³</span>
-              <span class="hero-pill pill-pink" id="c3StepBadge">Langkah 1 / 4</span>
+              <span class="hero-pill pill-pink" id="c3StepBadge">Langkah 1 / 4 <em class="bi-en-inline">Step 1 / 4</em></span>
             </div>
-            <h4 class="tit3d-heading">Kesan Kepekatan terhadap Kadar Tindak Balas (Na₂S₂O₃ + Air Suling + H₂SO₄)</h4>
+            <h4 class="tit3d-heading">Kesan Kepekatan terhadap Kadar Tindak Balas (Na₂S₂O₃ + Air Suling + H₂SO₄)<span class="bi-en">Effect of Concentration on Rate of Reaction (Na₂S₂O₃ + Distilled Water + H₂SO₄)</span></h4>
           </div>
 
           <div class="tit3d-cam-bar" role="group" aria-label="Pratetap Kamera 3D">
             <button type="button" class="btn btn-sm btn-brand c3-cam-btn active" data-cam="overview" id="c3CamOverview">
-              🖥️ Pandangan Meja
+              🖥️ Pandangan Meja <em class="bi-en-inline">Bench View</em>
             </button>
             <button type="button" class="btn btn-sm btn-dark c3-cam-btn" data-cam="topx" id="c3CamTopX">
-              👁️ Pandangan Atas (Tanda 'X')
+              👁️ Pandangan Atas (Tanda 'X') <em class="bi-en-inline">Top View ('X')</em>
             </button>
             <button type="button" class="btn btn-sm btn-dark c3-cam-btn" data-cam="flask" id="c3CamFlask">
-              🧪 Zum Kelalang &amp; Jam
+              🧪 Zum Kelalang &amp; Jam <em class="bi-en-inline">Flask &amp; Timer</em>
             </button>
           </div>
         </div>
@@ -135,28 +147,28 @@
               <div class="tit3d-canvas-host" id="c3CanvasHost"></div>
 
               <div class="tit3d-meniscus-hud hidden" id="c3TopXHud" aria-hidden="true">
-                <div class="tit3d-meniscus-tag" id="c3TopXTag">👁️ Pandangan Menegak dari Atas — Hentikan Jam Randik Sebaik Tanda 'X' Hilang!</div>
+                <div class="tit3d-meniscus-tag" id="c3TopXTag">👁️ Pandangan Atas / Top View — Hentikan Jam Sebaik Tanda 'X' Hilang! / Stop When 'X' Disappears!</div>
               </div>
 
               <div class="tit3d-hover-tip hidden" id="c3HoverTip"></div>
 
               <div class="tit3d-orbit-hint">
-                <span>🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus radas 3D atau guna butang kawalan</span>
+                <span>🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus radas 3D atau guna butang kawalan <em class="bi-en-inline">Drag to orbit • Scroll/Pinch to zoom • Click 3D apparatus or control buttons</em></span>
               </div>
             </div>
 
             <div class="readout-row three tit3d-readouts">
               <div class="readout-card">
-                <span>KEPEKATAN Na₂S₂O₃</span>
+                <span>KEPEKATAN Na₂S₂O₃ <em class="bi-en-inline">CONC.</em></span>
                 <strong id="c3ConcReadout" style="color:#38bdf8;">0.20 mol dm⁻³</strong>
               </div>
               <div class="readout-card">
-                <span>JAM RANDIK</span>
+                <span>JAM RANDIK <em class="bi-en-inline">STOPWATCH</em></span>
                 <strong id="c3TimerReadout" style="color:#34d399;">0.0 s</strong>
               </div>
               <div class="readout-card">
-                <span>KEKERUHAN SULFUR</span>
-                <strong id="c3CloudReadout" style="color:#cbd5e1;">Jernih (0%)</strong>
+                <span>KEKERUHAN SULFUR <em class="bi-en-inline">TURBIDITY</em></span>
+                <strong id="c3CloudReadout" style="color:#cbd5e1;">Jernih / Clear (0%)</strong>
               </div>
             </div>
           </div>
@@ -167,7 +179,7 @@
 
             <div class="sim-subpanel tit3d-step-card stack-sm">
               <div class="tit3d-step-head">
-                <span class="micro-label" style="color:#38bdf8;" id="c3StepKicker">PROSEDUR KSSM • LANGKAH 1</span>
+                <span class="micro-label" style="color:#38bdf8;" id="c3StepKicker">PROSEDUR KSSM • LANGKAH 1 <em class="bi-en-inline">STEP 1</em></span>
                 <h5 id="c3StepTitle" class="tit3d-step-title"></h5>
               </div>
               <p id="c3StepDesc" class="tit3d-step-desc"></p>
@@ -178,20 +190,20 @@
             <div class="sim-subpanel stack-sm">
               <div class="tit3d-table-head">
                 <div>
-                  <span class="micro-label" style="color:#6ee7b7;">JADUAL KEPUTUSAN (EKSPERIMEN 7.2 • SPM KERTAS 3)</span>
-                  <div class="tit3d-table-sub">Jumlah isi padu malar = <strong>50.0 cm³</strong> (termasuk 5.0 cm³ H₂SO₄)</div>
+                  <span class="micro-label" style="color:#6ee7b7;">JADUAL KEPUTUSAN (EKSPERIMEN 7.2 • SPM KERTAS 3) <em class="bi-en-inline">RESULTS TABLE (EXP 7.2)</em></span>
+                  <div class="tit3d-table-sub">Jumlah isi padu malar = <strong>50.0 cm³</strong> (termasuk 5.0 cm³ H₂SO₄) <em class="bi-en-inline">Constant total vol = 50.0 cm³</em></div>
                 </div>
-                <button type="button" class="btn btn-dark btn-sm" id="c3ResetAllBtn">🔄 Set Semula</button>
+                <button type="button" class="btn btn-dark btn-sm" id="c3ResetAllBtn">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
               </div>
               <div class="tit3d-table-wrap">
                 <table class="tit3d-spm-table">
                   <thead>
                     <tr>
                       <th>Set</th>
-                      <th>Na₂S₂O₃ + Air</th>
-                      <th>Kepekatan / M</th>
-                      <th>Masa, t / s</th>
-                      <th>1/masa / s⁻¹</th>
+                      <th>Na₂S₂O₃ + Air <em class="bi-en-inline">Water</em></th>
+                      <th>Kepekatan / M <em class="bi-en-inline">Conc.</em></th>
+                      <th>Masa, t / s <em class="bi-en-inline">Time</em></th>
+                      <th>1/masa / s⁻¹ <em class="bi-en-inline">1/time</em></th>
                     </tr>
                   </thead>
                   <tbody id="c3TableBody"></tbody>
@@ -205,10 +217,10 @@
         <div class="sim-subpanel stack-sm" id="c3GraphPanel">
           <div class="tit3d-table-head">
             <div>
-              <span class="micro-label" style="color:#38bdf8;">GRAF ANALISIS LANGSUNG (GARIS LURUS KEPEKATAN VS 1/MASA)</span>
-              <div class="tit3d-table-sub">Semakin tinggi kepekatan Na₂S₂O₃, semakin tinggi nilai 1/masa (berkadar terus secara linear)</div>
+              <span class="micro-label" style="color:#38bdf8;">GRAF ANALISIS LANGSUNG (GARIS LURUS KEPEKATAN VS 1/MASA) <em class="bi-en-inline">LIVE GRAPH (CONCENTRATION VS 1/TIME)</em></span>
+              <div class="tit3d-table-sub">Semakin tinggi kepekatan Na₂S₂O₃, semakin tinggi nilai 1/masa (berkadar terus secara linear) <em class="bi-en-inline">Higher Na₂S₂O₃ concentration gives higher 1/time (linearly proportional)</em></div>
             </div>
-            <button type="button" class="btn btn-dark btn-sm" id="c3ToggleSumBtn">📋 Rumusan Teori Perlanggaran</button>
+            <button type="button" class="btn btn-dark btn-sm" id="c3ToggleSumBtn">📋 Rumusan Teori Perlanggaran <em class="bi-en-inline">Collision Theory</em></button>
           </div>
           <div class="grid-2">
             <div class="r3-chart-box">
@@ -314,7 +326,7 @@
     scene.add(cylThio.group);
 
     const WATER_REST = new THREE.Vector3(-3.35, 0, 0.72);
-    const cylWater = createMeasuringCylinder(50, "Air Suling", "H₂O", 0xe0f2fe);
+    const cylWater = createMeasuringCylinder(50, "Air / Water", "H₂O", 0xe0f2fe);
     cylWater.group.position.copy(WATER_REST);
     scene.add(cylWater.group);
 
@@ -335,20 +347,20 @@
     signThio.mesh.position.set(-2.35, 2.48, -0.22);
     scene.add(signThio.mesh);
 
-    const signWater = createLabelSign("Air Suling (H₂O)", "0.0 cm³", { width: 1.32, height: 0.36, borderColor: "#93c5fd" });
+    const signWater = createLabelSign("Air Suling / Water", "0.0 cm³", { width: 1.32, height: 0.36, borderColor: "#93c5fd" });
     signWater.mesh.position.set(-3.35, 2.48, 0.72);
     scene.add(signWater.mesh);
 
-    const signCross = createLabelSign("Kertas Bertanda 'X'", "Kelalang Kon 250 cm³", { width: 1.56, height: 0.38, borderColor: "#facc15" });
+    const signCross = createLabelSign("Kertas 'X' / 'X' Mark", "Kelalang Kon / Flask 250 cm³", { width: 1.56, height: 0.38, borderColor: "#facc15" });
     signCross.mesh.position.set(0.0, 0.22, 1.62);
     signCross.mesh.rotation.x = -0.44;
     scene.add(signCross.mesh);
 
-    const signAcid = createLabelSign("H₂SO₄ 1.0 M", "5.0 cm³ (Asid)", { width: 1.26, height: 0.36, borderColor: "#fbbf24" });
+    const signAcid = createLabelSign("H₂SO₄ 1.0 M", "5.0 cm³ (Asid / Acid)", { width: 1.26, height: 0.36, borderColor: "#fbbf24" });
     signAcid.mesh.position.set(2.35, 2.02, -0.10);
     scene.add(signAcid.mesh);
 
-    const signWatch = createLabelSign("Jam Randik Digital", "Rekod Masa (t / s)", { width: 1.34, height: 0.36, borderColor: "#34d399" });
+    const signWatch = createLabelSign("Jam Randik / Stopwatch", "Rekod Masa / Time (t / s)", { width: 1.34, height: 0.36, borderColor: "#34d399" });
     signWatch.mesh.position.set(2.25, 0.22, 2.02);
     signWatch.mesh.rotation.x = -0.42;
     scene.add(signWatch.mesh);
@@ -357,11 +369,11 @@
     const autoHand = createAutoLabHand(scene, { scale: 0.76, side: "right" });
 
     const interactables = [
-      { root: cylThio.group, action: "pour_thio", tip: "Silinder Penyukat 50 cm³ (Na₂S₂O₃ 0.2 M) — Klik untuk tuang ke kelalang kon" },
-      { root: cylWater.group, action: "pour_water", tip: "Silinder Penyukat 50 cm³ (Air Suling) — Klik untuk cairkan larutan" },
-      { root: cylAcid.group, action: "pour_acid", tip: "Silinder Penyukat 10 cm³ (H₂SO₄ 1.0 M) — Klik untuk tuang asid & mula jam randik" },
-      { root: stopwatch3d.group, action: "stop_watch", tip: "Jam Randik Digital — Klik untuk hentikan masa sebaik tanda 'X' hilang" },
-      { root: flask.group, action: "swirl_flask", tip: "Kelalang Kon 250 cm³ — Klik untuk goncang larutan" }
+      { root: cylThio.group, action: "pour_thio", tip: "Silinder 50 cm³ (Na₂S₂O₃ 0.2 M) — Klik untuk tuang / Click to pour into flask" },
+      { root: cylWater.group, action: "pour_water", tip: "Silinder 50 cm³ (Air Suling / Distilled Water) — Klik untuk cairkan / Click to dilute" },
+      { root: cylAcid.group, action: "pour_acid", tip: "Silinder 10 cm³ (H₂SO₄ 1.0 M) — Klik untuk tuang asid & mula jam / Click to pour & start timer" },
+      { root: stopwatch3d.group, action: "stop_watch", tip: "Jam Randik / Stopwatch — Klik untuk hentikan masa / Click to stop when 'X' disappears" },
+      { root: flask.group, action: "swirl_flask", tip: "Kelalang Kon / Conical Flask 250 cm³ — Klik untuk goncang / Click to swirl" }
     ];
 
     // ==================== KEADAAN SIMULASI 4 LANGKAH ====================
@@ -504,12 +516,12 @@
       cylAcid.setFillFraction(0.5);
 
       signThio.setText("Na₂S₂O₃ 0.2 M", `${s.volThio.toFixed(1)} cm³`, "#38bdf8");
-      signWater.setText("Air Suling (H₂O)", `${s.volWater.toFixed(1)} cm³`, "#93c5fd");
+      signWater.setText("Air Suling / Water", `${s.volWater.toFixed(1)} cm³`, "#93c5fd");
 
       stopwatch3d.setTime(0, false);
       setCameraPreset("overview");
       if (!quiet) {
-        showAlert(`🔄 Memulakan <strong>${s.label} (${s.conc.toFixed(2)} mol dm⁻³)</strong>: ${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ + ${s.volWater.toFixed(1)} cm³ air suling.`, "info");
+        showAlert(`🔄 Memulakan <strong>${s.label} (${s.conc.toFixed(2)} mol dm⁻³)</strong>: ${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ + ${s.volWater.toFixed(1)} cm³ air suling.<span class="bi-en">Starting <strong>${s.label} (${s.conc.toFixed(2)} mol dm⁻³)</strong>: ${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ + ${s.volWater.toFixed(1)} cm³ distilled water.</span>`, "info");
       }
       renderUI();
     }
@@ -561,22 +573,22 @@
     // ==================== PENGENDALI KETAT 4 LANGKAH ====================
     function handleAction(actionId) {
       if (sim.busyAnim) {
-        showAlert("⏳ Sila tunggu animasi semasa selesai terlebih dahulu.", "info");
+        showAlert("⏳ Sila tunggu animasi semasa selesai terlebih dahulu.<span class=\"bi-en\">Please wait for the current animation to finish first.</span>", "info");
         return;
       }
       const s = getSet();
 
       if (actionId === "pour_thio") {
         if (sim.step !== 1 || sim.thioPoured) {
-          return showAlert("ℹ️ Larutan Na₂S₂O₃ bagi set ini sudah disukat ke dalam kelalang kon.", "info");
+          return showAlert("ℹ️ Larutan Na₂S₂O₃ bagi set ini sudah disukat ke dalam kelalang kon.<span class=\"bi-en\">The Na₂S₂O₃ solution for this set has already been measured into the conical flask.</span>", "info");
         }
         runPourCylAnim(cylThio, THIO_REST, s.volThio / 50.0, s.volThio, false, () => {
           sim.thioPoured = true;
           if (sim.waterPoured) {
             sim.step = 2;
-            showAlert(`✅ <strong>${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ 0.2 M</strong> dituang (tiada air suling bagi Set 1). Teruskan ke <strong>Langkah 2</strong>: Tambah 5.0 cm³ H₂SO₄ &amp; mulakan jam randik!`, "success");
+            showAlert(`✅ <strong>${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ 0.2 M</strong> dituang (tiada air suling bagi Set 1). Teruskan ke <strong>Langkah 2</strong>: Tambah 5.0 cm³ H₂SO₄ &amp; mulakan jam randik!<span class="bi-en"><strong>${s.volThio.toFixed(1)} cm³ of 0.2 M Na₂S₂O₃</strong> poured (no distilled water for Set 1). Proceed to <strong>Step 2</strong>: Add 5.0 cm³ H₂SO₄ &amp; start the stopwatch!</span>`, "success");
           } else {
-            showAlert(`✅ <strong>${s.volThio.toFixed(1)} cm³ Na₂S₂O₃</strong> dituang. Seterusnya klik <strong>Silinder Air Suling</strong> untuk menambah <strong>${s.volWater.toFixed(1)} cm³ air suling</strong> bagi mengekalkan jumlah isi padu malar!`, "info");
+            showAlert(`✅ <strong>${s.volThio.toFixed(1)} cm³ Na₂S₂O₃</strong> dituang. Seterusnya klik <strong>Silinder Air Suling</strong> untuk menambah <strong>${s.volWater.toFixed(1)} cm³ air suling</strong> bagi mengekalkan jumlah isi padu malar!<span class="bi-en"><strong>${s.volThio.toFixed(1)} cm³ Na₂S₂O₃</strong> poured. Next, click the <strong>Distilled Water Cylinder</strong> to add <strong>${s.volWater.toFixed(1)} cm³ of distilled water</strong> to keep the total volume constant!</span>`, "info");
           }
           renderUI();
         });
@@ -584,14 +596,14 @@
       }
 
       if (actionId === "pour_water") {
-        if (sim.step !== 1) return showAlert("ℹ️ Pencairan air suling hanya dilakukan pada Langkah 1.", "info");
-        if (!sim.thioPoured) return showAlert("⛔ Sukat dan tuang larutan <strong>Na₂S₂O₃ 0.2 mol dm⁻³</strong> terlebih dahulu!", "error");
-        if (sim.waterPoured) return showAlert("ℹ️ Air suling sudah ditambah bagi set ini.", "info");
+        if (sim.step !== 1) return showAlert("ℹ️ Pencairan air suling hanya dilakukan pada Langkah 1.<span class=\"bi-en\">Dilution with distilled water is only performed in Step 1.</span>", "info");
+        if (!sim.thioPoured) return showAlert("⛔ Sukat dan tuang larutan <strong>Na₂S₂O₃ 0.2 mol dm⁻³</strong> terlebih dahulu!<span class=\"bi-en\">Measure and pour the <strong>0.2 mol dm⁻³ Na₂S₂O₃</strong> solution first!</span>", "error");
+        if (sim.waterPoured) return showAlert("ℹ️ Air suling sudah ditambah bagi set ini.<span class=\"bi-en\">Distilled water has already been added for this set.</span>", "info");
         runPourCylAnim(cylWater, WATER_REST, s.volWater / 50.0, s.volWater, false, () => {
           sim.waterPoured = true;
           sim.swirlEnergy = 0.65;
           sim.step = 2;
-          showAlert(`✅ <strong>${s.volWater.toFixed(1)} cm³ air suling</strong> ditambah (kepekatan berkesan = <strong>${s.conc.toFixed(2)} mol dm⁻³</strong>). Teruskan ke <strong>Langkah 2</strong>: Tambah 5.0 cm³ H₂SO₄ &amp; mulakan jam randik serentak!`, "success");
+          showAlert(`✅ <strong>${s.volWater.toFixed(1)} cm³ air suling</strong> ditambah (kepekatan berkesan = <strong>${s.conc.toFixed(2)} mol dm⁻³</strong>). Teruskan ke <strong>Langkah 2</strong>: Tambah 5.0 cm³ H₂SO₄ &amp; mulakan jam randik serentak!<span class="bi-en"><strong>${s.volWater.toFixed(1)} cm³ of distilled water</strong> added (effective concentration = <strong>${s.conc.toFixed(2)} mol dm⁻³</strong>). Proceed to <strong>Step 2</strong>: Add 5.0 cm³ H₂SO₄ &amp; start the stopwatch simultaneously!</span>`, "success");
           renderUI();
         });
         return;
@@ -599,9 +611,9 @@
 
       if (actionId === "pour_acid") {
         if (sim.step < 2) {
-          return showAlert("⛔ Lengkapkan <strong>Langkah 1</strong> (sukat Na₂S₂O₃ dan air suling ke dalam kelalang kon) terlebih dahulu sebelum menambah asid sulfurik!", "error");
+          return showAlert("⛔ Lengkapkan <strong>Langkah 1</strong> (sukat Na₂S₂O₃ dan air suling ke dalam kelalang kon) terlebih dahulu sebelum menambah asid sulfurik!<span class=\"bi-en\">Complete <strong>Step 1</strong> (measure Na₂S₂O₃ and distilled water into the conical flask) first before adding sulphuric acid!</span>", "error");
         }
-        if (sim.step > 2) return showAlert("ℹ️ 5.0 cm³ asid sulfurik sudah ditambah bagi set ini.", "info");
+        if (sim.step > 2) return showAlert("ℹ️ 5.0 cm³ asid sulfurik sudah ditambah bagi set ini.<span class=\"bi-en\">5.0 cm³ of sulphuric acid has already been added for this set.</span>", "info");
         runPourCylAnim(cylAcid, ACID_REST, 0.5, 5.0, true, () => {
           sim.swirlEnergy = 0.95;
           sim.stopwatchTime = 0;
@@ -610,7 +622,7 @@
           sim.step = 3;
           autoHand.pulse(stopwatch3d.group, 0.9);
           setCameraPreset("topx");
-          showAlert("⏱️ <strong>5.0 cm³ H₂SO₄ ditambah &amp; Jam Randik dimulakan serentak!</strong> Perhatikan tanda 'X' dari atas — klik <strong>Hentikan Jam Randik</strong> sebaik tanda 'X' tidak lagi kelihatan.", "info");
+          showAlert("⏱️ <strong>5.0 cm³ H₂SO₄ ditambah &amp; Jam Randik dimulakan serentak!</strong> Perhatikan tanda 'X' dari atas — klik <strong>Hentikan Jam Randik</strong> sebaik tanda 'X' tidak lagi kelihatan.<span class=\"bi-en\"><strong>5.0 cm³ H₂SO₄ added &amp; Stopwatch started simultaneously!</strong> Observe the 'X' mark from above — click <strong>Stop Stopwatch</strong> as soon as the 'X' mark disappears.</span>", "info");
           renderUI();
         });
         return;
@@ -618,12 +630,12 @@
 
       if (actionId === "stop_watch") {
         if (sim.step !== 3 || !sim.reactionRunning) {
-          return showAlert("⛔ Jam randik hanya dihentikan pada <strong>Langkah 3</strong> selepas asid sulfurik dituangkan.", "error");
+          return showAlert("⛔ Jam randik hanya dihentikan pada <strong>Langkah 3</strong> selepas asid sulfurik dituangkan.<span class=\"bi-en\">The stopwatch is only stopped in <strong>Step 3</strong> after sulphuric acid has been poured.</span>", "error");
         }
         const progress = sim.stopwatchTime / s.trueTime;
         if (progress < 0.86) {
           return showAlert(
-            `👀 <strong>Tanda 'X' masih kelihatan dengan jelas!</strong> (Kekeruhan baru ${Math.round(sim.turbidity * 100)}%). Tunggu mendakan kuning sulfur menutupi tanda 'X' sepenuhnya sebelum menghentikan jam randik.`,
+            `👀 <strong>Tanda 'X' masih kelihatan dengan jelas!</strong> (Kekeruhan baru ${Math.round(sim.turbidity * 100)}%). Tunggu mendakan kuning sulfur menutupi tanda 'X' sepenuhnya sebelum menghentikan jam randik.<span class="bi-en"><strong>The 'X' mark is still clearly visible!</strong> (Turbidity only ${Math.round(sim.turbidity * 100)}%). Wait until the yellow sulphur precipitate completely hides the 'X' mark before stopping the stopwatch.</span>`,
             "warn"
           );
         }
@@ -636,7 +648,7 @@
         sim.step = 4;
         sim.showSummary = true;
         showAlert(
-          `🎯 <strong>Tepat!</strong> ${s.label} (${s.conc.toFixed(2)} M): t = <strong>${recTime.toFixed(1)} s</strong>, 1/masa = <strong>${inv.toFixed(4)} s⁻¹</strong>. Data telah diplot pada graf linear di bawah!`,
+          `🎯 <strong>Tepat!</strong> ${s.label} (${s.conc.toFixed(2)} M): t = <strong>${recTime.toFixed(1)} s</strong>, 1/masa = <strong>${inv.toFixed(4)} s⁻¹</strong>. Data telah diplot pada graf linear di bawah!<span class="bi-en"><strong>Spot on!</strong> ${s.label} (${s.conc.toFixed(2)} M): t = <strong>${recTime.toFixed(1)} s</strong>, 1/time = <strong>${inv.toFixed(4)} s⁻¹</strong>. Data has been plotted on the linear graph below!</span>`,
           "success"
         );
         renderUI();
@@ -644,7 +656,7 @@
       }
 
       if (actionId === "swirl_flask") {
-        if (sim.flaskVol <= 0.1) return showAlert("⛔ Kelalang kon masih kosong! Mulakan Langkah 1 dahulu.", "error");
+        if (sim.flaskVol <= 0.1) return showAlert("⛔ Kelalang kon masih kosong! Mulakan Langkah 1 dahulu.<span class=\"bi-en\">The conical flask is still empty! Start Step 1 first.</span>", "error");
         sim.swirlEnergy = 0.85;
         autoHand.pulse(flask.group, 1.05);
       }
@@ -654,7 +666,7 @@
       sim.records = { c1: null, c2: null, c3: null, c4: null, c5: null };
       sim.showSummary = false;
       startSet("c1", true);
-      showAlert("🔄 Semua 5 set kepekatan, jadual dan graf telah ditetapkan semula.", "info");
+      showAlert("🔄 Semua 5 set kepekatan, jadual dan graf telah ditetapkan semula.<span class=\"bi-en\">All 5 concentration sets, table and graphs have been reset.</span>", "info");
     }
 
     container.querySelector("#c3ResetAllBtn").addEventListener("click", resetAllSets);
@@ -734,9 +746,9 @@
 
       if (!pts.length) {
         ctx.fillStyle = "rgba(148,163,184,0.6)";
-        ctx.font = "600 11px 'Plus Jakarta Sans', sans-serif";
+        ctx.font = "600 10.5px 'Plus Jakarta Sans', sans-serif";
         ctx.textAlign = "center";
-        ctx.fillText("Rekod sekurang-kurangnya 1 set kepekatan untuk memplot graf", padL + plotW / 2, padT + plotH / 2);
+        ctx.fillText("Rekod sekurang-kurangnya 1 set / Record at least 1 set", padL + plotW / 2, padT + plotH / 2);
         return;
       }
 
@@ -802,9 +814,9 @@
       }));
 
       drawChart(chartLinearCanvas, {
-        title: "Graf Linear: 1/Masa (Kadar) melawan Kepekatan Na₂S₂O₃",
-        xLabel: "Kepekatan Na₂S₂O₃ / mol dm⁻³",
-        yLabel: "1/masa / s⁻¹",
+        title: "Graf Linear: 1/Masa vs Kepekatan / 1/Time vs Conc.",
+        xLabel: "Kepekatan / Conc. Na₂S₂O₃ (mol dm⁻³)",
+        yLabel: "1/masa / 1/time (s⁻¹)",
         yMin: 0,
         yMax: 0.065,
         yFmt: (v) => v.toFixed(3),
@@ -815,9 +827,9 @@
       });
 
       drawChart(chartTimeCanvas, {
-        title: "Graf Masa (t) melawan Kepekatan Na₂S₂O₃",
-        xLabel: "Kepekatan Na₂S₂O₃ / mol dm⁻³",
-        yLabel: "Masa, t / s",
+        title: "Graf Masa (t) vs Kepekatan / Time vs Conc.",
+        xLabel: "Kepekatan / Conc. Na₂S₂O₃ (mol dm⁻³)",
+        yLabel: "Masa / Time, t (s)",
         yMin: 0,
         yMax: 55,
         yFmt: (v) => v.toFixed(0),
@@ -837,39 +849,40 @@
       summaryCard.innerHTML = `
         <div class="tit3d-sum-head">
           <div>
-            <span class="hero-pill pill-lime">RUMUSAN EKSPERIMEN WAJIB T4 BAB 7 • KESAN KEPEKATAN</span>
-            <h4 style="margin-top:0.35rem;color:#f8fafc;">Analisis Graf Linear &amp; Penerangan Teori Perlanggaran (${doneCount}/5 Set Direkod)</h4>
+            <span class="hero-pill pill-lime">RUMUSAN EKSPERIMEN WAJIB T4 BAB 7 • KESAN KEPEKATAN <em class="bi-en-inline">SUMMARY • EFFECT OF CONCENTRATION</em></span>
+            <h4 style="margin-top:0.35rem;color:#f8fafc;">Analisis Graf Linear &amp; Penerangan Teori Perlanggaran (${doneCount}/5 Set Direkod)<span class="bi-en">Linear Graph Analysis &amp; Collision Theory Explanation (${doneCount}/5 Sets Recorded)</span></h4>
           </div>
-          <button type="button" class="btn btn-dark btn-sm" id="c3CloseSumBtn">✕ Tutup</button>
+          <button type="button" class="btn btn-dark btn-sm" id="c3CloseSumBtn">✕ Tutup <em class="bi-en-inline">Close</em></button>
         </div>
 
         <div class="grid-2" style="margin-top:0.75rem;">
           <div class="eq-box" style="margin:0;">
-            <span class="micro-label" style="color:#6ee7b7;display:block;margin-bottom:0.2rem;">PERSAMAAN KIMIA &amp; ION</span>
+            <span class="micro-label" style="color:#6ee7b7;display:block;margin-bottom:0.2rem;">PERSAMAAN KIMIA &amp; ION <em class="bi-en-inline">CHEMICAL &amp; IONIC EQUATIONS</em></span>
             <div style="font-family:var(--font-mono);font-size:0.82rem;color:#f8fafc;line-height:1.55;">
               Na₂S₂O₃(ak) + H₂SO₄(ak) → Na₂SO₄(ak) + S(p) + SO₂(g) + H₂O(ce)<br/>
-              <strong style="color:#38bdf8;">Ion: S₂O₃²⁻(ak) + 2H⁺(ak) → S(p) + SO₂(g) + H₂O(ce)</strong>
+              <strong style="color:#38bdf8;">Ion <em class="bi-en-inline">Ionic</em>: S₂O₃²⁻(ak) + 2H⁺(ak) → S(p) + SO₂(g) + H₂O(ce)</strong>
             </div>
           </div>
           <div class="tit3d-sum-box">
-            <strong class="tit3d-sum-kicker">📈 Kesimpulan Graf Linear</strong>
-            <p>Graf <strong>kepekatan Na₂S₂O₃ melawan 1/masa</strong> adalah <strong>garis lurus berkadar terus</strong>. Semakin tinggi kepekatan larutan Na₂S₂O₃, semakin singkat masa tanda 'X' hilang, maka <strong>kadar tindak balas semakin tinggi</strong>.</p>
+            <strong class="tit3d-sum-kicker">📈 Kesimpulan Graf Linear<span class="bi-en">Linear Graph Conclusion</span></strong>
+            <p>Graf <strong>kepekatan Na₂S₂O₃ melawan 1/masa</strong> adalah <strong>garis lurus berkadar terus</strong>. Semakin tinggi kepekatan larutan Na₂S₂O₃, semakin singkat masa tanda 'X' hilang, maka <strong>kadar tindak balas semakin tinggi</strong>.<span class="bi-en">The graph of <strong>Na₂S₂O₃ concentration against 1/time</strong> is a <strong>straight line directly proportional</strong>. The higher the concentration of Na₂S₂O₃ solution, the shorter the time for the 'X' mark to disappear, hence the <strong>rate of reaction is higher</strong>.</span></p>
           </div>
         </div>
 
         <div class="tit3d-sum-box" style="margin-top:0.65rem;border-color:rgba(56,189,248,0.45);">
-          <strong class="tit3d-sum-kicker" style="color:#38bdf8;">⚡ Penerangan Teori Perlanggaran (Skema Esei Skor A+ SPM)</strong>
+          <strong class="tit3d-sum-kicker" style="color:#38bdf8;">⚡ Penerangan Teori Perlanggaran (Skema Esei Skor A+ SPM)<span class="bi-en">Collision Theory Explanation (SPM A+ Essay Scheme)</span></strong>
           <ol style="margin:0.35rem 0 0 1.2rem;padding:0;line-height:1.6;">
-            <li>Apabila kepekatan larutan natrium tiosulfat meningkat, <strong>bilangan ion tiosulfat (S₂O₃²⁻) per unit isi padu</strong> meningkat.</li>
-            <li><strong>Frekuensi perlanggaran antara ion S₂O₃²⁻ dengan ion H⁺</strong> meningkat.</li>
-            <li><strong>Frekuensi perlanggaran berkesan</strong> meningkat.</li>
-            <li>Oleh itu, <strong>kadar tindak balas meningkat</strong>.</li>
+            <li>Apabila kepekatan larutan natrium tiosulfat meningkat, <strong>bilangan ion tiosulfat (S₂O₃²⁻) per unit isi padu</strong> meningkat.<span class="bi-en">When the concentration of sodium thiosulphate solution increases, the <strong>number of thiosulphate ions (S₂O₃²⁻) per unit volume</strong> increases.</span></li>
+            <li><strong>Frekuensi perlanggaran antara ion S₂O₃²⁻ dengan ion H⁺</strong> meningkat.<span class="bi-en">The <strong>frequency of collisions between S₂O₃²⁻ ions and H⁺ ions</strong> increases.</span></li>
+            <li><strong>Frekuensi perlanggaran berkesan</strong> meningkat.<span class="bi-en">The <strong>frequency of effective collisions</strong> increases.</span></li>
+            <li>Oleh itu, <strong>kadar tindak balas meningkat</strong>.<span class="bi-en">Therefore, the <strong>rate of reaction increases</strong>.</span></li>
           </ol>
         </div>
 
         <div class="tit3d-tip-strip">
-          <strong>🎯 Tip Kertas 3 SPM (Mengapa Air Suling Ditambah?):</strong>
+          <strong>🎯 Tip Kertas 3 SPM (Mengapa Air Suling Ditambah?) <em class="bi-en-inline">SPM Paper 3 Tip (Why Is Distilled Water Added?)</em>:</strong>
           Air suling ditambah supaya <strong>jumlah isi padu larutan sentiasa malar (50.0 cm³)</strong> bagi semua 5 set. Ini memastikan kedalaman larutan di atas tanda 'X' adalah sama supaya kuantiti mendakan sulfur yang diperlukan untuk menyembunyikan tanda 'X' adalah tetap bagi setiap eksperimen!
+          <span class="bi-en">Distilled water is added so that the <strong>total volume of solution remains constant (50.0 cm³)</strong> for all 5 sets. This ensures the depth of the solution above the 'X' mark is the same so the quantity of sulphur precipitate required to hide the 'X' mark is fixed for every experiment!</span>
         </div>
       `;
 
@@ -888,23 +901,23 @@
 
       const pct = Math.round(sim.turbidity * 100);
       if (pct <= 2) {
-        cloudReadout.textContent = "Jernih (0%)";
+        cloudReadout.textContent = "Jernih / Clear (0%)";
         cloudReadout.style.color = "#cbd5e1";
       } else if (pct < 85) {
-        cloudReadout.textContent = `Keruh Kuning (${pct}%)`;
+        cloudReadout.textContent = `Keruh Kuning / Cloudy (${pct}%)`;
         cloudReadout.style.color = "#fde047";
       } else {
-        cloudReadout.textContent = `Legap — 'X' Hilang! (${pct}%)`;
+        cloudReadout.textContent = `Legap — 'X' Hilang / Hidden! (${pct}%)`;
         cloudReadout.style.color = "#34d399";
       }
 
       if (sim.camPreset === "topx" && sim.step === 3) {
         if (pct >= 88) {
-          topXTag.textContent = "🎯 TANDA 'X' TIDAK KELIHATAN! KLIK HENTIKAN JAM RANDIK SEKARANG!";
+          topXTag.textContent = "🎯 TANDA 'X' HILANG / DISAPPEARED! KLIK HENTIKAN JAM / STOP WATCH!";
           topXTag.style.borderColor = "#34d399";
           topXTag.style.color = "#6ee7b7";
         } else {
-          topXTag.textContent = `👁️ Pandangan Atas — Kekeruhan Sulfur: ${pct}% (Tunggu tanda 'X' hilang)`;
+          topXTag.textContent = `👁️ Pandangan Atas / Top View — Kekeruhan / Turbidity: ${pct}%`;
           topXTag.style.borderColor = "rgba(56,189,248,0.55)";
           topXTag.style.color = "#bae6fd";
         }
@@ -925,17 +938,17 @@
       });
 
       setPill.textContent = `${s.label} • ${s.conc.toFixed(2)} mol dm⁻³`;
-      stepBadge.textContent = `Langkah ${sim.step} / 4`;
-      stepKicker.textContent = `PROSEDUR KSSM • LANGKAH ${sim.step} DARIPADA 4`;
-      stepTitle.textContent = meta.title;
-      stepDesc.textContent = meta.desc;
+      stepBadge.innerHTML = `Langkah ${sim.step} / 4 <em class="bi-en-inline">Step ${sim.step} / 4</em>`;
+      stepKicker.innerHTML = `PROSEDUR KSSM • LANGKAH ${sim.step} DARIPADA 4 <em class="bi-en-inline">STEP ${sim.step} OF 4</em>`;
+      stepTitle.innerHTML = `${meta.title}<span class="bi-en">${meta.titleEn}</span>`;
+      stepDesc.innerHTML = `${meta.desc}<span class="bi-en">${meta.descEn}</span>`;
 
       stepperEl.innerHTML = STEP_META.map((st) => {
         const cls = st.num < sim.step || (st.num === 4 && !!sim.records[s.id]) ? "done" : st.num === sim.step ? "active" : "locked";
         return `
-          <div class="tit3d-step-chip ${cls}" title="${st.title}">
+          <div class="tit3d-step-chip ${cls}" title="${st.title} / ${st.titleEn}">
             <span class="tit3d-snum">${cls === "done" ? "✓" : st.num}</span>
-            <span class="tit3d-slabel">${st.short}</span>
+            <span class="tit3d-slabel">${st.short} <em class="bi-en-inline">${st.shortEn}</em></span>
           </div>
         `;
       }).join("");
@@ -947,41 +960,41 @@
         if (!sim.thioPoured) {
           html = `
             <button type="button" id="c3PourThioBtn" class="btn btn-lime" ${busyDis}>
-              🧪 1A. Tuang ${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ 0.2 mol dm⁻³ ke Kelalang Kon
+              🧪 1A. Tuang ${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ 0.2 mol dm⁻³ ke Kelalang Kon <em class="bi-en-inline">Pour Na₂S₂O₃ into Flask</em>
             </button>
           `;
         } else if (!sim.waterPoured) {
           html = `
-            <div class="tit3d-substep-ok">✓ ${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ telah dimasukkan ke dalam kelalang kon.</div>
+            <div class="tit3d-substep-ok">✓ ${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ telah dimasukkan ke dalam kelalang kon.<span class="bi-en">${s.volThio.toFixed(1)} cm³ of Na₂S₂O₃ has been added to the conical flask.</span></div>
             <button type="button" id="c3PourWaterBtn" class="btn btn-brand" ${busyDis}>
-              💧 1B. Tambah ${s.volWater.toFixed(1)} cm³ Air Suling (Kekal Jumlah 50.0 cm³)
+              💧 1B. Tambah ${s.volWater.toFixed(1)} cm³ Air Suling (Kekal Jumlah 50.0 cm³) <em class="bi-en-inline">Add Distilled Water (Keep Total 50.0 cm³)</em>
             </button>
           `;
         }
       } else if (sim.step === 2) {
         html = `
-          <div class="tit3d-substep-ok">✓ Campuran (${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ + ${s.volWater.toFixed(1)} cm³ air) sedia — Kepekatan: <strong>${s.conc.toFixed(2)} mol dm⁻³</strong>.</div>
+          <div class="tit3d-substep-ok">✓ Campuran (${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ + ${s.volWater.toFixed(1)} cm³ air) sedia — Kepekatan: <strong>${s.conc.toFixed(2)} mol dm⁻³</strong>.<span class="bi-en">Mixture (${s.volThio.toFixed(1)} cm³ Na₂S₂O₃ + ${s.volWater.toFixed(1)} cm³ water) ready — Concentration: <strong>${s.conc.toFixed(2)} mol dm⁻³</strong>.</span></div>
           <button type="button" id="c3PourAcidBtn" class="btn btn-lime" ${busyDis}>
-            ⏱️ Tuang 5.0 cm³ H₂SO₄ 1.0 M, Goncang &amp; Mulakan Jam Randik Serentak!
+            ⏱️ Tuang 5.0 cm³ H₂SO₄ 1.0 M, Goncang &amp; Mulakan Jam Randik Serentak! <em class="bi-en-inline">Pour H₂SO₄, Swirl &amp; Start Stopwatch</em>
           </button>
         `;
       } else if (sim.step === 3) {
         const pct = Math.round(sim.turbidity * 100);
         html = `
           <div class="tit3d-drop-banner">
-            ⏱️ <strong>Tindak balas aktif (${s.conc.toFixed(2)} M)!</strong> Hentikan jam randik sebaik tanda 'X' tidak lagi kelihatan!
+            ⏱️ <strong>Tindak balas aktif (${s.conc.toFixed(2)} M)!</strong> Hentikan jam randik sebaik tanda 'X' tidak lagi kelihatan!<span class="bi-en"><strong>Reaction active (${s.conc.toFixed(2)} M)!</strong> Stop the stopwatch as soon as the 'X' mark is no longer visible!</span>
           </div>
           <div class="tit3d-progress-wrap">
             <div class="tit3d-progress-meta">
-              <span>Masa: <strong id="c3LiveSwLbl">${sim.stopwatchTime.toFixed(1)} s</strong></span>
-              <strong id="c3LivePctLbl">Kekeruhan: ${pct}%</strong>
+              <span>Masa <em class="bi-en-inline">Time</em>: <strong id="c3LiveSwLbl">${sim.stopwatchTime.toFixed(1)} s</strong></span>
+              <strong id="c3LivePctLbl">Kekeruhan / Turbidity: ${pct}%</strong>
             </div>
             <div class="tit3d-progress-track"><div class="tit3d-progress-fill" id="c3LiveCloudBar" style="width:${pct}%;background:linear-gradient(90deg,#38bdf8,#facc15);"></div></div>
           </div>
           <div class="btn-row">
-            <button type="button" id="c3StopBtn" class="btn btn-danger">⏹ Hentikan Jam Randik (Stop)</button>
+            <button type="button" id="c3StopBtn" class="btn btn-danger">⏹ Hentikan Jam Randik <em class="bi-en-inline">Stop Stopwatch</em></button>
             <button type="button" id="c3SpeedBtn" class="btn ${sim.speedMultiplier === 2 ? "btn-brand" : "btn-dark"} btn-sm">
-              ${sim.speedMultiplier === 2 ? "⏩ Kelajuan: 2× (Aktif)" : "⏩ Lajukan Masa 2×"}
+              ${sim.speedMultiplier === 2 ? "⏩ Kelajuan: 2× (Aktif) <em class=\"bi-en-inline\">Speed: 2×</em>" : "⏩ Lajukan Masa 2× <em class=\"bi-en-inline\">2× Speed</em>"}
             </button>
           </div>
         `;
@@ -989,10 +1002,10 @@
         const nxt = CONC_SETS.find((x) => !sim.records[x.id]);
         const doneN = CONC_SETS.filter((x) => !!sim.records[x.id]).length;
         html = `
-          <div class="tit3d-substep-ok">🎉 ${s.label} (${s.conc.toFixed(2)} M) selesai direkodkan! (${doneN}/5 set kepekatan lengkap)</div>
+          <div class="tit3d-substep-ok">🎉 ${s.label} (${s.conc.toFixed(2)} M) selesai direkodkan! (${doneN}/5 set kepekatan lengkap)<span class="bi-en">${s.label} (${s.conc.toFixed(2)} M) recorded! (${doneN}/5 concentration sets completed)</span></div>
           <div class="btn-row">
-            ${nxt ? `<button type="button" id="c3NextSetBtn" class="btn btn-lime">▶ Jalankan ${nxt.label} (${nxt.conc.toFixed(2)} M)</button>` : ""}
-            <button type="button" id="c3ScrollGraphBtn" class="btn btn-brand btn-sm">📈 Lihat Graf Linear &amp; Teori Perlanggaran</button>
+            ${nxt ? `<button type="button" id="c3NextSetBtn" class="btn btn-lime">▶ Jalankan ${nxt.label} (${nxt.conc.toFixed(2)} M) <em class="bi-en-inline">Run ${nxt.label}</em></button>` : ""}
+            <button type="button" id="c3ScrollGraphBtn" class="btn btn-brand btn-sm">📈 Lihat Graf Linear &amp; Teori Perlanggaran <em class="bi-en-inline">View Graph &amp; Theory</em></button>
           </div>
         `;
       }
@@ -1131,7 +1144,7 @@
         const bar = actionArea.querySelector("#c3LiveCloudBar");
         const pct = Math.round(sim.turbidity * 100);
         if (swL) swL.textContent = `${sim.stopwatchTime.toFixed(1)} s`;
-        if (pcL) pcL.textContent = `Kekeruhan: ${pct}%`;
+        if (pcL) pcL.textContent = `Kekeruhan / Turbidity: ${pct}%`;
         if (bar) bar.style.width = `${pct}%`;
         updateLiveReadouts();
       }

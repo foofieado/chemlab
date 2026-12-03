@@ -32,15 +32,20 @@
       id: 0,
       code: "P1",
       name: "Pecahan 1",
+      nameEn: "Fraction 1",
       range: "30 °C – 80 °C",
       targetTemp: 62,
       colorHex: 0xf1f5f9,
       opacity: 0.45,
       colorText: "Tidak berwarna",
+      colorTextEn: "Colourless",
       example: "Petrol / Nafta",
+      exampleEn: "Petrol / Naphtha",
       viscosityText: "Sangat cair (mengalir sangat pantas)",
+      viscosityTextEn: "Very watery / low viscosity (flows very fast)",
       flowSpeed: 1.0,
       flameText: "Nyalaan kuning pucat/biru — sangat kurang berjelaga (mudah terbakar)",
+      flameTextEn: "Pale yellow/blue flame — very little soot (highly flammable)",
       flameColor: 0x38bdf8,
       flameOuter: 0xfef08a,
       sootLevel: 0.08
@@ -49,15 +54,20 @@
       id: 1,
       code: "P2",
       name: "Pecahan 2",
+      nameEn: "Fraction 2",
       range: "80 °C – 120 °C",
       targetTemp: 105,
       colorHex: 0xfef08a,
       opacity: 0.62,
       colorText: "Kuning muda",
+      colorTextEn: "Pale yellow",
       example: "Nafta / Petrol Berat",
+      exampleEn: "Naphtha / Heavy Petrol",
       viscosityText: "Cair (mengalir pantas)",
+      viscosityTextEn: "Thin / low viscosity (flows fast)",
       flowSpeed: 0.72,
       flameText: "Nyalaan kuning — sedikit berjelaga",
+      flameTextEn: "Yellow flame — slightly sooty",
       flameColor: 0xfde047,
       flameOuter: 0xf59e0b,
       sootLevel: 0.32
@@ -66,15 +76,20 @@
       id: 2,
       code: "P3",
       name: "Pecahan 3",
+      nameEn: "Fraction 3",
       range: "120 °C – 160 °C",
       targetTemp: 145,
       colorHex: 0xfacc15,
       opacity: 0.74,
       colorText: "Kuning",
+      colorTextEn: "Yellow",
       example: "Kerosin Ringan",
+      exampleEn: "Light Kerosene",
       viscosityText: "Agak likat (mengalir perlahan)",
+      viscosityTextEn: "Moderately viscous (flows slowly)",
       flowSpeed: 0.44,
       flameText: "Nyalaan kuning-jingga — berjelaga (asap hitam sederhana)",
+      flameTextEn: "Yellow-orange flame — sooty (moderate black smoke)",
       flameColor: 0xf59e0b,
       flameOuter: 0xea580c,
       sootLevel: 0.65
@@ -83,15 +98,20 @@
       id: 3,
       code: "P4",
       name: "Pecahan 4",
+      nameEn: "Fraction 4",
       range: "160 °C – 200 °C",
       targetTemp: 188,
       colorHex: 0xb45309,
       opacity: 0.84,
       colorText: "Perang muda",
+      colorTextEn: "Light brown",
       example: "Kerosin / Diesel Ringan",
+      exampleEn: "Kerosene / Light Diesel",
       viscosityText: "Likat (mengalir sangat perlahan)",
+      viscosityTextEn: "Viscous (flows very slowly)",
       flowSpeed: 0.22,
       flameText: "Nyalaan kuning terang sangat berjelaga (banyak asap hitam!)",
+      flameTextEn: "Bright yellow, very sooty flame (heavy black smoke!)",
       flameColor: 0xea580c,
       flameOuter: 0xd97706,
       sootLevel: 1.0
@@ -154,7 +174,7 @@
   function mountPetroleumDistillLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="pds3d-shell"><div class="pds3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="pds3d-shell"><div class="pds3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -177,8 +197,8 @@
       sootDeposit: 0,
       feedback: {
         kind: "info",
-        title: "Langkah 1: Pasang Susunan Radas Penyulingan Berperingkat",
-        text: "Masukkan serpihan porselin dan kapas kaca yang direndam petroleum mentah ke dasar tabung didih, pasang termometer (0–360 °C) dan salur penghantar ke tabung uji penerima dalam bikar air berais."
+        title: "Langkah 1: Pasang Susunan Radas Penyulingan Berperingkat<span class=\"bi-en\">Step 1: Set Up Fractional Distillation Apparatus</span>",
+        text: "Masukkan serpihan porselin dan kapas kaca yang direndam petroleum mentah ke dasar tabung didih, pasang termometer (0–360 °C) dan salur penghantar ke tabung uji penerima dalam bikar air berais.<span class=\"bi-en\">Place porcelain chips and glass wool soaked with crude petroleum into the bottom of the boiling tube, fit the thermometer (0–360 °C) and delivery tube into the receiving test tube in an ice-water bath.</span>"
       }
     };
 
@@ -186,13 +206,13 @@
       <div class="pds3d-shell">
         <div class="pds3d-head">
           <div>
-            <span class="pds3d-pill">Amali Wajib T5 Bab 2 • Simulasi 3D (SP 10.1.2 • Aktiviti Makmal 2A)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Penyulingan Berperingkat Petroleum (4 Pecahan Takat Didih)</h3>
+            <span class="pds3d-pill">Amali Wajib T5 Bab 2 • Simulasi 3D (SP 10.1.2 • Aktiviti Makmal 2A) <em class="bi-en-inline">Compulsory F5 Ch. 2 • 3D Simulation (LS 10.1.2 • Lab Activity 2A)</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Penyulingan Berperingkat Petroleum (4 Pecahan Takat Didih)<span class="bi-en">Fractional Distillation of Petroleum (4 Boiling Point Fractions)</span></h3>
           </div>
           <div class="pds3d-cam-bar">
-            <button type="button" class="pds3d-cam-btn active" data-cam="overview">🔬 Pandangan Penuh</button>
-            <button type="button" class="pds3d-cam-btn" data-cam="distill">🌡️ Zum Penyulingan</button>
-            <button type="button" class="pds3d-cam-btn" data-cam="dish">🔥 Zum Mangkuk Penyejat</button>
+            <button type="button" class="pds3d-cam-btn active" data-cam="overview">🔬 Pandangan Penuh <em class="bi-en-inline">Full View</em></button>
+            <button type="button" class="pds3d-cam-btn" data-cam="distill">🌡️ Zum Penyulingan <em class="bi-en-inline">Zoom Distillation</em></button>
+            <button type="button" class="pds3d-cam-btn" data-cam="dish">🔥 Zum Mangkuk Penyejat <em class="bi-en-inline">Zoom Evaporating Dish</em></button>
           </div>
         </div>
 
@@ -200,10 +220,10 @@
           <div class="pds3d-stage" id="pdsStageWrap">
             <div class="pds3d-badge-left" id="pdsBadgeLeft"></div>
             <div class="pds3d-hud">
-              <div style="font-size:0.62rem;color:#fde68a;font-weight:800;" id="pdsHudK">TERMOMETER (0–360 °C)</div>
-              <div id="pdsHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">28 °C (Sedia)</div>
+              <div style="font-size:0.62rem;color:#fde68a;font-weight:800;" id="pdsHudK">TERMOMETER / THERMOMETER (0–360 °C)</div>
+              <div id="pdsHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">28 °C (Sedia / Ready)</div>
             </div>
-            <div class="pds3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikut urutan KSSM: Pasang Radas → Kumpul 4 Pecahan (30–200 °C) → Uji Kelikatan &amp; Pembakaran</div>
+            <div class="pds3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikut urutan KSSM: Pasang Radas → Kumpul 4 Pecahan (30–200 °C) → Uji Kelikatan &amp; Pembakaran <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Follow KSSM sequence: Assemble Apparatus → Collect 4 Fractions (30–200 °C) → Test Viscosity &amp; Combustion</em></div>
           </div>
 
           <div class="pds3d-panel">
@@ -211,8 +231,8 @@
             <div id="pdsFeedbackSlot"></div>
             <div class="pds3d-card" id="pdsActionCard"></div>
             <div class="pds3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Ulang semula penyulingan petroleum</span>
-              <button type="button" id="pdsResetBtn" class="pds3d-btn pds3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Ulang semula penyulingan petroleum <em class="bi-en-inline">Reset petroleum distillation</em></span>
+              <button type="button" id="pdsResetBtn" class="pds3d-btn pds3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -347,7 +367,7 @@
     scene.add(delivery.group);
 
     // 5. Bikar Air Berais (Cooling Bath) di tengah (x = 0.35)
-    const iceBeaker = APP.createBeaker("Ais + Air", "0 °C (Penyejuk)", 0x7dd3fc);
+    const iceBeaker = APP.createBeaker("Ais + Air / Ice + Water", "0 °C (Penyejuk / Cooling)", 0x7dd3fc);
     iceBeaker.group.position.set(0.35, 0.0, 0.0);
     iceBeaker.group.scale.set(1.22, 1.05, 1.22);
     iceBeaker.setLiquidState(0.76, new THREE.Color(0xbae6fd), 0.42);
@@ -516,12 +536,12 @@
         sootPaperCtx.fill();
       }
       sootPaperCtx.fillStyle = "#475569";
-      sootPaperCtx.font = "700 16px 'JetBrains Mono', monospace";
+      sootPaperCtx.font = "700 13px 'JetBrains Mono', monospace";
       sootPaperCtx.textAlign = "center";
-      sootPaperCtx.fillText(`Kertas Turas (${fracCode || "Bersih"})`, 128, 26);
+      sootPaperCtx.fillText(`Kertas Turas / Filter Paper (${fracCode || "Bersih/Clean"})`, 128, 26);
       sootPaperTex.needsUpdate = true;
     }
-    paintSootPaper(0, "Bersih");
+    paintSootPaper(0, "Bersih/Clean");
 
     const filterCardGroup = new THREE.Group();
     filterCardGroup.position.set(0.0, 1.36, 0.04);
@@ -621,7 +641,7 @@
     scene.add(dishPivot);
 
     // Papan label 3D 512px berkontras tinggi bagi setiap stesen utama
-    const lblBoil = APP.createLabelSign("Tabung Didih", "Petroleum + Porselin", {
+    const lblBoil = APP.createLabelSign("Tabung Didih / Boiling Tube", "Petroleum + Porselin / Porcelain", {
       width: 1.36,
       height: 0.42,
       borderColor: "#38bdf8"
@@ -629,7 +649,7 @@
     lblBoil.mesh.position.set(-2.72, 3.65, 0.0);
     scene.add(lblBoil.mesh);
 
-    const lblBurner = APP.createLabelSign("Penunu Bunsen", "Panaskan Perlahan", {
+    const lblBurner = APP.createLabelSign("Penunu Bunsen / Burner", "Panaskan Perlahan / Heat Gently", {
       width: 1.06,
       height: 0.34,
       borderColor: "#fb923c"
@@ -638,7 +658,7 @@
     lblBurner.mesh.rotation.x = -0.35;
     scene.add(lblBurner.mesh);
 
-    const lblIce = APP.createLabelSign("Kukus Ais (0 °C)", "Kondensasi Wap", {
+    const lblIce = APP.createLabelSign("Kukus Ais / Ice Bath (0 °C)", "Kondensasi Wap / Condensation", {
       width: 1.24,
       height: 0.38,
       borderColor: "#7dd3fc"
@@ -647,7 +667,7 @@
     lblIce.mesh.rotation.x = -0.35;
     scene.add(lblIce.mesh);
 
-    const lblRack = APP.createLabelSign("Rak 4 Pecahan", "P1 • P2 • P3 • P4", {
+    const lblRack = APP.createLabelSign("Rak 4 Pecahan / 4 Fractions", "P1 • P2 • P3 • P4", {
       width: 1.38,
       height: 0.38,
       borderColor: "#a78bfa"
@@ -655,7 +675,7 @@
     lblRack.mesh.position.set(0.45, 2.24, -1.65);
     scene.add(lblRack.mesh);
 
-    const lblDish = APP.createLabelSign("Mangkuk Penyejat", "Kapas & Kertas Turas", {
+    const lblDish = APP.createLabelSign("Mangkuk Penyejat / Evap. Dish", "Kapas & Kertas Turas / Cotton & Paper", {
       width: 1.36,
       height: 0.42,
       borderColor: "#f59e0b"
@@ -731,8 +751,8 @@
       state.sootDeposit = 0;
       state.feedback = {
         kind: "info",
-        title: "Langkah 1: Pasang Susunan Radas Penyulingan Berperingkat",
-        text: "Masukkan serpihan porselin dan kapas kaca berpetroleum mentah ke dasar tabung didih, apit tegak, pasang termometer (0–360 °C) dan salur penghantar ke tabung uji penerima dalam bikar air berais."
+        title: "Langkah 1: Pasang Susunan Radas Penyulingan Berperingkat<span class=\"bi-en\">Step 1: Set Up Fractional Distillation Apparatus</span>",
+        text: "Masukkan serpihan porselin dan kapas kaca berpetroleum mentah ke dasar tabung didih, apit tegak, pasang termometer (0–360 °C) dan salur penghantar ke tabung uji penerima dalam bikar air berais.<span class=\"bi-en\">Place porcelain chips and glass wool soaked with crude petroleum into the bottom of the boiling tube, clamp upright, fit the thermometer (0–360 °C) and delivery tube into the receiving test tube in an ice-water bath.</span>"
       };
 
       burner.setLit(false);
@@ -753,7 +773,7 @@
       dishLiqDisc.visible = false;
       cottonMat.color.setHex(0xf8fafc);
       filterCardGroup.visible = false;
-      paintSootPaper(0, "Bersih");
+      paintSootPaper(0, "Bersih/Clean");
       flowBead.visible = false;
       dishFlameGroup.visible = false;
       sootParticles.forEach((s) => { s.visible = false; });
@@ -776,8 +796,8 @@
       });
       state.feedback = {
         kind: "success",
-        title: "Radas Penyulingan Berperingkat Siap Dipasang!",
-        text: "Serpihan porselin mencegah pemanasan tak sekata; tabung uji penerima 1 berada di dalam bikar air berais untuk mengkondensasikan wap petroleum. Klik 'Kumpul Pecahan 1 (30 °C – 80 °C)' untuk mula memanaskan!"
+        title: "Radas Penyulingan Berperingkat Siap Dipasang!<span class=\"bi-en\">Fractional Distillation Apparatus Assembled!</span>",
+        text: "Serpihan porselin mencegah pemanasan tak sekata; tabung uji penerima 1 berada di dalam bikar air berais untuk mengkondensasikan wap petroleum. Klik 'Kumpul Pecahan 1 (30 °C – 80 °C)' untuk mula memanaskan!<span class=\"bi-en\">Porcelain chips prevent bumping/uneven boiling; receiving test tube 1 is in the ice-water bath to condense petroleum vapour. Click 'P1: 30 °C – 80 °C' to start heating!</span>"
       };
       setCameraPreset("distill");
       renderUI();
@@ -800,8 +820,8 @@
 
       state.feedback = {
         kind: "info",
-        title: `Menyuling ${frac.name} (${frac.range})...`,
-        text: `Penunu Bunsen memanaskan petroleum mentah ke julat ${frac.range}. Wap hidrokarbon dikondensasikan oleh air berais menjadi hasil sulingan berwarna ${frac.colorText.toLowerCase()}.`
+        title: `Menyuling ${frac.name} (${frac.range})...<span class="bi-en">Distilling ${frac.nameEn} (${frac.range})...</span>`,
+        text: `Penunu Bunsen memanaskan petroleum mentah ke julat ${frac.range}. Wap hidrokarbon dikondensasikan oleh air berais menjadi hasil sulingan berwarna ${frac.colorText.toLowerCase()}.<span class="bi-en">The Bunsen burner heats crude petroleum to the ${frac.range} range. Hydrocarbon vapour is condensed by the ice water into a ${frac.colorTextEn.toLowerCase()} distillate.</span>`
       };
       setCameraPreset("distill");
       renderUI();
@@ -827,8 +847,8 @@
       if (!preserveFeedback) {
         state.feedback = {
           kind: "info",
-          title: `${frac.name} (${frac.range}) Dituang ke Mangkuk Penyejat`,
-          text: `Warna: ${frac.colorText} (${frac.example}). Pecahan diserap oleh kapas di dalam mangkuk penyejat — uji kelikatan dan pembakaran (kejelagaan pada kertas turas)!`
+          title: `${frac.name} (${frac.range}) Dituang ke Mangkuk Penyejat<span class="bi-en">${frac.nameEn} (${frac.range}) Poured into Evaporating Dish</span>`,
+          text: `Warna: ${frac.colorText} (${frac.example}). Pecahan diserap oleh kapas di dalam mangkuk penyejat — uji kelikatan dan pembakaran (kejelagaan pada kertas turas)!<span class="bi-en">Colour: ${frac.colorTextEn} (${frac.exampleEn}). The fraction is absorbed by cotton wool in the evaporating dish — test its viscosity and combustion (sootiness on filter paper)!</span>`
         };
       }
       setCameraPreset("dish");
@@ -854,8 +874,8 @@
 
       state.feedback = {
         kind: "success",
-        title: `Ujian Kelikatan ${frac.name} (${frac.range})`,
-        text: `Pemerhatian: ${frac.viscosityText}. (Semakin tinggi takat didih, molekul hidrokarbon semakin panjang dan daya tarikan antara molekul semakin kuat → semakin likat!)`
+        title: `Ujian Kelikatan ${frac.name} (${frac.range})<span class="bi-en">Viscosity Test: ${frac.nameEn} (${frac.range})</span>`,
+        text: `Pemerhatian: ${frac.viscosityText}. (Semakin tinggi takat didih, molekul hidrokarbon semakin panjang dan daya tarikan antara molekul semakin kuat → semakin likat!)<span class="bi-en">Observation: ${frac.viscosityTextEn}. (The higher the boiling point, the longer the hydrocarbon molecules and the stronger the intermolecular forces → more viscous!)</span>`
       };
       setCameraPreset("dish");
       renderUI();
@@ -882,8 +902,8 @@
 
       state.feedback = {
         kind: "success",
-        title: `Ujian Pembakaran ${frac.name} (${frac.range})`,
-        text: `Pemerhatian pada kapas & kertas turas: ${frac.flameText}. (Semakin tinggi takat didih, peratus karbon per molekul semakin tinggi → tompok jelaga hitam pada kertas turas semakin pekat!)`
+        title: `Ujian Pembakaran ${frac.name} (${frac.range})<span class="bi-en">Combustion Test: ${frac.nameEn} (${frac.range})</span>`,
+        text: `Pemerhatian pada kapas & kertas turas: ${frac.flameText}. (Semakin tinggi takat didih, peratus karbon per molekul semakin tinggi → tompok jelaga hitam pada kertas turas semakin pekat!)<span class="bi-en">Observation on cotton & filter paper: ${frac.flameTextEn}. (The higher the boiling point, the higher the percentage of carbon per molecule → darker black soot deposit on the filter paper!)</span>`
       };
       setCameraPreset("dish");
       renderUI();
@@ -906,9 +926,9 @@
       const testedCount = FRACTIONS.filter((_, i) => state.testedVisc[i] || state.testedBurn[i]).length;
 
       const stepsMeta = [
-        { num: 1, label: "1. Pasang Radas" },
-        { num: 2, label: "2. 4 Pecahan" },
-        { num: 3, label: "3. Uji Sifat" }
+        { num: 1, label: "1. Pasang Radas <em class=\"bi-en-inline\">Assemble</em>" },
+        { num: 2, label: "2. 4 Pecahan <em class=\"bi-en-inline\">4 Fractions</em>" },
+        { num: 3, label: "3. Uji Sifat <em class=\"bi-en-inline\">Test Props</em>" }
       ];
       stepTags.innerHTML = stepsMeta
         .map((st) => {
@@ -933,17 +953,17 @@
 
       const collectedCount = state.collected.filter(Boolean).length;
       badgeLeft.innerHTML = `
-        <div style="font-weight:800;color:#fde68a;">Aktiviti Makmal 2A (SP 10.1.2)</div>
-        <div style="color:#cbd5e1;margin-top:2px;">Pecahan Dikutip: <strong>${collectedCount} / 4</strong></div>
-        <div style="color:#cbd5e1;">Pecahan Diuji: <strong>${testedCount} / 4</strong></div>
+        <div style="font-weight:800;color:#fde68a;">Aktiviti Makmal 2A (SP 10.1.2) <em class="bi-en-inline">Lab 2A (LS 10.1.2)</em></div>
+        <div style="color:#cbd5e1;margin-top:2px;">Pecahan Dikutip <em class="bi-en-inline">Collected</em>: <strong>${collectedCount} / 4</strong></div>
+        <div style="color:#cbd5e1;">Pecahan Diuji <em class="bi-en-inline">Tested</em>: <strong>${testedCount} / 4</strong></div>
       `;
 
       if (state.step === 0) {
         actionCard.innerHTML = `
-          <h4>Langkah 1: Pasang Radas Penyulingan Berperingkat</h4>
-          <p>Masukkan <strong>serpihan porselin</strong> &amp; kapas kaca berpetroleum mentah ke dalam tabung didih, pasang termometer (<code>0–360 °C</code>) dan salur penghantar, serta letakkan tabung penerima pertama dalam bikar air berais.</p>
+          <h4>Langkah 1: Pasang Radas Penyulingan Berperingkat<span class="bi-en">Step 1: Set Up Fractional Distillation Apparatus</span></h4>
+          <p>Masukkan <strong>serpihan porselin</strong> &amp; kapas kaca berpetroleum mentah ke dalam tabung didih, pasang termometer (<code>0–360 °C</code>) dan salur penghantar, serta letakkan tabung penerima pertama dalam bikar air berais.<span class="bi-en">Place <strong>porcelain chips</strong> &amp; glass wool soaked with crude petroleum into the boiling tube, fit the thermometer (<code>0–360 °C</code>) and delivery tube, and place the first receiving tube in an ice-water bath.</span></p>
           <div class="pds3d-btn-stack">
-            <button type="button" id="pdsBtn1" class="pds3d-btn pds3d-btn-blue">🔧 Pasang Termometer, Salur &amp; Tabung Penerima</button>
+            <button type="button" id="pdsBtn1" class="pds3d-btn pds3d-btn-blue"><span>🔧 Pasang Termometer, Salur &amp; Tabung Penerima <em class="bi-en-inline">Fit Thermometer, Delivery Tube &amp; Receiver</em></span></button>
           </div>
         `;
         actionCard.querySelector("#pdsBtn1").addEventListener("click", handleStep1Assemble);
@@ -962,12 +982,12 @@
         }).join("");
 
         actionCard.innerHTML = `
-          <h4>Langkah 2: Panaskan &amp; Kumpul 4 Pecahan Takat Didih</h4>
-          <p>Panaskan petroleum secara berperingkat dan tukar tabung uji penerima bagi setiap julat takat didih (<strong>${collectedCount}/4 selesai</strong>):</p>
+          <h4>Langkah 2: Panaskan &amp; Kumpul 4 Pecahan Takat Didih<span class="bi-en">Step 2: Heat &amp; Collect 4 Boiling Point Fractions</span></h4>
+          <p>Panaskan petroleum secara berperingkat dan tukar tabung uji penerima bagi setiap julat takat didih (<strong>${collectedCount}/4 selesai</strong>):<span class="bi-en">Heat petroleum fractionally and switch the receiving test tube for each boiling point range (<strong>${collectedCount}/4 complete</strong>):</span></p>
           <div class="pds3d-frac-grid">${fracBtns}</div>
           <ul class="pds3d-obs-list">
             ${FRACTIONS.map((f, i) => state.collected[i]
-              ? `<li><span class="pds3d-swatch" style="background:#${f.colorHex.toString(16).padStart(6, "0")};"></span><strong>${f.name} (${f.range}):</strong> ${f.colorText} (${f.example})</li>`
+              ? `<li><span class="pds3d-swatch" style="background:#${f.colorHex.toString(16).padStart(6, "0")};"></span><strong>${f.name} (${f.range}) <em class="bi-en-inline">${f.nameEn}</em>:</strong> ${f.colorText} (${f.example})<span class="bi-en">${f.colorTextEn} (${f.exampleEn})</span></li>`
               : ""
             ).join("")}
           </ul>
@@ -987,20 +1007,20 @@
         }).join("");
 
         actionCard.innerHTML = `
-          <h4>Langkah 3: Uji Kelikatan &amp; Pembakaran pada Mangkuk Penyejat</h4>
-          <p>Pilih pecahan untuk dituang ke atas <strong>kapas</strong> dalam mangkuk penyejat dan bandingkan kelikatan serta kejelagaan nyalaan menggunakan <strong>kertas turas putih</strong>:</p>
+          <h4>Langkah 3: Uji Kelikatan &amp; Pembakaran pada Mangkuk Penyejat<span class="bi-en">Step 3: Test Viscosity &amp; Combustion in Evaporating Dish</span></h4>
+          <p>Pilih pecahan untuk dituang ke atas <strong>kapas</strong> dalam mangkuk penyejat dan bandingkan kelikatan serta kejelagaan nyalaan menggunakan <strong>kertas turas putih</strong>:<span class="bi-en">Select a fraction to pour onto <strong>cotton wool</strong> in the evaporating dish and compare viscosity and sootiness of flame using <strong>white filter paper</strong>:</span></p>
           <div class="pds3d-frac-grid">${selectBtns}</div>
           <div class="pds3d-btn-stack">
-            <button type="button" id="pdsTestVisc" class="pds3d-btn pds3d-btn-blue">💧 Uji Kelikatan / Kelajuan Aliran (${curF.code})</button>
-            <button type="button" id="pdsTestBurn" class="pds3d-btn pds3d-btn-flame">🔥 Nyalakan Kapas &amp; Uji Kejelagaan Kertas Turas (${curF.code})</button>
+            <button type="button" id="pdsTestVisc" class="pds3d-btn pds3d-btn-blue"><span>💧 Uji Kelikatan / Kelajuan Aliran (${curF.code}) <em class="bi-en-inline">Test Viscosity / Flow Rate</em></span></button>
+            <button type="button" id="pdsTestBurn" class="pds3d-btn pds3d-btn-flame"><span>🔥 Nyalakan Kapas &amp; Uji Kejelagaan Kertas Turas (${curF.code}) <em class="bi-en-inline">Ignite Cotton &amp; Test Sootiness</em></span></button>
             <button type="button" id="pdsTogglePaper" class="pds3d-btn pds3d-btn-dark ${state.holdFilterPaper ? "active" : ""}">
-              ${state.holdFilterPaper ? "📄 Kertas Turas Dipegang di Atas Nyalaan (Klik untuk Alih)" : "📄 Pegang Kertas Turas Putih di Atas Nyalaan"}
+              <span>${state.holdFilterPaper ? "📄 Kertas Turas Dipegang di Atas Nyalaan (Klik untuk Alih) <em class=\"bi-en-inline\">Filter Paper Held Over Flame (Click to Remove)</em>" : "📄 Pegang Kertas Turas Putih di Atas Nyalaan <em class=\"bi-en-inline\">Hold White Filter Paper Over Flame</em>"}</span>
             </button>
           </div>
           <ul class="pds3d-obs-list">
-            <li><strong>Pecahan Dipilih:</strong> ${curF.name} (${curF.range}) — ${curF.colorText}</li>
-            ${state.testedVisc[state.selectedTestIdx] ? `<li><strong>Kelikatan:</strong> ${curF.viscosityText}</li>` : ""}
-            ${state.testedBurn[state.selectedTestIdx] ? `<li><strong>Pembakaran &amp; Kertas Turas:</strong> ${curF.flameText}</li>` : ""}
+            <li><strong>Pecahan Dipilih <em class="bi-en-inline">Selected Fraction</em>:</strong> ${curF.name} (${curF.range}) — ${curF.colorText} <em class="bi-en-inline">${curF.colorTextEn}</em></li>
+            ${state.testedVisc[state.selectedTestIdx] ? `<li><strong>Kelikatan <em class="bi-en-inline">Viscosity</em>:</strong> ${curF.viscosityText}<span class="bi-en">${curF.viscosityTextEn}</span></li>` : ""}
+            ${state.testedBurn[state.selectedTestIdx] ? `<li><strong>Pembakaran &amp; Kertas Turas <em class="bi-en-inline">Combustion &amp; Filter Paper</em>:</strong> ${curF.flameText}<span class="bi-en">${curF.flameTextEn}</span></li>` : ""}
           </ul>
         `;
         actionCard.querySelectorAll("[data-sel]").forEach((btn) => {
@@ -1014,35 +1034,39 @@
       if (allCollected && anyTested) {
         const rows = FRACTIONS.map((f) => `
           <tr>
-            <td><strong>${f.name}</strong><br/><span style="color:#94a3b8;font-size:0.68rem;">${f.example}</span></td>
+            <td><strong>${f.name}</strong> <em class="bi-en-inline">${f.nameEn}</em><br/><span style="color:#94a3b8;font-size:0.68rem;">${f.example} / ${f.exampleEn}</span></td>
             <td><code>${f.range}</code></td>
-            <td><span class="pds3d-swatch" style="background:#${f.colorHex.toString(16).padStart(6, "0")};"></span>${f.colorText}</td>
-            <td>${f.viscosityText}</td>
-            <td>${f.flameText}</td>
+            <td><span class="pds3d-swatch" style="background:#${f.colorHex.toString(16).padStart(6, "0")};"></span>${f.colorText}<span class="bi-en">${f.colorTextEn}</span></td>
+            <td>${f.viscosityText}<span class="bi-en">${f.viscosityTextEn}</span></td>
+            <td>${f.flameText}<span class="bi-en">${f.flameTextEn}</span></td>
           </tr>
         `).join("");
 
         summarySlot.innerHTML = `
           <div class="pds3d-summary">
-            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Jadual Trend Sifat Pecahan Petroleum (SP 10.1.2 • Aktiviti Makmal 2A)</strong>
+            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Jadual Trend Sifat Pecahan Petroleum (SP 10.1.2 • Aktiviti Makmal 2A)<span class="bi-en">Trend Table of Properties of Petroleum Fractions (LS 10.1.2 • Lab Activity 2A)</span></strong>
             <table class="pds3d-table">
               <thead>
                 <tr>
-                  <th>Pecahan</th>
-                  <th>Julat Takat Didih</th>
-                  <th>Warna Hasil Sulingan</th>
-                  <th>Kelikatan / Kelajuan Aliran</th>
-                  <th>Kejelagaan Nyalaan &amp; Pembakaran</th>
+                  <th>Pecahan<span class="bi-en">Fraction</span></th>
+                  <th>Julat Takat Didih<span class="bi-en">Boiling Point Range</span></th>
+                  <th>Warna Hasil Sulingan<span class="bi-en">Colour of Distillate</span></th>
+                  <th>Kelikatan / Kelajuan Aliran<span class="bi-en">Viscosity / Flow Rate</span></th>
+                  <th>Kejelagaan Nyalaan &amp; Pembakaran<span class="bi-en">Sootiness of Flame &amp; Combustion</span></th>
                 </tr>
               </thead>
               <tbody>${rows}</tbody>
             </table>
             <div class="pds3d-alert info" style="margin-top:10px;">
-              <strong>📈 Kesimpulan Trend KSSM:</strong><br/>
+              <strong>📈 Kesimpulan Trend KSSM: <em class="bi-en-inline">KSSM Trend Conclusion</em></strong><br/>
               <strong>Semakin tinggi takat didih pecahan petroleum</strong> (dari Pecahan 1 ke Pecahan 4):<br/>
               1. <strong>Warna</strong> hasil sulingan semakin <strong>gelap</strong> (tidak berwarna → kuning muda → kuning → perang muda).<br/>
               2. <strong>Kelikatan</strong> semakin <strong>tinggi</strong> (aliran semakin perlahan kerana rantai molekul hidrokarbon semakin panjang).<br/>
               3. <strong>Nyalaan</strong> semakin <strong>berjelaga</strong> (banyak asap hitam kerana peratus jisim karbon per molekul semakin tinggi).
+              <span class="bi-en"><strong>The higher the boiling point of the petroleum fraction</strong> (from Fraction 1 to Fraction 4):<br/>
+              1. The <strong>colour</strong> of the distillate becomes <strong>darker</strong> (colourless → pale yellow → yellow → light brown).<br/>
+              2. The <strong>viscosity</strong> increases (flows more slowly because the hydrocarbon molecular chain becomes longer).<br/>
+              3. The <strong>flame</strong> becomes <strong>sootier</strong> (more black smoke because the percentage of carbon by mass per molecule increases).</span>
             </div>
           </div>
         `;
@@ -1117,8 +1141,8 @@
             receiverTubes.forEach((rt) => setReceiverTubeTarget(rt, rt.slotPos));
             state.feedback = {
               kind: "success",
-              title: "Kesemua 4 Pecahan Petroleum Berjaya Disuling!",
-              text: "Lihat gradasi warna dari P1 (tidak berwarna) hingga P4 (perang muda). Sekarang pilih pecahan untuk dituang ke mangkuk penyejat dan uji kelikatan serta pembakaran!"
+              title: "Kesemua 4 Pecahan Petroleum Berjaya Disuling!<span class=\"bi-en\">All 4 Petroleum Fractions Successfully Distilled!</span>",
+              text: "Lihat gradasi warna dari P1 (tidak berwarna) hingga P4 (perang muda). Sekarang pilih pecahan untuk dituang ke mangkuk penyejat dan uji kelikatan serta pembakaran!<span class=\"bi-en\">Observe the colour gradation from P1 (colourless) to P4 (light brown). Now select a fraction to pour into the evaporating dish and test its viscosity and combustion!</span>"
             };
             handleSelectTestFraction(0, true);
           } else {
@@ -1127,8 +1151,8 @@
             setReceiverTubeTarget(receiverTubes[nextIdx], BATH_POS);
             state.feedback = {
               kind: "success",
-              title: `${frac.name} (${frac.range}) Dikutip!`,
-              text: `Hasil sulingan berwarna ${frac.colorText.toLowerCase()}. Tabung penerima telah ditukar kepada ${FRACTIONS[nextIdx].name} (${FRACTIONS[nextIdx].range}).`
+              title: `${frac.name} (${frac.range}) Dikutip!<span class="bi-en">${frac.nameEn} (${frac.range}) Collected!</span>`,
+              text: `Hasil sulingan berwarna ${frac.colorText.toLowerCase()}. Tabung penerima telah ditukar kepada ${FRACTIONS[nextIdx].name} (${FRACTIONS[nextIdx].range}).<span class="bi-en">${frac.colorTextEn} distillate obtained. The receiving tube has been switched to ${FRACTIONS[nextIdx].nameEn} (${FRACTIONS[nextIdx].range}).</span>`
             };
             renderUI();
           }
@@ -1186,8 +1210,8 @@
 
       // Kemas kini HUD termometer
       hudK.textContent = state.activeDistillIdx !== -1
-        ? `MENYULING ${FRACTIONS[state.activeDistillIdx].code}`
-        : "TERMOMETER (0–360 °C)";
+        ? `MENYULING / DISTILLING ${FRACTIONS[state.activeDistillIdx].code}`
+        : "TERMOMETER / THERMOMETER (0–360 °C)";
       hudV.textContent = `${Math.round(state.tempC)} °C ${state.activeDistillIdx !== -1 ? `(${FRACTIONS[state.activeDistillIdx].range})` : ""}`;
 
       // Interpolasi kamera pratetap

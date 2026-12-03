@@ -44,38 +44,56 @@
     {
       num: 1,
       short: "Panaskan H₂SO₄",
+      shortEn: "Warm H₂SO₄",
       title: "Langkah 1: Sukat 50.0 cm³ H₂SO₄ 1.0 mol dm⁻³ & Panaskan Perlahan",
-      desc: "Tuangkan 50.0 cm³ asid sulfurik 1.0 mol dm⁻³ ke dalam bikar di atas kasa dawai, kemudian panaskan perlahan menggunakan penunu Bunsen (padamkan api sebelum mendidih)."
+      titleEn: "Step 1: Measure 50.0 cm³ of 1.0 mol dm⁻³ H₂SO₄ & Warm Gently",
+      desc: "Tuangkan 50.0 cm³ asid sulfurik 1.0 mol dm⁻³ ke dalam bikar di atas kasa dawai, kemudian panaskan perlahan menggunakan penunu Bunsen (padamkan api sebelum mendidih).",
+      descEn: "Pour 50.0 cm³ of 1.0 mol dm⁻³ sulphuric acid into a beaker on wire gauze, then warm gently using a Bunsen burner (turn off the flame before it boils)."
     },
     {
       num: 2,
       short: "Tambah CuO",
+      shortEn: "Add CuO",
       title: "Langkah 2: Tambah Serbuk Hitam CuO Secara Berlebihan Sambil Kacau",
-      desc: "Klik spatula serbuk kuprum(II) oksida (CuO) sedikit demi sedikit sambil mengacau dengan rod kaca sehingga larutan bertukar biru dan serbuk hitam CuO berlebihan tidak larut lagi di dasar bikar."
+      titleEn: "Step 2: Add Black CuO Powder in Excess While Stirring",
+      desc: "Klik spatula serbuk kuprum(II) oksida (CuO) sedikit demi sedikit sambil mengacau dengan rod kaca sehingga larutan bertukar biru dan serbuk hitam CuO berlebihan tidak larut lagi di dasar bikar.",
+      descEn: "Click the spatula of copper(II) oxide (CuO) powder bit by bit while stirring with a glass rod until the solution turns blue and excess black CuO powder no longer dissolves at the bottom of the beaker."
     },
     {
       num: 3,
       short: "Penurasan",
+      shortEn: "Filtration",
       title: "Langkah 3: Turaskan Campuran (Asingkan Baki CuO & Hasil Turasan CuSO₄)",
-      desc: "Lipat kertas turas ke dalam corong turas di atas kelalang kon dan tuang campuran panas. Baki turasan hitam (CuO berlebihan) tertinggal pada kertas turas manakala hasil turasan biru jernih (CuSO₄) dikumpul di bawah."
+      titleEn: "Step 3: Filter the Mixture (Separate CuO Residue & CuSO₄ Filtrate)",
+      desc: "Lipat kertas turas ke dalam corong turas di atas kelalang kon dan tuang campuran panas. Baki turasan hitam (CuO berlebihan) tertinggal pada kertas turas manakala hasil turasan biru jernih (CuSO₄) dikumpul di bawah.",
+      descEn: "Fold the filter paper into the filter funnel over the conical flask and pour the hot mixture. The black residue (excess CuO) remains on the filter paper while the clear blue filtrate (CuSO₄) is collected below."
     },
     {
       num: 4,
       short: "Sejat hingga Tepu",
+      shortEn: "Evaporate to Sat.",
       title: "Langkah 4: Sejatkan Hasil Turasan hingga 1/3 Isi Padu & Uji Ketepuan",
-      desc: "Pindahkan hasil turasan biru ke dalam mangkuk penyejat dan panaskan perlahan sehingga isi padu berkurang kepada satu pertiga (tepu). Celupkan rod kaca untuk mengesahkan hablur halus mula terbentuk."
+      titleEn: "Step 4: Evaporate Filtrate to 1/3 Volume & Test for Saturation",
+      desc: "Pindahkan hasil turasan biru ke dalam mangkuk penyejat dan panaskan perlahan sehingga isi padu berkurang kepada satu pertiga (tepu). Celupkan rod kaca untuk mengesahkan hablur halus mula terbentuk.",
+      descEn: "Transfer the blue filtrate into an evaporating dish and heat gently until the volume decreases to one-third (saturated). Dip a glass rod to confirm tiny crystals start to form."
     },
     {
       num: 5,
       short: "Penghabluran",
+      shortEn: "Crystallisation",
       title: "Langkah 5: Sejukkan Larutan Tepu pada Suhu Bilik (Penghabluran)",
-      desc: "Padamkan api penunu Bunsen dan biarkan larutan tepu menyejuk ke suhu bilik supaya hablur rombus biru kuprum(II) sulfat terhidrat (CuSO₄·5H₂O) terbentuk."
+      titleEn: "Step 5: Cool Saturated Solution at Room Temperature (Crystallisation)",
+      desc: "Padamkan api penunu Bunsen dan biarkan larutan tepu menyejuk ke suhu bilik supaya hablur rombus biru kuprum(II) sulfat terhidrat (CuSO₄·5H₂O) terbentuk.",
+      descEn: "Turn off the Bunsen burner and allow the saturated solution to cool to room temperature so that blue rhombic crystals of hydrated copper(II) sulphate (CuSO₄·5H₂O) form."
     },
     {
       num: 6,
       short: "Turas & Kering",
+      shortEn: "Filter & Dry",
       title: "Langkah 6: Turas Hablur, Bilas Air Suling & Keringkan antara Kertas Turas",
-      desc: "Turaskan hablur biru, bilas dengan sedikit air suling untuk menyingkirkan bendasing larut, dan tekan perlahan di antara dua keping kertas turas kering."
+      titleEn: "Step 6: Filter Crystals, Rinse with Distilled Water & Dry Between Filter Papers",
+      desc: "Turaskan hablur biru, bilas dengan sedikit air suling untuk menyingkirkan bendasing larut, dan tekan perlahan di antara dua keping kertas turas kering.",
+      descEn: "Filter the blue crystals, rinse with a little distilled water to remove soluble impurities, and press gently between two pieces of dry filter paper."
     }
   ];
 
@@ -93,8 +111,8 @@
       container.innerHTML = `
         <div class="sim-dark-stage stack-sm">
           <div class="tit3d-alert error">
-            <strong>⚠️ WebGL Tidak Disokong pada Pelayar Ini</strong>
-            <p>Sila aktifkan Hardware Acceleration atau gunakan pelayar moden untuk menjalankan Simulasi Makmal 3D.</p>
+            <strong>⚠️ WebGL Tidak Disokong pada Pelayar Ini<span class="bi-en">WebGL Is Not Supported on This Browser</span></strong>
+            <p>Sila aktifkan Hardware Acceleration atau gunakan pelayar moden untuk menjalankan Simulasi Makmal 3D.<span class="bi-en">Please enable Hardware Acceleration or use a modern browser to run the 3D Virtual Lab Simulation.</span></p>
           </div>
         </div>
       `;
@@ -107,22 +125,22 @@
         <div class="tit3d-topbar">
           <div class="tit3d-title-wrap">
             <div class="tit3d-badges">
-              <span class="hero-pill pill-lime">EKSPERIMEN WAJIB T4 BAB 6 • 3D</span>
-              <span class="hero-pill pill-white">Garam Terlarutkan (CuSO₄·5H₂O)</span>
-              <span class="hero-pill pill-pink" id="s3StepBadge">Langkah 1 / 6</span>
+              <span class="hero-pill pill-lime">EKSPERIMEN WAJIB T4 BAB 6 • 3D <em class="bi-en-inline">COMPULSORY EXP F4 CH 6</em></span>
+              <span class="hero-pill pill-white">Garam Terlarutkan (CuSO₄·5H₂O) <em class="bi-en-inline">Soluble Salt</em></span>
+              <span class="hero-pill pill-pink" id="s3StepBadge">Langkah 1 / 6 <em class="bi-en-inline">Step 1 / 6</em></span>
             </div>
-            <h4 class="tit3d-heading">Penyediaan Garam Terlarutkan: Kuprum(II) Sulfat (CuO + H₂SO₄)</h4>
+            <h4 class="tit3d-heading">Penyediaan Garam Terlarutkan: Kuprum(II) Sulfat (CuO + H₂SO₄)<span class="bi-en">Preparation of a Soluble Salt: Copper(II) Sulphate (CuO + H₂SO₄)</span></h4>
           </div>
 
           <div class="tit3d-cam-bar" role="group" aria-label="Pratetap Kamera 3D">
             <button type="button" class="btn btn-sm btn-brand s3-cam-btn active" data-cam="overview" id="s3CamOverview">
-              🖥️ Pandangan Meja
+              🖥️ Pandangan Meja <em class="bi-en-inline">Bench View</em>
             </button>
             <button type="button" class="btn btn-sm btn-dark s3-cam-btn" data-cam="filtration" id="s3CamFilter">
-              🧪 Zum Penurasan
+              🧪 Zum Penurasan <em class="bi-en-inline">Filtration</em>
             </button>
             <button type="button" class="btn btn-sm btn-dark s3-cam-btn" data-cam="crystal" id="s3CamCrystal">
-              💎 Zum Penghabluran
+              💎 Zum Penghabluran <em class="bi-en-inline">Crystallisation</em>
             </button>
           </div>
         </div>
@@ -141,22 +159,22 @@
               <div class="tit3d-hover-tip hidden" id="s3HoverTip"></div>
 
               <div class="tit3d-orbit-hint">
-                <span>🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus radas 3D atau guna butang kawalan</span>
+                <span>🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus radas 3D atau guna butang kawalan <em class="bi-en-inline">Drag to orbit • Scroll/Pinch to zoom • Click 3D apparatus or control buttons</em></span>
               </div>
             </div>
 
             <!-- Readouts Langsung -->
             <div class="readout-row three tit3d-readouts">
               <div class="readout-card">
-                <span>SUHU LARUTAN</span>
+                <span>SUHU LARUTAN <em class="bi-en-inline">TEMP</em></span>
                 <strong id="s3TempReadout" style="color:#38bdf8;">28.0 °C</strong>
               </div>
               <div class="readout-card">
-                <span>WARNA &amp; STATUS</span>
-                <strong id="s3ColorReadout" style="color:#cbd5e1;">Bikar Kosong</strong>
+                <span>WARNA &amp; STATUS <em class="bi-en-inline">COLOUR &amp; STATUS</em></span>
+                <strong id="s3ColorReadout" style="color:#cbd5e1;">Bikar Kosong / Empty Beaker</strong>
               </div>
               <div class="readout-card">
-                <span>ISI PADU / HABLUR</span>
+                <span>ISI PADU / HABLUR <em class="bi-en-inline">VOL / CRYSTALS</em></span>
                 <strong id="s3VolReadout" style="color:#34d399;">0.0 cm³</strong>
               </div>
             </div>
@@ -168,7 +186,7 @@
 
             <div class="sim-subpanel tit3d-step-card stack-sm">
               <div class="tit3d-step-head">
-                <span class="micro-label" style="color:#38bdf8;" id="s3StepKicker">PROSEDUR KSSM • LANGKAH 1</span>
+                <span class="micro-label" style="color:#38bdf8;" id="s3StepKicker">PROSEDUR KSSM • LANGKAH 1 <em class="bi-en-inline">STEP 1</em></span>
                 <h5 id="s3StepTitle" class="tit3d-step-title"></h5>
               </div>
               <p id="s3StepDesc" class="tit3d-step-desc"></p>
@@ -178,8 +196,8 @@
             <!-- Log Pemerhatian Berperingkat -->
             <div class="sim-subpanel stack-sm">
               <div class="tit3d-table-head">
-                <span class="micro-label" style="color:#6ee7b7;">PEMERHATIAN LANGSUNG EKSPERIMEN</span>
-                <button type="button" class="btn btn-dark btn-sm" id="s3ResetBtn">🔄 Set Semula</button>
+                <span class="micro-label" style="color:#6ee7b7;">PEMERHATIAN LANGSUNG EKSPERIMEN <em class="bi-en-inline">LIVE EXPERIMENT OBSERVATIONS</em></span>
+                <button type="button" class="btn btn-dark btn-sm" id="s3ResetBtn">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
               </div>
               <div class="s3-obs-list" id="s3ObsList"></div>
             </div>
@@ -315,7 +333,7 @@
     scene.add(cylAcid.group);
 
     // Balang Serbuk Hitam CuO + Spatula (ringkas menggunakan createBeaker + spatula prosedural)
-    const cuoJar = createBeaker("CuO", "Serbuk", 0x111827);
+    const cuoJar = createBeaker("CuO", "Serbuk/Powder", 0x111827);
     cuoJar.group.position.set(2.85, 0.0, 0.55);
     cuoJar.setLiquidState(0.58, new THREE.Color(0x0f172a), 0.98);
     scene.add(cuoJar.group);
@@ -384,30 +402,30 @@
     }
 
     // ==================== PAPAN LABEL 3D BERKONTRAS TINGGI ====================
-    const signHeat = createLabelSign("Stesen Pemanasan", "Bikar / Mangkuk Penyejat", { width: 1.58, height: 0.38, borderColor: "#f97316" });
+    const signHeat = createLabelSign("Pemanasan / Heating", "Bikar / Mangkuk Penyejat", { width: 1.58, height: 0.38, borderColor: "#f97316" });
     signHeat.mesh.position.set(HEAT_X, 0.24, 1.28);
     signHeat.mesh.rotation.x = -0.40;
     scene.add(signHeat.mesh);
 
-    const signFilter = createLabelSign("Stesen Penurasan", "Corong Turas + Kelalang Kon", { width: 1.62, height: 0.38, borderColor: "#38bdf8" });
+    const signFilter = createLabelSign("Penurasan / Filtration", "Corong + Kelalang Kon", { width: 1.62, height: 0.38, borderColor: "#38bdf8" });
     signFilter.mesh.position.set(0.25, 0.22, 1.18);
     signFilter.mesh.rotation.x = -0.44;
     scene.add(signFilter.mesh);
 
-    const signDish = createLabelSign("Mangkuk Penyejat", "Sejat & Penghabluran", { width: 1.42, height: 0.36, borderColor: "#0ea5e9" });
+    const signDish = createLabelSign("Mangkuk Penyejat / Dish", "Sejat & Hablur / Evap. & Cryst.", { width: 1.42, height: 0.36, borderColor: "#0ea5e9" });
     signDish.mesh.position.set(1.18, 0.22, 2.08);
     signDish.mesh.rotation.x = -0.42;
     scene.add(signDish.mesh);
 
-    const signAcid = createLabelSign("H₂SO₄ 1.0 M", "Silinder 50.0 cm³", { width: 1.26, height: 0.36, borderColor: "#60a5fa" });
+    const signAcid = createLabelSign("H₂SO₄ 1.0 M", "Silinder / Cyl. 50.0 cm³", { width: 1.26, height: 0.36, borderColor: "#60a5fa" });
     signAcid.mesh.position.set(2.35, 2.48, -0.65);
     scene.add(signAcid.mesh);
 
-    const signCuO = createLabelSign("Serbuk CuO (Hitam)", "Tambah Berlebihan", { width: 1.38, height: 0.36, borderColor: "#94a3b8" });
+    const signCuO = createLabelSign("Serbuk CuO / CuO Powder", "Tambah Berlebihan / Excess", { width: 1.38, height: 0.36, borderColor: "#94a3b8" });
     signCuO.mesh.position.set(2.85, 1.62, 0.55);
     scene.add(signCuO.mesh);
 
-    const signRod = createLabelSign("Rod Kaca", "Kacau & Uji Tepu", { width: 1.12, height: 0.34, borderColor: "#34d399" });
+    const signRod = createLabelSign("Rod Kaca / Glass Rod", "Kacau & Uji / Stir & Test", { width: 1.12, height: 0.34, borderColor: "#34d399" });
     signRod.mesh.position.set(-0.75, 0.24, -1.38);
     signRod.mesh.rotation.x = -0.25;
     scene.add(signRod.mesh);
@@ -417,14 +435,14 @@
 
     // Objek klik raycast 3D
     const interactables = [
-      { root: cylAcid.group, action: "pour_acid", tip: "Silinder Penyukat 50 cm³ (H₂SO₄ 1.0 M) — Klik untuk tuang ke bikar" },
-      { root: bunsen.group, action: "toggle_burner", tip: "Penunu Bunsen — Klik untuk nyalakan / padamkan api" },
-      { root: cuoJar.group, action: "add_cuo", tip: "Serbuk Hitam CuO & Spatula — Klik untuk tambah CuO sedikit demi sedikit" },
-      { root: spatulaGroup, action: "add_cuo", tip: "Spatula Serbuk CuO — Klik untuk tambah ke dalam H₂SO₄ panas" },
-      { root: conicalFlask.group, action: "filter_step", tip: "Kelalang Kon & Corong Turas — Klik untuk jalankan penurasan" },
-      { root: filterFunnel.group, action: "filter_step", tip: "Corong Turas — Klik untuk pasang kertas turas / turas campuran" },
-      { root: evapDish.group, action: "evap_click", tip: "Mangkuk Penyejat — Klik untuk pindahkan hasil turasan / sejukkan hablur" },
-      { root: glassRod.group, action: "test_sat", tip: "Rod Kaca — Klik untuk uji ketepuan larutan" }
+      { root: cylAcid.group, action: "pour_acid", tip: "Silinder 50 cm³ (H₂SO₄ 1.0 M) — Klik untuk tuang / Click to pour into beaker" },
+      { root: bunsen.group, action: "toggle_burner", tip: "Penunu Bunsen / Bunsen Burner — Klik untuk nyala / padam api / Click to light / extinguish" },
+      { root: cuoJar.group, action: "add_cuo", tip: "Serbuk CuO & Spatula / CuO Powder — Klik untuk tambah CuO / Click to add CuO" },
+      { root: spatulaGroup, action: "add_cuo", tip: "Spatula CuO — Klik untuk tambah ke H₂SO₄ panas / Click to add to warm H₂SO₄" },
+      { root: conicalFlask.group, action: "filter_step", tip: "Kelalang Kon & Corong Turas / Conical Flask & Funnel — Klik untuk turas / Click to filter" },
+      { root: filterFunnel.group, action: "filter_step", tip: "Corong Turas / Filter Funnel — Klik untuk pasang kertas turas / Click to set up & filter" },
+      { root: evapDish.group, action: "evap_click", tip: "Mangkuk Penyejat / Evaporating Dish — Klik untuk pindah / sejuk / Click to transfer / cool" },
+      { root: glassRod.group, action: "test_sat", tip: "Rod Kaca / Glass Rod — Klik untuk uji ketepuan / Click to test saturation" }
     ];
 
     // ==================== KEADAAN SIMULASI 6 LANGKAH ====================
@@ -586,8 +604,8 @@
           cylAcid.setFillFraction(0);
           reactionBeaker.setLiquidState(0.85, COLOR_CLEAR, 0.36);
           sim.acidPoured = true;
-          addObs("Langkah 1: 50.0 cm³ asid sulfurik (H₂SO₄) 1.0 mol dm⁻³ tidak berwarna dituangkan ke dalam bikar.");
-          showAlert("🔥 50.0 cm³ H₂SO₄ telah dituangkan ke bikar atas kasa dawai. Sekarang klik <strong>Nyalakan Penunu Bunsen</strong> untuk memanaskan asid perlahan-lahan (jangan sampai mendidih!).", "info");
+          addObs("Langkah 1: 50.0 cm³ asid sulfurik (H₂SO₄) 1.0 mol dm⁻³ tidak berwarna dituangkan ke dalam bikar.<span class=\"bi-en\">Step 1: 50.0 cm³ of colourless 1.0 mol dm⁻³ sulphuric acid (H₂SO₄) is poured into the beaker.</span>");
+          showAlert("🔥 50.0 cm³ H₂SO₄ telah dituangkan ke bikar atas kasa dawai. Sekarang klik <strong>Nyalakan Penunu Bunsen</strong> untuk memanaskan asid perlahan-lahan (jangan sampai mendidih!).<span class=\"bi-en\">50.0 cm³ of H₂SO₄ has been poured into the beaker on the wire gauze. Now click <strong>Light Bunsen Burner</strong> to warm the acid gently (do not boil!).</span>", "info");
           renderUI();
         }
       };
@@ -641,15 +659,15 @@
 
           if (sim.cuoScoops < 4) {
             showAlert(
-              `🧪 Spatula ${sim.cuoScoops}/4 ditambah &amp; dikacau! Larutan bertukar semakin <strong>biru</strong> dan semua serbuk hitam CuO larut. Teruskan menambah CuO sedikit demi sedikit sehingga <strong>berlebihan</strong>.`,
+              `🧪 Spatula ${sim.cuoScoops}/4 ditambah &amp; dikacau! Larutan bertukar semakin <strong>biru</strong> dan semua serbuk hitam CuO larut. Teruskan menambah CuO sedikit demi sedikit sehingga <strong>berlebihan</strong>.<span class="bi-en">Spatula ${sim.cuoScoops}/4 added &amp; stirred! The solution turns deeper <strong>blue</strong> and all black CuO powder dissolves. Keep adding CuO bit by bit until it is in <strong>excess</strong>.</span>`,
               "info"
             );
           } else {
             reactionBeaker.setExcessPowder(1.0);
             sim.step = 3;
-            addObs("Langkah 2: Larutan tidak berwarna bertukar menjadi biru (larutan CuSO₄) dan serbuk hitam CuO berlebihan mendap tidak larut di dasar bikar.");
+            addObs("Langkah 2: Larutan tidak berwarna bertukar menjadi biru (larutan CuSO₄) dan serbuk hitam CuO berlebihan mendap tidak larut di dasar bikar.<span class=\"bi-en\">Step 2: Colourless solution turns blue (CuSO₄ solution) and excess black CuO powder settles undissolved at the bottom of the beaker.</span>");
             showAlert(
-              "✅ <strong>CuO Berlebihan Tercapai!</strong> Serbuk hitam CuO tidak larut lagi di dasar bikar (menandakan semua H₂SO₄ telah bertindak balas lengkap). Teruskan ke <strong>Langkah 3: Penurasan</strong>.",
+              "✅ <strong>CuO Berlebihan Tercapai!</strong> Serbuk hitam CuO tidak larut lagi di dasar bikar (menandakan semua H₂SO₄ telah bertindak balas lengkap). Teruskan ke <strong>Langkah 3: Penurasan</strong>.<span class=\"bi-en\"><strong>Excess CuO Reached!</strong> Black CuO powder no longer dissolves at the bottom of the beaker (indicating all H₂SO₄ has completely reacted). Proceed to <strong>Step 3: Filtration</strong>.</span>",
               "success"
             );
           }
@@ -704,10 +722,10 @@
           conicalFlask.setLiquidAppearance(COLOR_BLUE_3, 0.76);
           sim.filtered = true;
           sim.step = 4;
-          addObs("Langkah 3: Baki turasan hitam (CuO berlebihan) tertinggal pada kertas turas; hasil turasan larutan biru jernih (CuSO₄) dikumpul dalam kelalang kon.");
-          showFx("✓ PENURASAN SELESAI: BAKI HITAM CuO + HASIL TURASAN BIRU", "#38bdf8");
+          addObs("Langkah 3: Baki turasan hitam (CuO berlebihan) tertinggal pada kertas turas; hasil turasan larutan biru jernih (CuSO₄) dikumpul dalam kelalang kon.<span class=\"bi-en\">Step 3: Black residue (excess CuO) remains on the filter paper; clear blue filtrate (CuSO₄ solution) is collected in the conical flask.</span>");
+          showFx("✓ PENURASAN SELESAI / FILTRATION DONE: BAKI CuO + TURASAN BIRU", "#38bdf8");
           showAlert(
-            "✅ <strong>Penurasan berjaya!</strong> Perhatikan baki hitam CuO berlebihan pada kertas turas dan larutan biru jernih CuSO₄ di dalam kelalang kon. Teruskan ke <strong>Langkah 4: Sejatkan hingga Tepu</strong>.",
+            "✅ <strong>Penurasan berjaya!</strong> Perhatikan baki hitam CuO berlebihan pada kertas turas dan larutan biru jernih CuSO₄ di dalam kelalang kon. Teruskan ke <strong>Langkah 4: Sejatkan hingga Tepu</strong>.<span class=\"bi-en\"><strong>Filtration successful!</strong> Observe the black excess CuO residue on the filter paper and the clear blue CuSO₄ filtrate in the conical flask. Proceed to <strong>Step 4: Evaporate to Saturation</strong>.</span>",
             "success"
           );
           renderUI();
@@ -753,7 +771,7 @@
           sim.inDish = true;
           sim.evapVolFrac = 1.0;
           setCameraPreset("crystal");
-          showAlert("🔥 Hasil turasan biru telah dipindahkan ke <strong>Mangkuk Penyejat</strong> di atas kasa dawai. Klik <strong>Nyalakan Penunu Bunsen</strong> untuk menyejat larutan sehingga 1/3 isi padu asal!", "info");
+          showAlert("🔥 Hasil turasan biru telah dipindahkan ke <strong>Mangkuk Penyejat</strong> di atas kasa dawai. Klik <strong>Nyalakan Penunu Bunsen</strong> untuk menyejat larutan sehingga 1/3 isi padu asal!<span class=\"bi-en\">The blue filtrate has been transferred into the <strong>Evaporating Dish</strong> on the wire gauze. Click <strong>Light Bunsen Burner</strong> to evaporate the solution to 1/3 of its original volume!</span>", "info");
           renderUI();
         }
       };
@@ -785,10 +803,10 @@
           glassRod.group.rotation.set(0, 0, Math.PI / 2);
           sim.satTested = true;
           sim.step = 5;
-          addObs("Langkah 4: Larutan disejatkan hingga 1/3 isi padu; hablur halus terbentuk pada hujung rod kaca mengesahkan larutan telah tepu.");
-          showFx("💎 HABLUR HALUS PADA ROD KACA → LARUTAN SUDAH TEPU!", "#38bdf8");
+          addObs("Langkah 4: Larutan disejatkan hingga 1/3 isi padu; hablur halus terbentuk pada hujung rod kaca mengesahkan larutan telah tepu.<span class=\"bi-en\">Step 4: Solution is evaporated to 1/3 volume; tiny crystals form on the tip of the glass rod confirming the solution is saturated.</span>");
+          showFx("💎 HABLUR PADA ROD KACA / CRYSTALS ON GLASS ROD → TEPU / SATURATED!", "#38bdf8");
           showAlert(
-            "✅ <strong>Larutan tepu disahkan!</strong> Hablur halus terbentuk pada hujung rod kaca. Teruskan ke <strong>Langkah 5: Padamkan Api &amp; Sejukkan</strong> untuk penghabluran.",
+            "✅ <strong>Larutan tepu disahkan!</strong> Hablur halus terbentuk pada hujung rod kaca. Teruskan ke <strong>Langkah 5: Padamkan Api &amp; Sejukkan</strong> untuk penghabluran.<span class=\"bi-en\"><strong>Saturated solution confirmed!</strong> Tiny crystals form on the tip of the glass rod. Proceed to <strong>Step 5: Extinguish Flame &amp; Cool</strong> for crystallisation.</span>",
             "success"
           );
           renderUI();
@@ -845,8 +863,8 @@
             evapDish.setLiquidLevel(0);
             filterPaper.setBlueCrystals(1.0);
             sim.crystalsFiltered = true;
-            addObs("Langkah 6A: Hablur biru CuSO₄·5H₂O dituras keluar dan dibilas dengan sedikit air suling untuk menyingkirkan bendasing.");
-            showAlert("💧 Hablur biru telah dituras dan dibilas dengan sedikit air suling! Langkah terakhir: Klik <strong>Tekan &amp; Keringkan antara 2 Keping Kertas Turas Kering</strong>.", "info");
+            addObs("Langkah 6A: Hablur biru CuSO₄·5H₂O dituras keluar dan dibilas dengan sedikit air suling untuk menyingkirkan bendasing.<span class=\"bi-en\">Step 6A: Blue CuSO₄·5H₂O crystals are filtered out and rinsed with a little distilled water to remove impurities.</span>");
+            showAlert("💧 Hablur biru telah dituras dan dibilas dengan sedikit air suling! Langkah terakhir: Klik <strong>Tekan &amp; Keringkan antara 2 Keping Kertas Turas Kering</strong>.<span class=\"bi-en\">The blue crystals have been filtered and rinsed with a little distilled water! Final step: Click <strong>Press &amp; Dry Between 2 Dry Filter Papers</strong>.</span>", "info");
             renderUI();
           }
         };
@@ -875,9 +893,9 @@
           onDone() {
             topSheet.visible = false;
             topSheet.position.set(0, 0.45, 0);
-            addObs("Langkah 6B: Hablur biru rombus CuSO₄·5H₂O tulen dikeringkan di antara dua keping kertas turas kering.");
-            showFx("💎 HABLUR BIRU TULEN CuSO₄·5H₂O BERJAYA DISEDIAKAN!", "#34d399");
-            showAlert("🎉 <strong>Tahniah!</strong> Penyediaan garam terlarutkan kuprum(II) sulfat selesai sepenuhnya. Semak kad rumusan &amp; persamaan kimia di bawah!", "success");
+            addObs("Langkah 6B: Hablur biru rombus CuSO₄·5H₂O tulen dikeringkan di antara dua keping kertas turas kering.<span class=\"bi-en\">Step 6B: Pure blue rhombic CuSO₄·5H₂O crystals are dried between two pieces of dry filter paper.</span>");
+            showFx("💎 HABLUR BIRU TULEN / PURE BLUE CRYSTALS CuSO₄·5H₂O!", "#34d399");
+            showAlert("🎉 <strong>Tahniah!</strong> Penyediaan garam terlarutkan kuprum(II) sulfat selesai sepenuhnya. Semak kad rumusan &amp; persamaan kimia di bawah!<span class=\"bi-en\"><strong>Congratulations!</strong> Preparation of the soluble salt copper(II) sulphate is completely finished. Check the summary card &amp; chemical equations below!</span>", "success");
             renderUI();
           }
         };
@@ -888,13 +906,13 @@
     // ==================== PENGENDALI KETAT 6 LANGKAH ====================
     function handleAction(actionId) {
       if (sim.busyAnim) {
-        showAlert("⏳ Sila tunggu animasi radas semasa selesai terlebih dahulu.", "info");
+        showAlert("⏳ Sila tunggu animasi radas semasa selesai terlebih dahulu.<span class=\"bi-en\">Please wait for the current apparatus animation to finish first.</span>", "info");
         return;
       }
 
       if (actionId === "pour_acid") {
         if (sim.step !== 1 || sim.acidPoured) {
-          return showAlert("ℹ️ 50.0 cm³ H₂SO₄ 1.0 mol dm⁻³ sudah disukat dan dituangkan ke dalam bikar.", "info");
+          return showAlert("ℹ️ 50.0 cm³ H₂SO₄ 1.0 mol dm⁻³ sudah disukat dan dituangkan ke dalam bikar.<span class=\"bi-en\">50.0 cm³ of 1.0 mol dm⁻³ H₂SO₄ has already been measured and poured into the beaker.</span>", "info");
         }
         runPourAcidAnim();
         return;
@@ -903,33 +921,33 @@
       if (actionId === "toggle_burner") {
         if (sim.step === 1) {
           if (!sim.acidPoured) {
-            return showAlert("⛔ Tuangkan <strong>50.0 cm³ H₂SO₄ 1.0 mol dm⁻³</strong> ke dalam bikar terlebih dahulu sebelum menyalakan penunu Bunsen!", "error");
+            return showAlert("⛔ Tuangkan <strong>50.0 cm³ H₂SO₄ 1.0 mol dm⁻³</strong> ke dalam bikar terlebih dahulu sebelum menyalakan penunu Bunsen!<span class=\"bi-en\">Pour <strong>50.0 cm³ of 1.0 mol dm⁻³ H₂SO₄</strong> into the beaker first before lighting the Bunsen burner!</span>", "error");
           }
           if (!sim.burnerLit) {
             sim.burnerLit = true;
             bunsen.setLit(true);
             autoHand.pulse(bunsen.group, 1.0);
-            showAlert("🔥 Memanaskan H₂SO₄ secara perlahan... Padamkan api sebaik suhu mencapai <strong>60–70 °C</strong> (sebelum mendidih)!", "info");
+            showAlert("🔥 Memanaskan H₂SO₄ secara perlahan... Padamkan api sebaik suhu mencapai <strong>60–70 °C</strong> (sebelum mendidih)!<span class=\"bi-en\">Warming H₂SO₄ gently... Turn off the flame once the temperature reaches <strong>60–70 °C</strong> (before boiling)!</span>", "info");
           } else {
             autoHand.pulse(bunsen.group, 0.95);
             if (sim.temp < 52) {
               sim.burnerLit = false;
               bunsen.setLit(false);
-              return showAlert(`⚠️ Asid belum cukup hangat (${sim.temp.toFixed(1)} °C). Panaskan sekurang-kurangnya hingga ~60 °C supaya tindak balas dengan CuO lebih pantas!`, "warn");
+              return showAlert(`⚠️ Asid belum cukup hangat (${sim.temp.toFixed(1)} °C). Panaskan sekurang-kurangnya hingga ~60 °C supaya tindak balas dengan CuO lebih pantas!<span class="bi-en">Acid is not warm enough yet (${sim.temp.toFixed(1)} °C). Warm to at least ~60 °C so the reaction with CuO is faster!</span>`, "warn");
             }
             sim.burnerLit = false;
             bunsen.setLit(false);
             sim.acidWarmed = true;
             sim.step = 2;
-            addObs(`Langkah 1B: Asid sulfurik dipanaskan perlahan hingga ${sim.temp.toFixed(1)} °C (tidak mendidih) untuk meningkatkan kadar tindak balas.`);
-            showAlert("✅ Asid sudah hangat dan api dipadamkan! Teruskan ke <strong>Langkah 2</strong>: Tambah serbuk hitam CuO sedikit demi sedikit sambil mengacau.", "success");
+            addObs(`Langkah 1B: Asid sulfurik dipanaskan perlahan hingga ${sim.temp.toFixed(1)} °C (tidak mendidih) untuk meningkatkan kadar tindak balas.<span class="bi-en">Step 1B: Sulphuric acid is warmed gently to ${sim.temp.toFixed(1)} °C (not boiling) to increase the rate of reaction.</span>`);
+            showAlert("✅ Asid sudah hangat dan api dipadamkan! Teruskan ke <strong>Langkah 2</strong>: Tambah serbuk hitam CuO sedikit demi sedikit sambil mengacau.<span class=\"bi-en\">The acid is warm and the flame is extinguished! Proceed to <strong>Step 2</strong>: Add black CuO powder bit by bit while stirring.</span>", "success");
           }
           renderUI();
           return;
         }
         if (sim.step === 4) {
           if (!sim.inDish) {
-            return showAlert("⛔ Pindahkan hasil turasan biru ke dalam <strong>Mangkuk Penyejat</strong> terlebih dahulu!", "error");
+            return showAlert("⛔ Pindahkan hasil turasan biru ke dalam <strong>Mangkuk Penyejat</strong> terlebih dahulu!<span class=\"bi-en\">Transfer the blue filtrate into the <strong>Evaporating Dish</strong> first!</span>", "error");
           }
           sim.burnerLit = !sim.burnerLit;
           bunsen.setLit(sim.burnerLit);
@@ -947,15 +965,15 @@
           renderUI();
           return;
         }
-        return showAlert(`⛔ Penunu Bunsen tidak digunakan pada <strong>Langkah ${sim.step}</strong>.`, "error");
+        return showAlert(`⛔ Penunu Bunsen tidak digunakan pada <strong>Langkah ${sim.step}</strong>.<span class="bi-en">The Bunsen burner is not used in <strong>Step ${sim.step}</strong>.</span>`, "error");
       }
 
       if (actionId === "add_cuo") {
         if (sim.step < 2) {
-          return showAlert("⛔ Lengkapkan <strong>Langkah 1</strong> (sukat &amp; panaskan H₂SO₄ perlahan, kemudian padamkan api) terlebih dahulu sebelum menambah serbuk CuO!", "error");
+          return showAlert("⛔ Lengkapkan <strong>Langkah 1</strong> (sukat &amp; panaskan H₂SO₄ perlahan, kemudian padamkan api) terlebih dahulu sebelum menambah serbuk CuO!<span class=\"bi-en\">Complete <strong>Step 1</strong> (measure &amp; warm H₂SO₄ gently, then turn off the flame) first before adding CuO powder!</span>", "error");
         }
         if (sim.step > 2) {
-          return showAlert("ℹ️ Serbuk CuO berlebihan sudah ditambah sepenuhnya.", "info");
+          return showAlert("ℹ️ Serbuk CuO berlebihan sudah ditambah sepenuhnya.<span class=\"bi-en\">Excess CuO powder has already been fully added.</span>", "info");
         }
         runAddCuoScoopAnim();
         return;
@@ -963,7 +981,7 @@
 
       if (actionId === "filter_step") {
         if (sim.step < 3) {
-          return showAlert(`⛔ Lengkapkan <strong>Langkah ${sim.step}</strong> terlebih dahulu sebelum menuras campuran!`, "error");
+          return showAlert(`⛔ Lengkapkan <strong>Langkah ${sim.step}</strong> terlebih dahulu sebelum menuras campuran!<span class="bi-en">Complete <strong>Step ${sim.step}</strong> first before filtering the mixture!</span>`, "error");
         }
         if (sim.step === 3) {
           if (!sim.funnelReady) {
@@ -974,7 +992,7 @@
             filterPaper.setBlueCrystals(0);
             autoHand.pulse(filterFunnel.group, 1.0);
             setCameraPreset("filtration");
-            showAlert("📄 Kertas turas dilipat dan diletakkan dalam corong turas di atas kelalang kon. Sekarang klik <strong>Tuang Campuran Panas untuk Penurasan</strong>!", "info");
+            showAlert("📄 Kertas turas dilipat dan diletakkan dalam corong turas di atas kelalang kon. Sekarang klik <strong>Tuang Campuran Panas untuk Penurasan</strong>!<span class=\"bi-en\">Filter paper is folded and placed in the filter funnel above the conical flask. Now click <strong>Pour Hot Mixture for Filtration</strong>!</span>", "info");
             renderUI();
           } else {
             runFiltrationAnim();
@@ -999,21 +1017,21 @@
           evapDish.setSteam(0);
           sim.cooling = true;
           setCameraPreset("crystal");
-          showAlert("❄️ Api dipadamkan! Larutan tepu sedang menyejuk ke suhu bilik — perhatikan <strong>hablur rombus biru CuSO₄·5H₂O</strong> mula membesar!", "info");
+          showAlert("❄️ Api dipadamkan! Larutan tepu sedang menyejuk ke suhu bilik — perhatikan <strong>hablur rombus biru CuSO₄·5H₂O</strong> mula membesar!<span class=\"bi-en\">Flame turned off! Saturated solution is cooling to room temperature — watch the <strong>blue rhombic CuSO₄·5H₂O crystals</strong> grow!</span>", "info");
           renderUI();
           return;
         }
         if (sim.step < 4) {
-          return showAlert(`⛔ Lengkapkan <strong>Langkah ${sim.step}</strong> terlebih dahulu sebelum menggunakan mangkuk penyejat.`, "error");
+          return showAlert(`⛔ Lengkapkan <strong>Langkah ${sim.step}</strong> terlebih dahulu sebelum menggunakan mangkuk penyejat.<span class="bi-en">Complete <strong>Step ${sim.step}</strong> first before using the evaporating dish.</span>`, "error");
         }
       }
 
       if (actionId === "test_sat") {
         if (sim.step !== 4 || !sim.inDish) {
-          return showAlert("⛔ Ujian ketepuan rod kaca hanya dijalankan pada <strong>Langkah 4</strong> selepas larutan disejatkan hingga ~1/3 isi padu.", "error");
+          return showAlert("⛔ Ujian ketepuan rod kaca hanya dijalankan pada <strong>Langkah 4</strong> selepas larutan disejatkan hingga ~1/3 isi padu.<span class=\"bi-en\">The glass rod saturation test is only performed in <strong>Step 4</strong> after evaporating the solution to ~1/3 volume.</span>", "error");
         }
         if (sim.evapVolFrac > 0.42) {
-          return showAlert(`⚠️ Larutan belum cukup tepu (baki isi padu ${Math.round(sim.evapVolFrac * 100)}%). Teruskan pemanasan sehingga baki isi padu menghampiri <strong>1/3 (33%)</strong>!`, "warn");
+          return showAlert(`⚠️ Larutan belum cukup tepu (baki isi padu ${Math.round(sim.evapVolFrac * 100)}%). Teruskan pemanasan sehingga baki isi padu menghampiri <strong>1/3 (33%)</strong>!<span class="bi-en">Solution is not saturated enough yet (remaining volume ${Math.round(sim.evapVolFrac * 100)}%). Continue heating until the remaining volume approaches <strong>1/3 (33%)</strong>!</span>`, "warn");
         }
         runSaturationRodTestAnim();
       }
@@ -1074,31 +1092,31 @@
       tempReadout.style.color = sim.temp >= 60 ? "#fb7185" : sim.temp > 34 ? "#fbbf24" : "#38bdf8";
 
       if (!sim.acidPoured) {
-        colorReadout.textContent = "Bikar Kosong";
+        colorReadout.textContent = "Bikar Kosong / Empty Beaker";
         colorReadout.style.color = "#94a3b8";
         volReadout.textContent = "0.0 cm³";
       } else if (sim.cuoScoops === 0) {
-        colorReadout.textContent = "Tidak Berwarna (H₂SO₄)";
+        colorReadout.textContent = "Tidak Berwarna / Colourless (H₂SO₄)";
         colorReadout.style.color = "#e2e8f0";
         volReadout.textContent = "50.0 cm³";
       } else if (sim.step === 2) {
-        colorReadout.textContent = `Biru (CuO ${sim.cuoScoops}/4)`;
+        colorReadout.textContent = `Biru / Blue (CuO ${sim.cuoScoops}/4)`;
         colorReadout.style.color = "#38bdf8";
         volReadout.textContent = "50.0 cm³";
       } else if (sim.step === 3) {
-        colorReadout.textContent = sim.filtered ? "Turasan Biru Jernih" : "Biru + Baki Hitam CuO";
+        colorReadout.textContent = sim.filtered ? "Turasan Biru / Blue Filtrate" : "Biru + Baki CuO / Excess CuO";
         colorReadout.style.color = "#38bdf8";
         volReadout.textContent = "45.0 cm³";
       } else if (sim.step === 4) {
-        colorReadout.textContent = sim.evapVolFrac <= 0.38 ? "Larutan Tepu Biru Pekat" : "Menyejat (Biru)";
+        colorReadout.textContent = sim.evapVolFrac <= 0.38 ? "Larutan Tepu / Saturated" : "Menyejat / Evaporating";
         colorReadout.style.color = "#0ea5e9";
         volReadout.textContent = `${Math.round(sim.evapVolFrac * 45)} cm³ (${Math.round(sim.evapVolFrac * 100)}%)`;
       } else if (sim.step === 5) {
-        colorReadout.textContent = sim.crystalProgress > 0.1 ? `Menghablur (${Math.round(sim.crystalProgress * 100)}%)` : "Larutan Tepu Panas";
+        colorReadout.textContent = sim.crystalProgress > 0.1 ? `Menghablur / Crystallising (${Math.round(sim.crystalProgress * 100)}%)` : "Tepu Panas / Hot Sat.";
         colorReadout.style.color = "#38bdf8";
-        volReadout.textContent = `${Math.round(sim.crystalProgress * 100)}% Hablur`;
+        volReadout.textContent = `${Math.round(sim.crystalProgress * 100)}% Hablur / Crystals`;
       } else {
-        colorReadout.textContent = sim.crystalsDried ? "Hablur Biru Kering Tulen!" : "Hablur Biru Basah";
+        colorReadout.textContent = sim.crystalsDried ? "Hablur Kering Tulen / Pure Dry" : "Hablur Basah / Wet Crystals";
         colorReadout.style.color = "#34d399";
         volReadout.textContent = "CuSO₄·5H₂O";
       }
@@ -1112,33 +1130,34 @@
       summaryCard.innerHTML = `
         <div class="tit3d-sum-head">
           <div>
-            <span class="hero-pill pill-lime">RUMUSAN EKSPERIMEN WAJIB T4 BAB 6 • KSSM</span>
-            <h4 style="margin-top:0.35rem;color:#f8fafc;">Penyediaan Garam Terlarutkan Bukan ANaK — Kuprum(II) Sulfat (CuSO₄·5H₂O)</h4>
+            <span class="hero-pill pill-lime">RUMUSAN EKSPERIMEN WAJIB T4 BAB 6 • KSSM <em class="bi-en-inline">COMPULSORY EXP SUMMARY</em></span>
+            <h4 style="margin-top:0.35rem;color:#f8fafc;">Penyediaan Garam Terlarutkan Bukan ANaK — Kuprum(II) Sulfat (CuSO₄·5H₂O)<span class="bi-en">Preparation of a Soluble Non-ANaK Salt — Copper(II) Sulphate (CuSO₄·5H₂O)</span></h4>
           </div>
-          <button type="button" class="btn btn-dark btn-sm" id="s3SumResetBtn">🔄 Ulang Eksperimen</button>
+          <button type="button" class="btn btn-dark btn-sm" id="s3SumResetBtn">🔄 Ulang Eksperimen <em class="bi-en-inline">Repeat</em></button>
         </div>
 
         <div class="grid-2" style="margin-top:0.75rem;">
           <div class="eq-box" style="margin:0;">
-            <span class="micro-label" style="color:#6ee7b7;display:block;margin-bottom:0.2rem;">PERSAMAAN KIMIA SEIMBANG</span>
+            <span class="micro-label" style="color:#6ee7b7;display:block;margin-bottom:0.2rem;">PERSAMAAN KIMIA SEIMBANG <em class="bi-en-inline">BALANCED CHEMICAL EQUATION</em></span>
             <strong style="font-family:var(--font-mono);font-size:0.9rem;color:#f8fafc;">CuO(p) + H₂SO₄(ak) → CuSO₄(ak) + H₂O(ce)</strong>
           </div>
           <div class="eq-box" style="margin:0;">
-            <span class="micro-label" style="color:#38bdf8;display:block;margin-bottom:0.2rem;">PERSAMAAN ION</span>
+            <span class="micro-label" style="color:#38bdf8;display:block;margin-bottom:0.2rem;">PERSAMAAN ION <em class="bi-en-inline">IONIC EQUATION</em></span>
             <strong style="font-family:var(--font-mono);font-size:0.9rem;color:#f8fafc;">CuO(p) + 2H⁺(ak) → Cu²⁺(ak) + H₂O(ce)</strong>
           </div>
         </div>
 
         <div class="grid-2" style="margin-top:0.65rem;">
           <div class="tit3d-sum-box">
-            <strong class="tit3d-sum-kicker">👁️ Pemerhatian Utama</strong>
-            <p>Serbuk hitam kuprum(II) oksida (CuO) larut dalam asid sulfurik panas menghasilkan larutan <strong>biru</strong>. Selepas penurasan, penyejatan hingga 1/3 isi padu dan penyejukan, <strong>hablur biru berbentuk rombus (CuSO₄·5H₂O)</strong> terbentuk.</p>
+            <strong class="tit3d-sum-kicker">👁️ Pemerhatian Utama<span class="bi-en">Key Observations</span></strong>
+            <p>Serbuk hitam kuprum(II) oksida (CuO) larut dalam asid sulfurik panas menghasilkan larutan <strong>biru</strong>. Selepas penurasan, penyejatan hingga 1/3 isi padu dan penyejukan, <strong>hablur biru berbentuk rombus (CuSO₄·5H₂O)</strong> terbentuk.<span class="bi-en">Black copper(II) oxide (CuO) powder dissolves in warm sulphuric acid to form a <strong>blue</strong> solution. After filtration, evaporation to 1/3 volume and cooling, <strong>blue rhombic crystals (CuSO₄·5H₂O)</strong> are formed.</span></p>
           </div>
           <div class="tit3d-sum-box">
-            <strong class="tit3d-sum-kicker">🎯 Soalan Lazim &amp; Tip Skor A+ SPM</strong>
+            <strong class="tit3d-sum-kicker">🎯 Soalan Lazim &amp; Tip Skor A+ SPM<span class="bi-en">Common Questions &amp; SPM A+ Tips</span></strong>
             <p><strong>1. Mengapa CuO ditambah berlebihan?</strong> Supaya semua asid sulfurik (H₂SO₄) bertindak balas lengkap.<br/>
             <strong>2. Mengapa disejat hingga 1/3 sahaja (bukan kering)?</strong> Mengelakkan air penghabluran hilang dan mengelakkan penguraian garam.<br/>
-            <strong>3. Mengapa dibilas sedikit air suling?</strong> Menyingkirkan bendasing larut tanpa melarutkan terlalu banyak hablur.</p>
+            <strong>3. Mengapa dibilas sedikit air suling?</strong> Menyingkirkan bendasing larut tanpa melarutkan terlalu banyak hablur.
+            <span class="bi-en"><strong>1. Why is CuO added in excess?</strong> To ensure all sulphuric acid (H₂SO₄) reacts completely.<br/><strong>2. Why evaporate to 1/3 only (not to dryness)?</strong> To avoid losing water of crystallisation and decomposing the salt.<br/><strong>3. Why rinse with a little distilled water?</strong> To remove soluble impurities without dissolving too many crystals.</span></p>
           </div>
         </div>
       `;
@@ -1149,24 +1168,24 @@
     // ==================== PAPAR UI MENGIKUT LANGKAH ====================
     function renderUI() {
       const meta = STEP_META[sim.step - 1];
-      stepBadge.textContent = `Langkah ${sim.step} / 6`;
-      stepKicker.textContent = `PROSEDUR KSSM • LANGKAH ${sim.step} DARIPADA 6`;
-      stepTitle.textContent = meta.title;
-      stepDesc.textContent = meta.desc;
+      stepBadge.innerHTML = `Langkah ${sim.step} / 6 <em class="bi-en-inline">Step ${sim.step} / 6</em>`;
+      stepKicker.innerHTML = `PROSEDUR KSSM • LANGKAH ${sim.step} DARIPADA 6 <em class="bi-en-inline">STEP ${sim.step} OF 6</em>`;
+      stepTitle.innerHTML = `${meta.title}<span class="bi-en">${meta.titleEn}</span>`;
+      stepDesc.innerHTML = `${meta.desc}<span class="bi-en">${meta.descEn}</span>`;
 
       stepperEl.innerHTML = STEP_META.map((s) => {
         const cls = s.num < sim.step || (s.num === 6 && sim.crystalsDried) ? "done" : s.num === sim.step ? "active" : "locked";
         return `
-          <div class="tit3d-step-chip ${cls}" title="${s.title}">
+          <div class="tit3d-step-chip ${cls}" title="${s.title} / ${s.titleEn}">
             <span class="tit3d-snum">${cls === "done" ? "✓" : s.num}</span>
-            <span class="tit3d-slabel">${s.short}</span>
+            <span class="tit3d-slabel">${s.short} <em class="bi-en-inline">${s.shortEn}</em></span>
           </div>
         `;
       }).join("");
 
       obsList.innerHTML = sim.obsLog.length
         ? sim.obsLog.map((o) => `<div class="s3-obs-item">✓ ${o}</div>`).join("")
-        : `<div class="tit3d-micro-hint">Pemerhatian makmal akan direkodkan secara automatik pada setiap langkah.</div>`;
+        : `<div class="tit3d-micro-hint">Pemerhatian makmal akan direkodkan secara automatik pada setiap langkah.<span class="bi-en">Lab observations will be recorded automatically at each step.</span></div>`;
 
       const busyDis = sim.busyAnim ? "disabled" : "";
       let html = "";
@@ -1175,7 +1194,7 @@
         if (!sim.acidPoured) {
           html = `
             <button type="button" id="s3PourAcidBtn" class="btn btn-lime" ${busyDis}>
-              🧪 1A. Sukat &amp; Tuang 50.0 cm³ H₂SO₄ 1.0 mol dm⁻³ ke Bikar
+              🧪 1A. Sukat &amp; Tuang 50.0 cm³ H₂SO₄ 1.0 mol dm⁻³ ke Bikar <em class="bi-en-inline">Measure &amp; Pour H₂SO₄</em>
             </button>
           `;
         } else {
@@ -1183,13 +1202,13 @@
           html = `
             <div class="tit3d-progress-wrap">
               <div class="tit3d-progress-meta">
-                <span>Suhu H₂SO₄: <strong id="s3HeatLbl">${sim.temp.toFixed(1)} °C</strong></span>
-                <span>Sasaran: <strong style="color:#fbbf24;">60–70 °C (Sebelum Mendidih)</strong></span>
+                <span>Suhu H₂SO₄ <em class="bi-en-inline">Temp</em>: <strong id="s3HeatLbl">${sim.temp.toFixed(1)} °C</strong></span>
+                <span>Sasaran <em class="bi-en-inline">Target</em>: <strong style="color:#fbbf24;">60–70 °C (Sebelum Mendidih / Before Boiling)</strong></span>
               </div>
               <div class="tit3d-progress-track"><div class="tit3d-progress-fill" id="s3HeatBar" style="width:${Math.min(100, Math.round(((sim.temp - 28) / 42) * 100))}%"></div></div>
             </div>
             <button type="button" id="s3BurnerBtn" class="btn ${sim.burnerLit ? (warmEnough ? "btn-lime" : "btn-danger") : "btn-brand"}" ${busyDis}>
-              ${sim.burnerLit ? (warmEnough ? "✓ 1C. Padamkan Api Sekarang (Asid Sudah Hangat)" : "⏹ Padamkan Penunu Bunsen") : "🔥 1B. Nyalakan Penunu Bunsen (Panaskan Perlahan)"}
+              ${sim.burnerLit ? (warmEnough ? "✓ 1C. Padamkan Api Sekarang (Asid Sudah Hangat) <em class=\"bi-en-inline\">Extinguish Flame Now</em>" : "⏹ Padamkan Penunu Bunsen <em class=\"bi-en-inline\">Extinguish Burner</em>") : "🔥 1B. Nyalakan Penunu Bunsen (Panaskan Perlahan) <em class=\"bi-en-inline\">Light Burner (Warm Gently)</em>"}
             </button>
           `;
         }
@@ -1197,28 +1216,28 @@
         html = `
           <div class="tit3d-progress-wrap">
             <div class="tit3d-progress-meta">
-              <span>Serbuk Hitam CuO Ditambah</span>
-              <strong>${sim.cuoScoops} / 4 Spatula (Hingga Berlebihan)</strong>
+              <span>Serbuk Hitam CuO Ditambah <em class="bi-en-inline">Black CuO Added</em></span>
+              <strong>${sim.cuoScoops} / 4 Spatula (Hingga Berlebihan / Until Excess)</strong>
             </div>
             <div class="tit3d-progress-track"><div class="tit3d-progress-fill" style="width:${sim.cuoScoops * 25}%"></div></div>
           </div>
           <button type="button" id="s3AddCuoBtn" class="btn btn-lime" ${busyDis}>
-            🥄 Tambah 1 Spatula Serbuk Hitam CuO &amp; Kacau dengan Rod Kaca
+            🥄 Tambah 1 Spatula Serbuk Hitam CuO &amp; Kacau dengan Rod Kaca <em class="bi-en-inline">Add 1 Spatula CuO &amp; Stir</em>
           </button>
-          <small class="tit3d-micro-hint">💡 Tambah sedikit demi sedikit sehingga serbuk hitam CuO tidak larut lagi di dasar bikar.</small>
+          <small class="tit3d-micro-hint">💡 Tambah sedikit demi sedikit sehingga serbuk hitam CuO tidak larut lagi di dasar bikar.<span class="bi-en">Add bit by bit until black CuO powder no longer dissolves at the bottom of the beaker.</span></small>
         `;
       } else if (sim.step === 3) {
         if (!sim.funnelReady) {
           html = `
             <button type="button" id="s3SetupFunnelBtn" class="btn btn-brand" ${busyDis}>
-              📄 3A. Lipat Kertas Turas &amp; Pasang Corong Turas atas Kelalang Kon
+              📄 3A. Lipat Kertas Turas &amp; Pasang Corong Turas atas Kelalang Kon <em class="bi-en-inline">Fold Filter Paper &amp; Set Up Funnel</em>
             </button>
           `;
         } else {
           html = `
-            <div class="tit3d-substep-ok">✓ Corong turas &amp; kertas turas sedia di atas kelalang kon.</div>
+            <div class="tit3d-substep-ok">✓ Corong turas &amp; kertas turas sedia di atas kelalang kon.<span class="bi-en">Filter funnel &amp; filter paper are ready over the conical flask.</span></div>
             <button type="button" id="s3PourFilterBtn" class="btn btn-lime" ${busyDis}>
-              🧪 3B. Tuang Campuran Panas ke Corong Turas (Penurasan)
+              🧪 3B. Tuang Campuran Panas ke Corong Turas (Penurasan) <em class="bi-en-inline">Pour Hot Mixture (Filtration)</em>
             </button>
           `;
         }
@@ -1226,7 +1245,7 @@
         if (!sim.inDish) {
           html = `
             <button type="button" id="s3ToDishBtn" class="btn btn-brand" ${busyDis}>
-              🥣 4A. Pindahkan Hasil Turasan Biru ke Mangkuk Penyejat
+              🥣 4A. Pindahkan Hasil Turasan Biru ke Mangkuk Penyejat <em class="bi-en-inline">Transfer Filtrate to Evaporating Dish</em>
             </button>
           `;
         } else {
@@ -1234,17 +1253,17 @@
           html = `
             <div class="tit3d-progress-wrap">
               <div class="tit3d-progress-meta">
-                <span>Baki Isi Padu Larutan: <strong id="s3EvapLbl">${Math.round(sim.evapVolFrac * 100)}%</strong></span>
-                <span>Sasaran: <strong style="color:#38bdf8;">~33% (1/3 Isi Padu Tepu)</strong></span>
+                <span>Baki Isi Padu <em class="bi-en-inline">Remaining Vol</em>: <strong id="s3EvapLbl">${Math.round(sim.evapVolFrac * 100)}%</strong></span>
+                <span>Sasaran <em class="bi-en-inline">Target</em>: <strong style="color:#38bdf8;">~33% (1/3 Tepu / Sat.)</strong></span>
               </div>
               <div class="tit3d-progress-track"><div class="tit3d-progress-fill" id="s3EvapBar" style="width:${Math.round(sim.evapVolFrac * 100)}%"></div></div>
             </div>
             <div class="btn-row">
               <button type="button" id="s3EvapBurnerBtn" class="btn ${sim.burnerLit ? "btn-danger" : "btn-brand"}" ${busyDis}>
-                ${sim.burnerLit ? "⏹ Padamkan Api" : "🔥 4B. Panaskan untuk Sejat Larutan"}
+                ${sim.burnerLit ? "⏹ Padamkan Api <em class=\"bi-en-inline\">Extinguish</em>" : "🔥 4B. Panaskan untuk Sejat Larutan <em class=\"bi-en-inline\">Heat to Evaporate</em>"}
               </button>
               <button type="button" id="s3TestRodBtn" class="btn ${isSat ? "btn-lime" : "btn-dark"}" ${busyDis}>
-                🔍 4C. Uji Ketepuan (Celup Rod Kaca)
+                🔍 4C. Uji Ketepuan (Celup Rod Kaca) <em class="bi-en-inline">Test Saturation</em>
               </button>
             </div>
           `;
@@ -1254,35 +1273,35 @@
         html = `
           <div class="tit3d-progress-wrap">
             <div class="tit3d-progress-meta">
-              <span>Pertumbuhan Hablur Rombus Biru (CuSO₄·5H₂O)</span>
+              <span>Pertumbuhan Hablur Rombus Biru (CuSO₄·5H₂O) <em class="bi-en-inline">Crystal Growth</em></span>
               <strong id="s3CrysLbl">${pct}%</strong>
             </div>
             <div class="tit3d-progress-track"><div class="tit3d-progress-fill" id="s3CrysBar" style="width:${pct}%"></div></div>
           </div>
           ${!sim.cooling ? `
             <button type="button" id="s3CoolBtn" class="btn btn-lime" ${busyDis}>
-              ❄️ Padamkan Api &amp; Sejukkan ke Suhu Bilik (Penghabluran)
+              ❄️ Padamkan Api &amp; Sejukkan ke Suhu Bilik (Penghabluran) <em class="bi-en-inline">Extinguish &amp; Cool (Crystallisation)</em>
             </button>
-          ` : `<div class="tit3d-drop-banner">💎 Larutan tepu sedang menyejuk... Perhatikan hablur rombus biru tumbuh di dalam mangkuk penyejat!</div>`}
+          ` : `<div class="tit3d-drop-banner">💎 Larutan tepu sedang menyejuk... Perhatikan hablur rombus biru tumbuh di dalam mangkuk penyejat!<span class="bi-en">Saturated solution is cooling... Watch the blue rhombic crystals grow inside the evaporating dish!</span></div>`}
         `;
       } else if (sim.step === 6) {
         if (!sim.crystalsFiltered) {
           html = `
             <button type="button" id="s3FilterCrysBtn" class="btn btn-brand" ${busyDis}>
-              💧 6A. Turaskan Hablur Biru &amp; Bilas dengan Sedikit Air Suling
+              💧 6A. Turaskan Hablur Biru &amp; Bilas dengan Sedikit Air Suling <em class="bi-en-inline">Filter &amp; Rinse with Distilled Water</em>
             </button>
           `;
         } else if (!sim.crystalsDried) {
           html = `
-            <div class="tit3d-substep-ok">✓ Hablur biru telah dituras dan dibilas dengan sedikit air suling.</div>
+            <div class="tit3d-substep-ok">✓ Hablur biru telah dituras dan dibilas dengan sedikit air suling.<span class="bi-en">Blue crystals have been filtered and rinsed with a little distilled water.</span></div>
             <button type="button" id="s3DryCrysBtn" class="btn btn-lime" ${busyDis}>
-              📄 6B. Tekan &amp; Keringkan antara 2 Keping Kertas Turas Kering
+              📄 6B. Tekan &amp; Keringkan antara 2 Keping Kertas Turas Kering <em class="bi-en-inline">Press &amp; Dry Between Filter Papers</em>
             </button>
           `;
         } else {
           html = `
-            <div class="tit3d-substep-ok">🎉 Hablur biru tulen CuSO₄·5H₂O berjaya disediakan!</div>
-            <button type="button" id="s3GoSumBtn" class="btn btn-brand btn-sm">📋 Lihat Rumusan &amp; Persamaan Kimia</button>
+            <div class="tit3d-substep-ok">🎉 Hablur biru tulen CuSO₄·5H₂O berjaya disediakan!<span class="bi-en">Pure blue CuSO₄·5H₂O crystals successfully prepared!</span></div>
+            <button type="button" id="s3GoSumBtn" class="btn btn-brand btn-sm">📋 Lihat Rumusan &amp; Persamaan Kimia <em class="bi-en-inline">View Summary &amp; Equations</em></button>
           `;
         }
       }
@@ -1447,7 +1466,7 @@
         if (hb) hb.style.width = `${Math.min(100, Math.round(((sim.temp - 28) / 42) * 100))}%`;
         if (sim.temp >= 62.0 && !warmNotified) {
           warmNotified = true;
-          showAlert("🔔 Asid sudah cukup hangat (~65 °C)! Klik <strong>Padamkan Api</strong> sekarang (sebelum mendidih).", "success");
+          showAlert("🔔 Asid sudah cukup hangat (~65 °C)! Klik <strong>Padamkan Api</strong> sekarang (sebelum mendidih).<span class=\"bi-en\">The acid is warm enough (~65 °C)! Click <strong>Extinguish Flame</strong> now (before boiling).</span>", "success");
           renderUI();
         }
       } else {
@@ -1468,7 +1487,7 @@
 
         if (sim.evapVolFrac <= 0.34 && !satNotified) {
           satNotified = true;
-          showAlert("🔔 Isi padu telah berkurang kepada <strong>1/3 (33%)</strong>! Klik <strong>Uji Ketepuan (Celup Rod Kaca)</strong> untuk mengesahkan larutan tepu.", "success");
+          showAlert("🔔 Isi padu telah berkurang kepada <strong>1/3 (33%)</strong>! Klik <strong>Uji Ketepuan (Celup Rod Kaca)</strong> untuk mengesahkan larutan tepu.<span class=\"bi-en\">Volume has decreased to <strong>1/3 (33%)</strong>! Click <strong>Test Saturation (Dip Glass Rod)</strong> to confirm the saturated solution.</span>", "success");
           renderUI();
         }
       } else {
@@ -1487,9 +1506,9 @@
 
         if (sim.crystalProgress >= 1.0) {
           sim.step = 6;
-          addObs("Langkah 5: Apabila disejukkan ke suhu bilik, hablur rombus biru kuprum(II) sulfat terhidrat (CuSO₄·5H₂O) terbentuk dalam mangkuk penyejat.");
+          addObs("Langkah 5: Apabila disejukkan ke suhu bilik, hablur rombus biru kuprum(II) sulfat terhidrat (CuSO₄·5H₂O) terbentuk dalam mangkuk penyejat.<span class=\"bi-en\">Step 5: Upon cooling to room temperature, blue rhombic crystals of hydrated copper(II) sulphate (CuSO₄·5H₂O) form in the evaporating dish.</span>");
           showAlert(
-            "💎 <strong>Penghabluran Lengkap!</strong> Hablur rombus biru CuSO₄·5H₂O telah terbentuk. Teruskan ke <strong>Langkah 6: Turaskan, Bilas &amp; Keringkan Hablur</strong>.",
+            "💎 <strong>Penghabluran Lengkap!</strong> Hablur rombus biru CuSO₄·5H₂O telah terbentuk. Teruskan ke <strong>Langkah 6: Turaskan, Bilas &amp; Keringkan Hablur</strong>.<span class=\"bi-en\"><strong>Crystallisation Complete!</strong> Blue rhombic CuSO₄·5H₂O crystals have formed. Proceed to <strong>Step 6: Filter, Rinse &amp; Dry Crystals</strong>.</span>",
             "success"
           );
           renderUI();

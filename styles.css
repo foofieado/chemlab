@@ -5352,3 +5352,204 @@ html.device-mobile .ahc-done-toggle { min-height: 44px; }
 html.device-mobile .master-inline-selects { width: 100%; }
 html.device-mobile .master-inline-selects .select-field,
 html.device-mobile .master-inline-selects #mfResetFiltersBtn { width: 100%; min-width: 0; }
+
+/* ==========================================================================
+   SISTEM TIPOGRAFI DWIBAHASA GAYA KERTAS SPM (BM + ENGLISH ITALIC)
+   ========================================================================== */
+.bi-bm {
+  display: inline;
+}
+
+.bi-en,
+.bi-en-block {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 0.9em;
+  line-height: 1.44;
+  color: inherit;
+  opacity: 0.82;
+  margin-top: 0.14em;
+}
+
+.bi-bm-block {
+  display: block;
+}
+
+.bi-en-block {
+  margin-top: 0.35em;
+  padding-top: 0.28em;
+  border-top: 1px dashed rgba(148, 163, 184, 0.28);
+}
+
+.bi-row {
+  display: block;
+  margin-bottom: 0.38em;
+}
+
+.bi-row:last-child {
+  margin-bottom: 0;
+}
+
+.bi-row > .bi-en {
+  padding-left: 0.85em;
+  margin-top: 0.08em;
+}
+
+.bi-en-inline {
+  font-style: italic;
+  font-weight: 400;
+  opacity: 0.82;
+  font-size: 0.92em;
+}
+
+.bi-sep {
+  opacity: 0.45;
+  font-style: normal;
+  margin: 0 0.08em;
+}
+
+.bi-lbl {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.bi-en-sub {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 0.78em;
+  opacity: 0.82;
+  line-height: 1.18;
+  margin-top: 0.06em;
+}
+
+/* Penyesuaian dalam butang, tab, pil, lencana dan tajuk */
+.chapter-title .bi-en {
+  font-size: 0.68em;
+  font-weight: 500;
+  opacity: 0.86;
+  margin-top: 0.2rem;
+}
+
+.chapter-desc .bi-en {
+  font-size: 0.92em;
+  opacity: 0.84;
+  margin-top: 0.25rem;
+}
+
+.hero-pill .bi-en,
+.hero-pill .bi-en-inline,
+.badge .bi-en,
+.pill .bi-en,
+.tag .bi-en,
+.sp-badge .bi-en {
+  display: inline;
+  font-size: 0.92em;
+  margin-top: 0;
+  margin-left: 0.28em;
+}
+
+.ws-tab-btn .bi-lbl,
+.cms-tab-btn .bi-lbl,
+.subtab-btn .bi-lbl,
+.form-btn .bi-lbl {
+  align-items: center;
+  text-align: center;
+}
+
+.ws-tab-btn .bi-en-sub,
+.subtab-btn .bi-en-sub {
+  font-size: 0.72em;
+}
+
+.hub-mod-pill .hm-text {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.15;
+}
+
+.hub-mod-pill .bi-en-sub {
+  font-size: 0.72em;
+  opacity: 0.78;
+}
+
+.chapter-item .ch-title .bi-en,
+.chapter-btn .bi-en {
+  font-size: 0.82em;
+  margin-top: 0.1rem;
+  opacity: 0.78;
+}
+
+.opt-btn .bi-en,
+.quiz-option .bi-en {
+  font-size: 0.89em;
+  margin-top: 0.14rem;
+}
+
+.note-table th .bi-en,
+.note-table td .bi-en,
+table th .bi-en,
+table td .bi-en {
+  font-size: 0.88em;
+  margin-top: 0.12rem;
+}
+
+.def-box strong .bi-en-inline,
+.tip-box strong .bi-en-inline,
+.info-tile .label .bi-en-inline,
+.worked-box strong .bi-en-inline {
+  font-weight: 500;
+  font-size: 0.92em;
+  margin-left: 0.2em;
+}
+
+.btn .bi-en-inline {
+  font-size: 0.88em;
+}
+
+.mbn-btn small {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.08;
+}
+
+.mbn-btn .bi-en-sub {
+  font-size: 0.74em;
+  margin-top: 0.04rem;
+}
+
+.mob-ch-pill .mcp-title .bi-en {
+  display: inline;
+  margin-left: 0.25rem;
+  font-size: 0.86em;
+}
+
+/* Penyesuaian mod gelap & mod cerah projektor */
+html.dark .bi-en,
+html.dark .bi-en-block,
+html.dark .bi-en-inline,
+html.dark .bi-en-sub {
+  opacity: 0.8;
+}
+
+html:not(.dark) .bi-en,
+html:not(.dark) .bi-en-block,
+html:not(.dark) .bi-en-inline,
+html:not(.dark) .bi-en-sub {
+  opacity: 0.78;
+}
+
+@media (max-width: 768px) {
+  .hub-mod-pill .bi-en-sub {
+    font-size: 0.68em;
+  }
+  .ws-tab-btn .bi-en-sub {
+    font-size: 0.68em;
+  }
+}

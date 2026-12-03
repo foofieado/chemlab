@@ -21,26 +21,33 @@
     nitrat: {
       id: "nitrat",
       name: "Garam Nitrat (NO₃⁻)",
+      nameEn: "Nitrate Salts (NO₃⁻)",
       short: "Nitrat",
+      shortEn: "Nitrate",
       rule: "SEMUA garam nitrat terlarutkan dalam air (ANAK).",
+      ruleEn: "ALL nitrate salts are soluble in water (ANAK mnemonic).",
       accent: "#38bdf8",
       salts: [
         {
           id: "KNO3",
           formula: "KNO₃",
           name: "Kalium nitrat",
+          nameEn: "Potassium nitrate",
           soluble: true,
           hotSoluble: false,
           obsCold: "Pepejal putih KNO₃ melarut sepenuhnya membentuk larutan tidak berwarna yang jernih.",
+          obsColdEn: "White solid KNO₃ dissolves completely to form a clear colourless solution.",
           cat: "Garam Terlarutkan"
         },
         {
           id: "PbNO32",
           formula: "Pb(NO₃)₂",
           name: "Plumbum(II) nitrat",
+          nameEn: "Lead(II) nitrate",
           soluble: true,
           hotSoluble: false,
           obsCold: "Pepejal putih Pb(NO₃)₂ melarut sepenuhnya membentuk larutan tidak berwarna yang jernih.",
+          obsColdEn: "White solid Pb(NO₃)₂ dissolves completely to form a clear colourless solution.",
           cat: "Garam Terlarutkan"
         }
       ]
@@ -48,35 +55,44 @@
     sulfat: {
       id: "sulfat",
       name: "Garam Sulfat (SO₄²⁻)",
+      nameEn: "Sulphate Salts (SO₄²⁻)",
       short: "Sulfat",
+      shortEn: "Sulphate",
       rule: "Semua garam sulfat larut KECUALI PbSO₄, BaSO₄ dan CaSO₄ (PBCa / PBA).",
+      ruleEn: "All sulphate salts are soluble EXCEPT PbSO₄, BaSO₄ and CaSO₄.",
       accent: "#a78bfa",
       salts: [
         {
           id: "MgSO4",
           formula: "MgSO₄",
           name: "Magnesium sulfat",
+          nameEn: "Magnesium sulphate",
           soluble: true,
           hotSoluble: false,
           obsCold: "Pepejal putih MgSO₄ melarut sepenuhnya dalam air suling membentuk larutan jernih.",
+          obsColdEn: "White solid MgSO₄ dissolves completely in distilled water to form a clear solution.",
           cat: "Garam Terlarutkan"
         },
         {
           id: "BaSO4",
           formula: "BaSO₄",
           name: "Barium sulfat",
+          nameEn: "Barium sulphate",
           soluble: false,
           hotSoluble: false,
           obsCold: "Tidak larut — pepejal putih BaSO₄ kekal mendap sebagai baki di dasar tabung uji.",
+          obsColdEn: "Insoluble — white solid BaSO₄ remains settled as residue at the bottom of the test tube.",
           cat: "Garam Tak Terlarutkan"
         },
         {
           id: "PbSO4",
           formula: "PbSO₄",
           name: "Plumbum(II) sulfat",
+          nameEn: "Lead(II) sulphate",
           soluble: false,
           hotSoluble: false,
           obsCold: "Tidak larut — pepejal putih PbSO₄ kekal mendap di dasar tabung uji.",
+          obsColdEn: "Insoluble — white solid PbSO₄ remains settled at the bottom of the test tube.",
           cat: "Garam Tak Terlarutkan"
         }
       ]
@@ -84,36 +100,46 @@
     klorida: {
       id: "klorida",
       name: "Garam Klorida (Cl⁻)",
+      nameEn: "Chloride Salts (Cl⁻)",
       short: "Klorida",
+      shortEn: "Chloride",
       rule: "Semua garam klorida larut KECUALI PbCl₂, AgCl dan Hg₂Cl₂ (PAH). PbCl₂ larut dalam air panas!",
+      ruleEn: "All chloride salts are soluble EXCEPT PbCl₂, AgCl and Hg₂Cl₂. PbCl₂ dissolves in hot water!",
       accent: "#f59e0b",
       salts: [
         {
           id: "NaCl",
           formula: "NaCl",
           name: "Natrium klorida",
+          nameEn: "Sodium chloride",
           soluble: true,
           hotSoluble: false,
           obsCold: "Pepejal putih NaCl melarut sepenuhnya membentuk larutan tidak berwarna yang jernih.",
+          obsColdEn: "White solid NaCl dissolves completely to form a clear colourless solution.",
           cat: "Garam Terlarutkan"
         },
         {
           id: "AgCl",
           formula: "AgCl",
           name: "Argentum klorida",
+          nameEn: "Silver chloride",
           soluble: false,
           hotSoluble: false,
           obsCold: "Tidak larut — mendakan pepejal putih AgCl kekal di dasar tabung uji.",
+          obsColdEn: "Insoluble — white solid precipitate AgCl remains at the bottom of the test tube.",
           cat: "Garam Tak Terlarutkan"
         },
         {
           id: "PbCl2",
           formula: "PbCl₂",
           name: "Plumbum(II) klorida",
+          nameEn: "Lead(II) chloride",
           soluble: false,
           hotSoluble: true,
           obsCold: "Tidak larut dalam air sejuk — mendakan putih PbCl₂ mendap di dasar. Perlu Ujian Air Panas (Langkah 3)!",
+          obsColdEn: "Insoluble in cold water — white precipitate PbCl₂ settles at the bottom. Requires Hot Water Test (Step 3)!",
           obsHot: "Melarut sepenuhnya dalam air panas membentuk larutan jernih, kemudian termendak semula sebagai hablur jarum putih apabila disejukkan!",
+          obsHotEn: "Dissolves completely in hot water to form a clear solution, then re-precipitates as white needle-like crystals upon cooling!",
           cat: "Garam Tak Terlarutkan (Larut dalam air panas)"
         }
       ]
@@ -121,26 +147,33 @@
     karbonat: {
       id: "karbonat",
       name: "Garam Karbonat (CO₃²⁻)",
+      nameEn: "Carbonate Salts (CO₃²⁻)",
       short: "Karbonat",
+      shortEn: "Carbonate",
       rule: "Semua garam karbonat TIDAK larut KECUALI Na₂CO₃, K₂CO₃ dan (NH₄)₂CO₃ (ANAK).",
+      ruleEn: "All carbonate salts are INSOLUBLE EXCEPT Na₂CO₃, K₂CO₃ and (NH₄)₂CO₃.",
       accent: "#10b981",
       salts: [
         {
           id: "Na2CO3",
           formula: "Na₂CO₃",
           name: "Natrium karbonat",
+          nameEn: "Sodium carbonate",
           soluble: true,
           hotSoluble: false,
           obsCold: "Pepejal putih Na₂CO₃ melarut sepenuhnya membentuk larutan tidak berwarna yang jernih.",
+          obsColdEn: "White solid Na₂CO₃ dissolves completely to form a clear colourless solution.",
           cat: "Garam Terlarutkan"
         },
         {
           id: "CaCO3",
           formula: "CaCO₃",
           name: "Kalsium karbonat",
+          nameEn: "Calcium carbonate",
           soluble: false,
           hotSoluble: false,
           obsCold: "Tidak larut — serbuk putih CaCO₃ kekal mendap di dasar tabung uji.",
+          obsColdEn: "Insoluble — white powder CaCO₃ remains settled at the bottom of the test tube.",
           cat: "Garam Tak Terlarutkan"
         }
       ]
@@ -396,7 +429,7 @@
   function mountSaltSolubilityLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="ssl3d-shell"><div class="ssl3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="ssl3d-shell"><div class="ssl3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -411,8 +444,8 @@
       tempC: 28,
       feedback: {
         kind: "info",
-        title: "Langkah 1: Pilih Kumpulan Anion Garam (Nitrat, Sulfat, Klorida, Karbonat)",
-        text: "Pilih salah satu daripada 4 kumpulan garam di atas untuk menguji kesemua 10 garam KSSM dalam air suling."
+        title: "Langkah 1: Pilih Kumpulan Anion Garam (Nitrat, Sulfat, Klorida, Karbonat)<span class=\"bi-en\">Step 1: Choose Salt Anion Family (Nitrate, Sulphate, Chloride, Carbonate)</span>",
+        text: "Pilih salah satu daripada 4 kumpulan garam di atas untuk menguji kesemua 10 garam KSSM dalam air suling.<span class=\"bi-en\">Select one of the 4 salt families above to test all 10 KSSM salts in distilled water.</span>"
       }
     };
 
@@ -420,13 +453,13 @@
       <div class="ssl3d-shell">
         <div class="ssl3d-head">
           <div>
-            <span class="ssl3d-pill">Eksperimen 6.5 • T4 Bab 6 • Simulasi 3D (SP 6.9.1)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Keterlarutan Garam dalam Air (10 Garam KSSM + Ujian Air Panas PbCl₂)</h3>
+            <span class="ssl3d-pill">Eksperimen 6.5 • T4 Bab 6 • Simulasi 3D (SP 6.9.1) <em class="bi-en-inline">Experiment 6.5 • F4 Ch. 6 • 3D Simulation</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Keterlarutan Garam dalam Air (10 Garam KSSM + Ujian Air Panas PbCl₂)<span class="bi-en">Solubility of Salts in Water (10 KSSM Salts + PbCl₂ Hot Water Test)</span></h3>
           </div>
           <div class="ssl3d-cam-bar">
-            <button type="button" class="ssl3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="ssl3d-cam-btn" data-cam="rack">🧪 Zum Rak Tabung Uji</button>
-            <button type="button" class="ssl3d-cam-btn" data-cam="burner">🔥 Zum Penunu Bunsen</button>
+            <button type="button" class="ssl3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="ssl3d-cam-btn" data-cam="rack">🧪 Zum Rak Tabung Uji <em class="bi-en-inline">Zoom Test Tube Rack</em></button>
+            <button type="button" class="ssl3d-cam-btn" data-cam="burner">🔥 Zum Penunu Bunsen <em class="bi-en-inline">Zoom Bunsen Burner</em></button>
           </div>
         </div>
 
@@ -436,10 +469,10 @@
           <div class="ssl3d-stage" id="ssl3dStage">
             <div class="ssl3d-badge-left" id="ssl3dLeftBadge"></div>
             <div class="ssl3d-hud">
-              <div style="font-size:0.62rem;color:#7dd3fc;font-weight:800;" id="ssl3dHudK">STATUS UJIAN</div>
-              <div id="ssl3dHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Sedia (28 °C)</div>
+              <div style="font-size:0.62rem;color:#7dd3fc;font-weight:800;" id="ssl3dHudK">STATUS UJIAN / TEST STATUS</div>
+              <div id="ssl3dHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Sedia / Ready (28 °C)</div>
             </div>
-            <div class="ssl3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Tambah 5.0 cm³ air suling &amp; kacau bagi semua 4 keluarga garam + uji PbCl₂ dalam air panas</div>
+            <div class="ssl3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Tambah 5.0 cm³ air suling &amp; kacau bagi semua 4 keluarga garam + uji PbCl₂ dalam air panas <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Add 5.0 cm³ distilled water &amp; stir all 4 salt families + test PbCl₂ in hot water</em></div>
           </div>
 
           <div class="ssl3d-panel">
@@ -447,8 +480,8 @@
             <div id="ssl3dFeedback"></div>
             <div class="ssl3d-card" id="ssl3dActionCard"></div>
             <div class="ssl3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.75rem;color:#cbd5e1;">Set semula semua ujian garam</span>
-              <button type="button" id="ssl3dResetBtn" class="ssl3d-btn ssl3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.75rem;color:#cbd5e1;">Set semula semua ujian garam <em class="bi-en-inline">Reset all salt tests</em></span>
+              <button type="button" id="ssl3dResetBtn" class="ssl3d-btn ssl3d-btn-ghost">🔄 <span>Set Semula <em class="bi-en-inline">Reset</em></span></button>
             </div>
           </div>
         </div>
@@ -517,7 +550,7 @@
       return new THREE.Vector3(-0.35 + rack.slotX[idx], 0.14, 0.0);
     }
 
-    const washBottle = APP.createWashBottle("Air Suling");
+    const washBottle = APP.createWashBottle("Air Suling / Distilled Water");
     const wbHomePos = new THREE.Vector3(-2.45, 0.0, 0.25);
     const wbTargetPos = new THREE.Vector3();
     washBottle.group.position.copy(wbHomePos);
@@ -537,12 +570,12 @@
     scene.add(burner.group);
 
     // ======================== CRISP 512px 3D STATION LABELS ========================
-    const lblWash = APP.createLabelSign("Botol Pencuci", "Air Suling (H₂O)", { width: 1.24, height: 0.34, borderColor: "#38bdf8" });
+    const lblWash = APP.createLabelSign("Botol Pencuci / Wash Bottle", "Air Suling / Distilled Water (H₂O)", { width: 1.24, height: 0.34, borderColor: "#38bdf8" });
     lblWash.mesh.position.set(-2.45, 0.18, 1.08);
     lblWash.mesh.rotation.x = -0.26;
     scene.add(lblWash.mesh);
 
-    const lblBurner = APP.createLabelSign("Penunu Bunsen", "Ujian Panas PbCl₂", { width: 1.32, height: 0.34, borderColor: "#fb923c" });
+    const lblBurner = APP.createLabelSign("Penunu Bunsen / Bunsen Burner", "Ujian Panas / Hot Test PbCl₂", { width: 1.32, height: 0.34, borderColor: "#fb923c" });
     lblBurner.mesh.position.set(1.95, 0.18, 0.88);
     lblBurner.mesh.rotation.x = -0.26;
     scene.add(lblBurner.mesh);
@@ -640,20 +673,20 @@
       if (!tested) {
         state.feedback = {
           kind: "info",
-          title: `Langkah 2 (${fam.name}): Tambah 5.0 cm³ Air Suling & Kacau`,
-          text: `Sampel pepejal putih (${fam.salts.map((s) => s.formula).join(", ")}) sedia dalam rak. Klik butang untuk menambah 5.0 cm³ air suling dan mengacau dengan rod kaca.`
+          title: `Langkah 2 (${fam.name}): Tambah 5.0 cm³ Air Suling & Kacau<span class="bi-en">Step 2 (${fam.nameEn}): Add 5.0 cm³ Distilled Water & Stir</span>`,
+          text: `Sampel pepejal putih (${fam.salts.map((s) => s.formula).join(", ")}) sedia dalam rak. Klik butang untuk menambah 5.0 cm³ air suling dan mengacau dengan rod kaca.<span class="bi-en">White solid samples (${fam.salts.map((s) => s.formula).join(", ")}) are ready on the rack. Click the button to add 5.0 cm³ distilled water and stir with a glass rod.</span>`
         };
       } else if (fid === "klorida" && !state.pbcl2HotDone) {
         state.feedback = {
           kind: "warn",
-          title: "Langkah 3 (Ujian Khas Air Panas): Panaskan Tabung Uji PbCl₂!",
-          text: "PbCl₂ kekal mendap putih dalam air sejuk. Klik butang Panaskan PbCl₂ di atas Penunu Bunsen untuk memerhatikan sifat uniknya dalam air panas dan semasa disejukkan."
+          title: "Langkah 3 (Ujian Khas Air Panas): Panaskan Tabung Uji PbCl₂!<span class=\"bi-en\">Step 3 (Special Hot Water Test): Heat the PbCl₂ Test Tube!</span>",
+          text: "PbCl₂ kekal mendap putih dalam air sejuk. Klik butang Panaskan PbCl₂ di atas Penunu Bunsen untuk memerhatikan sifat uniknya dalam air panas dan semasa disejukkan.<span class=\"bi-en\">PbCl₂ remains as a white precipitate in cold water. Click the Heat PbCl₂ button over the Bunsen Burner to observe its unique property in hot water and upon cooling.</span>"
         };
       } else {
         state.feedback = {
           kind: "success",
-          title: `Keputusan ${fam.name} Direkodkan`,
-          text: fam.rule
+          title: `Keputusan ${fam.name} Direkodkan<span class="bi-en">${fam.nameEn} Results Recorded</span>`,
+          text: `${fam.rule}<span class="bi-en">${fam.ruleEn}</span>`
         };
       }
       renderUI();
@@ -667,8 +700,8 @@
       setCameraPreset("rack");
       state.feedback = {
         kind: "info",
-        title: `Menambah 5.0 cm³ Air Suling & Mengacau (${fam.short})...`,
-        text: "Memerhatikan sama ada garam melarut sepenuhnya menjadi larutan jernih atau kekal mendap sebagai baki putih di dasar tabung uji."
+        title: `Menambah 5.0 cm³ Air Suling & Mengacau (${fam.short})...<span class="bi-en">Adding 5.0 cm³ Distilled Water & Stirring (${fam.shortEn})...</span>`,
+        text: "Memerhatikan sama ada garam melarut sepenuhnya menjadi larutan jernih atau kekal mendap sebagai baki putih di dasar tabung uji.<span class=\"bi-en\">Observing whether the salt dissolves completely to form a clear solution or remains settled as a white residue at the bottom of the test tube.</span>"
       };
       renderUI();
     }
@@ -690,8 +723,8 @@
       setCameraPreset("burner");
       state.feedback = {
         kind: "warn",
-        title: "Langkah 3: Memanaskan Mendakan Putih PbCl₂ atas Penunu Bunsen...",
-        text: "Perhatikan mendakan putih PbCl₂ melarut apabila air menjadi panas (~95 °C), kemudian termendak semula sebagai hablur putih apabila disejukkan!"
+        title: "Langkah 3: Memanaskan Mendakan Putih PbCl₂ atas Penunu Bunsen...<span class=\"bi-en\">Step 3: Heating White Precipitate PbCl₂ over the Bunsen Burner...</span>",
+        text: "Perhatikan mendakan putih PbCl₂ melarut apabila air menjadi panas (~95 °C), kemudian termendak semula sebagai hablur putih apabila disejukkan!<span class=\"bi-en\">Observe the white PbCl₂ precipitate dissolving as the water gets hot (~95 °C), then re-precipitating as white crystals upon cooling!</span>"
       };
       renderUI();
     }
@@ -707,8 +740,8 @@
       setCameraPreset("overview");
       state.feedback = {
         kind: "info",
-        title: "Langkah 1: Pilih Kumpulan Anion Garam",
-        text: "Semua ujian telah diset semula. Mulakan dengan kumpulan Nitrat atau mana-mana kumpulan garam."
+        title: "Langkah 1: Pilih Kumpulan Anion Garam<span class=\"bi-en\">Step 1: Choose Salt Anion Family</span>",
+        text: "Semua ujian telah diset semula. Mulakan dengan kumpulan Nitrat atau mana-mana kumpulan garam.<span class=\"bi-en\">All tests have been reset. Start with the Nitrate family or any salt family.</span>"
       };
       renderUI();
     }
@@ -726,7 +759,7 @@
         const partial = !!state.testedFamilies[fid] && fid === "klorida" && !state.pbcl2HotDone;
         return `
           <button type="button" class="ssl3d-fam-btn ${state.familyId === fid ? "active" : ""} ${done ? "done" : ""}" data-fam="${fid}">
-            <span>${f.short} ${done ? "✅" : partial ? "🔥" : ""}</span>
+            <span>${f.short} <em class="bi-en-inline">${f.shortEn}</em> ${done ? "✅" : partial ? "🔥" : ""}</span>
             <span class="ssl3d-fam-sub">${f.salts.map((s) => s.formula).join(" • ")}</span>
           </button>
         `;
@@ -737,8 +770,8 @@
       });
 
       leftBadge.innerHTML = `
-        <div style="font-weight:800;color:#f8fafc;">${fam.name}</div>
-        <div style="font-size:0.67rem;color:#7dd3fc;">Kemajuan: ${testedCount}/10 garam diuji ${state.pbcl2HotDone ? "• Ujian Panas PbCl₂ ✅" : ""}</div>
+        <div style="font-weight:800;color:#f8fafc;">${fam.name} <em class="bi-en-inline">${fam.nameEn}</em></div>
+        <div style="font-size:0.67rem;color:#7dd3fc;">Kemajuan: ${testedCount}/10 garam diuji ${state.pbcl2HotDone ? "• Ujian Panas PbCl₂ ✅" : ""} <em class="bi-en-inline">Progress: ${testedCount}/10 salts tested ${state.pbcl2HotDone ? "• PbCl₂ Hot Test ✅" : ""}</em></div>
       `;
 
       const l1 = "done";
@@ -746,10 +779,10 @@
       const l3 = state.pbcl2HotDone ? "done" : (state.testedFamilies.klorida ? "active" : "");
       const l4 = testedCount === 10 && state.pbcl2HotDone ? "done" : (testedCount > 0 ? "active" : "");
       stepTags.innerHTML = `
-        <div class="ssl3d-step-tag ${l1}">L1: Pilih Anion</div>
-        <div class="ssl3d-step-tag ${l2}">L2: Air &amp; Kacau</div>
-        <div class="ssl3d-step-tag ${l3}">L3: Panas PbCl₂</div>
-        <div class="ssl3d-step-tag ${l4}">L4: Jadual</div>
+        <div class="ssl3d-step-tag ${l1}">L1: Pilih Anion <em class="bi-en-inline">S1: Choose Anion</em></div>
+        <div class="ssl3d-step-tag ${l2}">L2: Air &amp; Kacau <em class="bi-en-inline">S2: Water &amp; Stir</em></div>
+        <div class="ssl3d-step-tag ${l3}">L3: Panas PbCl₂ <em class="bi-en-inline">S3: Heat PbCl₂</em></div>
+        <div class="ssl3d-step-tag ${l4}">L4: Jadual <em class="bi-en-inline">S4: Table</em></div>
       `;
 
       feedbackSlot.innerHTML = `
@@ -763,14 +796,14 @@
       const showHotBtn = fam.id === "klorida" && famTested;
 
       actionCard.innerHTML = `
-        <h4>Prosedur Ujian: ${fam.name}</h4>
+        <h4>Prosedur Ujian: ${fam.name}<span class="bi-en">Test Procedure: ${fam.nameEn}</span></h4>
         <div class="ssl3d-btn-stack">
           <button type="button" id="ssl3dBtnStir" class="ssl3d-btn ${famTested ? "ssl3d-btn-primary" : "ssl3d-btn-blue"}" ${busy || famTested ? "disabled" : ""}>
-            ${famTested ? "✅" : "💧"} Langkah 2: Tambah 5.0 cm³ Air Suling &amp; Kacau Rod Kaca
+            <span>${famTested ? "✅" : "💧"} Langkah 2: Tambah 5.0 cm³ Air Suling &amp; Kacau Rod Kaca <em class="bi-en-inline">Step 2: Add 5.0 cm³ Distilled Water &amp; Stir with Glass Rod</em></span>
           </button>
           ${showHotBtn ? `
             <button type="button" id="ssl3dBtnHot" class="ssl3d-btn ${state.pbcl2HotDone ? "ssl3d-btn-primary" : "ssl3d-btn-flame"}" ${busy ? "disabled" : ""}>
-              ${state.pbcl2HotDone ? "🔁 Ulang Ujian Air Panas & Penyejukan PbCl₂" : "🔥 Langkah 3: Panaskan Mendakan PbCl₂ (Ujian Air Panas)"}
+              ${state.pbcl2HotDone ? "<span>🔁 Ulang Ujian Air Panas &amp; Penyejukan PbCl₂ <em class=\"bi-en-inline\">Repeat PbCl₂ Hot Water &amp; Cooling Test</em></span>" : "<span>🔥 Langkah 3: Panaskan Mendakan PbCl₂ (Ujian Air Panas) <em class=\"bi-en-inline\">Step 3: Heat PbCl₂ Precipitate (Hot Water Test)</em></span>"}
             </button>
           ` : ""}
         </div>
@@ -778,21 +811,21 @@
           <ul class="ssl3d-obs-list">
             ${fam.salts.map((s) => `
               <li>
-                <strong>${s.formula} (${s.name}):</strong>
+                <strong>${s.formula} (${s.name} <em class="bi-en-inline">${s.nameEn}</em>):</strong>
                 ${s.soluble
-                  ? `<span class="ssl3d-tag-sol">Terlarutkan</span>`
+                  ? `<span class="ssl3d-tag-sol">Terlarutkan <em class="bi-en-inline">Soluble</em></span>`
                   : (s.hotSoluble
-                      ? `<span class="ssl3d-tag-hot">Larut Air Panas Sahaja</span>`
-                      : `<span class="ssl3d-tag-insol">Tak Terlarutkan</span>`)}
-                <div style="margin-top:3px;color:#cbd5e1;">${s.hotSoluble && state.pbcl2HotDone ? s.obsHot : s.obsCold}</div>
+                      ? `<span class="ssl3d-tag-hot">Larut Air Panas Sahaja <em class="bi-en-inline">Soluble in Hot Water Only</em></span>`
+                      : `<span class="ssl3d-tag-insol">Tak Terlarutkan <em class="bi-en-inline">Insoluble</em></span>`)}
+                <div style="margin-top:3px;color:#cbd5e1;">${s.hotSoluble && state.pbcl2HotDone ? `${s.obsHot}<span class="bi-en">${s.obsHotEn}</span>` : `${s.obsCold}<span class="bi-en">${s.obsColdEn}</span>`}</div>
               </li>
             `).join("")}
           </ul>
-        ` : `<p style="margin-top:8px;">Tambahkan 5.0 cm³ air suling ke dalam setiap tabung uji berisi pepejal garam ${fam.short.toLowerCase()} dan kacau dengan rod kaca.</p>`}
+        ` : `<p style="margin-top:8px;">Tambahkan 5.0 cm³ air suling ke dalam setiap tabung uji berisi pepejal garam ${fam.short.toLowerCase()} dan kacau dengan rod kaca.<span class="bi-en">Add 5.0 cm³ of distilled water into each test tube containing solid ${fam.shortEn.toLowerCase()} salt and stir with a glass rod.</span></p>`}
         ${famTested && (fam.id !== "klorida" || state.pbcl2HotDone) && nextUntestedFam ? `
           <div class="ssl3d-btn-stack">
             <button type="button" id="ssl3dNextFam" class="ssl3d-btn ssl3d-btn-blue">
-              ➡️ Uji Kumpulan Seterusnya: ${FAMILIES[nextUntestedFam].name}
+              <span>➡️ Uji Kumpulan Seterusnya: ${FAMILIES[nextUntestedFam].name} <em class="bi-en-inline">Test Next Family: ${FAMILIES[nextUntestedFam].nameEn}</em></span>
             </button>
           </div>
         ` : ""}
@@ -810,17 +843,18 @@
           const done = !!state.testedSalts[s.id];
           const isPbCl2Hot = s.id === "PbCl2" && state.pbcl2HotDone;
           const badge = !done
-            ? `<em>Belum diuji</em>`
+            ? `<em>Belum diuji <em class="bi-en-inline">Not tested</em></em>`
             : s.soluble
-              ? `<span class="ssl3d-tag-sol">Garam Terlarutkan</span>`
+              ? `<span class="ssl3d-tag-sol">Garam Terlarutkan <em class="bi-en-inline">Soluble Salt</em></span>`
               : s.hotSoluble
-                ? `<span class="ssl3d-tag-hot">Tak Terlarutkan (Sejuk) • Larut Air Panas</span>`
-                : `<span class="ssl3d-tag-insol">Garam Tak Terlarutkan</span>`;
+                ? `<span class="ssl3d-tag-hot">Tak Terlarutkan (Sejuk) • Larut Air Panas <em class="bi-en-inline">Insoluble (Cold) • Soluble in Hot Water</em></span>`
+                : `<span class="ssl3d-tag-insol">Garam Tak Terlarutkan <em class="bi-en-inline">Insoluble Salt</em></span>`;
+          const famObj = FAMILIES[s.familyId];
           return `
             <tr style="${done ? "" : "opacity:0.45;"}">
-              <td><strong>${s.formula}</strong><br/><span style="font-size:0.67rem;color:#94a3b8;">${s.name}</span></td>
-              <td>${s.familyName}</td>
-              <td>${done ? (isPbCl2Hot ? s.obsHot : s.obsCold) : "<em>—</em>"}</td>
+              <td><strong>${s.formula}</strong><br/><span style="font-size:0.67rem;color:#94a3b8;">${s.name} <em class="bi-en-inline">${s.nameEn}</em></span></td>
+              <td>${s.familyName}<span class="bi-en">${famObj.shortEn}</span></td>
+              <td>${done ? (isPbCl2Hot ? `${s.obsHot}<span class="bi-en">${s.obsHotEn}</span>` : `${s.obsCold}<span class="bi-en">${s.obsColdEn}</span>`) : "<em>—</em>"}</td>
               <td>${badge}</td>
             </tr>
           `;
@@ -828,29 +862,29 @@
 
         summarySlot.innerHTML = `
           <div class="ssl3d-summary">
-            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Langkah 4: Jadual Pengelasan Keterlarutan Garam dalam Air (${testedCount}/10 Garam)</strong>
+            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Langkah 4: Jadual Pengelasan Keterlarutan Garam dalam Air (${testedCount}/10 Garam)<span class="bi-en">Step 4: Classification Table of Salt Solubility in Water (${testedCount}/10 Salts)</span></strong>
             <div class="ssl3d-mnem-grid">
               <div class="ssl3d-mnem-box" style="border-color:rgba(16,185,129,0.5);">
-                <strong style="color:#6ee7b7;">✅ Mnemonik ANAK (Sentiasa Larut)</strong><br/>
-                Semua garam <strong>A</strong>mmonium (NH₄⁺), <strong>N</strong>atrium (Na⁺), <strong>A</strong>sid/Nitrat (NO₃⁻), dan <strong>K</strong>alium (K⁺) adalah <strong>terlarutkan</strong> dalam air (termasuk Na₂CO₃, K₂CO₃, (NH₄)₂CO₃).
+                <strong style="color:#6ee7b7;">✅ Mnemonik ANAK (Sentiasa Larut) <em class="bi-en-inline">ANAK Mnemonic (Always Soluble)</em></strong><br/>
+                Semua garam <strong>A</strong>mmonium (NH₄⁺), <strong>N</strong>atrium (Na⁺), <strong>A</strong>sid/Nitrat (NO₃⁻), dan <strong>K</strong>alium (K⁺) adalah <strong>terlarutkan</strong> dalam air (termasuk Na₂CO₃, K₂CO₃, (NH₄)₂CO₃).<span class="bi-en">All <strong>A</strong>mmonium (NH₄⁺), Sodium (<strong>N</strong>a⁺), Nitrate (NO₃⁻), and Potassium (<strong>K</strong>⁺) salts are <strong>soluble</strong> in water (including Na₂CO₃, K₂CO₃, (NH₄)₂CO₃).</span>
               </div>
               <div class="ssl3d-mnem-box" style="border-color:rgba(245,158,11,0.5);">
-                <strong style="color:#fde68a;">⚠️ Mnemonik PAH (Klorida Tak Larut)</strong><br/>
+                <strong style="color:#fde68a;">⚠️ Mnemonik PAH (Klorida Tak Larut) <em class="bi-en-inline">PAH Mnemonic (Insoluble Chlorides)</em></strong><br/>
                 Semua klorida larut KECUALI <strong>P</strong>bCl₂, <strong>A</strong>gCl, <strong>H</strong>g₂Cl₂.<br/>
-                <em>Nota Khas KSSM:</em> <strong>PbCl₂</strong> (putih) &amp; <strong>PbI₂</strong> (kuning) <strong>melarut dalam air panas dan termendak semula apabila disejukkan!</strong>
+                <em>Nota Khas KSSM:</em> <strong>PbCl₂</strong> (putih) &amp; <strong>PbI₂</strong> (kuning) <strong>melarut dalam air panas dan termendak semula apabila disejukkan!</strong><span class="bi-en">All chlorides are soluble EXCEPT <strong>P</strong>bCl₂, <strong>A</strong>gCl, <strong>H</strong>g₂Cl₂. <em>KSSM Special Note:</em> <strong>PbCl₂</strong> (white) &amp; <strong>PbI₂</strong> (yellow) <strong>dissolve in hot water and re-precipitate upon cooling!</strong></span>
               </div>
               <div class="ssl3d-mnem-box" style="border-color:rgba(167,139,250,0.5);">
-                <strong style="color:#ddd6fe;">⚠️ Mnemonik PBA / PBCa (Sulfat Tak Larut)</strong><br/>
-                Semua sulfat larut KECUALI <strong>P</strong>bSO₄, <strong>B</strong>aSO₄, dan <strong>Ca</strong>SO₄ (sedikit larut). Semua karbonat tidak larut kecuali Na₂CO₃, K₂CO₃, (NH₄)₂CO₃.
+                <strong style="color:#ddd6fe;">⚠️ Mnemonik PBA / PBCa (Sulfat Tak Larut) <em class="bi-en-inline">PBA / PBCa Mnemonic (Insoluble Sulphates)</em></strong><br/>
+                Semua sulfat larut KECUALI <strong>P</strong>bSO₄, <strong>B</strong>aSO₄, dan <strong>Ca</strong>SO₄ (sedikit larut). Semua karbonat tidak larut kecuali Na₂CO₃, K₂CO₃, (NH₄)₂CO₃.<span class="bi-en">All sulphates are soluble EXCEPT <strong>P</strong>bSO₄, <strong>B</strong>aSO₄, and <strong>Ca</strong>SO₄ (slightly soluble). All carbonates are insoluble except Na₂CO₃, K₂CO₃, (NH₄)₂CO₃.</span>
               </div>
             </div>
             <table class="ssl3d-table">
               <thead>
                 <tr>
-                  <th>Garam</th>
-                  <th>Kumpulan Anion</th>
-                  <th>Pemerhatian dalam Air Suling (5.0 cm³)</th>
-                  <th>Pengelasan Keterlarutan</th>
+                  <th>Garam<span class="bi-en">Salt</span></th>
+                  <th>Kumpulan Anion<span class="bi-en">Anion Family</span></th>
+                  <th>Pemerhatian dalam Air Suling (5.0 cm³)<span class="bi-en">Observation in Distilled Water (5.0 cm³)</span></th>
+                  <th>Pengelasan Keterlarutan<span class="bi-en">Solubility Classification</span></th>
                 </tr>
               </thead>
               <tbody>${rows}</tbody>
@@ -898,8 +932,8 @@
             if (i < idx) tubes[i].setWaterFraction(1.0);
             else if (i === idx) tubes[i].setWaterFraction(Math.min(1, localK * 1.15));
           }
-          hudK.textContent = "LANGKAH 2 • AIR SULING";
-          hudV.textContent = `Isi 5.0 cm³ (${fam.salts[idx].formula})`;
+          hudK.textContent = "LANGKAH 2 • AIR SULING / STEP 2 • DISTILLED WATER";
+          hudV.textContent = `Isi / Fill 5.0 cm³ (${fam.salts[idx].formula})`;
         } else if (p < 0.92) {
           washBottle.setSpraying(false);
           washBottle.group.position.lerp(wbHomePos, 0.18);
@@ -939,7 +973,7 @@
               }
             }
           }
-          hudK.textContent = "MENGACAU ROD KACA";
+          hudK.textContent = "MENGACAU ROD KACA / STIRRING GLASS ROD";
           hudV.textContent = fam.salts[idx].formula;
         } else {
           // Angkat rod kaca ke y = 2.18 dahulu sebelum memutar mendatar dan kembali ke belakang rak
@@ -974,14 +1008,14 @@
             if (fam.id === "klorida" && !state.pbcl2HotDone) {
               state.feedback = {
                 kind: "warn",
-                title: "Keputusan Klorida (Air Sejuk): NaCl Larut; AgCl & PbCl₂ Tak Larut!",
-                text: "Sekarang jalankan Langkah 3 (Ujian Khas Air Panas) pada tabung uji PbCl₂ menggunakan Penunu Bunsen untuk melihat sifat unik PbCl₂."
+                title: "Keputusan Klorida (Air Sejuk): NaCl Larut; AgCl & PbCl₂ Tak Larut!<span class=\"bi-en\">Chloride Results (Cold Water): NaCl Soluble; AgCl & PbCl₂ Insoluble!</span>",
+                text: "Sekarang jalankan Langkah 3 (Ujian Khas Air Panas) pada tabung uji PbCl₂ menggunakan Penunu Bunsen untuk melihat sifat unik PbCl₂.<span class=\"bi-en\">Now run Step 3 (Special Hot Water Test) on the PbCl₂ test tube using the Bunsen Burner to observe the unique property of PbCl₂.</span>"
               };
             } else {
               state.feedback = {
                 kind: "success",
-                title: `Selesai Menguji ${fam.name}!`,
-                text: `${fam.rule} Jadual pengelasan Langkah 4 di bawah telah dikemas kini secara automatik.`
+                title: `Selesai Menguji ${fam.name}!<span class="bi-en">Finished Testing ${fam.nameEn}!</span>`,
+                text: `${fam.rule} Jadual pengelasan Langkah 4 di bawah telah dikemas kini secara automatik.<span class="bi-en">${fam.ruleEn} The Step 4 classification table below has been automatically updated.</span>`
               };
             }
             renderUI();
@@ -1004,8 +1038,8 @@
           pbTube.pivot.position.y += Math.sin(k * Math.PI) * 1.48;
           pbTube.pivot.rotation.z = -k * 0.24;
           state.tempC = 28 + k * 14;
-          hudK.textContent = "UJIAN AIR PANAS • PbCl₂";
-          hudV.textContent = `Memanaskan (${Math.round(state.tempC)} °C)`;
+          hudK.textContent = "UJIAN AIR PANAS / HOT WATER TEST • PbCl₂";
+          hudV.textContent = `Memanaskan / Heating (${Math.round(state.tempC)} °C)`;
         } else if (p < 0.48) {
           // Pemanasan: suhu naik 42 -> 95 °C, mendakan putih PbCl₂ melarut sepenuhnya!
           const k = (p - 0.14) / 0.34;
@@ -1019,8 +1053,8 @@
           pbTube.setSolidFraction(Math.max(0, 1 - k * 1.12));
           pbTube.setCloudiness(0.14 * (1 - k));
           pbTube.setFlakes(k < 0.72 ? "swirl" : "none", k, elapsed);
-          hudK.textContent = "PbCl₂ MELARUT DALAM AIR PANAS!";
-          hudV.textContent = `${Math.round(state.tempC)} °C (Jernih)`;
+          hudK.textContent = "PbCl₂ MELARUT / DISSOLVES IN HOT WATER!";
+          hudV.textContent = `${Math.round(state.tempC)} °C (Jernih / Clear)`;
         } else if (p < 0.62) {
           // Padamkan api & kembalikan tabung PbCl₂ jernih ke rak untuk disejukkan
           burner.setLit(false);
@@ -1036,7 +1070,7 @@
           pbTube.setCloudiness(0);
           pbTube.setFlakes("none", 0, elapsed);
           state.tempC = 95 - k * 15;
-          hudK.textContent = "MENYEJUKKAN LARUTAN PbCl₂";
+          hudK.textContent = "MENYEJUKKAN / COOLING PbCl₂ SOLUTION";
           hudV.textContent = `${Math.round(state.tempC)} °C`;
         } else if (p < 1.0) {
           // Penyejukan: suhu turun 80 -> 28 °C, hablur putih PbCl₂ termendak semula seperti salji!
@@ -1047,8 +1081,8 @@
           pbTube.setSolidFraction(Math.min(1, k * 1.08));
           pbTube.setCloudiness(Math.sin(k * Math.PI) * 0.45 + k * 0.14);
           pbTube.setFlakes(k < 0.92 ? "snowfall" : "none", k, elapsed);
-          hudK.textContent = "TERMENDAK SEMULA (SEJUK)!";
-          hudV.textContent = `${Math.round(state.tempC)} °C (Hablur PbCl₂)`;
+          hudK.textContent = "TERMENDAK SEMULA / RE-PRECIPITATES (SEJUK / COLD)!";
+          hudV.textContent = `${Math.round(state.tempC)} °C (Hablur / Crystals PbCl₂)`;
         }
 
         if (p >= 1) {
@@ -1063,16 +1097,16 @@
           pbTube.setFlakes("none", 0, elapsed);
           state.feedback = {
             kind: "success",
-            title: "Ujian Khas PbCl₂ Selesai: Larut dalam Air Panas, Termendak Semula Apabila Sejuk!",
-            text: "PbCl₂(p) melarut sepenuhnya apabila dipanaskan (~95 °C) dan termendak semula sebagai hablur jarum putih apabila disejukkan. Nota SPM: PbI₂ (mendakan kuning) juga mempunyai sifat unik yang sama!"
+            title: "Ujian Khas PbCl₂ Selesai: Larut dalam Air Panas, Termendak Semula Apabila Sejuk!<span class=\"bi-en\">Special PbCl₂ Test Complete: Dissolves in Hot Water, Re-precipitates When Cold!</span>",
+            text: "PbCl₂(p) melarut sepenuhnya apabila dipanaskan (~95 °C) dan termendak semula sebagai hablur jarum putih apabila disejukkan. Nota SPM: PbI₂ (mendakan kuning) juga mempunyai sifat unik yang sama!<span class=\"bi-en\">PbCl₂(s) dissolves completely when heated (~95 °C) and re-precipitates as white needle-like crystals upon cooling. SPM Note: PbI₂ (yellow precipitate) shares this same unique property!</span>"
           };
           renderUI();
         }
       }
 
       if (state.activeAnim === "none") {
-        hudK.textContent = `KELUARGA ${fam.short.toUpperCase()}`;
-        hudV.textContent = state.testedFamilies[fam.id] ? `Selesai (${Math.round(state.tempC)} °C)` : `Sedia (${Math.round(state.tempC)} °C)`;
+        hudK.textContent = `KELUARGA ${fam.short.toUpperCase()} / ${fam.shortEn.toUpperCase()} FAMILY`;
+        hudV.textContent = state.testedFamilies[fam.id] ? `Selesai / Done (${Math.round(state.tempC)} °C)` : `Sedia / Ready (${Math.round(state.tempC)} °C)`;
       }
 
       if (camLerp) {

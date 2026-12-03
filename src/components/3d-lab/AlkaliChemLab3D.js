@@ -20,32 +20,47 @@
     acid: {
       id: "acid",
       code: "Tindak Balas 1",
+      codeEn: "Reaction 1",
       title: "Alkali + Asid (20.0 cm³ NaOH 1.0 mol dm⁻³ + Asid Benzoik)",
+      titleEn: "Alkali + Acid (20.0 cm³ 1.0 mol dm⁻³ NaOH + Benzoic Acid)",
       generalEq: "Alkali + Asid → Garam + Air",
+      generalEqEn: "Alkali + Acid → Salt + Water",
       chemEq: "NaOH(ak) + C₆H₅COOH(p) → C₆H₅COONa(ak) + H₂O(ce)",
       ionicEq: "C₆H₅COOH(p) + OH⁻(ak) → C₆H₅COO⁻(ak) + H₂O(ce)",
       obs: "Pepejal putih asid benzoik yang tidak larut dalam air melarut sepenuhnya apabila digoncang dengan 20.0 cm³ larutan NaOH 1.0 mol dm⁻³ membentuk larutan tidak berwarna natrium benzoat. (Aktiviti A: Turas lebihan asid benzoik, sejatkan hingga tepu dan sejukkan untuk menghablurkan hablur putih natrium benzoat.)",
-      testSummary: "Peneutralan menghasilkan larutan natrium benzoat tidak berwarna & air (boleh disejatkan & dihablurkan)."
+      obsEn: "White solid benzoic acid, which is insoluble in water, dissolves completely when shaken with 20.0 cm³ of 1.0 mol dm⁻³ NaOH solution to form a colourless sodium benzoate solution. (Activity A: Filter excess benzoic acid, evaporate until saturated and cool to crystallise white sodium benzoate crystals.)",
+      testSummary: "Peneutralan menghasilkan larutan natrium benzoat tidak berwarna & air (boleh disejatkan & dihablurkan).",
+      testSummaryEn: "Neutralisation produces colourless sodium benzoate solution & water (can be evaporated & crystallised)."
     },
     ammonium: {
       id: "ammonium",
       code: "Tindak Balas 2",
+      codeEn: "Reaction 2",
       title: "Alkali + Garam Ammonium (5.0 cm³ NaOH 1.0 mol dm⁻³ + NH₄Cl)",
+      titleEn: "Alkali + Ammonium Salt (5.0 cm³ 1.0 mol dm⁻³ NaOH + NH₄Cl)",
       generalEq: "Alkali + Garam Ammonium —(Δ)→ Garam + Air + Gas Ammonia",
+      generalEqEn: "Alkali + Ammonium Salt —(Δ)→ Salt + Water + Ammonia Gas",
       chemEq: "NaOH(ak) + NH₄Cl(p) → NaCl(ak) + H₂O(ce) + NH₃(g)",
       ionicEq: "NH₄⁺(ak) + OH⁻(ak) → NH₃(g) + H₂O(ce)",
       obs: "Apabila 5.0 cm³ NaOH 1.0 mol dm⁻³ dan NH₄Cl dipanaskan perlahan, gas tidak berwarna berbau sengit (ammonia, NH₃) dibebaskan dan menukarkan kertas litmus merah lembap di mulut tabung uji menjadi BIRU.",
-      testSummary: "Kertas litmus merah lembap → BIRU (mengesahkan gas ammonia, NH₃)."
+      obsEn: "When 5.0 cm³ of 1.0 mol dm⁻³ NaOH and NH₄Cl are gently heated, a colourless gas with a pungent smell (ammonia, NH₃) is released and turns moist red litmus paper at the mouth of the test tube BLUE.",
+      testSummary: "Kertas litmus merah lembap → BIRU (mengesahkan gas ammonia, NH₃).",
+      testSummaryEn: "Moist red litmus paper → BLUE (confirms ammonia gas, NH₃)."
     },
     metalIon: {
       id: "metalIon",
       code: "Tindak Balas 3",
+      codeEn: "Reaction 3",
       title: "Alkali + Ion Logam (5.0 cm³ NaOH 1.0 mol dm⁻³ + CuSO₄ & FeSO₄)",
+      titleEn: "Alkali + Metal Ion (5.0 cm³ 1.0 mol dm⁻³ NaOH + CuSO₄ & FeSO₄)",
       generalEq: "Alkali + Ion Logam → Hidroksida Logam Tak Terlarutkan (Mendakan) + Kation Alkali",
+      generalEqEn: "Alkali + Metal Ion → Insoluble Metal Hydroxide (Precipitate) + Alkali Cation",
       chemEq: "2NaOH + CuSO₄ → Cu(OH)₂(p) + Na₂SO₄  |  2NaOH + FeSO₄ → Fe(OH)₂(p) + Na₂SO₄",
-      ionicEq: "Cu²⁺(ak) + 2OH⁻(ak) → Cu(OH)₂(p) [biru]  |  Fe²⁺(ak) + 2OH⁻(ak) → Fe(OH)₂(p) [hijau]",
+      ionicEq: "Cu²⁺(ak) + 2OH⁻(ak) → Cu(OH)₂(p) [biru/blue]  |  Fe²⁺(ak) + 2OH⁻(ak) → Fe(OH)₂(p) [hijau/green]",
       obs: "Penambahan 5.0 cm³ larutan NaOH 1.0 mol dm⁻³ titis demi titis membentuk mendakan biru Cu(OH)₂ dalam larutan CuSO₄ dan mendakan hijau Fe(OH)₂ dalam larutan FeSO₄.",
-      testSummary: "Mendakan biru Cu(OH)₂ (Cu²⁺) & mendakan hijau Fe(OH)₂ (Fe²⁺)."
+      obsEn: "Adding 5.0 cm³ of 1.0 mol dm⁻³ NaOH solution dropwise forms a blue precipitate of Cu(OH)₂ in CuSO₄ solution and a green precipitate of Fe(OH)₂ in FeSO₄ solution.",
+      testSummary: "Mendakan biru Cu(OH)₂ (Cu²⁺) & mendakan hijau Fe(OH)₂ (Fe²⁺).",
+      testSummaryEn: "Blue precipitate Cu(OH)₂ (Cu²⁺) & green precipitate Fe(OH)₂ (Fe²⁺)."
     }
   };
 
@@ -219,7 +234,7 @@
   function mountAlkaliChemLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="alk3-shell"><div class="alk3-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="alk3-shell"><div class="alk3-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -235,8 +250,8 @@
       completed: { acid: false, ammonium: false, metalIon: false },
       feedback: {
         kind: "info",
-        title: "Tindak Balas 1 (Alkali + Asid): NaOH 1.0 mol dm⁻³ + Asid Benzoik",
-        text: "Pepejal putih asid benzoik tidak larut dalam air. Tambah larutan NaOH 1.0 mol dm⁻³ kemudian goncang untuk memerhatikan peneutralan (larutan natrium benzoat juga boleh dipanaskan & dihablurkan)."
+        title: `Tindak Balas 1 (Alkali + Asid): NaOH 1.0 mol dm⁻³ + Asid Benzoik<span class="bi-en">Reaction 1 (Alkali + Acid): 1.0 mol dm⁻³ NaOH + Benzoic Acid</span>`,
+        text: `Pepejal putih asid benzoik tidak larut dalam air. Tambah larutan NaOH 1.0 mol dm⁻³ kemudian goncang untuk memerhatikan peneutralan (larutan natrium benzoat juga boleh dipanaskan & dihablurkan).<span class="bi-en">White solid benzoic acid is insoluble in water. Add 1.0 mol dm⁻³ NaOH solution then shake to observe neutralisation (sodium benzoate solution can also be evaporated & crystallised).</span>`
       }
     };
 
@@ -244,12 +259,12 @@
       <div class="alk3-shell">
         <div class="alk3-head">
           <div>
-            <span class="alk3-pill">Aktiviti Wajib 6.5 • T4 Bab 6 • Simulasi 3D (SP 6.4.2)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Sifat Kimia Alkali (3 Tindak Balas Utama KSSM)</h3>
+            <span class="alk3-pill">Aktiviti Wajib 6.5 • T4 Bab 6 • Simulasi 3D (SP 6.4.2) <em class="bi-en-inline">Compulsory Activity 6.5 • F4 Ch. 6</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Sifat Kimia Alkali (3 Tindak Balas Utama KSSM)<span class="bi-en">Chemical Properties of Alkalis (3 Core KSSM Reactions)</span></h3>
           </div>
           <div class="alk3-cam-bar">
-            <button type="button" class="alk3-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="alk3-cam-btn" data-cam="focus">🧪 Zum Tindak Balas</button>
+            <button type="button" class="alk3-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="alk3-cam-btn" data-cam="focus">🧪 Zum Tindak Balas <em class="bi-en-inline">Zoom Reaction</em></button>
           </div>
         </div>
 
@@ -258,20 +273,20 @@
         <div class="alk3-grid">
           <div class="alk3-stage" id="alk3StageWrap">
             <div class="alk3-badge-left" id="alk3LeftBadge"></div>
-            <div class="alk3-aroma" id="alk3AromaBadge">💨 Gas Ammonia (NH₃) Berbau Sengit — Litmus Merah → BIRU!</div>
+            <div class="alk3-aroma" id="alk3AromaBadge">💨 Gas Ammonia (NH₃) Berbau Sengit — Litmus Merah → BIRU! <em class="bi-en-inline">Pungent NH₃ Gas — Red Litmus → BLUE!</em></div>
             <div class="alk3-hud">
-              <div style="font-size:0.62rem;color:#7dd3fc;font-weight:800;" id="alk3HudK">TINDAK BALAS ALKALI</div>
-              <div id="alk3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">NaOH + Asid Benzoik</div>
+              <div style="font-size:0.62rem;color:#7dd3fc;font-weight:800;" id="alk3HudK">TINDAK BALAS ALKALI / ALKALI REACTION</div>
+              <div id="alk3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">NaOH + Asid Benzoik / Benzoic Acid</div>
             </div>
-            <div class="alk3-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Lengkapkan ketiga-tiga tindak balas alkali (Asid, Garam Ammonium &amp; Ion Logam)</div>
+            <div class="alk3-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Lengkapkan ketiga-tiga tindak balas alkali (Asid, Garam Ammonium &amp; Ion Logam) <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Complete all three alkali reactions (Acid, Ammonium Salt &amp; Metal Ion)</em></div>
           </div>
 
           <div class="alk3-panel">
             <div id="alk3FeedbackSlot"></div>
             <div class="alk3-card" id="alk3ActionCard"></div>
             <div class="alk3-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula tindak balas semasa</span>
-              <button type="button" id="alk3ResetBtn" class="alk3-btn alk3-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula tindak balas semasa <em class="bi-en-inline">Reset current reaction</em></span>
+              <button type="button" id="alk3ResetBtn" class="alk3-btn alk3-btn-ghost">🔄 <span>Set Semula <em class="bi-en-inline">Reset</em></span></button>
             </div>
           </div>
         </div>
@@ -327,7 +342,7 @@
 
     // ======================== GROUP 1: ALKALI + ASID (NaOH + ASID BENZOIK) ========================
     const groupR1 = new THREE.Group();
-    const rack1 = createRack2Slot("Asid Benzoik", "C₆H₅COOH(p)", "Kawalan", "Air Suling");
+    const rack1 = createRack2Slot("Asid Benzoik / Benzoic", "C₆H₅COOH(p/s)", "Kawalan / Control", "Air Suling / Water");
     rack1.group.position.set(-0.10, 0.0, 0.0);
     groupR1.add(rack1.group);
 
@@ -369,7 +384,7 @@
     dish1.group.add(benzStock);
     groupR1.add(dish1.group);
 
-    const lblDish1 = APP.createLabelSign("Asid Benzoik", "C₆H₅COOH(p)", { width: 1.20, height: 0.36, borderColor: "#cbd5e1" });
+    const lblDish1 = APP.createLabelSign("Asid Benzoik / Benzoic", "C₆H₅COOH(p/s)", { width: 1.20, height: 0.36, borderColor: "#cbd5e1" });
     lblDish1.mesh.position.set(2.05, 0.20, 0.86);
     lblDish1.mesh.rotation.x = -0.22;
     groupR1.add(lblDish1.mesh);
@@ -427,7 +442,7 @@
     lblTubeAmm.mesh.position.set(-1.95, 2.25, 0.18);
     groupR2.add(lblTubeAmm.mesh);
 
-    const lblBurner2 = APP.createLabelSign("Penunu Bunsen", "Panaskan Perlahan", { width: 1.32, height: 0.36, borderColor: "#f59e0b" });
+    const lblBurner2 = APP.createLabelSign("Penunu / Burner", "Panas / Warm Gently", { width: 1.32, height: 0.36, borderColor: "#f59e0b" });
     lblBurner2.mesh.position.set(1.55, 0.38, 0.42);
     lblBurner2.mesh.rotation.x = -0.18;
     groupR2.add(lblBurner2.mesh);
@@ -437,7 +452,7 @@
 
     // ======================== GROUP 3: ALKALI + ION LOGAM (CuSO₄ & FeSO₄) ========================
     const groupR3 = new THREE.Group();
-    const rack3 = createRack2Slot("CuSO₄(ak)", "Ion Cu²⁺", "FeSO₄(ak)", "Ion Fe²⁺");
+    const rack3 = createRack2Slot("CuSO₄(ak/aq)", "Ion Cu²⁺", "FeSO₄(ak/aq)", "Ion Fe²⁺");
     rack3.group.position.set(0.15, 0.0, 0.0);
     groupR3.add(rack3.group);
 
@@ -460,7 +475,7 @@
     dropper3.group.position.set(-2.05, 0.0, 0.22);
     groupR3.add(dropper3.group);
 
-    const lblDropper3 = APP.createLabelSign("NaOH 1.0 M", "5.0 cm³ Penitis", { width: 1.18, height: 0.36, borderColor: "#38bdf8" });
+    const lblDropper3 = APP.createLabelSign("NaOH 1.0 M", "5.0 cm³ Penitis / Dropper", { width: 1.18, height: 0.36, borderColor: "#38bdf8" });
     lblDropper3.mesh.position.set(-2.05, 0.20, 0.86);
     lblDropper3.mesh.rotation.x = -0.22;
     groupR3.add(lblDropper3.mesh);
@@ -554,7 +569,7 @@
       litmus2Group.visible = false;
       litmus2Group.position.copy(litmus2Home);
       litmus2.setOriginalColor("red");
-      litmus2.setTag("LITMUS MERAH", "#f87171");
+      litmus2.setTag("LITMUS MERAH / RED", "#f87171");
 
       // Reset R3
       dropper3.dropperGroup.position.copy(dropperHomePos);
@@ -569,20 +584,20 @@
       if (state.mode === "acid") {
         state.feedback = {
           kind: "info",
-          title: "Tindak Balas 1 (Alkali + Asid): 20.0 cm³ NaOH 1.0 mol dm⁻³ + Asid Benzoik",
-          text: "Pepejal putih asid benzoik tidak larut dalam air (lihat tabung kawalan). Tambah larutan NaOH 1.0 mol dm⁻³ kemudian goncang!"
+          title: `Tindak Balas 1 (Alkali + Asid): 20.0 cm³ NaOH 1.0 mol dm⁻³ + Asid Benzoik<span class="bi-en">Reaction 1 (Alkali + Acid): 20.0 cm³ 1.0 mol dm⁻³ NaOH + Benzoic Acid</span>`,
+          text: `Pepejal putih asid benzoik tidak larut dalam air (lihat tabung kawalan). Tambah larutan NaOH 1.0 mol dm⁻³ kemudian goncang!<span class="bi-en">White solid benzoic acid is insoluble in water (see control tube). Add 1.0 mol dm⁻³ NaOH solution then shake!</span>`
         };
       } else if (state.mode === "ammonium") {
         state.feedback = {
           kind: "info",
-          title: "Tindak Balas 2 (Alkali + Garam Ammonium): 5.0 cm³ NaOH 1.0 mol dm⁻³ + NH₄Cl",
-          text: "Panaskan campuran 5.0 cm³ larutan NaOH 1.0 mol dm⁻³ dan NH₄Cl secara perlahan, kemudian uji gas di mulut tabung uji dengan kertas litmus merah lembap."
+          title: `Tindak Balas 2 (Alkali + Garam Ammonium): 5.0 cm³ NaOH 1.0 mol dm⁻³ + NH₄Cl<span class="bi-en">Reaction 2 (Alkali + Ammonium Salt): 5.0 cm³ 1.0 mol dm⁻³ NaOH + NH₄Cl</span>`,
+          text: `Panaskan campuran 5.0 cm³ larutan NaOH 1.0 mol dm⁻³ dan NH₄Cl secara perlahan, kemudian uji gas di mulut tabung uji dengan kertas litmus merah lembap.<span class="bi-en">Gently heat the mixture of 5.0 cm³ 1.0 mol dm⁻³ NaOH solution and NH₄Cl, then test the gas at the mouth of the test tube with moist red litmus paper.</span>`
         };
       } else {
         state.feedback = {
           kind: "info",
-          title: "Tindak Balas 3 (Alkali + Ion Logam): 5.0 cm³ NaOH 1.0 mol dm⁻³ + CuSO₄ & FeSO₄",
-          text: "Titiskan 5.0 cm³ larutan NaOH 1.0 mol dm⁻³ ke dalam larutan CuSO₄ (kiri) dan FeSO₄ (kanan) untuk memerhatikan pembentukan mendakan hidroksida logam tak terlarutkan."
+          title: `Tindak Balas 3 (Alkali + Ion Logam): 5.0 cm³ NaOH 1.0 mol dm⁻³ + CuSO₄ & FeSO₄<span class="bi-en">Reaction 3 (Alkali + Metal Ion): 5.0 cm³ 1.0 mol dm⁻³ NaOH + CuSO₄ & FeSO₄</span>`,
+          text: `Titiskan 5.0 cm³ larutan NaOH 1.0 mol dm⁻³ ke dalam larutan CuSO₄ (kiri) dan FeSO₄ (kanan) untuk memerhatikan pembentukan mendakan hidroksida logam tak terlarutkan.<span class="bi-en">Add 5.0 cm³ of 1.0 mol dm⁻³ NaOH solution dropwise into CuSO₄ (left) and FeSO₄ (right) solutions to observe the formation of insoluble metal hydroxide precipitates.</span>`
         };
       }
       setCameraPreset("overview");
@@ -597,29 +612,29 @@
       if (state.mode === "acid") {
         if (state.step === 0) {
           setCameraPreset("focus");
-          state.feedback = { kind: "info", title: "Langkah 1: Menambah Larutan NaOH Akueus...", text: "Menitiskan larutan NaOH 1.0 mol dm⁻³ ke dalam tabung uji berisi pepejal putih asid benzoik." };
+          state.feedback = { kind: "info", title: `Langkah 1: Menambah Larutan NaOH Akueus...<span class="bi-en">Step 1: Adding Aqueous NaOH Solution...</span>`, text: `Menitiskan larutan NaOH 1.0 mol dm⁻³ ke dalam tabung uji berisi pepejal putih asid benzoik.<span class="bi-en">Adding 1.0 mol dm⁻³ NaOH solution into the test tube containing white solid benzoic acid.</span>` };
         } else if (state.step === 1) {
           setCameraPreset("focus");
-          state.feedback = { kind: "warn", title: "Langkah 2: Menggoncang Campuran...", text: "Perhatikan pepejal putih asid benzoik melarut membentuk larutan jernih natrium benzoat!" };
+          state.feedback = { kind: "warn", title: `Langkah 2: Menggoncang Campuran...<span class="bi-en">Step 2: Shaking the Mixture...</span>`, text: `Perhatikan pepejal putih asid benzoik melarut membentuk larutan jernih natrium benzoat!<span class="bi-en">Observe the white solid benzoic acid dissolving to form a clear sodium benzoate solution!</span>` };
         }
       } else if (state.mode === "ammonium") {
         if (state.step === 0) {
           burner2.setLit(true);
           autoHand.pulse(burner2.group, 1.35, { offset: [0.22, 0.34, 0.12], rot: [0.14, 0.24, -0.08], pose: "press", scale: 0.72 });
-          state.feedback = { kind: "warn", title: "Langkah 1: Memanaskan Perlahan NaOH + NH₄Cl...", text: "Gas tidak berwarna berbau sengit (ammonia, NH₃) mula terbebas daripada campuran panas." };
+          state.feedback = { kind: "warn", title: `Langkah 1: Memanaskan Perlahan NaOH + NH₄Cl...<span class="bi-en">Step 1: Gently Heating NaOH + NH₄Cl...</span>`, text: `Gas tidak berwarna berbau sengit (ammonia, NH₃) mula terbebas daripada campuran panas.<span class="bi-en">A colourless gas with a pungent smell (ammonia, NH₃) begins to be released from the warm mixture.</span>` };
         } else if (state.step === 1) {
           litmus2Group.visible = true;
           litmus2Group.position.copy(litmus2Home);
           setCameraPreset("focus");
-          state.feedback = { kind: "info", title: "Langkah 2: Menguji Gas dengan Kertas Litmus Merah Lembap...", text: "Memegang kertas litmus merah lembap di mulut tabung uji..." };
+          state.feedback = { kind: "info", title: `Langkah 2: Menguji Gas dengan Kertas Litmus Merah Lembap...<span class="bi-en">Step 2: Testing Gas with Moist Red Litmus Paper...</span>`, text: `Memegang kertas litmus merah lembap di mulut tabung uji...<span class="bi-en">Holding moist red litmus paper at the mouth of the test tube...</span>` };
         }
       } else if (state.mode === "metalIon") {
         if (state.step === 0) {
           setCameraPreset("focus");
-          state.feedback = { kind: "info", title: "Langkah 1: Menitiskan NaOH ke dalam CuSO₄(ak)...", text: "Perhatikan mendakan biru Cu(OH)₂ yang tidak larut terbentuk!" };
+          state.feedback = { kind: "info", title: `Langkah 1: Menitiskan NaOH ke dalam CuSO₄(ak)...<span class="bi-en">Step 1: Adding NaOH Dropwise into CuSO₄(aq)...</span>`, text: `Perhatikan mendakan biru Cu(OH)₂ yang tidak larut terbentuk!<span class="bi-en">Observe the insoluble blue Cu(OH)₂ precipitate forming!</span>` };
         } else if (state.step === 1) {
           setCameraPreset("focus");
-          state.feedback = { kind: "info", title: "Langkah 2: Menitiskan NaOH ke dalam FeSO₄(ak)...", text: "Perhatikan mendakan hijau Fe(OH)₂ yang tidak larut terbentuk!" };
+          state.feedback = { kind: "info", title: `Langkah 2: Menitiskan NaOH ke dalam FeSO₄(ak)...<span class="bi-en">Step 2: Adding NaOH Dropwise into FeSO₄(aq)...</span>`, text: `Perhatikan mendakan hijau Fe(OH)₂ yang tidak larut terbentuk!<span class="bi-en">Observe the insoluble green Fe(OH)₂ precipitate forming!</span>` };
         }
       }
       renderUI();
@@ -631,12 +646,12 @@
       const doneCount = ["acid", "ammonium", "metalIon"].filter((k) => state.completed[k]).length;
 
       modeBar.innerHTML = [
-        { k: "acid", ico: "💧", short: "Alkali + Asid", sub: "NaOH + Asid Benzoik" },
-        { k: "ammonium", ico: "🔥", short: "Alkali + NH₄⁺", sub: "NaOH + NH₄Cl (Gas NH₃)" },
-        { k: "metalIon", ico: "🧪", short: "Alkali + Ion Logam", sub: "CuSO₄ & FeSO₄" }
+        { k: "acid", ico: "💧", short: "Alkali + Asid", shortEn: "Alkali + Acid", sub: "NaOH + Asid Benzoik / Benzoic Acid" },
+        { k: "ammonium", ico: "🔥", short: "Alkali + NH₄⁺", shortEn: "Alkali + NH₄⁺", sub: "NaOH + NH₄Cl (Gas NH₃)" },
+        { k: "metalIon", ico: "🧪", short: "Alkali + Ion Logam", shortEn: "Alkali + Metal Ion", sub: "CuSO₄ & FeSO₄" }
       ].map((m) => `
         <button type="button" class="alk3-mode-btn ${state.mode === m.k ? "active" : ""} ${state.completed[m.k] ? "done" : ""}" data-m="${m.k}">
-          <span>${m.ico} ${m.short} ${state.completed[m.k] ? "✅" : ""}</span>
+          <span>${m.ico} ${m.short} <em class="bi-en-inline">${m.shortEn}</em> ${state.completed[m.k] ? "✅" : ""}</span>
           <span class="alk3-mode-sub">${m.sub}</span>
         </button>
       `).join("");
@@ -646,8 +661,8 @@
       });
 
       leftBadge.innerHTML = `
-        <div style="font-weight:800;color:#f8fafc;">${rxn.code}: ${rxn.title}</div>
-        <div style="font-size:0.67rem;color:#7dd3fc;">${rxn.generalEq}</div>
+        <div style="font-weight:800;color:#f8fafc;">${rxn.code}: ${rxn.title}<span class="bi-en">${rxn.codeEn}: ${rxn.titleEn}</span></div>
+        <div style="font-size:0.67rem;color:#7dd3fc;">${rxn.generalEq} <em class="bi-en-inline">${rxn.generalEqEn}</em></div>
       `;
 
       feedbackSlot.innerHTML = `
@@ -663,36 +678,36 @@
       let btnCls = "alk3-btn-blue";
 
       if (state.mode === "acid") {
-        btnLabel = state.step === 0 ? "💧 Langkah 1: Tambah Larutan NaOH 1.0 mol dm⁻³ ke Asid Benzoik"
-          : state.step === 1 ? "🌀 Langkah 2: Goncang Campuran sehingga Melarut"
-          : "✅ Tindak Balas 1 Selesai (Larutan Jernih)!";
+        btnLabel = state.step === 0 ? '💧 Langkah 1: Tambah Larutan NaOH 1.0 mol dm⁻³ ke Asid Benzoik <em class="bi-en-inline">Step 1: Add 1.0 mol dm⁻³ NaOH Solution to Benzoic Acid</em>'
+          : state.step === 1 ? '🌀 Langkah 2: Goncang Campuran sehingga Melarut <em class="bi-en-inline">Step 2: Shake Mixture Until Dissolved</em>'
+          : '✅ Tindak Balas 1 Selesai (Larutan Jernih)! <em class="bi-en-inline">Reaction 1 Complete (Clear Solution)!</em>';
         btnCls = state.step === 0 ? "alk3-btn-blue" : "alk3-btn-primary";
       } else if (state.mode === "ammonium") {
-        btnLabel = state.step === 0 ? "🔥 Langkah 1: Panaskan Perlahan 5.0 cm³ NaOH 1.0 M + NH₄Cl"
-          : state.step === 1 ? "📄 Langkah 2: Pegang Kertas Litmus Merah Lembap di Mulut Tabung"
-          : "✅ Tindak Balas 2 Selesai (Litmus Merah → Biru)!";
+        btnLabel = state.step === 0 ? '🔥 Langkah 1: Panaskan Perlahan 5.0 cm³ NaOH 1.0 M + NH₄Cl <em class="bi-en-inline">Step 1: Gently Heat 5.0 cm³ 1.0 M NaOH + NH₄Cl</em>'
+          : state.step === 1 ? '📄 Langkah 2: Pegang Kertas Litmus Merah Lembap di Mulut Tabung <em class="bi-en-inline">Step 2: Hold Moist Red Litmus Paper at Tube Mouth</em>'
+          : '✅ Tindak Balas 2 Selesai (Litmus Merah → Biru)! <em class="bi-en-inline">Reaction 2 Complete (Red Litmus → Blue)!</em>';
         btnCls = state.step === 0 ? "alk3-btn-flame" : "alk3-btn-purple";
       } else {
-        btnLabel = state.step === 0 ? "🔵 Langkah 1: Titis 5.0 cm³ NaOH 1.0 M ke CuSO₄ (Mendakan Biru)"
-          : state.step === 1 ? "🟢 Langkah 2: Titis 5.0 cm³ NaOH 1.0 M ke FeSO₄ (Mendakan Hijau)"
-          : "✅ Tindak Balas 3 Selesai (Cu(OH)₂ & Fe(OH)₂)!";
+        btnLabel = state.step === 0 ? '🔵 Langkah 1: Titis 5.0 cm³ NaOH 1.0 M ke CuSO₄ (Mendakan Biru) <em class="bi-en-inline">Step 1: Add 5.0 cm³ 1.0 M NaOH to CuSO₄ (Blue Precipitate)</em>'
+          : state.step === 1 ? '🟢 Langkah 2: Titis 5.0 cm³ NaOH 1.0 M ke FeSO₄ (Mendakan Hijau) <em class="bi-en-inline">Step 2: Add 5.0 cm³ 1.0 M NaOH to FeSO₄ (Green Precipitate)</em>'
+          : '✅ Tindak Balas 3 Selesai (Cu(OH)₂ &amp; Fe(OH)₂)! <em class="bi-en-inline">Reaction 3 Complete!</em>';
         btnCls = state.step === 0 ? "alk3-btn-blue" : "alk3-btn-primary";
       }
 
       const nextKey = ["acid", "ammonium", "metalIon"].find((k) => !state.completed[k]);
 
       actionCard.innerHTML = `
-        <h4>${rxn.title}</h4>
-        <p><strong>Persamaan Am:</strong> ${rxn.generalEq}</p>
+        <h4>${rxn.title}<span class="bi-en">${rxn.titleEn}</span></h4>
+        <p><strong>Persamaan Am <em class="bi-en-inline">General Equation</em>:</strong> ${rxn.generalEq}<span class="bi-en">${rxn.generalEqEn}</span></p>
         <div class="alk3-btn-stack">
-          <button type="button" id="alk3ActBtn" class="alk3-btn ${btnCls}" ${busy || isFinished ? "disabled" : ""}>${btnLabel}</button>
-          ${isFinished && nextKey ? `<button type="button" id="alk3NextMode" class="alk3-btn alk3-btn-blue">➡️ Jalankan ${REACTIONS[nextKey].code}: ${REACTIONS[nextKey].title}</button>` : ""}
+          <button type="button" id="alk3ActBtn" class="alk3-btn ${btnCls}" ${busy || isFinished ? "disabled" : ""}><span>${btnLabel}</span></button>
+          ${isFinished && nextKey ? `<button type="button" id="alk3NextMode" class="alk3-btn alk3-btn-blue"><span>➡️ Jalankan ${REACTIONS[nextKey].code}: ${REACTIONS[nextKey].title} <em class="bi-en-inline">Run ${REACTIONS[nextKey].codeEn}</em></span></button>` : ""}
         </div>
         ${isFinished ? `
           <div class="alk3-eq-box">
-            <div><strong style="color:#6ee7b7;">Pemerhatian:</strong> ${rxn.obs}</div>
-            <div style="margin-top:4px;"><strong style="color:#7dd3fc;">Persamaan Kimia:</strong> <code>${rxn.chemEq}</code></div>
-            <div><strong style="color:#fde68a;">Persamaan Ion:</strong> <code>${rxn.ionicEq}</code></div>
+            <div><strong style="color:#6ee7b7;">Pemerhatian <em class="bi-en-inline">Observation</em>:</strong> ${rxn.obs}<span class="bi-en">${rxn.obsEn}</span></div>
+            <div style="margin-top:4px;"><strong style="color:#7dd3fc;">Persamaan Kimia <em class="bi-en-inline">Chemical Equation</em>:</strong> <code>${rxn.chemEq}</code></div>
+            <div><strong style="color:#fde68a;">Persamaan Ion <em class="bi-en-inline">Ionic Equation</em>:</strong> <code>${rxn.ionicEq}</code></div>
           </div>
         ` : ""}
       `;
@@ -707,8 +722,8 @@
           const done = !!state.completed[k];
           return `
             <tr style="${done ? "" : "opacity:0.46;"}">
-              <td><strong>${r.title}</strong><br/><span style="font-size:0.67rem;color:#94a3b8;">${r.generalEq}</span></td>
-              <td>${done ? r.testSummary : "<em>Belum diuji</em>"}</td>
+              <td><strong>${r.title}</strong><span class="bi-en">${r.titleEn}</span><span style="font-size:0.67rem;color:#94a3b8;display:block;margin-top:2px;">${r.generalEq} <em class="bi-en-inline">${r.generalEqEn}</em></span></td>
+              <td>${done ? `${r.testSummary}<span class="bi-en">${r.testSummaryEn}</span>` : "<em>Belum diuji / Not tested</em>"}</td>
               <td>${done ? `<code>${r.chemEq}</code>` : "<em>—</em>"}</td>
               <td>${done ? `<code>${r.ionicEq}</code>` : "<em>—</em>"}</td>
             </tr>
@@ -717,14 +732,14 @@
 
         summarySlot.innerHTML = `
           <div class="alk3-summary">
-            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan 3 Sifat Kimia Alkali — Aktiviti 6.5 (${doneCount}/3 Selesai)</strong>
+            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan 3 Sifat Kimia Alkali — Aktiviti 6.5 (${doneCount}/3 Selesai)<span class="bi-en">Summary of 3 Chemical Properties of Alkalis — Activity 6.5 (${doneCount}/3 Complete)</span></strong>
             <table class="alk3-table">
               <thead>
                 <tr>
-                  <th>Jenis Tindak Balas Alkali</th>
-                  <th>Pemerhatian / Ujian Pengesahan</th>
-                  <th>Persamaan Kimia Seimbang</th>
-                  <th>Persamaan Ion</th>
+                  <th>Jenis Tindak Balas Alkali<span class="bi-en">Type of Alkali Reaction</span></th>
+                  <th>Pemerhatian / Ujian Pengesahan<span class="bi-en">Observation / Confirmatory Test</span></th>
+                  <th>Persamaan Kimia Seimbang<span class="bi-en">Balanced Chemical Equation</span></th>
+                  <th>Persamaan Ion<span class="bi-en">Ionic Equation</span></th>
                 </tr>
               </thead>
               <tbody>${rows}</tbody>
@@ -788,7 +803,7 @@
             tubeBenz.setWaterLevel(0.80);
             state.animActive = false;
             state.step = 1;
-            state.feedback = { kind: "success", title: "Larutan NaOH 1.0 mol dm⁻³ Telah Ditambah!", text: "Klik Langkah 2 untuk menggoncang campuran dan memerhatikan pepejal putih asid benzoik melarut." };
+            state.feedback = { kind: "success", title: `Larutan NaOH 1.0 mol dm⁻³ Telah Ditambah!<span class="bi-en">1.0 mol dm⁻³ NaOH Solution Added!</span>`, text: `Klik Langkah 2 untuk menggoncang campuran dan memerhatikan pepejal putih asid benzoik melarut.<span class="bi-en">Click Step 2 to shake the mixture and observe the white solid benzoic acid dissolving.</span>` };
             renderUI();
           }
         } else if (state.step === 1) {
@@ -802,7 +817,7 @@
             state.animActive = false;
             state.step = 2;
             state.completed.acid = true;
-            state.feedback = { kind: "success", title: "Peneutralan Lengkap! Larutan Jernih Natrium Benzoat Terbentuk.", text: REACTIONS.acid.obs };
+            state.feedback = { kind: "success", title: `Peneutralan Lengkap! Larutan Jernih Natrium Benzoat Terbentuk.<span class="bi-en">Neutralisation Complete! Clear Sodium Benzoate Solution Formed.</span>`, text: `${REACTIONS.acid.obs}<span class="bi-en">${REACTIONS.acid.obsEn}</span>` };
             renderUI();
           }
         }
@@ -818,7 +833,7 @@
             if (p >= 1) {
               state.animActive = false;
               state.step = 1;
-              state.feedback = { kind: "success", title: "Gas Ammonia (NH₃) Berbau Sengit Terbebas!", text: "Sekarang klik Langkah 2 untuk memegang kertas litmus merah lembap di mulut tabung uji." };
+              state.feedback = { kind: "success", title: `Gas Ammonia (NH₃) Berbau Sengit Terbebas!<span class="bi-en">Pungent Ammonia Gas (NH₃) Released!</span>`, text: `Sekarang klik Langkah 2 untuk memegang kertas litmus merah lembap di mulut tabung uji.<span class="bi-en">Now click Step 2 to hold moist red litmus paper at the mouth of the test tube.</span>` };
               renderUI();
             }
           } else if (state.step === 1) {
@@ -826,17 +841,17 @@
             if (p > 0.38) {
               const cK = Math.min(1, (p - 0.38) / 0.62);
               litmus2.setReactionProgress(cK, "blue");
-              if (cK > 0.25) litmus2.setTag("MERAH → BIRU (NH₃)!", "#60a5fa");
+              if (cK > 0.25) litmus2.setTag("MERAH→BIRU / RED→BLUE!", "#60a5fa");
             }
             if (p >= 1) {
               litmus2.setReactionProgress(1, "blue");
-              litmus2.setTag("MERAH → BIRU (NH₃)!", "#60a5fa");
+              litmus2.setTag("MERAH→BIRU / RED→BLUE!", "#60a5fa");
               burner2.setLit(false);
               aromaBadge.classList.add("show");
               state.animActive = false;
               state.step = 2;
               state.completed.ammonium = true;
-              state.feedback = { kind: "success", title: "Kertas Litmus Merah Lembap → BIRU! Gas NH₃ Disahkan.", text: REACTIONS.ammonium.obs };
+              state.feedback = { kind: "success", title: `Kertas Litmus Merah Lembap → BIRU! Gas NH₃ Disahkan.<span class="bi-en">Moist Red Litmus Paper → BLUE! NH₃ Gas Confirmed.</span>`, text: `${REACTIONS.ammonium.obs}<span class="bi-en">${REACTIONS.ammonium.obsEn}</span>` };
               renderUI();
             }
           }
@@ -895,19 +910,19 @@
           state.animActive = false;
           if (state.step === 0) {
             state.step = 1;
-            state.feedback = { kind: "success", title: "Mendakan Biru Cu(OH)₂ Terbentuk dalam Tabung CuSO₄!", text: "Sekarang klik Langkah 2 untuk menitiskan 5.0 cm³ NaOH 1.0 mol dm⁻³ ke dalam larutan FeSO₄(ak)." };
+            state.feedback = { kind: "success", title: `Mendakan Biru Cu(OH)₂ Terbentuk dalam Tabung CuSO₄!<span class="bi-en">Blue Cu(OH)₂ Precipitate Formed in CuSO₄ Tube!</span>`, text: `Sekarang klik Langkah 2 untuk menitiskan 5.0 cm³ NaOH 1.0 mol dm⁻³ ke dalam larutan FeSO₄(ak).<span class="bi-en">Now click Step 2 to add 5.0 cm³ of 1.0 mol dm⁻³ NaOH dropwise into FeSO₄(aq) solution.</span>` };
           } else {
             state.step = 2;
             state.completed.metalIon = true;
-            state.feedback = { kind: "success", title: "Mendakan Hijau Fe(OH)₂ Terbentuk! Kedua-dua Ion Logam Diuji.", text: REACTIONS.metalIon.obs };
+            state.feedback = { kind: "success", title: `Mendakan Hijau Fe(OH)₂ Terbentuk! Kedua-dua Ion Logam Diuji.<span class="bi-en">Green Fe(OH)₂ Precipitate Formed! Both Metal Ions Tested.</span>`, text: `${REACTIONS.metalIon.obs}<span class="bi-en">${REACTIONS.metalIon.obsEn}</span>` };
           }
           renderUI();
         }
       }
 
       // HUD
-      hudK.textContent = REACTIONS[state.mode].code.toUpperCase();
-      hudV.textContent = state.mode === "acid" ? "NaOH + Asid Benzoik" : (state.mode === "ammonium" ? "NaOH + NH₄Cl (NH₃)" : "Cu(OH)₂ & Fe(OH)₂");
+      hudK.textContent = `${REACTIONS[state.mode].code.toUpperCase()} / ${REACTIONS[state.mode].codeEn.toUpperCase()}`;
+      hudV.textContent = state.mode === "acid" ? "NaOH + Asid Benzoik / Benzoic Acid" : (state.mode === "ammonium" ? "NaOH + NH₄Cl (NH₃)" : "Cu(OH)₂ & Fe(OH)₂");
 
       if (camLerp) {
         camLerp.t = Math.min(1, camLerp.t + dt * 2.6);

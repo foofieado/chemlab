@@ -127,7 +127,7 @@
     group.add(clip);
 
     const tagSign = APP.createLabelSign(
-      isAnode ? "+ ANOD" : "− KATOD",
+      isAnode ? "+ ANOD / ANODE" : "− KATOD / CATHODE",
       tagText.replace(/^[+−\-]\s*(ANOD|KATOD):\s*/i, ""),
       { width: 0.92, height: 0.30, borderColor: isAnode ? "#fca5a5" : "#93c5fd" }
     );
@@ -179,7 +179,7 @@
     clip.position.y = 1.62;
     group.add(clip);
 
-    const tagSign = APP.createLabelSign("− KATOD", "Sudu Besi", {
+    const tagSign = APP.createLabelSign("− KATOD / CATHODE", "Sudu Besi / Iron Spoon", {
       width: 0.92, height: 0.30, borderColor: "#93c5fd"
     });
     tagSign.mesh.position.set(0.36, 1.96, 0.10);
@@ -220,7 +220,7 @@
   function mountElectrolysisFactorsAppLab3D(container, initialModule = "conc") {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="ef3d-shell"><div class="ef3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="ef3d-shell"><div class="ef3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -239,39 +239,39 @@
       <div class="ef3d-shell">
         <div class="ef3d-head">
           <div>
-            <span class="ef3d-pill">Amali Wajib T5 Bab 9 • 3D (SP 9.4.3 &amp; 9.4.5)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.03rem;color:#f8fafc;">Elektrolisis: Faktor Kepekatan, Jenis Elektrod, Penulenan &amp; Penyaduran Kuprum</h3>
+            <span class="ef3d-pill">Amali Wajib T5 Bab 9 • 3D (SP 9.4.3 &amp; 9.4.5) <em class="bi-en-inline">Compulsory Practical F5 Ch.9</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.03rem;color:#f8fafc;">Elektrolisis: Faktor Kepekatan, Jenis Elektrod, Penulenan &amp; Penyaduran Kuprum<span class="bi-en">Electrolysis: Concentration Factor, Type of Electrode, Purification &amp; Electroplating of Copper</span></h3>
           </div>
           <div class="ef3d-cam-bar">
-            <button type="button" class="ef3d-cam-btn active" data-cam="overview">🔬 Pandangan Litar</button>
-            <button type="button" class="ef3d-cam-btn" data-cam="cell">⚡ Zum Sel Elektrolitik</button>
-            <button type="button" class="ef3d-cam-btn" data-cam="gas">🧪 Zum Ujian Gas</button>
-            <button type="button" class="ef3d-cam-btn" data-cam="ammeter">📟 Zum Ammeter &amp; Suis</button>
+            <button type="button" class="ef3d-cam-btn active" data-cam="overview">🔬 Pandangan Litar <em class="bi-en-inline">Circuit View</em></button>
+            <button type="button" class="ef3d-cam-btn" data-cam="cell">⚡ Zum Sel Elektrolitik <em class="bi-en-inline">Zoom Electrolytic Cell</em></button>
+            <button type="button" class="ef3d-cam-btn" data-cam="gas">🧪 Zum Ujian Gas <em class="bi-en-inline">Zoom Gas Test</em></button>
+            <button type="button" class="ef3d-cam-btn" data-cam="ammeter">📟 Zum Ammeter &amp; Suis <em class="bi-en-inline">Zoom Ammeter &amp; Switch</em></button>
           </div>
         </div>
 
         <div class="ef3d-mods">
-          <button type="button" class="ef3d-mod-btn" data-mod="conc"><span>🧪 Modul 1: Kepekatan</span><small>SP 9.4.3ii • HCl Pekat vs Cair</small></button>
-          <button type="button" class="ef3d-mod-btn" data-mod="electrode"><span>⚡ Modul 2: Jenis Elektrod</span><small>SP 9.4.3iii • CuSO₄ (Cu vs C)</small></button>
-          <button type="button" class="ef3d-mod-btn" data-mod="purify"><span>🧱 Modul 3: Penulenan Cu</span><small>SP 9.4.5a • Enap Cemar Anod</small></button>
-          <button type="button" class="ef3d-mod-btn" data-mod="plate"><span>🥄 Modul 4: Penyaduran</span><small>SP 9.4.5b • Sudu Besi + Cu</small></button>
+          <button type="button" class="ef3d-mod-btn" data-mod="conc"><span>🧪 Modul 1: Kepekatan <em class="bi-en-inline">Concentration</em></span><small>SP 9.4.3ii • HCl Pekat vs Cair <em class="bi-en-inline">Conc. vs Dilute</em></small></button>
+          <button type="button" class="ef3d-mod-btn" data-mod="electrode"><span>⚡ Modul 2: Jenis Elektrod <em class="bi-en-inline">Electrode Type</em></span><small>SP 9.4.3iii • CuSO₄ (Cu vs C)</small></button>
+          <button type="button" class="ef3d-mod-btn" data-mod="purify"><span>🧱 Modul 3: Penulenan Cu <em class="bi-en-inline">Purification</em></span><small>SP 9.4.5a • Enap Cemar Anod <em class="bi-en-inline">Anode Sludge</em></small></button>
+          <button type="button" class="ef3d-mod-btn" data-mod="plate"><span>🥄 Modul 4: Penyaduran <em class="bi-en-inline">Electroplating</em></span><small>SP 9.4.5b • Sudu Besi + Cu <em class="bi-en-inline">Iron Spoon</em></small></button>
         </div>
 
         <div class="ef3d-grid">
           <div class="ef3d-stage" id="ef3Stage">
             <div class="ef3d-hud">
-              <div style="font-size:0.65rem;color:#94a3b8;font-weight:800;text-transform:uppercase;" id="ef3HudK">MODUL 1 • SP 9.4.3ii</div>
-              <div style="font-size:0.9rem;font-weight:900;color:#7dd3fc;margin-top:2px;" id="ef3HudV">Suis Terbuka (0.00 A)</div>
+              <div style="font-size:0.65rem;color:#94a3b8;font-weight:800;text-transform:uppercase;" id="ef3HudK">MODUL 1 / MODULE 1 • SP 9.4.3ii</div>
+              <div style="font-size:0.9rem;font-weight:900;color:#7dd3fc;margin-top:2px;" id="ef3HudV">Suis Terbuka / Switch Open (0.00 A)</div>
             </div>
-            <div class="ef3d-hint">🖱️ Seret untuk putar • Skrol untuk zum • Perhatikan perubahan anod (+), katod (−) &amp; warna elektrolit</div>
+            <div class="ef3d-hint">🖱️ Seret untuk putar • Skrol untuk zum • Perhatikan perubahan anod (+), katod (−) &amp; warna elektrolit<span class="bi-en">Drag to rotate • Scroll to zoom • Observe changes at anode (+), cathode (−) &amp; electrolyte colour</span></div>
           </div>
 
           <div class="ef3d-panel">
             <div id="ef3Feedback"></div>
             <div class="ef3d-card" id="ef3ActionCard"></div>
             <div class="ef3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 13px;">
-              <span style="font-size:0.75rem;color:#94a3b8;">Set semula modul semasa</span>
-              <button type="button" id="ef3ResetBtn" class="ef3d-btn ef3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.75rem;color:#94a3b8;">Set semula modul semasa<span class="bi-en">Reset current module</span></span>
+              <button type="button" id="ef3ResetBtn" class="ef3d-btn ef3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -362,16 +362,16 @@
     scene.add(carbCathode.group);
 
     // Elektrod Kuprum Aktif (Modul 2 Kuprum & Modul 4 Anod)
-    const cuAnode = createMetalPlateElectrode(true, false, "+ ANOD: Kuprum");
+    const cuAnode = createMetalPlateElectrode(true, false, "+ ANOD: Kuprum / Copper");
     cuAnode.group.position.set(ANODE_X, 0.14, 0);
     scene.add(cuAnode.group);
 
-    const cuCathode = createMetalPlateElectrode(false, false, "− KATOD: Kuprum Tulen");
+    const cuCathode = createMetalPlateElectrode(false, false, "− KATOD: Cu Tulen / Pure Cu");
     cuCathode.group.position.set(CATHODE_X, 0.14, 0);
     scene.add(cuCathode.group);
 
     // Elektrod Kuprum Tak Tulen (Modul 3 Anod)
-    const impureAnode = createMetalPlateElectrode(true, true, "+ ANOD: Cu Tak Tulen");
+    const impureAnode = createMetalPlateElectrode(true, true, "+ ANOD: Cu Tak Tulen / Impure Cu");
     impureAnode.group.position.set(ANODE_X, 0.14, 0);
     scene.add(impureAnode.group);
 
@@ -484,21 +484,21 @@
     scene.add(sludgeGroup);
 
     // 10. Papan Label 3D Berkontras Tinggi (APP.createLabelSign)
-    const cellSign = APP.createLabelSign("SEL ELEKTROLITIK", "HCl Pekat 1.0 mol dm⁻³", {
+    const cellSign = APP.createLabelSign("SEL ELEKTROLITIK / ELECTROLYTIC CELL", "HCl Pekat / Conc. 1.0 mol dm⁻³", {
       width: 1.56, height: 0.44, borderColor: "#38bdf8"
     });
     cellSign.mesh.position.set(CELL_X, 0.24, 1.18);
     cellSign.mesh.rotation.x = -0.22;
     scene.add(cellSign.mesh);
 
-    const ammeterSign = APP.createLabelSign("AMMETER DC", "Skala 0.00 – 2.00 A", {
+    const ammeterSign = APP.createLabelSign("AMMETER DC", "Skala / Scale 0.00 – 2.00 A", {
       width: 1.24, height: 0.36, borderColor: "#60a5fa"
     });
     ammeterSign.mesh.position.set(1.85, 1.46, -0.55);
     ammeterSign.mesh.rotation.y = -0.25;
     scene.add(ammeterSign.mesh);
 
-    const switchSign = APP.createLabelSign("BATERI 6V & SUIS", "Suis Pisau Litar DC", {
+    const switchSign = APP.createLabelSign("BATERI 6V & SUIS / BATTERY & SWITCH", "Suis Pisau / Knife Switch DC", {
       width: 1.28, height: 0.36, borderColor: "#fbbf24"
     });
     switchSign.mesh.position.set(1.85, 0.22, 1.88);
@@ -506,7 +506,7 @@
     switchSign.mesh.rotation.y = -0.18;
     scene.add(switchSign.mesh);
 
-    const sludgeSign = APP.createLabelSign("ENAP CEMAR ANOD", "Bendasing Tak Larut", {
+    const sludgeSign = APP.createLabelSign("ENAP CEMAR ANOD / ANODE SLUDGE", "Bendasing Tak Larut / Insoluble Impurities", {
       width: 1.02, height: 0.30, borderColor: "#f59e0b"
     });
     sludgeSign.mesh.position.set(ANODE_X - 0.12, 0.48, 0.72);
@@ -589,24 +589,24 @@
         tubeAnode.setWaterColor(COLOR_CLEAR);
         tubeCathode.setWaterColor(COLOR_CLEAR);
         cellSign.setText(
-          "SEL ELEKTROLITIK",
-          state.hclConc === "concentrated" ? "HCl Pekat 1.0 mol dm⁻³" : "HCl Cair 0.0001 mol dm⁻³",
+          "SEL ELEKTROLITIK / ELECTROLYTIC CELL",
+          state.hclConc === "concentrated" ? "HCl Pekat / Conc. 1.0 mol dm⁻³" : "HCl Cair / Dilute 0.0001 mol dm⁻³",
           state.hclConc === "concentrated" ? "#a3e635" : "#38bdf8"
         );
       } else if (isPurify) {
         cell.setElectrolyte(COLOR_CUSO4_DEEP, 0.62);
         tubeAnode.setWaterColor(COLOR_CUSO4_DEEP);
-        cellSign.setText("SEL PENULENAN Cu", "Cu(NO₃)₂ 1.0 mol dm⁻³", "#38bdf8");
+        cellSign.setText("SEL PENULENAN Cu / PURIFICATION CELL", "Cu(NO₃)₂ 1.0 mol dm⁻³", "#38bdf8");
       } else if (isPlate) {
         cell.setElectrolyte(COLOR_CUSO4_DEEP, 0.62);
         tubeAnode.setWaterColor(COLOR_CUSO4_DEEP);
-        cellSign.setText("SEL PENYADURAN Cu", "CuSO₄ 1.0 mol dm⁻³ (0.20 A)", "#f59e0b");
+        cellSign.setText("SEL PENYADURAN Cu / ELECTROPLATING CELL", "CuSO₄ 1.0 mol dm⁻³ (0.20 A)", "#f59e0b");
       } else {
         cell.setElectrolyte(COLOR_CUSO4_DEEP, 0.62);
         tubeAnode.setWaterColor(COLOR_CUSO4_DEEP);
         cellSign.setText(
-          "SEL ELEKTROLITIK",
-          state.elecType === "copper" ? "CuSO₄ 1.0 M • Elektrod Cu" : "CuSO₄ 1.0 M • Elektrod C",
+          "SEL ELEKTROLITIK / ELECTROLYTIC CELL",
+          state.elecType === "copper" ? "CuSO₄ 1.0 M • Elektrod / Electrodes Cu" : "CuSO₄ 1.0 M • Elektrod / Electrodes C",
           "#38bdf8"
         );
       }
@@ -617,84 +617,90 @@
       if (state.mod === "conc") {
         if (state.hclConc === "concentrated") {
           return {
-            sp: "MODUL 1 • SP 9.4.3ii (HCl PEKAT 1.0 M)",
+            sp: "MODUL 1 / MODULE 1 • SP 9.4.3ii (HCl PEKAT / CONC. 1.0 M)",
             amps: 1.35,
-            title: "Kesan Kepekatan: Asid Hidroklorik Pekat (1.0 mol dm⁻³)",
-            ions: "H⁺, Cl⁻ dan OH⁻",
-            anObs: "Gelembung gas kuning kehijauan berbau sengit (Cl₂). Kertas litmus biru lembap bertukar merah lalu luntur menjadi putih.",
+            title: "Kesan Kepekatan: Asid Hidroklorik Pekat (1.0 mol dm⁻³)<span class=\"bi-en\">Effect of Concentration: Concentrated Hydrochloric Acid (1.0 mol dm⁻³)</span>",
+            titleInline: "Kesan Kepekatan: HCl Pekat (1.0 M) <em class=\"bi-en-inline\">Effect of Concentration: Conc. HCl (1.0 M)</em>",
+            ions: "H⁺, Cl⁻ dan OH⁻ <em class=\"bi-en-inline\">H⁺, Cl⁻ and OH⁻</em>",
+            anObs: "Gelembung gas kuning kehijauan berbau sengit (Cl₂). Kertas litmus biru lembap bertukar merah lalu luntur menjadi putih.<span class=\"bi-en\">Bubbles of pungent greenish-yellow gas (Cl₂). Damp blue litmus paper turns red then bleaches white.</span>",
             anHalf: "2Cl⁻(ak) → Cl₂(g) + 2e⁻",
-            anWhy: "Kepekatan ion Cl⁻ jauh lebih tinggi daripada ion OH⁻ → ion Cl⁻ dipilih untuk dinyahcas di anod.",
-            catObs: "Gelembung gas tidak berwarna (H₂). Menghasilkan bunyi 'pop' dengan kayu uji bernyala.",
+            anWhy: "Kepekatan ion Cl⁻ jauh lebih tinggi daripada ion OH⁻ → ion Cl⁻ dipilih untuk dinyahcas di anod.<span class=\"bi-en\">Concentration of Cl⁻ ions is much higher than OH⁻ ions → Cl⁻ ions are selectively discharged at the anode.</span>",
+            catObs: "Gelembung gas tidak berwarna (H₂). Menghasilkan bunyi 'pop' dengan kayu uji bernyala.<span class=\"bi-en\">Bubbles of colourless gas (H₂). Produces a 'pop' sound with a burning wooden splinter.</span>",
             catHalf: "2H⁺(ak) + 2e⁻ → H₂(g)",
-            catWhy: "Satu-satunya kation yang hadir ialah ion H⁺."
+            catWhy: "Satu-satunya kation yang hadir ialah ion H⁺.<span class=\"bi-en\">The only cation present is the H⁺ ion.</span>"
           };
         }
         return {
-          sp: "MODUL 1 • SP 9.4.3ii (HCl CAIR 0.0001 M)",
+          sp: "MODUL 1 / MODULE 1 • SP 9.4.3ii (HCl CAIR / DILUTE 0.0001 M)",
           amps: 0.72,
-          title: "Kesan Kepekatan: Asid Hidroklorik Cair (0.0001 mol dm⁻³)",
-          ions: "H⁺, Cl⁻ dan OH⁻",
-          anObs: "Gelembung gas tidak berwarna (O₂). Menyalakan semula kayu uji berbara dengan marak.",
+          title: "Kesan Kepekatan: Asid Hidroklorik Cair (0.0001 mol dm⁻³)<span class=\"bi-en\">Effect of Concentration: Dilute Hydrochloric Acid (0.0001 mol dm⁻³)</span>",
+          titleInline: "Kesan Kepekatan: HCl Cair (0.0001 M) <em class=\"bi-en-inline\">Effect of Concentration: Dilute HCl (0.0001 M)</em>",
+          ions: "H⁺, Cl⁻ dan OH⁻ <em class=\"bi-en-inline\">H⁺, Cl⁻ and OH⁻</em>",
+          anObs: "Gelembung gas tidak berwarna (O₂). Menyalakan semula kayu uji berbara dengan marak.<span class=\"bi-en\">Bubbles of colourless gas (O₂). Relights a glowing wooden splinter brightly.</span>",
           anHalf: "4OH⁻(ak) → O₂(g) + 2H₂O(ce) + 4e⁻",
-          anWhy: "Dalam larutan cair, kepekatan Cl⁻ rendah; nilai E° bagi OH⁻ (+0.40 V) lebih negatif daripada Cl⁻ (+1.36 V) → ion OH⁻ dipilih.",
-          catObs: "Gelembung gas tidak berwarna (H₂). Menghasilkan bunyi 'pop' dengan kayu uji bernyala.",
+          anWhy: "Dalam larutan cair, kepekatan Cl⁻ rendah; nilai E° bagi OH⁻ (+0.40 V) lebih negatif daripada Cl⁻ (+1.36 V) → ion OH⁻ dipilih.<span class=\"bi-en\">In dilute solution, Cl⁻ concentration is low; E° value of OH⁻ (+0.40 V) is more negative than Cl⁻ (+1.36 V) → OH⁻ ions are selected.</span>",
+          catObs: "Gelembung gas tidak berwarna (H₂). Menghasilkan bunyi 'pop' dengan kayu uji bernyala.<span class=\"bi-en\">Bubbles of colourless gas (H₂). Produces a 'pop' sound with a burning wooden splinter.</span>",
           catHalf: "2H⁺(ak) + 2e⁻ → H₂(g)",
-          catWhy: "Satu-satunya kation yang hadir ialah ion H⁺."
+          catWhy: "Satu-satunya kation yang hadir ialah ion H⁺.<span class=\"bi-en\">The only cation present is the H⁺ ion.</span>"
         };
       }
       if (state.mod === "electrode") {
         if (state.elecType === "copper") {
           return {
-            sp: "MODUL 2 • SP 9.4.3iii (ELEKTROD KUPRUM)",
+            sp: "MODUL 2 / MODULE 2 • SP 9.4.3iii (ELEKTROD KUPRUM / COPPER)",
             amps: 1.10,
-            title: "Kesan Jenis Elektrod: CuSO₄ dengan Elektrod Kuprum (Aktif)",
-            ions: "Cu²⁺, SO₄²⁻, H⁺ dan OH⁻ (Anod aktif Cu)",
-            anObs: "Kepingan kuprum anod menipis dan melarut. Tiada gas dibebaskan.",
+            title: "Kesan Jenis Elektrod: CuSO₄ dengan Elektrod Kuprum (Aktif)<span class=\"bi-en\">Effect of Type of Electrode: CuSO₄ with Copper Electrodes (Active)</span>",
+            titleInline: "Elektrod Kuprum (Aktif) <em class=\"bi-en-inline\">Copper Electrodes (Active)</em>",
+            ions: "Cu²⁺, SO₄²⁻, H⁺ dan OH⁻ (Anod aktif Cu) <em class=\"bi-en-inline\">Cu²⁺, SO₄²⁻, H⁺ and OH⁻ (Active Cu anode)</em>",
+            anObs: "Kepingan kuprum anod menipis dan melarut. Tiada gas dibebaskan.<span class=\"bi-en\">Copper anode plate becomes thinner and dissolves. No gas is released.</span>",
             anHalf: "Cu(p) → Cu²⁺(ak) + 2e⁻",
-            anWhy: "Kuprum ialah elektrod aktif — atom kuprum di anod mengion menghasilkan ion Cu²⁺ ke dalam larutan.",
-            catObs: "Enapan pepejal perang kuprum menebal di katod. Keamatan warna biru larutan CuSO₄ KEKAL TIDAK BERUBAH!",
+            anWhy: "Kuprum ialah elektrod aktif — atom kuprum di anod mengion menghasilkan ion Cu²⁺ ke dalam larutan.<span class=\"bi-en\">Copper is an active electrode — copper atoms at the anode ionise to form Cu²⁺ ions into the solution.</span>",
+            catObs: "Enapan pepejal perang kuprum menebal di katod. Keamatan warna biru larutan CuSO₄ KEKAL TIDAK BERUBAH!<span class=\"bi-en\">Brown solid copper deposit thickens at the cathode. Blue colour intensity of CuSO₄ solution REMAINS UNCHANGED!</span>",
             catHalf: "Cu²⁺(ak) + 2e⁻ → Cu(p)",
-            catWhy: "Kadar pembentukan ion Cu²⁺ di anod sama dengan kadar nyahcas ion Cu²⁺ di katod → kepekatan ion Cu²⁺ kekal malar."
+            catWhy: "Kadar pembentukan ion Cu²⁺ di anod sama dengan kadar nyahcas ion Cu²⁺ di katod → kepekatan ion Cu²⁺ kekal malar.<span class=\"bi-en\">Rate of Cu²⁺ ion formation at the anode equals rate of Cu²⁺ ion discharge at the cathode → concentration of Cu²⁺ ions remains constant.</span>"
           };
         }
         return {
-          sp: "MODUL 2 • SP 9.4.3iii (ELEKTROD KARBON)",
+          sp: "MODUL 2 / MODULE 2 • SP 9.4.3iii (ELEKTROD KARBON / CARBON)",
           amps: 0.92,
-          title: "Perbandingan: CuSO₄ dengan Elektrod Karbon (Lengai)",
-          ions: "Cu²⁺, SO₄²⁻, H⁺ dan OH⁻",
-          anObs: "Gelembung gas oksigen tidak berwarna dibebaskan (menyalakan kayu uji berbara).",
+          title: "Perbandingan: CuSO₄ dengan Elektrod Karbon (Lengai)<span class=\"bi-en\">Comparison: CuSO₄ with Carbon Electrodes (Inert)</span>",
+          titleInline: "Elektrod Karbon (Lengai) <em class=\"bi-en-inline\">Carbon Electrodes (Inert)</em>",
+          ions: "Cu²⁺, SO₄²⁻, H⁺ dan OH⁻ <em class=\"bi-en-inline\">Cu²⁺, SO₄²⁻, H⁺ and OH⁻</em>",
+          anObs: "Gelembung gas oksigen tidak berwarna dibebaskan (menyalakan kayu uji berbara).<span class=\"bi-en\">Bubbles of colourless oxygen gas are released (relights a glowing wooden splinter).</span>",
           anHalf: "4OH⁻(ak) → O₂(g) + 2H₂O(ce) + 4e⁻",
-          anWhy: "Elektrod karbon bersifat lengai; nilai E° bagi OH⁻ (+0.40 V) lebih negatif daripada SO₄²⁻ (+2.01 V).",
-          catObs: "Enapan perang kuprum pada katod karbon. Keamatan warna biru larutan CuSO₄ SEMAKIN PUDAR.",
+          anWhy: "Elektrod karbon bersifat lengai; nilai E° bagi OH⁻ (+0.40 V) lebih negatif daripada SO₄²⁻ (+2.01 V).<span class=\"bi-en\">Carbon electrode is inert; E° value of OH⁻ (+0.40 V) is more negative than SO₄²⁻ (+2.01 V).</span>",
+          catObs: "Enapan perang kuprum pada katod karbon. Keamatan warna biru larutan CuSO₄ SEMAKIN PUDAR.<span class=\"bi-en\">Brown copper deposit on carbon cathode. Blue colour intensity of CuSO₄ solution BECOMES PALER.</span>",
           catHalf: "Cu²⁺(ak) + 2e⁻ → Cu(p)",
-          catWhy: "Kepekatan ion Cu²⁺ berkurang kerana ion Cu²⁺ dinyahcas di katod tanpa diganti dari anod."
+          catWhy: "Kepekatan ion Cu²⁺ berkurang kerana ion Cu²⁺ dinyahcas di katod tanpa diganti dari anod.<span class=\"bi-en\">Concentration of Cu²⁺ ions decreases because Cu²⁺ ions are discharged at the cathode without being replaced from the anode.</span>"
         };
       }
       if (state.mod === "purify") {
         return {
-          sp: "MODUL 3 • SP 9.4.5a (PENULENAN KUPRUM)",
+          sp: "MODUL 3 / MODULE 3 • SP 9.4.5a (PENULENAN KUPRUM / PURIFICATION)",
           amps: 1.05,
-          title: "Penulenan Logam Kuprum Tidak Tulen dalam Cu(NO₃)₂ 1.0 M (Aktiviti 1H)",
-          ions: "Cu²⁺, NO₃⁻, H⁺ dan OH⁻",
-          anObs: "Bongkah kuprum tak tulen (Anod +) menipis dan melarut; bendasing tak larut gugur membentuk enap cemar anod di dasar sel.",
+          title: "Penulenan Logam Kuprum Tidak Tulen dalam Cu(NO₃)₂ 1.0 M (Aktiviti 1H)<span class=\"bi-en\">Purification of Impure Copper Metal in 1.0 M Cu(NO₃)₂ (Activity 1H)</span>",
+          titleInline: "Penulenan Kuprum Tidak Tulen <em class=\"bi-en-inline\">Purification of Impure Copper</em>",
+          ions: "Cu²⁺, NO₃⁻, H⁺ dan OH⁻ <em class=\"bi-en-inline\">Cu²⁺, NO₃⁻, H⁺ and OH⁻</em>",
+          anObs: "Bongkah kuprum tak tulen (Anod +) menipis dan melarut; bendasing tak larut gugur membentuk enap cemar anod di dasar sel.<span class=\"bi-en\">Impure copper block (Anode +) becomes thinner and dissolves; insoluble impurities fall to form anode sludge at the bottom of the cell.</span>",
           anHalf: "Cu(p) → Cu²⁺(ak) + 2e⁻",
-          anWhy: "Kuprum tak tulen MESTI dijadikan Anod (+) supaya atom kuprum mengion ke dalam elektrolit manakala bendasing mendap di bawah anod.",
-          catObs: "Kepingan kuprum tulen (Katod −) menebal dengan enapan perang kuprum tulen berkilat. Warna biru larutan kekal.",
+          anWhy: "Kuprum tak tulen MESTI dijadikan Anod (+) supaya atom kuprum mengion ke dalam elektrolit manakala bendasing mendap di bawah anod.<span class=\"bi-en\">Impure copper MUST be made the Anode (+) so copper atoms ionise into the electrolyte while impurities settle beneath the anode.</span>",
+          catObs: "Kepingan kuprum tulen (Katod −) menebal dengan enapan perang kuprum tulen berkilat. Warna biru larutan kekal.<span class=\"bi-en\">Pure copper plate (Cathode −) thickens with shiny brown pure copper deposit. Blue colour of solution remains unchanged.</span>",
           catHalf: "Cu²⁺(ak) + 2e⁻ → Cu(p)",
-          catWhy: "Ion Cu²⁺ tertarik ke katod (−) dan dinyahcas membentuk lapisan kuprum tulen."
+          catWhy: "Ion Cu²⁺ tertarik ke katod (−) dan dinyahcas membentuk lapisan kuprum tulen.<span class=\"bi-en\">Cu²⁺ ions are attracted to the cathode (−) and discharged to form a layer of pure copper.</span>"
         };
       }
       return {
-        sp: "MODUL 4 • SP 9.4.5b (PENYADURAN SUDU BESI)",
+        sp: "MODUL 4 / MODULE 4 • SP 9.4.5b (PENYADURAN SUDU BESI / ELECTROPLATING)",
         amps: 0.20,
-        title: "Penyaduran Sudu Besi dengan Logam Kuprum (Aktiviti 1G)",
-        ions: "Cu²⁺, SO₄²⁻, H⁺ dan OH⁻",
-        anObs: "Kepingan kuprum (Anod +) menipis secara perlahan. Keamatan warna biru larutan CuSO₄ kekal.",
+        title: "Penyaduran Sudu Besi dengan Logam Kuprum (Aktiviti 1G)<span class=\"bi-en\">Electroplating of an Iron Spoon with Copper Metal (Activity 1G)</span>",
+        titleInline: "Penyaduran Sudu Besi <em class=\"bi-en-inline\">Electroplating of Iron Spoon</em>",
+        ions: "Cu²⁺, SO₄²⁻, H⁺ dan OH⁻ <em class=\"bi-en-inline\">Cu²⁺, SO₄²⁻, H⁺ and OH⁻</em>",
+        anObs: "Kepingan kuprum (Anod +) menipis secara perlahan. Keamatan warna biru larutan CuSO₄ kekal.<span class=\"bi-en\">Copper plate (Anode +) gradually becomes thinner. Blue colour intensity of CuSO₄ solution remains unchanged.</span>",
         anHalf: "Cu(p) → Cu²⁺(ak) + 2e⁻",
-        anWhy: "Logam penyadur (kuprum) dijadikan Anod (+) untuk membekalkan ion Cu²⁺ secara berterusan.",
-        catObs: "Sudu besi (Katod −) disadur dengan lapisan kuprum perang kemerahan yang sekata dan berkilat (arus kecil 0.20 A & diputar perlahan).",
+        anWhy: "Logam penyadur (kuprum) dijadikan Anod (+) untuk membekalkan ion Cu²⁺ secara berterusan.<span class=\"bi-en\">The plating metal (copper) is made the Anode (+) to continuously supply Cu²⁺ ions.</span>",
+        catObs: "Sudu besi (Katod −) disadur dengan lapisan kuprum perang kemerahan yang sekata dan berkilat (arus kecil 0.20 A &amp; diputar perlahan).<span class=\"bi-en\">Iron spoon (Cathode −) is electroplated with an even, shiny reddish-brown copper layer (low current 0.20 A &amp; rotated slowly).</span>",
         catHalf: "Cu²⁺(ak) + 2e⁻ → Cu(p)",
-        catWhy: "Objek yang hendak disadur (sudu besi) MESTI dijadikan Katod (−) supaya ion Cu²⁺ terenap pada permukaannya."
+        catWhy: "Objek yang hendak disadur (sudu besi) MESTI dijadikan Katod (−) supaya ion Cu²⁺ terenap pada permukaannya.<span class=\"bi-en\">The object to be electroplated (iron spoon) MUST be made the Cathode (−) so Cu²⁺ ions are deposited on its surface.</span>"
       };
     }
 
@@ -706,21 +712,21 @@
       }
       summarySlot.innerHTML = `
         <div class="ef3d-summary">
-          <h4 style="margin:0 0 6px 0;color:#7dd3fc;font-size:0.93rem;">✅ Rumusan &amp; Persamaan Setengah KSSM: ${m.title}</h4>
-          <p style="margin:0 0 6px 0;font-size:0.74rem;color:#94a3b8;">Ion hadir dalam elektrolit: <strong style="color:#e2e8f0;">${m.ions}</strong></p>
+          <h4 style="margin:0 0 6px 0;color:#7dd3fc;font-size:0.93rem;">✅ Rumusan &amp; Persamaan Setengah KSSM: ${m.titleInline}<span class="bi-en">Summary &amp; Half-Equations (KSSM)</span></h4>
+          <p style="margin:0 0 6px 0;font-size:0.74rem;color:#94a3b8;">Ion hadir dalam elektrolit <em class="bi-en-inline">Ions present in electrolyte</em>: <strong style="color:#e2e8f0;">${m.ions}</strong></p>
           <table class="ef3d-table">
             <thead>
-              <tr><th>Elektrod</th><th>Pemerhatian 3D</th><th>Persamaan Setengah</th><th>Sebab / Penerangan KSSM</th></tr>
+              <tr><th>Elektrod<span class="bi-en">Electrode</span></th><th>Pemerhatian 3D<span class="bi-en">3D Observation</span></th><th>Persamaan Setengah<span class="bi-en">Half-Equation</span></th><th>Sebab / Penerangan KSSM<span class="bi-en">Reason / KSSM Explanation</span></th></tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong style="color:#fca5a5;">Anod (+)</strong></td>
+                <td><strong style="color:#fca5a5;">Anod (+)<span class="bi-en">Anode (+)</span></strong></td>
                 <td>${m.anObs}</td>
                 <td class="ef3d-eq">${m.anHalf}</td>
                 <td>${m.anWhy}</td>
               </tr>
               <tr>
-                <td><strong style="color:#93c5fd;">Katod (−)</strong></td>
+                <td><strong style="color:#93c5fd;">Katod (−)<span class="bi-en">Cathode (−)</span></strong></td>
                 <td>${m.catObs}</td>
                 <td class="ef3d-eq">${m.catHalf}</td>
                 <td>${m.catWhy}</td>
@@ -738,22 +744,22 @@
       });
       hudK.textContent = m.sp;
       hudV.textContent = state.switchOn
-        ? `Suis ON • ${m.amps.toFixed(2)} A`
-        : "Suis Terbuka (0.00 A)";
+        ? `Suis ON / Switch ON • ${m.amps.toFixed(2)} A`
+        : "Suis Terbuka / Switch Open (0.00 A)";
 
       let subHtml = "";
       if (state.mod === "conc") {
         subHtml = `
           <div class="ef3d-subbar">
-            <button type="button" id="ef3SubConc" class="ef3d-sub-btn ${state.hclConc === "concentrated" ? "active" : ""}">🧪 HCl Pekat (1.0 M)</button>
-            <button type="button" id="ef3SubDil" class="ef3d-sub-btn ${state.hclConc === "dilute" ? "active" : ""}">💧 HCl Cair (0.0001 M)</button>
+            <button type="button" id="ef3SubConc" class="ef3d-sub-btn ${state.hclConc === "concentrated" ? "active" : ""}">🧪 HCl Pekat (1.0 M) <em class="bi-en-inline">Conc. HCl</em></button>
+            <button type="button" id="ef3SubDil" class="ef3d-sub-btn ${state.hclConc === "dilute" ? "active" : ""}">💧 HCl Cair (0.0001 M) <em class="bi-en-inline">Dilute HCl</em></button>
           </div>
         `;
       } else if (state.mod === "electrode") {
         subHtml = `
           <div class="ef3d-subbar">
-            <button type="button" id="ef3SubCu" class="ef3d-sub-btn ${state.elecType === "copper" ? "active" : ""}">🟧 Elektrod Kuprum</button>
-            <button type="button" id="ef3SubC" class="ef3d-sub-btn ${state.elecType === "carbon" ? "active" : ""}">⬛ Elektrod Karbon</button>
+            <button type="button" id="ef3SubCu" class="ef3d-sub-btn ${state.elecType === "copper" ? "active" : ""}">🟧 Elektrod Kuprum <em class="bi-en-inline">Copper</em></button>
+            <button type="button" id="ef3SubC" class="ef3d-sub-btn ${state.elecType === "carbon" ? "active" : ""}">⬛ Elektrod Karbon <em class="bi-en-inline">Carbon</em></button>
           </div>
         `;
       }
@@ -761,15 +767,15 @@
       let gasBtnsHtml = "";
       if (state.mod === "conc") {
         const anLabel = state.hclConc === "concentrated"
-          ? "🟦 2a. Uji Gas Anod (Cl₂) dengan Kertas Litmus Biru Lembap"
-          : "🔥 2a. Uji Gas Anod (O₂) dengan Kayu Uji Berbara";
+          ? "🟦 2a. Uji Gas Anod (Cl₂) dengan Kertas Litmus Biru Lembap <em class=\"bi-en-inline\">Test Anode Gas (Cl₂) with Damp Blue Litmus Paper</em>"
+          : "🔥 2a. Uji Gas Anod (O₂) dengan Kayu Uji Berbara <em class=\"bi-en-inline\">Test Anode Gas (O₂) with Glowing Splinter</em>";
         gasBtnsHtml = `
           <button type="button" id="ef3TestAnode" class="ef3d-btn ef3d-btn-amber" ${!state.switchOn ? "disabled" : ""}>${anLabel}</button>
-          <button type="button" id="ef3TestCathode" class="ef3d-btn ef3d-btn-blue" ${!state.switchOn ? "disabled" : ""}>💥 2b. Uji Gas Katod (H₂) dengan Kayu Uji Bernyala</button>
+          <button type="button" id="ef3TestCathode" class="ef3d-btn ef3d-btn-blue" ${!state.switchOn ? "disabled" : ""}>💥 2b. Uji Gas Katod (H₂) dengan Kayu Uji Bernyala <em class="bi-en-inline">Test Cathode Gas (H₂) with Burning Splinter</em></button>
         `;
       } else if (state.mod === "electrode" && state.elecType === "carbon") {
         gasBtnsHtml = `
-          <button type="button" id="ef3TestAnode" class="ef3d-btn ef3d-btn-amber" ${!state.switchOn ? "disabled" : ""}>🔥 2. Uji Gas Anod (O₂) dengan Kayu Uji Berbara</button>
+          <button type="button" id="ef3TestAnode" class="ef3d-btn ef3d-btn-amber" ${!state.switchOn ? "disabled" : ""}>🔥 2. Uji Gas Anod (O₂) dengan Kayu Uji Berbara <em class="bi-en-inline">Test Anode Gas (O₂) with Glowing Splinter</em></button>
         `;
       }
 
@@ -777,17 +783,17 @@
         <h4>${m.title}</h4>
         <p>${
           state.mod === "conc"
-            ? "Bandingkan hasil elektrolisis di anod bagi HCl pekat (gas Cl₂ kuning kehijauan) vs HCl cair (gas O₂ tidak berwarna)."
+            ? "Bandingkan hasil elektrolisis di anod bagi HCl pekat (gas Cl₂ kuning kehijauan) vs HCl cair (gas O₂ tidak berwarna).<span class=\"bi-en\">Compare the electrolysis products at the anode for concentrated HCl (greenish-yellow Cl₂ gas) vs dilute HCl (colourless O₂ gas).</span>"
             : state.mod === "electrode"
-              ? "Bandingkan elektrod kuprum aktif (warna biru larutan CuSO₄ kekal) vs elektrod karbon lengai (warna biru semakin pudar)."
+              ? "Bandingkan elektrod kuprum aktif (warna biru larutan CuSO₄ kekal) vs elektrod karbon lengai (warna biru semakin pudar).<span class=\"bi-en\">Compare active copper electrodes (blue colour of CuSO₄ solution remains unchanged) vs inert carbon electrodes (blue colour fades).</span>"
               : state.mod === "purify"
-                ? "Kuprum tak tulen disambung ke Anod (+) dan kuprum tulen ke Katod (−). Hidupkan suis untuk melihat enap cemar anod gugur ke dasar sel."
-                : "Kepingan kuprum di Anod (+) dan sudu besi di Katod (−) dengan arus kecil 0.20 A untuk menghasilkan saduran kuprum yang sekata."
+                ? "Kuprum tak tulen disambung ke Anod (+) dan kuprum tulen ke Katod (−). Hidupkan suis untuk melihat enap cemar anod gugur ke dasar sel.<span class=\"bi-en\">Impure copper is connected to the Anode (+) and pure copper to the Cathode (−). Turn on the switch to observe anode sludge settling at the bottom.</span>"
+                : "Kepingan kuprum di Anod (+) dan sudu besi di Katod (−) dengan arus kecil 0.20 A untuk menghasilkan saduran kuprum yang sekata.<span class=\"bi-en\">Copper plate at the Anode (+) and iron spoon at the Cathode (−) with a low current of 0.20 A to produce an even copper electroplating layer.</span>"
         }</p>
         ${subHtml}
         <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
           <button type="button" id="ef3SwitchBtn" class="ef3d-btn ${state.switchOn ? "ef3d-btn-amber" : "ef3d-btn-primary"}">
-            ${state.switchOn ? "⚡ Matikan Suis Litar (OFF)" : "⚡ 1. Hidupkan Suis Litar 6V DC (ON)"}
+            ${state.switchOn ? "⚡ Matikan Suis Litar (OFF) <em class=\"bi-en-inline\">Turn OFF Circuit Switch</em>" : "⚡ 1. Hidupkan Suis Litar 6V DC (ON) <em class=\"bi-en-inline\">Turn ON 6V DC Circuit Switch</em>"}
           </button>
           ${gasBtnsHtml}
         </div>
@@ -811,19 +817,19 @@
           setCameraPreset("cell");
           if (state.mod === "conc") {
             setFeedback("info", state.hclConc === "concentrated"
-              ? "⚡ <strong>Suis ON (1.35 A):</strong> Gelembung gas <strong>kuning kehijauan (Cl₂)</strong> naik di anod dan gas tidak berwarna <strong>(H₂)</strong> di katod! Jalankan ujian gas di Langkah 2."
-              : "⚡ <strong>Suis ON (0.72 A):</strong> Gelembung gas tidak berwarna <strong>(O₂)</strong> naik di anod dan <strong>(H₂)</strong> di katod! Jalankan ujian kayu uji di Langkah 2.");
+              ? "⚡ <strong>Suis ON (1.35 A):</strong> Gelembung gas <strong>kuning kehijauan (Cl₂)</strong> naik di anod dan gas tidak berwarna <strong>(H₂)</strong> di katod! Jalankan ujian gas di Langkah 2.<span class=\"bi-en\">Switch ON (1.35 A): Greenish-yellow gas bubbles (Cl₂) rise at the anode and colourless gas (H₂) at the cathode! Perform the gas tests in Step 2.</span>"
+              : "⚡ <strong>Suis ON (0.72 A):</strong> Gelembung gas tidak berwarna <strong>(O₂)</strong> naik di anod dan <strong>(H₂)</strong> di katod! Jalankan ujian kayu uji di Langkah 2.<span class=\"bi-en\">Switch ON (0.72 A): Colourless gas bubbles (O₂) rise at the anode and (H₂) at the cathode! Perform the wooden splinter tests in Step 2.</span>");
           } else if (state.mod === "electrode") {
             setFeedback("success", state.elecType === "copper"
-              ? "⚡ <strong>Elektrod Kuprum Aktif (1.10 A):</strong> Anod kuprum menipis, katod kuprum menebal perang, dan <strong>keamatan warna biru CuSO₄ kekal tidak berubah</strong>!"
-              : "⚡ <strong>Elektrod Karbon Lengai (0.92 A):</strong> Gas O₂ terbebas di anod, enapan perang Cu di katod, dan <strong>warna biru CuSO₄ semakin pudar</strong>!");
+              ? "⚡ <strong>Elektrod Kuprum Aktif (1.10 A):</strong> Anod kuprum menipis, katod kuprum menebal perang, dan <strong>keamatan warna biru CuSO₄ kekal tidak berubah</strong>!<span class=\"bi-en\">Active Copper Electrodes (1.10 A): Copper anode becomes thinner, copper cathode thickens with brown deposit, and the blue colour intensity of CuSO₄ remains unchanged!</span>"
+              : "⚡ <strong>Elektrod Karbon Lengai (0.92 A):</strong> Gas O₂ terbebas di anod, enapan perang Cu di katod, dan <strong>warna biru CuSO₄ semakin pudar</strong>!<span class=\"bi-en\">Inert Carbon Electrodes (0.92 A): O₂ gas is released at the anode, brown Cu deposit forms at the cathode, and the blue colour of CuSO₄ becomes paler!</span>");
           } else if (state.mod === "purify") {
-            setFeedback("success", "⚡ <strong>Penulenan Kuprum Aktif (1.05 A):</strong> Anod kuprum tak tulen melarut dalam Cu(NO₃)₂ 1.0 M, <strong>enap cemar anod</strong> gugur ke dasar sel di bawah anod, manakala katod kuprum tulen menebal!");
+            setFeedback("success", "⚡ <strong>Penulenan Kuprum Aktif (1.05 A):</strong> Anod kuprum tak tulen melarut dalam Cu(NO₃)₂ 1.0 M, <strong>enap cemar anod</strong> gugur ke dasar sel di bawah anod, manakala katod kuprum tulen menebal!<span class=\"bi-en\">Active Copper Purification (1.05 A): Impure copper anode dissolves in 1.0 M Cu(NO₃)₂, anode sludge falls to the bottom below the anode, while the pure copper cathode thickens!</span>");
           } else {
-            setFeedback("success", "⚡ <strong>Penyaduran Sudu Besi (0.20 A):</strong> Sudu besi di katod (−) berputar perlahan dan disadur secara sekata dengan lapisan kuprum perang berkilat!");
+            setFeedback("success", "⚡ <strong>Penyaduran Sudu Besi (0.20 A):</strong> Sudu besi di katod (−) berputar perlahan dan disadur secara sekata dengan lapisan kuprum perang berkilat!<span class=\"bi-en\">Electroplating Iron Spoon (0.20 A): The iron spoon at the cathode (−) rotates slowly and is evenly electroplated with a shiny brown copper layer!</span>");
           }
         } else {
-          setFeedback("info", "🔌 Suis litar dimatikan (0.00 A).");
+          setFeedback("info", "🔌 Suis litar dimatikan (0.00 A).<span class=\"bi-en\">Circuit switch turned OFF (0.00 A).</span>");
         }
         renderUI();
         renderSummary();
@@ -839,15 +845,15 @@
             litmusStrip.visible = true;
             litmusStrip.position.x = LITMUS_START_X;
             litmus.setOriginalColor("blue");
-            litmus.setTag("LITMUS BIRU", "#60a5fa");
+            litmus.setTag("LITMUS BIRU / BLUE", "#60a5fa");
             splint.group.visible = false;
-            setFeedback("success", "🟦→🟥→⬜ <strong>Pengesahan Gas Cl₂:</strong> Kertas litmus biru lembap di mulut tabung anod bertukar <strong>MERAH dahulu lalu LUNTUR menjadi PUTIH</strong> — mengesahkan gas <strong>klorin (Cl₂)</strong>!");
+            setFeedback("success", "🟦→🟥→⬜ <strong>Pengesahan Gas Cl₂:</strong> Kertas litmus biru lembap di mulut tabung anod bertukar <strong>MERAH dahulu lalu LUNTUR menjadi PUTIH</strong> — mengesahkan gas <strong>klorin (Cl₂)</strong>!<span class=\"bi-en\">Confirmation of Cl₂ Gas: Damp blue litmus paper at the mouth of the anode tube turns RED first and then BLEACHES WHITE — confirming chlorine gas (Cl₂)!</span>");
           } else {
             litmusStrip.visible = false;
             splint.group.visible = true;
             splint.group.position.set(ANODE_X + 0.05, 2.32, 0.14);
             splint.setMode("relight");
-            setFeedback("success", "🔥 <strong>Pengesahan Gas O₂:</strong> Kayu uji berbara <strong>menyala semula dengan marak</strong> di tabung anod — mengesahkan gas <strong>oksigen (O₂)</strong>!");
+            setFeedback("success", "🔥 <strong>Pengesahan Gas O₂:</strong> Kayu uji berbara <strong>menyala semula dengan marak</strong> di tabung anod — mengesahkan gas <strong>oksigen (O₂)</strong>!<span class=\"bi-en\">Confirmation of O₂ Gas: Glowing wooden splinter relights brightly at the anode tube — confirming oxygen gas (O₂)!</span>");
           }
           renderSummary();
         });
@@ -863,7 +869,7 @@
           splint.group.position.set(CATHODE_X + 0.05, 2.32, 0.14);
           splint.setMode("pop");
           playPopSound();
-          setFeedback("success", "💥 <strong>Pengesahan Gas H₂:</strong> Kayu uji bernyala menghasilkan bunyi <strong>'POP!'</strong> di mulut tabung katod — mengesahkan gas <strong>hidrogen (H₂)</strong>!");
+          setFeedback("success", "💥 <strong>Pengesahan Gas H₂:</strong> Kayu uji bernyala menghasilkan bunyi <strong>'POP!'</strong> di mulut tabung katod — mengesahkan gas <strong>hidrogen (H₂)</strong>!<span class=\"bi-en\">Confirmation of H₂ Gas: Burning wooden splinter produces a 'POP!' sound at the mouth of the cathode tube — confirming hydrogen gas (H₂)!</span>");
           renderSummary();
         });
       }
@@ -887,7 +893,7 @@
       litmusAnimT = 0;
       litmusStrip.position.x = LITMUS_START_X;
       litmus.setOriginalColor("blue");
-      litmus.setTag("LITMUS BIRU", "#60a5fa");
+      litmus.setTag("LITMUS BIRU / BLUE", "#60a5fa");
       splint.group.visible = false;
       splint.setMode("off");
       sludgeGroup.visible = false;
@@ -898,7 +904,7 @@
       syncSceneVisibility();
       setCameraPreset("overview");
       const m = getCurrentMeta();
-      setFeedback("info", `🧪 <strong>${m.title}:</strong> Klik <strong>Hidupkan Suis Litar 6V DC</strong> untuk memulakan elektrolisis.`);
+      setFeedback("info", `🧪 <strong>${m.titleInline}:</strong> Klik <strong>Hidupkan Suis Litar 6V DC</strong> untuk memulakan elektrolisis.<span class="bi-en">Click Turn ON 6V DC Circuit Switch to start electrolysis.</span>`);
       renderUI();
       renderSummary();
     }
@@ -943,9 +949,9 @@
           const cK = Math.min(1, (litmusAnimT - 0.25) / 0.75);
           litmus.setReactionProgress(cK, "white", "red");
           if (cK < 0.55) {
-            litmus.setTag("BIRU → MERAH (ASID)", "#f87171");
+            litmus.setTag("BIRU → MERAH / RED (ASID)", "#f87171");
           } else {
-            litmus.setTag("LUNTUR → PUTIH (Cl₂)!", "#f8fafc");
+            litmus.setTag("LUNTUR / BLEACHED (Cl₂)!", "#f8fafc");
           }
         }
       }

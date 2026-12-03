@@ -17,15 +17,15 @@
   };
 
   const G1_DATA = {
-    Li: { sym: "Li", name: "Litium", speed: 1.4, flame: null, obs: "Bergerak perlahan di permukaan air dengan bunyi desisan lembut; tiada nyalaan.", eq: "2Li + 2H₂O → 2LiOH + H₂" },
-    Na: { sym: "Na", name: "Natrium", speed: 3.4, flame: 0xfacc15, obs: "Bergerak cergas, melebur menjadi sfera perak, berdesis & terbakar dengan nyalaan kuning!", eq: "2Na + 2H₂O → 2NaOH + H₂" },
-    K:  { sym: "K",  name: "Kalium",  speed: 6.0, flame: 0xc084fc, obs: "Bergerak sangat cergas, menyala serta-merta dengan nyalaan ungu kemerahan (lilac) & bunyi pop!", eq: "2K + 2H₂O → 2KOH + H₂" }
+    Li: { sym: "Li", name: "Litium", nameEn: "Lithium", speed: 1.4, flame: null, obs: "Bergerak perlahan di permukaan air dengan bunyi desisan lembut; tiada nyalaan.<span class=\"bi-en\">Moves slowly on the water surface with a gentle hissing sound; no flame.</span>", eq: "2Li + 2H₂O → 2LiOH + H₂" },
+    Na: { sym: "Na", name: "Natrium", nameEn: "Sodium", speed: 3.4, flame: 0xfacc15, obs: "Bergerak cergas, melebur menjadi sfera perak, berdesis &amp; terbakar dengan nyalaan kuning!<span class=\"bi-en\">Moves rapidly, melts into a silvery sphere, hisses &amp; burns with a yellow flame!</span>", eq: "2Na + 2H₂O → 2NaOH + H₂" },
+    K:  { sym: "K",  name: "Kalium", nameEn: "Potassium", speed: 6.0, flame: 0xc084fc, obs: "Bergerak sangat cergas, menyala serta-merta dengan nyalaan ungu kemerahan (lilac) &amp; bunyi pop!<span class=\"bi-en\">Moves very rapidly, ignites immediately with a lilac (reddish-purple) flame &amp; a pop sound!</span>", eq: "2K + 2H₂O → 2KOH + H₂" }
   };
 
   const G17_DATA = {
-    Cl2: { sym: "Cl₂", name: "Klorin", vapor: 0xbef264, glowHex: 0xffedd5, glowInt: 2.6, prod: "FeCl₃", obs: "Wul besi menyala SANGAT TERANG membentuk pepejal perang ferum(III) klorida, FeCl₃.", eq: "2Fe + 3Cl₂ → 2FeCl₃" },
-    Br2: { sym: "Br₂", name: "Bromin", vapor: 0xb45309, glowHex: 0xfb923c, glowInt: 1.5, prod: "FeBr₃", obs: "Wul besi membara TERANG membentuk pepejal perang ferum(III) bromida, FeBr₃.", eq: "2Fe + 3Br₂ → 2FeBr₃" },
-    I2:  { sym: "I₂",  name: "Iodin",  vapor: 0x9333ea, glowHex: 0xef4444, glowInt: 0.65, prod: "FeI₃", obs: "Wul besi membara MALAP membentuk pepejal perang ferum(III) iodida, FeI₃.", eq: "2Fe + 3I₂ → 2FeI₃" }
+    Cl2: { sym: "Cl₂", name: "Klorin", nameEn: "Chlorine", vapor: 0xbef264, glowHex: 0xffedd5, glowInt: 2.6, prod: "FeCl₃", obs: "Wul besi menyala SANGAT TERANG membentuk pepejal perang ferum(III) klorida, FeCl₃.<span class=\"bi-en\">Iron wool burns VERY BRIGHTLY forming brown solid iron(III) chloride, FeCl₃.</span>", eq: "2Fe + 3Cl₂ → 2FeCl₃" },
+    Br2: { sym: "Br₂", name: "Bromin", nameEn: "Bromine", vapor: 0xb45309, glowHex: 0xfb923c, glowInt: 1.5, prod: "FeBr₃", obs: "Wul besi membara TERANG membentuk pepejal perang ferum(III) bromida, FeBr₃.<span class=\"bi-en\">Iron wool glows BRIGHTLY forming brown solid iron(III) bromide, FeBr₃.</span>", eq: "2Fe + 3Br₂ → 2FeBr₃" },
+    I2:  { sym: "I₂",  name: "Iodin", nameEn: "Iodine", vapor: 0x9333ea, glowHex: 0xef4444, glowInt: 0.65, prod: "FeI₃", obs: "Wul besi membara MALAP membentuk pepejal perang ferum(III) iodida, FeI₃.<span class=\"bi-en\">Iron wool glows DIMLY forming brown solid iron(III) iodide, FeI₃.</span>", eq: "2Fe + 3I₂ → 2FeI₃" }
   };
 
   function injectStyles() {
@@ -76,7 +76,7 @@
   function mountGroup117Lab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="g3d-shell"><div class="g3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="g3d-shell"><div class="g3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -97,35 +97,35 @@
       <div class="g3d-shell">
         <div class="g3d-head">
           <div>
-            <span class="g3d-pill">Eksperimen Wajib T4 Bab 4 • 3D (SP 4.4.2 &amp; 4.5.2)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Sifat Kimia Unsur Kumpulan 1 (Li, Na, K) &amp; Kumpulan 17 (Cl₂, Br₂, I₂)</h3>
+            <span class="g3d-pill">Eksperimen Wajib T4 Bab 4 • 3D (SP 4.4.2 &amp; 4.5.2) <em class="bi-en-inline">Compulsory Experiment F4 Ch.4</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Sifat Kimia Unsur Kumpulan 1 (Li, Na, K) &amp; Kumpulan 17 (Cl₂, Br₂, I₂)<span class="bi-en">Chemical Properties of Group 1 Elements (Li, Na, K) &amp; Group 17 Elements (Cl₂, Br₂, I₂)</span></h3>
           </div>
           <div class="g3d-cam-bar">
-            <button type="button" class="g3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="g3d-cam-btn" data-cam="g1">💧 Zum Takung Kaca (Kumpulan 1)</button>
-            <button type="button" class="g3d-cam-btn" data-cam="g17">🔥 Zum Wul Besi (Kumpulan 17)</button>
+            <button type="button" class="g3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="g3d-cam-btn" data-cam="g1">💧 Zum Takung Kaca (Kumpulan 1) <em class="bi-en-inline">Zoom Glass Trough (Group 1)</em></button>
+            <button type="button" class="g3d-cam-btn" data-cam="g17">🔥 Zum Wul Besi (Kumpulan 17) <em class="bi-en-inline">Zoom Iron Wool (Group 17)</em></button>
           </div>
         </div>
 
         <div class="g3d-modes">
-          <button type="button" id="g3Part1" class="g3d-mode-btn active">💧 Bahagian A: Logam Alkali (Li, Na, K) + Air</button>
-          <button type="button" id="g3Part17" class="g3d-mode-btn">🔥 Bahagian B: Halogen (Cl₂, Br₂, I₂) + Wul Besi Panas</button>
+          <button type="button" id="g3Part1" class="g3d-mode-btn active">💧 Bahagian A: Logam Alkali (Li, Na, K) + Air <em class="bi-en-inline">Part A: Alkali Metals + Water</em></button>
+          <button type="button" id="g3Part17" class="g3d-mode-btn">🔥 Bahagian B: Halogen (Cl₂, Br₂, I₂) + Wul Besi Panas <em class="bi-en-inline">Part B: Halogens + Hot Iron Wool</em></button>
         </div>
 
         <div class="g3d-grid">
           <div class="g3d-stage" id="g3StageWrap">
             <div class="g3d-hud">
-              <div style="font-size:0.63rem;color:#e9d5ff;font-weight:800;">UNSUR DIPILIH</div>
-              <div id="g3HudVal" style="font-family:'JetBrains Mono',monospace;font-size:0.96rem;font-weight:800;color:#f8fafc;">Li (Litium)</div>
+              <div style="font-size:0.63rem;color:#e9d5ff;font-weight:800;">UNSUR DIPILIH / SELECTED ELEMENT</div>
+              <div id="g3HudVal" style="font-family:'JetBrains Mono',monospace;font-size:0.96rem;font-weight:800;color:#f8fafc;">Li (Litium / Lithium)</div>
             </div>
-            <div class="g3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Bandingkan kereaktifan menuruni Kumpulan 1 &amp; Kumpulan 17</div>
+            <div class="g3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Bandingkan kereaktifan menuruni Kumpulan 1 &amp; Kumpulan 17<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • Compare reactivity down Group 1 &amp; Group 17</span></div>
           </div>
 
           <div class="g3d-panel">
             <div id="g3FeedbackSlot"></div>
             <div class="g3d-card" id="g3ActionCard"></div>
             <div class="g3d-card">
-              <h4 style="margin:0 0 6px 0;font-size:0.84rem;color:#fde68a;">PEMERHATIAN EKSPERIMEN</h4>
+              <h4 style="margin:0 0 6px 0;font-size:0.84rem;color:#fde68a;">PEMERHATIAN EKSPERIMEN <em class="bi-en-inline">Experimental Observations</em></h4>
               <table class="g3d-table"><tbody id="g3ObsBody"></tbody></table>
             </div>
           </div>
@@ -177,7 +177,7 @@
     trough.group.position.set(-1.45, 0.0, 0.10);
     scene.add(trough.group);
 
-    const g1Sign = APP.createLabelSign("Takung Kaca + Air Suling", "Kumpulan 1 • Li (Litium)", {
+    const g1Sign = APP.createLabelSign("Takung Kaca / Glass Trough", "Kumpulan 1 / Group 1 • Li", {
       width: 1.50,
       height: 0.38,
       borderColor: "#38bdf8"
@@ -258,7 +258,7 @@
     vaporCyl.position.set(1.55, 1.65, 0.0);
     scene.add(vaporCyl);
 
-    const g17Sign = APP.createLabelSign("Tiub Pembakaran + Wul Besi", "Kumpulan 17 • Wap Cl₂", {
+    const g17Sign = APP.createLabelSign("Tiub Pembakaran + Wul Besi / Iron Wool", "Kumpulan 17 / Group 17 • Wap Cl₂", {
       width: 1.56,
       height: 0.38,
       borderColor: "#c084fc"
@@ -267,7 +267,7 @@
     g17Sign.mesh.rotation.x = -0.42;
     scene.add(g17Sign.mesh);
 
-    const g17ProdSign = APP.createLabelSign("Hasil: FeCl₃", "Pepejal Perang Terbentuk", {
+    const g17ProdSign = APP.createLabelSign("Hasil / Product: FeCl₃", "Pepejal Perang / Brown Solid", {
       width: 1.24,
       height: 0.34,
       borderColor: "#f59e0b"
@@ -309,17 +309,17 @@
 
       if (isG1) {
         const m = G1_DATA[state.metal];
-        hudVal.textContent = `${m.sym} (${m.name})`;
-        g1Sign.setText("Takung Kaca + Air Suling", `Kumpulan 1 • ${m.sym} (${m.name})`, "#38bdf8");
+        hudVal.textContent = `${m.sym} (${m.name} / ${m.nameEn})`;
+        g1Sign.setText("Takung Kaca / Glass Trough", `Kumpulan 1 / Group 1 • ${m.sym} (${m.name})`, "#38bdf8");
         actionCard.innerHTML = `
-          <h4>Bahagian A: Logam Alkali (Kumpulan 1) + Air (Eksperimen 4.1)</h4>
-          <p>Potong kepingan kecil <strong>${m.name}</strong> dengan pisau &amp; forsep, keringkan minyak parafin menggunakan kertas turas lalu letakkan perlahan-lahan ke atas permukaan air dalam besen/takung kaca dan uji larutan dengan kertas litmus merah.</p>
+          <h4>Bahagian A: Logam Alkali (Kumpulan 1) + Air (Eksperimen 4.1)<span class="bi-en">Part A: Alkali Metals (Group 1) + Water (Experiment 4.1)</span></h4>
+          <p>Potong kepingan kecil <strong>${m.name}</strong> dengan pisau &amp; forsep, keringkan minyak parafin menggunakan kertas turas lalu letakkan perlahan-lahan ke atas permukaan air dalam besen/takung kaca dan uji larutan dengan kertas litmus merah.<span class="bi-en">Cut a small piece of ${m.nameEn} with a knife &amp; forceps, blot off paraffin oil with filter paper, place it gently onto the water surface in the glass trough and test the solution with red litmus paper.</span></p>
           <div class="g3d-chips">
-            ${["Li", "Na", "K"].map((k) => `<button type="button" class="g3d-chip ${state.metal === k ? "active" : ""}" data-m="${k}">${k} (${G1_DATA[k].name})</button>`).join("")}
+            ${["Li", "Na", "K"].map((k) => `<button type="button" class="g3d-chip ${state.metal === k ? "active" : ""}" data-m="${k}">${k} (${G1_DATA[k].name} <em class="bi-en-inline">${G1_DATA[k].nameEn}</em>)</button>`).join("")}
           </div>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
-            <button type="button" id="g3DropMetalBtn" class="g3d-btn g3d-btn-primary">💧 1. Keringkan &amp; Letak ${m.name} (${m.sym}) ke dalam Air</button>
-            <button type="button" id="g3LitmusBtn" class="g3d-btn g3d-btn-blue" ${!state.g1Reacting ? "disabled" : ""}>📜 2. Celup Kertas Litmus Merah (Uji Kealkalian)</button>
+            <button type="button" id="g3DropMetalBtn" class="g3d-btn g3d-btn-primary">💧 1. Keringkan &amp; Letak ${m.name} (${m.sym}) ke dalam Air <em class="bi-en-inline">Blot &amp; Place ${m.nameEn} into Water</em></button>
+            <button type="button" id="g3LitmusBtn" class="g3d-btn g3d-btn-blue" ${!state.g1Reacting ? "disabled" : ""}>📜 2. Celup Kertas Litmus Merah (Uji Kealkalian) <em class="bi-en-inline">Dip Red Litmus Paper (Test Alkalinity)</em></button>
           </div>
         `;
         actionCard.querySelectorAll("[data-m]").forEach((b) => b.addEventListener("click", () => {
@@ -330,7 +330,7 @@
           litmusAnimT = 0;
           litmusMesh.position.y = LITMUS_HIGH_Y;
           litmus.setOriginalColor("red");
-          litmus.setTag("LITMUS MERAH", "#f87171");
+          litmus.setTag("LITMUS MERAH / RED", "#f87171");
           setCameraPreset("g1");
           renderUI();
         }));
@@ -344,7 +344,7 @@
           if (m.flame) mFlameMat.color.setHex(m.flame);
           autoHand.pulse(metalPiece, 0.85);
           setCameraPreset("g1");
-          setFeedback("warn", `🔥 <strong>${m.name} + Air:</strong> ${m.obs} (${m.eq})`);
+          setFeedback("warn", `🔥 <strong>${m.name} + Air <em class="bi-en-inline">${m.nameEn} + Water</em> (${m.eq}):</strong> ${m.obs}`);
           renderUI();
         });
         actionCard.querySelector("#g3LitmusBtn").addEventListener("click", () => {
@@ -353,30 +353,30 @@
           litmusMesh.visible = true;
           litmusMesh.position.y = LITMUS_HIGH_Y;
           litmus.setOriginalColor("red");
-          litmus.setTag("LITMUS MERAH", "#f87171");
+          litmus.setTag("LITMUS MERAH / RED", "#f87171");
           setCameraPreset("g1");
-          setFeedback("success", `📜 Kertas litmus merah dicelup ke dalam larutan → bertukar <strong>BIRU</strong>! Larutan hidroksida logam (${m.sym}OH) bersifat <strong>alkali</strong>.`);
+          setFeedback("success", `📜 Kertas litmus merah dicelup ke dalam larutan → bertukar <strong>BIRU</strong>! Larutan hidroksida logam (${m.sym}OH) bersifat <strong>alkali</strong>.<span class="bi-en">Red litmus paper dipped into the solution → turns BLUE! The metal hydroxide solution (${m.sym}OH) is alkaline.</span>`);
           renderUI();
         });
 
         obsBody.innerHTML = ["Li", "Na", "K"].map((k) => `
-          <tr><td><strong>${k}</strong></td><td>${state.testedG1[k] ? G1_DATA[k].obs : "Belum diuji"}</td></tr>
+          <tr><td><strong>${k}</strong></td><td>${state.testedG1[k] ? G1_DATA[k].obs : "Belum diuji <em class=\"bi-en-inline\">Not tested yet</em>"}</td></tr>
         `).join("");
       } else {
         const h = G17_DATA[state.halogen];
-        hudVal.textContent = `${h.sym} (${h.name})`;
-        g17Sign.setText("Tiub Pembakaran + Wul Besi", `Kumpulan 17 • Wap ${h.sym} (${h.name})`, "#c084fc");
-        g17ProdSign.setText(`Hasil: ${h.prod}`, "Pepejal Perang Terbentuk", "#f59e0b");
+        hudVal.textContent = `${h.sym} (${h.name} / ${h.nameEn})`;
+        g17Sign.setText("Tiub Pembakaran + Wul Besi / Iron Wool", `Kumpulan 17 / Group 17 • Wap ${h.sym}`, "#c084fc");
+        g17ProdSign.setText(`Hasil / Product: ${h.prod}`, "Pepejal Perang / Brown Solid", "#f59e0b");
         g17ProdSign.mesh.visible = state.halPassed;
         actionCard.innerHTML = `
-          <h4>Bahagian B: Halogen (Kumpulan 17) + Wul Besi Panas</h4>
-          <p>Panaskan wul besi hingga merah membara, kemudian alirkan wap halogen (Cl₂, Br₂ atau I₂) dan bandingkan kecerahan baraan.</p>
+          <h4>Bahagian B: Halogen (Kumpulan 17) + Wul Besi Panas<span class="bi-en">Part B: Halogens (Group 17) + Hot Iron Wool</span></h4>
+          <p>Panaskan wul besi hingga merah membara, kemudian alirkan wap halogen (Cl₂, Br₂ atau I₂) dan bandingkan kecerahan baraan.<span class="bi-en">Heat the iron wool until red-hot, then pass halogen vapour (Cl₂, Br₂ or I₂) over it and compare the brightness of the glow.</span></p>
           <div class="g3d-chips">
-            ${["Cl2", "Br2", "I2"].map((k) => `<button type="button" class="g3d-chip ${state.halogen === k ? "active" : ""}" data-h="${k}">${G17_DATA[k].sym} (${G17_DATA[k].name})</button>`).join("")}
+            ${["Cl2", "Br2", "I2"].map((k) => `<button type="button" class="g3d-chip ${state.halogen === k ? "active" : ""}" data-h="${k}">${G17_DATA[k].sym} (${G17_DATA[k].name} <em class="bi-en-inline">${G17_DATA[k].nameEn}</em>)</button>`).join("")}
           </div>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
-            <button type="button" id="g3HeatWoolBtn" class="g3d-btn g3d-btn-rose" ${state.woolHot ? "disabled" : ""}>🔥 1. Panaskan Wul Besi hingga Merah Membara</button>
-            <button type="button" id="g3PassHalBtn" class="g3d-btn g3d-btn-amber" ${!state.woolHot ? "disabled" : ""}>💨 2. Alirkan Wap ${h.name} (${h.sym}) ke atas Wul Besi</button>
+            <button type="button" id="g3HeatWoolBtn" class="g3d-btn g3d-btn-rose" ${state.woolHot ? "disabled" : ""}>🔥 1. Panaskan Wul Besi hingga Merah Membara <em class="bi-en-inline">Heat Iron Wool until Red-Hot</em></button>
+            <button type="button" id="g3PassHalBtn" class="g3d-btn g3d-btn-amber" ${!state.woolHot ? "disabled" : ""}>💨 2. Alirkan Wap ${h.name} (${h.sym}) ke atas Wul Besi <em class="bi-en-inline">Pass ${h.nameEn} Vapour over Iron Wool</em></button>
           </div>
         `;
         actionCard.querySelectorAll("[data-h]").forEach((b) => b.addEventListener("click", () => {
@@ -398,7 +398,7 @@
             scale: 0.82
           });
           setCameraPreset("g17");
-          setFeedback("warn", "🔥 Wul besi kini panas membara! Alirkan wap halogen untuk memerhatikan tindak balas.");
+          setFeedback("warn", "🔥 Wul besi kini panas membara! Alirkan wap halogen untuk memerhatikan tindak balas.<span class=\"bi-en\">Iron wool is now red-hot! Pass halogen vapour over it to observe the reaction.</span>");
           renderUI();
         });
         actionCard.querySelector("#g3PassHalBtn").addEventListener("click", () => {
@@ -407,7 +407,7 @@
           vaporMat.color.setHex(h.vapor);
           vaporMat.opacity = 0.36;
           woolMat.color.setHex(0x78350f); // Pepejal perang FeX₃
-          g17ProdSign.setText(`Hasil: ${h.prod}`, "Pepejal Perang Terbentuk", "#f59e0b");
+          g17ProdSign.setText(`Hasil / Product: ${h.prod}`, "Pepejal Perang / Brown Solid", "#f59e0b");
           g17ProdSign.mesh.visible = true;
           autoHand.pulse(g17Tube, 1.1, {
             offset: [-0.95, 0.08, 0.06],
@@ -416,24 +416,24 @@
             scale: 0.84
           });
           setCameraPreset("g17");
-          setFeedback("success", `✨ <strong>${h.name} + Wul Besi:</strong> ${h.obs} (${h.eq})`);
+          setFeedback("success", `✨ <strong>${h.name} + Wul Besi <em class="bi-en-inline">${h.nameEn} + Iron Wool</em> (${h.eq}):</strong> ${h.obs}`);
           renderUI();
         });
 
         obsBody.innerHTML = ["Cl2", "Br2", "I2"].map((k) => `
-          <tr><td><strong>${G17_DATA[k].sym}</strong></td><td>${state.testedG17[k] ? G17_DATA[k].obs : "Belum diuji"}</td></tr>
+          <tr><td><strong>${G17_DATA[k].sym}</strong></td><td>${state.testedG17[k] ? G17_DATA[k].obs : "Belum diuji <em class=\"bi-en-inline\">Not tested yet</em>"}</td></tr>
         `).join("");
       }
 
       if (Object.keys(state.testedG1).length >= 1 || Object.keys(state.testedG17).length >= 1) {
         summarySlot.innerHTML = `
           <div class="g3d-summary">
-            <h4 style="margin:0 0 8px 0;color:#e9d5ff;font-size:0.95rem;">📊 Rumusan Trend Kereaktifan Kumpulan 1 &amp; Kumpulan 17 (KSSM)</h4>
+            <h4 style="margin:0 0 8px 0;color:#e9d5ff;font-size:0.95rem;">📊 Rumusan Trend Kereaktifan Kumpulan 1 &amp; Kumpulan 17 (KSSM)<span class="bi-en">Summary of Reactivity Trends for Group 1 &amp; Group 17 (KSSM)</span></h4>
             <table class="g3d-table">
-              <thead><tr><th>Kumpulan</th><th>Trend Menuruni Kumpulan</th><th>Penerangan Saiz Atom &amp; Daya Tarikan Nukleus</th></tr></thead>
+              <thead><tr><th>Kumpulan<span class="bi-en">Group</span></th><th>Trend Menuruni Kumpulan<span class="bi-en">Trend Down the Group</span></th><th>Penerangan Saiz Atom &amp; Daya Tarikan Nukleus<span class="bi-en">Atomic Size &amp; Nuclear Attraction Explanation</span></th></tr></thead>
               <tbody>
-                <tr><td><strong>Kumpulan 1 (Li → Na → K)</strong></td><td style="color:#6ee7b7;"><strong>Kereaktifan MENINGKAT</strong> (Li &lt; Na &lt; K)</td><td>Bilangan petala bertambah → jejari atom bertambah → jarak nukleus dengan elektron valens semakin jauh → daya tarikan nukleus semakin lemah → <strong>lebih mudah menderma 1 elektron valens</strong>.</td></tr>
-                <tr><td><strong>Kumpulan 17 (Cl₂ → Br₂ → I₂)</strong></td><td style="color:#fda4af;"><strong>Kereaktifan MENURUN</strong> (Cl₂ &gt; Br₂ &gt; I₂)</td><td>Bilangan petala bertambah → jejari atom bertambah → jarak nukleus dengan petala terluar semakin jauh → daya tarikan nukleus semakin lemah → <strong>lebih sukar menarik 1 elektron</strong> ke petala valens.</td></tr>
+                <tr><td><strong>Kumpulan 1 (Li → Na → K)<span class="bi-en">Group 1</span></strong></td><td style="color:#6ee7b7;"><strong>Kereaktifan MENINGKAT</strong> (Li &lt; Na &lt; K)<span class="bi-en">Reactivity INCREASES</span></td><td>Bilangan petala bertambah → jejari atom bertambah → jarak nukleus dengan elektron valens semakin jauh → daya tarikan nukleus semakin lemah → <strong>lebih mudah menderma 1 elektron valens</strong>.<span class="bi-en">Number of shells increases → atomic radius increases → distance between nucleus and valence electron increases → nuclear attraction weakens → easier to donate 1 valence electron.</span></td></tr>
+                <tr><td><strong>Kumpulan 17 (Cl₂ → Br₂ → I₂)<span class="bi-en">Group 17</span></strong></td><td style="color:#fda4af;"><strong>Kereaktifan MENURUN</strong> (Cl₂ &gt; Br₂ &gt; I₂)<span class="bi-en">Reactivity DECREASES</span></td><td>Bilangan petala bertambah → jejari atom bertambah → jarak nukleus dengan petala terluar semakin jauh → daya tarikan nukleus semakin lemah → <strong>lebih sukar menarik 1 elektron</strong> ke petala valens.<span class="bi-en">Number of shells increases → atomic radius increases → distance between nucleus and outermost shell increases → nuclear attraction weakens → harder to attract 1 electron into the valence shell.</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -501,7 +501,7 @@
         if (litmusAnimT > 0.38) {
           const cK = Math.min(1, (litmusAnimT - 0.38) / 0.62);
           litmus.setReactionProgress(cK, "blue");
-          if (cK > 0.25) litmus.setTag("MERAH → BIRU (ALKALI)!", "#60a5fa");
+          if (cK > 0.25) litmus.setTag("MERAH→BIRU / BLUE (ALKALI)!", "#60a5fa");
         }
       }
 
@@ -520,7 +520,7 @@
     if (ro) ro.observe(stageWrap);
     window.addEventListener("resize", onResize);
 
-    setFeedback("info", "💧 <strong>Bahagian A:</strong> Pilih logam alkali (Li, Na, K) dan letakkan ke atas air untuk melihat trend kereaktifan Kumpulan 1.");
+    setFeedback("info", "💧 <strong>Bahagian A:</strong> Pilih logam alkali (Li, Na, K) dan letakkan ke atas air untuk melihat trend kereaktifan Kumpulan 1.<span class=\"bi-en\">Part A: Choose an alkali metal (Li, Na, K) and place it on water to observe the Group 1 reactivity trend.</span>");
     renderUI();
     rafId = requestAnimationFrame(animate);
 

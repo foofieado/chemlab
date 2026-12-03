@@ -84,7 +84,7 @@
   function mountUTubeRedoxLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="utr3d-shell"><div class="utr3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="utr3d-shell"><div class="utr3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -98,8 +98,8 @@
       naohConfirmed: false,
       feedback: {
         kind: "info",
-        title: "Langkah 1: Apit Tiub-U & Isi Asid Sulfurik Cair (H₂SO₄)",
-        text: "Apit Tiub-U pada kaki retort dan isi separuh dengan asid sulfurik cair sebagai titian elektrolit bagi membenarkan pergerakan ion melengkapkan litar."
+        title: "Langkah 1: Apit Tiub-U & Isi Asid Sulfurik Cair (H₂SO₄)<span class=\"bi-en\">Step 1: Clamp U-Tube & Fill with Dilute Sulphuric Acid (H₂SO₄)</span>",
+        text: "Apit Tiub-U pada kaki retort dan isi separuh dengan asid sulfurik cair sebagai titian elektrolit bagi membenarkan pergerakan ion melengkapkan litar.<span class=\"bi-en\">Clamp the U-tube onto the retort stand and fill halfway with dilute sulphuric acid as an electrolyte bridge to allow the movement of ions to complete the circuit.</span>"
       }
     };
 
@@ -107,14 +107,14 @@
       <div class="utr3d-shell">
         <div class="utr3d-head">
           <div>
-            <span class="utr3d-pill">Amali Wajib T5 Bab 1 • Simulasi 3D (SP 9.1.1 • Aktiviti Makmal 1A)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Pemindahan Elektron pada Suatu Jarak (Tiub-U)</h3>
+            <span class="utr3d-pill">Amali Wajib T5 Bab 1 • Simulasi 3D (SP 9.1.1 • Aktiviti Makmal 1A) <em class="bi-en-inline">Compulsory Practical F5 Ch. 1 • Lab Activity 1A</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Pemindahan Elektron pada Suatu Jarak (Tiub-U)<span class="bi-en">Transfer of Electrons at a Distance (U-Tube)</span></h3>
           </div>
           <div class="utr3d-cam-bar">
-            <button type="button" class="utr3d-cam-btn active" data-cam="overview">🔬 Pandangan Penuh</button>
-            <button type="button" class="utr3d-cam-btn" data-cam="utube">🧪 Zum Tiub-U</button>
-            <button type="button" class="utr3d-cam-btn" data-cam="galvo">⚡ Galvanometer &amp; Elektron</button>
-            <button type="button" class="utr3d-cam-btn" data-cam="confirm">💧 Ujian NaOH (Fe³⁺)</button>
+            <button type="button" class="utr3d-cam-btn active" data-cam="overview">🔬 Pandangan Penuh <em class="bi-en-inline">Full View</em></button>
+            <button type="button" class="utr3d-cam-btn" data-cam="utube">🧪 Zum Tiub-U <em class="bi-en-inline">Zoom U-Tube</em></button>
+            <button type="button" class="utr3d-cam-btn" data-cam="galvo">⚡ Galvanometer &amp; Elektron <em class="bi-en-inline">Galvanometer &amp; Electrons</em></button>
+            <button type="button" class="utr3d-cam-btn" data-cam="confirm">💧 Ujian NaOH (Fe³⁺) <em class="bi-en-inline">NaOH Test</em></button>
           </div>
         </div>
 
@@ -123,9 +123,9 @@
             <div class="utr3d-badge-left" id="utrBadgeLeft"></div>
             <div class="utr3d-hud">
               <div style="font-size:0.62rem;color:#d8b4fe;font-weight:800;" id="utrHudK">GALVANOMETER (G)</div>
-              <div id="utrHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">0.00 V • Tiada Pesongan</div>
+              <div id="utrHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">0.00 V • Tiada Pesongan / No Deflection</div>
             </div>
-            <div class="utr3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikut turutan KSSM: Asid H₂SO₄ → FeSO₄ &amp; KMnO₄ → Elektrod &amp; Galvanometer → Perubahan Warna &amp; Ujian NaOH</div>
+            <div class="utr3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikut turutan KSSM: Asid H₂SO₄ → FeSO₄ &amp; KMnO₄ → Elektrod &amp; Galvanometer → Perubahan Warna &amp; Ujian NaOH <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Follow KSSM sequence: H₂SO₄ Acid → FeSO₄ &amp; KMnO₄ → Electrodes &amp; Galvanometer → Colour Change &amp; NaOH Test</em></div>
           </div>
 
           <div class="utr3d-panel">
@@ -133,8 +133,8 @@
             <div id="utrFeedbackSlot"></div>
             <div class="utr3d-card" id="utrActionCard"></div>
             <div class="utr3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Ulang semula eksperimen Tiub-U</span>
-              <button type="button" id="utrResetBtn" class="utr3d-btn utr3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Ulang semula eksperimen Tiub-U <em class="bi-en-inline">Restart U-Tube experiment</em></span>
+              <button type="button" id="utrResetBtn" class="utr3d-btn utr3d-btn-ghost">🔄 <span>Set Semula <em class="bi-en-inline">Reset</em></span></button>
             </div>
           </div>
         </div>
@@ -206,19 +206,19 @@
     scene.add(uTube.group);
 
     // Label 3D bagi lengan kiri, lengan kanan & titian asid
-    const lblLeft = makeLabelSprite("(−) ANOD • FeSO₄", "Pengoksidaan: Fe²⁺ → Fe³⁺", "#4ade80");
+    const lblLeft = makeLabelSprite("(−) ANOD / ANODE • FeSO₄", "Pengoksidaan / Oxidation: Fe²⁺ → Fe³⁺", "#4ade80");
     lblLeft.scale.setScalar(0.86);
     lblLeft.position.set(UTUBE_X - 1.62, UTUBE_Y + 1.52, 0.15);
     lblLeft.visible = false;
     scene.add(lblLeft);
 
-    const lblRight = makeLabelSprite("(+) KATOD • KMnO₄", "Penurunan: MnO₄⁻ → Mn²⁺", "#c084fc");
+    const lblRight = makeLabelSprite("(+) KATOD / CATHODE • KMnO₄", "Penurunan / Reduction: MnO₄⁻ → Mn²⁺", "#c084fc");
     lblRight.scale.setScalar(0.86);
     lblRight.position.set(UTUBE_X + 1.62, UTUBE_Y + 1.52, 0.15);
     lblRight.visible = false;
     scene.add(lblRight);
 
-    const lblAcid = makeLabelSprite("H₂SO₄ Cair", "Titian Elektrolit", "#38bdf8");
+    const lblAcid = makeLabelSprite("H₂SO₄ Cair / Dilute", "Titian Elektrolit / Electrolyte Bridge", "#38bdf8");
     lblAcid.scale.setScalar(0.82);
     lblAcid.position.set(UTUBE_X, UTUBE_Y - 0.15, 0.35);
     lblAcid.visible = false;
@@ -394,7 +394,7 @@
       electrons.push(eg);
     }
 
-    const lblElectron = makeLabelSprite("Aliran Elektron (e⁻) ➔", "FeSO₄ (Anod −) → KMnO₄ (Katod +)", "#facc15");
+    const lblElectron = makeLabelSprite("Aliran Elektron / Electron Flow (e⁻) ➔", "FeSO₄ (Anod / Anode −) → KMnO₄ (Katod / Cathode +)", "#facc15");
     lblElectron.scale.setScalar(0.95);
     lblElectron.position.set(UTUBE_X, 4.42, -0.65);
     lblElectron.visible = false;
@@ -501,13 +501,13 @@
       naohDrops.push(dm);
     }
 
-    const lblConfirm = makeLabelSprite("Ujian NaOH", "Mendakan Perang Fe(OH)₃", "#f59e0b");
+    const lblConfirm = makeLabelSprite("Ujian / Test NaOH", "Mendakan Perang / Brown Ppt Fe(OH)₃", "#f59e0b");
     lblConfirm.scale.setScalar(0.84);
     lblConfirm.position.set(0.82, 2.38, 0.08);
     lblConfirm.visible = false;
     confirmGroup.add(lblConfirm);
 
-    const lblConfirmBench = APP.createLabelSign("Stesen Ujian Fe³⁺", "Sampel + NaOH 2.0 M", { width: 1.38, height: 0.36, borderColor: "#f59e0b" });
+    const lblConfirmBench = APP.createLabelSign("Stesen Ujian / Test Station Fe³⁺", "Sampel / Sample + NaOH 2.0 M", { width: 1.38, height: 0.36, borderColor: "#f59e0b" });
     lblConfirmBench.mesh.position.set(0.45, 0.18, 0.84);
     lblConfirmBench.mesh.rotation.x = -0.26;
     confirmGroup.add(lblConfirmBench.mesh);
@@ -561,8 +561,8 @@
       state.naohConfirmed = false;
       state.feedback = {
         kind: "info",
-        title: "Langkah 1: Apit Tiub-U & Isi Asid Sulfurik Cair (H₂SO₄)",
-        text: "Apit Tiub-U pada kaki retort dan isi separuh dengan asid sulfurik cair sebagai titian elektrolit."
+        title: "Langkah 1: Apit Tiub-U & Isi Asid Sulfurik Cair (H₂SO₄)<span class=\"bi-en\">Step 1: Clamp U-Tube & Fill with Dilute Sulphuric Acid (H₂SO₄)</span>",
+        text: "Apit Tiub-U pada kaki retort dan isi separuh dengan asid sulfurik cair sebagai titian elektrolit.<span class=\"bi-en\">Clamp the U-tube onto the retort stand and fill halfway with dilute sulphuric acid as an electrolyte bridge.</span>"
       };
 
       uTube.setAcidBridge(false);
@@ -603,8 +603,8 @@
       autoHand.pulse(uTube.group, 1.25, { offset: [0.35, 2.05, 0.12], rot: [0.18, 0.16, -0.18], pose: "grip", scale: 0.74 });
       state.feedback = {
         kind: "success",
-        title: "Asid Sulfurik Cair (H₂SO₄ 1.0 mol dm⁻³) Diisi",
-        text: "H₂SO₄ cair mengisi bahagian lengkung bawah Tiub-U sebagai titian elektrolit untuk membenarkan ion bergerak dan melengkapkan litar tanpa mencampurkan kedua-dua bahan tindak balas."
+        title: "Asid Sulfurik Cair (H₂SO₄ 1.0 mol dm⁻³) Diisi<span class=\"bi-en\">Dilute Sulphuric Acid (1.0 mol dm⁻³ H₂SO₄) Filled</span>",
+        text: "H₂SO₄ cair mengisi bahagian lengkung bawah Tiub-U sebagai titian elektrolit untuk membenarkan ion bergerak dan melengkapkan litar tanpa mencampurkan kedua-dua bahan tindak balas.<span class=\"bi-en\">Dilute H₂SO₄ fills the bottom bend of the U-tube as an electrolyte bridge to allow ions to move and complete the circuit without mixing the two reactants.</span>"
       };
       setCameraPreset("utube");
       renderUI();
@@ -619,8 +619,8 @@
       autoHand.pulse(uTube.group, 1.35, { offset: [-0.45, 2.18, 0.12], rot: [0.16, 0.12, -0.10], pose: "pinch", scale: 0.72 });
       state.feedback = {
         kind: "success",
-        title: "Lapisan FeSO₄ & KMnO₄ Berasid (3 cm) Terbentuk",
-        text: "Larutan ferum(II) sulfat (hijau muda) berada di lengan kiri dan larutan kalium manganat(VII) berasid (ungu) berada di lengan kanan di atas lapisan asid sulfurik cair."
+        title: "Lapisan FeSO₄ & KMnO₄ Berasid (3 cm) Terbentuk<span class=\"bi-en\">FeSO₄ & Acidified KMnO₄ Layers (3 cm) Formed</span>",
+        text: "Larutan ferum(II) sulfat (hijau muda) berada di lengan kiri dan larutan kalium manganat(VII) berasid (ungu) berada di lengan kanan di atas lapisan asid sulfurik cair.<span class=\"bi-en\">Iron(II) sulphate solution (pale green) is in the left arm and acidified potassium manganate(VII) solution (purple) is in the right arm above the dilute sulphuric acid layer.</span>"
       };
       renderUI();
     }
@@ -636,8 +636,8 @@
       autoHand.pulse(elecRight.group, 1.20, { offset: [0.0, 1.25, 0.0], rot: [0.10, 0.16, -0.06], pose: "pinch", scale: 0.72 });
       state.feedback = {
         kind: "success",
-        title: "Litar Lengkap! Jarum Galvanometer Terpesong",
-        text: "Elektrod karbon dicelup ke dalam kedua-dua larutan tanpa menyentuh lapisan H₂SO₄. Elektron mengalir melalui wayar luar daripada elektrod dalam FeSO₄ (Terminal Negatif / Anod) ke elektrod dalam KMnO₄ berasid (Terminal Positif / Katod)."
+        title: "Litar Lengkap! Jarum Galvanometer Terpesong<span class=\"bi-en\">Circuit Complete! Galvanometer Needle Deflects</span>",
+        text: "Elektrod karbon dicelup ke dalam kedua-dua larutan tanpa menyentuh lapisan H₂SO₄. Elektron mengalir melalui wayar luar daripada elektrod dalam FeSO₄ (Terminal Negatif / Anod) ke elektrod dalam KMnO₄ berasid (Terminal Positif / Katod).<span class=\"bi-en\">Carbon electrodes are dipped into both solutions without touching the H₂SO₄ layer. Electrons flow through the external wire from the electrode in FeSO₄ (Negative Terminal / Anode) to the electrode in acidified KMnO₄ (Positive Terminal / Cathode).</span>"
       };
       setCameraPreset("overview");
       renderUI();
@@ -650,8 +650,8 @@
       uTube.setRightArm(true, colMn2, 0.36);
       state.feedback = {
         kind: "info",
-        title: "Perubahan Warna Selesai — Jalankan Ujian Pengesahan Fe³⁺",
-        text: "Lengan kiri bertukar hijau muda → kuning/perang (ion Fe³⁺ terbentuk) dan lengan kanan bertukar ungu → tidak berwarna (ion Mn²⁺ terbentuk). Sekarang sedut sampel lengan kiri & tambahkan NaOH!"
+        title: "Perubahan Warna Selesai — Jalankan Ujian Pengesahan Fe³⁺<span class=\"bi-en\">Colour Change Complete — Run Confirmatory Test for Fe³⁺</span>",
+        text: "Lengan kiri bertukar hijau muda → kuning/perang (ion Fe³⁺ terbentuk) dan lengan kanan bertukar ungu → tidak berwarna (ion Mn²⁺ terbentuk). Sekarang sedut sampel lengan kiri & tambahkan NaOH!<span class=\"bi-en\">The left arm turns pale green → yellow/brown (Fe³⁺ ions formed) and the right arm turns purple → colourless (Mn²⁺ ions formed). Now draw a sample from the left arm &amp; add NaOH!</span>"
       };
       setCameraPreset("utube");
       renderUI();
@@ -667,8 +667,8 @@
       lblConfirm.visible = true;
       state.feedback = {
         kind: "success",
-        title: "Ujian Pengesahan NaOH: Mendakan Perang Fe(OH)₃ Terbentuk!",
-        text: "Penambahan larutan natrium hidroksida (NaOH) kepada sampel lengan kiri menghasilkan mendakan perang yang tidak larut dalam NaOH berlebihan — mengesahkan kehadiran ion ferum(III), Fe³⁺!"
+        title: "Ujian Pengesahan NaOH: Mendakan Perang Fe(OH)₃ Terbentuk!<span class=\"bi-en\">NaOH Confirmatory Test: Brown Precipitate Fe(OH)₃ Formed!</span>",
+        text: "Penambahan larutan natrium hidroksida (NaOH) kepada sampel lengan kiri menghasilkan mendakan perang yang tidak larut dalam NaOH berlebihan — mengesahkan kehadiran ion ferum(III), Fe³⁺!<span class=\"bi-en\">Adding sodium hydroxide (NaOH) solution to the left arm sample produces a brown precipitate insoluble in excess NaOH — confirming the presence of iron(III) ions, Fe³⁺!</span>"
       };
       setCameraPreset("confirm");
       renderUI();
@@ -677,10 +677,10 @@
     // ======================== UI RENDERING ========================
     function renderUI() {
       const stepsMeta = [
-        { num: 1, label: "1. Asid H₂SO₄" },
-        { num: 2, label: "2. FeSO₄ & KMnO₄" },
-        { num: 3, label: "3. Elektrod & e⁻" },
-        { num: 4, label: "4. Warna & NaOH" }
+        { num: 1, label: "1. Asid H₂SO₄ <em class=\"bi-en-inline\">Acid</em>" },
+        { num: 2, label: "2. FeSO₄ &amp; KMnO₄" },
+        { num: 3, label: "3. Elektrod &amp; e⁻ <em class=\"bi-en-inline\">Electrodes</em>" },
+        { num: 4, label: "4. Warna &amp; NaOH <em class=\"bi-en-inline\">Colour &amp; NaOH</em>" }
       ];
       stepTags.innerHTML = stepsMeta
         .map((st) => {
@@ -698,72 +698,72 @@
       `;
 
       badgeLeft.innerHTML = `
-        <div style="font-weight:800;color:#7dd3fc;">Tiub-U Redoks (Aktiviti 1A)</div>
-        <div style="color:#cbd5e1;margin-top:2px;">Kiri: <strong>${state.step < 2 ? "Kosong" : state.reactionProg > 0.65 ? "Kuning/Perang (Fe³⁺)" : "Hijau Muda (Fe²⁺)"}</strong></div>
-        <div style="color:#cbd5e1;">Kanan: <strong>${state.step < 2 ? "Kosong" : state.reactionProg > 0.65 ? "Tidak Berwarna (Mn²⁺)" : "Ungu (MnO₄⁻)"}</strong></div>
+        <div style="font-weight:800;color:#7dd3fc;">Tiub-U Redoks (Aktiviti 1A) <em class="bi-en-inline">U-Tube Redox</em></div>
+        <div style="color:#cbd5e1;margin-top:2px;">Kiri <em class="bi-en-inline">Left</em>: <strong>${state.step < 2 ? "Kosong / Empty" : state.reactionProg > 0.65 ? "Kuning/Perang (Fe³⁺) / Yellow/Brown" : "Hijau Muda (Fe²⁺) / Pale Green"}</strong></div>
+        <div style="color:#cbd5e1;">Kanan <em class="bi-en-inline">Right</em>: <strong>${state.step < 2 ? "Kosong / Empty" : state.reactionProg > 0.65 ? "Tidak Berwarna (Mn²⁺) / Colourless" : "Ungu (MnO₄⁻) / Purple"}</strong></div>
       `;
 
       if (state.step === 0) {
         actionCard.innerHTML = `
-          <h4>Langkah 1: Pasang Tiub-U &amp; Isi Asid Sulfurik Cair</h4>
-          <p>Apit Tiub-U tegak pada kaki retort dan tuangkan asid sulfurik cair (<code>H₂SO₄</code>) sehingga separuh penuh di bahagian lengkung bawah.</p>
+          <h4>Langkah 1: Pasang Tiub-U &amp; Isi Asid Sulfurik Cair<span class="bi-en">Step 1: Set Up U-Tube &amp; Fill Dilute Sulphuric Acid</span></h4>
+          <p>Apit Tiub-U tegak pada kaki retort dan tuangkan asid sulfurik cair (<code>H₂SO₄</code>) sehingga separuh penuh di bahagian lengkung bawah.<span class="bi-en">Clamp the U-tube vertically onto the retort stand and pour dilute sulphuric acid (<code>H₂SO₄</code>) until half-full at the bottom bend.</span></p>
           <div class="utr3d-btn-stack">
-            <button type="button" id="utrBtn1" class="utr3d-btn utr3d-btn-blue">🧪 Isi Asid Sulfurik Cair (H₂SO₄)</button>
+            <button type="button" id="utrBtn1" class="utr3d-btn utr3d-btn-blue"><span>🧪 Isi Asid Sulfurik Cair (H₂SO₄) <em class="bi-en-inline">Fill Dilute Sulphuric Acid</em></span></button>
           </div>
         `;
         actionCard.querySelector("#utrBtn1").addEventListener("click", handleStep1Acid);
       } else if (state.step === 1) {
         actionCard.innerHTML = `
-          <h4>Langkah 2: Tambah Larutan FeSO₄ &amp; KMnO₄ Berasid</h4>
-          <p>Gunakan penitis untuk menambah larutan <strong>FeSO₄ (hijau muda)</strong> perlahan-lahan ke dalam lengan kiri dan larutan <strong>KMnO₄ berasid (ungu)</strong> ke dalam lengan kanan supaya membentuk lapisan jelas di atas asid.</p>
+          <h4>Langkah 2: Tambah Larutan FeSO₄ &amp; KMnO₄ Berasid<span class="bi-en">Step 2: Add FeSO₄ &amp; Acidified KMnO₄ Solutions</span></h4>
+          <p>Gunakan penitis untuk menambah larutan <strong>FeSO₄ (hijau muda)</strong> perlahan-lahan ke dalam lengan kiri dan larutan <strong>KMnO₄ berasid (ungu)</strong> ke dalam lengan kanan supaya membentuk lapisan jelas di atas asid.<span class="bi-en">Use a dropper to slowly add <strong>FeSO₄ solution (pale green)</strong> into the left arm and <strong>acidified KMnO₄ solution (purple)</strong> into the right arm to form distinct layers above the acid.</span></p>
           <div class="utr3d-btn-stack">
-            <button type="button" id="utrBtn2" class="utr3d-btn utr3d-btn-purple">💧 Tambah FeSO₄ (Kiri) &amp; KMnO₄ Berasid (Kanan)</button>
+            <button type="button" id="utrBtn2" class="utr3d-btn utr3d-btn-purple"><span>💧 Tambah FeSO₄ (Kiri) &amp; KMnO₄ Berasid (Kanan) <em class="bi-en-inline">Add FeSO₄ (Left) &amp; Acidified KMnO₄ (Right)</em></span></button>
           </div>
         `;
         actionCard.querySelector("#utrBtn2").addEventListener("click", handleStep2Solutions);
       } else if (state.step === 2) {
         actionCard.innerHTML = `
-          <h4>Langkah 3: Celup Elektrod Karbon &amp; Sambung Galvanometer</h4>
-          <p>Celupkan kedua-dua elektrod karbon ke dalam lapisan <code>FeSO₄</code> dan <code>KMnO₄</code> berasid, kemudian sambungkan wayar penyambung ke galvanometer.</p>
+          <h4>Langkah 3: Celup Elektrod Karbon &amp; Sambung Galvanometer<span class="bi-en">Step 3: Dip Carbon Electrodes &amp; Connect Galvanometer</span></h4>
+          <p>Celupkan kedua-dua elektrod karbon ke dalam lapisan <code>FeSO₄</code> dan <code>KMnO₄</code> berasid, kemudian sambungkan wayar penyambung ke galvanometer.<span class="bi-en">Dip both carbon electrodes into the <code>FeSO₄</code> and acidified <code>KMnO₄</code> layers, then connect the connecting wires to the galvanometer.</span></p>
           <div class="utr3d-btn-stack">
-            <button type="button" id="utrBtn3" class="utr3d-btn utr3d-btn-emerald">⚡ Celup Elektrod Karbon &amp; Sambung Galvanometer</button>
+            <button type="button" id="utrBtn3" class="utr3d-btn utr3d-btn-emerald"><span>⚡ Celup Elektrod Karbon &amp; Sambung Galvanometer <em class="bi-en-inline">Dip Carbon Electrodes &amp; Connect Galvanometer</em></span></button>
           </div>
         `;
         actionCard.querySelector("#utrBtn3").addEventListener("click", handleStep3Connect);
       } else if (state.step === 3) {
         actionCard.innerHTML = `
-          <h4>Langkah 4a: Perhatikan Aliran Elektron &amp; Perubahan Warna</h4>
-          <p>Elektron sedang mengalir berterusan dari <strong>FeSO₄ (Anod −)</strong> ke <strong>KMnO₄ (Katod +)</strong>! Perhatikan perubahan warna pada kedua-dua lengan Tiub-U selepas beberapa minit.</p>
+          <h4>Langkah 4a: Perhatikan Aliran Elektron &amp; Perubahan Warna<span class="bi-en">Step 4a: Observe Electron Flow &amp; Colour Changes</span></h4>
+          <p>Elektron sedang mengalir berterusan dari <strong>FeSO₄ (Anod −)</strong> ke <strong>KMnO₄ (Katod +)</strong>! Perhatikan perubahan warna pada kedua-dua lengan Tiub-U selepas beberapa minit.<span class="bi-en">Electrons are flowing continuously from <strong>FeSO₄ (Anode −)</strong> to <strong>KMnO₄ (Cathode +)</strong>! Observe the colour changes in both arms of the U-tube after a few minutes.</span></p>
           <ul class="utr3d-obs-list">
-            <li><strong>Galvanometer:</strong> Jarum terpesong ke arah katod (mengesahkan arus elektrik mengalir).</li>
-            <li><strong>Aliran Elektron:</strong> <code>FeSO₄ (−) → wayar luar → KMnO₄ (+)</code>.</li>
+            <li><strong>Galvanometer:</strong> Jarum terpesong ke arah katod (mengesahkan arus elektrik mengalir).<span class="bi-en">Needle deflects towards the cathode (confirming electric current flows).</span></li>
+            <li><strong>Aliran Elektron <em class="bi-en-inline">Electron Flow</em>:</strong> <code>FeSO₄ (−) → wayar luar / external wire → KMnO₄ (+)</code>.</li>
           </ul>
           <div class="utr3d-btn-stack">
-            <button type="button" id="utrBtn4a" class="utr3d-btn utr3d-btn-amber">⏩ Lengkapkan Perubahan Warna (10 Minit)</button>
+            <button type="button" id="utrBtn4a" class="utr3d-btn utr3d-btn-amber"><span>⏩ Lengkapkan Perubahan Warna (10 Minit) <em class="bi-en-inline">Complete Colour Change (10 Minutes)</em></span></button>
           </div>
         `;
         actionCard.querySelector("#utrBtn4a").addEventListener("click", handleStep4ObserveColor);
       } else if (state.step === 4 && !state.naohConfirmed) {
         actionCard.innerHTML = `
-          <h4>Langkah 4b: Ujian Pengesahan Ion Fe³⁺ dengan NaOH</h4>
-          <p>Lengan kiri telah bertukar daripada <strong>hijau muda → kuning/perang</strong>, manakala lengan kanan bertukar daripada <strong>ungu → tidak berwarna</strong>. Sahkan kehadiran ion <code>Fe³⁺</code> dalam lengan kiri menggunakan larutan <code>NaOH</code>.</p>
+          <h4>Langkah 4b: Ujian Pengesahan Ion Fe³⁺ dengan NaOH<span class="bi-en">Step 4b: Confirmatory Test for Fe³⁺ Ions with NaOH</span></h4>
+          <p>Lengan kiri telah bertukar daripada <strong>hijau muda → kuning/perang</strong>, manakala lengan kanan bertukar daripada <strong>ungu → tidak berwarna</strong>. Sahkan kehadiran ion <code>Fe³⁺</code> dalam lengan kiri menggunakan larutan <code>NaOH</code>.<span class="bi-en">The left arm has changed from <strong>pale green → yellow/brown</strong>, while the right arm changed from <strong>purple → colourless</strong>. Confirm the presence of <code>Fe³⁺</code> ions in the left arm using <code>NaOH</code> solution.</span></p>
           <div class="utr3d-btn-stack">
             <button type="button" id="utrBtn4b" class="utr3d-btn utr3d-btn-emerald" ${state.naohTesting ? "disabled" : ""}>
-              ${state.naohTesting ? "⏳ Sedang Menitiskan NaOH..." : "🧪 Sedut Sampel Lengan Kiri &amp; Titiskan NaOH"}
+              ${state.naohTesting ? "<span>⏳ Sedang Menitiskan NaOH... <em class=\"bi-en-inline\">Adding NaOH Dropwise...</em></span>" : "<span>🧪 Sedut Sampel Lengan Kiri &amp; Titiskan NaOH <em class=\"bi-en-inline\">Draw Left Arm Sample &amp; Add NaOH</em></span>"}
             </button>
           </div>
         `;
         actionCard.querySelector("#utrBtn4b").addEventListener("click", handleStep4ConfirmNaOH);
       } else {
         actionCard.innerHTML = `
-          <h4>✅ Eksperimen Tiub-U Lengkap!</h4>
+          <h4>✅ Eksperimen Tiub-U Lengkap!<span class="bi-en">U-Tube Experiment Complete!</span></h4>
           <ul class="utr3d-obs-list">
-            <li><strong>Lengan Kiri (FeSO₄):</strong> Hijau muda → kuning/perang (<code>Fe²⁺</code> dioksidakan kepada <code>Fe³⁺</code>).</li>
-            <li><strong>Lengan Kanan (KMnO₄):</strong> Ungu → tidak berwarna (<code>MnO₄⁻</code> diturunkan kepada <code>Mn²⁺</code>).</li>
-            <li><strong>Ujian NaOH:</strong> Mendakan perang <code>Fe(OH)₃</code> tidak larut dalam NaOH berlebihan mengesahkan ion <code>Fe³⁺</code>.</li>
+            <li><strong>Lengan Kiri <em class="bi-en-inline">Left Arm</em> (FeSO₄):</strong> Hijau muda → kuning/perang (<code>Fe²⁺</code> dioksidakan kepada <code>Fe³⁺</code>).<span class="bi-en">Pale green → yellow/brown (<code>Fe²⁺</code> is oxidised to <code>Fe³⁺</code>).</span></li>
+            <li><strong>Lengan Kanan <em class="bi-en-inline">Right Arm</em> (KMnO₄):</strong> Ungu → tidak berwarna (<code>MnO₄⁻</code> diturunkan kepada <code>Mn²⁺</code>).<span class="bi-en">Purple → colourless (<code>MnO₄⁻</code> is reduced to <code>Mn²⁺</code>).</span></li>
+            <li><strong>Ujian NaOH <em class="bi-en-inline">NaOH Test</em>:</strong> Mendakan perang <code>Fe(OH)₃</code> tidak larut dalam NaOH berlebihan mengesahkan ion <code>Fe³⁺</code>.<span class="bi-en">Brown precipitate <code>Fe(OH)₃</code> insoluble in excess NaOH confirms <code>Fe³⁺</code> ions.</span></li>
           </ul>
           <div class="utr3d-alert success" style="margin-top:8px;">
-            <strong>🏆 Rumusan &amp; Persamaan Ion Lengkap</strong> telah dibuka di bahagian bawah!
+            <strong>🏆 Rumusan &amp; Persamaan Ion Lengkap <em class="bi-en-inline">Complete Summary &amp; Ionic Equations</em></strong> telah dibuka di bahagian bawah!<span class="bi-en">is now unlocked below!</span>
           </div>
         `;
       }
@@ -771,50 +771,50 @@
       if (state.naohConfirmed) {
         summarySlot.innerHTML = `
           <div class="utr3d-summary">
-            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan Tindak Balas Redoks: Pemindahan Elektron pada Suatu Jarak (SP 9.1.1)</strong>
+            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan Tindak Balas Redoks: Pemindahan Elektron pada Suatu Jarak (SP 9.1.1)<span class="bi-en">Summary of Redox Reaction: Transfer of Electrons at a Distance</span></strong>
             <table class="utr3d-table">
               <thead>
                 <tr>
-                  <th>Aspek Analisis</th>
-                  <th>Lengan Kiri (Terminal Negatif / Anod)</th>
-                  <th>Lengan Kanan (Terminal Positif / Katod)</th>
+                  <th>Aspek Analisis<span class="bi-en">Analysis Aspect</span></th>
+                  <th>Lengan Kiri (Terminal Negatif / Anod)<span class="bi-en">Left Arm (Negative Terminal / Anode)</span></th>
+                  <th>Lengan Kanan (Terminal Positif / Katod)<span class="bi-en">Right Arm (Positive Terminal / Cathode)</span></th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Bahan Tindak Balas</strong></td>
-                  <td>Larutan ferum(II) sulfat, <code>FeSO₄</code></td>
-                  <td>Larutan kalium manganat(VII) berasid, <code>KMnO₄ / H⁺</code></td>
+                  <td><strong>Bahan Tindak Balas<span class="bi-en">Reactant</span></strong></td>
+                  <td>Larutan ferum(II) sulfat, <code>FeSO₄</code><span class="bi-en">Iron(II) sulphate solution, <code>FeSO₄</code></span></td>
+                  <td>Larutan kalium manganat(VII) berasid, <code>KMnO₄ / H⁺</code><span class="bi-en">Acidified potassium manganate(VII) solution, <code>KMnO₄ / H⁺</code></span></td>
                 </tr>
                 <tr>
-                  <td><strong>Perubahan Warna</strong></td>
-                  <td>Hijau muda → Kuning / Perang</td>
-                  <td>Ungu → Tidak berwarna</td>
+                  <td><strong>Perubahan Warna<span class="bi-en">Colour Change</span></strong></td>
+                  <td>Hijau muda → Kuning / Perang<span class="bi-en">Pale green → Yellow / Brown</span></td>
+                  <td>Ungu → Tidak berwarna<span class="bi-en">Purple → Colourless</span></td>
                 </tr>
                 <tr>
-                  <td><strong>Proses Redoks</strong></td>
-                  <td><strong>Pengoksidaan</strong> (kehilangan elektron; nombor pengoksidaan Fe meningkat +2 → +3)</td>
-                  <td><strong>Penurunan</strong> (penerimaan elektron; nombor pengoksidaan Mn menurun +7 → +2)</td>
+                  <td><strong>Proses Redoks<span class="bi-en">Redox Process</span></strong></td>
+                  <td><strong>Pengoksidaan</strong> (kehilangan elektron; nombor pengoksidaan Fe meningkat +2 → +3)<span class="bi-en"><strong>Oxidation</strong> (loss of electrons; oxidation number of Fe increases +2 → +3)</span></td>
+                  <td><strong>Penurunan</strong> (penerimaan elektron; nombor pengoksidaan Mn menurun +7 → +2)<span class="bi-en"><strong>Reduction</strong> (gain of electrons; oxidation number of Mn decreases +7 → +2)</span></td>
                 </tr>
                 <tr>
-                  <td><strong>Peranan Bahan</strong></td>
-                  <td><strong>Agen Penurunan</strong> (ion <code>Fe²⁺</code>)</td>
-                  <td><strong>Agen Pengoksidaan</strong> (ion <code>MnO₄⁻</code>)</td>
+                  <td><strong>Peranan Bahan<span class="bi-en">Role of Substance</span></strong></td>
+                  <td><strong>Agen Penurunan</strong> (ion <code>Fe²⁺</code>)<span class="bi-en"><strong>Reducing Agent</strong> (<code>Fe²⁺</code> ion)</span></td>
+                  <td><strong>Agen Pengoksidaan</strong> (ion <code>MnO₄⁻</code>)<span class="bi-en"><strong>Oxidising Agent</strong> (<code>MnO₄⁻</code> ion)</span></td>
                 </tr>
                 <tr>
-                  <td><strong>Ujian Pengesahan</strong></td>
-                  <td>Tambah larutan <code>NaOH</code> → <strong>Mendakan perang <code>Fe(OH)₃</code></strong></td>
-                  <td>Warna ungu dinyahwarnakan kepada larutan tidak berwarna (ion <code>Mn²⁺</code>)</td>
+                  <td><strong>Ujian Pengesahan<span class="bi-en">Confirmatory Test</span></strong></td>
+                  <td>Tambah larutan <code>NaOH</code> → <strong>Mendakan perang <code>Fe(OH)₃</code></strong><span class="bi-en">Add <code>NaOH</code> solution → <strong>Brown precipitate <code>Fe(OH)₃</code></strong></span></td>
+                  <td>Warna ungu dinyahwarnakan kepada larutan tidak berwarna (ion <code>Mn²⁺</code>)<span class="bi-en">Purple colour is decolourised to a colourless solution (<code>Mn²⁺</code> ion)</span></td>
                 </tr>
               </tbody>
             </table>
             <div class="utr3d-eq-box">
-              <div><span style="color:#4ade80;font-weight:800;">Setengah Persamaan Pengoksidaan (Anod −):</span> Fe²⁺(ak) → Fe³⁺(ak) + e⁻</div>
-              <div><span style="color:#c084fc;font-weight:800;">Setengah Persamaan Penurunan (Katod +):</span> MnO₄⁻(ak) + 8H⁺(ak) + 5e⁻ → Mn²⁺(ak) + 4H₂O(ce)</div>
-              <div><span style="color:#facc15;font-weight:800;">Persamaan Ion Keseluruhan:</span> 5Fe²⁺(ak) + MnO₄⁻(ak) + 8H⁺(ak) → 5Fe³⁺(ak) + Mn²⁺(ak) + 4H₂O(ce)</div>
+              <div><span style="color:#4ade80;font-weight:800;">Setengah Persamaan Pengoksidaan (Anod −) / Oxidation Half-Equation (Anode −):</span> Fe²⁺(ak) → Fe³⁺(ak) + e⁻</div>
+              <div><span style="color:#c084fc;font-weight:800;">Setengah Persamaan Penurunan (Katod +) / Reduction Half-Equation (Cathode +):</span> MnO₄⁻(ak) + 8H⁺(ak) + 5e⁻ → Mn²⁺(ak) + 4H₂O(ce)</div>
+              <div><span style="color:#facc15;font-weight:800;">Persamaan Ion Keseluruhan / Overall Ionic Equation:</span> 5Fe²⁺(ak) + MnO₄⁻(ak) + 8H⁺(ak) → 5Fe³⁺(ak) + Mn²⁺(ak) + 4H₂O(ce)</div>
             </div>
             <div class="utr3d-alert info" style="margin-top:10px;">
-              <strong>💡 Tip Peperiksaan SPM:</strong> Fungsi asid sulfurik cair (<code>H₂SO₄</code>) adalah memisahkan kedua-dua larutan dan membenarkan pergerakan ion merentasi titian elektrolit untuk melengkapkan litar. Elektron sentiasa mengalir melalui litar luar dari <strong>agen penurunan (terminal negatif)</strong> ke <strong>agen pengoksidaan (terminal positif)</strong>.
+              <strong>💡 Tip Peperiksaan SPM <em class="bi-en-inline">SPM Exam Tip</em>:</strong> Fungsi asid sulfurik cair (<code>H₂SO₄</code>) adalah memisahkan kedua-dua larutan dan membenarkan pergerakan ion merentasi titian elektrolit untuk melengkapkan litar. Elektron sentiasa mengalir melalui litar luar dari <strong>agen penurunan (terminal negatif)</strong> ke <strong>agen pengoksidaan (terminal positif)</strong>.<span class="bi-en">The function of dilute sulphuric acid (<code>H₂SO₄</code>) is to separate the two solutions and allow the movement of ions across the electrolyte bridge to complete the circuit. Electrons always flow through the external circuit from the <strong>reducing agent (negative terminal)</strong> to the <strong>oxidising agent (positive terminal)</strong>.</span>
             </div>
           </div>
         `;
@@ -906,10 +906,10 @@
       // Kemas kini HUD
       if (state.step < 3) {
         hudK.textContent = "GALVANOMETER (G)";
-        hudV.textContent = "0.00 V • Tiada Pesongan";
+        hudV.textContent = "0.00 V • Tiada Pesongan / No Deflection";
       } else {
-        hudK.textContent = "GALVANOMETER • LITAR LENGKAP";
-        hudV.textContent = `+${voltmeter.getVoltage().toFixed(2)} V • Pesong ke Katod (+)`;
+        hudK.textContent = "GALVANOMETER • LITAR LENGKAP / CIRCUIT COMPLETE";
+        hudV.textContent = `+${voltmeter.getVoltage().toFixed(2)} V • Pesong ke Katod / Deflects to Cathode (+)`;
       }
 
       // Interpolasi kamera pratetap
