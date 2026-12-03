@@ -15,6 +15,7 @@
     {
       id: "methanol",
       name: "Metanol",
+      nameEn: "Methanol",
       formula: "CH₃OH",
       carbons: 1,
       mr: 32,
@@ -24,11 +25,13 @@
       theoryDH: -726,
       soot: 0.15,
       color: 0xe0f2fe,
-      eq: "CH₃OH(ce) + 3/2 O₂(g) → CO₂(g) + 2H₂O(ce)"
+      eq: "CH₃OH(ce) + 3/2 O₂(g) → CO₂(g) + 2H₂O(ce)",
+      eqEn: "CH₃OH(l) + 3/2 O₂(g) → CO₂(g) + 2H₂O(l)"
     },
     {
       id: "ethanol",
       name: "Etanol",
+      nameEn: "Ethanol",
       formula: "C₂H₅OH",
       carbons: 2,
       mr: 46,
@@ -38,11 +41,13 @@
       theoryDH: -1376,
       soot: 0.32,
       color: 0xdbeafe,
-      eq: "C₂H₅OH(ce) + 3O₂(g) → 2CO₂(g) + 3H₂O(ce)"
+      eq: "C₂H₅OH(ce) + 3O₂(g) → 2CO₂(g) + 3H₂O(ce)",
+      eqEn: "C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l)"
     },
     {
       id: "propanol",
       name: "Propan-1-ol",
+      nameEn: "Propan-1-ol",
       formula: "C₃H₇OH",
       carbons: 3,
       mr: 60,
@@ -52,11 +57,13 @@
       theoryDH: -2021,
       soot: 0.58,
       color: 0xfef3c7,
-      eq: "C₃H₇OH(ce) + 9/2 O₂(g) → 3CO₂(g) + 4H₂O(ce)"
+      eq: "C₃H₇OH(ce) + 9/2 O₂(g) → 3CO₂(g) + 4H₂O(ce)",
+      eqEn: "C₃H₇OH(l) + 9/2 O₂(g) → 3CO₂(g) + 4H₂O(l)"
     },
     {
       id: "butanol",
       name: "Butan-1-ol",
+      nameEn: "Butan-1-ol",
       formula: "C₄H₉OH",
       carbons: 4,
       mr: 74,
@@ -66,9 +73,13 @@
       theoryDH: -2676,
       soot: 0.82,
       color: 0xfde68a,
-      eq: "C₄H₉OH(ce) + 6O₂(g) → 4CO₂(g) + 5H₂O(ce)"
+      eq: "C₄H₉OH(ce) + 6O₂(g) → 4CO₂(g) + 5H₂O(ce)",
+      eqEn: "C₄H₉OH(l) + 6O₂(g) → 4CO₂(g) + 5H₂O(l)"
     }
   ];
+
+  const alcBiPlain = (a) => (a.name === a.nameEn ? a.name : `${a.name} / ${a.nameEn}`);
+  const alcBiInline = (a) => (a.name === a.nameEn ? a.name : `${a.name} <em class="bi-en-inline">${a.nameEn}</em>`);
 
   const WATER_VOL = 200.0; // cm³ (g)
   const C_WATER = 4.2; // J g⁻¹ °C⁻¹
@@ -149,6 +160,7 @@
     return {
       id: alc.id,
       name: alc.name,
+      nameEn: alc.nameEn,
       formula: alc.formula,
       carbons: alc.carbons,
       mr: alc.mr,
@@ -158,14 +170,15 @@
       mol,
       dH,
       theoryDH: alc.theoryDH,
-      eq: alc.eq
+      eq: alc.eq,
+      eqEn: alc.eqEn
     };
   }
 
   function mountHeatCombustionLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="hc3d-shell"><div class="hc3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="hc3d-shell"><div class="hc3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -183,13 +196,13 @@
       <div class="hc3d-shell">
         <div class="hc3d-head">
           <div>
-            <span class="hc3d-pill">Amali Wajib T5 Bab 11 • 3D (SP 11.2.4 — Eksperimen 3B)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Membandingkan Haba Pembakaran 4 Alkohol (Metanol, Etanol, Propanol &amp; Butanol)</h3>
+            <span class="hc3d-pill">Amali Wajib T5 Bab 11 • 3D (SP 11.2.4 — Eksperimen 3B) <em class="bi-en-inline">Compulsory Lab F5 Ch 11 • Exp 3B</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Membandingkan Haba Pembakaran 4 Alkohol (Metanol, Etanol, Propanol &amp; Butanol)<span class="bi-en">Comparing the Heat of Combustion of 4 Alcohols (Methanol, Ethanol, Propanol &amp; Butanol)</span></h3>
           </div>
           <div class="hc3d-cam-bar">
-            <button type="button" class="hc3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="hc3d-cam-btn" data-cam="calorimeter">🔥 Zum Kalorimeter</button>
-            <button type="button" class="hc3d-cam-btn" data-cam="balance">⚖️ Zum Penimbang</button>
+            <button type="button" class="hc3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="hc3d-cam-btn" data-cam="calorimeter">🔥 Zum Kalorimeter <em class="bi-en-inline">Calorimeter Zoom</em></button>
+            <button type="button" class="hc3d-cam-btn" data-cam="balance">⚖️ Zum Penimbang <em class="bi-en-inline">Balance Zoom</em></button>
           </div>
         </div>
 
@@ -198,19 +211,19 @@
         <div class="hc3d-grid">
           <div class="hc3d-stage" id="hc3Stage">
             <div class="hc3d-hud">
-              <div style="font-size:0.65rem;color:#94a3b8;font-weight:800;text-transform:uppercase;" id="hc3HudAlc">METANOL (CH₃OH)</div>
+              <div style="font-size:0.65rem;color:#94a3b8;font-weight:800;text-transform:uppercase;" id="hc3HudAlc">METANOL / METHANOL (CH₃OH)</div>
               <div class="hc3d-hud-t" id="hc3HudT">T = 28.0 °C</div>
-              <div class="hc3d-hud-m" id="hc3HudM">Penimbang: 0.00 g</div>
+              <div class="hc3d-hud-m" id="hc3HudM">Penimbang / Balance: 0.00 g</div>
             </div>
-            <div class="hc3d-hint">🖱️ Seret untuk putar • Skrol untuk zum • Guna 200.0 cm³ air (ΔT = 30.0 °C) &amp; tiada kasa dawai</div>
+            <div class="hc3d-hint">🖱️ Seret untuk putar • Skrol untuk zum • Guna 200.0 cm³ air (ΔT = 30.0 °C) &amp; tiada kasa dawai <em class="bi-en-inline">Drag to orbit • Scroll to zoom • Use 200.0 cm³ water (ΔT = 30.0 °C) &amp; no wire gauze</em></div>
           </div>
 
           <div class="hc3d-panel">
             <div id="hc3Feedback"></div>
             <div class="hc3d-card" id="hc3ActionCard"></div>
             <div class="hc3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 13px;">
-              <span style="font-size:0.75rem;color:#94a3b8;">Ulang alkohol semasa atau uji semua 4 alkohol</span>
-              <button type="button" id="hc3ResetBtn" class="hc3d-btn hc3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.75rem;color:#94a3b8;">Ulang alkohol semasa atau uji semua 4 alkohol<span class="bi-en">Repeat current alcohol or test all 4 alcohols</span></span>
+              <button type="button" id="hc3ResetBtn" class="hc3d-btn hc3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -219,12 +232,13 @@
           <div class="hc3d-summary" id="hc3TablePanel"></div>
           <div class="hc3d-graph-wrap">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <h4 style="margin:0;font-size:0.9rem;color:#7dd3fc;">📈 Graf Haba Pembakaran vs Bilangan Atom Karbon</h4>
+              <h4 style="margin:0;font-size:0.9rem;color:#7dd3fc;">📈 Graf Haba Pembakaran vs Bilangan Atom Karbon<span class="bi-en">Graph of Heat of Combustion vs Number of Carbon Atoms</span></h4>
               <span style="font-size:0.69rem;color:#94a3b8;font-family:'JetBrains Mono',monospace;">|ΔH| (kJ mol⁻¹) vs n(C)</span>
             </div>
             <canvas id="hc3GraphCanvas" width="520" height="260"></canvas>
             <p style="margin:8px 0 0 0;font-size:0.73rem;color:#cbd5e1;line-height:1.45;">
               <strong>Hubungan Linear KSSM:</strong> Semakin bertambah bilangan atom karbon per molekul alkohol, semakin tinggi haba pembakaran (semakin eksotermik) kerana lebih banyak molekul <strong>CO₂</strong> dan <strong>H₂O</strong> terbentuk (lebih banyak ikatan baharu membebaskan haba).
+              <span class="bi-en"><strong>KSSM Linear Relationship:</strong> The greater the number of carbon atoms per alcohol molecule, the higher the heat of combustion (more exothermic) because more <strong>CO₂</strong> and <strong>H₂O</strong> molecules are formed (more new bonds formed release more heat).</span>
             </p>
           </div>
         </div>
@@ -285,7 +299,7 @@
     scene.add(bench && bench.group ? bench.group : bench);
 
     // 1. Silinder Penyukat 200 cm³ (kiri meja)
-    const cylinder = APP.createMeasuringCylinder(200, "Air Suling", "200.0 cm³", 0x38bdf8);
+    const cylinder = APP.createMeasuringCylinder(200, "Air / Water", "200.0 cm³", 0x38bdf8);
     cylinder.group.position.set(-2.35, 0, 0.35);
     cylinder.setFillFraction(0.95);
     scene.add(cylinder.group);
@@ -342,7 +356,7 @@
     scene.add(balance.group);
 
     // 5. Pelita Alkohol (berubah posisi secara lancar: meja sisi → penimbang → bawah bekas kuprum → penimbang)
-    const lamp = APP.createSpiritLamp(ALCOHOLS[0].name, ALCOHOLS[0].color);
+    const lamp = APP.createSpiritLamp(alcBiPlain(ALCOHOLS[0]), ALCOHOLS[0].color);
     const LAMP_POS_REST = new THREE.Vector3(2.45, 0, -1.25);
     const LAMP_POS_BAL = new THREE.Vector3(2.45, balance.panTopY, 0.2 + balance.panCenterZ);
     const LAMP_POS_BURN = new THREE.Vector3(0.0, 0.36, 0.0); // di atas bongkah kayu (y = 0.36)
@@ -351,24 +365,24 @@
     scene.add(lamp.group);
 
     // 6. Papan Label 3D Berkontras Tinggi
-    const lblCyl = APP.createLabelSign("Silinder Penyukat", "200.0 cm³ Air Suling", { width: 1.56, height: 0.42, borderColor: "#38bdf8" });
+    const lblCyl = APP.createLabelSign("Silinder / Cylinder", "200.0 cm³ Air / Water", { width: 1.56, height: 0.42, borderColor: "#38bdf8" });
     lblCyl.mesh.position.set(-2.35, 2.88, 0.35);
     scene.add(lblCyl.mesh);
 
-    const lblCal = APP.createLabelSign("Bekas Kuprum", "Tiada Kasa Dawai", { width: 1.48, height: 0.40, borderColor: "#f59e0b" });
+    const lblCal = APP.createLabelSign("Bekas Kuprum / Copper Can", "Tiada Kasa / No Wire Gauze", { width: 1.48, height: 0.40, borderColor: "#f59e0b" });
     lblCal.mesh.position.set(-1.18, 3.58, 0.05);
     scene.add(lblCal.mesh);
 
-    const lblTemp = APP.createLabelSign("Termometer", "T = 28.0 °C", { width: 1.44, height: 0.40, borderColor: "#fb923c" });
+    const lblTemp = APP.createLabelSign("Termometer / Thermometer", "T = 28.0 °C", { width: 1.44, height: 0.40, borderColor: "#fb923c" });
     lblTemp.mesh.position.set(1.18, 3.58, 0.05);
     scene.add(lblTemp.mesh);
 
-    const lblBal = APP.createLabelSign("Penimbang Elektronik", "0.00 g", { width: 1.62, height: 0.42, borderColor: "#34d399" });
+    const lblBal = APP.createLabelSign("Penimbang / Balance", "0.00 g", { width: 1.62, height: 0.42, borderColor: "#34d399" });
     lblBal.mesh.position.set(2.45, 0.20, 1.38);
     lblBal.mesh.rotation.x = -0.42;
     scene.add(lblBal.mesh);
 
-    const lblWood = APP.createLabelSign("Bongkah Kayu", "Laras Nyalaan", { width: 1.24, height: 0.34, borderColor: "#fbbf24" });
+    const lblWood = APP.createLabelSign("Bongkah Kayu / Wood Block", "Laras Nyalaan / Adjust Flame", { width: 1.24, height: 0.34, borderColor: "#fbbf24" });
     lblWood.mesh.position.set(0.0, 0.18, 0.92);
     lblWood.mesh.rotation.x = -0.35;
     scene.add(lblWood.mesh);
@@ -465,7 +479,7 @@
       ctx.fillStyle = "#f8fafc";
       ctx.font = "700 11px 'Plus Jakarta Sans', sans-serif";
       ctx.textAlign = "center";
-      ctx.fillText("Bilangan Atom Karbon per Molekul Alkohol (n)", padL + pw / 2, H - 10);
+      ctx.fillText("Bilangan Atom Karbon / No. of Carbon Atoms (n)", padL + pw / 2, H - 10);
 
       ctx.save();
       ctx.translate(16, padT + ph / 2);
@@ -481,9 +495,9 @@
 
       if (pts.length === 0) {
         ctx.fillStyle = "#64748b";
-        ctx.font = "600 13px 'Plus Jakarta Sans', sans-serif";
+        ctx.font = "600 12px 'Plus Jakarta Sans', sans-serif";
         ctx.textAlign = "center";
-        ctx.fillText("Lengkapkan Langkah 1–4 bagi setiap alkohol untuk memplot graf linear", padL + pw / 2, padT + ph / 2);
+        ctx.fillText("Lengkapkan Langkah 1–4 untuk memplot graf / Complete Steps 1–4 to plot graph", padL + pw / 2, padT + ph / 2);
         return;
       }
 
@@ -523,7 +537,7 @@
         return `
           <button type="button" class="hc3d-alc-btn ${active ? "active" : ""} ${isDone ? "done" : ""}" data-alc-idx="${idx}">
             ${isDone ? '<span class="hc3d-alc-check">✓</span>' : ""}
-            <span>${a.name}</span>
+            <span>${alcBiInline(a)}</span>
             <small>${a.formula} (C=${a.carbons})</small>
           </button>
         `;
@@ -546,11 +560,11 @@
       const rows = ALCOHOLS.map((a) => {
         const r = state.results[a.id];
         if (!r) {
-          return `<tr><td class="left"><strong>${a.name}</strong> (${a.formula})</td><td>${a.carbons}</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>`;
+          return `<tr><td class="left"><strong>${alcBiInline(a)}</strong> (${a.formula})</td><td>${a.carbons}</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>`;
         }
         return `
           <tr style="background:rgba(16,185,129,0.08);">
-            <td class="left"><strong>${a.name}</strong> (${a.formula})</td>
+            <td class="left"><strong>${alcBiInline(a)}</strong> (${a.formula})</td>
             <td>${a.carbons}</td>
             <td>${r.dm.toFixed(2)} g</td>
             <td>${r.mol.toFixed(4)}</td>
@@ -562,28 +576,28 @@
 
       const calcBlock = curRes ? `
         <div class="hc3d-calc">
-          <strong>Pengiraan Langkah demi Langkah (${curRes.name}, Mᵣ = ${curRes.mr}):</strong><br>
-          1. Haba diserap air, Q = m c θ = 200.0 × 4.2 × 30.0 = <strong>25 200 J = 25.20 kJ</strong><br>
-          2. Jisim ${curRes.name} terbakar = ${curRes.m1.toFixed(2)} − ${curRes.m2.toFixed(2)} = <strong>${curRes.dm.toFixed(2)} g</strong><br>
-          3. Bilangan mol, n = ${curRes.dm.toFixed(2)} ÷ ${curRes.mr} = <strong>${curRes.mol.toFixed(4)} mol</strong><br>
-          4. Haba pembakaran, ΔH = −(25.20 kJ ÷ ${curRes.mol.toFixed(4)} mol) = <strong style="color:#fbbf24;">${curRes.dH.toFixed(1)} kJ mol⁻¹</strong><br>
-          <span style="color:#7dd3fc;">Persamaan Termokimia: ${curRes.eq} ; ΔH = ${curRes.dH.toFixed(1)} kJ mol⁻¹</span>
+          <strong>Pengiraan Langkah demi Langkah (${curRes.name}, Mᵣ = ${curRes.mr}):</strong><span class="bi-en">Step-by-Step Calculation (${curRes.nameEn}, Mᵣ = ${curRes.mr}):</span>
+          1. Haba diserap air / <em>Heat absorbed by water</em>, Q = m c θ = 200.0 × 4.2 × 30.0 = <strong>25 200 J = 25.20 kJ</strong><br>
+          2. Jisim ${curRes.name} terbakar / <em>Mass of ${curRes.nameEn} burnt</em> = ${curRes.m1.toFixed(2)} − ${curRes.m2.toFixed(2)} = <strong>${curRes.dm.toFixed(2)} g</strong><br>
+          3. Bilangan mol / <em>Number of moles</em>, n = ${curRes.dm.toFixed(2)} ÷ ${curRes.mr} = <strong>${curRes.mol.toFixed(4)} mol</strong><br>
+          4. Haba pembakaran / <em>Heat of combustion</em>, ΔH = −(25.20 kJ ÷ ${curRes.mol.toFixed(4)} mol) = <strong style="color:#fbbf24;">${curRes.dH.toFixed(1)} kJ mol⁻¹</strong><br>
+          <span style="color:#7dd3fc;">Persamaan Termokimia: ${curRes.eq} ; ΔH = ${curRes.dH.toFixed(1)} kJ mol⁻¹<span class="bi-en">Thermochemical Equation: ${curRes.eqEn} ; ΔH = ${curRes.dH.toFixed(1)} kJ mol⁻¹</span></span>
         </div>
-      ` : `<p style="margin-top:8px;font-size:0.75rem;color:#94a3b8;">Lengkapkan <strong>Langkah 1 hingga 4</strong> bagi <strong>${alc.name}</strong> untuk menjana pengiraan penuh Q = mcθ dan ΔH.</p>`;
+      ` : `<p style="margin-top:8px;font-size:0.75rem;color:#94a3b8;">Lengkapkan <strong>Langkah 1 hingga 4</strong> bagi <strong>${alc.name}</strong> untuk menjana pengiraan penuh Q = mcθ dan ΔH.<span class="bi-en">Complete <strong>Steps 1 to 4</strong> for <strong>${alc.nameEn}</strong> to generate the full Q = mcθ and ΔH calculation.</span></p>`;
 
       tablePanel.innerHTML = `
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-          <h4 style="margin:0;font-size:0.9rem;color:#fed7aa;">📋 Jadual Keputusan &amp; Pengiraan ΔH (${doneCount}/4 Alkohol)</h4>
+          <h4 style="margin:0;font-size:0.9rem;color:#fed7aa;">📋 Jadual Keputusan &amp; Pengiraan ΔH (${doneCount}/4 Alkohol)<span class="bi-en">Results Table &amp; ΔH Calculation (${doneCount}/4 Alcohols)</span></h4>
         </div>
         <table class="hc3d-table">
           <thead>
             <tr>
-              <th style="text-align:left;">Alkohol</th>
-              <th>Bil. C</th>
-              <th>Jisim Terbakar</th>
-              <th>Mol (n)</th>
-              <th>ΔH Eksp (kJ mol⁻¹)</th>
-              <th>ΔH Teori</th>
+              <th style="text-align:left;">Alkohol <em class="bi-en-inline">Alcohol</em></th>
+              <th>Bil. C <em class="bi-en-inline">No. of C</em></th>
+              <th>Jisim Terbakar <em class="bi-en-inline">Mass Burnt</em></th>
+              <th>Mol (n) <em class="bi-en-inline">Moles</em></th>
+              <th>ΔH Eksp (kJ mol⁻¹) <em class="bi-en-inline">Exp ΔH</em></th>
+              <th>ΔH Teori <em class="bi-en-inline">Theory ΔH</em></th>
             </tr>
           </thead>
           <tbody>${rows}</tbody>
@@ -595,6 +609,7 @@
           (2) <strong>Tiada kasa dawai</strong> digunakan supaya haba tidak diserap oleh kasa dawai;
           (3) <strong>Timbang pelita bertutup serta-merta</strong> kerana alkohol mudah meruap;
           (4) Nilai ΔH eksperimen lebih rendah daripada nilai teori kerana sebahagian haba hilang ke persekitaran dan diserap oleh bekas kuprum.
+          <span class="bi-en"><strong>SPM Paper 3 Tips (Precautions &amp; Errors):</strong> (1) <strong>Windshield</strong> &amp; <strong>wooden block</strong> reduce heat loss to the surroundings; (2) <strong>No wire gauze</strong> is used so heat is not absorbed by the wire gauze; (3) <strong>Weigh the capped spirit lamp immediately</strong> because alcohol is volatile; (4) The experimental ΔH value is lower than the theoretical value because some heat is lost to the surroundings and absorbed by the copper can.</span>
         </div>
       `;
     }
@@ -602,36 +617,36 @@
     function renderUI() {
       const alc = ALCOHOLS[state.alcIdx];
       renderAlcBar();
-      hudAlc.textContent = `${alc.name.toUpperCase()} (${alc.formula})`;
+      hudAlc.textContent = `${alcBiPlain(alc).toUpperCase()} (${alc.formula})`;
       hudT.textContent = `T = ${state.tempC.toFixed(1)} °C`;
-      hudM.textContent = `Penimbang: ${state.balanceMass.toFixed(2)} g`;
+      hudM.textContent = `Penimbang / Balance: ${state.balanceMass.toFixed(2)} g`;
 
       const nextUntestedIdx = ALCOHOLS.findIndex((a) => !state.results[a.id]);
       const nextBtnHtml = state.step >= 5 && nextUntestedIdx !== -1
-        ? `<button type="button" id="hc3NextAlc" class="hc3d-btn hc3d-btn-blue">➡️ Uji Alkohol Seterusnya: ${ALCOHOLS[nextUntestedIdx].name} (${ALCOHOLS[nextUntestedIdx].formula})</button>`
+        ? `<button type="button" id="hc3NextAlc" class="hc3d-btn hc3d-btn-blue">➡️ Uji Alkohol Seterusnya: ${ALCOHOLS[nextUntestedIdx].name} (${ALCOHOLS[nextUntestedIdx].formula}) <em class="bi-en-inline">Test Next: ${ALCOHOLS[nextUntestedIdx].nameEn}</em></button>`
         : "";
 
       actionCard.innerHTML = `
-        <h4>Prosedur KSSM: ${alc.name} (${alc.formula}, Mᵣ = ${alc.mr})</h4>
-        <p>Ikuti 5 langkah berurutan untuk menentukan haba pembakaran <strong>${alc.name}</strong> menggunakan 200.0 cm³ air (kenaikan suhu θ = 30.0 °C).</p>
+        <h4>Prosedur KSSM: ${alc.name} (${alc.formula}, Mᵣ = ${alc.mr})<span class="bi-en">KSSM Procedure: ${alc.nameEn} (${alc.formula}, Mᵣ = ${alc.mr})</span></h4>
+        <p>Ikuti 5 langkah berurutan untuk menentukan haba pembakaran <strong>${alc.name}</strong> menggunakan 200.0 cm³ air (kenaikan suhu θ = 30.0 °C).<span class="bi-en">Follow 5 sequential steps to determine the heat of combustion of <strong>${alc.nameEn}</strong> using 200.0 cm³ of water (temperature rise θ = 30.0 °C).</span></p>
         <div class="hc3d-metrics">
-          <div class="hc3d-m-box"><span>Suhu Awal (T₁)</span><strong>${state.step >= 1 ? T_INIT.toFixed(1) + " °C" : "—"}</strong></div>
-          <div class="hc3d-m-box"><span>Suhu Tertinggi (T₂)</span><strong id="hc3MetricT2">${state.step >= 4 ? T_TARGET.toFixed(1) + " °C" : (state.step === 3 ? state.tempC.toFixed(1) + " °C" : "—")}</strong></div>
-          <div class="hc3d-m-box"><span>Jisim Awal Pelita (m₁)</span><strong>${state.step >= 2 ? alc.m1.toFixed(2) + " g" : "—"}</strong></div>
-          <div class="hc3d-m-box"><span>Jisim Akhir Pelita (m₂)</span><strong>${state.step >= 5 ? alc.m2.toFixed(2) + " g" : "—"}</strong></div>
+          <div class="hc3d-m-box"><span>Suhu Awal (T₁) <em class="bi-en-inline">Initial Temp</em></span><strong>${state.step >= 1 ? T_INIT.toFixed(1) + " °C" : "—"}</strong></div>
+          <div class="hc3d-m-box"><span>Suhu Tertinggi (T₂) <em class="bi-en-inline">Highest Temp</em></span><strong id="hc3MetricT2">${state.step >= 4 ? T_TARGET.toFixed(1) + " °C" : (state.step === 3 ? state.tempC.toFixed(1) + " °C" : "—")}</strong></div>
+          <div class="hc3d-m-box"><span>Jisim Awal Pelita (m₁) <em class="bi-en-inline">Initial Mass</em></span><strong>${state.step >= 2 ? alc.m1.toFixed(2) + " g" : "—"}</strong></div>
+          <div class="hc3d-m-box"><span>Jisim Akhir Pelita (m₂) <em class="bi-en-inline">Final Mass</em></span><strong>${state.step >= 5 ? alc.m2.toFixed(2) + " g" : "—"}</strong></div>
         </div>
         <div class="hc3d-steps">
           <button type="button" id="hc3Step1" class="hc3d-btn hc3d-btn-primary" ${state.step !== 0 ? "disabled" : ""}>
-            💧 1. Tuang 200.0 cm³ Air ke Bekas Kuprum &amp; Rekod T₁ (28.0 °C)
+            💧 1. Tuang 200.0 cm³ Air ke Bekas Kuprum &amp; Rekod T₁ (28.0 °C) <em class="bi-en-inline">Pour 200.0 cm³ Water &amp; Record T₁</em>
           </button>
           <button type="button" id="hc3Step2" class="hc3d-btn hc3d-btn-blue" ${state.step !== 1 ? "disabled" : ""}>
-            ⚖️ 2. Timbang Pelita Berisi ${alc.name} + Penutup (Rekod m₁)
+            ⚖️ 2. Timbang Pelita Berisi ${alc.name} + Penutup (Rekod m₁) <em class="bi-en-inline">Weigh Spirit Lamp + Cap (Record m₁)</em>
           </button>
           <button type="button" id="hc3Step3" class="hc3d-btn hc3d-btn-fire" ${state.step !== 2 ? "disabled" : ""}>
-            🔥 3. Pasang Pengadang Angin, Nyalakan Pelita &amp; Kacau (+30.0 °C)
+            🔥 3. Pasang Pengadang Angin, Nyalakan Pelita &amp; Kacau (+30.0 °C) <em class="bi-en-inline">Place Windshield, Light Lamp &amp; Stir</em>
           </button>
           <button type="button" id="hc3Step4" class="hc3d-btn hc3d-btn-primary" ${state.step !== 4 ? "disabled" : ""}>
-            🛑 4. Padamkan Api, Tutup Pelita &amp; Timbang Semula Segera (Rekod m₂)
+            🛑 4. Padamkan Api, Tutup Pelita &amp; Timbang Semula Segera (Rekod m₂) <em class="bi-en-inline">Extinguish, Cap &amp; Reweigh Immediately</em>
           </button>
           ${nextBtnHtml}
         </div>
@@ -644,10 +659,10 @@
         copperCan.setWaterLevel(0.86);
         thermo.group.visible = true;
         thermo.setTemperature(T_INIT);
-        lblTemp.setText("Termometer", `T₁ = ${T_INIT.toFixed(1)} °C`, "#38bdf8");
+        lblTemp.setText("Termometer / Thermometer", `T₁ = ${T_INIT.toFixed(1)} °C`, "#38bdf8");
         autoHand.pulse(cylinder.group, 1.2, { offset: [0.22, 1.35, 0.08], rot: [0.08, 0.14, -0.06], pose: "grip" });
         setCameraPreset("calorimeter");
-        setFeedback("info", `💧 <strong>Langkah 1 Selesai:</strong> 200.0 cm³ air suling dituang ke dalam bekas kuprum. Suhu awal direkodkan <strong>T₁ = ${T_INIT.toFixed(1)} °C</strong>.`);
+        setFeedback("info", `💧 <strong>Langkah 1 Selesai:</strong> 200.0 cm³ air suling dituang ke dalam bekas kuprum. Suhu awal direkodkan <strong>T₁ = ${T_INIT.toFixed(1)} °C</strong>.<span class="bi-en"><strong>Step 1 Complete:</strong> 200.0 cm³ of distilled water is poured into the copper can. Initial temperature recorded as <strong>T₁ = ${T_INIT.toFixed(1)} °C</strong>.</span>`);
         renderUI();
       });
 
@@ -658,10 +673,10 @@
         lampTargetPos.copy(LAMP_POS_BAL);
         state.balanceMass = alc.m1;
         balance.setMass(alc.m1);
-        lblBal.setText("Penimbang Elektronik", `m₁ = ${alc.m1.toFixed(2)} g`, "#34d399");
+        lblBal.setText("Penimbang / Balance", `m₁ = ${alc.m1.toFixed(2)} g`, "#34d399");
         autoHand.pulse(lamp.group, 1.25);
         setCameraPreset("balance");
-        setFeedback("info", `⚖️ <strong>Langkah 2 Selesai:</strong> Jisim awal pelita + penutup + ${alc.name} direkodkan <strong>m₁ = ${alc.m1.toFixed(2)} g</strong>. Seterusnya letakkan pelita di bawah bekas kuprum.`);
+        setFeedback("info", `⚖️ <strong>Langkah 2 Selesai:</strong> Jisim awal pelita + penutup + ${alc.name} direkodkan <strong>m₁ = ${alc.m1.toFixed(2)} g</strong>. Seterusnya letakkan pelita di bawah bekas kuprum.<span class="bi-en"><strong>Step 2 Complete:</strong> Initial mass of spirit lamp + cap + ${alc.nameEn} recorded as <strong>m₁ = ${alc.m1.toFixed(2)} g</strong>. Next, place the lamp beneath the copper can.</span>`);
         renderUI();
       });
 
@@ -670,14 +685,14 @@
         state.heating = true;
         state.balanceMass = 0;
         balance.setMass(0);
-        lblBal.setText("Penimbang Elektronik", "0.00 g", "#94a3b8");
+        lblBal.setText("Penimbang / Balance", "0.00 g", "#94a3b8");
         lampTargetPos.copy(LAMP_POS_BURN);
         lamp.setCapOn(false);
         lamp.setLit(true);
         windshield.setVisible(true);
         autoHand.pulse(lamp.group, 1.0);
         setCameraPreset("calorimeter");
-        setFeedback("warn", `🔥 <strong>Langkah 3 (Pemanasan Aktif):</strong> Pelita ${alc.name} dinyalakan di atas bongkah kayu dengan pengadang angin. Kacau air berterusan sehingga suhu naik 30.0 °C (<strong>58.0 °C</strong>)...`);
+        setFeedback("warn", `🔥 <strong>Langkah 3 (Pemanasan Aktif):</strong> Pelita ${alc.name} dinyalakan di atas bongkah kayu dengan pengadang angin. Kacau air berterusan sehingga suhu naik 30.0 °C (<strong>58.0 °C</strong>)...<span class="bi-en"><strong>Step 3 (Active Heating):</strong> The ${alc.nameEn} spirit lamp is lit on the wooden block with a windshield. Stir the water continuously until the temperature rises by 30.0 °C (<strong>58.0 °C</strong>)...</span>`);
         renderUI();
       });
 
@@ -689,12 +704,12 @@
         lampTargetPos.copy(LAMP_POS_BAL);
         state.balanceMass = alc.m2;
         balance.setMass(alc.m2);
-        lblBal.setText("Penimbang Elektronik", `m₂ = ${alc.m2.toFixed(2)} g`, "#34d399");
+        lblBal.setText("Penimbang / Balance", `m₂ = ${alc.m2.toFixed(2)} g`, "#34d399");
         const res = calcAlcoholResult(alc);
         state.results[alc.id] = res;
         autoHand.pulse(lamp.group, 1.25);
         setCameraPreset("balance");
-        setFeedback("success", `✅ <strong>Langkah 4 &amp; 5 Selesai (${alc.name}):</strong> Api dipadamkan &amp; pelita bertutup ditimbang segera: <strong>m₂ = ${alc.m2.toFixed(2)} g</strong> (terbakar <strong>${res.dm.toFixed(2)} g</strong> = ${res.mol.toFixed(4)} mol) → <strong>ΔH = ${res.dH.toFixed(1)} kJ mol⁻¹</strong>! Graf dikemas kini.`);
+        setFeedback("success", `✅ <strong>Langkah 4 &amp; 5 Selesai (${alc.name}):</strong> Api dipadamkan &amp; pelita bertutup ditimbang segera: <strong>m₂ = ${alc.m2.toFixed(2)} g</strong> (terbakar <strong>${res.dm.toFixed(2)} g</strong> = ${res.mol.toFixed(4)} mol) → <strong>ΔH = ${res.dH.toFixed(1)} kJ mol⁻¹</strong>! Graf dikemas kini.<span class="bi-en"><strong>Steps 4 &amp; 5 Complete (${alc.nameEn}):</strong> Flame extinguished &amp; capped lamp reweighed immediately: <strong>m₂ = ${alc.m2.toFixed(2)} g</strong> (burnt <strong>${res.dm.toFixed(2)} g</strong> = ${res.mol.toFixed(4)} mol) → <strong>ΔH = ${res.dH.toFixed(1)} kJ mol⁻¹</strong>! Graph updated.</span>`);
         renderUI();
         renderTableAndCalc();
         drawGraph();
@@ -723,15 +738,15 @@
       windshield.setVisible(false);
       lamp.setLit(false);
       lamp.setCapOn(true);
-      lamp.setLabel(alc.name, alc.formula);
+      lamp.setLabel(alcBiPlain(alc), alc.formula);
       lamp.setFuelLevel(0.76);
       lampTargetPos.copy(LAMP_POS_REST);
       lamp.group.position.copy(LAMP_POS_REST);
       balance.setMass(0);
-      lblTemp.setText("Termometer", `T = ${T_INIT.toFixed(1)} °C`, "#fb923c");
-      lblBal.setText("Penimbang Elektronik", "0.00 g", "#34d399");
+      lblTemp.setText("Termometer / Thermometer", `T = ${T_INIT.toFixed(1)} °C`, "#fb923c");
+      lblBal.setText("Penimbang / Balance", "0.00 g", "#34d399");
       setCameraPreset("overview");
-      setFeedback("info", `🧪 <strong>Alkohol Dipilih: ${alc.name} (${alc.formula})</strong> — Mulakan dengan <strong>Langkah 1</strong> untuk menyukat 200.0 cm³ air ke dalam bekas kuprum.`);
+      setFeedback("info", `🧪 <strong>Alkohol Dipilih: ${alc.name} (${alc.formula})</strong> — Mulakan dengan <strong>Langkah 1</strong> untuk menyukat 200.0 cm³ air ke dalam bekas kuprum.<span class="bi-en"><strong>Selected Alcohol: ${alc.nameEn} (${alc.formula})</strong> — Start with <strong>Step 1</strong> to measure 200.0 cm³ of water into the copper can.</span>`);
       renderUI();
       renderTableAndCalc();
       drawGraph();
@@ -775,7 +790,7 @@
         lamp.setFuelLevel(0.76 - frac * (0.14 + alc.burned * 0.08));
         copperCan.setSoot(frac * alc.soot * 0.75);
         hudT.textContent = `T = ${state.tempC.toFixed(1)} °C`;
-        lblTemp.setText(state.tempC >= T_TARGET ? "T₂ = 58.0 °C (+30°C)" : "Memanas...", `T = ${state.tempC.toFixed(1)} °C`, "#fb923c");
+        lblTemp.setText(state.tempC >= T_TARGET ? "T₂ = 58.0 °C (+30°C)" : "Memanas / Heating...", `T = ${state.tempC.toFixed(1)} °C`, "#fb923c");
         const mT2 = actionCard.querySelector("#hc3MetricT2");
         if (mT2) mT2.textContent = `${state.tempC.toFixed(1)} °C`;
 
@@ -783,7 +798,7 @@
           state.heating = false;
           state.step = 4;
           thermo.group.position.set(0.14, tripod.ringY + 0.34, 0.0);
-          setFeedback("warn", `🌡️ <strong>Suhu Mencapai 58.0 °C (ΔT = +30.0 °C)!</strong> Klik <strong>Langkah 4</strong> dengan segera untuk memadamkan api, menutup pelita dan menimbang jisim akhir <strong>m₂</strong>.`);
+          setFeedback("warn", `🌡️ <strong>Suhu Mencapai 58.0 °C (ΔT = +30.0 °C)!</strong> Klik <strong>Langkah 4</strong> dengan segera untuk memadamkan api, menutup pelita dan menimbang jisim akhir <strong>m₂</strong>.<span class="bi-en"><strong>Temperature Reached 58.0 °C (ΔT = +30.0 °C)!</strong> Click <strong>Step 4</strong> immediately to extinguish the flame, cap the spirit lamp and weigh the final mass <strong>m₂</strong>.</span>`);
           renderUI();
         }
       } else if (state.step === 4) {

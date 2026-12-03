@@ -41,58 +41,82 @@ const STEP_META = [
   {
     num: 1,
     short: "Bilas & Isi Buret",
+    shortEn: "Rinse & Fill Burette",
     title: "Langkah 1: Bilas & Isi Buret dengan HCl 0.1 mol dm⁻³",
-    desc: "Klik Bikar HCl / Corong Turas untuk mengisi buret melepasi tanda 0.00 cm³, kemudian buka pili seketika bagi menyingkirkan gelembung udara di muncung jet."
+    titleEn: "Step 1: Rinse & Fill Burette with 0.1 mol dm⁻³ HCl",
+    desc: "Klik Bikar HCl / Corong Turas untuk mengisi buret melepasi tanda 0.00 cm³, kemudian buka pili seketika bagi menyingkirkan gelembung udara di muncung jet.",
+    descEn: "Click the HCl Beaker / Filter Funnel to fill the burette past the 0.00 cm³ mark, then open the tap briefly to remove air bubbles at the jet tip."
   },
   {
     num: 2,
     short: "Bacaan Awal",
+    shortEn: "Initial Reading",
     title: "Langkah 2: Rekod Bacaan Awal Buret (2 Tempat Perpuluhan)",
-    desc: "Klik butang 'Zum Meniskus Buret' supaya paras mata selari dengan bahagian bawah meniskus (tiada ralat paralaks) dan rekodkan bacaan awal kepada 2 tempat perpuluhan."
+    titleEn: "Step 2: Record Initial Burette Reading (2 Decimal Places)",
+    desc: "Klik butang 'Zum Meniskus Buret' supaya paras mata selari dengan bahagian bawah meniskus (tiada ralat paralaks) dan rekodkan bacaan awal kepada 2 tempat perpuluhan.",
+    descEn: "Click 'Zoom Burette Meniscus' so eye level aligns with the bottom of the meniscus (no parallax error) and record the initial reading to 2 decimal places."
   },
   {
     num: 3,
     short: "Pipet NaOH",
+    shortEn: "Pipette NaOH",
     title: "Langkah 3: Pipet 25.0 cm³ Larutan NaOH 0.1 mol dm⁻³",
-    desc: "Klik Pipet 25.0 cm³ di atas rak meja untuk menyedut larutan natrium hidroksida dan memindahkannya ke dalam kelalang kon bersih di atas jubin putih."
+    titleEn: "Step 3: Pipette 25.0 cm³ of 0.1 mol dm⁻³ NaOH Solution",
+    desc: "Klik Pipet 25.0 cm³ di atas rak meja untuk menyedut larutan natrium hidroksida dan memindahkannya ke dalam kelalang kon bersih di atas jubin putih.",
+    descEn: "Click the 25.0 cm³ Pipette on the bench rack to draw sodium hydroxide solution and transfer it into a clean conical flask on the white tile."
   },
   {
     num: 4,
     short: "Penunjuk Fenolftalein",
+    shortEn: "Phenolphthalein",
     title: "Langkah 4: Tambah 2–3 Titis Penunjuk Fenolftalein",
-    desc: "Klik botol Penitis Fenolftalein untuk menitiskan 2–3 titis penunjuk ke dalam kelalang kon. Perhatikan perubahan warna larutan menjadi merah jambu."
+    titleEn: "Step 4: Add 2–3 Drops of Phenolphthalein Indicator",
+    desc: "Klik botol Penitis Fenolftalein untuk menitiskan 2–3 titis penunjuk ke dalam kelalang kon. Perhatikan perubahan warna larutan menjadi merah jambu.",
+    descEn: "Click the Phenolphthalein Dropper Bottle to add 2–3 drops of indicator into the conical flask. Observe the solution turning pink."
   },
   {
     num: 5,
     short: "Pentitratan Laju",
+    shortEn: "Fast Titration",
     title: "Langkah 5: Pentitratan Kasar / Laju (Aliran Asid dari Buret)",
-    desc: "Buka pili buret untuk mengalirkan HCl ke dalam kelalang kon sambil menggoncang kelalang kon secara berterusan sehingga menghampiri 2.0 cm³ daripada takat akhir."
+    titleEn: "Step 5: Rough / Fast Titration (Acid Flow from Burette)",
+    desc: "Buka pili buret untuk mengalirkan HCl ke dalam kelalang kon sambil menggoncang kelalang kon secara berterusan sehingga menghampiri 2.0 cm³ daripada takat akhir.",
+    descEn: "Open the burette tap to run HCl into the conical flask while swirling continuously until within 2.0 cm³ of the end-point."
   },
   {
     num: 6,
     short: "Titis demi Titis",
+    shortEn: "Drop by Drop",
     title: "Langkah 6: Pentitratan Titis demi Titis (Menghampiri Takat Akhir)",
-    desc: "Dalam mod Titis Perlahan, tambah asid setitik demi setitik (0.05 cm³) sambil menggoncang kelalang kon selepas setiap titisan sehingga warna merah jambu berubah menjadi tidak berwarna secara kekal."
+    titleEn: "Step 6: Dropwise Titration (Approaching End-Point)",
+    desc: "Dalam mod Titis Perlahan, tambah asid setitik demi setitik (0.05 cm³) sambil menggoncang kelalang kon selepas setiap titisan sehingga warna merah jambu berubah menjadi tidak berwarna secara kekal.",
+    descEn: "In Slow Drop mode, add acid drop by drop (0.05 cm³) while swirling the conical flask after each drop until the pink colour turns permanently colourless."
   },
   {
     num: 7,
     short: "Bacaan Akhir",
+    shortEn: "Final Reading",
     title: "Langkah 7: Rekod Bacaan Akhir Buret (2 Tempat Perpuluhan)",
-    desc: "Pastikan pili buret ditutup, klik 'Zum Meniskus Buret' dan rekodkan bacaan akhir buret kepada 2 tempat perpuluhan untuk mengira isi padu HCl digunakan."
+    titleEn: "Step 7: Record Final Burette Reading (2 Decimal Places)",
+    desc: "Pastikan pili buret ditutup, klik 'Zum Meniskus Buret' dan rekodkan bacaan akhir buret kepada 2 tempat perpuluhan untuk mengira isi padu HCl digunakan.",
+    descEn: "Ensure the burette tap is closed, click 'Zoom Burette Meniscus' and record the final burette reading to 2 decimal places to calculate the volume of HCl used."
   },
   {
     num: 8,
     short: "Ulangan & Rumusan",
+    shortEn: "Repeats & Summary",
     title: "Langkah 8: Ulang Eksperimen (Ulangan 1, 2, 3) & Rumusan Kimia",
-    desc: "Jalankan Ulangan 2 dan Ulangan 3 bagi memperoleh isi padu purata HCl yang jitu, serta semak pemerhatian, persamaan kimia dan persamaan ion KSSM."
+    titleEn: "Step 8: Repeat Experiment (Trials 1, 2, 3) & Chemical Summary",
+    desc: "Jalankan Ulangan 2 dan Ulangan 3 bagi memperoleh isi padu purata HCl yang jitu, serta semak pemerhatian, persamaan kimia dan persamaan ion KSSM.",
+    descEn: "Carry out Trial 2 and Trial 3 to obtain an accurate average volume of HCl, and review the KSSM observations, chemical equation and ionic equation."
   }
 ];
 
 const TRIAL_DEFS = [
-  { key: "kasar", label: "Kasar", short: "Kasar", defaultInit: 0.20, isRough: true },
-  { key: "u1", label: "Ulangan 1", short: "1", defaultInit: 0.50, isRough: false },
-  { key: "u2", label: "Ulangan 2", short: "2", defaultInit: 1.10, isRough: false },
-  { key: "u3", label: "Ulangan 3", short: "3", defaultInit: 0.80, isRough: false }
+  { key: "kasar", label: "Kasar", labelEn: "Rough", short: "Kasar", shortEn: "Rough", defaultInit: 0.20, isRough: true },
+  { key: "u1", label: "Ulangan 1", labelEn: "Trial 1", short: "1", shortEn: "1", defaultInit: 0.50, isRough: false },
+  { key: "u2", label: "Ulangan 2", labelEn: "Trial 2", short: "2", shortEn: "2", defaultInit: 1.10, isRough: false },
+  { key: "u3", label: "Ulangan 3", labelEn: "Trial 3", short: "3", shortEn: "3", defaultInit: 0.80, isRough: false }
 ];
 
 function generateTrialInitialReading(trialKey) {
@@ -132,8 +156,8 @@ function mountTitrationLab3D(container) {
     container.innerHTML = `
       <div class="sim-dark-stage stack-sm">
         <div class="tit3d-alert error">
-          <strong>⚠️ WebGL Tidak Disokong pada Pelayar Ini</strong>
-          <p>Sila aktifkan pecutan perkakasan (Hardware Acceleration) atau gunakan pelayar moden seperti Chrome, Edge, atau Safari untuk menjalankan Simulasi Makmal 3D.</p>
+          <strong>⚠️ WebGL Tidak Disokong pada Pelayar Ini<span class="bi-en">WebGL Is Not Supported in This Browser</span></strong>
+          <p>Sila aktifkan pecutan perkakasan (Hardware Acceleration) atau gunakan pelayar moden seperti Chrome, Edge, atau Safari untuk menjalankan Simulasi Makmal 3D.<span class="bi-en">Please enable Hardware Acceleration or use a modern browser such as Chrome, Edge, or Safari to run the 3D Lab Simulation.</span></p>
         </div>
       </div>
     `;
@@ -147,22 +171,22 @@ function mountTitrationLab3D(container) {
       <div class="tit3d-topbar">
         <div class="tit3d-title-wrap">
           <div class="tit3d-badges">
-            <span class="hero-pill pill-lime">EKSPERIMEN WAJIB 6.1 • 3D</span>
-            <span class="hero-pill pill-white" id="t3TrialPill">Ulangan 1</span>
-            <span class="hero-pill pill-pink" id="t3StepBadge">Langkah 1 / 8</span>
+            <span class="hero-pill pill-lime">EKSPERIMEN WAJIB 6.1 • 3D <em class="bi-en-inline">COMPULSORY EXPERIMENT 6.1</em></span>
+            <span class="hero-pill pill-white" id="t3TrialPill">Ulangan 1 / Trial 1</span>
+            <span class="hero-pill pill-pink" id="t3StepBadge">Langkah 1 / 8 • Step 1 / 8</span>
           </div>
-          <h4 class="tit3d-heading">Pentitratan Asid-Bes (HCl 0.1 mol dm⁻³ + NaOH 0.1 mol dm⁻³)</h4>
+          <h4 class="tit3d-heading">Pentitratan Asid-Bes (HCl 0.1 mol dm⁻³ + NaOH 0.1 mol dm⁻³)<span class="bi-en">Acid-Base Titration (0.1 mol dm⁻³ HCl + 0.1 mol dm⁻³ NaOH)</span></h4>
         </div>
 
         <div class="tit3d-cam-bar" role="group" aria-label="Pratetap Kamera 3D">
           <button type="button" class="btn btn-sm btn-brand tit3d-cam-btn active" data-cam="overview" id="t3CamOverview">
-            🖥️ Pandangan Meja
+            🖥️ Pandangan Meja <em class="bi-en-inline">Bench View</em>
           </button>
           <button type="button" class="btn btn-sm btn-dark tit3d-cam-btn" data-cam="meniscus" id="t3CamMeniscus">
-            🔍 Zum Meniskus Buret
+            🔍 Zum Meniskus Buret <em class="bi-en-inline">Zoom Burette Meniscus</em>
           </button>
           <button type="button" class="btn btn-sm btn-dark tit3d-cam-btn" data-cam="flask" id="t3CamFlask">
-            🧪 Zum Kelalang Kon
+            🧪 Zum Kelalang Kon <em class="bi-en-inline">Zoom Conical Flask</em>
           </button>
         </div>
       </div>
@@ -180,7 +204,7 @@ function mountTitrationLab3D(container) {
             <!-- Panduan Aras Mata Bebas Paralaks (kelihatan semasa Zum Meniskus) -->
             <div class="tit3d-meniscus-hud hidden" id="t3MeniscusHud" aria-hidden="true">
               <div class="tit3d-meniscus-line"></div>
-              <div class="tit3d-meniscus-tag">👁️ Aras Mata Bebas Paralaks — Baca Bahagian Bawah Lengkung Meniskus (2 t.p.)</div>
+              <div class="tit3d-meniscus-tag">👁️ Aras Mata Bebas Paralaks — Baca Bahagian Bawah Lengkung Meniskus (2 t.p.) <em class="bi-en-inline">Parallax-Free Eye Level — Read Bottom of Meniscus (2 d.p.)</em></div>
             </div>
 
             <!-- Tooltip Radas Semasa Hover -->
@@ -188,22 +212,22 @@ function mountTitrationLab3D(container) {
 
             <!-- Petunjuk Kawalan Tetikus / Sentuh -->
             <div class="tit3d-orbit-hint">
-              <span>🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus radas 3D atau guna butang kawalan</span>
+              <span>🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus radas 3D atau guna butang kawalan <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Click 3D apparatus directly or use control buttons</em></span>
             </div>
           </div>
 
           <!-- Meter Status Langsung -->
           <div class="readout-row three tit3d-readouts">
             <div class="readout-card">
-              <span>STATUS PILI BURET</span>
-              <strong id="t3TapReadout" style="color:#94a3b8;">Tertutup</strong>
+              <span>STATUS PILI BURET <em class="bi-en-inline">BURETTE TAP</em></span>
+              <strong id="t3TapReadout" style="color:#94a3b8;">Tertutup / Closed</strong>
             </div>
             <div class="readout-card">
-              <span>WARNA KELALANG KON</span>
-              <strong id="t3ColorReadout" style="color:#cbd5e1;">Kosong</strong>
+              <span>WARNA KELALANG KON <em class="bi-en-inline">FLASK COLOUR</em></span>
+              <strong id="t3ColorReadout" style="color:#cbd5e1;">Kosong / Empty</strong>
             </div>
             <div class="readout-card">
-              <span>ISI PADU LARUTAN KON</span>
+              <span>ISI PADU LARUTAN KON <em class="bi-en-inline">FLASK VOLUME</em></span>
               <strong id="t3FlaskVolReadout" style="color:#38bdf8;">0.00 cm³</strong>
             </div>
           </div>
@@ -217,7 +241,7 @@ function mountTitrationLab3D(container) {
           <!-- Kad Langkah Semasa -->
           <div class="sim-subpanel tit3d-step-card stack-sm">
             <div class="tit3d-step-head">
-              <span class="micro-label" style="color:#38bdf8;" id="t3StepKicker">PROSEDUR KSSM • LANGKAH 1</span>
+              <span class="micro-label" style="color:#38bdf8;" id="t3StepKicker">PROSEDUR KSSM • LANGKAH 1 / STEP 1</span>
               <h5 id="t3StepTitle" class="tit3d-step-title"></h5>
             </div>
             <p id="t3StepDesc" class="tit3d-step-desc"></p>
@@ -230,8 +254,8 @@ function mountTitrationLab3D(container) {
           <div class="sim-subpanel stack-sm">
             <div class="tit3d-table-head">
               <div>
-                <span class="micro-label" style="color:#6ee7b7;">JADUAL KEPUTUSAN (FORMAT SPM KERTAS 3)</span>
-                <div class="tit3d-table-sub">Semua bacaan buret direkod kepada <strong>2 tempat perpuluhan</strong></div>
+                <span class="micro-label" style="color:#6ee7b7;">JADUAL KEPUTUSAN (FORMAT SPM KERTAS 3) <em class="bi-en-inline">RESULTS TABLE (SPM PAPER 3 FORMAT)</em></span>
+                <div class="tit3d-table-sub">Semua bacaan buret direkod kepada <strong>2 tempat perpuluhan</strong> <em class="bi-en-inline">All burette readings recorded to <strong>2 decimal places</strong></em></div>
               </div>
               <div class="tit3d-trial-pills" id="t3TrialSwitcher"></div>
             </div>
@@ -239,8 +263,8 @@ function mountTitrationLab3D(container) {
               <table class="tit3d-spm-table" id="t3ResultTable">
                 <thead>
                   <tr>
-                    <th>Pentitratan</th>
-                    <th>Kasar</th>
+                    <th>Pentitratan<span class="bi-en">Titration</span></th>
+                    <th>Kasar<span class="bi-en">Rough</span></th>
                     <th>1</th>
                     <th>2</th>
                     <th>3</th>
@@ -248,21 +272,21 @@ function mountTitrationLab3D(container) {
                 </thead>
                 <tbody>
                   <tr>
-                    <td>Bacaan akhir buret / cm³</td>
+                    <td>Bacaan akhir buret / cm³<span class="bi-en">Final burette reading / cm³</span></td>
                     <td id="t3CellFin_kasar">—</td>
                     <td id="t3CellFin_u1">—</td>
                     <td id="t3CellFin_u2">—</td>
                     <td id="t3CellFin_u3">—</td>
                   </tr>
                   <tr>
-                    <td>Bacaan awal buret / cm³</td>
+                    <td>Bacaan awal buret / cm³<span class="bi-en">Initial burette reading / cm³</span></td>
                     <td id="t3CellInit_kasar">—</td>
                     <td id="t3CellInit_u1">—</td>
                     <td id="t3CellInit_u2">—</td>
                     <td id="t3CellInit_u3">—</td>
                   </tr>
                   <tr class="tit3d-vol-row">
-                    <td><strong>Isi padu HCl digunakan / cm³</strong></td>
+                    <td><strong>Isi padu HCl digunakan / cm³</strong><span class="bi-en">Volume of HCl used / cm³</span></td>
                     <td id="t3CellVol_kasar">—</td>
                     <td id="t3CellVol_u1">—</td>
                     <td id="t3CellVol_u2">—</td>
@@ -272,7 +296,7 @@ function mountTitrationLab3D(container) {
               </table>
             </div>
             <div class="tit3d-avg-bar" id="t3AvgBar">
-              Isi padu purata HCl (Ulangan 1–3): <strong id="t3AvgVal">Menunggu rekod...</strong>
+              Isi padu purata HCl (Ulangan 1–3) <em class="bi-en-inline">Average volume of HCl (Trials 1–3)</em>: <strong id="t3AvgVal">Menunggu rekod... / Waiting...</strong>
             </div>
           </div>
         </div>
@@ -417,31 +441,31 @@ function mountTitrationLab3D(container) {
   }
 
   // ==================== PAPAN LABEL 3D BERKONTRAS TINGGI ====================
-  const signBurette = createLabelSign("Buret 50.00 cm³", "HCl 0.1 mol dm⁻³", { width: 1.48, height: 0.44, borderColor: "#38bdf8" });
+  const signBurette = createLabelSign("Buret / Burette 50.00 cm³", "HCl 0.1 mol dm⁻³", { width: 1.48, height: 0.44, borderColor: "#38bdf8" });
   signBurette.mesh.position.set(1.22, 5.15, -0.08);
   scene.add(signBurette.mesh);
 
-  const signHCl = createLabelSign("Bikar HCl", "0.1 mol dm⁻³", { width: 1.18, height: 0.36, borderColor: "#38bdf8" });
+  const signHCl = createLabelSign("Bikar / Beaker HCl", "0.1 mol dm⁻³", { width: 1.18, height: 0.36, borderColor: "#38bdf8" });
   signHCl.mesh.position.set(-2.55, 0.26, 2.08);
   signHCl.mesh.rotation.x = -0.36;
   scene.add(signHCl.mesh);
 
-  const signNaOH = createLabelSign("Bikar NaOH", "0.1 mol dm⁻³", { width: 1.22, height: 0.36, borderColor: "#60a5fa" });
+  const signNaOH = createLabelSign("Bikar / Beaker NaOH", "0.1 mol dm⁻³", { width: 1.22, height: 0.36, borderColor: "#60a5fa" });
   signNaOH.mesh.position.set(2.15, 0.26, 2.02);
   signNaOH.mesh.rotation.x = -0.36;
   scene.add(signNaOH.mesh);
 
-  const signFlask = createLabelSign("Kelalang Kon + Jubin Putih", "25.0 cm³ NaOH + Fenolftalein", { width: 1.85, height: 0.38, borderColor: "#f472b6" });
+  const signFlask = createLabelSign("Kelalang Kon + Jubin Putih / Conical Flask + White Tile", "25.0 cm³ NaOH + Fenolftalein / Phenolphthalein", { width: 1.85, height: 0.38, borderColor: "#f472b6" });
   signFlask.mesh.position.set(0.0, 0.22, 1.52);
   signFlask.mesh.rotation.x = -0.44;
   scene.add(signFlask.mesh);
 
-  const signPipette = createLabelSign("Pipet 25.0 cm³", "Pindah NaOH", { width: 1.18, height: 0.36, borderColor: "#fb7185" });
+  const signPipette = createLabelSign("Pipet / Pipette 25.0 cm³", "Pindah / Transfer NaOH", { width: 1.18, height: 0.36, borderColor: "#fb7185" });
   signPipette.mesh.position.set(3.45, 0.26, 1.08);
   signPipette.mesh.rotation.x = -0.36;
   scene.add(signPipette.mesh);
 
-  const signDropper = createLabelSign("Fenolftalein", "Penunjuk pH", { width: 1.14, height: 0.35, borderColor: "#ec4899" });
+  const signDropper = createLabelSign("Fenolftalein / Phenolphthalein", "Penunjuk pH / Indicator", { width: 1.14, height: 0.35, borderColor: "#ec4899" });
   signDropper.mesh.position.set(2.35, 1.72, -0.55);
   scene.add(signDropper.mesh);
 
@@ -450,13 +474,13 @@ function mountTitrationLab3D(container) {
 
   // ==================== PENENTUAN OBJEK RAYCAST INTERAKTIF ====================
   const interactables = [
-    { root: beakerHCl.group, action: "fill_hcl", tip: "Bikar Asid Hidroklorik (HCl 0.1 mol dm⁻³) — Klik untuk isi buret" },
-    { root: burette.funnelHitObject, action: "fill_hcl", tip: "Corong Turas Buret — Klik untuk tuang HCl 0.1 mol dm⁻³" },
-    { root: burette.tapHitObject, action: "tap_click", tip: "Pili Buret — Klik untuk buka/tutup aliran atau titiskan HCl" },
-    { root: pipetteObj.pipetteGroup, action: "pipette_naoh", tip: "Pipet 25.0 cm³ — Klik untuk pipet larutan NaOH ke kelalang kon" },
-    { root: beakerNaOH.group, action: "pipette_naoh", tip: "Bikar Larutan NaOH 0.1 mol dm⁻³ — Klik untuk pipet 25.0 cm³" },
-    { root: dropperBottle.group, action: "add_indicator", tip: "Botol Penitis Fenolftalein — Klik untuk tambah 2–3 titis penunjuk" },
-    { root: flask.group, action: "swirl_flask", tip: "Kelalang Kon 250 cm³ — Klik untuk goncang larutan" }
+    { root: beakerHCl.group, action: "fill_hcl", tip: "Bikar Asid Hidroklorik (HCl 0.1 mol dm⁻³) — Klik untuk isi buret / Hydrochloric Acid Beaker — Click to fill burette" },
+    { root: burette.funnelHitObject, action: "fill_hcl", tip: "Corong Turas Buret — Klik untuk tuang HCl 0.1 mol dm⁻³ / Burette Filter Funnel — Click to pour HCl" },
+    { root: burette.tapHitObject, action: "tap_click", tip: "Pili Buret — Klik untuk buka/tutup aliran atau titiskan HCl / Burette Tap — Click to open/close flow or dispense drop" },
+    { root: pipetteObj.pipetteGroup, action: "pipette_naoh", tip: "Pipet 25.0 cm³ — Klik untuk pipet larutan NaOH ke kelalang kon / 25.0 cm³ Pipette — Click to pipette NaOH into flask" },
+    { root: beakerNaOH.group, action: "pipette_naoh", tip: "Bikar Larutan NaOH 0.1 mol dm⁻³ — Klik untuk pipet 25.0 cm³ / NaOH Beaker — Click to pipette 25.0 cm³" },
+    { root: dropperBottle.group, action: "add_indicator", tip: "Botol Penitis Fenolftalein — Klik untuk tambah 2–3 titis penunjuk / Phenolphthalein Dropper — Click to add 2–3 drops" },
+    { root: flask.group, action: "swirl_flask", tip: "Kelalang Kon 250 cm³ — Klik untuk goncang larutan / 250 cm³ Conical Flask — Click to swirl solution" }
   ];
 
   // ==================== MESIN KEADAAN 8 LANGKAH KSSM ====================
@@ -677,7 +701,7 @@ function mountTitrationLab3D(container) {
       refreshFlaskTargetColor();
       setCameraPreset("flask");
       showAlert(
-        "🎯 <strong>Menghampiri Takat Akhir (dalam lingkungan 2.0 cm³)!</strong> Aliran laju dihentikan automatik. Teruskan dengan <strong>Langkah 6: Mod Titis Perlahan</strong> (setitik demi setitik) sambil menggoncang kelalang kon.",
+        "🎯 <strong>Menghampiri Takat Akhir (dalam lingkungan 2.0 cm³)! <em class=\"bi-en-inline\">Approaching End-Point (within 2.0 cm³)!</em></strong> Aliran laju dihentikan automatik. Teruskan dengan <strong>Langkah 6: Mod Titis Perlahan</strong> (setitik demi setitik) sambil menggoncang kelalang kon.<span class=\"bi-en\">Fast flow stopped automatically. Continue with <strong>Step 6: Slow Drop Mode</strong> (drop by drop) while swirling the conical flask.</span>",
         "info"
       );
       renderUI();
@@ -703,7 +727,7 @@ function mountTitrationLab3D(container) {
       sim.step = 7;
       sim.meniscusZoomVisited = false;
       showAlert(
-        "✨ <strong>TAKAT AKHIR DICAPAI!</strong> Titisan tepat pada 25.00 cm³ menukarkan larutan <strong>merah jambu → tidak berwarna secara kekal</strong>. Pili buret ditutup — sila klik <strong>'Zum Meniskus Buret'</strong> untuk merekod bacaan akhir.",
+        "✨ <strong>TAKAT AKHIR DICAPAI! <em class=\"bi-en-inline\">END-POINT REACHED!</em></strong> Titisan tepat pada 25.00 cm³ menukarkan larutan <strong>merah jambu → tidak berwarna secara kekal</strong>. Pili buret ditutup — sila klik <strong>'Zum Meniskus Buret'</strong> untuk merekod bacaan akhir.<span class=\"bi-en\">The exact drop at 25.00 cm³ turned the solution <strong>pink → permanently colourless</strong>. The burette tap is closed — click <strong>'Zoom Burette Meniscus'</strong> to record the final reading.</span>",
         "success"
       );
       renderUI();
@@ -759,7 +783,7 @@ function mountTitrationLab3D(container) {
         burette.setAirBubbleVisible(true);
         burette.setJetFilled(false);
         showAlert(
-          "🫧 Buret telah diisi melepasi tanda 0.00 cm³. Perhatikan <strong>gelembung udara</strong> terperangkap di muncung jet! Klik <strong>Pili Buret</strong> atau butang di sebelah untuk menyingkirkan gelembung udara dan melaraskan paras awal.",
+          "🫧 Buret telah diisi melepasi tanda 0.00 cm³. Perhatikan <strong>gelembung udara</strong> terperangkap di muncung jet! Klik <strong>Pili Buret</strong> atau butang di sebelah untuk menyingkirkan gelembung udara dan melaraskan paras awal.<span class=\"bi-en\">The burette has been filled past the 0.00 cm³ mark. Notice the <strong>air bubble</strong> trapped at the jet tip! Click the <strong>Burette Tap</strong> or the side button to purge the air bubble and adjust the initial level.</span>",
           "info"
         );
         renderUI();
@@ -806,7 +830,7 @@ function mountTitrationLab3D(container) {
         sim.step = 2;
         sim.meniscusZoomVisited = false;
         showAlert(
-          "✅ Gelembung udara telah disingkirkan dan corong turas dikeluarkan! Sekarang klik <strong>'Zum Meniskus Buret'</strong> dan rekod bacaan awal buret kepada <strong>2 tempat perpuluhan</strong>.",
+          "✅ Gelembung udara telah disingkirkan dan corong turas dikeluarkan! Sekarang klik <strong>'Zum Meniskus Buret'</strong> dan rekod bacaan awal buret kepada <strong>2 tempat perpuluhan</strong>.<span class=\"bi-en\">The air bubble has been purged and the filter funnel removed! Now click <strong>'Zoom Burette Meniscus'</strong> and record the initial burette reading to <strong>2 decimal places</strong>.</span>",
           "success"
         );
         renderUI();
@@ -871,7 +895,7 @@ function mountTitrationLab3D(container) {
         flask.setLiquidVolume(25.0);
         sim.step = 4;
         showAlert(
-          "✅ <strong>25.0 cm³ larutan NaOH 0.1 mol dm⁻³</strong> (tidak berwarna) telah dipindahkan ke dalam kelalang kon di atas jubin putih. Teruskan ke <strong>Langkah 4</strong>: Tambah penunjuk fenolftalein.",
+          "✅ <strong>25.0 cm³ larutan NaOH 0.1 mol dm⁻³</strong> (tidak berwarna) telah dipindahkan ke dalam kelalang kon di atas jubin putih. Teruskan ke <strong>Langkah 4</strong>: Tambah penunjuk fenolftalein.<span class=\"bi-en\"><strong>25.0 cm³ of 0.1 mol dm⁻³ NaOH solution</strong> (colourless) has been transferred into the conical flask on the white tile. Proceed to <strong>Step 4</strong>: Add phenolphthalein indicator.</span>",
           "success"
         );
         renderUI();
@@ -932,7 +956,7 @@ function mountTitrationLab3D(container) {
         sim.swirlEnergy = 0.75;
         sim.step = 5;
         showAlert(
-          "🩷 <strong>3 titis fenolftalein ditambah!</strong> Larutan NaOH bertukar menjadi <strong>merah jambu terang</strong>. Sekarang buka pili buret untuk memulakan pentitratan (Langkah 5).",
+          "🩷 <strong>3 titis fenolftalein ditambah! <em class=\"bi-en-inline\">3 drops of phenolphthalein added!</em></strong> Larutan NaOH bertukar menjadi <strong>merah jambu terang</strong>. Sekarang buka pili buret untuk memulakan pentitratan (Langkah 5).<span class=\"bi-en\">The NaOH solution turns <strong>bright pink</strong>. Now open the burette tap to begin titration (Step 5).</span>",
           "success"
         );
         renderUI();
@@ -944,24 +968,24 @@ function mountTitrationLab3D(container) {
   // ==================== PENGENDALI KETAT MENGIKUT URUTAN KSSM ====================
   function blockOutOfOrder(expectedMsg) {
     showAlert(
-      `⛔ <strong>Prosedur KSSM Mengikut Urutan!</strong> ${expectedMsg}`,
+      `⛔ <strong>Prosedur KSSM Mengikut Urutan! <em class="bi-en-inline">Follow KSSM Procedure in Order!</em></strong> ${expectedMsg}`,
       "error"
     );
   }
 
   function handleApparatusAction(actionId) {
     if (sim.busyAnim) {
-      showAlert("⏳ Sila tunggu animasi radas semasa selesai terlebih dahulu.", "info");
+      showAlert("⏳ Sila tunggu animasi radas semasa selesai terlebih dahulu.<span class=\"bi-en\">Please wait for the current apparatus animation to finish first.</span>", "info");
       return;
     }
 
     // Penguatkuasaan urutan ketat 8 langkah
     if (actionId === "fill_hcl") {
       if (sim.step !== 1) {
-        return blockOutOfOrder(`Anda kini berada di <strong>Langkah ${sim.step}</strong> (${STEP_META[sim.step - 1].short}). Buret sudah diisi.`);
+        return blockOutOfOrder(`Anda kini berada di <strong>Langkah ${sim.step}</strong> (${STEP_META[sim.step - 1].short}). Buret sudah diisi.<span class="bi-en">You are currently at <strong>Step ${sim.step}</strong> (${STEP_META[sim.step - 1].shortEn}). The burette is already filled.</span>`);
       }
       if (sim.buretteFilledRaw) {
-        return showAlert("ℹ️ Buret sudah diisi dengan HCl. Seterusnya klik <strong>Pili Buret</strong> untuk menyingkirkan gelembung udara di muncung jet.", "info");
+        return showAlert("ℹ️ Buret sudah diisi dengan HCl. Seterusnya klik <strong>Pili Buret</strong> untuk menyingkirkan gelembung udara di muncung jet.<span class=\"bi-en\">The burette is already filled with HCl. Next, click the <strong>Burette Tap</strong> to purge air bubbles at the jet tip.</span>", "info");
       }
       startFillBuretteAnim();
       return;
@@ -970,19 +994,19 @@ function mountTitrationLab3D(container) {
     if (actionId === "tap_click") {
       if (sim.step === 1) {
         if (!sim.buretteFilledRaw) {
-          return blockOutOfOrder("Isi buret dengan HCl 0.1 mol dm⁻³ terlebih dahulu dengan mengklik <strong>Bikar HCl / Corong Turas</strong>.");
+          return blockOutOfOrder("Isi buret dengan HCl 0.1 mol dm⁻³ terlebih dahulu dengan mengklik <strong>Bikar HCl / Corong Turas</strong>.<span class=\"bi-en\">Fill the burette with 0.1 mol dm⁻³ HCl first by clicking the <strong>HCl Beaker / Filter Funnel</strong>.</span>");
         }
         startPurgeAirBubbleAnim();
         return;
       }
       if (sim.step === 2) {
-        return blockOutOfOrder("Sila rekodkan <strong>Bacaan Awal Buret</strong> kepada 2 tempat perpuluhan (Langkah 2) sebelum membuka pili buret!");
+        return blockOutOfOrder("Sila rekodkan <strong>Bacaan Awal Buret</strong> kepada 2 tempat perpuluhan (Langkah 2) sebelum membuka pili buret!<span class=\"bi-en\">Please record the <strong>Initial Burette Reading</strong> to 2 decimal places (Step 2) before opening the burette tap!</span>");
       }
       if (sim.step === 3) {
-        return blockOutOfOrder("Sila pipet <strong>25.0 cm³ larutan NaOH</strong> ke dalam kelalang kon terlebih dahulu (Langkah 3)!");
+        return blockOutOfOrder("Sila pipet <strong>25.0 cm³ larutan NaOH</strong> ke dalam kelalang kon terlebih dahulu (Langkah 3)!<span class=\"bi-en\">Please pipette <strong>25.0 cm³ of NaOH solution</strong> into the conical flask first (Step 3)!</span>");
       }
       if (sim.step === 4) {
-        return blockOutOfOrder("Sila tambahkan <strong>2–3 titis penunjuk fenolftalein</strong> ke dalam kelalang kon terlebih dahulu (Langkah 4)!");
+        return blockOutOfOrder("Sila tambahkan <strong>2–3 titis penunjuk fenolftalein</strong> ke dalam kelalang kon terlebih dahulu (Langkah 4)!<span class=\"bi-en\">Please add <strong>2–3 drops of phenolphthalein indicator</strong> into the conical flask first (Step 4)!</span>");
       }
       if (sim.step === 5) {
         sim.tapOpenFast = !sim.tapOpenFast;
@@ -1003,19 +1027,19 @@ function mountTitrationLab3D(container) {
         return;
       }
       if (sim.step === 7) {
-        return blockOutOfOrder("Takat akhir sudah dicapai! Pastikan pili ditutup dan klik <strong>'Zum Meniskus Buret'</strong> untuk merekod bacaan akhir.");
+        return blockOutOfOrder("Takat akhir sudah dicapai! Pastikan pili ditutup dan klik <strong>'Zum Meniskus Buret'</strong> untuk merekod bacaan akhir.<span class=\"bi-en\">The end-point has been reached! Ensure the tap is closed and click <strong>'Zoom Burette Meniscus'</strong> to record the final reading.</span>");
       }
       if (sim.step === 8) {
-        return showAlert("✅ Ulangan ini telah selesai. Klik <strong>Mulakan Ulangan Seterusnya</strong> di panel sebelah untuk mengulang eksperimen.", "info");
+        return showAlert("✅ Ulangan ini telah selesai. Klik <strong>Mulakan Ulangan Seterusnya</strong> di panel sebelah untuk mengulang eksperimen.<span class=\"bi-en\">This trial is complete. Click <strong>Start Next Trial</strong> on the side panel to repeat the experiment.</span>", "info");
       }
     }
 
     if (actionId === "pipette_naoh") {
       if (sim.step < 3) {
-        return blockOutOfOrder(`Sila selesaikan <strong>Langkah ${sim.step} (${STEP_META[sim.step - 1].short})</strong> terlebih dahulu sebelum memipet larutan NaOH.`);
+        return blockOutOfOrder(`Sila selesaikan <strong>Langkah ${sim.step} (${STEP_META[sim.step - 1].short})</strong> terlebih dahulu sebelum memipet larutan NaOH.<span class="bi-en">Please complete <strong>Step ${sim.step} (${STEP_META[sim.step - 1].shortEn})</strong> first before pipetting the NaOH solution.</span>`);
       }
       if (sim.step > 3) {
-        return blockOutOfOrder("25.0 cm³ larutan NaOH sudah dimasukkan ke dalam kelalang kon.");
+        return blockOutOfOrder("25.0 cm³ larutan NaOH sudah dimasukkan ke dalam kelalang kon.<span class=\"bi-en\">25.0 cm³ of NaOH solution has already been transferred into the conical flask.</span>");
       }
       startPipetteAnim();
       return;
@@ -1023,10 +1047,10 @@ function mountTitrationLab3D(container) {
 
     if (actionId === "add_indicator") {
       if (sim.step < 4) {
-        return blockOutOfOrder(`Sila selesaikan <strong>Langkah ${sim.step} (${STEP_META[sim.step - 1].short})</strong> terlebih dahulu sebelum menambah fenolftalein.`);
+        return blockOutOfOrder(`Sila selesaikan <strong>Langkah ${sim.step} (${STEP_META[sim.step - 1].short})</strong> terlebih dahulu sebelum menambah fenolftalein.<span class="bi-en">Please complete <strong>Step ${sim.step} (${STEP_META[sim.step - 1].shortEn})</strong> first before adding phenolphthalein.</span>`);
       }
       if (sim.step > 4) {
-        return blockOutOfOrder("Penunjuk fenolftalein sudah ditambahkan ke dalam kelalang kon.");
+        return blockOutOfOrder("Penunjuk fenolftalein sudah ditambahkan ke dalam kelalang kon.<span class=\"bi-en\">Phenolphthalein indicator has already been added into the conical flask.</span>");
       }
       startIndicatorAnim();
       return;
@@ -1034,13 +1058,13 @@ function mountTitrationLab3D(container) {
 
     if (actionId === "swirl_flask") {
       if (sim.flaskVolume <= 0.1) {
-        return blockOutOfOrder("Kelalang kon masih kosong! Sila pipet 25.0 cm³ larutan NaOH terlebih dahulu pada Langkah 3.");
+        return blockOutOfOrder("Kelalang kon masih kosong! Sila pipet 25.0 cm³ larutan NaOH terlebih dahulu pada Langkah 3.<span class=\"bi-en\">The conical flask is still empty! Please pipette 25.0 cm³ of NaOH solution first in Step 3.</span>");
       }
       sim.swirlEnergy = 1.0;
       sim.dropsPendingSwirl = 0;
       autoHand.pulse(flask.group, 1.1);
       if (sim.step === 6 && !sim.endpointReached) {
-        showAlert("🌀 Kelalang kon digoncang — warna merah jambu kembali sekata. Teruskan menitiskan HCl setitik demi setitik.", "info");
+        showAlert("🌀 Kelalang kon digoncang — warna merah jambu kembali sekata. Teruskan menitiskan HCl setitik demi setitik.<span class=\"bi-en\">Conical flask swirled — pink colour becomes uniform again. Continue adding HCl drop by drop.</span>", "info");
       }
       return;
     }
@@ -1050,13 +1074,13 @@ function mountTitrationLab3D(container) {
   function validateAndSaveReading(rawVal, isFinal) {
     const val = String(rawVal || "").trim();
     if (!val) {
-      showAlert("⚠️ Sila masukkan nilai bacaan buret terlebih dahulu.", "error");
+      showAlert("⚠️ Sila masukkan nilai bacaan buret terlebih dahulu.<span class=\"bi-en\">Please enter the burette reading value first.</span>", "error");
       return;
     }
     // Wajib tepat 2 tempat perpuluhan (cth: 0.50 atau 25.50)
     if (!/^\d+\.\d{2}$/.test(val)) {
       showAlert(
-        `⚠️ <strong>Format Tempat Perpuluhan Tidak Tepat!</strong> Mengikut piawaian KSSM &amp; Kertas 3 SPM, bacaan buret mesti direkod tepat kepada <strong>2 tempat perpuluhan</strong> (contoh: <code>${format2dp(sim.currentBuretteReading)}</code> cm³, bukannya <code>${val}</code>).`,
+        `⚠️ <strong>Format Tempat Perpuluhan Tidak Tepat! <em class="bi-en-inline">Incorrect Decimal Format!</em></strong> Mengikut piawaian KSSM &amp; Kertas 3 SPM, bacaan buret mesti direkod tepat kepada <strong>2 tempat perpuluhan</strong> (contoh: <code>${format2dp(sim.currentBuretteReading)}</code> cm³, bukannya <code>${val}</code>).<span class="bi-en">According to KSSM &amp; SPM Paper 3 standards, burette readings must be recorded to exactly <strong>2 decimal places</strong> (e.g., <code>${format2dp(sim.currentBuretteReading)}</code> cm³, not <code>${val}</code>).</span>`,
         "error"
       );
       return;
@@ -1066,7 +1090,7 @@ function mountTitrationLab3D(container) {
     const expected = +sim.currentBuretteReading.toFixed(2);
     if (Math.abs(parsed - expected) > 0.051) {
       showAlert(
-        `📏 <strong>Bacaan Kurang Tepat!</strong> Sila klik <strong>'Zum Meniskus Buret'</strong> dan baca bahagian <em>bawah lengkung meniskus</em> pada aras mata (bacaan anda: ${val} cm³; petunjuk skala menghampiri ${Math.floor(expected)}–${Math.ceil(expected)} cm³).`,
+        `📏 <strong>Bacaan Kurang Tepat! <em class="bi-en-inline">Inaccurate Reading!</em></strong> Sila klik <strong>'Zum Meniskus Buret'</strong> dan baca bahagian <em>bawah lengkung meniskus</em> pada aras mata (bacaan anda: ${val} cm³; petunjuk skala menghampiri ${Math.floor(expected)}–${Math.ceil(expected)} cm³).<span class="bi-en">Please click <strong>'Zoom Burette Meniscus'</strong> and read the <em>bottom of the meniscus</em> at eye level (your reading: ${val} cm³; scale hint around ${Math.floor(expected)}–${Math.ceil(expected)} cm³).</span>`,
         "error"
       );
       return;
@@ -1080,7 +1104,7 @@ function mountTitrationLab3D(container) {
       sim.step = 3;
       setCameraPreset("overview");
       showAlert(
-        `✅ <strong>Bacaan awal buret (${format2dp(parsed)} cm³)</strong> telah direkodkan ke dalam Jadual Keputusan! Seterusnya, klik <strong>Pipet 25.0 cm³</strong> untuk memindahkan larutan NaOH (Langkah 3).`,
+        `✅ <strong>Bacaan awal buret (${format2dp(parsed)} cm³)</strong> telah direkodkan ke dalam Jadual Keputusan! Seterusnya, klik <strong>Pipet 25.0 cm³</strong> untuk memindahkan larutan NaOH (Langkah 3).<span class="bi-en"><strong>Initial burette reading (${format2dp(parsed)} cm³)</strong> has been recorded into the Results Table! Next, click the <strong>25.0 cm³ Pipette</strong> to transfer the NaOH solution (Step 3).</span>`,
         "success"
       );
     } else {
@@ -1090,7 +1114,7 @@ function mountTitrationLab3D(container) {
       sim.showSummaryModal = true;
       setCameraPreset("overview");
       showAlert(
-        `🎉 <strong>Tahniah!</strong> Bacaan akhir (${format2dp(parsed)} cm³) direkodkan. Isi padu HCl digunakan = <strong>${format2dp(rec.volume)} cm³</strong>. Anda boleh meneruskan ulangan seterusnya atau menyemak rumusan kimia di bawah!`,
+        `🎉 <strong>Tahniah! <em class="bi-en-inline">Congratulations!</em></strong> Bacaan akhir (${format2dp(parsed)} cm³) direkodkan. Isi padu HCl digunakan = <strong>${format2dp(rec.volume)} cm³</strong>. Anda boleh meneruskan ulangan seterusnya atau menyemak rumusan kimia di bawah!<span class="bi-en">Final reading (${format2dp(parsed)} cm³) recorded. Volume of HCl used = <strong>${format2dp(rec.volume)} cm³</strong>. You can proceed to the next trial or review the chemical summary below!</span>`,
         "success"
       );
     }
@@ -1134,7 +1158,7 @@ function mountTitrationLab3D(container) {
     setCameraPreset("overview");
     const def = TRIAL_DEFS.find((d) => d.key === trialKey);
     showAlert(
-      `🔄 Memulakan <strong>${def ? def.label : trialKey}</strong>. Kelalang kon telah dibilas bersih. Teruskan Langkah 1: Isi buret dengan HCl 0.1 mol dm⁻³.`,
+      `🔄 Memulakan <strong>${def ? def.label : trialKey} <em class="bi-en-inline">${def ? def.labelEn : trialKey}</em></strong>. Kelalang kon telah dibilas bersih. Teruskan Langkah 1: Isi buret dengan HCl 0.1 mol dm⁻³.<span class="bi-en">Starting <strong>${def ? def.labelEn : trialKey}</strong>. The conical flask has been rinsed clean. Proceed to Step 1: Fill the burette with 0.1 mol dm⁻³ HCl.</span>`,
       "info"
     );
     updateResultsTable();
@@ -1147,7 +1171,7 @@ function mountTitrationLab3D(container) {
     }
     sim.showSummaryModal = false;
     startTrial("u1");
-    showAlert("🔄 Semua data ulangan dan susunan radas telah ditetapkan semula.", "info");
+    showAlert("🔄 Semua data ulangan dan susunan radas telah ditetapkan semula.<span class=\"bi-en\">All trial data and apparatus setup have been reset.</span>", "info");
   }
 
   // ==================== KEMAS KINI JADUAL KEPUTUSAN & RUMUSAN ====================
@@ -1170,7 +1194,7 @@ function mountTitrationLab3D(container) {
       switcher.innerHTML = TRIAL_DEFS.map((d) => {
         const done = sim.trials[d.key].volume !== null;
         const active = sim.currentTrialKey === d.key;
-        return `<button type="button" class="tit3d-tpill ${active ? "active" : ""} ${done ? "done" : ""}" data-switch-trial="${d.key}">${d.label}${done ? " ✓" : ""}</button>`;
+        return `<button type="button" class="tit3d-tpill ${active ? "active" : ""} ${done ? "done" : ""}" data-switch-trial="${d.key}">${d.label} <em class="bi-en-inline">${d.labelEn}</em>${done ? " ✓" : ""}</button>`;
       }).join("");
       switcher.querySelectorAll("[data-switch-trial]").forEach((b) => {
         b.addEventListener("click", () => startTrial(b.dataset.switchTrial));
@@ -1189,40 +1213,40 @@ function mountTitrationLab3D(container) {
 
     const avgInfo = computeAverageHCl();
     if (avgInfo) {
-      avgValEl.textContent = `${format2dp(avgInfo.avg)} cm³ (${avgInfo.count}/3 ulangan tepat)`;
+      avgValEl.textContent = `${format2dp(avgInfo.avg)} cm³ (${avgInfo.count}/3 ulangan tepat / accurate trials)`;
       avgValEl.style.color = "#34d399";
     } else {
-      avgValEl.textContent = "Belum ada ulangan tepat direkod";
+      avgValEl.textContent = "Belum ada ulangan tepat direkod / No accurate trials recorded yet";
       avgValEl.style.color = "#94a3b8";
     }
   }
 
   function updateLiveReadouts() {
     if (sim.tapOpenFast) {
-      tapReadout.textContent = "Terbuka (Laju)";
+      tapReadout.textContent = "Terbuka (Laju) / Open (Fast)";
       tapReadout.style.color = "#38bdf8";
     } else if (sim.step === 6 && !sim.endpointReached) {
-      tapReadout.textContent = "Mod Titis Perlahan";
+      tapReadout.textContent = "Mod Titis Perlahan / Slow Drop Mode";
       tapReadout.style.color = "#fbbf24";
     } else {
-      tapReadout.textContent = "Tertutup";
+      tapReadout.textContent = "Tertutup / Closed";
       tapReadout.style.color = "#94a3b8";
     }
 
     if (sim.flaskVolume <= 0.1) {
-      colorReadout.textContent = "Kosong";
+      colorReadout.textContent = "Kosong / Empty";
       colorReadout.style.color = "#94a3b8";
     } else if (!sim.hasIndicator) {
-      colorReadout.textContent = "Tidak Berwarna (NaOH)";
+      colorReadout.textContent = "Tidak Berwarna / Colourless (NaOH)";
       colorReadout.style.color = "#e2e8f0";
     } else if (sim.endpointReached) {
-      colorReadout.textContent = "Tidak Berwarna (Takat Akhir!)";
+      colorReadout.textContent = "Tidak Berwarna (Takat Akhir!) / Colourless (End-Point!)";
       colorReadout.style.color = "#34d399";
     } else if (sim.titreAdded >= ENDPOINT_VOLUME - 0.25) {
-      colorReadout.textContent = "Merah Jambu Pucat";
+      colorReadout.textContent = "Merah Jambu Pucat / Pale Pink";
       colorReadout.style.color = "#f9a8d4";
     } else {
-      colorReadout.textContent = "Merah Jambu";
+      colorReadout.textContent = "Merah Jambu / Pink";
       colorReadout.style.color = "#f472b6";
     }
 
@@ -1251,8 +1275,8 @@ function mountTitrationLab3D(container) {
     if (!shouldShow) return;
 
     const avgFormula = avgInfo
-      ? `Isi padu purata HCl = (${avgInfo.values.map(format2dp).join(" + ")}) / ${avgInfo.count} = <strong>${format2dp(avgInfo.avg)} cm³</strong>`
-      : "Lengkapkan sekurang-kurangnya Ulangan 1 untuk melihat pengiraan isi padu purata.";
+      ? `Isi padu purata HCl <em class="bi-en-inline">Average volume of HCl</em> = (${avgInfo.values.map(format2dp).join(" + ")}) / ${avgInfo.count} = <strong>${format2dp(avgInfo.avg)} cm³</strong>`
+      : "Lengkapkan sekurang-kurangnya Ulangan 1 untuk melihat pengiraan isi padu purata.<span class=\"bi-en\">Complete at least Trial 1 to view the average volume calculation.</span>";
 
     const molarCalc = avgInfo
       ? `M<sub>a</sub>V<sub>a</sub> / M<sub>b</sub>V<sub>b</sub> = 1 / 1 &nbsp;⇒&nbsp; M<sub>a</sub> = (0.10 × 25.0) / ${format2dp(avgInfo.avg)} = <strong>${((0.1 * 25.0) / avgInfo.avg).toFixed(3)} mol dm⁻³</strong>`
@@ -1261,45 +1285,46 @@ function mountTitrationLab3D(container) {
     summaryCard.innerHTML = `
       <div class="tit3d-sum-head">
         <div>
-          <span class="hero-pill pill-lime">RUMUSAN EKSPERIMEN WAJIB 6.1 • KSSM TINGKATAN 4</span>
-          <h4 style="margin-top:0.35rem;color:#f8fafc;">Laporan &amp; Persamaan Kimia Pentitratan Asid-Bes</h4>
+          <span class="hero-pill pill-lime">RUMUSAN EKSPERIMEN WAJIB 6.1 • KSSM TINGKATAN 4 <em class="bi-en-inline">COMPULSORY EXPERIMENT 6.1 SUMMARY</em></span>
+          <h4 style="margin-top:0.35rem;color:#f8fafc;">Laporan &amp; Persamaan Kimia Pentitratan Asid-Bes<span class="bi-en">Acid-Base Titration Report &amp; Chemical Equations</span></h4>
         </div>
         <div class="btn-row">
-          ${sim.trials.u2.volume === null ? `<button type="button" class="btn btn-brand btn-sm" id="t3RunU2Btn">▶ Jalankan Ulangan 2</button>` : ""}
-          ${sim.trials.u3.volume === null ? `<button type="button" class="btn btn-brand btn-sm" id="t3RunU3Btn">▶ Jalankan Ulangan 3</button>` : ""}
-          <button type="button" class="btn btn-dark btn-sm" id="t3ResetAllBtn">🔄 Set Semula Semua</button>
+          ${sim.trials.u2.volume === null ? `<button type="button" class="btn btn-brand btn-sm" id="t3RunU2Btn"><span>▶ Jalankan Ulangan 2 <em class="bi-en-inline">Run Trial 2</em></span></button>` : ""}
+          ${sim.trials.u3.volume === null ? `<button type="button" class="btn btn-brand btn-sm" id="t3RunU3Btn"><span>▶ Jalankan Ulangan 3 <em class="bi-en-inline">Run Trial 3</em></span></button>` : ""}
+          <button type="button" class="btn btn-dark btn-sm" id="t3ResetAllBtn"><span>🔄 Set Semula Semua <em class="bi-en-inline">Reset All</em></span></button>
         </div>
       </div>
 
       <div class="grid-2" style="margin-top:0.75rem;">
         <div class="tit3d-sum-box">
-          <strong class="tit3d-sum-kicker">👁️ Pemerhatian (Kertas 3 SPM)</strong>
-          <p>Warna <strong>merah jambu</strong> larutan dalam kelalang kon berubah menjadi <strong>tidak berwarna</strong> secara kekal tepat pada takat akhir pentitratan.</p>
+          <strong class="tit3d-sum-kicker">👁️ Pemerhatian (Kertas 3 SPM) <em class="bi-en-inline">Observation (SPM Paper 3)</em></strong>
+          <p>Warna <strong>merah jambu</strong> larutan dalam kelalang kon berubah menjadi <strong>tidak berwarna</strong> secara kekal tepat pada takat akhir pentitratan.<span class="bi-en">The <strong>pink</strong> colour of the solution in the conical flask turns <strong>colourless</strong> permanently at the titration end-point.</span></p>
         </div>
         <div class="tit3d-sum-box">
-          <strong class="tit3d-sum-kicker">🧮 Pengiraan Isi Padu Purata HCl</strong>
+          <strong class="tit3d-sum-kicker">🧮 Pengiraan Isi Padu Purata HCl <em class="bi-en-inline">Calculation of Average HCl Volume</em></strong>
           <p>${avgFormula}</p>
           ${molarCalc ? `<p style="margin-top:0.3rem;color:#93c5fd;font-family:var(--font-mono);font-size:0.78rem;">${molarCalc}</p>` : ""}
-          <small style="color:#94a3b8;">Nota SPM: Bacaan <em>Kasar</em> tidak dimasukkan dalam pengiraan purata.</small>
+          <small style="color:#94a3b8;">Nota SPM: Bacaan <em>Kasar</em> tidak dimasukkan dalam pengiraan purata. <em class="bi-en-inline">SPM Note: Rough reading is excluded from the average calculation.</em></small>
         </div>
       </div>
 
       <div class="grid-2" style="margin-top:0.65rem;">
         <div class="eq-box" style="margin:0;">
-          <span class="micro-label" style="color:#6ee7b7;display:block;margin-bottom:0.25rem;">PERSAMAAN KIMIA SEIMBANG</span>
+          <span class="micro-label" style="color:#6ee7b7;display:block;margin-bottom:0.25rem;">PERSAMAAN KIMIA SEIMBANG <em class="bi-en-inline">BALANCED CHEMICAL EQUATION</em></span>
           <strong style="font-family:var(--font-mono);font-size:0.92rem;color:#f8fafc;">HCl(ak) + NaOH(ak) → NaCl(ak) + H₂O(ce)</strong>
         </div>
         <div class="eq-box" style="margin:0;">
-          <span class="micro-label" style="color:#38bdf8;display:block;margin-bottom:0.25rem;">PERSAMAAN ION PENEUTRALAN</span>
+          <span class="micro-label" style="color:#38bdf8;display:block;margin-bottom:0.25rem;">PERSAMAAN ION PENEUTRALAN <em class="bi-en-inline">IONIC EQUATION FOR NEUTRALISATION</em></span>
           <strong style="font-family:var(--font-mono);font-size:0.92rem;color:#f8fafc;">H⁺(ak) + OH⁻(ak) → H₂O(ce)</strong>
         </div>
       </div>
 
       <div class="tit3d-tip-strip">
-        <strong>🎯 Tip Skor A+ Amali KSSM:</strong>
+        <strong>🎯 Tip Skor A+ Amali KSSM <em class="bi-en-inline">KSSM Practical A+ Tips</em>:</strong>
         (1) <strong>Jubin putih</strong> diletakkan di bawah kelalang kon supaya perubahan warna merah jambu → tidak berwarna jelas diperhatikan.
         (2) Buret dibilas dengan sedikit <strong>HCl</strong> dan pipet dibilas dengan sedikit <strong>NaOH</strong> (bukan air suling) untuk mengelakkan pencairan larutan.
         (3) Semua bacaan buret direkod kepada <strong>2 tempat perpuluhan</strong> pada bahagian bawah meniskus sejajar aras mata.
+        <span class="bi-en">(1) A <strong>white tile</strong> is placed beneath the conical flask so the pink → colourless colour change is clearly observed. (2) The burette is rinsed with a little <strong>HCl</strong> and the pipette with a little <strong>NaOH</strong> (not distilled water) to prevent dilution. (3) All burette readings are recorded to <strong>2 decimal places</strong> at the bottom of the meniscus at eye level.</span>
       </div>
     `;
 
@@ -1316,19 +1341,19 @@ function mountTitrationLab3D(container) {
     const meta = STEP_META[sim.step - 1];
     const tDef = TRIAL_DEFS.find((d) => d.key === sim.currentTrialKey);
 
-    trialPill.textContent = tDef ? tDef.label : "Ulangan 1";
-    stepBadge.textContent = `Langkah ${sim.step} / 8`;
-    stepKicker.textContent = `PROSEDUR KSSM • LANGKAH ${sim.step} DARIPADA 8`;
-    stepTitle.textContent = meta.title;
-    stepDesc.textContent = meta.desc;
+    trialPill.textContent = tDef ? `${tDef.label} / ${tDef.labelEn}` : "Ulangan 1 / Trial 1";
+    stepBadge.textContent = `Langkah ${sim.step} / 8 • Step ${sim.step} / 8`;
+    stepKicker.textContent = `PROSEDUR KSSM • LANGKAH ${sim.step} / 8 • STEP ${sim.step} OF 8`;
+    stepTitle.innerHTML = `${meta.title}<span class="bi-en">${meta.titleEn}</span>`;
+    stepDesc.innerHTML = `${meta.desc}<span class="bi-en">${meta.descEn}</span>`;
 
     // Bar langkah 1..8
     stepperEl.innerHTML = STEP_META.map((s) => {
       const cls = s.num < sim.step ? "done" : s.num === sim.step ? "active" : "locked";
       return `
-        <div class="tit3d-step-chip ${cls}" title="${s.title}">
+        <div class="tit3d-step-chip ${cls}" title="${s.title} / ${s.titleEn}">
           <span class="tit3d-snum">${s.num < sim.step ? "✓" : s.num}</span>
-          <span class="tit3d-slabel">${s.short}</span>
+          <span class="tit3d-slabel">${s.short} <em class="bi-en-inline">${s.shortEn}</em></span>
         </div>
       `;
     }).join("");
@@ -1341,105 +1366,105 @@ function mountTitrationLab3D(container) {
       if (!sim.buretteFilledRaw) {
         html = `
           <button type="button" id="t3FillBtn" class="btn btn-lime" ${busyDis}>
-            🧪 1A. Bilas &amp; Tuang HCl 0.1 mol dm⁻³ ke dalam Buret
+            <span>🧪 1A. Bilas &amp; Tuang HCl 0.1 mol dm⁻³ ke dalam Buret <em class="bi-en-inline">Rinse &amp; Pour 0.1 mol dm⁻³ HCl into Burette</em></span>
           </button>
-          <small class="tit3d-micro-hint">💡 Anda juga boleh klik terus pada <strong>Bikar HCl</strong> atau <strong>Corong Turas</strong> di dalam paparan 3D.</small>
+          <small class="tit3d-micro-hint">💡 Anda juga boleh klik terus pada <strong>Bikar HCl</strong> atau <strong>Corong Turas</strong> di dalam paparan 3D.<span class="bi-en">You can also click directly on the <strong>HCl Beaker</strong> or <strong>Filter Funnel</strong> in the 3D view.</span></small>
         `;
       } else {
         html = `
-          <div class="tit3d-substep-ok">✓ Buret telah diisi melepasi tanda 0.00 cm³ (ada gelembung udara di muncung jet).</div>
+          <div class="tit3d-substep-ok">✓ Buret telah diisi melepasi tanda 0.00 cm³ (ada gelembung udara di muncung jet).<span class="bi-en">Burette filled past the 0.00 cm³ mark (air bubble present at the jet tip).</span></div>
           <button type="button" id="t3PurgeBtn" class="btn btn-brand" ${busyDis}>
-            🫧 1B. Buka Pili Seketika — Buang Gelembung Udara &amp; Laras Paras
+            <span>🫧 1B. Buka Pili Seketika — Buang Gelembung Udara &amp; Laras Paras <em class="bi-en-inline">Open Tap Briefly — Purge Air Bubble &amp; Adjust Level</em></span>
           </button>
-          <small class="tit3d-micro-hint">💡 Klik <strong>Pili Buret</strong> di dalam 3D atau butang di atas untuk mengeluarkan gelembung udara dan corong turas.</small>
+          <small class="tit3d-micro-hint">💡 Klik <strong>Pili Buret</strong> di dalam 3D atau butang di atas untuk mengeluarkan gelembung udara dan corong turas.<span class="bi-en">Click the <strong>Burette Tap</strong> in 3D or the button above to expel the air bubble and remove the filter funnel.</span></small>
         `;
       }
     } else if (sim.step === 2) {
       html = `
         <div class="btn-row">
-          <button type="button" id="t3GoMeniscusBtn" class="btn btn-brand btn-sm">🔍 Zum Meniskus Buret (Aras Mata)</button>
+          <button type="button" id="t3GoMeniscusBtn" class="btn btn-brand btn-sm"><span>🔍 Zum Meniskus Buret (Aras Mata) <em class="bi-en-inline">Zoom Burette Meniscus (Eye Level)</em></span></button>
         </div>
         <div class="tit3d-reading-row">
-          <input type="text" inputmode="decimal" id="t3ReadingInput" class="input-field tit3d-input" placeholder="cth: 0.50" autocomplete="off" />
+          <input type="text" inputmode="decimal" id="t3ReadingInput" class="input-field tit3d-input" placeholder="cth / e.g.: 0.50" autocomplete="off" />
           <span class="tit3d-unit">cm³</span>
-          <button type="button" id="t3ConfirmReadingBtn" class="btn btn-lime btn-sm">✓ Sahkan Bacaan</button>
+          <button type="button" id="t3ConfirmReadingBtn" class="btn btn-lime btn-sm"><span>✓ Sahkan Bacaan <em class="bi-en-inline">Confirm</em></span></button>
         </div>
-        <small class="tit3d-micro-hint">📏 Wajib direkod kepada <strong>2 tempat perpuluhan</strong> (cth. <code>0.50</code>, <code>1.10</code>). Baca bahagian <strong>bawah lengkung meniskus</strong>.</small>
+        <small class="tit3d-micro-hint">📏 Wajib direkod kepada <strong>2 tempat perpuluhan</strong> (cth. <code>0.50</code>, <code>1.10</code>). Baca bahagian <strong>bawah lengkung meniskus</strong>.<span class="bi-en">Must be recorded to <strong>2 decimal places</strong> (e.g. <code>0.50</code>, <code>1.10</code>). Read the <strong>bottom of the meniscus</strong>.</span></small>
       `;
     } else if (sim.step === 3) {
       html = `
         <button type="button" id="t3PipetteBtn" class="btn btn-lime" ${busyDis}>
-          🧫 Pipet 25.0 cm³ Larutan NaOH ke dalam Kelalang Kon
+          <span>🧫 Pipet 25.0 cm³ Larutan NaOH ke dalam Kelalang Kon <em class="bi-en-inline">Pipette 25.0 cm³ NaOH Solution into Conical Flask</em></span>
         </button>
-        <small class="tit3d-micro-hint">💡 Atau klik terus <strong>Pipet 25.0 cm³</strong> / <strong>Bikar NaOH</strong> di dalam paparan 3D.</small>
+        <small class="tit3d-micro-hint">💡 Atau klik terus <strong>Pipet 25.0 cm³</strong> / <strong>Bikar NaOH</strong> di dalam paparan 3D.<span class="bi-en">Or click directly on the <strong>25.0 cm³ Pipette</strong> / <strong>NaOH Beaker</strong> in the 3D view.</span></small>
       `;
     } else if (sim.step === 4) {
       html = `
         <button type="button" id="t3IndicatorBtn" class="btn btn-pink" ${busyDis}>
-          💧 Tambah 2–3 Titis Penunjuk Fenolftalein
+          <span>💧 Tambah 2–3 Titis Penunjuk Fenolftalein <em class="bi-en-inline">Add 2–3 Drops of Phenolphthalein Indicator</em></span>
         </button>
-        <small class="tit3d-micro-hint">💡 Atau klik terus <strong>Botol Penitis Fenolftalein</strong> di sebelah kanan meja 3D.</small>
+        <small class="tit3d-micro-hint">💡 Atau klik terus <strong>Botol Penitis Fenolftalein</strong> di sebelah kanan meja 3D.<span class="bi-en">Or click directly on the <strong>Phenolphthalein Dropper Bottle</strong> on the right of the 3D bench.</span></small>
       `;
     } else if (sim.step === 5) {
       const pct = Math.min(100, Math.round((sim.titreAdded / ENDPOINT_VOLUME) * 100));
       html = `
         <div class="tit3d-progress-wrap">
           <div class="tit3d-progress-meta">
-            <span>Anggaran kemajuan pentitratan</span>
-            <strong id="t3LiveTitreLbl">${format2dp(sim.titreAdded)} cm³ ditambah</strong>
+            <span>Anggaran kemajuan pentitratan <em class="bi-en-inline">Estimated titration progress</em></span>
+            <strong id="t3LiveTitreLbl">${format2dp(sim.titreAdded)} cm³ ditambah / added</strong>
           </div>
           <div class="tit3d-progress-track"><div class="tit3d-progress-fill" id="t3LiveProgBar" style="width:${pct}%"></div></div>
         </div>
         <div class="btn-row">
           <button type="button" id="t3FastTapBtn" class="btn ${sim.tapOpenFast ? "btn-danger" : "btn-lime"}">
-            ${sim.tapOpenFast ? "⏹ Tutup Pili Buret" : "▶ Buka Pili Buret (Aliran Laju)"}
+            ${sim.tapOpenFast ? "<span>⏹ Tutup Pili Buret <em class=\"bi-en-inline\">Close Tap</em></span>" : "<span>▶ Buka Pili Buret (Aliran Laju) <em class=\"bi-en-inline\">Open Burette Tap (Fast Flow)</em></span>"}
           </button>
-          <button type="button" id="t3SwirlBtn" class="btn btn-brand">🌀 Goncang Kelalang Kon</button>
+          <button type="button" id="t3SwirlBtn" class="btn btn-brand"><span>🌀 Goncang Kelalang Kon <em class="bi-en-inline">Swirl Flask</em></span></button>
         </div>
         <label class="tit3d-chk-row">
           <input type="checkbox" id="t3AutoSwirlChk" ${sim.autoSwirl ? "checked" : ""} />
-          <span>Goncang kelalang kon secara berterusan semasa pili terbuka</span>
+          <span>Goncang kelalang kon secara berterusan semasa pili terbuka <em class="bi-en-inline">Swirl conical flask continuously while tap is open</em></span>
         </label>
-        <small class="tit3d-micro-hint">💡 Aliran laju akan berhenti secara automatik pada 23.00 cm³ (2.0 cm³ sebelum takat akhir) untuk mod titis perlahan.</small>
+        <small class="tit3d-micro-hint">💡 Aliran laju akan berhenti secara automatik pada 23.00 cm³ (2.0 cm³ sebelum takat akhir) untuk mod titis perlahan.<span class="bi-en">Fast flow will stop automatically at 23.00 cm³ (2.0 cm³ before the end-point) for slow drop mode.</span></small>
       `;
     } else if (sim.step === 6) {
       const nearFinal = sim.titreAdded >= ENDPOINT_VOLUME - 0.50;
       html = `
         <div class="tit3d-drop-banner">
-          ⚡ <strong>Mod Titis Perlahan Aktif!</strong> Perhatikan kelalang kon di atas jubin putih — tambah setitik demi setitik dan goncang.
+          ⚡ <strong>Mod Titis Perlahan Aktif! <em class="bi-en-inline">Slow Drop Mode Active!</em></strong> Perhatikan kelalang kon di atas jubin putih — tambah setitik demi setitik dan goncang.<span class="bi-en">Watch the conical flask on the white tile — add drop by drop and swirl.</span>
         </div>
         <div class="btn-row">
-          <button type="button" id="t3OneDropBtn" class="btn btn-lime">💧 +1 Titis HCl (0.05 cm³)</button>
-          ${!nearFinal ? `<button type="button" id="t3FiveDropBtn" class="btn btn-brand btn-sm">💧💧 +5 Titis (0.25 cm³)</button>` : ""}
-          <button type="button" id="t3SwirlBtn" class="btn btn-dark btn-sm">🌀 Goncang Kelalang</button>
+          <button type="button" id="t3OneDropBtn" class="btn btn-lime"><span>💧 +1 Titis HCl <em class="bi-en-inline">+1 Drop</em> (0.05 cm³)</span></button>
+          ${!nearFinal ? `<button type="button" id="t3FiveDropBtn" class="btn btn-brand btn-sm"><span>💧💧 +5 Titis <em class="bi-en-inline">Drops</em> (0.25 cm³)</span></button>` : ""}
+          <button type="button" id="t3SwirlBtn" class="btn btn-dark btn-sm"><span>🌀 Goncang <em class="bi-en-inline">Swirl</em></span></button>
         </div>
         <small class="tit3d-micro-hint">${
           nearFinal
-            ? "🔥 <strong>Sangat hampir dengan takat akhir!</strong> Gunakan +1 Titis (0.05 cm³) sahaja supaya tidak terlebih titrat."
-            : "💡 Klik <strong>Pili Buret</strong> di dalam 3D untuk +1 titis, atau klik <strong>Kelalang Kon</strong> untuk menggoncang."
+            ? "🔥 <strong>Sangat hampir dengan takat akhir!</strong> Gunakan +1 Titis (0.05 cm³) sahaja supaya tidak terlebih titrat.<span class=\"bi-en\"><strong>Very close to the end-point!</strong> Use +1 Drop (0.05 cm³) only to avoid over-titration.</span>"
+            : "💡 Klik <strong>Pili Buret</strong> di dalam 3D untuk +1 titis, atau klik <strong>Kelalang Kon</strong> untuk menggoncang.<span class=\"bi-en\">Click the <strong>Burette Tap</strong> in 3D for +1 drop, or click the <strong>Conical Flask</strong> to swirl.</span>"
         }</small>
       `;
     } else if (sim.step === 7) {
       html = `
         <div class="btn-row">
-          <button type="button" id="t3GoMeniscusBtn" class="btn btn-brand btn-sm">🔍 Zum Meniskus Buret (Aras Mata)</button>
+          <button type="button" id="t3GoMeniscusBtn" class="btn btn-brand btn-sm"><span>🔍 Zum Meniskus Buret (Aras Mata) <em class="bi-en-inline">Zoom Burette Meniscus (Eye Level)</em></span></button>
         </div>
         <div class="tit3d-reading-row">
-          <input type="text" inputmode="decimal" id="t3ReadingInput" class="input-field tit3d-input" placeholder="cth: 25.50" autocomplete="off" />
+          <input type="text" inputmode="decimal" id="t3ReadingInput" class="input-field tit3d-input" placeholder="cth / e.g.: 25.50" autocomplete="off" />
           <span class="tit3d-unit">cm³</span>
-          <button type="button" id="t3ConfirmReadingBtn" class="btn btn-lime btn-sm">✓ Rekod Bacaan Akhir</button>
+          <button type="button" id="t3ConfirmReadingBtn" class="btn btn-lime btn-sm"><span>✓ Rekod Bacaan Akhir <em class="bi-en-inline">Record Final</em></span></button>
         </div>
-        <small class="tit3d-micro-hint">📏 Bacaan akhir mesti direkod kepada <strong>2 tempat perpuluhan</strong>. Isi padu asid = Bacaan akhir − Bacaan awal.</small>
+        <small class="tit3d-micro-hint">📏 Bacaan akhir mesti direkod kepada <strong>2 tempat perpuluhan</strong>. Isi padu asid = Bacaan akhir − Bacaan awal.<span class="bi-en">Final reading must be recorded to <strong>2 decimal places</strong>. Volume of acid = Final reading − Initial reading.</span></small>
       `;
     } else if (sim.step === 8) {
       const nextUnfinished = ["u1", "u2", "u3"].find((k) => sim.trials[k].volume === null);
       const nextDef = TRIAL_DEFS.find((d) => d.key === nextUnfinished);
       html = `
-        <div class="tit3d-substep-ok">🎉 Ulangan ini telah lengkap dan direkodkan dalam Jadual Keputusan!</div>
+        <div class="tit3d-substep-ok">🎉 Ulangan ini telah lengkap dan direkodkan dalam Jadual Keputusan!<span class="bi-en">This trial is complete and recorded in the Results Table!</span></div>
         <div class="btn-row">
-          ${nextDef ? `<button type="button" id="t3NextTrialBtn" class="btn btn-lime">▶ Mulakan ${nextDef.label}</button>` : ""}
-          <button type="button" id="t3ScrollSummaryBtn" class="btn btn-brand btn-sm">📋 Lihat Rumusan &amp; Persamaan Kimia</button>
-          <button type="button" id="t3RestartBtn" class="btn btn-dark btn-sm">🔄 Set Semula Semua</button>
+          ${nextDef ? `<button type="button" id="t3NextTrialBtn" class="btn btn-lime"><span>▶ Mulakan ${nextDef.label} <em class="bi-en-inline">Start ${nextDef.labelEn}</em></span></button>` : ""}
+          <button type="button" id="t3ScrollSummaryBtn" class="btn btn-brand btn-sm"><span>📋 Lihat Rumusan &amp; Persamaan Kimia <em class="bi-en-inline">View Summary &amp; Equations</em></span></button>
+          <button type="button" id="t3RestartBtn" class="btn btn-dark btn-sm"><span>🔄 Set Semula Semua <em class="bi-en-inline">Reset All</em></span></button>
         </div>
       `;
     }
@@ -1663,7 +1688,7 @@ function mountTitrationLab3D(container) {
       // Kemas kini bar kemajuan secara langsung tanpa merender semula seluruh DOM
       const lbl = actionArea.querySelector("#t3LiveTitreLbl");
       const bar = actionArea.querySelector("#t3LiveProgBar");
-      if (lbl) lbl.textContent = `${format2dp(sim.titreAdded)} cm³ ditambah`;
+      if (lbl) lbl.textContent = `${format2dp(sim.titreAdded)} cm³ ditambah / added`;
       if (bar) bar.style.width = `${Math.min(100, Math.round((sim.titreAdded / ENDPOINT_VOLUME) * 100))}%`;
     }
 

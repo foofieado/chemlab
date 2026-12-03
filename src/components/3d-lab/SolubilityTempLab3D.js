@@ -183,19 +183,19 @@
     `).join("");
 
     const emptyHint = pts.length === 0
-      ? `<text x="${padL + plotW / 2}" y="${padT + plotH / 2}" text-anchor="middle" fill="#64748b" font-size="11.5" font-family="Plus Jakarta Sans,sans-serif">Rekod sekurang-kurangnya 1 suhu untuk memplot graf</text>`
+      ? `<text x="${padL + plotW / 2}" y="${padT + plotH / 2}" text-anchor="middle" fill="#64748b" font-size="10.5" font-family="Plus Jakarta Sans,sans-serif">Rekod ≥ 1 suhu untuk memplot graf / Record ≥ 1 temp to plot</text>`
       : "";
 
     return `
-      <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;border-radius:10px;background:#020617;border:1px solid rgba(56,189,248,0.28);" role="img" aria-label="Graf Keterlarutan KNO3 melawan Suhu">
+      <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;border-radius:10px;background:#020617;border:1px solid rgba(56,189,248,0.28);" role="img" aria-label="Graf Keterlarutan KNO3 melawan Suhu / Solubility Graph of KNO3 against Temperature">
         ${grid}
         <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${padT + plotH}" stroke="#cbd5e1" stroke-width="1.6"/>
         <line x1="${padL}" y1="${padT + plotH}" x2="${padL + plotW}" y2="${padT + plotH}" stroke="#cbd5e1" stroke-width="1.6"/>
         ${curveSvg}
         ${dotsSvg}
         ${emptyHint}
-        <text x="${padL + plotW / 2}" y="${H - 8}" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">Suhu Air (°C)</text>
-        <text x="15" y="${padT + plotH / 2}" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="Plus Jakarta Sans,sans-serif" transform="rotate(-90 15 ${padT + plotH / 2})">Jisim KNO₃ Terlarut (g / 50 cm³ air)</text>
+        <text x="${padL + plotW / 2}" y="${H - 8}" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">Suhu Air / Water Temperature (°C)</text>
+        <text x="15" y="${padT + plotH / 2}" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="Plus Jakarta Sans,sans-serif" transform="rotate(-90 15 ${padT + plotH / 2})">Jisim KNO₃ Terlarut / Dissolved Mass (g / 50 cm³)</text>
       </svg>
     `;
   }
@@ -203,7 +203,7 @@
   function mountSolubilityTempLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="st3d-shell"><div class="st3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="st3d-shell"><div class="st3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -226,8 +226,8 @@
       recorded: {}, // { 30: 23, 40: 32, ... }
       feedback: {
         kind: "info",
-        title: "Langkah 1: Sukat Air Suling & Tetapkan Suhu Sasaran",
-        text: "Pilih suhu sasaran (30.0 °C hingga 80.0 °C), kemudian tuangkan 50.0 cm³ air suling daripada silinder penyukat ke dalam bikar."
+        title: "Langkah 1: Sukat Air Suling & Tetapkan Suhu Sasaran<span class=\"bi-en\">Step 1: Measure Distilled Water & Set Target Temperature</span>",
+        text: "Pilih suhu sasaran (30.0 °C hingga 80.0 °C), kemudian tuangkan 50.0 cm³ air suling daripada silinder penyukat ke dalam bikar.<span class=\"bi-en\">Select a target temperature (30.0 °C to 80.0 °C), then pour 50.0 cm³ of distilled water from the measuring cylinder into the beaker.</span>"
       }
     };
 
@@ -235,13 +235,13 @@
       <div class="st3d-shell">
         <div class="st3d-head">
           <div>
-            <span class="st3d-pill">Amali Wajib T4 Bab 1 • Simulasi 3D (SP 1.2.2 • Kaedah Saintifik)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kesan Suhu terhadap Keterlarutan Garam Kalium Nitrat (KNO₃) dalam Air</h3>
+            <span class="st3d-pill">Amali Wajib T4 Bab 1 • Simulasi 3D (SP 1.2.2 • Kaedah Saintifik) <em class="bi-en-inline">Compulsory Practical F4 Ch. 1 • Scientific Method</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kesan Suhu terhadap Keterlarutan Garam Kalium Nitrat (KNO₃) dalam Air<span class="bi-en">Effect of Temperature on the Solubility of Potassium Nitrate (KNO₃) Salt in Water</span></h3>
           </div>
           <div class="st3d-cam-bar">
-            <button type="button" class="st3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="st3d-cam-btn" data-cam="thermometer">🌡️ Zum Termometer</button>
-            <button type="button" class="st3d-cam-btn" data-cam="beaker">🧪 Zum Dasar Bikar</button>
+            <button type="button" class="st3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="st3d-cam-btn" data-cam="thermometer">🌡️ Zum Termometer <em class="bi-en-inline">Zoom Thermometer</em></button>
+            <button type="button" class="st3d-cam-btn" data-cam="beaker">🧪 Zum Dasar Bikar <em class="bi-en-inline">Zoom Beaker Base</em></button>
           </div>
         </div>
 
@@ -251,10 +251,10 @@
           <div class="st3d-stage" id="st3StageWrap">
             <div class="st3d-badge-left" id="st3LeftBadge"></div>
             <div class="st3d-hud">
-              <div style="font-size:0.62rem;color:#7dd3fc;font-weight:800;" id="st3HudK">BACAAN TERMOMETER</div>
+              <div style="font-size:0.62rem;color:#7dd3fc;font-weight:800;" id="st3HudK">BACAAN TERMOMETER / THERMOMETER READING</div>
               <div id="st3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.96rem;font-weight:800;color:#f8fafc;">28.0 °C</div>
             </div>
-            <div class="st3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik Spatula 3D atau butang panel untuk menambah KNO₃ (2.0 g sesudu)</div>
+            <div class="st3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik Spatula 3D atau butang panel untuk menambah KNO₃ (2.0 g sesudu) <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Click 3D Spatula or panel buttons to add KNO₃ (2.0 g per scoop)</em></div>
           </div>
 
           <div class="st3d-panel">
@@ -262,8 +262,8 @@
             <div id="st3FeedbackSlot"></div>
             <div class="st3d-card" id="st3ActionCard"></div>
             <div class="st3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula eksperimen suhu semasa</span>
-              <button type="button" id="st3ResetBtn" class="st3d-btn st3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula eksperimen suhu semasa <em class="bi-en-inline">Reset current temperature experiment</em></span>
+              <button type="button" id="st3ResetBtn" class="st3d-btn st3d-btn-ghost">🔄 <span>Set Semula <em class="bi-en-inline">Reset</em></span></button>
             </div>
           </div>
         </div>
@@ -332,7 +332,7 @@
     scene.add(burner.group);
 
     // 3. Bikar Utama 100 cm³ di atas Kasa Dawai
-    const beaker = APP.createBeaker("Air Suling", "50.0 cm³", 0xbae6fd);
+    const beaker = APP.createBeaker("Air Suling / Distilled Water", "50.0 cm³", 0xbae6fd);
     beaker.group.scale.setScalar(1.18);
     beaker.group.position.set(0.0, gauzeTopY, 0.0);
     beaker.setLiquidState(0.0, new THREE.Color(0xbae6fd), 0.44);
@@ -403,7 +403,7 @@
     scene.add(glassRod.group);
 
     // 6. Silinder Penyukat 50.0 cm³ Air Suling (Kiri)
-    const cylinder = APP.createMeasuringCylinder(50, "Air Suling", "H₂O", 0xbae6fd);
+    const cylinder = APP.createMeasuringCylinder(50, "Air Suling / Distilled Water", "H₂O", 0xbae6fd);
     cylinder.group.scale.setScalar(0.88);
     cylinder.group.position.set(-2.25, 0.0, 0.2);
     cylinder.setFillFraction(0.92);
@@ -426,7 +426,7 @@
     balance.setMass(0.0);
     scene.add(balance.group);
 
-    const saltBeaker = APP.createBeaker("KNO₃", "Pepejal", 0xf8fafc);
+    const saltBeaker = APP.createBeaker("KNO₃", "Pepejal / Solid", 0xf8fafc);
     saltBeaker.group.scale.setScalar(0.64);
     saltBeaker.group.position.set(2.25, balance.panTopY * 0.96, 0.15 + balance.panCenterZ * 0.96);
     saltBeaker.setLiquidState(0.78, new THREE.Color(0xf8fafc), 0.94);
@@ -440,28 +440,28 @@
     scene.add(spatula.group);
 
     // 9. Papan Label 3D Berkontras Tinggi (APP.createLabelSign)
-    const cylSign = APP.createLabelSign("SILINDER PENYUKAT", "50.0 cm³ Air Suling", {
+    const cylSign = APP.createLabelSign("SILINDER PENYUKAT / MEASURING CYLINDER", "50.0 cm³ Air Suling / Distilled Water", {
       width: 1.38, height: 0.38, borderColor: "#38bdf8"
     });
     cylSign.mesh.position.set(-2.25, 0.22, 1.15);
     cylSign.mesh.rotation.x = -0.34;
     scene.add(cylSign.mesh);
 
-    const beakerSign = APP.createLabelSign("BIKAR KETERLARUTAN", "50.0 cm³ H₂O + KNO₃", {
+    const beakerSign = APP.createLabelSign("BIKAR KETERLARUTAN / SOLUBILITY BEAKER", "50.0 cm³ H₂O + KNO₃", {
       width: 1.48, height: 0.40, borderColor: "#34d399"
     });
     beakerSign.mesh.position.set(0.0, 0.22, 1.35);
     beakerSign.mesh.rotation.x = -0.34;
     scene.add(beakerSign.mesh);
 
-    const balSign = APP.createLabelSign("PENIMBANG & STOK KNO₃", "Klik Spatula (+2.0 g)", {
+    const balSign = APP.createLabelSign("PENIMBANG & STOK / BALANCE & STOCK KNO₃", "Klik Spatula / Click Spatula (+2.0 g)", {
       width: 1.48, height: 0.38, borderColor: "#fbbf24"
     });
     balSign.mesh.position.set(2.25, 0.22, 1.62);
     balSign.mesh.rotation.x = -0.34;
     scene.add(balSign.mesh);
 
-    const thermoSign = APP.createLabelSign("TERMOMETER", "28.0 °C (Sasaran 30.0 °C)", {
+    const thermoSign = APP.createLabelSign("TERMOMETER / THERMOMETER", "28.0 °C (Sasaran / Target 30.0 °C)", {
       width: 1.32, height: 0.36, borderColor: "#f97316"
     });
     thermoSign.mesh.position.set(-1.12, 3.68, 0.06);
@@ -582,13 +582,13 @@
       spatula.group.rotation.set(0, 0, 0);
       spatula.setHasSalt(false);
       spatula.setHighlight(false);
-      beakerSign.setText("BIKAR KETERLARUTAN", `Sedia • Sasaran ${state.targetTemp.toFixed(1)} °C`, "#38bdf8");
-      thermoSign.setText("TERMOMETER", `28.0 °C (Sasaran ${state.targetTemp.toFixed(1)} °C)`, "#f97316");
+      beakerSign.setText("BIKAR KETERLARUTAN / SOLUBILITY BEAKER", `Sedia / Ready • Sasaran / Target ${state.targetTemp.toFixed(1)} °C`, "#38bdf8");
+      thermoSign.setText("TERMOMETER / THERMOMETER", `28.0 °C (Sasaran / Target ${state.targetTemp.toFixed(1)} °C)`, "#f97316");
 
       state.feedback = {
         kind: "info",
-        title: `Langkah 1 (${state.targetTemp.toFixed(1)} °C): Sukat & Tuang 50.0 cm³ Air Suling`,
-        text: `Suhu sasaran ditetapkan pada ${state.targetTemp.toFixed(1)} °C. Tuangkan 50.0 cm³ air suling daripada silinder penyukat ke dalam bikar di atas kasa dawai.`
+        title: `Langkah 1 (${state.targetTemp.toFixed(1)} °C): Sukat & Tuang 50.0 cm³ Air Suling<span class="bi-en">Step 1 (${state.targetTemp.toFixed(1)} °C): Measure & Pour 50.0 cm³ Distilled Water</span>`,
+        text: `Suhu sasaran ditetapkan pada ${state.targetTemp.toFixed(1)} °C. Tuangkan 50.0 cm³ air suling daripada silinder penyukat ke dalam bikar di atas kasa dawai.<span class="bi-en">Target temperature is set to ${state.targetTemp.toFixed(1)} °C. Pour 50.0 cm³ of distilled water from the measuring cylinder into the beaker on the wire gauze.</span>`
       };
       renderUI();
     }
@@ -598,11 +598,11 @@
       state.step = 1;
       state.pourAnim = 0.01;
       autoHand.pulse(cylinder.group, 1.35);
-      beakerSign.setText("BIKAR KETERLARUTAN", "50.0 cm³ Air Suling", "#38bdf8");
+      beakerSign.setText("BIKAR KETERLARUTAN / SOLUBILITY BEAKER", "50.0 cm³ Air Suling / Distilled Water", "#38bdf8");
       state.feedback = {
         kind: "info",
-        title: "Menuang 50.0 cm³ Air Suling ke dalam Bikar...",
-        text: `Isi padu air suling ditetapkan malar pada 50.0 cm³ (pemboleh ubah dimalarkan). Tunggu tuangan selesai, kemudian nyalakan penunu Bunsen untuk memanaskan air sehingga ${state.targetTemp.toFixed(1)} °C.`
+        title: "Menuang 50.0 cm³ Air Suling ke dalam Bikar...<span class=\"bi-en\">Pouring 50.0 cm³ of Distilled Water into the Beaker...</span>",
+        text: `Isi padu air suling ditetapkan malar pada 50.0 cm³ (pemboleh ubah dimalarkan). Tunggu tuangan selesai, kemudian nyalakan penunu Bunsen untuk memanaskan air sehingga ${state.targetTemp.toFixed(1)} °C.<span class="bi-en">Volume of distilled water is kept constant at 50.0 cm³ (constant variable). Wait for pouring to finish, then light the Bunsen burner to heat the water to ${state.targetTemp.toFixed(1)} °C.</span>`
       };
       renderUI();
     }
@@ -615,8 +615,8 @@
       setCameraPreset("thermometer");
       state.feedback = {
         kind: "warn",
-        title: `Memanaskan Air Suling ke ${state.targetTemp.toFixed(1)} °C...`,
-        text: "Perhatikan turus merah pada termometer 3D meningkat naik. Penunu Bunsen akan dipadamkan secara automatik sebaik sahaja suhu sasaran dicapai."
+        title: `Memanaskan Air Suling ke ${state.targetTemp.toFixed(1)} °C...<span class="bi-en">Heating Distilled Water to ${state.targetTemp.toFixed(1)} °C...</span>`,
+        text: "Perhatikan turus merah pada termometer 3D meningkat naik. Penunu Bunsen akan dipadamkan secara automatik sebaik sahaja suhu sasaran dicapai.<span class=\"bi-en\">Observe the red column on the 3D thermometer rising. The Bunsen burner will automatically turn off once the target temperature is reached.</span>"
       };
       renderUI();
     }
@@ -635,8 +635,8 @@
 
       state.feedback = {
         kind: "info",
-        title: `+${amt.toFixed(1)} g Pepejal KNO₃ Ditambah (Jumlah: ${state.addedMass.toFixed(1)} g)`,
-        text: "Pepejal putih KNO₃ berada di dasar bikar. Klik 'Kacau dengan Rod Kaca' untuk melarutkan garam dan memeriksa sama ada larutan sudah tepu."
+        title: `+${amt.toFixed(1)} g Pepejal KNO₃ Ditambah (Jumlah: ${state.addedMass.toFixed(1)} g)<span class="bi-en">+${amt.toFixed(1)} g Solid KNO₃ Added (Total: ${state.addedMass.toFixed(1)} g)</span>`,
+        text: "Pepejal putih KNO₃ berada di dasar bikar. Klik 'Kacau dengan Rod Kaca' untuk melarutkan garam dan memeriksa sama ada larutan sudah tepu.<span class=\"bi-en\">White solid KNO₃ is at the bottom of the beaker. Click 'Stir with Glass Rod' to dissolve the salt and check whether the solution is saturated.</span>"
       };
       renderUI();
     }
@@ -653,14 +653,14 @@
         if (state.addedMass === setObj.maxG) {
           state.feedback = {
             kind: "info",
-            title: `Semua ${state.addedMass.toFixed(1)} g KNO₃ Larut Sepenuhnya!`,
-            text: "Larutan masih kelihatan jernih tanpa mendakan. Tambah satu lagi sudu spatula (2.0 g) dan kacau untuk mengesahkan takat tepu!"
+            title: `Semua ${state.addedMass.toFixed(1)} g KNO₃ Larut Sepenuhnya!<span class="bi-en">All ${state.addedMass.toFixed(1)} g of KNO₃ Dissolved Completely!</span>`,
+            text: "Larutan masih kelihatan jernih tanpa mendakan. Tambah satu lagi sudu spatula (2.0 g) dan kacau untuk mengesahkan takat tepu!<span class=\"bi-en\">The solution still appears clear without precipitate. Add one more spatula scoop (2.0 g) and stir to confirm the saturation point!</span>"
           };
         } else {
           state.feedback = {
             kind: "info",
-            title: `Semua ${state.addedMass.toFixed(1)} g KNO₃ Larut Sepenuhnya`,
-            text: "Larutan belum tepu (tiada hablur tertinggal di dasar bikar). Teruskan menambah KNO₃ dengan spatula dan kacau."
+            title: `Semua ${state.addedMass.toFixed(1)} g KNO₃ Larut Sepenuhnya<span class="bi-en">All ${state.addedMass.toFixed(1)} g of KNO₃ Dissolved Completely</span>`,
+            text: "Larutan belum tepu (tiada hablur tertinggal di dasar bikar). Teruskan menambah KNO₃ dengan spatula dan kacau.<span class=\"bi-en\">The solution is not yet saturated (no crystals remain at the bottom of the beaker). Continue adding KNO₃ with the spatula and stirring.</span>"
           };
         }
       } else {
@@ -670,11 +670,11 @@
         state.saturated = true;
         state.step = 4;
         setCameraPreset("beaker");
-        beakerSign.setText("LARUTAN TEPU!", `Hablur KNO₃ Tak Larut (${setObj.maxG.toFixed(1)} g)`, "#34d399");
+        beakerSign.setText("LARUTAN TEPU / SATURATED!", `Hablur KNO₃ Tak Larut / Undissolved (${setObj.maxG.toFixed(1)} g)`, "#34d399");
         state.feedback = {
           kind: "success",
-          title: `✅ Larutan Tepu Dicapai pada ${setObj.label}!`,
-          text: `Walaupun telah dikacau, ${state.undissolvedMass.toFixed(1)} g hablur putih KNO₃ kekal tidak terlarut di dasar bikar. Maka jisim maksimum KNO₃ terlarut pada ${setObj.label} ialah ${setObj.maxG.toFixed(1)} g per 50.0 cm³ air! Sila rekod data ke jadual & graf.`
+          title: `✅ Larutan Tepu Dicapai pada ${setObj.label}!<span class="bi-en">Saturated Solution Reached at ${setObj.label}!</span>`,
+          text: `Walaupun telah dikacau, ${state.undissolvedMass.toFixed(1)} g hablur putih KNO₃ kekal tidak terlarut di dasar bikar. Maka jisim maksimum KNO₃ terlarut pada ${setObj.label} ialah ${setObj.maxG.toFixed(1)} g per 50.0 cm³ air! Sila rekod data ke jadual & graf.<span class="bi-en">Even after stirring, ${state.undissolvedMass.toFixed(1)} g of white KNO₃ crystals remain undissolved at the bottom of the beaker. Thus the maximum mass of KNO₃ dissolved at ${setObj.label} is ${setObj.maxG.toFixed(1)} g per 50.0 cm³ of water! Please record the data into the table &amp; graph.</span>`
         };
       }
       renderUI();
@@ -690,10 +690,10 @@
       const recCount = Object.keys(state.recorded).length;
       state.feedback = {
         kind: "success",
-        title: `📊 Data ${setObj.label} (${setObj.maxG.toFixed(1)} g / 50 cm³ air) Direkod!`,
+        title: `📊 Data ${setObj.label} (${setObj.maxG.toFixed(1)} g / 50 cm³ air) Direkod!<span class="bi-en">Data for ${setObj.label} (${setObj.maxG.toFixed(1)} g / 50 cm³ water) Recorded!</span>`,
         text: recCount < TEMP_SETS.length
-          ? `Titik (${setObj.temp} °C, ${setObj.maxG} g) telah diplot pada Graf Keterlarutan di bawah. Pilih suhu seterusnya untuk melengkapkan kesemua ${TEMP_SETS.length} titik graf!`
-          : `Tahniah! Kesemua ${TEMP_SETS.length} suhu (30–80 °C) telah direkod dan Graf Keterlarutan melawan Suhu siap diplot sepenuhnya!`
+          ? `Titik (${setObj.temp} °C, ${setObj.maxG} g) telah diplot pada Graf Keterlarutan di bawah. Pilih suhu seterusnya untuk melengkapkan kesemua ${TEMP_SETS.length} titik graf!<span class="bi-en">Point (${setObj.temp} °C, ${setObj.maxG} g) has been plotted on the Solubility Graph below. Select the next temperature to complete all ${TEMP_SETS.length} graph points!</span>`
+          : `Tahniah! Kesemua ${TEMP_SETS.length} suhu (30–80 °C) telah direkod dan Graf Keterlarutan melawan Suhu siap diplot sepenuhnya!<span class="bi-en">Congratulations! All ${TEMP_SETS.length} temperatures (30–80 °C) have been recorded and the Solubility vs Temperature Graph is fully plotted!</span>`
       };
       renderUI();
     }
@@ -710,7 +710,7 @@
         return `
           <button type="button" class="st3d-temp-btn ${isActive ? "active" : ""} ${isDone ? "done" : ""}" data-temp="${ts.temp}">
             <span>🌡️ ${ts.label} ${isDone ? "✅" : ""}</span>
-            <span class="st3d-temp-sub">${isDone ? `${state.recorded[ts.temp]} g larut` : "Belum direkod"}</span>
+            <span class="st3d-temp-sub">${isDone ? `${state.recorded[ts.temp]} g larut <em class="bi-en-inline">dissolved</em>` : "Belum direkod <em class=\"bi-en-inline\">Not recorded</em>"}</span>
           </button>
         `;
       }).join("");
@@ -721,8 +721,8 @@
 
       // Badge kiri atas
       leftBadge.innerHTML = `
-        <div style="font-weight:800;color:#f8fafc;">Set Suhu: ${setObj.label} • 50.0 cm³ H₂O</div>
-        <div style="font-size:0.67rem;color:#6ee7b7;">KNO₃ Ditambah: ${state.addedMass.toFixed(1)} g • Terlarut: ${state.dissolvedMass.toFixed(1)} g</div>
+        <div style="font-weight:800;color:#f8fafc;">Set Suhu: ${setObj.label} • 50.0 cm³ H₂O <em class="bi-en-inline">Temp Set</em></div>
+        <div style="font-size:0.67rem;color:#6ee7b7;">KNO₃ Ditambah: ${state.addedMass.toFixed(1)} g • Terlarut: ${state.dissolvedMass.toFixed(1)} g <em class="bi-en-inline">Added • Dissolved</em></div>
       `;
 
       // Tag 3 langkah KSSM
@@ -730,9 +730,9 @@
       const l2 = state.step >= 4 ? "done" : (state.step === 3 ? "active" : "");
       const l3 = state.step === 5 ? "done" : (state.step === 4 ? "active" : "");
       stepTags.innerHTML = `
-        <div class="st3d-step-tag ${l1}">L1: Air &amp; Suhu</div>
-        <div class="st3d-step-tag ${l2}">L2: KNO₃ &amp; Kacau</div>
-        <div class="st3d-step-tag ${l3}">L3: Rekod &amp; Graf</div>
+        <div class="st3d-step-tag ${l1}">L1: Air &amp; Suhu <em class="bi-en-inline">S1: Water &amp; Temp</em></div>
+        <div class="st3d-step-tag ${l2}">L2: KNO₃ &amp; Kacau <em class="bi-en-inline">S2: KNO₃ &amp; Stir</em></div>
+        <div class="st3d-step-tag ${l3}">L3: Rekod &amp; Graf <em class="bi-en-inline">S3: Record &amp; Graph</em></div>
       `;
 
       // Maklum balas
@@ -746,48 +746,48 @@
       // Kad tindakan mengikut langkah
       if (state.step === 0) {
         actionCard.innerHTML = `
-          <h4>Langkah 1: Sukat Air Suling (50.0 cm³)</h4>
-          <p>Tuangkan <strong>50.0 cm³ air suling</strong> ke dalam bikar untuk memulakan eksperimen pada suhu sasaran <strong>${setObj.label}</strong>.</p>
+          <h4>Langkah 1: Sukat Air Suling (50.0 cm³)<span class="bi-en">Step 1: Measure Distilled Water (50.0 cm³)</span></h4>
+          <p>Tuangkan <strong>50.0 cm³ air suling</strong> ke dalam bikar untuk memulakan eksperimen pada suhu sasaran <strong>${setObj.label}</strong>.<span class="bi-en">Pour <strong>50.0 cm³ of distilled water</strong> into the beaker to begin the experiment at the target temperature of <strong>${setObj.label}</strong>.</span></p>
           <div class="st3d-btn-stack">
-            <button type="button" id="st3PourBtn" class="st3d-btn st3d-btn-blue">💧 Tuang 50.0 cm³ Air Suling ke Bikar</button>
+            <button type="button" id="st3PourBtn" class="st3d-btn st3d-btn-blue"><span>💧 Tuang 50.0 cm³ Air Suling ke Bikar <em class="bi-en-inline">Pour 50.0 cm³ Distilled Water into Beaker</em></span></button>
           </div>
         `;
         actionCard.querySelector("#st3PourBtn").addEventListener("click", handlePourWater);
       } else if (state.step === 1) {
         const pouring = state.pourAnim > 0 && state.pourAnim < 1;
         actionCard.innerHTML = `
-          <h4>Langkah 1b: Panaskan Air hingga ${setObj.label}</h4>
-          <p>Nyalakan penunu Bunsen di bawah tungku kaki tiga dan pantau bacaan termometer sehingga mencapai tepat <strong>${setObj.label}</strong>.</p>
+          <h4>Langkah 1b: Panaskan Air hingga ${setObj.label}<span class="bi-en">Step 1b: Heat Water to ${setObj.label}</span></h4>
+          <p>Nyalakan penunu Bunsen di bawah tungku kaki tiga dan pantau bacaan termometer sehingga mencapai tepat <strong>${setObj.label}</strong>.<span class="bi-en">Light the Bunsen burner under the tripod stand and monitor the thermometer reading until it reaches exactly <strong>${setObj.label}</strong>.</span></p>
           <div class="st3d-btn-stack">
-            <button type="button" id="st3HeatBtn" class="st3d-btn st3d-btn-flame" ${pouring ? "disabled" : ""}>${pouring ? "💧 Sedang Menuang 50.0 cm³ Air Suling..." : `🔥 Nyalakan Penunu Bunsen &amp; Panaskan ke ${setObj.label}`}</button>
+            <button type="button" id="st3HeatBtn" class="st3d-btn st3d-btn-flame" ${pouring ? "disabled" : ""}>${pouring ? "<span>💧 Sedang Menuang 50.0 cm³ Air Suling... <em class=\"bi-en-inline\">Pouring 50.0 cm³ Distilled Water...</em></span>" : `<span>🔥 Nyalakan Penunu Bunsen &amp; Panaskan ke ${setObj.label} <em class="bi-en-inline">Light Bunsen Burner &amp; Heat to ${setObj.label}</em></span>`}</button>
           </div>
         `;
         actionCard.querySelector("#st3HeatBtn").addEventListener("click", handleStartHeating);
       } else if (state.step === 2) {
         actionCard.innerHTML = `
-          <h4>Sedang Memanaskan Air Suling...</h4>
-          <p>Suhu air sedang meningkat menuju <strong>${setObj.label}</strong>. Perhatikan turus alkohol merah pada termometer 3D!</p>
+          <h4>Sedang Memanaskan Air Suling...<span class="bi-en">Heating Distilled Water...</span></h4>
+          <p>Suhu air sedang meningkat menuju <strong>${setObj.label}</strong>. Perhatikan turus alkohol merah pada termometer 3D!<span class="bi-en">Water temperature is rising towards <strong>${setObj.label}</strong>. Observe the red alcohol column on the 3D thermometer!</span></p>
           <div class="st3d-metrics">
-            <div class="st3d-metric"><small>Suhu Semasa</small><strong id="st3LiveTempCard">${state.currentTemp.toFixed(1)} °C</strong></div>
-            <div class="st3d-metric"><small>Suhu Sasaran</small><strong>${setObj.label}</strong></div>
+            <div class="st3d-metric"><small>Suhu Semasa <em class="bi-en-inline">Current Temp</em></small><strong id="st3LiveTempCard">${state.currentTemp.toFixed(1)} °C</strong></div>
+            <div class="st3d-metric"><small>Suhu Sasaran <em class="bi-en-inline">Target Temp</em></small><strong>${setObj.label}</strong></div>
           </div>
         `;
       } else if (state.step === 3) {
         const busy = isSaltActionBusy();
         const allowBulk = !busy && (setObj.maxG - state.addedMass) >= 12.0;
         actionCard.innerHTML = `
-          <h4>Langkah 2: Tambah Pepejal KNO₃ &amp; Kacau hingga Tepu</h4>
-          <p>Klik <strong>Spatula 3D</strong> (atau butang di bawah) untuk menambah pepejal kalium nitrat sedikit demi sedikit, kemudian kacau dengan rod kaca sehingga hablur tidak lagi larut.</p>
+          <h4>Langkah 2: Tambah Pepejal KNO₃ &amp; Kacau hingga Tepu<span class="bi-en">Step 2: Add Solid KNO₃ &amp; Stir Until Saturated</span></h4>
+          <p>Klik <strong>Spatula 3D</strong> (atau butang di bawah) untuk menambah pepejal kalium nitrat sedikit demi sedikit, kemudian kacau dengan rod kaca sehingga hablur tidak lagi larut.<span class="bi-en">Click the <strong>3D Spatula</strong> (or buttons below) to add solid potassium nitrate bit by bit, then stir with the glass rod until crystals no longer dissolve.</span></p>
           <div class="st3d-metrics">
-            <div class="st3d-metric"><small>Jisim KNO₃ Ditambah</small><strong>${state.addedMass.toFixed(1)} g</strong></div>
-            <div class="st3d-metric"><small>Baki Belum Larut</small><strong style="color:${state.undissolvedMass > 0 ? "#fde68a" : "#6ee7b7"};">${state.undissolvedMass.toFixed(1)} g</strong></div>
+            <div class="st3d-metric"><small>Jisim KNO₃ Ditambah <em class="bi-en-inline">Mass Added</em></small><strong>${state.addedMass.toFixed(1)} g</strong></div>
+            <div class="st3d-metric"><small>Baki Belum Larut <em class="bi-en-inline">Undissolved</em></small><strong style="color:${state.undissolvedMass > 0 ? "#fde68a" : "#6ee7b7"};">${state.undissolvedMass.toFixed(1)} g</strong></div>
           </div>
           <div class="st3d-btn-row">
-            <button type="button" id="st3Scoop2Btn" class="st3d-btn st3d-btn-blue" ${busy ? "disabled" : ""}>🥄 +2.0 g (1 Spatula)</button>
-            <button type="button" id="st3Scoop10Btn" class="st3d-btn st3d-btn-amber" ${allowBulk ? "" : "disabled"}>⚡ +10.0 g (5 Spatula)</button>
+            <button type="button" id="st3Scoop2Btn" class="st3d-btn st3d-btn-blue" ${busy ? "disabled" : ""}><span>🥄 +2.0 g (1 Spatula)</span></button>
+            <button type="button" id="st3Scoop10Btn" class="st3d-btn st3d-btn-amber" ${allowBulk ? "" : "disabled"}><span>⚡ +10.0 g (5 Spatula)</span></button>
           </div>
           <div class="st3d-btn-stack">
-            <button type="button" id="st3StirBtn" class="st3d-btn st3d-btn-primary" ${!busy && state.needsStir ? "" : "disabled"}>🌀 Kacau Larutan dengan Rod Kaca</button>
+            <button type="button" id="st3StirBtn" class="st3d-btn st3d-btn-primary" ${!busy && state.needsStir ? "" : "disabled"}><span>🌀 Kacau Larutan dengan Rod Kaca <em class="bi-en-inline">Stir Solution with Glass Rod</em></span></button>
           </div>
         `;
         actionCard.querySelector("#st3Scoop2Btn").addEventListener("click", () => handleAddSalt(2.0));
@@ -795,26 +795,26 @@
         actionCard.querySelector("#st3StirBtn").addEventListener("click", handleStir);
       } else if (state.step === 4) {
         actionCard.innerHTML = `
-          <h4>Langkah 3: Rekod Jisim Garam Terlarut (${setObj.label})</h4>
-          <p>Larutan <strong>tepu</strong> telah dicapai! Hablur putih KNO₃ berlebihan (${state.undissolvedMass.toFixed(1)} g) kekal tidak terlarut di dasar bikar.</p>
+          <h4>Langkah 3: Rekod Jisim Garam Terlarut (${setObj.label})<span class="bi-en">Step 3: Record Mass of Dissolved Salt (${setObj.label})</span></h4>
+          <p>Larutan <strong>tepu</strong> telah dicapai! Hablur putih KNO₃ berlebihan (${state.undissolvedMass.toFixed(1)} g) kekal tidak terlarut di dasar bikar.<span class="bi-en">A <strong>saturated</strong> solution has been reached! Excess white KNO₃ crystals (${state.undissolvedMass.toFixed(1)} g) remain undissolved at the bottom of the beaker.</span></p>
           <div class="st3d-metrics">
-            <div class="st3d-metric"><small>Jisim Terlarut Maksimum</small><strong style="color:#6ee7b7;">${setObj.maxG.toFixed(1)} g / 50 cm³</strong></div>
-            <div class="st3d-metric"><small>Keterlarutan (per 100 cm³)</small><strong style="color:#7dd3fc;">${(setObj.maxG * 2).toFixed(1)} g / 100 cm³</strong></div>
+            <div class="st3d-metric"><small>Jisim Terlarut Maksimum <em class="bi-en-inline">Max Dissolved Mass</em></small><strong style="color:#6ee7b7;">${setObj.maxG.toFixed(1)} g / 50 cm³</strong></div>
+            <div class="st3d-metric"><small>Keterlarutan <em class="bi-en-inline">Solubility</em> (per 100 cm³)</small><strong style="color:#7dd3fc;">${(setObj.maxG * 2).toFixed(1)} g / 100 cm³</strong></div>
           </div>
           <div class="st3d-btn-stack">
-            <button type="button" id="st3RecordBtn" class="st3d-btn st3d-btn-primary">📊 Rekod ke Jadual &amp; Plot Graf Keterlarutan</button>
+            <button type="button" id="st3RecordBtn" class="st3d-btn st3d-btn-primary"><span>📊 Rekod ke Jadual &amp; Plot Graf Keterlarutan <em class="bi-en-inline">Record to Table &amp; Plot Solubility Graph</em></span></button>
           </div>
         `;
         actionCard.querySelector("#st3RecordBtn").addEventListener("click", handleRecordData);
       } else {
         const nextSet = TEMP_SETS.find((ts) => state.recorded[ts.temp] === undefined);
         actionCard.innerHTML = `
-          <h4>✅ Data ${setObj.label} Telah Direkod (${recCount} / ${TEMP_SETS.length} Suhu)</h4>
-          <p>Jisim maksimum KNO₃ terlarut pada <strong>${setObj.label}</strong> ialah <strong>${setObj.maxG.toFixed(1)} g per 50.0 cm³ air</strong> (${(setObj.maxG * 2).toFixed(1)} g per 100 cm³ air).</p>
+          <h4>✅ Data ${setObj.label} Telah Direkod (${recCount} / ${TEMP_SETS.length} Suhu)<span class="bi-en">Data for ${setObj.label} Recorded (${recCount} / ${TEMP_SETS.length} Temperatures)</span></h4>
+          <p>Jisim maksimum KNO₃ terlarut pada <strong>${setObj.label}</strong> ialah <strong>${setObj.maxG.toFixed(1)} g per 50.0 cm³ air</strong> (${(setObj.maxG * 2).toFixed(1)} g per 100 cm³ air).<span class="bi-en">The maximum mass of KNO₃ dissolved at <strong>${setObj.label}</strong> is <strong>${setObj.maxG.toFixed(1)} g per 50.0 cm³ of water</strong> (${(setObj.maxG * 2).toFixed(1)} g per 100 cm³ of water).</span></p>
           <div class="st3d-btn-stack">
             ${nextSet
-              ? `<button type="button" id="st3NextTempBtn" class="st3d-btn st3d-btn-blue">➡️ Uji Suhu Seterusnya: ${nextSet.label}</button>`
-              : `<div class="st3d-alert success"><strong>🏆 Eksperimen Lengkap!</strong> Semua ${TEMP_SETS.length} set suhu telah diplot pada graf di bawah.</div>`
+              ? `<button type="button" id="st3NextTempBtn" class="st3d-btn st3d-btn-blue"><span>➡️ Uji Suhu Seterusnya: ${nextSet.label} <em class="bi-en-inline">Test Next Temperature: ${nextSet.label}</em></span></button>`
+              : `<div class="st3d-alert success"><strong>🏆 Eksperimen Lengkap! <em class="bi-en-inline">Experiment Complete!</em></strong> Semua ${TEMP_SETS.length} set suhu telah diplot pada graf di bawah.<span class="bi-en">All ${TEMP_SETS.length} temperature sets have been plotted on the graph below.</span></div>`
             }
           </div>
         `;
@@ -830,7 +830,7 @@
           <tr style="${has ? "" : "opacity:0.52;"}">
             <td><strong>${ts.label}</strong></td>
             <td>50.0 cm³</td>
-            <td>${has ? `<strong style="color:#6ee7b7;">${val.toFixed(1)} g</strong>` : "<em>Belum direkod</em>"}</td>
+            <td>${has ? `<strong style="color:#6ee7b7;">${val.toFixed(1)} g</strong>` : "<em>Belum direkod <em class=\"bi-en-inline\">Not recorded</em></em>"}</td>
             <td>${has ? `${(val * 2).toFixed(1)} g / 100 cm³` : "<em>—</em>"}</td>
           </tr>
         `;
@@ -839,30 +839,30 @@
       const conclusionHtml = recCount >= 3
         ? `
           <div class="st3d-alert success" style="margin-top:10px;">
-            <strong>📝 Kesimpulan Kaedah Saintifik (SP 1.2.2):</strong><br/>
-            • <strong>Pemboleh Ubah Dimanipulasikan (PM):</strong> Suhu air (°C)<br/>
-            • <strong>Pemboleh Ubah Bergerak Balas (PB):</strong> Jisim garam KNO₃ yang terlarut dalam 50.0 cm³ air (g)<br/>
-            • <strong>Pemboleh Ubah Dimalarkan (PD):</strong> Isi padu air suling (50.0 cm³) &amp; jenis garam (KNO₃)<br/>
-            • <strong>Kesimpulan:</strong> Semakin tinggi suhu air, semakin tinggi keterlarutan garam KNO₃ dalam air. <strong>Hipotesis diterima.</strong>
+            <strong>📝 Kesimpulan Kaedah Saintifik (SP 1.2.2) <em class="bi-en-inline">Scientific Method Conclusion</em>:</strong><br/>
+            • <strong>Pemboleh Ubah Dimanipulasikan (PM) <em class="bi-en-inline">Manipulated Variable</em>:</strong> Suhu air (°C) <em class="bi-en-inline">Water temperature (°C)</em><br/>
+            • <strong>Pemboleh Ubah Bergerak Balas (PB) <em class="bi-en-inline">Responding Variable</em>:</strong> Jisim garam KNO₃ yang terlarut dalam 50.0 cm³ air (g) <em class="bi-en-inline">Mass of KNO₃ salt dissolved in 50.0 cm³ of water (g)</em><br/>
+            • <strong>Pemboleh Ubah Dimalarkan (PD) <em class="bi-en-inline">Constant Variable</em>:</strong> Isi padu air suling (50.0 cm³) &amp; jenis garam (KNO₃) <em class="bi-en-inline">Volume of distilled water (50.0 cm³) &amp; type of salt (KNO₃)</em><br/>
+            • <strong>Kesimpulan <em class="bi-en-inline">Conclusion</em>:</strong> Semakin tinggi suhu air, semakin tinggi keterlarutan garam KNO₃ dalam air. <strong>Hipotesis diterima.</strong><span class="bi-en">The higher the water temperature, the higher the solubility of KNO₃ salt in water. <strong>Hypothesis is accepted.</strong></span>
           </div>
         `
         : `
           <div class="st3d-alert info" style="margin-top:10px;">
-            <strong>💡 Tip Kaedah Saintifik:</strong> Rekod sekurang-kurangnya 3 set suhu (termasuk 30 °C, 50 °C &amp; 80 °C • sasaran ${TEMP_SETS.length} set: 30–80 °C) untuk melihat lengkung menaik <strong>Graf Keterlarutan melawan Suhu</strong> dan membuka rumusan pemboleh ubah SPM.
+            <strong>💡 Tip Kaedah Saintifik <em class="bi-en-inline">Scientific Method Tip</em>:</strong> Rekod sekurang-kurangnya 3 set suhu (termasuk 30 °C, 50 °C &amp; 80 °C • sasaran ${TEMP_SETS.length} set: 30–80 °C) untuk melihat lengkung menaik <strong>Graf Keterlarutan melawan Suhu</strong> dan membuka rumusan pemboleh ubah SPM.<span class="bi-en">Record at least 3 temperature sets (including 30 °C, 50 °C &amp; 80 °C • target ${TEMP_SETS.length} sets: 30–80 °C) to see the upward curve on the <strong>Solubility vs Temperature Graph</strong> and unlock the SPM variables summary.</span>
           </div>
         `;
 
       resultsSlot.innerHTML = `
         <div class="st3d-results-grid">
           <div class="st3d-summary-box">
-            <strong style="color:#6ee7b7;font-size:0.9rem;">📋 Jadual Keputusan Keterlarutan KNO₃ (${recCount}/${TEMP_SETS.length} Suhu)</strong>
+            <strong style="color:#6ee7b7;font-size:0.9rem;">📋 Jadual Keputusan Keterlarutan KNO₃ (${recCount}/${TEMP_SETS.length} Suhu)<span class="bi-en">KNO₃ Solubility Results Table (${recCount}/${TEMP_SETS.length} Temperatures)</span></strong>
             <table class="st3d-table">
               <thead>
                 <tr>
-                  <th>Suhu Air (°C)</th>
-                  <th>Isi Padu Air</th>
-                  <th>Jisim Maksimum KNO₃ Terlarut</th>
-                  <th>Keterlarutan (g / 100 cm³)</th>
+                  <th>Suhu Air (°C)<span class="bi-en">Water Temp (°C)</span></th>
+                  <th>Isi Padu Air<span class="bi-en">Water Volume</span></th>
+                  <th>Jisim Maksimum KNO₃ Terlarut<span class="bi-en">Max Mass of KNO₃ Dissolved</span></th>
+                  <th>Keterlarutan<span class="bi-en">Solubility</span> (g / 100 cm³)</th>
                 </tr>
               </thead>
               <tbody>${rows}</tbody>
@@ -871,7 +871,7 @@
           </div>
 
           <div class="st3d-summary-box">
-            <strong style="color:#7dd3fc;font-size:0.9rem;display:block;margin-bottom:8px;">📈 Graf Keterlarutan KNO₃ melawan Suhu (°C)</strong>
+            <strong style="color:#7dd3fc;font-size:0.9rem;display:block;margin-bottom:8px;">📈 Graf Keterlarutan KNO₃ melawan Suhu (°C)<span class="bi-en">Graph of KNO₃ Solubility against Temperature (°C)</span></strong>
             ${buildSolubilityGraphSVG(state.recorded)}
           </div>
         </div>
@@ -922,8 +922,8 @@
           pourStream.visible = false;
           state.feedback = {
             kind: "info",
-            title: "50.0 cm³ Air Suling Dituang ke dalam Bikar",
-            text: `Isi padu air suling ditetapkan malar pada 50.0 cm³ (pemboleh ubah dimalarkan). Sila nyalakan penunu Bunsen untuk memanaskan air sehingga ${state.targetTemp.toFixed(1)} °C.`
+            title: "50.0 cm³ Air Suling Dituang ke dalam Bikar<span class=\"bi-en\">50.0 cm³ of Distilled Water Poured into the Beaker</span>",
+            text: `Isi padu air suling ditetapkan malar pada 50.0 cm³ (pemboleh ubah dimalarkan). Sila nyalakan penunu Bunsen untuk memanaskan air sehingga ${state.targetTemp.toFixed(1)} °C.<span class="bi-en">Volume of distilled water is kept constant at 50.0 cm³ (constant variable). Please light the Bunsen burner to heat the water to ${state.targetTemp.toFixed(1)} °C.</span>`
           };
           renderUI();
         }
@@ -943,15 +943,15 @@
           thermometer.setTemperature(state.currentTemp);
           burner.setLit(false);
           autoHand.pulse(burner.group, 1.0);
-          thermoSign.setText("TERMOMETER", `${state.currentTemp.toFixed(1)} °C (Tercapai!)`, "#34d399");
-          beakerSign.setText("BIKAR KETERLARUTAN", `Air ${state.currentTemp.toFixed(1)} °C • Tambah KNO₃`, "#fbbf24");
+          thermoSign.setText("TERMOMETER / THERMOMETER", `${state.currentTemp.toFixed(1)} °C (Tercapai / Reached!)`, "#34d399");
+          beakerSign.setText("BIKAR KETERLARUTAN / SOLUBILITY BEAKER", `Air / Water ${state.currentTemp.toFixed(1)} °C • Tambah / Add KNO₃`, "#fbbf24");
           state.step = 3;
           spatula.setHighlight(true);
           setCameraPreset("overview");
           state.feedback = {
             kind: "success",
-            title: `Suhu ${state.targetTemp.toFixed(1)} °C Tercapai! Penunu Bunsen Dipadamkan.`,
-            text: "Langkah 2: Klik Spatula 3D atau butang '+2.0 g (1 Spatula)' untuk menambah pepejal KNO₃, kemudian kacau dengan rod kaca sehingga hablur putih kekal tidak terlarut (tepu)."
+            title: `Suhu ${state.targetTemp.toFixed(1)} °C Tercapai! Penunu Bunsen Dipadamkan.<span class="bi-en">Temperature ${state.targetTemp.toFixed(1)} °C Reached! Bunsen Burner Turned Off.</span>`,
+            text: "Langkah 2: Klik Spatula 3D atau butang '+2.0 g (1 Spatula)' untuk menambah pepejal KNO₃, kemudian kacau dengan rod kaca sehingga hablur putih kekal tidak terlarut (tepu).<span class=\"bi-en\">Step 2: Click the 3D Spatula or the '+2.0 g (1 Spatula)' button to add solid KNO₃, then stir with the glass rod until white crystals remain undissolved (saturated).</span>"
           };
           renderUI();
         }
@@ -1077,7 +1077,7 @@
       }
 
       // 7. HUD suhu langsung
-      hudK.textContent = state.step === 2 ? "MEMANASKAN AIR" : (state.saturated ? "LARUTAN TEPU" : "BACAAN TERMOMETER");
+      hudK.textContent = state.step === 2 ? "MEMANASKAN AIR / HEATING WATER" : (state.saturated ? "LARUTAN TEPU / SATURATED SOLUTION" : "BACAAN TERMOMETER / THERMOMETER READING");
       hudV.textContent = `${state.currentTemp.toFixed(1)} °C`;
 
       // 8. Pratetap kamera licin

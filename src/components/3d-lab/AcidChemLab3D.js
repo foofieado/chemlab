@@ -20,32 +20,47 @@
     base: {
       id: "base",
       code: "Tindak Balas 1",
+      codeEn: "Reaction 1",
       title: "Asid + Bes (20.0 cm³ H₂SO₄ 1.0 mol dm⁻³ + Serbuk CuO)",
+      titleEn: "Acid + Base (20.0 cm³ 1.0 mol dm⁻³ H₂SO₄ + CuO Powder)",
       generalEq: "Asid + Bes → Garam + Air",
+      generalEqEn: "Acid + Base → Salt + Water",
       chemEq: "H₂SO₄(ak) + CuO(p) → CuSO₄(ak) + H₂O(ce)",
       ionicEq: "2H⁺(ak) + CuO(p) → Cu²⁺(ak) + H₂O(ce)",
       obs: "Serbuk hitam CuO melarut dalam 20.0 cm³ H₂SO₄ 1.0 mol dm⁻³ panas membentuk larutan biru. Selepas dituras, baki hitam CuO tertinggal pada kertas turas dan hasil turasan ialah larutan biru jernih kuprum(II) sulfat, CuSO₄(ak).",
-      gasTest: "Tiada gas dibebaskan (tindak balas peneutralan)."
+      obsEn: "Black CuO powder dissolves in warm 20.0 cm³ 1.0 mol dm⁻³ H₂SO₄ to form a blue solution. After filtration, black CuO residue remains on the filter paper and the filtrate is a clear blue copper(II) sulphate solution, CuSO₄(aq).",
+      gasTest: "Tiada gas dibebaskan (tindak balas peneutralan).",
+      gasTestEn: "No gas released (neutralisation reaction)."
     },
     metal: {
       id: "metal",
       code: "Tindak Balas 2",
+      codeEn: "Reaction 2",
       title: "Asid + Logam Reaktif (HCl 2.0 mol dm⁻³ + Serbuk/Pita Zn)",
+      titleEn: "Acid + Reactive Metal (2.0 mol dm⁻³ HCl + Zn Powder/Ribbon)",
       generalEq: "Asid + Logam Reaktif → Garam + Gas Hidrogen",
+      generalEqEn: "Acid + Reactive Metal → Salt + Hydrogen Gas",
       chemEq: "2HCl(ak) + Zn(p) → ZnCl₂(ak) + H₂(g)",
       ionicEq: "2H⁺(ak) + Zn(p) → Zn²⁺(ak) + H₂(g)",
       obs: "Pembuakan gas tidak berwarna berlaku dengan cergas dan serbuk/pita zink melarut dalam HCl 2.0 mol dm⁻³. Apabila kayu uji menyala didekatkan ke mulut tabung uji, bunyi 'pop' terhasil.",
-      gasTest: "Kayu uji menyala menghasilkan bunyi 'pop' → mengesahkan kehadiran gas hidrogen (H₂)."
+      obsEn: "Vigorous effervescence of a colourless gas occurs and the zinc powder/ribbon dissolves in 2.0 mol dm⁻³ HCl. When a burning wooden splinter is placed near the mouth of the test tube, a 'pop' sound is produced.",
+      gasTest: "Kayu uji menyala menghasilkan bunyi 'pop' → mengesahkan kehadiran gas hidrogen (H₂).",
+      gasTestEn: "Burning wooden splinter produces a 'pop' sound → confirms the presence of hydrogen gas (H₂)."
     },
     carbonate: {
       id: "carbonate",
       code: "Tindak Balas 3",
+      codeEn: "Reaction 3",
       title: "Asid + Karbonat Logam (5.0 cm³ HNO₃ 2.0 mol dm⁻³ + Serpihan Marmar CaCO₃)",
+      titleEn: "Acid + Metal Carbonate (5.0 cm³ 2.0 mol dm⁻³ HNO₃ + CaCO₃ Marble Chips)",
       generalEq: "Asid + Karbonat Logam → Garam + Air + Gas Karbon Dioksida",
+      generalEqEn: "Acid + Metal Carbonate → Salt + Water + Carbon Dioxide Gas",
       chemEq: "2HNO₃(ak) + CaCO₃(p) → Ca(NO₃)₂(ak) + H₂O(ce) + CO₂(g)",
       ionicEq: "2H⁺(ak) + CaCO₃(p) → Ca²⁺(ak) + H₂O(ce) + CO₂(g)",
       obs: "Pembuakan gas cergas berlaku apabila serpihan marmar CaCO₃ ditambah ke dalam 5.0 cm³ HNO₃ 2.0 mol dm⁻³. Gas yang dialirkan melalui salur penghantar mengeruhkan air kapur jernih.",
-      gasTest: "Air kapur menjadi keruh (mendakan putih CaCO₃) → mengesahkan gas karbon dioksida (CO₂)."
+      obsEn: "Vigorous effervescence occurs when CaCO₃ marble chips are added to 5.0 cm³ 2.0 mol dm⁻³ HNO₃. The gas passed through the delivery tube turns clear limewater cloudy/chalky.",
+      gasTest: "Air kapur menjadi keruh (mendakan putih CaCO₃) → mengesahkan gas karbon dioksida (CO₂).",
+      gasTestEn: "Limewater turns chalky/cloudy (white CaCO₃ precipitate) → confirms carbon dioxide gas (CO₂)."
     }
   };
 
@@ -158,7 +173,7 @@
   function mountAcidChemLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="ac3-shell"><div class="ac3-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="ac3-shell"><div class="ac3-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -175,8 +190,8 @@
       completed: { base: false, metal: false, carbonate: false },
       feedback: {
         kind: "info",
-        title: "Tindak Balas 1 (Asid + Bes): Panaskan 20.0 cm³ H₂SO₄ 1.0 mol dm⁻³",
-        text: "Nyalakan penunu Bunsen untuk memanaskan perlahan 20.0 cm³ asid sulfurik (H₂SO₄) 1.0 mol dm⁻³ di dalam bikar."
+        title: "Tindak Balas 1 (Asid + Bes): Panaskan 20.0 cm³ H₂SO₄ 1.0 mol dm⁻³<span class=\"bi-en\">Reaction 1 (Acid + Base): Warm 20.0 cm³ 1.0 mol dm⁻³ H₂SO₄</span>",
+        text: "Nyalakan penunu Bunsen untuk memanaskan perlahan 20.0 cm³ asid sulfurik (H₂SO₄) 1.0 mol dm⁻³ di dalam bikar.<span class=\"bi-en\">Light the Bunsen burner to gently warm 20.0 cm³ of 1.0 mol dm⁻³ sulphuric acid (H₂SO₄) in the beaker.</span>"
       }
     };
 
@@ -184,12 +199,12 @@
       <div class="ac3-shell">
         <div class="ac3-head">
           <div>
-            <span class="ac3-pill">Aktiviti Wajib 6.4 • T4 Bab 6 • Simulasi 3D (SP 6.4.1)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Sifat Kimia Asid (3 Tindak Balas Utama KSSM)</h3>
+            <span class="ac3-pill">Aktiviti Wajib 6.4 • T4 Bab 6 • Simulasi 3D (SP 6.4.1) <em class="bi-en-inline">Compulsory Activity 6.4 • F4 Ch. 6</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Sifat Kimia Asid (3 Tindak Balas Utama KSSM)<span class="bi-en">Chemical Properties of Acids (3 Core KSSM Reactions)</span></h3>
           </div>
           <div class="ac3-cam-bar">
-            <button type="button" class="ac3-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="ac3-cam-btn" data-cam="focus">🧪 Zum Tindak Balas</button>
+            <button type="button" class="ac3-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="ac3-cam-btn" data-cam="focus">🧪 Zum Tindak Balas <em class="bi-en-inline">Zoom Reaction</em></button>
           </div>
         </div>
 
@@ -198,20 +213,20 @@
         <div class="ac3-grid">
           <div class="ac3-stage" id="ac3StageWrap">
             <div class="ac3-badge-left" id="ac3LeftBadge"></div>
-            <div class="ac3-pop-banner" id="ac3PopBanner">💥 BUNYI 'POP!' — Gas Hidrogen (H₂) Disahkan!</div>
+            <div class="ac3-pop-banner" id="ac3PopBanner">💥 BUNYI 'POP!' — Gas Hidrogen (H₂) Disahkan! <em class="bi-en-inline">'POP!' Sound — Hydrogen Gas (H₂) Confirmed!</em></div>
             <div class="ac3-hud">
-              <div style="font-size:0.62rem;color:#fda4af;font-weight:800;" id="ac3HudK">TINDAK BALAS ASID</div>
-              <div id="ac3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">Asid + Bes (CuO)</div>
+              <div style="font-size:0.62rem;color:#fda4af;font-weight:800;" id="ac3HudK">TINDAK BALAS ASID / ACID REACTION</div>
+              <div id="ac3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">Asid + Bes / Acid + Base (CuO)</div>
             </div>
-            <div class="ac3-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Lengkapkan ketiga-tiga tindak balas asid (Bes, Logam &amp; Karbonat Logam)</div>
+            <div class="ac3-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Lengkapkan ketiga-tiga tindak balas asid (Bes, Logam &amp; Karbonat Logam) <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Complete all three acid reactions (Base, Metal &amp; Metal Carbonate)</em></div>
           </div>
 
           <div class="ac3-panel">
             <div id="ac3FeedbackSlot"></div>
             <div class="ac3-card" id="ac3ActionCard"></div>
             <div class="ac3-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula tindak balas semasa</span>
-              <button type="button" id="ac3ResetBtn" class="ac3-btn ac3-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula tindak balas semasa <em class="bi-en-inline">Reset current reaction</em></span>
+              <button type="button" id="ac3ResetBtn" class="ac3-btn ac3-btn-ghost">🔄 <span>Set Semula <em class="bi-en-inline">Reset</em></span></button>
             </div>
           </div>
         </div>
@@ -404,35 +419,35 @@
     scene.add(groupR3);
 
     // ======================== 3D LABELS (APP.createLabelSign) ========================
-    const beaker1Sign = APP.createLabelSign("BIKAR TINDAK BALAS", "20.0 cm³ H₂SO₄ 1.0 M + CuO", {
+    const beaker1Sign = APP.createLabelSign("BIKAR / BEAKER", "20.0 cm³ H₂SO₄ 1.0 M + CuO", {
       width: 1.56, height: 0.38, borderColor: "#f97316"
     });
     beaker1Sign.mesh.position.set(-1.35, 0.22, 1.28);
     beaker1Sign.mesh.rotation.x = -0.34;
     groupR1.add(beaker1Sign.mesh);
 
-    const filtSign = APP.createLabelSign("STESEN PENURASAN", "Baki CuO • Turasan CuSO₄", {
+    const filtSign = APP.createLabelSign("PENURASAN / FILTRATION", "Baki/Residue CuO • CuSO₄", {
       width: 1.52, height: 0.38, borderColor: "#38bdf8"
     });
     filtSign.mesh.position.set(1.45, 0.22, 1.28);
     filtSign.mesh.rotation.x = -0.34;
     groupR1.add(filtSign.mesh);
 
-    const znTubeSign = APP.createLabelSign("TABUNG UJI: HCl + Zn", "HCl 2.0 M + Serbuk/Pita Zn", {
+    const znTubeSign = APP.createLabelSign("TABUNG / TUBE: HCl + Zn", "HCl 2.0 M + Zn", {
       width: 1.60, height: 0.38, borderColor: "#fb7185"
     });
     znTubeSign.mesh.position.set(0.0, 0.22, 1.18);
     znTubeSign.mesh.rotation.x = -0.34;
     groupR2.add(znTubeSign.mesh);
 
-    const carbSign = APP.createLabelSign("TABUNG TINDAK BALAS", "5.0 cm³ HNO₃ 2.0 M + CaCO₃", {
+    const carbSign = APP.createLabelSign("TINDAK BALAS / REACTION", "5.0 cm³ HNO₃ 2.0 M + CaCO₃", {
       width: 1.56, height: 0.38, borderColor: "#fbbf24"
     });
     carbSign.mesh.position.set(-1.15, 0.22, 1.18);
     carbSign.mesh.rotation.x = -0.34;
     groupR3.add(carbSign.mesh);
 
-    const lime3Sign = APP.createLabelSign("AIR KAPUR Ca(OH)₂", "Jernih (Sedia Uji CO₂)", {
+    const lime3Sign = APP.createLabelSign("AIR KAPUR / LIMEWATER", "Jernih / Clear Ca(OH)₂", {
       width: 1.48, height: 0.38, borderColor: "#38bdf8"
     });
     lime3Sign.mesh.position.set(1.25, 0.22, 1.18);
@@ -570,29 +585,29 @@
       delivTargetZ = 0.0;
       delivery3.group.position.set(0, 1.72, 0.0);
 
-      beaker1Sign.setText("BIKAR TINDAK BALAS", "20.0 cm³ H₂SO₄ 1.0 M + CuO", "#f97316");
-      filtSign.setText("STESEN PENURASAN", "Baki CuO • Turasan CuSO₄", "#38bdf8");
-      znTubeSign.setText("TABUNG UJI: HCl + Zn", "HCl 2.0 M + Serbuk/Pita Zn", "#fb7185");
-      lime3Sign.setText("AIR KAPUR Ca(OH)₂", "Jernih (Sedia Uji CO₂)", "#38bdf8");
+      beaker1Sign.setText("BIKAR / BEAKER", "20.0 cm³ H₂SO₄ 1.0 M + CuO", "#f97316");
+      filtSign.setText("PENURASAN / FILTRATION", "Baki/Residue CuO • CuSO₄", "#38bdf8");
+      znTubeSign.setText("TABUNG / TUBE: HCl + Zn", "HCl 2.0 M + Zn", "#fb7185");
+      lime3Sign.setText("AIR KAPUR / LIMEWATER", "Jernih / Clear Ca(OH)₂", "#38bdf8");
       setCameraPreset("overview");
 
       if (state.mode === "base") {
         state.feedback = {
           kind: "info",
-          title: "Tindak Balas 1 (Asid + Bes): Panaskan 20.0 cm³ H₂SO₄ 1.0 mol dm⁻³",
-          text: "Panaskan perlahan 20.0 cm³ asid sulfurik (H₂SO₄) 1.0 mol dm⁻³, kemudian tambah serbuk hitam CuO berlebihan dan turas ke dalam kelalang kon untuk mendapatkan hasil turasan biru CuSO₄."
+          title: `Tindak Balas 1 (Asid + Bes): Panaskan 20.0 cm³ H₂SO₄ 1.0 mol dm⁻³<span class="bi-en">Reaction 1 (Acid + Base): Warm 20.0 cm³ 1.0 mol dm⁻³ H₂SO₄</span>`,
+          text: `Panaskan perlahan 20.0 cm³ asid sulfurik (H₂SO₄) 1.0 mol dm⁻³, kemudian tambah serbuk hitam CuO berlebihan dan turas ke dalam kelalang kon untuk mendapatkan hasil turasan biru CuSO₄.<span class="bi-en">Gently warm 20.0 cm³ of 1.0 mol dm⁻³ sulphuric acid (H₂SO₄), then add excess black CuO powder and filter into the conical flask to obtain blue CuSO₄ filtrate.</span>`
         };
       } else if (state.mode === "metal") {
         state.feedback = {
           kind: "info",
-          title: "Tindak Balas 2 (Asid + Logam Reaktif): HCl 2.0 mol dm⁻³ + Serbuk/Pita Zn",
-          text: "Masukkan serbuk/pita zink (Zn) ke dalam tabung uji berisi HCl 2.0 mol dm⁻³, kemudian uji gas yang terbebas menggunakan kayu uji menyala."
+          title: `Tindak Balas 2 (Asid + Logam Reaktif): HCl 2.0 mol dm⁻³ + Serbuk/Pita Zn<span class="bi-en">Reaction 2 (Acid + Reactive Metal): 2.0 mol dm⁻³ HCl + Zn Powder/Ribbon</span>`,
+          text: `Masukkan serbuk/pita zink (Zn) ke dalam tabung uji berisi HCl 2.0 mol dm⁻³, kemudian uji gas yang terbebas menggunakan kayu uji menyala.<span class="bi-en">Add zinc (Zn) powder/ribbon into the test tube containing 2.0 mol dm⁻³ HCl, then test the released gas using a burning wooden splinter.</span>`
         };
       } else {
         state.feedback = {
           kind: "info",
-          title: "Tindak Balas 3 (Asid + Karbonat Logam): 5.0 cm³ HNO₃ 2.0 mol dm⁻³ + Serpihan Marmar CaCO₃",
-          text: "Masukkan serpihan marmar kalsium karbonat (CaCO₃) ke dalam 5.0 cm³ asid nitrik (HNO₃) 2.0 mol dm⁻³ dan alirkan gas terbebas ke dalam air kapur jernih."
+          title: `Tindak Balas 3 (Asid + Karbonat Logam): 5.0 cm³ HNO₃ 2.0 mol dm⁻³ + Serpihan Marmar CaCO₃<span class="bi-en">Reaction 3 (Acid + Metal Carbonate): 5.0 cm³ 2.0 mol dm⁻³ HNO₃ + CaCO₃ Marble Chips</span>`,
+          text: `Masukkan serpihan marmar kalsium karbonat (CaCO₃) ke dalam 5.0 cm³ asid nitrik (HNO₃) 2.0 mol dm⁻³ dan alirkan gas terbebas ke dalam air kapur jernih.<span class="bi-en">Add calcium carbonate (CaCO₃) marble chips into 5.0 cm³ of 2.0 mol dm⁻³ nitric acid (HNO₃) and channel the released gas into clear limewater.</span>`
         };
       }
       renderUI();
@@ -607,26 +622,26 @@
         if (state.step === 0) {
           burner1.setLit(true);
           autoHand.pulse(burner1.group, 1.15);
-          state.feedback = { kind: "warn", title: "Langkah 1: Memanaskan Perlahan 20.0 cm³ H₂SO₄ 1.0 mol dm⁻³...", text: "Pemanasan meningkatkan kadar tindak balas antara 20.0 cm³ H₂SO₄ 1.0 mol dm⁻³ dan serbuk CuO." };
+          state.feedback = { kind: "warn", title: `Langkah 1: Memanaskan Perlahan 20.0 cm³ H₂SO₄ 1.0 mol dm⁻³...<span class="bi-en">Step 1: Gently Warming 20.0 cm³ 1.0 mol dm⁻³ H₂SO₄...</span>`, text: `Pemanasan meningkatkan kadar tindak balas antara 20.0 cm³ H₂SO₄ 1.0 mol dm⁻³ dan serbuk CuO.<span class="bi-en">Heating increases the rate of reaction between 20.0 cm³ of 1.0 mol dm⁻³ H₂SO₄ and CuO powder.</span>` };
         } else if (state.step === 1) {
           burner1.setLit(false);
           autoHand.pulse(burner1.group, 0.7);
-          state.feedback = { kind: "info", title: "Langkah 2: Menambah Serbuk Hitam CuO Berlebihan & Mengacau...", text: "Serbuk hitam CuO bertindak balas dengan H₂SO₄ membentuk larutan biru CuSO₄ sehingga semua asid telah bertindak balas lengkap." };
+          state.feedback = { kind: "info", title: `Langkah 2: Menambah Serbuk Hitam CuO Berlebihan & Mengacau...<span class="bi-en">Step 2: Adding Excess Black CuO Powder & Stirring...</span>`, text: `Serbuk hitam CuO bertindak balas dengan H₂SO₄ membentuk larutan biru CuSO₄ sehingga semua asid telah bertindak balas lengkap.<span class="bi-en">Black CuO powder reacts with H₂SO₄ to form blue CuSO₄ solution until all the acid has reacted completely.</span>` };
         } else if (state.step === 2) {
           rod1.group.visible = false;
           setCameraPreset("overview");
-          state.feedback = { kind: "info", title: "Langkah 3: Menuras Campuran melalui Kertas Turas...", text: "Mengasingkan baki serbuk hitam CuO berlebihan daripada hasil turasan biru jernih CuSO₄(ak)." };
+          state.feedback = { kind: "info", title: `Langkah 3: Menuras Campuran melalui Kertas Turas...<span class="bi-en">Step 3: Filtering the Mixture through Filter Paper...</span>`, text: `Mengasingkan baki serbuk hitam CuO berlebihan daripada hasil turasan biru jernih CuSO₄(ak).<span class="bi-en">Separating the excess black CuO powder residue from the clear blue CuSO₄(aq) filtrate.</span>` };
         }
       } else if (state.mode === "metal") {
         if (state.step === 0) {
           znRibbon.visible = true;
-          state.feedback = { kind: "warn", title: "Langkah 1: Memasukkan Serbuk/Pita Zink (Zn) ke dalam HCl 2.0 mol dm⁻³...", text: "Pembuakan gas hidrogen (H₂) berlaku dengan cergas!" };
+          state.feedback = { kind: "warn", title: `Langkah 1: Memasukkan Serbuk/Pita Zink (Zn) ke dalam HCl 2.0 mol dm⁻³...<span class="bi-en">Step 1: Adding Zinc (Zn) Powder/Ribbon into 2.0 mol dm⁻³ HCl...</span>`, text: `Pembuakan gas hidrogen (H₂) berlaku dengan cergas!<span class="bi-en">Vigorous effervescence of hydrogen gas (H₂) occurs!</span>` };
         } else if (state.step === 1) {
           splint2.group.visible = true;
           splint2.group.position.copy(splintHome);
           splint2.setMode("burning");
           setCameraPreset("focus");
-          state.feedback = { kind: "warn", title: "Langkah 2: Menguji Gas dengan Kayu Uji Menyala...", text: "Mendekatkan kayu uji menyala ke mulut tabung uji..." };
+          state.feedback = { kind: "warn", title: `Langkah 2: Menguji Gas dengan Kayu Uji Menyala...<span class="bi-en">Step 2: Testing Gas with a Burning Wooden Splinter...</span>`, text: `Mendekatkan kayu uji menyala ke mulut tabung uji...<span class="bi-en">Placing a burning wooden splinter near the mouth of the test tube...</span>` };
         }
       } else if (state.mode === "carbonate") {
         if (state.step === 0) {
@@ -634,10 +649,10 @@
           delivTargetY = 0.0;
           delivTargetZ = 0.0;
           autoHand.pulse(delivery3.group, 1.15);
-          state.feedback = { kind: "warn", title: "Langkah 1: Menambah Serpihan Marmar CaCO₃ & Memasang Salur Penghantar...", text: "Pembuakan gas CO₂ berlaku dengan cergas dalam 5.0 cm³ HNO₃ 2.0 mol dm⁻³ dan dialirkan melalui salur penghantar!" };
+          state.feedback = { kind: "warn", title: `Langkah 1: Menambah Serpihan Marmar CaCO₃ & Memasang Salur Penghantar...<span class="bi-en">Step 1: Adding CaCO₃ Marble Chips & Fitting Delivery Tube...</span>`, text: `Pembuakan gas CO₂ berlaku dengan cergas dalam 5.0 cm³ HNO₃ 2.0 mol dm⁻³ dan dialirkan melalui salur penghantar!<span class="bi-en">Vigorous effervescence of CO₂ gas occurs in 5.0 cm³ 2.0 mol dm⁻³ HNO₃ and is channelled through the delivery tube!</span>` };
         } else if (state.step === 1) {
           setCameraPreset("focus");
-          state.feedback = { kind: "info", title: "Langkah 2: Mengalirkan Gas ke dalam Air Kapur...", text: "Perhatikan gelembung gas CO₂ menukarkan air kapur jernih menjadi keruh!" };
+          state.feedback = { kind: "info", title: `Langkah 2: Mengalirkan Gas ke dalam Air Kapur...<span class="bi-en">Step 2: Bubbling Gas into Limewater...</span>`, text: `Perhatikan gelembung gas CO₂ menukarkan air kapur jernih menjadi keruh!<span class="bi-en">Observe CO₂ gas bubbles turning the clear limewater chalky/cloudy!</span>` };
         }
       }
       renderUI();
@@ -649,12 +664,12 @@
       const doneCount = ["base", "metal", "carbonate"].filter((k) => state.completed[k]).length;
 
       modeBar.innerHTML = [
-        { k: "base", ico: "🔵", short: "Asid + Bes", sub: "20 cm³ H₂SO₄ 1.0 M + CuO" },
-        { k: "metal", ico: "💥", short: "Asid + Logam", sub: "HCl 2.0 M + Zn (Pop!)" },
-        { k: "carbonate", ico: "🫧", short: "Asid + Karbonat", sub: "5 cm³ HNO₃ 2.0 M + CaCO₃" }
+        { k: "base", ico: "🔵", short: "Asid + Bes", shortEn: "Acid + Base", sub: "20 cm³ H₂SO₄ 1.0 M + CuO" },
+        { k: "metal", ico: "💥", short: "Asid + Logam", shortEn: "Acid + Metal", sub: "HCl 2.0 M + Zn (Pop!)" },
+        { k: "carbonate", ico: "🫧", short: "Asid + Karbonat", shortEn: "Acid + Carbonate", sub: "5 cm³ HNO₃ 2.0 M + CaCO₃" }
       ].map((m) => `
         <button type="button" class="ac3-mode-btn ${state.mode === m.k ? "active" : ""} ${state.completed[m.k] ? "done" : ""}" data-m="${m.k}">
-          <span>${m.ico} ${m.short} ${state.completed[m.k] ? "✅" : ""}</span>
+          <span>${m.ico} ${m.short} <em class="bi-en-inline">${m.shortEn}</em> ${state.completed[m.k] ? "✅" : ""}</span>
           <span class="ac3-mode-sub">${m.sub}</span>
         </button>
       `).join("");
@@ -664,8 +679,8 @@
       });
 
       leftBadge.innerHTML = `
-        <div style="font-weight:800;color:#f8fafc;">${rxn.code}: ${rxn.title}</div>
-        <div style="font-size:0.67rem;color:#7dd3fc;">${rxn.generalEq}</div>
+        <div style="font-weight:800;color:#f8fafc;">${rxn.code}: ${rxn.title}<span class="bi-en">${rxn.codeEn}: ${rxn.titleEn}</span></div>
+        <div style="font-size:0.67rem;color:#7dd3fc;">${rxn.generalEq} <em class="bi-en-inline">${rxn.generalEqEn}</em></div>
       `;
 
       feedbackSlot.innerHTML = `
@@ -683,28 +698,28 @@
         isFinished = state.step >= 3;
         btnsHtml = `
           <button type="button" id="ac3ActBtn" class="ac3-btn ${state.step === 0 ? "ac3-btn-flame" : (state.step === 1 ? "ac3-btn-blue" : "ac3-btn-primary")}" ${busy || isFinished ? "disabled" : ""}>
-            ${state.step === 0 ? "🔥 Langkah 1: Panaskan Perlahan 20.0 cm³ H₂SO₄ 1.0 mol dm⁻³"
-              : state.step === 1 ? "🥄 Langkah 2: Tambah Serbuk Hitam CuO Berlebihan & Kacau"
-              : state.step === 2 ? "🧪 Langkah 3: Turas Campuran untuk Hasil Turasan Biru CuSO₄"
-              : "✅ Tindak Balas 1 Selesai!"}
+            <span>${state.step === 0 ? '🔥 Langkah 1: Panaskan Perlahan 20.0 cm³ H₂SO₄ 1.0 mol dm⁻³ <em class="bi-en-inline">Step 1: Gently Warm 20.0 cm³ 1.0 mol dm⁻³ H₂SO₄</em>'
+              : state.step === 1 ? '🥄 Langkah 2: Tambah Serbuk Hitam CuO Berlebihan &amp; Kacau <em class="bi-en-inline">Step 2: Add Excess Black CuO Powder &amp; Stir</em>'
+              : state.step === 2 ? '🧪 Langkah 3: Turas Campuran untuk Hasil Turasan Biru CuSO₄ <em class="bi-en-inline">Step 3: Filter Mixture for Blue CuSO₄ Filtrate</em>'
+              : '✅ Tindak Balas 1 Selesai! <em class="bi-en-inline">Reaction 1 Complete!</em>'}</span>
           </button>
         `;
       } else if (state.mode === "metal") {
         isFinished = state.step >= 2;
         btnsHtml = `
           <button type="button" id="ac3ActBtn" class="ac3-btn ${state.step === 0 ? "ac3-btn-blue" : "ac3-btn-rose"}" ${busy || isFinished ? "disabled" : ""}>
-            ${state.step === 0 ? "⚙️ Langkah 1: Masukkan Serbuk/Pita Zink (Zn) ke dalam HCl 2.0 mol dm⁻³"
-              : state.step === 1 ? "🔥 Langkah 2: Dekatkan Kayu Uji Menyala ke Mulut Tabung Uji"
-              : "✅ Tindak Balas 2 Selesai (Bunyi 'Pop!')"}
+            <span>${state.step === 0 ? '⚙️ Langkah 1: Masukkan Serbuk/Pita Zink (Zn) ke dalam HCl 2.0 mol dm⁻³ <em class="bi-en-inline">Step 1: Add Zinc (Zn) Powder/Ribbon into 2.0 mol dm⁻³ HCl</em>'
+              : state.step === 1 ? '🔥 Langkah 2: Dekatkan Kayu Uji Menyala ke Mulut Tabung Uji <em class="bi-en-inline">Step 2: Place Burning Wooden Splinter at Test Tube Mouth</em>'
+              : "✅ Tindak Balas 2 Selesai (Bunyi 'Pop!') <em class=\"bi-en-inline\">Reaction 2 Complete ('Pop!' Sound)</em>"}</span>
           </button>
         `;
       } else {
         isFinished = state.step >= 2;
         btnsHtml = `
           <button type="button" id="ac3ActBtn" class="ac3-btn ${state.step === 0 ? "ac3-btn-blue" : "ac3-btn-primary"}" ${busy || isFinished ? "disabled" : ""}>
-            ${state.step === 0 ? "🥄 Langkah 1: Tambah Serpihan Marmar CaCO₃ ke 5.0 cm³ HNO₃ 2.0 mol dm⁻³"
-              : state.step === 1 ? "🫧 Langkah 2: Alirkan Gas CO₂ ke dalam Air Kapur"
-              : "✅ Tindak Balas 3 Selesai (Air Kapur Keruh!)"}
+            <span>${state.step === 0 ? '🥄 Langkah 1: Tambah Serpihan Marmar CaCO₃ ke 5.0 cm³ HNO₃ 2.0 mol dm⁻³ <em class="bi-en-inline">Step 1: Add CaCO₃ Marble Chips to 5.0 cm³ 2.0 mol dm⁻³ HNO₃</em>'
+              : state.step === 1 ? '🫧 Langkah 2: Alirkan Gas CO₂ ke dalam Air Kapur <em class="bi-en-inline">Step 2: Bubble CO₂ Gas into Limewater</em>'
+              : '✅ Tindak Balas 3 Selesai (Air Kapur Keruh!) <em class="bi-en-inline">Reaction 3 Complete (Limewater Cloudy!)</em>'}</span>
           </button>
         `;
       }
@@ -712,17 +727,17 @@
       const nextKey = ["base", "metal", "carbonate"].find((k) => !state.completed[k]);
 
       actionCard.innerHTML = `
-        <h4>${rxn.title}</h4>
-        <p><strong>Persamaan Am:</strong> ${rxn.generalEq}</p>
+        <h4>${rxn.title}<span class="bi-en">${rxn.titleEn}</span></h4>
+        <p><strong>Persamaan Am <em class="bi-en-inline">General Equation</em>:</strong> ${rxn.generalEq}<span class="bi-en">${rxn.generalEqEn}</span></p>
         <div class="ac3-btn-stack">
           ${btnsHtml}
-          ${isFinished && nextKey ? `<button type="button" id="ac3NextMode" class="ac3-btn ac3-btn-blue">➡️ Jalankan ${REACTIONS[nextKey].code}: ${REACTIONS[nextKey].title}</button>` : ""}
+          ${isFinished && nextKey ? `<button type="button" id="ac3NextMode" class="ac3-btn ac3-btn-blue"><span>➡️ Jalankan ${REACTIONS[nextKey].code}: ${REACTIONS[nextKey].title} <em class="bi-en-inline">Run ${REACTIONS[nextKey].codeEn}</em></span></button>` : ""}
         </div>
         ${isFinished ? `
           <div class="ac3-eq-box">
-            <div><strong style="color:#6ee7b7;">Pemerhatian:</strong> ${rxn.obs}</div>
-            <div style="margin-top:4px;"><strong style="color:#7dd3fc;">Persamaan Kimia:</strong> <code>${rxn.chemEq}</code></div>
-            <div><strong style="color:#fde68a;">Persamaan Ion:</strong> <code>${rxn.ionicEq}</code></div>
+            <div><strong style="color:#6ee7b7;">Pemerhatian <em class="bi-en-inline">Observation</em>:</strong> ${rxn.obs}<span class="bi-en">${rxn.obsEn}</span></div>
+            <div style="margin-top:4px;"><strong style="color:#7dd3fc;">Persamaan Kimia <em class="bi-en-inline">Chemical Equation</em>:</strong> <code>${rxn.chemEq}</code></div>
+            <div><strong style="color:#fde68a;">Persamaan Ion <em class="bi-en-inline">Ionic Equation</em>:</strong> <code>${rxn.ionicEq}</code></div>
           </div>
         ` : ""}
       `;
@@ -738,8 +753,8 @@
           const done = !!state.completed[k];
           return `
             <tr style="${done ? "" : "opacity:0.46;"}">
-              <td><strong>${r.title}</strong><br/><span style="font-size:0.67rem;color:#94a3b8;">${r.generalEq}</span></td>
-              <td>${done ? r.gasTest : "<em>Belum diuji</em>"}</td>
+              <td><strong>${r.title}</strong><span class="bi-en">${r.titleEn}</span><span style="font-size:0.67rem;color:#94a3b8;display:block;margin-top:2px;">${r.generalEq} <em class="bi-en-inline">${r.generalEqEn}</em></span></td>
+              <td>${done ? `${r.gasTest}<span class="bi-en">${r.gasTestEn}</span>` : "<em>Belum diuji / Not tested</em>"}</td>
               <td>${done ? `<code>${r.chemEq}</code>` : "<em>—</em>"}</td>
               <td>${done ? `<code>${r.ionicEq}</code>` : "<em>—</em>"}</td>
             </tr>
@@ -748,14 +763,14 @@
 
         summarySlot.innerHTML = `
           <div class="ac3-summary">
-            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan 3 Sifat Kimia Asid — Aktiviti 6.4 (${doneCount}/3 Selesai)</strong>
+            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan 3 Sifat Kimia Asid — Aktiviti 6.4 (${doneCount}/3 Selesai)<span class="bi-en">Summary of 3 Chemical Properties of Acids — Activity 6.4 (${doneCount}/3 Complete)</span></strong>
             <table class="ac3-table">
               <thead>
                 <tr>
-                  <th>Jenis Tindak Balas Asid</th>
-                  <th>Ujian Pengesahan Gas / Hasil</th>
-                  <th>Persamaan Kimia Seimbang</th>
-                  <th>Persamaan Ion</th>
+                  <th>Jenis Tindak Balas Asid<span class="bi-en">Type of Acid Reaction</span></th>
+                  <th>Ujian Pengesahan Gas / Hasil<span class="bi-en">Confirmatory Gas / Product Test</span></th>
+                  <th>Persamaan Kimia Seimbang<span class="bi-en">Balanced Chemical Equation</span></th>
+                  <th>Persamaan Ion<span class="bi-en">Ionic Equation</span></th>
                 </tr>
               </thead>
               <tbody>${rows}</tbody>
@@ -792,7 +807,7 @@
           if (p >= 1) {
             state.animActive = false;
             state.step = 1;
-            state.feedback = { kind: "success", title: "H₂SO₄ Cair Telah Dipanaskan!", text: "Sekarang tambah serbuk hitam CuO berlebihan sambil kacau dengan rod kaca." };
+            state.feedback = { kind: "success", title: `H₂SO₄ Cair Telah Dipanaskan!<span class="bi-en">Dilute H₂SO₄ Has Been Warmed!</span>`, text: `Sekarang tambah serbuk hitam CuO berlebihan sambil kacau dengan rod kaca.<span class="bi-en">Now add excess black CuO powder while stirring with a glass rod.</span>` };
             renderUI();
           }
         } else if (state.step === 1) {
@@ -805,7 +820,7 @@
             rod1.group.position.set(-1.15, topY1 + 0.14, 0.0);
             state.animActive = false;
             state.step = 2;
-            state.feedback = { kind: "success", title: "Larutan Biru CuSO₄ + Baki Hitam CuO Berlebihan Terbentuk!", text: "Klik Langkah 3 untuk menuras campuran dan mendapatkan hasil turasan biru jernih." };
+            state.feedback = { kind: "success", title: `Larutan Biru CuSO₄ + Baki Hitam CuO Berlebihan Terbentuk!<span class="bi-en">Blue CuSO₄ Solution + Excess Black CuO Residue Formed!</span>`, text: `Klik Langkah 3 untuk menuras campuran dan mendapatkan hasil turasan biru jernih.<span class="bi-en">Click Step 3 to filter the mixture and obtain the clear blue filtrate.</span>` };
             renderUI();
           }
         } else if (state.step === 2) {
@@ -844,9 +859,9 @@
             state.animActive = false;
             state.step = 3;
             state.completed.base = true;
-            filtSign.setText("TURASAN BIRU CuSO₄", "Baki Hitam CuO pada Kertas Turas", "#34d399");
+            filtSign.setText("TURASAN / FILTRATE CuSO₄", "Baki/Residue CuO", "#34d399");
             setCameraPreset("focus");
-            state.feedback = { kind: "success", title: "Penurasan Selesai! Hasil Turasan Biru Jernih CuSO₄(ak)", text: REACTIONS.base.obs };
+            state.feedback = { kind: "success", title: `Penurasan Selesai! Hasil Turasan Biru Jernih CuSO₄(ak)<span class="bi-en">Filtration Complete! Clear Blue CuSO₄(aq) Filtrate</span>`, text: `${REACTIONS.base.obs}<span class="bi-en">${REACTIONS.base.obsEn}</span>` };
             renderUI();
           }
         }
@@ -862,7 +877,7 @@
             if (p >= 1) {
               state.animActive = false;
               state.step = 1;
-              state.feedback = { kind: "success", title: "Pembuakan Gas Cergas Berlaku!", text: "Pita zink bertindak balas dengan HCl membebaskan gelembung gas tidak berwarna. Uji gas dengan kayu uji menyala!" };
+              state.feedback = { kind: "success", title: `Pembuakan Gas Cergas Berlaku!<span class="bi-en">Vigorous Effervescence Occurs!</span>`, text: `Pita zink bertindak balas dengan HCl membebaskan gelembung gas tidak berwarna. Uji gas dengan kayu uji menyala!<span class="bi-en">Zinc ribbon reacts with HCl releasing colourless gas bubbles. Test the gas with a burning wooden splinter!</span>` };
               renderUI();
             }
           } else if (state.step === 1) {
@@ -876,8 +891,8 @@
               state.animActive = false;
               state.step = 2;
               state.completed.metal = true;
-              znTubeSign.setText("GAS HIDROGEN (H₂)!", "Bunyi 'POP!' Disahkan", "#34d399");
-              state.feedback = { kind: "success", title: "💥 BUNYI 'POP!' — Gas Hidrogen (H₂) Disahkan!", text: REACTIONS.metal.obs };
+              znTubeSign.setText("GAS HIDROGEN / H₂ GAS!", "Bunyi 'POP!' / 'POP!' Sound", "#34d399");
+              state.feedback = { kind: "success", title: `💥 BUNYI 'POP!' — Gas Hidrogen (H₂) Disahkan!<span class="bi-en">'POP!' Sound — Hydrogen Gas (H₂) Confirmed!</span>`, text: `${REACTIONS.metal.obs}<span class="bi-en">${REACTIONS.metal.obsEn}</span>` };
               renderUI();
             }
           }
@@ -902,7 +917,7 @@
             if (p >= 1) {
               state.animActive = false;
               state.step = 1;
-              state.feedback = { kind: "success", title: "Pembuakan Gas CO₂ Cergas Berlaku!", text: "Klik Langkah 2 untuk memerhatikan aliran gas CO₂ melalui salur penghantar ke dalam air kapur jernih." };
+              state.feedback = { kind: "success", title: `Pembuakan Gas CO₂ Cergas Berlaku!<span class="bi-en">Vigorous Effervescence of CO₂ Gas Occurs!</span>`, text: `Klik Langkah 2 untuk memerhatikan aliran gas CO₂ melalui salur penghantar ke dalam air kapur jernih.<span class="bi-en">Click Step 2 to observe the flow of CO₂ gas through the delivery tube into clear limewater.</span>` };
               renderUI();
             }
           } else if (state.step === 1) {
@@ -914,8 +929,8 @@
               state.animActive = false;
               state.step = 2;
               state.completed.carbonate = true;
-              lime3Sign.setText("AIR KAPUR KERUH!", "Mendakan CaCO₃ (CO₂ Hadir)", "#34d399");
-              state.feedback = { kind: "success", title: "Air Kapur Menjadi Keruh — Gas CO₂ Disahkan!", text: REACTIONS.carbonate.obs };
+              lime3Sign.setText("AIR KAPUR KERUH / CLOUDY!", "Mendakan/Ppt CaCO₃ (CO₂)", "#34d399");
+              state.feedback = { kind: "success", title: `Air Kapur Menjadi Keruh — Gas CO₂ Disahkan!<span class="bi-en">Limewater Turns Cloudy — CO₂ Gas Confirmed!</span>`, text: `${REACTIONS.carbonate.obs}<span class="bi-en">${REACTIONS.carbonate.obsEn}</span>` };
               renderUI();
             }
           }
@@ -935,7 +950,7 @@
       }
 
       // HUD
-      hudK.textContent = REACTIONS[state.mode].code.toUpperCase();
+      hudK.textContent = `${REACTIONS[state.mode].code.toUpperCase()} / ${REACTIONS[state.mode].codeEn.toUpperCase()}`;
       hudV.textContent = state.mode === "base" ? "H₂SO₄ + CuO" : (state.mode === "metal" ? "HCl + Zn (H₂)" : "HNO₃ + CaCO₃ (CO₂)");
 
       if (camLerp) {

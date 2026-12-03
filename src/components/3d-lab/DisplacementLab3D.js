@@ -23,10 +23,50 @@
   ];
 
   const HAL_REACTIONS = {
-    "Cl2_KBr": { reacts: true, orgHex: 0xb45309, orgName: "Perang (Br₂ disesarkan)", ox: "2Br⁻ → Br₂ + 2e⁻", red: "Cl₂ + 2e⁻ → 2Cl⁻", oxSub: "Ion bromida (Br⁻)", redSub: "Air klorin (Cl₂)", oxAgent: "Air klorin (Cl₂)", redAgent: "Ion bromida (Br⁻)" },
-    "Cl2_KI":  { reacts: true, orgHex: 0x7e22ce, orgName: "Ungu (I₂ disesarkan)",   ox: "2I⁻ → I₂ + 2e⁻",   red: "Cl₂ + 2e⁻ → 2Cl⁻", oxSub: "Ion iodida (I⁻)",  redSub: "Air klorin (Cl₂)", oxAgent: "Air klorin (Cl₂)", redAgent: "Ion iodida (I⁻)" },
-    "Br2_KBr": { reacts: false, orgHex: 0xb45309, orgName: "Tiada penyesaran (Br₂ kekal perang)", ox: "Tiada tindak balas", red: "Tiada tindak balas", oxSub: "—", redSub: "—", oxAgent: "—", redAgent: "—" },
-    "Br2_KI":  { reacts: true, orgHex: 0x7e22ce, orgName: "Ungu (I₂ disesarkan)",   ox: "2I⁻ → I₂ + 2e⁻",   red: "Br₂ + 2e⁻ → 2Br⁻", oxSub: "Ion iodida (I⁻)",  redSub: "Air bromin (Br₂)", oxAgent: "Air bromin (Br₂)", redAgent: "Ion iodida (I⁻)" }
+    "Cl2_KBr": {
+      reacts: true,
+      orgHex: 0xb45309,
+      orgName: 'Perang (Br₂ disesarkan) <em class="bi-en-inline">Brown (Br₂ displaced)</em>',
+      ox: "2Br⁻ → Br₂ + 2e⁻",
+      red: "Cl₂ + 2e⁻ → 2Cl⁻",
+      oxSub: 'Ion bromida (Br⁻)<span class="bi-en">Bromide ion (Br⁻)</span>',
+      redSub: 'Air klorin (Cl₂)<span class="bi-en">Chlorine water (Cl₂)</span>',
+      oxAgent: 'Air klorin (Cl₂)<span class="bi-en">Chlorine water (Cl₂)</span>',
+      redAgent: 'Ion bromida (Br⁻)<span class="bi-en">Bromide ion (Br⁻)</span>'
+    },
+    "Cl2_KI": {
+      reacts: true,
+      orgHex: 0x7e22ce,
+      orgName: 'Ungu (I₂ disesarkan) <em class="bi-en-inline">Purple (I₂ displaced)</em>',
+      ox: "2I⁻ → I₂ + 2e⁻",
+      red: "Cl₂ + 2e⁻ → 2Cl⁻",
+      oxSub: 'Ion iodida (I⁻)<span class="bi-en">Iodide ion (I⁻)</span>',
+      redSub: 'Air klorin (Cl₂)<span class="bi-en">Chlorine water (Cl₂)</span>',
+      oxAgent: 'Air klorin (Cl₂)<span class="bi-en">Chlorine water (Cl₂)</span>',
+      redAgent: 'Ion iodida (I⁻)<span class="bi-en">Iodide ion (I⁻)</span>'
+    },
+    "Br2_KBr": {
+      reacts: false,
+      orgHex: 0xb45309,
+      orgName: 'Tiada penyesaran (Br₂ kekal perang) <em class="bi-en-inline">No displacement (Br₂ remains brown)</em>',
+      ox: 'Tiada tindak balas<span class="bi-en">No reaction</span>',
+      red: 'Tiada tindak balas<span class="bi-en">No reaction</span>',
+      oxSub: "—",
+      redSub: "—",
+      oxAgent: "—",
+      redAgent: "—"
+    },
+    "Br2_KI": {
+      reacts: true,
+      orgHex: 0x7e22ce,
+      orgName: 'Ungu (I₂ disesarkan) <em class="bi-en-inline">Purple (I₂ displaced)</em>',
+      ox: "2I⁻ → I₂ + 2e⁻",
+      red: "Br₂ + 2e⁻ → 2Br⁻",
+      oxSub: 'Ion iodida (I⁻)<span class="bi-en">Iodide ion (I⁻)</span>',
+      redSub: 'Air bromin (Br₂)<span class="bi-en">Bromine water (Br₂)</span>',
+      oxAgent: 'Air bromin (Br₂)<span class="bi-en">Bromine water (Br₂)</span>',
+      redAgent: 'Ion iodida (I⁻)<span class="bi-en">Iodide ion (I⁻)</span>'
+    }
   };
 
   function injectStyles() {
@@ -80,7 +120,7 @@
   function mountDisplacementLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="d3d-shell"><div class="d3d-alert info">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="d3d-shell"><div class="d3d-alert info">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -105,27 +145,27 @@
       <div class="d3d-shell">
         <div class="d3d-head">
           <div>
-            <span class="d3d-pill">Eksperimen Wajib T5 Bab 1 • 3D (SP 9.1.1 &amp; 9.1.3)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Penyesaran Logam daripada Larutan Garam &amp; Penyesaran Halogen (Tindak Balas Redoks)</h3>
+            <span class="d3d-pill">Eksperimen Wajib T5 Bab 1 • 3D (SP 9.1.1 &amp; 9.1.3) <em class="bi-en-inline">Compulsory Experiment F5 Ch.1</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Penyesaran Logam daripada Larutan Garam &amp; Penyesaran Halogen (Tindak Balas Redoks)<span class="bi-en">Displacement of Metal from Salt Solution &amp; Displacement of Halogen (Redox Reactions)</span></h3>
           </div>
           <div class="d3d-cam-bar">
-            <button type="button" class="d3d-cam-btn active" data-cam="rack">🧪 Pandangan Rak Tabung Uji</button>
-            <button type="button" class="d3d-cam-btn" data-cam="organic">🟣 Zum Lapisan Organik</button>
+            <button type="button" class="d3d-cam-btn active" data-cam="rack">🧪 Pandangan Rak Tabung Uji <em class="bi-en-inline">Test Tube Rack View</em></button>
+            <button type="button" class="d3d-cam-btn" data-cam="organic">🟣 Zum Lapisan Organik <em class="bi-en-inline">Zoom Organic Layer</em></button>
           </div>
         </div>
 
         <div class="d3d-modes">
-          <button type="button" id="d3PartMetal" class="d3d-mode-btn active">🔩 Bahagian A: Penyesaran Logam (Zn / Cu dalam 4 Garam)</button>
-          <button type="button" id="d3PartHal" class="d3d-mode-btn">🟣 Bahagian B: Penyesaran Halogen (Cl₂/Br₂ + KBr/KI + Sikloheksana)</button>
+          <button type="button" id="d3PartMetal" class="d3d-mode-btn active">🔩 Bahagian A: Penyesaran Logam (Zn / Cu dalam 4 Garam)<span class="bi-en">Part A: Metal Displacement (Zn / Cu in 4 Salts)</span></button>
+          <button type="button" id="d3PartHal" class="d3d-mode-btn">🟣 Bahagian B: Penyesaran Halogen (Cl₂/Br₂ + KBr/KI + Sikloheksana)<span class="bi-en">Part B: Halogen Displacement (Cl₂/Br₂ + KBr/KI + Cyclohexane)</span></button>
         </div>
 
         <div class="d3d-grid">
           <div class="d3d-stage" id="d3StageWrap">
             <div class="d3d-hud">
-              <div style="font-size:0.63rem;color:#e9d5ff;font-weight:800;">UJIAN REDOKS AKTIF</div>
-              <div id="d3HudVal" style="font-family:'JetBrains Mono',monospace;font-size:0.92rem;font-weight:800;color:#f8fafc;">Kepingan Zn dalam 4 Garam</div>
+              <div style="font-size:0.63rem;color:#e9d5ff;font-weight:800;">UJIAN REDOKS AKTIF / ACTIVE REDOX TEST</div>
+              <div id="d3HudVal" style="font-family:'JetBrains Mono',monospace;font-size:0.92rem;font-weight:800;color:#f8fafc;">Kepingan Zn / Zn Strip</div>
             </div>
-            <div class="d3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Bandingkan enapan logam &amp; warna lapisan organik atas</div>
+            <div class="d3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Bandingkan enapan logam &amp; warna lapisan organik atas<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • Compare metal deposits &amp; upper/lower organic layer colour</span></div>
           </div>
 
           <div class="d3d-panel">
@@ -219,7 +259,7 @@
       return { ms, liqMat, strip, stripMat, dep, depMat };
     });
 
-    const lblMetalRack = APP.createLabelSign("Penyesaran Logam (Akt 1C)", "Kepingan Zn • 5 cm³ Garam 0.5 M", { width: 2.35, height: 0.44, borderColor: "#38bdf8" });
+    const lblMetalRack = APP.createLabelSign("Penyesaran Logam / Metal Displacement", "Kepingan Zn / Zn Strip • 5 cm³ (0.5 M)", { width: 2.35, height: 0.44, borderColor: "#38bdf8" });
     lblMetalRack.mesh.position.set(0, 2.42, 0);
     metalRack.add(lblMetalRack.mesh);
     scene.add(metalRack);
@@ -263,25 +303,25 @@
     orgMesh.position.y = 1.04; orgMesh.renderOrder = 4; orgMesh.visible = false; halPivot.add(orgMesh);
 
     halGroup.add(halPivot);
-    const dropper = APP.createDropperBottle("Air Halogen", "Cl₂ / Br₂", 0xd97706);
+    const dropper = APP.createDropperBottle("Air Halogen / Halogen Water", "Cl₂ / Br₂", 0xd97706);
     dropper.group.position.set(1.62, 0, 0.22);
     halGroup.add(dropper.group);
 
-    const solventBottle = APP.createDropperBottle("Organik", "Siklo. / TCE", 0x7c3aed);
+    const solventBottle = APP.createDropperBottle("Organik / Organic", "Cyclo / TCE", 0x7c3aed);
     solventBottle.group.position.set(-1.62, 0, 0.22);
     halGroup.add(solventBottle.group);
 
     // Papan label 3D berkontras tinggi bagi Bahagian B
-    const lblHalTube = APP.createLabelSign("Penyesaran Halogen (Akt 1D)", "Cl₂ + KBr (0.5 M)", { width: 2.05, height: 0.44, borderColor: "#c084fc" });
+    const lblHalTube = APP.createLabelSign("Penyesaran Halogen / Halogen Displacement", "Cl₂ + KBr (0.5 M)", { width: 2.05, height: 0.44, borderColor: "#c084fc" });
     lblHalTube.mesh.position.set(0, 2.72, 0);
     halGroup.add(lblHalTube.mesh);
 
-    const lblTopLayer = APP.createLabelSign("Lapisan Atas", "Sikloheksana", { width: 1.24, height: 0.34, borderColor: "#f59e0b" });
+    const lblTopLayer = APP.createLabelSign("Lapisan Atas / Top Layer", "Sikloheksana / Cyclohexane", { width: 1.24, height: 0.34, borderColor: "#f59e0b" });
     lblTopLayer.mesh.position.set(0.95, 1.18, 0.04);
     lblTopLayer.mesh.visible = false;
     halGroup.add(lblTopLayer.mesh);
 
-    const lblBotLayer = APP.createLabelSign("Lapisan Bawah", "Larutan Akueus", { width: 1.24, height: 0.34, borderColor: "#38bdf8" });
+    const lblBotLayer = APP.createLabelSign("Lapisan Bawah / Bottom Layer", "Akueus / Aqueous", { width: 1.24, height: 0.34, borderColor: "#38bdf8" });
     lblBotLayer.mesh.position.set(0.95, 0.56, 0.04);
     lblBotLayer.mesh.visible = false;
     halGroup.add(lblBotLayer.mesh);
@@ -320,18 +360,18 @@
       halGroup.visible = !isMet;
 
       if (isMet) {
-        hudVal.textContent = `Kepingan ${state.stripMetal} dalam 4 Garam`;
-        lblMetalRack.setText("Penyesaran Logam (Akt 1C)", `Kepingan ${state.stripMetal} • 5 cm³ Garam 0.5 M`, state.stripMetal === "Zn" ? "#38bdf8" : "#f59e0b");
+        hudVal.textContent = `${state.stripMetal} / 4 Garam (${state.stripMetal} Strip in 4 Salts)`;
+        lblMetalRack.setText("Penyesaran Logam / Metal Displacement", `Kepingan ${state.stripMetal} / ${state.stripMetal} Strip • 5 cm³`, state.stripMetal === "Zn" ? "#38bdf8" : "#f59e0b");
         actionCard.innerHTML = `
-          <h4>Bahagian A: Penyesaran Logam daripada Larutan Garamnya (Akt 1C)</h4>
-          <p>Pilih kepingan logam (<strong>Zink, Zn</strong> atau <strong>Kuprum, Cu</strong>) dan rendamkan ke dalam 4 tabung uji berisi 5.0 cm³ larutan garam 0.5 mol dm⁻³: Mg(NO₃)₂, Zn(NO₃)₂, FeSO₄ dan CuSO₄.</p>
+          <h4>Bahagian A: Penyesaran Logam daripada Larutan Garamnya (Akt 1C)<span class="bi-en">Part A: Displacement of Metal from Its Salt Solution (Act 1C)</span></h4>
+          <p>Pilih kepingan logam (<strong>Zink, Zn</strong> atau <strong>Kuprum, Cu</strong>) dan rendamkan ke dalam 4 tabung uji berisi 5.0 cm³ larutan garam 0.5 mol dm⁻³: Mg(NO₃)₂, Zn(NO₃)₂, FeSO₄ dan CuSO₄.<span class="bi-en">Select a metal strip (<strong>Zinc, Zn</strong> or <strong>Copper, Cu</strong>) and immerse it into 4 test tubes containing 5.0 cm³ of 0.5 mol dm⁻³ salt solutions: Mg(NO₃)₂, Zn(NO₃)₂, FeSO₄, and CuSO₄.</span></p>
           <div class="d3d-chips">
-            <button type="button" class="d3d-chip ${state.stripMetal === "Zn" ? "active" : ""}" data-sm="Zn">Kepingan Zink (Zn)</button>
-            <button type="button" class="d3d-chip ${state.stripMetal === "Cu" ? "active" : ""}" data-sm="Cu">Kepingan Kuprum (Cu)</button>
+            <button type="button" class="d3d-chip ${state.stripMetal === "Zn" ? "active" : ""}" data-sm="Zn">Kepingan Zink (Zn) <em class="bi-en-inline">Zinc Strip</em></button>
+            <button type="button" class="d3d-chip ${state.stripMetal === "Cu" ? "active" : ""}" data-sm="Cu">Kepingan Kuprum (Cu) <em class="bi-en-inline">Copper Strip</em></button>
           </div>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
-            <button type="button" id="d3PolishBtn" class="d3d-btn d3d-btn-amber" ${state.stripPolished ? "disabled" : ""}>🧽 1. Gosok Kepingan ${state.stripMetal} dengan Kertas Pasir (Singkir Oksida)</button>
-            <button type="button" id="d3ImmerseBtn" class="d3d-btn d3d-btn-primary" ${!state.stripPolished || state.metalImmersed ? "disabled" : ""}>🔩 2. Rendam Kepingan ${state.stripMetal} ke dalam 4 Tabung Uji</button>
+            <button type="button" id="d3PolishBtn" class="d3d-btn d3d-btn-amber" ${state.stripPolished ? "disabled" : ""}>🧽 1. Gosok Kepingan ${state.stripMetal} dengan Kertas Pasir (Singkir Oksida) <em class="bi-en-inline">Clean ${state.stripMetal} Strip with Sandpaper</em></button>
+            <button type="button" id="d3ImmerseBtn" class="d3d-btn d3d-btn-primary" ${!state.stripPolished || state.metalImmersed ? "disabled" : ""}>🔩 2. Rendam Kepingan ${state.stripMetal} ke dalam 4 Tabung Uji <em class="bi-en-inline">Immerse ${state.stripMetal} Strip into 4 Test Tubes</em></button>
           </div>
         `;
         actionCard.querySelectorAll("[data-sm]").forEach((b) => b.addEventListener("click", () => {
@@ -343,13 +383,13 @@
             mt.stripMat.color.setHex(state.stripMetal === "Zn" ? 0x94a3b8 : 0xd97706);
             mt.dep.visible = false; mt.depMat.opacity = 0;
           });
-          setFeedback("info", `🔩 Kepingan <strong>${state.stripMetal}</strong> dipilih. Gosok dahulu dengan kertas pasir sebelum merendam (Aktiviti 1C).`);
+          setFeedback("info", `🔩 Kepingan <strong>${state.stripMetal}</strong> dipilih. Gosok dahulu dengan kertas pasir sebelum merendam (Aktiviti 1C).<span class="bi-en"><strong>${state.stripMetal}</strong> strip selected. Clean with sandpaper first before immersing (Activity 1C).</span>`);
           renderUI();
         }));
         actionCard.querySelector("#d3PolishBtn").addEventListener("click", () => {
           state.stripPolished = true;
           autoHand.pulse(metalRack, 1.15, { offset: [1.35, 1.72, 0.16], rot: [0.10, 0.14, -0.08], pose: "pinch" });
-          setFeedback("info", `✨ Kepingan <strong>${state.stripMetal}</strong> telah digosok berkilat tanpa lapisan oksida. Kini sedia direndam!`);
+          setFeedback("info", `✨ Kepingan <strong>${state.stripMetal}</strong> telah digosok berkilat tanpa lapisan oksida. Kini sedia direndam!<span class="bi-en"><strong>${state.stripMetal}</strong> strip polished shiny without oxide layer. Ready to immerse!</span>`);
           renderUI();
         });
         actionCard.querySelector("#d3ImmerseBtn").addEventListener("click", () => {
@@ -360,22 +400,22 @@
           });
           autoHand.pulse(metalTubes[3].strip, 1.35, { offset: [0.10, 0.36, 0.08], rot: [0.08, 0.14, -0.08], pose: "pinch" });
           setFeedback("success", state.stripMetal === "Zn"
-            ? "✅ <strong>Zn + CuSO₄:</strong> Enapan perang Cu terbentuk &amp; larutan biru pudar menjadi tidak berwarna! <strong>Zn + FeSO₄:</strong> Enapan kelabu Fe &amp; hijau pucat pudar. Tiada perubahan dalam Mg(NO₃)₂ / Zn(NO₃)₂."
-            : "ℹ️ <strong>Kepingan Kuprum (Cu):</strong> Tiada perubahan dalam Mg(NO₃)₂, Zn(NO₃)₂ mahupun FeSO₄ kerana Cu kurang elektropositif (E° = +0.34 V).");
+            ? '✅ <strong>Zn + CuSO₄:</strong> Enapan perang Cu terbentuk &amp; larutan biru pudar menjadi tidak berwarna! <strong>Zn + FeSO₄:</strong> Enapan kelabu Fe &amp; hijau pucat pudar. Tiada perubahan dalam Mg(NO₃)₂ / Zn(NO₃)₂.<span class="bi-en"><strong>Zn + CuSO₄:</strong> Brown Cu deposit forms &amp; blue solution fades to colourless! <strong>Zn + FeSO₄:</strong> Grey Fe deposit &amp; pale green fades. No change in Mg(NO₃)₂ / Zn(NO₃)₂.</span>'
+            : 'ℹ️ <strong>Kepingan Kuprum (Cu):</strong> Tiada perubahan dalam Mg(NO₃)₂, Zn(NO₃)₂ mahupun FeSO₄ kerana Cu kurang elektropositif (E° = +0.34 V).<span class="bi-en"><strong>Copper Strip (Cu):</strong> No change in Mg(NO₃)₂, Zn(NO₃)₂, or FeSO₄ because Cu is less electropositive (E° = +0.34 V).</span>');
           renderUI();
         });
 
         summarySlot.innerHTML = state.metalImmersed ? `
           <div class="d3d-summary">
-            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Analisis Redoks Penyesaran Logam (Zn + CuSO₄)</h4>
+            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Analisis Redoks Penyesaran Logam (Zn + CuSO₄)<span class="bi-en">Redox Analysis of Metal Displacement (Zn + CuSO₄)</span></h4>
             <table class="d3d-table">
-              <thead><tr><th>Pengoksidaan</th><th>Penurunan</th><th>Agen Pengoksidaan</th><th>Agen Penurunan</th></tr></thead>
+              <thead><tr><th>Pengoksidaan<span class="bi-en">Oxidation</span></th><th>Penurunan<span class="bi-en">Reduction</span></th><th>Agen Pengoksidaan<span class="bi-en">Oxidising Agent</span></th><th>Agen Penurunan<span class="bi-en">Reducing Agent</span></th></tr></thead>
               <tbody>
                 <tr>
                   <td><strong>Zn</strong> (Zn → Zn²⁺ + 2e⁻)</td>
-                  <td><strong>Ion Cu²⁺</strong> (Cu²⁺ + 2e⁻ → Cu)</td>
-                  <td><strong>Ion Cu²⁺</strong> (menerima elektron)</td>
-                  <td><strong>Logam Zn</strong> (menderma elektron)</td>
+                  <td><strong>Ion Cu²⁺ <em class="bi-en-inline">Cu²⁺ ion</em></strong> (Cu²⁺ + 2e⁻ → Cu)</td>
+                  <td><strong>Ion Cu²⁺ <em class="bi-en-inline">Cu²⁺ ion</em></strong><span class="bi-en">menerima elektron / receives electrons</span></td>
+                  <td><strong>Logam Zn <em class="bi-en-inline">Zn metal</em></strong><span class="bi-en">menderma elektron / donates electrons</span></td>
                 </tr>
               </tbody>
             </table>
@@ -386,25 +426,25 @@
         const rx = HAL_REACTIONS[key];
         const halStr = state.halogen === "Cl2" ? "Cl₂" : "Br₂";
         hudVal.textContent = `${halStr} + ${state.halide}`;
-        lblHalTube.setText("Penyesaran Halogen (Akt 1D)", `${halStr} + ${state.halide} (0.5 M)`, rx.orgHex === 0x7e22ce ? "#c084fc" : "#f59e0b");
+        lblHalTube.setText("Penyesaran Halogen / Halogen Displacement", `${halStr} + ${state.halide} (0.5 M)`, rx.orgHex === 0x7e22ce ? "#c084fc" : "#f59e0b");
         actionCard.innerHTML = `
-          <h4>Bahagian B: Penyesaran Halogen (Akt 1D — Lapisan Organik)</h4>
-          <p>Tuangkan 2.0 cm³ larutan halida 0.5 mol dm⁻³ dan 2.0 cm³ air halogen, kemudian tambah 2.0 cm³ pelarut organik &amp; goncang kuat 30 s untuk mengesahkan warna halogen.</p>
+          <h4>Bahagian B: Penyesaran Halogen (Akt 1D — Lapisan Organik)<span class="bi-en">Part B: Halogen Displacement (Act 1D — Organic Layer)</span></h4>
+          <p>Tuangkan 2.0 cm³ larutan halida 0.5 mol dm⁻³ dan 2.0 cm³ air halogen, kemudian tambah 2.0 cm³ pelarut organik &amp; goncang kuat 30 s untuk mengesahkan warna halogen.<span class="bi-en">Pour 2.0 cm³ of 0.5 mol dm⁻³ halide solution and 2.0 cm³ of halogen water, then add 2.0 cm³ of organic solvent &amp; shake vigorously for 30 s to confirm the halogen colour.</span></p>
           <div class="d3d-chips">
-            <button type="button" class="d3d-chip ${state.halogen === "Cl2" ? "active" : ""}" data-hl="Cl2">Air Klorin (Cl₂)</button>
-            <button type="button" class="d3d-chip ${state.halogen === "Br2" ? "active" : ""}" data-hl="Br2">Air Bromin (Br₂)</button>
+            <button type="button" class="d3d-chip ${state.halogen === "Cl2" ? "active" : ""}" data-hl="Cl2">Air Klorin (Cl₂) <em class="bi-en-inline">Chlorine Water</em></button>
+            <button type="button" class="d3d-chip ${state.halogen === "Br2" ? "active" : ""}" data-hl="Br2">Air Bromin (Br₂) <em class="bi-en-inline">Bromine Water</em></button>
           </div>
           <div class="d3d-chips">
-            <button type="button" class="d3d-chip ${state.halide === "KBr" ? "active" : ""}" data-hd="KBr">Larutan KBr</button>
-            <button type="button" class="d3d-chip ${state.halide === "KI" ? "active" : ""}" data-hd="KI">Larutan KI</button>
+            <button type="button" class="d3d-chip ${state.halide === "KBr" ? "active" : ""}" data-hd="KBr">Larutan KBr <em class="bi-en-inline">KBr Solution</em></button>
+            <button type="button" class="d3d-chip ${state.halide === "KI" ? "active" : ""}" data-hd="KI">Larutan KI <em class="bi-en-inline">KI Solution</em></button>
           </div>
           <div class="d3d-chips">
-            <button type="button" class="d3d-chip ${state.solvent === "cyclo" ? "active" : ""}" data-sv="cyclo">Sikloheksana (Lapisan Atas)</button>
-            <button type="button" class="d3d-chip ${state.solvent === "tce" ? "active" : ""}" data-sv="tce">1,1,1-Trikloroetana (Lapisan Bawah • Akt 1D)</button>
+            <button type="button" class="d3d-chip ${state.solvent === "cyclo" ? "active" : ""}" data-sv="cyclo">Sikloheksana (Atas) <em class="bi-en-inline">Cyclohexane (Top)</em></button>
+            <button type="button" class="d3d-chip ${state.solvent === "tce" ? "active" : ""}" data-sv="tce">1,1,1-Trikloroetana (Bawah) <em class="bi-en-inline">1,1,1-Trichloroethane (Bottom)</em></button>
           </div>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
-            <button type="button" id="d3AddHalBtn" class="d3d-btn d3d-btn-amber" ${state.halAdded ? "disabled" : ""}>💧 1. Tambah 2.0 cm³ ${state.halogen === "Cl2" ? "Air Klorin (Cl₂)" : "Air Bromin (Br₂)"} ke ${state.halide}</button>
-            <button type="button" id="d3AddCycBtn" class="d3d-btn d3d-btn-primary" ${!state.halAdded || state.cycloAdded ? "disabled" : ""}>🧪 2. Tambah 2.0 cm³ ${state.solvent === "cyclo" ? "Sikloheksana" : "1,1,1-Trikloroetana"} &amp; Goncang 30 s</button>
+            <button type="button" id="d3AddHalBtn" class="d3d-btn d3d-btn-amber" ${state.halAdded ? "disabled" : ""}>💧 1. Tambah 2.0 cm³ ${state.halogen === "Cl2" ? "Air Klorin (Cl₂)" : "Air Bromin (Br₂)"} ke ${state.halide} <em class="bi-en-inline">Add Halogen Water</em></button>
+            <button type="button" id="d3AddCycBtn" class="d3d-btn d3d-btn-primary" ${!state.halAdded || state.cycloAdded ? "disabled" : ""}>🧪 2. Tambah 2.0 cm³ ${state.solvent === "cyclo" ? "Sikloheksana" : "1,1,1-Trikloroetana"} &amp; Goncang 30 s <em class="bi-en-inline">Add Organic Solvent &amp; Shake</em></button>
           </div>
         `;
         const resetHal = () => {
@@ -423,27 +463,27 @@
           aqMat.color.setHex(rx.orgHex === 0x7e22ce ? 0x92400e : 0xb45309);
           aqMat.opacity = 0.62;
           autoHand.pulse(dropper.dropperGroup, 1.25, { offset: [0.06, 0.24, 0.04], rot: [0.10, 0.14, -0.10], pose: "pinch" });
-          setFeedback("info", "💧 Air halogen ditambah. Tambah pelarut organik &amp; goncang kuat untuk mengenal pasti halogen dalam lapisan organik!");
+          setFeedback("info", '💧 Air halogen ditambah. Tambah pelarut organik &amp; goncang kuat untuk mengenal pasti halogen dalam lapisan organik!<span class="bi-en">Halogen water added. Add organic solvent &amp; shake vigorously to identify the halogen in the organic layer!</span>');
           renderUI();
         });
         actionCard.querySelector("#d3AddCycBtn").addEventListener("click", () => {
           state.cycloAdded = true;
           state.shakeAnim = 0.01;
           orgMesh.visible = true;
-          const shortColor = rx.orgHex === 0x7e22ce ? "Ungu (I₂)" : "Perang (Br₂)";
+          const shortColor = rx.orgHex === 0x7e22ce ? "Ungu / Purple (I₂)" : "Perang / Brown (Br₂)";
           const orgBorder = rx.orgHex === 0x7e22ce ? "#c084fc" : "#f59e0b";
           if (state.solvent === "tce") {
             // 1,1,1-trikloroetana lebih tumpat daripada air -> lapisan BAWAH!
             orgMesh.position.y = 0.34;
             aqMesh.position.y = 0.92;
-            lblTopLayer.setText("Lapisan Atas", "Akueus", "#38bdf8");
-            lblBotLayer.setText("CH₃CCl₃ (Bawah)", shortColor, orgBorder);
+            lblTopLayer.setText("Atas / Top", "Akueus / Aqueous", "#38bdf8");
+            lblBotLayer.setText("CH₃CCl₃ (Bawah/Bot)", shortColor, orgBorder);
           } else {
             // Sikloheksana kurang tumpat daripada air -> lapisan ATAS!
             orgMesh.position.y = 1.04;
             aqMesh.position.y = 0.46;
-            lblTopLayer.setText("Sikloheksana", shortColor, orgBorder);
-            lblBotLayer.setText("Lapisan Bawah", "Akueus", "#38bdf8");
+            lblTopLayer.setText("Cyclohexane (Atas/Top)", shortColor, orgBorder);
+            lblBotLayer.setText("Bawah / Bottom", "Akueus / Aqueous", "#38bdf8");
           }
           lblTopLayer.mesh.visible = true;
           lblBotLayer.mesh.visible = true;
@@ -452,15 +492,15 @@
           aqMat.color.setHex(0xe0f2fe); aqMat.opacity = 0.36;
           autoHand.pulse(halPivot, 1.35);
           setCameraPreset("organic");
-          setFeedback("success", `🟣 <strong>Lapisan Organik (${state.solvent === "tce" ? "Bawah — CH₃CCl₃" : "Atas — Sikloheksana"}): ${rx.orgName}</strong>!`);
+          setFeedback("success", `🟣 <strong>Lapisan Organik (${state.solvent === "tce" ? "Bawah / Bottom — CH₃CCl₃" : "Atas / Top — Sikloheksana / Cyclohexane"}): ${rx.orgName}</strong>!`);
           renderUI();
         });
 
         summarySlot.innerHTML = state.cycloAdded ? `
           <div class="d3d-summary">
-            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan Redoks Penyesaran Halogen (${state.halogen === "Cl2" ? "Cl₂" : "Br₂"} + ${state.halide})</h4>
+            <h4 style="margin:0 0 8px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan Redoks Penyesaran Halogen (${state.halogen === "Cl2" ? "Cl₂" : "Br₂"} + ${state.halide})<span class="bi-en">Redox Summary of Halogen Displacement (${state.halogen === "Cl2" ? "Cl₂" : "Br₂"} + ${state.halide})</span></h4>
             <table class="d3d-table">
-              <thead><tr><th>Bahan Dioksidakan</th><th>Bahan Diturunkan</th><th>Agen Pengoksidaan</th><th>Agen Penurunan</th></tr></thead>
+              <thead><tr><th>Bahan Dioksidakan<span class="bi-en">Substance Oxidised</span></th><th>Bahan Diturunkan<span class="bi-en">Substance Reduced</span></th><th>Agen Pengoksidaan<span class="bi-en">Oxidising Agent</span></th><th>Agen Penurunan<span class="bi-en">Reducing Agent</span></th></tr></thead>
               <tbody>
                 <tr>
                   <td><strong>${rx.oxSub}</strong><br/><small>${rx.ox}</small></td>
@@ -531,7 +571,7 @@
     if (ro) ro.observe(stageWrap);
     window.addEventListener("resize", onResize);
 
-    setFeedback("info", "🔩 <strong>Bahagian A:</strong> Pilih kepingan Zn atau Cu dan rendam ke dalam 4 larutan garam untuk menguji penyesaran logam.");
+    setFeedback("info", '🔩 <strong>Bahagian A:</strong> Pilih kepingan Zn atau Cu dan rendam ke dalam 4 larutan garam untuk menguji penyesaran logam.<span class="bi-en"><strong>Part A:</strong> Choose Zn or Cu strip and immerse into 4 salt solutions to test metal displacement.</span>');
     renderUI();
     rafId = requestAnimationFrame(animate);
 

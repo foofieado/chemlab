@@ -38,74 +38,80 @@
     molten_pbbr2: {
       id: "molten_pbbr2",
       part: "A",
-      badge: "Bahagian A • Leburan PbBr₂",
-      title: "Elektrolisis Leburan Plumbum(II) Bromida (PbBr₂)",
+      badge: "Bahagian A • Leburan PbBr₂ / Part A • Molten PbBr₂",
+      badgeHtml: 'Bahagian A • Leburan PbBr₂ <em class="bi-en-inline">Part A • Molten PbBr₂</em>',
+      title: "Elektrolisis Leburan Plumbum(II) Bromida (PbBr₂) / Electrolysis of Molten Lead(II) Bromide (PbBr₂)",
+      titleHtml: 'Elektrolisis Leburan Plumbum(II) Bromida (PbBr₂)<span class="bi-en">Electrolysis of Molten Lead(II) Bromide (PbBr₂)</span>',
       needsHeat: true,
       amps: 1.35,
-      ions: "Pb²⁺ dan Br⁻ sahaja (tiada air)",
-      anodeIon: "Ion bromida, Br⁻",
-      anodeWhy: "Satu-satunya anion yang hadir dalam leburan PbBr₂.",
-      anodeObs: "Gelembung gas perang kemerahan berbau sengit dibebaskan.",
-      anodeProd: "Gas bromin, Br₂",
-      anodeHalf: "2Br⁻(ce) → Br₂(g) + 2e⁻",
-      cathodeIon: "Ion plumbum(II), Pb²⁺",
-      cathodeWhy: "Satu-satunya kation yang hadir dalam leburan PbBr₂.",
-      cathodeObs: "Pepejal / globul kelabu berkilat terbentuk di katod.",
-      cathodeProd: "Logam plumbum, Pb",
-      cathodeHalf: "Pb²⁺(ce) + 2e⁻ → Pb(p)",
-      overallEq: "Pb²⁺(ce) + 2Br⁻(ce) → Pb(p) + Br₂(g)",
-      spmTip: "Jalankan dalam kebuk wasap kerana wap bromin (Br₂) beracun. Pepejal PbBr₂ tidak mengkonduksikan elektrik kerana ion-ion terikat kuat dalam kekisi hablur; apabila dileburkan, ion Pb²⁺ dan Br⁻ bebas bergerak."
+      ions: 'Pb²⁺ dan Br⁻ sahaja (tiada air) <em class="bi-en-inline">Pb²⁺ and Br⁻ only (no water)</em>',
+      anodeIon: 'Ion bromida, Br⁻<span class="bi-en">Bromide ion, Br⁻</span>',
+      anodeWhy: 'Satu-satunya anion yang hadir dalam leburan PbBr₂.<span class="bi-en">The only anion present in molten PbBr₂.</span>',
+      anodeObs: 'Gelembung gas perang kemerahan berbau sengit dibebaskan.<span class="bi-en">Reddish-brown gas bubbles with a pungent smell are released.</span>',
+      anodeProd: 'Gas bromin, Br₂<span class="bi-en">Bromine gas, Br₂</span>',
+      anodeHalf: "2Br⁻(ce/l) → Br₂(g) + 2e⁻",
+      cathodeIon: 'Ion plumbum(II), Pb²⁺<span class="bi-en">Lead(II) ion, Pb²⁺</span>',
+      cathodeWhy: 'Satu-satunya kation yang hadir dalam leburan PbBr₂.<span class="bi-en">The only cation present in molten PbBr₂.</span>',
+      cathodeObs: 'Pepejal / globul kelabu berkilat terbentuk di katod.<span class="bi-en">Shiny grey solid / globules formed at the cathode.</span>',
+      cathodeProd: 'Logam plumbum, Pb<span class="bi-en">Lead metal, Pb</span>',
+      cathodeHalf: "Pb²⁺(ce/l) + 2e⁻ → Pb(p/s)",
+      overallEq: "Pb²⁺(ce/l) + 2Br⁻(ce/l) → Pb(p/s) + Br₂(g)",
+      spmTip: 'Jalankan dalam kebuk wasap kerana wap bromin (Br₂) beracun. Pepejal PbBr₂ tidak mengkonduksikan elektrik kerana ion-ion terikat kuat dalam kekisi hablur; apabila dileburkan, ion Pb²⁺ dan Br⁻ bebas bergerak.<span class="bi-en">Carry out in a fume chamber because bromine vapour (Br₂) is poisonous. Solid PbBr₂ does not conduct electricity because ions are held firmly in a crystal lattice; when molten, Pb²⁺ and Br⁻ ions are free to move.</span>'
     },
     aq_cuso4: {
       id: "aq_cuso4",
       part: "B",
-      badge: "Bahagian B • Larutan CuSO₄ 0.1 M",
-      title: "Elektrolisis Larutan Akueus Kuprum(II) Sulfat (CuSO₄)",
+      badge: "Bahagian B • Larutan CuSO₄ 0.1 M / Part B • 0.1 M CuSO₄ Solution",
+      badgeHtml: 'Bahagian B • Larutan CuSO₄ 0.1 M <em class="bi-en-inline">Part B • 0.1 M CuSO₄ Solution</em>',
+      title: "Elektrolisis Larutan Akueus Kuprum(II) Sulfat (CuSO₄) / Electrolysis of Aqueous Copper(II) Sulphate (CuSO₄) Solution",
+      titleHtml: 'Elektrolisis Larutan Akueus Kuprum(II) Sulfat (CuSO₄)<span class="bi-en">Electrolysis of Aqueous Copper(II) Sulphate (CuSO₄) Solution</span>',
       needsHeat: false,
       amps: 0.95,
-      ions: "Cu²⁺, SO₄²⁻, H⁺ dan OH⁻",
-      anodeIon: "Ion hidroksida, OH⁻",
-      anodeWhy: "Nilai E° bagi OH⁻ (+0.40 V) lebih negatif daripada SO₄²⁻ (+2.01 V) — lebih mudah dioksidakan.",
-      anodeObs: "Gelembung gas tidak berwarna dibebaskan; menyalakan semula kayu uji berbara.",
-      anodeProd: "Gas oksigen, O₂",
-      anodeHalf: "4OH⁻(ak) → O₂(g) + 2H₂O(ce) + 4e⁻",
-      cathodeIon: "Ion kuprum(II), Cu²⁺",
-      cathodeWhy: "Nilai E° bagi Cu²⁺ (+0.34 V) lebih positif daripada H⁺ (0.00 V) — lebih mudah diturunkan.",
-      cathodeObs: "Enapan pepejal perang terbentuk pada katod; keamatan warna biru larutan CuSO₄ semakin pudar.",
-      cathodeProd: "Logam kuprum, Cu",
-      cathodeHalf: "Cu²⁺(ak) + 2e⁻ → Cu(p)",
-      overallEq: "2Cu²⁺(ak) + 4OH⁻(ak) → 2Cu(p) + O₂(g) + 2H₂O(ce)",
-      spmTip: "Warna biru larutan CuSO₄ semakin pudar kerana kepekatan ion Cu²⁺ berkurang apabila ion Cu²⁺ dinyahcas menjadi atom kuprum di katod."
+      ions: 'Cu²⁺, SO₄²⁻, H⁺ dan OH⁻ <em class="bi-en-inline">Cu²⁺, SO₄²⁻, H⁺ and OH⁻</em>',
+      anodeIon: 'Ion hidroksida, OH⁻<span class="bi-en">Hydroxide ion, OH⁻</span>',
+      anodeWhy: 'Nilai E° bagi OH⁻ (+0.40 V) lebih negatif daripada SO₄²⁻ (+2.01 V) — lebih mudah dioksidakan.<span class="bi-en">The E° value of OH⁻ (+0.40 V) is more negative than SO₄²⁻ (+2.01 V) — more easily oxidised.</span>',
+      anodeObs: 'Gelembung gas tidak berwarna dibebaskan; menyalakan semula kayu uji berbara.<span class="bi-en">Colourless gas bubbles are released; relights a glowing wooden splinter.</span>',
+      anodeProd: 'Gas oksigen, O₂<span class="bi-en">Oxygen gas, O₂</span>',
+      anodeHalf: "4OH⁻(ak/aq) → O₂(g) + 2H₂O(ce/l) + 4e⁻",
+      cathodeIon: 'Ion kuprum(II), Cu²⁺<span class="bi-en">Copper(II) ion, Cu²⁺</span>',
+      cathodeWhy: 'Nilai E° bagi Cu²⁺ (+0.34 V) lebih positif daripada H⁺ (0.00 V) — lebih mudah diturunkan.<span class="bi-en">The E° value of Cu²⁺ (+0.34 V) is more positive than H⁺ (0.00 V) — more easily reduced.</span>',
+      cathodeObs: 'Enapan pepejal perang terbentuk pada katod; keamatan warna biru larutan CuSO₄ semakin pudar.<span class="bi-en">Brown solid deposit forms on the cathode; the blue colour intensity of CuSO₄ solution fades.</span>',
+      cathodeProd: 'Logam kuprum, Cu<span class="bi-en">Copper metal, Cu</span>',
+      cathodeHalf: "Cu²⁺(ak/aq) + 2e⁻ → Cu(p/s)",
+      overallEq: "2Cu²⁺(ak/aq) + 4OH⁻(ak/aq) → 2Cu(p/s) + O₂(g) + 2H₂O(ce/l)",
+      spmTip: 'Warna biru larutan CuSO₄ semakin pudar kerana kepekatan ion Cu²⁺ berkurang apabila ion Cu²⁺ dinyahcas menjadi atom kuprum di katod.<span class="bi-en">The blue colour of CuSO₄ solution fades because the concentration of Cu²⁺ ions decreases as Cu²⁺ ions are discharged into copper atoms at the cathode.</span>'
     },
     aq_h2so4: {
       id: "aq_h2so4",
       part: "B",
-      badge: "Bahagian B • H₂SO₄ Cair 0.1 M",
-      title: "Elektrolisis Larutan Asid Sulfurik Cair (H₂SO₄)",
+      badge: "Bahagian B • H₂SO₄ Cair 0.1 M / Part B • Dilute 0.1 M H₂SO₄",
+      badgeHtml: 'Bahagian B • H₂SO₄ Cair 0.1 M <em class="bi-en-inline">Part B • Dilute 0.1 M H₂SO₄</em>',
+      title: "Elektrolisis Larutan Asid Sulfurik Cair (H₂SO₄) / Electrolysis of Dilute Sulphuric Acid (H₂SO₄) Solution",
+      titleHtml: 'Elektrolisis Larutan Asid Sulfurik Cair (H₂SO₄)<span class="bi-en">Electrolysis of Dilute Sulphuric Acid (H₂SO₄) Solution</span>',
       needsHeat: false,
       amps: 1.15,
-      ions: "H⁺, SO₄²⁻ dan OH⁻",
-      anodeIon: "Ion hidroksida, OH⁻",
-      anodeWhy: "Nilai E° bagi OH⁻ (+0.40 V) lebih negatif berbanding SO₄²⁻ (+2.01 V).",
-      anodeObs: "Gelembung gas tidak berwarna (1 bahagian isi padu); menyalakan semula kayu uji berbara.",
-      anodeProd: "Gas oksigen, O₂ (Isi padu 1)",
-      anodeHalf: "4OH⁻(ak) → O₂(g) + 2H₂O(ce) + 4e⁻",
-      cathodeIon: "Ion hidrogen, H⁺",
-      cathodeWhy: "Satu-satunya kation yang hadir dalam larutan asid sulfurik cair.",
-      cathodeObs: "Gelembung gas tidak berwarna (2 bahagian isi padu); menghasilkan bunyi 'pop' dengan kayu uji menyala.",
-      cathodeProd: "Gas hidrogen, H₂ (Isi padu 2)",
-      cathodeHalf: "2H⁺(ak) + 2e⁻ → H₂(g)",
-      overallEq: "2H₂O(ce) → 2H₂(g) + O₂(g)  (Nisbah isi padu Anod O₂ : Katod H₂ = 1 : 2)",
-      spmTip: "Untuk setiap 4 mol elektron yang mengalir, 1 mol gas O₂ dibebaskan di anod manakala 2 mol gas H₂ dibebaskan di katod — menghasilkan nisbah isi padu gas tepat 1 : 2!"
+      ions: 'H⁺, SO₄²⁻ dan OH⁻ <em class="bi-en-inline">H⁺, SO₄²⁻ and OH⁻</em>',
+      anodeIon: 'Ion hidroksida, OH⁻<span class="bi-en">Hydroxide ion, OH⁻</span>',
+      anodeWhy: 'Nilai E° bagi OH⁻ (+0.40 V) lebih negatif berbanding SO₄²⁻ (+2.01 V).<span class="bi-en">The E° value of OH⁻ (+0.40 V) is more negative compared to SO₄²⁻ (+2.01 V).</span>',
+      anodeObs: 'Gelembung gas tidak berwarna (1 bahagian isi padu); menyalakan semula kayu uji berbara.<span class="bi-en">Colourless gas bubbles (1 part volume); relights a glowing wooden splinter.</span>',
+      anodeProd: 'Gas oksigen, O₂ (Isi padu 1)<span class="bi-en">Oxygen gas, O₂ (1 volume)</span>',
+      anodeHalf: "4OH⁻(ak/aq) → O₂(g) + 2H₂O(ce/l) + 4e⁻",
+      cathodeIon: 'Ion hidrogen, H⁺<span class="bi-en">Hydrogen ion, H⁺</span>',
+      cathodeWhy: 'Satu-satunya kation yang hadir dalam larutan asid sulfurik cair.<span class="bi-en">The only cation present in dilute sulphuric acid solution.</span>',
+      cathodeObs: 'Gelembung gas tidak berwarna (2 bahagian isi padu); menghasilkan bunyi \'pop\' dengan kayu uji menyala.<span class="bi-en">Colourless gas bubbles (2 parts volume); produces a \'pop\' sound with a burning wooden splinter.</span>',
+      cathodeProd: 'Gas hidrogen, H₂ (Isi padu 2)<span class="bi-en">Hydrogen gas, H₂ (2 volumes)</span>',
+      cathodeHalf: "2H⁺(ak/aq) + 2e⁻ → H₂(g)",
+      overallEq: '2H₂O(ce/l) → 2H₂(g) + O₂(g)  (Nisbah / Ratio Anod O₂ : Katod H₂ = 1 : 2)',
+      spmTip: 'Untuk setiap 4 mol elektron yang mengalir, 1 mol gas O₂ dibebaskan di anod manakala 2 mol gas H₂ dibebaskan di katod — menghasilkan nisbah isi padu gas tepat 1 : 2!<span class="bi-en">For every 4 moles of electrons flowing, 1 mole of O₂ gas is released at the anode while 2 moles of H₂ gas are released at the cathode — producing an exact gas volume ratio of 1 : 2!</span>'
     }
   };
 
   const STEP_META = [
-    { num: 1, short: "Susun Radas", title: "Langkah 1: Susunan Radas, Elektrod Karbon & Litar Elektrik" },
-    { num: 2, short: "Pemanasan", title: "Langkah 2: Pemanasan Leburan PbBr₂ (Bahagian A Sahaja)" },
-    { num: 3, short: "Hidupkan Suis", title: "Langkah 3: Hidupkan Suis & Perhatikan Perubahan di Anod & Katod" },
-    { num: 4, short: "Ujian Gas", title: "Langkah 4: Ujian Pengesahan Gas & Pemerhatian Hasil Elektrod" },
-    { num: 5, short: "Jadual & Persamaan", title: "Langkah 5: Jadual Pemerhatian, Persamaan Setengah & Ion KSSM" }
+    { num: 1, short: 'Susun Radas <em class="bi-en-inline">Setup</em>', title: "Langkah 1: Susunan Radas, Elektrod Karbon & Litar Elektrik / Step 1: Apparatus Setup, Carbon Electrodes & Circuit", titleHtml: 'Langkah 1: Susunan Radas, Elektrod Karbon &amp; Litar Elektrik<span class="bi-en">Step 1: Apparatus Setup, Carbon Electrodes &amp; Electric Circuit</span>' },
+    { num: 2, short: 'Pemanasan <em class="bi-en-inline">Heating</em>', title: "Langkah 2: Pemanasan Leburan PbBr₂ (Bahagian A Sahaja) / Step 2: Heating Molten PbBr₂ (Part A Only)", titleHtml: 'Langkah 2: Pemanasan Leburan PbBr₂ (Bahagian A Sahaja)<span class="bi-en">Step 2: Heating Molten PbBr₂ (Part A Only)</span>' },
+    { num: 3, short: 'Hidupkan Suis <em class="bi-en-inline">Switch On</em>', title: "Langkah 3: Hidupkan Suis & Perhatikan Perubahan di Anod & Katod / Step 3: Switch On & Observe Changes at Anode & Cathode", titleHtml: 'Langkah 3: Hidupkan Suis &amp; Perhatikan Perubahan di Anod &amp; Katod<span class="bi-en">Step 3: Turn On Switch &amp; Observe Changes at Anode &amp; Cathode</span>' },
+    { num: 4, short: 'Ujian Gas <em class="bi-en-inline">Gas Test</em>', title: "Langkah 4: Ujian Pengesahan Gas & Pemerhatian Hasil Elektrod / Step 4: Gas Confirmatory Test & Electrode Observations", titleHtml: 'Langkah 4: Ujian Pengesahan Gas &amp; Pemerhatian Hasil Elektrod<span class="bi-en">Step 4: Gas Confirmatory Test &amp; Electrode Product Observations</span>' },
+    { num: 5, short: 'Jadual &amp; Persamaan <em class="bi-en-inline">Table</em>', title: "Langkah 5: Jadual Pemerhatian, Persamaan Setengah & Ion KSSM / Step 5: Observation Table, Half & Ionic Equations", titleHtml: 'Langkah 5: Jadual Pemerhatian, Persamaan Setengah &amp; Ion KSSM<span class="bi-en">Step 5: Observation Table, Half Equations &amp; KSSM Ionic Equations</span>' }
   ];
 
   // Sintesis bunyi 'pop' halus menggunakan Web Audio API bagi ujian gas hidrogen H₂
@@ -143,8 +149,8 @@
       container.innerHTML = `
         <div class="sim-dark-stage stack-sm">
           <div class="tit3d-alert error">
-            <strong>⚠️ WebGL Tidak Disokong pada Pelayar Ini</strong>
-            <p>Sila aktifkan pecutan perkakasan (Hardware Acceleration) atau gunakan pelayar moden untuk menjalankan Simulasi Makmal 3D.</p>
+            <strong>⚠️ WebGL Tidak Disokong pada Pelayar Ini<span class="bi-en">WebGL Not Supported on This Browser</span></strong>
+            <p>Sila aktifkan pecutan perkakasan (Hardware Acceleration) atau gunakan pelayar moden untuk menjalankan Simulasi Makmal 3D.<span class="bi-en">Please enable Hardware Acceleration or use a modern browser to run the 3D Lab Simulation.</span></p>
           </div>
         </div>
       `;
@@ -157,13 +163,13 @@
         <!-- Penukar Mod Bahagian A & Bahagian B -->
         <div class="e3-mode-bar" role="tablist" aria-label="Pilih Mod Elektrolisis">
           <button type="button" class="btn btn-sm e3-mode-btn" data-mode="molten_pbbr2" id="e3ModePbBr2">
-            🔥 Bahagian A: Leburan PbBr₂
+            🔥 Bahagian A: Leburan PbBr₂ <em class="bi-en-inline">Part A: Molten PbBr₂</em>
           </button>
           <button type="button" class="btn btn-sm e3-mode-btn" data-mode="aq_cuso4" id="e3ModeCuSO4">
-            💧 Bahagian B1: Larutan CuSO₄ 0.1 M
+            💧 Bahagian B1: Larutan CuSO₄ 0.1 M <em class="bi-en-inline">Part B1: CuSO₄ Solution</em>
           </button>
           <button type="button" class="btn btn-sm e3-mode-btn" data-mode="aq_h2so4" id="e3ModeH2SO4">
-            🫧 Bahagian B2: H₂SO₄ Cair 0.1 M (1:2)
+            🫧 Bahagian B2: H₂SO₄ Cair 0.1 M (1:2) <em class="bi-en-inline">Part B2: Dilute H₂SO₄</em>
           </button>
         </div>
 
@@ -171,25 +177,25 @@
         <div class="tit3d-topbar">
           <div class="tit3d-title-wrap">
             <div class="tit3d-badges">
-              <span class="hero-pill pill-lime">EKSPERIMEN WAJIB T5 BAB 1 • 3D</span>
+              <span class="hero-pill pill-lime">EKSPERIMEN WAJIB T5 BAB 1 • 3D <em class="bi-en-inline">COMPULSORY EXP. F5 CH.1</em></span>
               <span class="hero-pill pill-white" id="e3ModePill">Bahagian A • Leburan PbBr₂</span>
               <span class="hero-pill pill-pink" id="e3StepBadge">Langkah 1 / 5</span>
             </div>
-            <h4 class="tit3d-heading" id="e3MainTitle">Elektrolisis Leburan Plumbum(II) Bromida (PbBr₂)</h4>
+            <h4 class="tit3d-heading" id="e3MainTitle">Elektrolisis Leburan Plumbum(II) Bromida (PbBr₂)<span class="bi-en">Electrolysis of Molten Lead(II) Bromide (PbBr₂)</span></h4>
           </div>
 
           <div class="tit3d-cam-bar" role="group" aria-label="Pratetap Kamera 3D">
             <button type="button" class="btn btn-sm btn-brand e3-cam-btn active" data-cam="overview" id="e3CamOverview">
-              🖥️ Pandangan Meja
+              🖥️ Pandangan Meja <em class="bi-en-inline">Bench View</em>
             </button>
             <button type="button" class="btn btn-sm btn-dark e3-cam-btn" data-cam="electrodes" id="e3CamElectrodes">
-              ⚡ Zum Anod &amp; Katod
+              ⚡ Zum Anod &amp; Katod <em class="bi-en-inline">Zoom Electrodes</em>
             </button>
             <button type="button" class="btn btn-sm btn-dark e3-cam-btn" data-cam="ammeter" id="e3CamAmmeter">
-              📟 Zum Ammeter
+              📟 Zum Ammeter <em class="bi-en-inline">Zoom Ammeter</em>
             </button>
             <button type="button" class="btn btn-sm btn-dark e3-cam-btn" data-cam="gastest" id="e3CamGas">
-              🔥 Ujian Gas
+              🔥 Ujian Gas <em class="bi-en-inline">Gas Test</em>
             </button>
           </div>
         </div>
@@ -211,23 +217,23 @@
               <div class="tit3d-hover-tip hidden" id="e3HoverTip"></div>
 
               <div class="tit3d-orbit-hint">
-                <span>🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus radas 3D atau guna butang kawalan</span>
+                <span>🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus radas 3D atau guna butang kawalan<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • Click 3D apparatus directly or use control buttons</span></span>
               </div>
             </div>
 
             <!-- Readouts Langsung -->
             <div class="readout-row three tit3d-readouts">
               <div class="readout-card">
-                <span>BACAAN AMMETER</span>
+                <span>BACAAN AMMETER <em class="bi-en-inline">AMMETER READING</em></span>
                 <strong id="e3AmpReadout" style="color:#94a3b8;">0.00 A</strong>
               </div>
               <div class="readout-card">
-                <span>KEADAAN ELEKTROLIT</span>
-                <strong id="e3StateReadout" style="color:#f8fafc;">Pepejal PbBr₂</strong>
+                <span>KEADAAN ELEKTROLIT <em class="bi-en-inline">ELECTROLYTE STATE</em></span>
+                <strong id="e3StateReadout" style="color:#f8fafc;">Pepejal PbBr₂ / Solid PbBr₂</strong>
               </div>
               <div class="readout-card">
-                <span>SUIS LITAR</span>
-                <strong id="e3SwitchReadout" style="color:#94a3b8;">Terbuka (OFF)</strong>
+                <span>SUIS LITAR <em class="bi-en-inline">CIRCUIT SWITCH</em></span>
+                <strong id="e3SwitchReadout" style="color:#94a3b8;">Terbuka / Open (OFF)</strong>
               </div>
             </div>
           </div>
@@ -247,19 +253,19 @@
 
             <!-- Panel Status Pemerhatian Langsung Anod vs Katod -->
             <div class="sim-subpanel stack-sm">
-              <span class="micro-label" style="color:#6ee7b7;">PEMERHATIAN LANGSUNG ELEKTROD</span>
+              <span class="micro-label" style="color:#6ee7b7;">PEMERHATIAN LANGSUNG ELEKTROD <em class="bi-en-inline">LIVE ELECTRODE OBSERVATIONS</em></span>
               <div class="grid-2">
                 <div class="e3-elec-card anode">
-                  <strong>🔴 Anod (+) — Pengoksidaan</strong>
-                  <p id="e3AnodeLiveObs">Belum disambungkan.</p>
+                  <strong>🔴 Anod (+) — Pengoksidaan <em class="bi-en-inline">Anode (+) — Oxidation</em></strong>
+                  <p id="e3AnodeLiveObs">Belum disambungkan.<span class="bi-en">Not yet connected.</span></p>
                 </div>
                 <div class="e3-elec-card cathode">
-                  <strong>🔵 Katod (−) — Penurunan</strong>
-                  <p id="e3CathodeLiveObs">Belum disambungkan.</p>
+                  <strong>🔵 Katod (−) — Penurunan <em class="bi-en-inline">Cathode (−) — Reduction</em></strong>
+                  <p id="e3CathodeLiveObs">Belum disambungkan.<span class="bi-en">Not yet connected.</span></p>
                 </div>
               </div>
               <div id="e3RatioBar" class="tit3d-avg-bar hidden">
-                Nisbah Isi Padu Gas Terkumpul (Anod O₂ : Katod H₂) = <strong style="color:#34d399;" id="e3RatioVal">0 : 0</strong>
+                Nisbah Isi Padu Gas Terkumpul (Anod O₂ : Katod H₂) <em class="bi-en-inline">Collected Gas Volume Ratio</em> = <strong style="color:#34d399;" id="e3RatioVal">0 : 0</strong>
               </div>
             </div>
           </div>
@@ -369,11 +375,11 @@
     vessel.group.position.set(CELL_X, 0, CELL_Z);
     aqueousGroup.add(vessel.group);
 
-    const anodeTube = createInvertedTestTube("Anod");
+    const anodeTube = createInvertedTestTube("Anod / Anode");
     anodeTube.group.position.set(CELL_X - 0.36, 0.62, CELL_Z);
     aqueousGroup.add(anodeTube.group);
 
-    const cathodeTube = createInvertedTestTube("Katod");
+    const cathodeTube = createInvertedTestTube("Katod / Cathode");
     cathodeTube.group.position.set(CELL_X + 0.36, 0.62, CELL_Z);
     aqueousGroup.add(cathodeTube.group);
     scene.add(aqueousGroup);
@@ -456,17 +462,17 @@
     scene.add(splint.group);
 
     // ==================== PAPAN LABEL 3D BERKONTRAS TINGGI ====================
-    const signCell = createLabelSign("Mangkuk Pijar PbBr₂", "Leburan Ion (SP 9.4.2)", { width: 1.72, height: 0.38, borderColor: "#f97316" });
+    const signCell = createLabelSign("Mangkuk Pijar PbBr₂ / Crucible", "Leburan Ion / Molten Ionic (SP 9.4.2)", { width: 1.72, height: 0.38, borderColor: "#f97316" });
     signCell.mesh.position.set(CELL_X, 0.22, 1.48);
     signCell.mesh.rotation.x = -0.42;
     scene.add(signCell.mesh);
 
-    const signAmmeter = createLabelSign("Ammeter (0–2.0 A)", "Pesongan Arus Elektrik", { width: 1.42, height: 0.36, borderColor: "#38bdf8" });
+    const signAmmeter = createLabelSign("Ammeter (0–2.0 A)", "Pesongan Arus / Current Deflection", { width: 1.42, height: 0.36, borderColor: "#38bdf8" });
     signAmmeter.mesh.position.set(AMM_POS.x - 0.12, 0.22, AMM_POS.z + 1.05);
     signAmmeter.mesh.rotation.set(-0.40, -0.22, 0);
     scene.add(signAmmeter.mesh);
 
-    const signBattery = createLabelSign("Bateri 6V & Suis", "Sumber Kuasa AT", { width: 1.38, height: 0.36, borderColor: "#34d399" });
+    const signBattery = createLabelSign("Bateri 6V & Suis / Battery & Switch", "Sumber Kuasa AT / DC Power Supply", { width: 1.38, height: 0.36, borderColor: "#34d399" });
     signBattery.mesh.position.set(BAT_POS.x - 0.15, 0.22, BAT_POS.z + 1.02);
     signBattery.mesh.rotation.set(-0.40, -0.32, 0);
     scene.add(signBattery.mesh);
@@ -519,12 +525,12 @@
 
     // Objek klik raycast 3D
     const interactables = [
-      { root: crucible.group, action: "assemble", tip: "Mangkuk Pijar & Segi Tiga Tanah Liat — Klik untuk pasang elektrod & litar" },
-      { root: vessel.group, action: "assemble", tip: "Sel Elektrolitik — Klik untuk pasang elektrod karbon & litar" },
-      { root: bunsen.group, action: "toggle_burner", tip: "Penunu Bunsen — Klik untuk panaskan serbuk PbBr₂ sehingga melebur" },
-      { root: batSwitch.switchHitObject, action: "toggle_switch", tip: "Suis Litar Elektrik — Klik untuk hidupkan / matikan arus elektrik" },
-      { root: anodeTube.group, action: "test_anode", tip: "Tabung Uji Anod (+) — Klik untuk uji gas anod dengan kayu uji berbara" },
-      { root: cathodeTube.group, action: "test_cathode", tip: "Tabung Uji Katod (−) — Klik untuk uji gas katod dengan kayu uji menyala" }
+      { root: crucible.group, action: "assemble", tip: "Mangkuk Pijar & Segi Tiga Tanah Liat / Crucible & Pipe-clay Triangle — Klik untuk pasang elektrod & litar / Click to assemble" },
+      { root: vessel.group, action: "assemble", tip: "Sel Elektrolitik / Electrolytic Cell — Klik untuk pasang elektrod karbon & litar / Click to assemble" },
+      { root: bunsen.group, action: "toggle_burner", tip: "Penunu Bunsen / Bunsen Burner — Klik untuk panaskan serbuk PbBr₂ / Click to heat PbBr₂" },
+      { root: batSwitch.switchHitObject, action: "toggle_switch", tip: "Suis Litar Elektrik / Circuit Switch — Klik untuk hidupkan / matikan suis / Click to toggle switch" },
+      { root: anodeTube.group, action: "test_anode", tip: "Tabung Uji Anod (+) / Anode Test Tube — Klik untuk uji gas anod / Click to test anode gas" },
+      { root: cathodeTube.group, action: "test_cathode", tip: "Tabung Uji Katod (−) / Cathode Test Tube — Klik untuk uji gas katod / Click to test cathode gas" }
     ];
 
     // ==================== KEADAAN SIMULASI 5 LANGKAH ====================
@@ -709,16 +715,16 @@
 
       positionApparatusForMode(false);
       if (modeId === "molten_pbbr2") {
-        signCell.setText("Mangkuk Pijar PbBr₂", "Leburan Ion (SP 9.4.2)", "#f97316");
+        signCell.setText("Mangkuk Pijar PbBr₂ / Crucible", "Leburan Ion / Molten Ionic (SP 9.4.2)", "#f97316");
       } else if (modeId === "aq_cuso4") {
-        signCell.setText("Sel Elektrolitik", "Larutan CuSO₄ 0.1 M (SP 9.4.3)", "#38bdf8");
+        signCell.setText("Sel Elektrolitik / Electrolytic Cell", "CuSO₄ 0.1 M (SP 9.4.3)", "#38bdf8");
       } else {
-        signCell.setText("Sel Elektrolitik", "H₂SO₄ Cair 0.1 M (Nisbah 1:2)", "#a78bfa");
+        signCell.setText("Sel Elektrolitik / Electrolytic Cell", "H₂SO₄ 0.1 M (1:2)", "#a78bfa");
       }
       setCameraPreset("overview");
       if (!quiet) {
         const m = getMode();
-        showAlert(`🔄 Mod ditukar ke <strong>${m.title}</strong>. Mulakan dengan <strong>Langkah 1: Susun Radas &amp; Sambungkan Litar</strong>.`, "info");
+        showAlert(`🔄 Mod ditukar ke <strong>${m.titleHtml}</strong>. Mulakan dengan <strong>Langkah 1: Susun Radas &amp; Sambungkan Litar</strong>.<span class="bi-en">Start with <strong>Step 1: Set Up Apparatus &amp; Connect Circuit</strong>.</span>`, "info");
       }
       renderUI();
     }
@@ -748,13 +754,13 @@
           if (getMode().needsHeat) {
             sim.step = 2;
             showAlert(
-              "✅ Mangkuk pijar berisi pepejal putih PbBr₂, elektrod karbon dan litar telah dipasang! Teruskan ke <strong>Langkah 2</strong>: Panaskan PbBr₂ sehingga melebur sepenuhnya.",
+              '✅ Mangkuk pijar berisi pepejal putih PbBr₂, elektrod karbon dan litar telah dipasang! Teruskan ke <strong>Langkah 2</strong>: Panaskan PbBr₂ sehingga melebur sepenuhnya.<span class="bi-en">Crucible containing white solid PbBr₂, carbon electrodes and circuit assembled! Proceed to <strong>Step 2</strong>: Heat PbBr₂ until completely molten.</span>',
               "success"
             );
           } else {
             sim.step = 3;
             showAlert(
-              "✅ Sel elektrolitik, elektrod karbon, tabung uji terbalik dan litar telah disambung! Larutan akueus sedia mengandungi ion bebas bergerak — teruskan ke <strong>Langkah 3: Hidupkan Suis</strong>.",
+              '✅ Sel elektrolitik, elektrod karbon, tabung uji terbalik dan litar telah disambung! Larutan akueus sedia mengandungi ion bebas bergerak — teruskan ke <strong>Langkah 3: Hidupkan Suis</strong>.<span class="bi-en">Electrolytic cell, carbon electrodes, inverted test tubes and circuit connected! Aqueous solution contains free-moving ions — proceed to <strong>Step 3: Turn On Switch</strong>.</span>',
               "success"
             );
           }
@@ -793,11 +799,11 @@
               triggered = true;
               if (isAnode) {
                 splint.setMode("relight");
-                showFxBanner("🔥 KAYU UJI BERBARA MENYALA SEMULA → GAS OKSIGEN (O₂)!", "#fb923c");
+                showFxBanner("🔥 KAYU UJI BERBARA MENYALA SEMULA / GLOWING SPLINTER RELIGHTS → O₂!", "#fb923c");
               } else {
                 splint.setMode("pop");
                 playPopSound();
-                showFxBanner("💥 BUNYI 'POP'! → GAS HIDROGEN (H₂) DISAHKAN!", "#38bdf8");
+                showFxBanner("💥 BUNYI 'POP'! / 'POP' SOUND! → H₂ DISAHKAN / CONFIRMED!", "#38bdf8");
               }
             }
           } else {
@@ -818,14 +824,14 @@
           if (allDone) {
             sim.step = 5;
             showAlert(
-              "🎉 <strong>Semua ujian pengesahan gas selesai!</strong> Jadual Pemerhatian, Persamaan Setengah &amp; Persamaan Ion kini dibuka di bawah (Langkah 5).",
+              '🎉 <strong>Semua ujian pengesahan gas selesai!</strong> Jadual Pemerhatian, Persamaan Setengah &amp; Persamaan Ion kini dibuka di bawah (Langkah 5).<span class="bi-en"><strong>All gas confirmatory tests complete!</strong> Observation Table, Half Equations &amp; Ionic Equation are now unlocked below (Step 5).</span>',
               "success"
             );
           } else {
             showAlert(
               isAnode
-                ? "✅ <strong>Gas Anod disahkan: Gas Oksigen (O₂)</strong> — kayu uji berbara menyala semula! Seterusnya uji gas di <strong>Katod (−)</strong> dengan kayu uji menyala."
-                : "✅ <strong>Gas Katod disahkan: Gas Hidrogen (H₂)</strong> — menghasilkan bunyi 'pop'! Seterusnya uji gas di <strong>Anod (+)</strong> dengan kayu uji berbara.",
+                ? '✅ <strong>Gas Anod disahkan: Gas Oksigen (O₂)</strong> — kayu uji berbara menyala semula! Seterusnya uji gas di <strong>Katod (−)</strong> dengan kayu uji menyala.<span class="bi-en"><strong>Anode Gas confirmed: Oxygen gas (O₂)</strong> — glowing wooden splinter relights! Next, test the gas at <strong>Cathode (−)</strong> with a burning wooden splinter.</span>'
+                : '✅ <strong>Gas Katod disahkan: Gas Hidrogen (H₂)</strong> — menghasilkan bunyi \'pop\'! Seterusnya uji gas di <strong>Anod (+)</strong> dengan kayu uji berbara.<span class="bi-en"><strong>Cathode Gas confirmed: Hydrogen gas (H₂)</strong> — produces a \'pop\' sound! Next, test the gas at <strong>Anode (+)</strong> with a glowing wooden splinter.</span>',
               "success"
             );
           }
@@ -838,14 +844,14 @@
     // ==================== MESIN KEADAAN KETAT 5 LANGKAH ====================
     function handleAction(actionId) {
       if (sim.busyAnim) {
-        showAlert("⏳ Sila tunggu animasi semasa selesai terlebih dahulu.", "info");
+        showAlert('⏳ Sila tunggu animasi semasa selesai terlebih dahulu.<span class="bi-en">Please wait for the current animation to finish first.</span>', "info");
         return;
       }
       const m = getMode();
 
       if (actionId === "assemble") {
         if (sim.assembled) {
-          return showAlert("ℹ️ Radas dan litar sudah dipasang dengan kemas.", "info");
+          return showAlert('ℹ️ Radas dan litar sudah dipasang dengan kemas.<span class="bi-en">Apparatus and circuit are already assembled.</span>', "info");
         }
         runAssembleAnim();
         return;
@@ -853,16 +859,16 @@
 
       if (actionId === "toggle_burner") {
         if (!m.needsHeat) {
-          return showAlert("ℹ️ Larutan akueus tidak memerlukan pemanasan penunu Bunsen.", "info");
+          return showAlert('ℹ️ Larutan akueus tidak memerlukan pemanasan penunu Bunsen.<span class="bi-en">Aqueous solutions do not require Bunsen burner heating.</span>', "info");
         }
         if (!sim.assembled) {
-          return showAlert("⛔ Sila lengkapkan <strong>Langkah 1</strong>: Pasang mangkuk pijar, elektrod karbon dan litar terlebih dahulu!", "error");
+          return showAlert('⛔ Sila lengkapkan <strong>Langkah 1</strong>: Pasang mangkuk pijar, elektrod karbon dan litar terlebih dahulu!<span class="bi-en">Please complete <strong>Step 1</strong>: Assemble the crucible, carbon electrodes and circuit first!</span>', "error");
         }
         sim.burnerLit = !sim.burnerLit;
         bunsen.setLit(sim.burnerLit);
         autoHand.pulse(bunsen.group, 1.05);
         if (sim.burnerLit) {
-          showAlert("🔥 Penunu Bunsen dinyalakan! Panaskan serbuk putih PbBr₂ sehingga melebur sepenuhnya menjadi cecair lut cahaya.", "info");
+          showAlert('🔥 Penunu Bunsen dinyalakan! Panaskan serbuk putih PbBr₂ sehingga melebur sepenuhnya menjadi cecair lut cahaya.<span class="bi-en">Bunsen burner lit! Heat the white PbBr₂ powder until it melts completely into a translucent liquid.</span>', "info");
         }
         renderUI();
         return;
@@ -870,13 +876,13 @@
 
       if (actionId === "toggle_switch") {
         if (!sim.assembled) {
-          return showAlert("⛔ Sila lengkapkan <strong>Langkah 1</strong>: Pasang radas dan sambungkan litar elektrik terlebih dahulu!", "error");
+          return showAlert('⛔ Sila lengkapkan <strong>Langkah 1</strong>: Pasang radas dan sambungkan litar elektrik terlebih dahulu!<span class="bi-en">Please complete <strong>Step 1</strong>: Assemble apparatus and connect the electric circuit first!</span>', "error");
         }
         // SEKATAN WAJIB KSSM: Tidak boleh menutup suis semasa PbBr₂ masih pepejal!
         autoHand.pulse(batSwitch.switchHitObject, 1.0);
         if (m.needsHeat && sim.meltProgress < 0.99) {
           return showAlert(
-            "⛔ <strong>Pepejal ion tidak mengkonduksikan elektrik kerana ion-ion terikat dalam kekisi hablur dan tidak bebas bergerak!</strong> Sila nyalakan Penunu Bunsen (Langkah 2) sehingga pepejal PbBr₂ melebur sepenuhnya (100%) terlebih dahulu.",
+            '⛔ <strong>Pepejal ion tidak mengkonduksikan elektrik kerana ion-ion terikat dalam kekisi hablur dan tidak bebas bergerak!</strong> Sila nyalakan Penunu Bunsen (Langkah 2) sehingga pepejal PbBr₂ melebur sepenuhnya (100%) terlebih dahulu.<span class="bi-en"><strong>Solid ionic compounds do not conduct electricity because ions are held in a crystal lattice and not free to move!</strong> Light the Bunsen burner (Step 2) until solid PbBr₂ melts completely (100%) first.</span>',
             "error"
           );
         }
@@ -885,11 +891,11 @@
         ammeter.setTargetCurrent(sim.switchClosed ? m.amps : 0);
         if (sim.switchClosed) {
           showAlert(
-            `⚡ <strong>Suis dihidupkan!</strong> Jarum ammeter terpesong kepada <strong>${m.amps.toFixed(2)} A</strong> — arus elektrik mengalir! Perhatikan perubahan pada Anod (+) dan Katod (−).`,
+            `⚡ <strong>Suis dihidupkan!</strong> Jarum ammeter terpesong kepada <strong>${m.amps.toFixed(2)} A</strong> — arus elektrik mengalir! Perhatikan perubahan pada Anod (+) dan Katod (−).<span class="bi-en"><strong>Switch turned on!</strong> Ammeter needle deflects to <strong>${m.amps.toFixed(2)} A</strong> — electric current flows! Observe changes at Anode (+) and Cathode (−).</span>`,
             "success"
           );
         } else {
-          showAlert("⏹ Suis dimatikan — bacaan ammeter kembali ke 0.00 A.", "info");
+          showAlert('⏹ Suis dimatikan — bacaan ammeter kembali ke 0.00 A.<span class="bi-en">Switch turned off — ammeter reading returns to 0.00 A.</span>', "info");
         }
         renderUI();
         return;
@@ -897,11 +903,11 @@
 
       if (actionId === "test_anode") {
         if (sim.step < 4) {
-          return showAlert("⛔ Jalankan elektrolisis pada <strong>Langkah 3</strong> sehingga gas yang mencukupi terkumpul dahulu sebelum menjalankan ujian gas!", "error");
+          return showAlert('⛔ Jalankan elektrolisis pada <strong>Langkah 3</strong> sehingga gas yang mencukupi terkumpul dahulu sebelum menjalankan ujian gas!<span class="bi-en">Run electrolysis in <strong>Step 3</strong> until sufficient gas is collected before performing the gas test!</span>', "error");
         }
         if (m.id === "molten_pbbr2") {
           sim.anodeTested = true;
-          showFxBanner("🟤 GAS PERANG KEMERAHAN BROMIN (Br₂) DI ANOD!", "#ea580c");
+          showFxBanner("🟤 GAS PERANG KEMERAHAN BROMIN (Br₂) / REDDISH-BROWN BROMINE GAS AT ANODE!", "#ea580c");
           if (sim.anodeTested && sim.cathodeTested) sim.step = 5;
           renderUI();
           return;
@@ -912,17 +918,17 @@
 
       if (actionId === "test_cathode") {
         if (sim.step < 4) {
-          return showAlert("⛔ Jalankan elektrolisis pada <strong>Langkah 3</strong> terlebih dahulu sebelum menguji hasil katod!", "error");
+          return showAlert('⛔ Jalankan elektrolisis pada <strong>Langkah 3</strong> terlebih dahulu sebelum menguji hasil katod!<span class="bi-en">Run electrolysis in <strong>Step 3</strong> first before testing the cathode product!</span>', "error");
         }
         if (m.id === "molten_pbbr2") {
           sim.cathodeTested = true;
-          showFxBanner("⚪ GLOBUL KELABU BERKILAT PLUMBUM (Pb) DI KATOD!", "#cbd5e1");
+          showFxBanner("⚪ GLOBUL KELABU BERKILAT PLUMBUM (Pb) / SHINY GREY LEAD GLOBULES AT CATHODE!", "#cbd5e1");
           if (sim.anodeTested && sim.cathodeTested) sim.step = 5;
           renderUI();
           return;
         }
         if (m.id === "aq_cuso4") {
-          showAlert("ℹ️ Di katod bagi larutan CuSO₄, tiada gas dibebaskan — sebaliknya <strong>pepejal perang kuprum (Cu)</strong> terenap pada elektrod karbon. Uji gas O₂ di Anod (+)!", "info");
+          showAlert('ℹ️ Di katod bagi larutan CuSO₄, tiada gas dibebaskan — sebaliknya <strong>pepejal perang kuprum (Cu)</strong> terenap pada elektrod karbon. Uji gas O₂ di Anod (+)!<span class="bi-en">At the cathode for CuSO₄ solution, no gas is released — instead <strong>brown solid copper (Cu)</strong> is deposited on the carbon electrode. Test O₂ gas at Anode (+)!</span>', "info");
           return;
         }
         runSplintTestAnim("cathode");
@@ -938,33 +944,36 @@
 
       if (m.id === "molten_pbbr2") {
         if (sim.meltProgress < 0.99) {
-          stateReadout.textContent = sim.meltProgress > 0.05 ? `Melebur (${Math.round(sim.meltProgress * 100)}%)` : "Pepejal Putih PbBr₂";
+          stateReadout.textContent = sim.meltProgress > 0.05 ? `Melebur / Melting (${Math.round(sim.meltProgress * 100)}%)` : "Pepejal Putih / White Solid PbBr₂";
           stateReadout.style.color = "#fbbf24";
         } else {
-          stateReadout.textContent = "Leburan PbBr₂ (Ion Bebas)";
+          stateReadout.textContent = "Leburan PbBr₂ / Molten (Free Ions)";
           stateReadout.style.color = "#34d399";
         }
       } else if (m.id === "aq_cuso4") {
-        stateReadout.textContent = sim.elecProgress > 0.35 ? "Biru Semakin Pudar" : "Larutan Biru CuSO₄";
+        stateReadout.textContent = sim.elecProgress > 0.35 ? "Biru Semakin Pudar / Blue Fading" : "Larutan Biru / Blue CuSO₄";
         stateReadout.style.color = "#38bdf8";
       } else {
-        stateReadout.textContent = "Larutan H₂SO₄ Cair";
+        stateReadout.textContent = "H₂SO₄ Cair / Dilute H₂SO₄";
         stateReadout.style.color = "#bae6fd";
       }
 
-      switchReadout.textContent = sim.switchClosed ? "Tertutup (ON)" : "Terbuka (OFF)";
+      switchReadout.textContent = sim.switchClosed ? "Tertutup / Closed (ON)" : "Terbuka / Open (OFF)";
       switchReadout.style.color = sim.switchClosed ? "#34d399" : "#94a3b8";
 
       // Pemerhatian langsung Anod & Katod
       if (!sim.assembled) {
-        anodeLiveObs.textContent = "Elektrod karbon belum dipasang.";
-        cathodeLiveObs.textContent = "Elektrod karbon belum dipasang.";
+        anodeLiveObs.innerHTML = 'Elektrod karbon belum dipasang.<span class="bi-en">Carbon electrodes not yet installed.</span>';
+        cathodeLiveObs.innerHTML = 'Elektrod karbon belum dipasang.<span class="bi-en">Carbon electrodes not yet installed.</span>';
       } else if (!sim.switchClosed && sim.elecProgress < 0.05) {
-        anodeLiveObs.textContent = m.needsHeat && sim.meltProgress < 0.99 ? "Tiada perubahan (pepejal ion)." : "Sedia — hidupkan suis untuk bermula.";
-        cathodeLiveObs.textContent = m.needsHeat && sim.meltProgress < 0.99 ? "Tiada perubahan (pepejal ion)." : "Sedia — hidupkan suis untuk bermula.";
+        const waitHtml = m.needsHeat && sim.meltProgress < 0.99
+          ? 'Tiada perubahan (pepejal ion).<span class="bi-en">No change (solid ionic compound).</span>'
+          : 'Sedia — hidupkan suis untuk bermula.<span class="bi-en">Ready — turn on switch to begin.</span>';
+        anodeLiveObs.innerHTML = waitHtml;
+        cathodeLiveObs.innerHTML = waitHtml;
       } else {
-        anodeLiveObs.textContent = m.anodeObs;
-        cathodeLiveObs.textContent = m.cathodeObs;
+        anodeLiveObs.innerHTML = m.anodeObs;
+        cathodeLiveObs.innerHTML = m.cathodeObs;
       }
 
       // Papar nisbah 1:2 khas bagi H₂SO₄ cair
@@ -987,53 +996,53 @@
       summaryCard.innerHTML = `
         <div class="tit3d-sum-head">
           <div>
-            <span class="hero-pill pill-lime">LANGKAH 5 • JADUAL PEMERHATIAN &amp; PERSAMAAN SETENGAH KSSM</span>
-            <h4 style="margin-top:0.35rem;color:#f8fafc;">${m.title}</h4>
+            <span class="hero-pill pill-lime">LANGKAH 5 • JADUAL PEMERHATIAN &amp; PERSAMAAN SETENGAH KSSM <em class="bi-en-inline">STEP 5 • OBSERVATION TABLE &amp; HALF EQUATIONS</em></span>
+            <h4 style="margin-top:0.35rem;color:#f8fafc;">${m.titleHtml}</h4>
           </div>
           <div class="btn-row">
             <button type="button" class="btn btn-brand btn-sm" id="e3NextModeBtn">
-              ${m.id === "molten_pbbr2" ? "▶ Cuba Bahagian B1 (CuSO₄)" : m.id === "aq_cuso4" ? "▶ Cuba Bahagian B2 (H₂SO₄ 1:2)" : "▶ Cuba Bahagian A (Leburan PbBr₂)"}
+              ${m.id === "molten_pbbr2" ? '▶ Cuba Bahagian B1 (CuSO₄) <em class="bi-en-inline">Try Part B1</em>' : m.id === "aq_cuso4" ? '▶ Cuba Bahagian B2 (H₂SO₄ 1:2) <em class="bi-en-inline">Try Part B2</em>' : '▶ Cuba Bahagian A (Leburan PbBr₂) <em class="bi-en-inline">Try Part A</em>'}
             </button>
-            <button type="button" class="btn btn-dark btn-sm" id="e3ResetModeBtn">🔄 Ulang Semula Mod Ini</button>
+            <button type="button" class="btn btn-dark btn-sm" id="e3ResetModeBtn">🔄 Ulang Semula Mod Ini <em class="bi-en-inline">Restart This Mode</em></button>
           </div>
         </div>
 
         <div class="tit3d-avg-bar" style="margin-top:0.65rem;">
-          <strong>Ion-ion hadir dalam elektrolit:</strong> <span style="color:#38bdf8;font-family:var(--font-mono);">${m.ions}</span>
+          <strong>Ion-ion hadir dalam elektrolit <em class="bi-en-inline">Ions present in electrolyte</em>:</strong> <span style="color:#38bdf8;font-family:var(--font-mono);">${m.ions}</span>
         </div>
 
         <div class="tit3d-table-wrap" style="margin-top:0.65rem;">
           <table class="tit3d-spm-table">
             <thead>
               <tr>
-                <th>Aspek Perbandingan</th>
-                <th style="color:#fca5a5;">Anod (+) — Pengoksidaan</th>
-                <th style="color:#93c5fd;">Katod (−) — Penurunan</th>
+                <th>Aspek Perbandingan<span class="bi-en">Aspect of Comparison</span></th>
+                <th style="color:#fca5a5;">Anod (+) — Pengoksidaan<span class="bi-en">Anode (+) — Oxidation</span></th>
+                <th style="color:#93c5fd;">Katod (−) — Penurunan<span class="bi-en">Cathode (−) — Reduction</span></th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Ion yang dinyahcas</strong></td>
+                <td><strong>Ion yang dinyahcas<span class="bi-en">Ion discharged</span></strong></td>
                 <td>${m.anodeIon}</td>
                 <td>${m.cathodeIon}</td>
               </tr>
               <tr>
-                <td><strong>Sebab pemilihan ion</strong></td>
+                <td><strong>Sebab pemilihan ion<span class="bi-en">Reason for ion selection</span></strong></td>
                 <td style="font-family:var(--font-body);">${m.anodeWhy}</td>
                 <td style="font-family:var(--font-body);">${m.cathodeWhy}</td>
               </tr>
               <tr>
-                <td><strong>Pemerhatian eksperimen</strong></td>
+                <td><strong>Pemerhatian eksperimen<span class="bi-en">Experimental observation</span></strong></td>
                 <td style="font-family:var(--font-body);">${m.anodeObs}</td>
                 <td style="font-family:var(--font-body);">${m.cathodeObs}</td>
               </tr>
               <tr>
-                <td><strong>Hasil terbentuk</strong></td>
+                <td><strong>Hasil terbentuk<span class="bi-en">Product formed</span></strong></td>
                 <td><strong>${m.anodeProd}</strong></td>
                 <td><strong>${m.cathodeProd}</strong></td>
               </tr>
               <tr class="tit3d-vol-row">
-                <td><strong>Persamaan Setengah</strong></td>
+                <td><strong>Persamaan Setengah<span class="bi-en">Half Equation</span></strong></td>
                 <td>${m.anodeHalf}</td>
                 <td>${m.cathodeHalf}</td>
               </tr>
@@ -1042,12 +1051,12 @@
         </div>
 
         <div class="eq-box" style="margin-top:0.65rem;">
-          <span class="micro-label" style="color:#6ee7b7;display:block;margin-bottom:0.2rem;">PERSAMAAN ION KESELURUHAN</span>
+          <span class="micro-label" style="color:#6ee7b7;display:block;margin-bottom:0.2rem;">PERSAMAAN ION KESELURUHAN <em class="bi-en-inline">OVERALL IONIC EQUATION</em></span>
           <strong style="font-family:var(--font-mono);font-size:0.9rem;color:#f8fafc;">${m.overallEq}</strong>
         </div>
 
         <div class="tit3d-tip-strip">
-          <strong>🎯 Tip Skor A+ SPM (Keseimbangan Redoks):</strong> ${m.spmTip}
+          <strong>🎯 Tip Skor A+ SPM (Keseimbangan Redoks) <em class="bi-en-inline">SPM A+ Tip (Redox Equilibrium)</em>:</strong> ${m.spmTip}
         </div>
       `;
 
@@ -1069,11 +1078,11 @@
         b.classList.toggle("btn-dark", !act);
       });
 
-      modePill.textContent = m.badge;
-      mainTitle.textContent = m.title;
-      stepBadge.textContent = `Langkah ${sim.step} / 5`;
-      stepKicker.textContent = `PROSEDUR KSSM • LANGKAH ${sim.step} DARIPADA 5`;
-      stepTitle.textContent = meta.title;
+      modePill.innerHTML = m.badgeHtml;
+      mainTitle.innerHTML = m.titleHtml;
+      stepBadge.textContent = `Langkah / Step ${sim.step} / 5`;
+      stepKicker.textContent = `PROSEDUR KSSM • LANGKAH / STEP ${sim.step} / 5`;
+      stepTitle.innerHTML = meta.titleHtml;
 
       stepperEl.innerHTML = STEP_META.map((s) => {
         const isSkippedHeat = s.num === 2 && !m.needsHeat;
@@ -1081,7 +1090,7 @@
         return `
           <div class="tit3d-step-chip ${cls}" title="${s.title}">
             <span class="tit3d-snum">${cls === "done" ? "✓" : s.num}</span>
-            <span class="tit3d-slabel">${isSkippedHeat ? "Akueus (Auto)" : s.short}</span>
+            <span class="tit3d-slabel">${isSkippedHeat ? 'Akueus <em class="bi-en-inline">Aq (Auto)</em>' : s.short}</span>
           </div>
         `;
       }).join("");
@@ -1092,101 +1101,101 @@
 
       if (sim.step === 1) {
         descTxt = m.needsHeat
-          ? "Pasang mangkuk pijar berisi serbuk putih PbBr₂ di atas segi tiga tanah liat dan tungku kaki tiga, celupkan dua elektrod karbon dan sambungkan bateri 6V, suis serta ammeter."
-          : `Isi sel elektrolitik dengan ${m.badge.replace("Bahagian B • ", "")}, masukkan dua elektrod karbon dengan tabung uji terbalik berisi air dan sambungkan litar elektrik.`;
+          ? 'Pasang mangkuk pijar berisi serbuk putih PbBr₂ di atas segi tiga tanah liat dan tungku kaki tiga, celupkan dua elektrod karbon dan sambungkan bateri 6V, suis serta ammeter.<span class="bi-en">Place the crucible containing white PbBr₂ powder on the pipe-clay triangle and tripod stand, dip two carbon electrodes, and connect the 6V battery, switch, and ammeter.</span>'
+          : `Isi sel elektrolitik dengan ${m.badgeHtml.replace(/Bahagian B • /g, "")}, masukkan dua elektrod karbon dengan tabung uji terbalik berisi air dan sambungkan litar elektrik.<span class="bi-en">Fill the electrolytic cell with the aqueous solution, insert two carbon electrodes with inverted water-filled test tubes, and connect the electric circuit.</span>`;
         html = `
           <button type="button" id="e3AssembleBtn" class="btn btn-lime" ${busyDis}>
-            🔌 Pasang Radas, Elektrod Karbon &amp; Sambungkan Litar
+            🔌 Pasang Radas, Elektrod Karbon &amp; Sambungkan Litar <em class="bi-en-inline">Assemble Apparatus &amp; Connect Circuit</em>
           </button>
-          <small class="tit3d-micro-hint">💡 Anda juga boleh klik terus pada <strong>${m.needsHeat ? "Mangkuk Pijar" : "Sel Elektrolitik"}</strong> dalam paparan 3D.</small>
+          <small class="tit3d-micro-hint">💡 Anda juga boleh klik terus pada <strong>${m.needsHeat ? "Mangkuk Pijar" : "Sel Elektrolitik"}</strong> dalam paparan 3D.<span class="bi-en">You can also click directly on the <strong>${m.needsHeat ? "Crucible" : "Electrolytic Cell"}</strong> in the 3D view.</span></small>
         `;
       } else if (sim.step === 2) {
         const pct = Math.round(sim.meltProgress * 100);
-        descTxt = "Nyalakan Penunu Bunsen untuk memanaskan serbuk putih PbBr₂ sehingga melebur sepenuhnya menjadi cecair lut cahaya. Cuba uji menutup suis semasa masih pepejal untuk melihat konsep kekonduksian ion!";
+        descTxt = 'Nyalakan Penunu Bunsen untuk memanaskan serbuk putih PbBr₂ sehingga melebur sepenuhnya menjadi cecair lut cahaya. Cuba uji menutup suis semasa masih pepejal untuk melihat konsep kekonduksian ion!<span class="bi-en">Light the Bunsen burner to heat the white PbBr₂ powder until it melts completely into a translucent liquid. Try closing the switch while it is still solid to test ionic conductivity!</span>';
         html = `
           <div class="tit3d-progress-wrap">
             <div class="tit3d-progress-meta">
-              <span>Status Peleburan PbBr₂</span>
-              <strong id="e3MeltLbl">${pct}% (${pct >= 100 ? "Lebur Sepenuhnya!" : "Pepejal"})</strong>
+              <span>Status Peleburan PbBr₂ <em class="bi-en-inline">PbBr₂ Melting Status</em></span>
+              <strong id="e3MeltLbl">${pct}% (${pct >= 100 ? "Lebur / Molten!" : "Pepejal / Solid"})</strong>
             </div>
             <div class="tit3d-progress-track"><div class="tit3d-progress-fill" id="e3MeltBar" style="width:${pct}%;background:linear-gradient(90deg,#f59e0b,#ef4444);"></div></div>
           </div>
           <div class="btn-row">
             <button type="button" id="e3BurnerBtn" class="btn ${sim.burnerLit ? "btn-danger" : "btn-lime"}" ${busyDis}>
-              ${sim.burnerLit ? "⏹ Padamkan Penunu Bunsen" : "🔥 Nyalakan Penunu Bunsen"}
+              ${sim.burnerLit ? '⏹ Padamkan Penunu Bunsen <em class="bi-en-inline">Turn Off Burner</em>' : '🔥 Nyalakan Penunu Bunsen <em class="bi-en-inline">Light Bunsen Burner</em>'}
             </button>
-            <button type="button" id="e3TestSolidSwBtn" class="btn btn-dark btn-sm" ${busyDis}>⚡ Cuba Tutup Suis</button>
+            <button type="button" id="e3TestSolidSwBtn" class="btn btn-dark btn-sm" ${busyDis}>⚡ Cuba Tutup Suis <em class="bi-en-inline">Try Closing Switch</em></button>
           </div>
         `;
       } else if (sim.step === 3) {
         const pct = Math.round(sim.elecProgress * 100);
-        descTxt = "Hidupkan suis litar elektrik untuk memulakan elektrolisis. Perhatikan pesongan jarum ammeter dan perubahan fizikal yang berlaku di anod (+) serta katod (−).";
+        descTxt = 'Hidupkan suis litar elektrik untuk memulakan elektrolisis. Perhatikan pesongan jarum ammeter dan perubahan fizikal yang berlaku di anod (+) serta katod (−).<span class="bi-en">Turn on the circuit switch to start electrolysis. Observe the ammeter needle deflection and physical changes occurring at the anode (+) and cathode (−).</span>';
         html = `
           <div class="tit3d-progress-wrap">
             <div class="tit3d-progress-meta">
-              <span>Kemajuan Elektrolisis</span>
+              <span>Kemajuan Elektrolisis <em class="bi-en-inline">Electrolysis Progress</em></span>
               <strong id="e3ElecLbl">${pct}%</strong>
             </div>
             <div class="tit3d-progress-track"><div class="tit3d-progress-fill" id="e3ElecBar" style="width:${pct}%"></div></div>
           </div>
           <div class="btn-row">
             <button type="button" id="e3SwitchBtn" class="btn ${sim.switchClosed ? "btn-danger" : "btn-lime"}" ${busyDis}>
-              ${sim.switchClosed ? "⏹ Matikan Suis (OFF)" : "⚡ Hidupkan Suis Litar (ON)"}
+              ${sim.switchClosed ? '⏹ Matikan Suis (OFF) <em class="bi-en-inline">Switch OFF</em>' : '⚡ Hidupkan Suis Litar (ON) <em class="bi-en-inline">Switch ON</em>'}
             </button>
-            ${sim.elecProgress >= 0.65 ? `<button type="button" id="e3GoStep4Btn" class="btn btn-brand btn-sm">🔥 Terus ke Langkah 4 (Ujian Gas)</button>` : ""}
+            ${sim.elecProgress >= 0.65 ? `<button type="button" id="e3GoStep4Btn" class="btn btn-brand btn-sm">🔥 Terus ke Langkah 4 (Ujian Gas) <em class="bi-en-inline">Go to Step 4</em></button>` : ""}
           </div>
-          <small class="tit3d-micro-hint">💡 Gunakan butang kamera <strong>Zum Ammeter</strong> atau <strong>Zum Anod &amp; Katod</strong> di atas untuk pemerhatian lebih jelas.</small>
+          <small class="tit3d-micro-hint">💡 Gunakan butang kamera <strong>Zum Ammeter</strong> atau <strong>Zum Anod &amp; Katod</strong> di atas untuk pemerhatian lebih jelas.<span class="bi-en">Use the <strong>Zoom Ammeter</strong> or <strong>Zoom Electrodes</strong> camera buttons above for clearer observation.</span></small>
         `;
       } else if (sim.step === 4) {
         if (m.id === "molten_pbbr2") {
-          descTxt = "Sahkan pemerhatian hasil elektrolisis leburan PbBr₂ di anod (+) dan katod (−) sebelum membuka Jadual Pemerhatian & Persamaan Setengah.";
+          descTxt = 'Sahkan pemerhatian hasil elektrolisis leburan PbBr₂ di anod (+) dan katod (−) sebelum membuka Jadual Pemerhatian &amp; Persamaan Setengah.<span class="bi-en">Verify the electrolysis product observations of molten PbBr₂ at the anode (+) and cathode (−) before unlocking the Observation Table &amp; Half Equations.</span>';
           html = `
             <div class="btn-row">
               <button type="button" id="e3TestAnodeBtn" class="btn ${sim.anodeTested ? "btn-dark" : "btn-brand"}" ${busyDis}>
-                ${sim.anodeTested ? "✓ Anod (Gas Br₂) Disahkan" : "🟤 Sahkan Gas Perang Br₂ (Anod +)"}
+                ${sim.anodeTested ? '✓ Anod (Gas Br₂) Disahkan <em class="bi-en-inline">Anode Verified</em>' : '🟤 Sahkan Gas Perang Br₂ (Anod +) <em class="bi-en-inline">Verify Brown Br₂ Gas</em>'}
               </button>
               <button type="button" id="e3TestCathodeBtn" class="btn ${sim.cathodeTested ? "btn-dark" : "btn-lime"}" ${busyDis}>
-                ${sim.cathodeTested ? "✓ Katod (Logam Pb) Disahkan" : "⚪ Sahkan Globul Plumbum Pb (Katod −)"}
+                ${sim.cathodeTested ? '✓ Katod (Logam Pb) Disahkan <em class="bi-en-inline">Cathode Verified</em>' : '⚪ Sahkan Globul Plumbum Pb (Katod −) <em class="bi-en-inline">Verify Lead Globules</em>'}
               </button>
             </div>
           `;
         } else if (m.id === "aq_cuso4") {
-          descTxt = "Gas tidak berwarna terkumpul dalam tabung uji anod (+). Klik 'Uji Gas Anod (Kayu Uji Berbara)' untuk mengesahkan identiti gas oksigen (O₂).";
+          descTxt = 'Gas tidak berwarna terkumpul dalam tabung uji anod (+). Klik \'Uji Gas Anod (Kayu Uji Berbara)\' untuk mengesahkan identiti gas oksigen (O₂).<span class="bi-en">Colourless gas collects in the anode (+) test tube. Click \'Test Anode Gas (Glowing Splinter)\' to confirm the identity of oxygen gas (O₂).</span>';
           html = `
             <div class="btn-row">
               <button type="button" id="e3TestAnodeBtn" class="btn btn-lime" ${busyDis}>
-                🔥 Uji Gas Anod: Kayu Uji Berbara (O₂)
+                🔥 Uji Gas Anod: Kayu Uji Berbara (O₂) <em class="bi-en-inline">Test Anode Gas: Glowing Splinter</em>
               </button>
               <button type="button" id="e3TestCathodeBtn" class="btn btn-dark btn-sm" ${busyDis}>
-                🟤 Semak Enapan Katod (Cu)
+                🟤 Semak Enapan Katod (Cu) <em class="bi-en-inline">Check Cathode Deposit</em>
               </button>
             </div>
           `;
         } else {
-          descTxt = "Gas tidak berwarna terkumpul di anod dan katod dalam nisbah isi padu 1 : 2. Uji kedua-dua gas dengan kayu uji berbara (anod) dan kayu uji menyala (katod)!";
+          descTxt = 'Gas tidak berwarna terkumpul di anod dan katod dalam nisbah isi padu 1 : 2. Uji kedua-dua gas dengan kayu uji berbara (anod) dan kayu uji menyala (katod)!<span class="bi-en">Colourless gas collects at the anode and cathode in a 1 : 2 volume ratio. Test both gases with a glowing wooden splinter (anode) and a burning wooden splinter (cathode)!</span>';
           html = `
             <div class="btn-row">
               <button type="button" id="e3TestAnodeBtn" class="btn ${sim.anodeTested ? "btn-dark" : "btn-brand"}" ${busyDis}>
-                ${sim.anodeTested ? "✓ Anod: O₂ Disahkan (Menyala Semula)" : "🔥 Uji Gas Anod: Kayu Uji Berbara"}
+                ${sim.anodeTested ? '✓ Anod: O₂ Disahkan (Menyala Semula) <em class="bi-en-inline">Anode: O₂ Confirmed</em>' : '🔥 Uji Gas Anod: Kayu Uji Berbara <em class="bi-en-inline">Test Anode: Glowing Splinter</em>'}
               </button>
               <button type="button" id="e3TestCathodeBtn" class="btn ${sim.cathodeTested ? "btn-dark" : "btn-lime"}" ${busyDis}>
-                ${sim.cathodeTested ? "✓ Katod: H₂ Disahkan (Bunyi 'Pop')" : "💥 Uji Gas Katod: Kayu Uji Menyala"}
+                ${sim.cathodeTested ? '✓ Katod: H₂ Disahkan (Bunyi \'Pop\') <em class="bi-en-inline">Cathode: H₂ Confirmed</em>' : '💥 Uji Gas Katod: Kayu Uji Menyala <em class="bi-en-inline">Test Cathode: Burning Splinter</em>'}
               </button>
             </div>
           `;
         }
       } else if (sim.step === 5) {
-        descTxt = "Tahniah! Semua pemerhatian dan ujian pengesahan selesai. Semak jadual perbandingan Anod vs Katod, persamaan setengah dan persamaan ion keseluruhan di bawah.";
+        descTxt = 'Tahniah! Semua pemerhatian dan ujian pengesahan selesai. Semak jadual perbandingan Anod vs Katod, persamaan setengah dan persamaan ion keseluruhan di bawah.<span class="bi-en">Congratulations! All observations and confirmatory tests are complete. Review the Anode vs Cathode comparison table, half equations, and overall ionic equation below.</span>';
         html = `
-          <div class="tit3d-substep-ok">🎉 Eksperimen ${m.badge} telah lengkap sepenuhnya!</div>
+          <div class="tit3d-substep-ok">🎉 Eksperimen ${m.badgeHtml} telah lengkap sepenuhnya!<span class="bi-en">Experiment is fully completed!</span></div>
           <div class="btn-row">
-            <button type="button" id="e3ScrollSumBtn" class="btn btn-brand btn-sm">📋 Lihat Jadual &amp; Persamaan Setengah</button>
-            <button type="button" id="e3RedoBtn" class="btn btn-dark btn-sm">🔄 Ulang Semula</button>
+            <button type="button" id="e3ScrollSumBtn" class="btn btn-brand btn-sm">📋 Lihat Jadual &amp; Persamaan Setengah <em class="bi-en-inline">View Table &amp; Half Equations</em></button>
+            <button type="button" id="e3RedoBtn" class="btn btn-dark btn-sm">🔄 Ulang Semula <em class="bi-en-inline">Restart</em></button>
           </div>
         `;
       }
 
-      stepDesc.textContent = descTxt;
+      stepDesc.innerHTML = descTxt;
       actionArea.innerHTML = html;
 
       // Pautkan acara butang dinamik
@@ -1345,13 +1354,13 @@
         const mLbl = actionArea.querySelector("#e3MeltLbl");
         const mBar = actionArea.querySelector("#e3MeltBar");
         const pct = Math.round(sim.meltProgress * 100);
-        if (mLbl) mLbl.textContent = `${pct}% (${pct >= 100 ? "Lebur Sepenuhnya!" : "Melebur..."})`;
+        if (mLbl) mLbl.textContent = `${pct}% (${pct >= 100 ? "Lebur / Molten!" : "Melebur / Melting..."})`;
         if (mBar) mBar.style.width = `${pct}%`;
 
         if (sim.meltProgress >= 1.0 && sim.step === 2) {
           sim.step = 3;
           showAlert(
-            "✅ <strong>Serbuk PbBr₂ telah melebur sepenuhnya!</strong> Ion Pb²⁺ dan ion Br⁻ kini bebas bergerak. Teruskan ke <strong>Langkah 3: Hidupkan Suis Litar</strong>!",
+            '✅ <strong>Serbuk PbBr₂ telah melebur sepenuhnya!</strong> Ion Pb²⁺ dan ion Br⁻ kini bebas bergerak. Teruskan ke <strong>Langkah 3: Hidupkan Suis Litar</strong>!<span class="bi-en"><strong>PbBr₂ powder has melted completely!</strong> Pb²⁺ and Br⁻ ions are now free to move. Proceed to <strong>Step 3: Turn On Circuit Switch</strong>!</span>',
             "success"
           );
           renderUI();

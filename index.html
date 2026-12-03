@@ -6,13 +6,13 @@
   <meta name="theme-color" content="#071124" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="description" content="Portal pembelajaran dan ulang kaji interaktif Kimia KSSM Tingkatan 4 &amp; 5 (SPM 4541): Nota Visual, 46 Amali Wajib (100% Simulasi 3D), Klinik Asas, Kad Laporan Diagnostik &amp; 56 Set Percubaan SPM." />
+  <meta name="description" content="Portal pembelajaran dan ulang kaji interaktif Kimia KSSM Tingkatan 4 &amp; 5 (SPM 4541) / Interactive KSSM Form 4 &amp; 5 Chemistry (SPM 4541) Learning Portal: Nota Visual, 46 Amali Wajib (100% Simulasi 3D), Klinik Asas, Kad Laporan Diagnostik &amp; 56 Set Percubaan SPM." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230284c7'/%3E%3Cstop offset='1' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='40' height='40' rx='11' fill='url(%23g)'/%3E%3Cpath d='M15 7H25M17 7V15L9.5 30C8.6 31.8 9.9 34 12 34H28C30.1 34 31.4 31.8 30.5 30L23 15V7' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M12 25H28L30 29.8C30.6 31.2 29.6 32.8 28 32.8H12C10.4 32.8 9.4 31.2 10 29.8L12 25Z' fill='%2367e8f9'/%3E%3C/svg%3E" />
-  <title>Mutiara ChemLab — Panitia Kimia • SMK Mutiara, Labuan</title>
+  <title>Mutiara ChemLab — Panitia Kimia / Chemistry Panel • SMK Mutiara, Labuan</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=68" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=69" />
 </head>
 <body>
   <!-- Latar Molekul Heksagon Futuristik (Sifar Gangguan Bacaan) -->
@@ -48,7 +48,7 @@
           </span>
           <span class="brand-meta">
             <strong id="headerSiteTitle">Mutiara ChemLab</strong>
-            <small id="headerSiteSubtitle">Panitia Kimia &bull; SMK Mutiara, Labuan</small>
+            <small id="headerSiteSubtitle">Panitia Kimia <em class="bi-en-inline">Chemistry Panel</em> &bull; SMK Mutiara, Labuan</small>
           </span>
         </button>
       </div>
@@ -57,78 +57,78 @@
       <div class="search-wrap desktop-only">
         <div class="search-field">
           <span class="search-ico" aria-hidden="true">⌕</span>
-          <input id="globalSearchInput" type="text" placeholder="Cari nota, amali 3D, formula, kuiz, SPM..." aria-label="Carian pantas" />
+          <input id="globalSearchInput" type="text" placeholder="Cari nota, amali 3D, formula, kuiz, SPM... / Search notes, 3D labs, quiz..." aria-label="Carian pantas / Quick search" />
           <kbd class="search-kbd" aria-hidden="true">Ctrl K</kbd>
-          <button id="clearSearchBtn" class="clear-btn hidden" type="button" aria-label="Kosongkan carian">✕</button>
+          <button id="clearSearchBtn" class="clear-btn hidden" type="button" aria-label="Kosongkan carian / Clear search">✕</button>
         </div>
         <div id="searchResultsPanel" class="search-dropdown hidden"></div>
       </div>
 
       <!-- Kanan: Kluster Kawalan Bersepadu (Command Cluster) -->
       <div class="topbar-right">
-        <button id="mobileSearchToggle" class="icon-btn md-hidden" type="button" aria-label="Cari" title="Carian Pantas">⌕</button>
+        <button id="mobileSearchToggle" class="icon-btn md-hidden" type="button" aria-label="Cari / Search" title="Carian Pantas / Quick Search">⌕</button>
 
-        <div class="cmd-cluster" role="toolbar" aria-label="Utiliti Portal ChemLab">
+        <div class="cmd-cluster" role="toolbar" aria-label="Utiliti Portal ChemLab / ChemLab Portal Utilities">
           <!-- Penukar Paparan Antara Muka Laptop / Telefon Pintar -->
-          <div class="device-toggle-group desktop-device-switch" role="group" aria-label="Pilih Paparan Peranti">
+          <div class="device-toggle-group desktop-device-switch" role="group" aria-label="Pilih Paparan Peranti / Choose Device View">
             <button type="button" class="dev-pill active" data-device-mode="laptop" title="Antara Muka Laptop / Desktop">💻 <span>Laptop</span></button>
-            <button type="button" class="dev-pill" data-device-mode="mobile" title="Antara Muka Telefon Pintar">📱 <span>Telefon</span></button>
+            <button type="button" class="dev-pill" data-device-mode="mobile" title="Antara Muka Telefon Pintar / Mobile View">📱 <span>Telefon <em class="bi-en-inline">Phone</em></span></button>
           </div>
 
           <span class="cmd-sep desktop-device-switch" aria-hidden="true"></span>
 
-          <button id="openSpmRefBtn" class="btn btn-lime btn-sm cmd-ref-btn" type="button" title="Buka Lampiran Rasmi SPM (Jadual E°, Ion, Garam &amp; Organik)">📋 <span class="hide-xs">Lampiran SPM</span></button>
+          <button id="openSpmRefBtn" class="btn btn-lime btn-sm cmd-ref-btn" type="button" title="Buka Lampiran Rasmi SPM (Jadual E°, Ion, Garam &amp; Organik) / Open Official SPM Reference">📋 <span class="hide-xs">Lampiran SPM <em class="bi-en-inline">SPM Ref</em></span></button>
 
-          <button id="themePickerBtn" class="icon-btn sm theme-picker-btn" type="button" title="Pilih Tema Warna &amp; Paparan" aria-label="Pilih Tema Website" aria-expanded="false">🎨</button>
+          <button id="themePickerBtn" class="icon-btn sm theme-picker-btn" type="button" title="Pilih Tema Warna &amp; Paparan / Choose Colour Theme &amp; Display" aria-label="Pilih Tema Website / Choose Theme" aria-expanded="false">🎨</button>
 
-          <button id="fontSizeCycleBtn" class="icon-btn sm font-cycle-btn hide-xs" type="button" title="Tukar Saiz Teks (Kecil / Sederhana / Besar)" aria-label="Tukar Saiz Teks">Aa</button>
+          <button id="fontSizeCycleBtn" class="icon-btn sm font-cycle-btn hide-xs" type="button" title="Tukar Saiz Teks (Kecil / Sederhana / Besar) / Change Text Size" aria-label="Tukar Saiz Teks / Change Text Size">Aa</button>
 
-          <button id="darkModeToggleBtn" class="icon-btn sm" type="button" title="Tukar Mod Terang / Gelap" aria-label="Tukar Mod Terang atau Gelap">
+          <button id="darkModeToggleBtn" class="icon-btn sm" type="button" title="Tukar Mod Terang / Gelap — Toggle Light / Dark Mode" aria-label="Tukar Mod Terang atau Gelap / Toggle Light or Dark Mode">
             <span class="sun-ico">☀</span>
             <span class="moon-ico">☾</span>
           </button>
 
           <span class="cmd-sep hide-xs" aria-hidden="true"></span>
 
-          <button id="modeSwitchBtn" class="btn btn-brand btn-sm cmd-guru-btn" type="button" title="Tukar ke Mod Guru (CMS)">
+          <button id="modeSwitchBtn" class="btn btn-brand btn-sm cmd-guru-btn" type="button" title="Tukar ke Mod Guru (CMS) / Switch to Teacher Mode (CMS)">
             <span aria-hidden="true">⚙</span>
-            <span id="modeSwitchLabel" class="hide-xs">Mod Guru</span>
+            <span id="modeSwitchLabel" class="hide-xs">Mod Guru <em class="bi-en-inline">Teacher</em></span>
           </button>
         </div>
       </div>
     </div>
 
     <!-- Panel Pemilih Tema Pelajar -->
-    <div id="themePickerPopover" class="theme-popover hidden" role="dialog" aria-label="Pilih Tema Website">
+    <div id="themePickerPopover" class="theme-popover hidden" role="dialog" aria-label="Pilih Tema Website / Choose Theme">
       <div class="theme-pop-head">
-        <strong>⚛️ Tema &amp; Paparan ChemLab</strong>
-        <button id="closeThemePopBtn" class="icon-btn sm" type="button" aria-label="Tutup">✕</button>
+        <strong>⚛️ Tema &amp; Paparan ChemLab <em class="bi-en-inline">Theme &amp; Display</em></strong>
+        <button id="closeThemePopBtn" class="icon-btn sm" type="button" aria-label="Tutup / Close">✕</button>
       </div>
       <div class="theme-swatch-grid">
-        <button type="button" class="theme-swatch" data-pick-theme="blue"><span class="sw-dot" style="background:linear-gradient(135deg,#0284c7,#10b981);"></span><span>Sian Kuantum</span></button>
-        <button type="button" class="theme-swatch" data-pick-theme="emerald"><span class="sw-dot" style="background:linear-gradient(135deg,#059669,#14b8a6);"></span><span>Zamrud Bio</span></button>
-        <button type="button" class="theme-swatch" data-pick-theme="purple"><span class="sw-dot" style="background:linear-gradient(135deg,#7c3aed,#06b6d4);"></span><span>Plasma Ungu</span></button>
-        <button type="button" class="theme-swatch" data-pick-theme="rose"><span class="sw-dot" style="background:linear-gradient(135deg,#e11d48,#fb7185);"></span><span>Indikator Ros</span></button>
-        <button type="button" class="theme-swatch" data-pick-theme="amber"><span class="sw-dot" style="background:linear-gradient(135deg,#d97706,#f59e0b);"></span><span>Foton Ambar</span></button>
-        <button type="button" class="theme-swatch" data-pick-theme="sepia"><span class="sw-dot" style="background:linear-gradient(135deg,#b45309,#f5e6c8);"></span><span>Kertas Makmal</span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="blue"><span class="sw-dot" style="background:linear-gradient(135deg,#0284c7,#10b981);"></span><span class="bi-lbl"><span>Sian Kuantum</span><em class="bi-en-sub">Quantum Cyan</em></span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="emerald"><span class="sw-dot" style="background:linear-gradient(135deg,#059669,#14b8a6);"></span><span class="bi-lbl"><span>Zamrud Bio</span><em class="bi-en-sub">Bio Emerald</em></span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="purple"><span class="sw-dot" style="background:linear-gradient(135deg,#7c3aed,#06b6d4);"></span><span class="bi-lbl"><span>Plasma Ungu</span><em class="bi-en-sub">Purple Plasma</em></span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="rose"><span class="sw-dot" style="background:linear-gradient(135deg,#e11d48,#fb7185);"></span><span class="bi-lbl"><span>Indikator Ros</span><em class="bi-en-sub">Rose Indicator</em></span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="amber"><span class="sw-dot" style="background:linear-gradient(135deg,#d97706,#f59e0b);"></span><span class="bi-lbl"><span>Foton Ambar</span><em class="bi-en-sub">Amber Photon</em></span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="sepia"><span class="sw-dot" style="background:linear-gradient(135deg,#b45309,#f5e6c8);"></span><span class="bi-lbl"><span>Kertas Makmal</span><em class="bi-en-sub">Lab Paper</em></span></button>
       </div>
       <div class="theme-pop-row">
-        <span class="micro-label">PAPARAN PERANTI</span>
+        <span class="micro-label">PAPARAN PERANTI <em class="bi-en-inline">DEVICE VIEW</em></span>
         <div class="btn-row">
           <button type="button" class="btn btn-light btn-sm" data-pick-device="auto">⚡ Auto</button>
           <button type="button" class="btn btn-light btn-sm" data-pick-device="laptop">💻 Laptop</button>
-          <button type="button" class="btn btn-light btn-sm" data-pick-device="mobile">📱 Telefon</button>
+          <button type="button" class="btn btn-light btn-sm" data-pick-device="mobile">📱 Telefon <em class="bi-en-inline">Phone</em></button>
         </div>
       </div>
       <div class="theme-pop-row">
-        <span class="micro-label">MOD CAHAYA</span>
+        <span class="micro-label">MOD CAHAYA <em class="bi-en-inline">LIGHT MODE</em></span>
         <div class="btn-row">
-          <button type="button" class="btn btn-light btn-sm" data-pick-dark="false">☀ Terang</button>
-          <button type="button" class="btn btn-dark btn-sm" data-pick-dark="true">☾ Gelap</button>
+          <button type="button" class="btn btn-light btn-sm" data-pick-dark="false">☀ Terang <em class="bi-en-inline">Light</em></button>
+          <button type="button" class="btn btn-dark btn-sm" data-pick-dark="true">☾ Gelap <em class="bi-en-inline">Dark</em></button>
         </div>
       </div>
       <div class="theme-pop-row">
-        <span class="micro-label">SAIZ TEKS</span>
+        <span class="micro-label">SAIZ TEKS <em class="bi-en-inline">TEXT SIZE</em></span>
         <div class="btn-row">
           <button type="button" class="btn btn-light btn-sm" data-pick-font="sm">A-</button>
           <button type="button" class="btn btn-light btn-sm" data-pick-font="md">A</button>
@@ -139,7 +139,7 @@
 
     <!-- Bar Carian Mudah Alih -->
     <div id="mobileSearchBar" class="mobile-search hidden">
-      <input id="mobileSearchInput" type="text" placeholder="Cari topik, amali 3D, simulasi, kuiz, SPM..." />
+      <input id="mobileSearchInput" type="text" placeholder="Cari topik, amali 3D, simulasi, kuiz, SPM... / Search topics, 3D labs..." />
       <div id="mobileSearchResults" class="search-dropdown static hidden"></div>
     </div>
   </header>
@@ -151,8 +151,8 @@
     <aside id="chapterSidebar" class="sidebar">
       <div class="sidebar-head">
         <div class="sidebar-head-top">
-          <span class="micro-label" id="sidebarFormLabel">⚛️ SENARAI BAB KSSM</span>
-          <button id="closeSidebarBtn" class="icon-btn sm lg-hidden" type="button" aria-label="Tutup Menu Bab">✕</button>
+          <span class="micro-label" id="sidebarFormLabel">⚛️ SENARAI BAB KSSM <em class="bi-en-inline">KSSM CHAPTERS</em></span>
+          <button id="closeSidebarBtn" class="icon-btn sm lg-hidden" type="button" aria-label="Tutup Menu Bab / Close Chapter Menu">✕</button>
         </div>
       </div>
 
@@ -160,7 +160,7 @@
 
       <div class="sidebar-foot">
         <div class="progress-row">
-          <span>Kemajuan Amali Wajib</span>
+          <span>Kemajuan Amali Wajib <em class="bi-en-inline">Lab Progress</em></span>
           <strong id="sidebarStatsText">0/46 Amali</strong>
         </div>
         <div class="progress-track">
@@ -171,42 +171,42 @@
 
     <main class="workspace">
       <!-- Bar Kawalan Atas Ruang Kerja: Tab Segmen Modul Utama + Penukar Tingkatan -->
-      <section class="workspace-top-hub no-print" aria-label="Navigasi Modul Utama dan Tingkatan">
+      <section class="workspace-top-hub no-print" aria-label="Navigasi Modul Utama dan Tingkatan / Main Modules and Form Navigation">
         <div class="hub-row-primary">
-          <div class="hub-module-pills" role="navigation" aria-label="Modul Utama ChemLab">
-            <button id="btnMasterAmali" class="hub-mod-pill mod-emerald" type="button" title="Senarai Induk 46 Amali Wajib">
+          <div class="hub-module-pills" role="navigation" aria-label="Modul Utama ChemLab / ChemLab Main Modules">
+            <button id="btnMasterAmali" class="hub-mod-pill mod-emerald" type="button" title="Senarai Induk 46 Amali Wajib / Master List of 46 Compulsory Experiments">
               <span class="hm-ico">🧪</span>
-              <span class="hm-text">Amali Wajib</span>
+              <span class="hm-text"><span>Amali Wajib</span><em class="bi-en-sub">Compulsory Labs</em></span>
               <span id="masterAmaliDoneBadge" class="mini-counter">0/46</span>
               <span class="hm-bar"><span id="amaliQuickBar" class="qt-fill emerald" style="width:4%"></span></span>
             </button>
 
-            <button id="btnBasicClinic" class="hub-mod-pill mod-amber" type="button" title="Klinik Asas &amp; Misi Lulus">
+            <button id="btnBasicClinic" class="hub-mod-pill mod-amber" type="button" title="Klinik Asas &amp; Misi Lulus / Basic Clinic &amp; Pass Mission">
               <span class="hm-ico">🆘</span>
-              <span class="hm-text">Klinik Asas</span>
+              <span class="hm-text"><span>Klinik Asas</span><em class="bi-en-sub">Basic Clinic</em></span>
               <span id="clinicProgressBadge" class="mini-counter">0/15</span>
               <span class="hm-bar"><span id="clinicQuickBar" class="qt-fill amber" style="width:4%"></span></span>
             </button>
 
-            <button id="btnSpmQuick" class="hub-mod-pill mod-cyan" type="button" title="Soalan &amp; Percubaan SPM">
+            <button id="btnSpmQuick" class="hub-mod-pill mod-cyan" type="button" title="Soalan &amp; Percubaan SPM / SPM Questions &amp; Trials">
               <span class="hm-ico">📄</span>
-              <span class="hm-text">Soalan SPM</span>
+              <span class="hm-text"><span>Soalan SPM</span><em class="bi-en-sub">SPM Papers</em></span>
               <span id="sidebarSpmCountBadge" class="mini-counter">0</span>
               <span class="hm-bar"><span id="spmQuickBar" class="qt-fill cyan" style="width:100%"></span></span>
             </button>
 
-            <button id="btnDiagReport" class="hub-mod-pill mod-indigo" type="button" title="Kad Laporan &amp; Diagnostik">
+            <button id="btnDiagReport" class="hub-mod-pill mod-indigo" type="button" title="Kad Laporan &amp; Diagnostik / Performance Report &amp; Diagnostics">
               <span class="hm-ico">📊</span>
-              <span class="hm-text">Diagnostik</span>
+              <span class="hm-text"><span>Diagnostik</span><em class="bi-en-sub">Diagnostics</em></span>
               <span id="diagOverallBadge" class="mini-counter">0%</span>
               <span class="hm-bar"><span id="diagQuickBar" class="qt-fill indigo" style="width:4%"></span></span>
             </button>
           </div>
 
-          <div class="hub-form-segment form-switch" role="group" aria-label="Pilih Tingkatan KSSM">
-            <button id="btnForm4" class="form-btn active" type="button">Tingkatan 4</button>
-            <button id="btnForm5" class="form-btn" type="button">Tingkatan 5</button>
-            <button id="btnFormAll" class="form-btn" type="button">Semua</button>
+          <div class="hub-form-segment form-switch" role="group" aria-label="Pilih Tingkatan KSSM / Select KSSM Form">
+            <button id="btnForm4" class="form-btn active" type="button"><span class="bi-lbl"><span>Tingkatan 4</span><em class="bi-en-sub">Form 4</em></span></button>
+            <button id="btnForm5" class="form-btn" type="button"><span class="bi-lbl"><span>Tingkatan 5</span><em class="bi-en-sub">Form 5</em></span></button>
+            <button id="btnFormAll" class="form-btn" type="button"><span class="bi-lbl"><span>Semua</span><em class="bi-en-sub">All</em></span></button>
           </div>
         </div>
 
@@ -239,43 +239,43 @@
           </svg>
           <div class="chapter-hero-main">
             <div class="badge-row">
-              <span id="wsFormBadge" class="hero-pill pill-lime">Tingkatan 4</span>
-              <span id="wsChapterCode" class="hero-pill pill-ink">Bab 1.0</span>
-              <span id="wsThemeBadge" class="hero-pill pill-white">Tema: Kepentingan Kimia</span>
+              <span id="wsFormBadge" class="hero-pill pill-lime">Tingkatan 4 <em class="bi-en-inline">Form 4</em></span>
+              <span id="wsChapterCode" class="hero-pill pill-ink">Bab 1.0 <em class="bi-en-inline">Chapter 1.0</em></span>
+              <span id="wsThemeBadge" class="hero-pill pill-white">Tema: Kepentingan Kimia <em class="bi-en-inline">The Importance of Chemistry</em></span>
             </div>
-            <h1 id="wsChapterTitle" class="chapter-title">Pengenalan kepada Kimia</h1>
+            <h1 id="wsChapterTitle" class="chapter-title">Pengenalan kepada Kimia<span class="bi-en">Introduction to Chemistry</span></h1>
             <p id="wsChapterDesc" class="chapter-desc"></p>
           </div>
           <div class="chapter-nav-btns">
-            <button id="prevChapterBtn" class="btn btn-light btn-sm" type="button">&larr; Sebelum</button>
-            <button id="nextChapterBtn" class="btn btn-lime btn-sm" type="button">Seterusnya &rarr;</button>
+            <button id="prevChapterBtn" class="btn btn-light btn-sm" type="button">&larr; Sebelum <em class="bi-en-inline">Prev</em></button>
+            <button id="nextChapterBtn" class="btn btn-lime btn-sm" type="button">Seterusnya <em class="bi-en-inline">Next</em> &rarr;</button>
           </div>
         </section>
 
         <!-- 6 Tab Ruang Kerja Bab -->
-        <nav class="ws-tabs" role="tablist" aria-label="Tab ruang kerja bab">
+        <nav class="ws-tabs" role="tablist" aria-label="Tab ruang kerja bab / Chapter workspace tabs">
           <button data-tab="nota" class="ws-tab-btn" role="tab" type="button">
-            <span>📖 Nota &amp; Peta Minda</span>
+            <span class="bi-lbl"><span>📖 Nota &amp; Peta Minda</span><em class="bi-en-sub">Notes &amp; Mind Maps</em></span>
             <span id="countNota" class="tab-count">0</span>
           </button>
           <button data-tab="amali" class="ws-tab-btn" role="tab" type="button">
-            <span>🧪 Amali Wajib</span>
+            <span class="bi-lbl"><span>🧪 Amali Wajib</span><em class="bi-en-sub">Compulsory Labs</em></span>
             <span id="countAmali" class="tab-count">0</span>
           </button>
           <button data-tab="simulasi" class="ws-tab-btn" role="tab" type="button">
-            <span>🔬 Simulasi</span>
+            <span class="bi-lbl"><span>🔬 Simulasi</span><em class="bi-en-sub">Simulations</em></span>
             <span id="countSimulasi" class="tab-count">0</span>
           </button>
           <button data-tab="modul" class="ws-tab-btn" role="tab" type="button">
-            <span>✅ Kuiz Latihan</span>
+            <span class="bi-lbl"><span>✅ Kuiz Latihan</span><em class="bi-en-sub">Practice Quizzes</em></span>
             <span id="countModul" class="tab-count">0</span>
           </button>
           <button data-tab="bahan" class="ws-tab-btn" role="tab" type="button">
-            <span>⬇ Bahan &amp; Modul</span>
+            <span class="bi-lbl"><span>⬇ Bahan &amp; Modul</span><em class="bi-en-sub">Materials &amp; Modules</em></span>
             <span id="countBahan" class="tab-count">0</span>
           </button>
           <button data-tab="spm" class="ws-tab-btn" role="tab" type="button">
-            <span>📄 Soalan &amp; Percubaan SPM</span>
+            <span class="bi-lbl"><span>📄 Soalan &amp; Percubaan SPM</span><em class="bi-en-sub">SPM Questions &amp; Trials</em></span>
             <span id="countSpm" class="tab-count">0</span>
           </button>
         </nav>
@@ -289,21 +289,21 @@
   <div id="teacherView" class="teacher-shell hidden">
     <div class="cms-banner">
       <div>
-        <span class="hero-pill pill-lime">PANEL PENGURUSAN GURU</span>
-        <h2>Sistem Pengurusan Kandungan &amp; Antara Muka</h2>
-        <p>Tambah, padam, atau eksport sandaran nota, amali, simulasi, bank soalan kuiz, modul dan set percubaan SPM tanpa menyunting kod.</p>
+        <span class="hero-pill pill-lime">PANEL PENGURUSAN GURU <em class="bi-en-inline">TEACHER MANAGEMENT PANEL</em></span>
+        <h2>Sistem Pengurusan Kandungan &amp; Antara Muka<span class="bi-en">Content &amp; Interface Management System</span></h2>
+        <p>Tambah, padam, atau eksport sandaran nota, amali, simulasi, bank soalan kuiz, modul dan set percubaan SPM tanpa menyunting kod.<span class="bi-en">Add, delete, or export backups of notes, experiments, simulations, quiz bank, modules, and SPM trial sets without editing code.</span></p>
       </div>
-      <button id="backToStudentBtn" class="btn btn-light" type="button">&larr; Paparan Pelajar</button>
+      <button id="backToStudentBtn" class="btn btn-light" type="button">&larr; Paparan Pelajar <em class="bi-en-inline">Student View</em></button>
     </div>
 
     <div class="ws-tabs" role="tablist">
-      <button data-cms-tab="notes" class="cms-tab-btn" type="button">1. Nota Bab</button>
-      <button data-cms-tab="amali" class="cms-tab-btn" type="button">2. Amali Wajib</button>
-      <button data-cms-tab="simulations" class="cms-tab-btn" type="button">3. Simulasi &amp; Embed</button>
-      <button data-cms-tab="questions" class="cms-tab-btn" type="button">4. Bank Soalan Kuiz</button>
-      <button data-cms-tab="modules" class="cms-tab-btn" type="button">5. Modul Muat Turun</button>
-      <button data-cms-tab="spm" class="cms-tab-btn" type="button">6. Percubaan SPM</button>
-      <button data-cms-tab="settings" class="cms-tab-btn" type="button">7. Tema, Antara Muka &amp; Sandaran</button>
+      <button data-cms-tab="notes" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>1. Nota Bab</span><em class="bi-en-sub">Chapter Notes</em></span></button>
+      <button data-cms-tab="amali" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>2. Amali Wajib</span><em class="bi-en-sub">Compulsory Labs</em></span></button>
+      <button data-cms-tab="simulations" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>3. Simulasi &amp; Embed</span><em class="bi-en-sub">Simulations &amp; Embed</em></span></button>
+      <button data-cms-tab="questions" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>4. Bank Soalan Kuiz</span><em class="bi-en-sub">Quiz Question Bank</em></span></button>
+      <button data-cms-tab="modules" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>5. Modul Muat Turun</span><em class="bi-en-sub">Download Modules</em></span></button>
+      <button data-cms-tab="spm" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>6. Percubaan SPM</span><em class="bi-en-sub">SPM Trial Papers</em></span></button>
+      <button data-cms-tab="settings" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>7. Tema, Antara Muka &amp; Sandaran</span><em class="bi-en-sub">Theme, UI &amp; Backup</em></span></button>
     </div>
 
     <div id="cmsContentArea" class="stack-lg"></div>
@@ -313,49 +313,49 @@
   <div id="teacherAuthModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
     <div class="modal-card">
       <div class="modal-head">
-        <h3>Akses Mod Guru</h3>
-        <button id="closeAuthModalBtn" class="icon-btn sm" type="button" aria-label="Tutup">✕</button>
+        <h3>Akses Mod Guru<span class="bi-en">Teacher Mode Access</span></h3>
+        <button id="closeAuthModalBtn" class="icon-btn sm" type="button" aria-label="Tutup / Close">✕</button>
       </div>
-      <p class="muted-text">Masukkan kata laluan guru untuk mengurus kandungan dan tema portal.</p>
-      <input id="teacherPasscodeInput" type="password" class="input-field" autocomplete="off" placeholder="Masukkan kata laluan..." />
-      <p id="authErrorMsg" class="error-text hidden">Kata laluan tidak tepat. Sila cuba lagi.</p>
+      <p class="muted-text">Masukkan kata laluan guru untuk mengurus kandungan dan tema portal.<span class="bi-en">Enter the teacher passcode to manage portal content and theme.</span></p>
+      <input id="teacherPasscodeInput" type="password" class="input-field" autocomplete="off" placeholder="Masukkan kata laluan... / Enter passcode..." />
+      <p id="authErrorMsg" class="error-text hidden">Kata laluan tidak tepat. Sila cuba lagi.<span class="bi-en">Incorrect passcode. Please try again.</span></p>
       <div class="btn-row">
-        <button id="submitAuthBtn" class="btn btn-brand flex-1" type="button">Masuk Mod Guru</button>
+        <button id="submitAuthBtn" class="btn btn-brand flex-1" type="button">Masuk Mod Guru <em class="bi-en-inline">Enter Teacher Mode</em></button>
       </div>
     </div>
   </div>
 
   <!-- ==================== MODAL LAMPIRAN RASMI SPM ==================== -->
-  <div id="spmRefModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Lampiran Rasmi & Rujukan Pantas Kimia SPM">
+  <div id="spmRefModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Lampiran Rasmi &amp; Rujukan Pantas Kimia SPM / Official SPM Chemistry Reference">
     <div class="modal-card" style="max-width:860px;width:94vw;max-height:86vh;display:flex;flex-direction:column;gap:0.85rem;">
       <div class="modal-head" style="margin-bottom:0;">
         <div>
-          <span class="hero-pill pill-lime">RUJUKAN PANTAS PEPERIKSAAN 4541</span>
-          <h3 style="margin-top:0.35rem;">📋 Lampiran Rasmi &amp; Helaian Rumus Kimia SPM</h3>
+          <span class="hero-pill pill-lime">RUJUKAN PANTAS PEPERIKSAAN 4541 <em class="bi-en-inline">4541 EXAM QUICK REFERENCE</em></span>
+          <h3 style="margin-top:0.35rem;">📋 Lampiran Rasmi &amp; Helaian Rumus Kimia SPM<span class="bi-en">Official Appendix &amp; SPM Chemistry Formula Sheet</span></h3>
         </div>
-        <button id="closeSpmRefBtn" class="icon-btn sm" type="button" aria-label="Tutup">✕</button>
+        <button id="closeSpmRefBtn" class="icon-btn sm" type="button" aria-label="Tutup / Close">✕</button>
       </div>
       <div id="spmRefTabs" class="subtab-bar" style="flex-wrap:wrap;">
-        <button data-ref-tab="pt" class="subtab-btn active" type="button">⚛️ Jadual Berkala &amp; JAR</button>
-        <button data-ref-tab="e0" class="subtab-btn" type="button">⚡ Jadual E° Piawai</button>
-        <button data-ref-tab="ion" class="subtab-btn" type="button">🧪 Formula Ion &amp; Garam</button>
-        <button data-ref-tab="qa" class="subtab-btn" type="button">🔬 Analisis Kualitatif &amp; Gas</button>
-        <button data-ref-tab="org" class="subtab-btn" type="button">🔗 Organik &amp; Rumus SPM</button>
-        <button data-ref-tab="traps" class="subtab-btn" type="button">⚠️ 24 Perangkap Skema</button>
+        <button data-ref-tab="pt" class="subtab-btn active" type="button"><span class="bi-lbl"><span>⚛️ Jadual Berkala &amp; JAR</span><em class="bi-en-sub">Periodic Table &amp; RAM</em></span></button>
+        <button data-ref-tab="e0" class="subtab-btn" type="button"><span class="bi-lbl"><span>⚡ Jadual E° Piawai</span><em class="bi-en-sub">Standard E° Table</em></span></button>
+        <button data-ref-tab="ion" class="subtab-btn" type="button"><span class="bi-lbl"><span>🧪 Formula Ion &amp; Garam</span><em class="bi-en-sub">Ion &amp; Salt Formulae</em></span></button>
+        <button data-ref-tab="qa" class="subtab-btn" type="button"><span class="bi-lbl"><span>🔬 Analisis Kualitatif &amp; Gas</span><em class="bi-en-sub">Qualitative Analysis &amp; Gas Tests</em></span></button>
+        <button data-ref-tab="org" class="subtab-btn" type="button"><span class="bi-lbl"><span>🔗 Organik &amp; Rumus SPM</span><em class="bi-en-sub">Organic &amp; SPM Formulae</em></span></button>
+        <button data-ref-tab="traps" class="subtab-btn" type="button"><span class="bi-lbl"><span>⚠️ 24 Perangkap Skema</span><em class="bi-en-sub">24 Marking Scheme Traps</em></span></button>
       </div>
       <div id="spmRefBody" style="overflow-y:auto;padding-right:0.25rem;" class="stack-sm"></div>
     </div>
   </div>
 
   <!-- ==================== MODAL PINTASAN SKEMA MOD GURU ==================== -->
-  <div id="schemeModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Skema Jawapan &amp; Pemarkahan Mod Guru">
+  <div id="schemeModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Skema Jawapan &amp; Pemarkahan Mod Guru / Teacher Marking Scheme">
     <div class="modal-card scheme-modal-card">
       <div class="modal-head" style="margin-bottom:0.35rem;">
         <div>
-          <span class="hero-pill pill-amber">🔓 MOD GURU • SKEMA PEMARKAHAN</span>
-          <h3 id="schemeModalTitle" style="margin-top:0.3rem;">Skema Jawapan</h3>
+          <span class="hero-pill pill-amber">🔓 MOD GURU • SKEMA PEMARKAHAN <em class="bi-en-inline">TEACHER MODE • MARKING SCHEME</em></span>
+          <h3 id="schemeModalTitle" style="margin-top:0.3rem;">Skema Jawapan<span class="bi-en">Answer Scheme</span></h3>
         </div>
-        <button id="closeSchemeModalBtn" class="icon-btn sm" type="button" aria-label="Tutup Skema">✕</button>
+        <button id="closeSchemeModalBtn" class="icon-btn sm" type="button" aria-label="Tutup Skema / Close Scheme">✕</button>
       </div>
       <div id="schemeModalBody" class="stack-sm scheme-modal-body"></div>
     </div>
@@ -364,101 +364,102 @@
   <!-- ==================== MODAL PENGESAHAN ==================== -->
   <div id="confirmModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
     <div class="modal-card">
-      <h3 id="confirmTitle">Sahkan Tindakan</h3>
-      <p id="confirmMessage" class="muted-text">Adakah anda pasti mahu meneruskan?</p>
+      <h3 id="confirmTitle">Sahkan Tindakan<span class="bi-en">Confirm Action</span></h3>
+      <p id="confirmMessage" class="muted-text">Adakah anda pasti mahu meneruskan?<span class="bi-en">Are you sure you want to proceed?</span></p>
       <div class="btn-row end">
-        <button id="confirmCancelBtn" class="btn btn-light" type="button">Batal</button>
-        <button id="confirmOkBtn" class="btn btn-danger" type="button">Ya, Teruskan</button>
+        <button id="confirmCancelBtn" class="btn btn-light" type="button">Batal <em class="bi-en-inline">Cancel</em></button>
+        <button id="confirmOkBtn" class="btn btn-danger" type="button">Ya, Teruskan <em class="bi-en-inline">Yes, Proceed</em></button>
       </div>
     </div>
   </div>
 
   <!-- ==================== TOAST & KEMBALI KE ATAS ==================== -->
   <div id="toastContainer" class="toast-container"></div>
-  <button id="backToTopBtn" class="back-to-top hidden no-print" type="button" aria-label="Kembali ke atas" title="Kembali ke atas">↑ Ke Atas</button>
+  <button id="backToTopBtn" class="back-to-top hidden no-print" type="button" aria-label="Kembali ke atas / Back to top" title="Kembali ke atas / Back to top">↑ Ke Atas <em class="bi-en-inline">Top</em></button>
 
   <!-- ==================== BAR NAVIGASI DOK BAWAH TELEFON PINTAR ==================== -->
-  <nav id="mobileBottomNav" class="mobile-bottom-nav no-print" aria-label="Navigasi Pantas Telefon Pintar">
-    <button type="button" class="mbn-btn" data-mbn="menu"><span class="mbn-ico">📚</span><small>Bab</small></button>
-    <button type="button" class="mbn-btn" data-mbn="nota"><span class="mbn-ico">📖</span><small>Nota</small></button>
-    <button type="button" class="mbn-btn" data-mbn="amali"><span class="mbn-ico">🧪</span><small>Amali</small></button>
-    <button type="button" class="mbn-btn" data-mbn="simulasi"><span class="mbn-ico">🔬</span><small>3D Lab</small></button>
-    <button type="button" class="mbn-btn" data-mbn="modul"><span class="mbn-ico">✅</span><small>Kuiz</small></button>
+  <nav id="mobileBottomNav" class="mobile-bottom-nav no-print" aria-label="Navigasi Pantas Telefon Pintar / Mobile Quick Navigation">
+    <button type="button" class="mbn-btn" data-mbn="menu"><span class="mbn-ico">📚</span><small><span>Bab</span><em class="bi-en-sub">Chapters</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="nota"><span class="mbn-ico">📖</span><small><span>Nota</span><em class="bi-en-sub">Notes</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="amali"><span class="mbn-ico">🧪</span><small><span>Amali</span><em class="bi-en-sub">Labs</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="simulasi"><span class="mbn-ico">🔬</span><small><span>3D Lab</span><em class="bi-en-sub">3D Lab</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="modul"><span class="mbn-ico">✅</span><small><span>Kuiz</span><em class="bi-en-sub">Quiz</em></small></button>
   </nav>
 
   <!-- ==================== FOOTER ==================== -->
   <footer class="footer">
-    <p><strong id="footerSiteTitle">Mutiara ChemLab</strong> &bull; Panitia Kimia SMK Mutiara, Labuan &bull; Nota Visual &amp; Peta Minda Kimia KSSM, 46 Amali Wajib (100% Simulasi Makmal 3D), Klinik Asas, Kad Laporan Diagnostik &amp; Bank Soalan SPM</p>
+    <p><strong id="footerSiteTitle">Mutiara ChemLab</strong> &bull; Panitia Kimia SMK Mutiara, Labuan &bull; Nota Visual &amp; Peta Minda Kimia KSSM, 46 Amali Wajib (100% Simulasi Makmal 3D), Klinik Asas, Kad Laporan Diagnostik &amp; Bank Soalan SPM<span class="bi-en">Chemistry Panel SMK Mutiara, Labuan &bull; KSSM Chemistry Visual Notes &amp; Mind Maps, 46 Compulsory Experiments (100% 3D Virtual Labs), Basic Clinic, Diagnostic Report Card &amp; SPM Question Bank</span></p>
   </footer>
 
-  <script src="data.js?v=67"></script>
-  <script src="notes-t4.js"></script>
-  <script src="notes-t5.js"></script>
-  <script src="diagrams.js?v=32"></script>
-  <script src="spm-bank.js"></script>
-  <script src="quizzes-bank.js?v=31"></script>
+  <script src="bilingual.js?v=69"></script>
+  <script src="data.js?v=69"></script>
+  <script src="notes-t4.js?v=69"></script>
+  <script src="notes-t5.js?v=69"></script>
+  <script src="diagrams.js?v=69"></script>
+  <script src="spm-bank.js?v=69"></script>
+  <script src="quizzes-bank.js?v=69"></script>
   <script>window.CHEMQUEST_2025 = [];</script>
-  <script src="chemquest/cq-t4-b1.js?v=31"></script>
-  <script src="chemquest/cq-t4-b2.js?v=31"></script>
-  <script src="chemquest/cq-t4-b3.js?v=31"></script>
-  <script src="chemquest/cq-t4-b4.js?v=31"></script>
-  <script src="chemquest/cq-t4-b5.js?v=31"></script>
-  <script src="chemquest/cq-t4-b6.js?v=31"></script>
-  <script src="chemquest/cq-t4-b7.js?v=32"></script>
-  <script src="chemquest/cq-t4-b8.js?v=31"></script>
-  <script src="chemquest/cq-t5-b1.js?v=31"></script>
-  <script src="chemquest/cq-t5-b2.js?v=31"></script>
-  <script src="chemquest/cq-t5-b3.js?v=31"></script>
-  <script src="chemquest/cq-t5-b4.js?v=31"></script>
-  <script src="chemquest/cq-t5-b5.js?v=31"></script>
+  <script src="chemquest/cq-t4-b1.js?v=69"></script>
+  <script src="chemquest/cq-t4-b2.js?v=69"></script>
+  <script src="chemquest/cq-t4-b3.js?v=69"></script>
+  <script src="chemquest/cq-t4-b4.js?v=69"></script>
+  <script src="chemquest/cq-t4-b5.js?v=69"></script>
+  <script src="chemquest/cq-t4-b6.js?v=69"></script>
+  <script src="chemquest/cq-t4-b7.js?v=69"></script>
+  <script src="chemquest/cq-t4-b8.js?v=69"></script>
+  <script src="chemquest/cq-t5-b1.js?v=69"></script>
+  <script src="chemquest/cq-t5-b2.js?v=69"></script>
+  <script src="chemquest/cq-t5-b3.js?v=69"></script>
+  <script src="chemquest/cq-t5-b4.js?v=69"></script>
+  <script src="chemquest/cq-t5-b5.js?v=69"></script>
   <script src="src/components/3d-lab/vendor/three.min.js?v=40"></script>
   <script src="src/components/3d-lab/vendor/OrbitControls.js?v=40"></script>
-  <script src="src/components/3d-lab/ApparatusLibrary.js?v=63"></script>
-  <script src="src/components/3d-lab/TitrationLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/RateTempLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/RateConcLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/ElectrolysisLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/SaltPrepLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/GalvanicLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/HeatNeutLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/VulcanizationLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/QualitativeAnalysisLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/RustingLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/AlkaneAlkeneLab3D.js?v=64"></script>
-  <script src="src/components/3d-lab/NaphthaleneLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/EmpFormulaLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/Group117Lab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/IonicCovLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/RateSizeCatLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/DisplacementLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/EsterOxLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/HeatPrecDispLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/LatexSoapLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/HeatCombustionLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/ElectrolysisFactorsAppLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/HeatSaltLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/SolubilityTempLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/Period3OxidesLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/AcidAlkaliWaterLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/PhConcentrationLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/AcidChemLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/AlkaliChemLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/StdSolutionLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/SaltSolubilityLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/InsolubleSaltLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/ContinuousVarLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/AlloyHardnessLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/UTubeRedoxLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/IronIonConversionLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/MetalCorrosionLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/PetroleumDistillLab3D.js?v=63"></script>
-  <script src="src/components/3d-lab/ExoEndoLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/NylonSynthesisLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/LatexDippingLab3D.js?v=62"></script>
-  <script src="src/components/3d-lab/SaponificationLab3D.js?v=62"></script>
-  <script src="simulations.js?v=59"></script>
-  <script src="clinic-basic.js?v=31"></script>
-  <script src="spm-pro.js?v=31"></script>
-  <script src="app.js?v=68"></script>
+  <script src="src/components/3d-lab/ApparatusLibrary.js?v=69"></script>
+  <script src="src/components/3d-lab/TitrationLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/RateTempLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/RateConcLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/ElectrolysisLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/SaltPrepLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/GalvanicLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/HeatNeutLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/VulcanizationLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/QualitativeAnalysisLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/RustingLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/AlkaneAlkeneLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/NaphthaleneLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/EmpFormulaLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/Group117Lab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/IonicCovLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/RateSizeCatLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/DisplacementLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/EsterOxLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/HeatPrecDispLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/LatexSoapLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/HeatCombustionLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/ElectrolysisFactorsAppLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/HeatSaltLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/SolubilityTempLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/Period3OxidesLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/AcidAlkaliWaterLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/PhConcentrationLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/AcidChemLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/AlkaliChemLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/StdSolutionLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/SaltSolubilityLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/InsolubleSaltLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/ContinuousVarLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/AlloyHardnessLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/UTubeRedoxLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/IronIonConversionLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/MetalCorrosionLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/PetroleumDistillLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/ExoEndoLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/NylonSynthesisLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/LatexDippingLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/SaponificationLab3D.js?v=69"></script>
+  <script src="simulations.js?v=69"></script>
+  <script src="clinic-basic.js?v=69"></script>
+  <script src="spm-pro.js?v=69"></script>
+  <script src="app.js?v=69"></script>
 </body>
 </html>

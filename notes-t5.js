@@ -2,6 +2,7 @@
    Mutiara ChemLab — Nota Lengkap Kimia KSSM Tingkatan 5 (Topik 1 – Topik 24)
    Sumber Rasmi Tunggal: Kurikulum Standard Sekolah Menengah (KSSM)
    Disintesis dalam bentuk Peta Minda, Carta Alir, Jadual & Tip Hafalan
+   Bilingual Edition (BM§§EN)
    ========================================================================== */
 
 window.KIMIA_NOTES_T5 = [
@@ -9,836 +10,1233 @@ window.KIMIA_NOTES_T5 = [
   {
     id: "kssm-t5-s1",
     chapterId: "T5-B1",
-    spCode: "T5 • Topik 1",
-    subtopic: "Pertukaran Ion Fe²⁺ kepada Fe³⁺ dan Sebaliknya",
+    spCode: "T5 • Topik 1§§F5 • Topic 1",
+    subtopic: "Pertukaran Ion Fe²⁺ kepada Fe³⁺ dan Sebaliknya§§Conversion of Fe²⁺ Ion to Fe³⁺ Ion and Vice Versa",
     objectives: [
-      "Menyatakan pemerhatian pertukaran Fe²⁺ → Fe³⁺ dan Fe³⁺ → Fe²⁺.",
-      "Menulis setengah persamaan pengoksidaan, penurunan dan persamaan ion keseluruhan.",
-      "Mengenal pasti bahan dioksidakan, bahan diturunkan, agen pengoksidaan dan agen penurunan.",
-      "Menerangkan tindak balas redoks dari segi pemindahan elektron dan perubahan nombor pengoksidaan."
+      "Menyatakan pemerhatian pertukaran Fe²⁺ → Fe³⁺ dan Fe³⁺ → Fe²⁺.§§State the observations for the conversion of Fe²⁺ → Fe³⁺ and Fe³⁺ → Fe²⁺.",
+      "Menulis setengah persamaan pengoksidaan, penurunan dan persamaan ion keseluruhan.§§Write the oxidation half equation, reduction half equation and overall ionic equation.",
+      "Mengenal pasti bahan dioksidakan, bahan diturunkan, agen pengoksidaan dan agen penurunan.§§Identify the substance oxidised, substance reduced, oxidising agent and reducing agent.",
+      "Menerangkan tindak balas redoks dari segi pemindahan elektron dan perubahan nombor pengoksidaan.§§Explain redox reactions in terms of electron transfer and change in oxidation number."
     ],
-    definition: "Tindak balas redoks ialah tindak balas kimia di mana pengoksidaan dan penurunan berlaku secara serentak. Pengoksidaan = menderma elektron / nombor pengoksidaan bertambah; Penurunan = menerima elektron / nombor pengoksidaan berkurang.",
-    equation: "Fe²⁺ → Fe³⁺:  2Fe²⁺ + Br₂ → 2Fe³⁺ + 2Br⁻   (atau dengan Cl₂: 2Fe²⁺ + Cl₂ → 2Fe³⁺ + 2Cl⁻)\nFe³⁺ → Fe²⁺:  Zn + 2Fe³⁺ → Zn²⁺ + 2Fe²⁺   (boleh ganti Zn dengan serbuk Mg)",
+    definition: "Tindak balas redoks ialah tindak balas kimia di mana pengoksidaan dan penurunan berlaku secara serentak. Pengoksidaan = menderma elektron / nombor pengoksidaan bertambah; Penurunan = menerima elektron / nombor pengoksidaan berkurang.§§A redox reaction is a chemical reaction in which oxidation and reduction occur simultaneously. Oxidation = donating electrons / increase in oxidation number; Reduction = receiving electrons / decrease in oxidation number.",
+    equation: "Fe²⁺ → Fe³⁺:  2Fe²⁺ + Br₂ → 2Fe³⁺ + 2Br⁻   (atau dengan Cl₂: 2Fe²⁺ + Cl₂ → 2Fe³⁺ + 2Cl⁻)§§Fe²⁺ → Fe³⁺:  2Fe²⁺ + Br₂ → 2Fe³⁺ + 2Br⁻   (or with Cl₂: 2Fe²⁺ + Cl₂ → 2Fe³⁺ + 2Cl⁻)\nFe³⁺ → Fe²⁺:  Zn + 2Fe³⁺ → Zn²⁺ + 2Fe²⁺   (boleh ganti Zn dengan serbuk Mg)§§Fe³⁺ → Fe²⁺:  Zn + 2Fe³⁺ → Zn²⁺ + 2Fe²⁺   (Zn can be replaced with Mg powder)",
     tables: [
       {
-        title: "Jadual 1: Pertukaran Ion Fe²⁺ kepada Ion Fe³⁺ (FeSO₄ + Air Bromin, Br₂)",
-        headers: ["Bahan & Fungsi", "Tindak Balas", "Pemerhatian", "Setengah Persamaan", "Penerangan (e⁻ & Nombor Pengoksidaan)"],
+        title: "Jadual 1: Pertukaran Ion Fe²⁺ kepada Ion Fe³⁺ (FeSO₄ + Air Bromin, Br₂)§§Table 1: Conversion of Fe²⁺ Ion to Fe³⁺ Ion (FeSO₄ + Bromine Water, Br₂)",
+        headers: [
+          "Bahan & Fungsi§§Substance & Function",
+          "Tindak Balas§§Reaction",
+          "Pemerhatian§§Observation",
+          "Setengah Persamaan§§Half Equation",
+          "Penerangan (e⁻ & Nombor Pengoksidaan)§§Explanation (e⁻ & Oxidation Number)"
+        ],
         rows: [
-          ["Larutan FeSO₄ (Agen penurunan)", "Pengoksidaan", "Warna hijau larutan FeSO₄ bertukar kepada perang", "Fe²⁺ → Fe³⁺ + e⁻", "1. Ion Fe²⁺ menderma e⁻ menghasilkan ion Fe³⁺.\n2. Nombor pengoksidaan Fe bertambah +2 → +3."],
-          ["Air bromin, Br₂ (Agen pengoksidaan)", "Penurunan", "Warna perang air bromin bertukar kepada tidak berwarna", "Br₂ + 2e⁻ → 2Br⁻", "1. Molekul Br₂ menerima e⁻ menghasilkan ion Br⁻.\n2. Nombor pengoksidaan Br berkurang 0 → −1."]
+          [
+            "Larutan FeSO₄ (Agen penurunan)§§FeSO₄ solution (Reducing agent)",
+            "Pengoksidaan§§Oxidation",
+            "Warna hijau larutan FeSO₄ bertukar kepada perang§§Green colour of FeSO₄ solution turns brown",
+            "Fe²⁺ → Fe³⁺ + e⁻",
+            "1. Ion Fe²⁺ menderma e⁻ menghasilkan ion Fe³⁺.§§1. Fe²⁺ ion donates e⁻ to form Fe³⁺ ion.\n2. Nombor pengoksidaan Fe bertambah +2 → +3.§§2. Oxidation number of Fe increases from +2 → +3."
+          ],
+          [
+            "Air bromin, Br₂ (Agen pengoksidaan)§§Bromine water, Br₂ (Oxidising agent)",
+            "Penurunan§§Reduction",
+            "Warna perang air bromin bertukar kepada tidak berwarna§§Brown colour of bromine water turns colourless",
+            "Br₂ + 2e⁻ → 2Br⁻",
+            "1. Molekul Br₂ menerima e⁻ menghasilkan ion Br⁻.§§1. Br₂ molecule receives e⁻ to form Br⁻ ion.\n2. Nombor pengoksidaan Br berkurang 0 → −1.§§2. Oxidation number of Br decreases from 0 → −1."
+          ]
         ]
       },
       {
-        title: "Jadual 2: Pertukaran Ion Fe³⁺ kepada Ion Fe²⁺ (FeCl₃ + Serbuk Zink, Zn)",
-        headers: ["Bahan & Fungsi", "Tindak Balas", "Pemerhatian", "Setengah Persamaan", "Penerangan (e⁻ & Nombor Pengoksidaan)"],
+        title: "Jadual 2: Pertukaran Ion Fe³⁺ kepada Ion Fe²⁺ (FeCl₃ + Serbuk Zink, Zn)§§Table 2: Conversion of Fe³⁺ Ion to Fe²⁺ Ion (FeCl₃ + Zinc Powder, Zn)",
+        headers: [
+          "Bahan & Fungsi§§Substance & Function",
+          "Tindak Balas§§Reaction",
+          "Pemerhatian§§Observation",
+          "Setengah Persamaan§§Half Equation",
+          "Penerangan (e⁻ & Nombor Pengoksidaan)§§Explanation (e⁻ & Oxidation Number)"
+        ],
         rows: [
-          ["Larutan FeCl₃ (Agen pengoksidaan)", "Penurunan", "Warna perang larutan FeCl₃ bertukar kepada hijau", "Fe³⁺ + e⁻ → Fe²⁺", "1. Ion Fe³⁺ menerima e⁻ menghasilkan ion Fe²⁺.\n2. Nombor pengoksidaan Fe berkurang +3 → +2."],
-          ["Serbuk zink, Zn (Agen penurunan)", "Pengoksidaan", "Serbuk zink melarut", "Zn → Zn²⁺ + 2e⁻", "1. Atom Zn menderma e⁻ menghasilkan ion Zn²⁺.\n2. Nombor pengoksidaan Zn bertambah 0 → +2."]
+          [
+            "Larutan FeCl₃ (Agen pengoksidaan)§§FeCl₃ solution (Oxidising agent)",
+            "Penurunan§§Reduction",
+            "Warna perang larutan FeCl₃ bertukar kepada hijau§§Brown colour of FeCl₃ solution turns green",
+            "Fe³⁺ + e⁻ → Fe²⁺",
+            "1. Ion Fe³⁺ menerima e⁻ menghasilkan ion Fe²⁺.§§1. Fe³⁺ ion receives e⁻ to form Fe²⁺ ion.\n2. Nombor pengoksidaan Fe berkurang +3 → +2.§§2. Oxidation number of Fe decreases from +3 → +2."
+          ],
+          [
+            "Serbuk zink, Zn (Agen penurunan)§§Zinc powder, Zn (Reducing agent)",
+            "Pengoksidaan§§Oxidation",
+            "Serbuk zink melarut§§Zinc powder dissolves",
+            "Zn → Zn²⁺ + 2e⁻",
+            "1. Atom Zn menderma e⁻ menghasilkan ion Zn²⁺.§§1. Zn atom donates e⁻ to form Zn²⁺ ion.\n2. Nombor pengoksidaan Zn bertambah 0 → +2.§§2. Oxidation number of Zn increases from 0 → +2."
+          ]
         ]
       }
     ],
-    workedExample: "Klon SPM KSSM: Hitung nombor pengoksidaan sulfur dalam FeSO₄.\n• Fe (+2) + S + 4(−2) = 0 → +2 + S − 8 = 0 → S = +6.",
-    spmTip: "Ingat terbalik peranan: Bahan yang DIOKSIDAKAN = AGEN PENURUNAN; Bahan yang DITURUNKAN = AGEN PENGOKSIDAAN. Air bromin/air klorin/KMnO₄ berasid tukar Fe²⁺→Fe³⁺; serbuk Zn/Mg tukar Fe³⁺→Fe²⁺."
+    workedExample: "Klon SPM KSSM: Hitung nombor pengoksidaan sulfur dalam FeSO₄.§§KSSM SPM Clone: Calculate the oxidation number of sulphur in FeSO₄.\n• Fe (+2) + S + 4(−2) = 0 → +2 + S − 8 = 0 → S = +6.",
+    spmTip: "Ingat terbalik peranan: Bahan yang DIOKSIDAKAN = AGEN PENURUNAN; Bahan yang DITURUNKAN = AGEN PENGOKSIDAAN. Air bromin/air klorin/KMnO₄ berasid tukar Fe²⁺→Fe³⁺; serbuk Zn/Mg tukar Fe³⁺→Fe²⁺.§§Remember the inverse roles: Substance OXIDISED = REDUCING AGENT; Substance REDUCED = OXIDISING AGENT. Bromine water/chlorine water/acidified KMnO₄ converts Fe²⁺→Fe³⁺; Zn/Mg powder converts Fe³⁺→Fe²⁺."
   },
   {
     id: "kssm-t5-s2",
     chapterId: "T5-B1",
-    spCode: "T5 • Topik 2",
-    subtopic: "Tindak Balas Penyesaran Logam daripada Larutan Garamnya",
+    spCode: "T5 • Topik 2§§F5 • Topic 2",
+    subtopic: "Tindak Balas Penyesaran Logam daripada Larutan Garamnya§§Displacement of Metal from Its Salt Solution",
     objectives: [
-      "Menyatakan pemerhatian dan inferens penyesaran logam.",
-      "Menulis setengah persamaan, persamaan kimia dan persamaan ion keseluruhan.",
-      "Menerangkan penyesaran logam dari segi pemindahan elektron dan perubahan nombor pengoksidaan."
+      "Menyatakan pemerhatian dan inferens penyesaran logam.§§State the observations and inferences for metal displacement.",
+      "Menulis setengah persamaan, persamaan kimia dan persamaan ion keseluruhan.§§Write the half equations, chemical equation and overall ionic equation.",
+      "Menerangkan penyesaran logam dari segi pemindahan elektron dan perubahan nombor pengoksidaan.§§Explain metal displacement in terms of electron transfer and change in oxidation number."
     ],
-    definition: "Logam yang lebih elektropositif menyesarkan logam yang kurang elektropositif daripada larutan garamnya. (Lebih elektropositif = lebih mudah menderma elektron menjadi ion logam).",
-    equation: "Contoh: Mg + 2AgNO₃ → Mg(NO₃)₂ + 2Ag  |  Persamaan ion: Mg + 2Ag⁺ → Mg²⁺ + 2Ag\nTip Hafalan: [MAZ] = Mg, Al, Zn (Lebih elektropositif)  vs  [CuA] = Cu, Ag (Kurang elektropositif)",
+    definition: "Logam yang lebih elektropositif menyesarkan logam yang kurang elektropositif daripada larutan garamnya. (Lebih elektropositif = lebih mudah menderma elektron menjadi ion logam).§§A more electropositive metal displaces a less electropositive metal from its salt solution. (More electropositive = easier to donate electrons to form metal ions).",
+    equation: "Contoh: Mg + 2AgNO₃ → Mg(NO₃)₂ + 2Ag  |  Persamaan ion: Mg + 2Ag⁺ → Mg²⁺ + 2Ag§§Example: Mg + 2AgNO₃ → Mg(NO₃)₂ + 2Ag  |  Ionic equation: Mg + 2Ag⁺ → Mg²⁺ + 2Ag\nTip Hafalan: [MAZ] = Mg, Al, Zn (Lebih elektropositif)  vs  [CuA] = Cu, Ag (Kurang elektropositif)§§Memory Tip: [MAZ] = Mg, Al, Zn (More electropositive)  vs  [CuA] = Cu, Ag (Less electropositive)",
     mindMap: {
       type: "tree",
-      title: "Peta Minda Tip Hafalan: Penyesaran Logam [MAZ] vs [CuA]",
-      root: "Penyesaran Logam",
+      title: "Peta Minda Tip Hafalan: Penyesaran Logam [MAZ] vs [CuA]§§Memory Tip Mind Map: Metal Displacement [MAZ] vs [CuA]",
+      root: "Penyesaran Logam§§Metal Displacement",
       branches: [
         {
-          label: "Logam Lebih Elektropositif [MAZ]",
+          label: "Logam Lebih Elektropositif [MAZ]§§More Electropositive Metals [MAZ]",
           color: "lime",
           items: [
-            "Contoh: Mg, Al, Zn (dioksidakan → Agen Penurunan)",
-            "Setengah persamaan: M → Mⁿ⁺ + ne⁻ (n.p. 0 → +n)",
-            "Pemerhatian: Kepingan logam MENIPIS / Serbuk logam LARUT",
-            "Inferens: Atom logam menderma e⁻ membentuk ion logam"
+            "Contoh: Mg, Al, Zn (dioksidakan → Agen Penurunan)§§Examples: Mg, Al, Zn (oxidised → Reducing Agent)",
+            "Setengah persamaan: M → Mⁿ⁺ + ne⁻ (n.p. 0 → +n)§§Half equation: M → Mⁿ⁺ + ne⁻ (o.n. 0 → +n)",
+            "Pemerhatian: Kepingan logam MENIPIS / Serbuk logam LARUT§§Observation: Metal strip becomes THINNER / Metal powder DISSOLVES",
+            "Inferens: Atom logam menderma e⁻ membentuk ion logam§§Inference: Metal atom donates e⁻ to form metal ion"
           ]
         },
         {
-          label: "Ion Logam Kurang Elektropositif [CuA]",
+          label: "Ion Logam Kurang Elektropositif [CuA]§§Less Electropositive Metal Ions [CuA]",
           color: "pink",
           items: [
-            "Contoh: Cu²⁺, Ag⁺ (diturunkan → Agen Pengoksidaan)",
-            "Setengah persamaan: Yˣ⁺ + xe⁻ → Y (n.p. +x → 0)",
-            "Pemerhatian: Pepejal KELABU terenap (semua logam kecuali Cu) / Pepejal PERANG terenap (bagi Cu)",
-            "Inferens: Ion logam menerima e⁻ membentuk atom logam"
+            "Contoh: Cu²⁺, Ag⁺ (diturunkan → Agen Pengoksidaan)§§Examples: Cu²⁺, Ag⁺ (reduced → Oxidising Agent)",
+            "Setengah persamaan: Yˣ⁺ + xe⁻ → Y (n.p. +x → 0)§§Half equation: Yˣ⁺ + xe⁻ → Y (o.n. +x → 0)",
+            "Pemerhatian: Pepejal KELABU terenap (semua logam kecuali Cu) / Pepejal PERANG terenap (bagi Cu)§§Observation: GREY solid is deposited (all metals except Cu) / BROWN solid is deposited (for Cu)",
+            "Inferens: Ion logam menerima e⁻ membentuk atom logam§§Inference: Metal ion receives e⁻ to form metal atom"
           ]
         },
         {
-          label: "Nota Khas Larutan Cu²⁺ (Biru)",
+          label: "Nota Khas Larutan Cu²⁺ (Biru)§§Special Note on Cu²⁺ Solution (Blue)",
           color: "blue",
           items: [
-            "Pemerhatian: Keamatan warna biru berkurang / Larutan biru menjadi tidak berwarna (atau hijau jika Fe + CuCl₂)",
-            "Inferens: Kepekatan ion Cu²⁺ berkurang kerana ion Cu²⁺ menerima elektron membentuk atom Cu"
+            "Pemerhatian: Keamatan warna biru berkurang / Larutan biru menjadi tidak berwarna (atau hijau jika Fe + CuCl₂)§§Observation: Intensity of blue colour decreases / Blue solution turns colourless (or green if Fe + CuCl₂)",
+            "Inferens: Kepekatan ion Cu²⁺ berkurang kerana ion Cu²⁺ menerima elektron membentuk atom Cu§§Inference: Concentration of Cu²⁺ ions decreases because Cu²⁺ ions receive electrons to form Cu atoms"
           ]
         }
       ]
     },
-    workedExample: "Contoh KSSM: Kepingan zink dimasukkan ke dalam larutan kuprum(II) nitrat, Cu(NO₃)₂.\n• Pemerhatian: (1) Kepingan zink menipis, (2) Pepejal perang terenap, (3) Warna biru larutan semakin pudar / menjadi tidak berwarna.\n• Pengoksidaan (Zn, agen penurunan): Zn → Zn²⁺ + 2e⁻ (n.p. Zn: 0 → +2).\n• Penurunan (Cu²⁺, agen pengoksidaan): Cu²⁺ + 2e⁻ → Cu (n.p. Cu: +2 → 0).\n• Persamaan ion keseluruhan: Zn + Cu²⁺ → Zn²⁺ + Cu.\n\nNota: Jika Cu dimasukkan ke dalam ZnSO₄ → TIADA tindak balas kerana Cu kurang elektropositif daripada Zn.",
-    spmTip: "Semasa menulis inferens, wajib nyatakan perkataan ATOM dan ION dengan tepat: 'ATOM zink menderma elektron membentuk ION zink' dan 'ION kuprum(II) menerima elektron membentuk ATOM kuprum'."
+    workedExample: "Contoh KSSM: Kepingan zink dimasukkan ke dalam larutan kuprum(II) nitrat, Cu(NO₃)₂.§§KSSM Example: A zinc strip is placed into copper(II) nitrate, Cu(NO₃)₂ solution.\n• Pemerhatian: (1) Kepingan zink menipis, (2) Pepejal perang terenap, (3) Warna biru larutan semakin pudar / menjadi tidak berwarna.§§• Observations: (1) Zinc strip becomes thinner, (2) Brown solid is deposited, (3) Blue colour of solution becomes paler / turns colourless.\n• Pengoksidaan (Zn, agen penurunan): Zn → Zn²⁺ + 2e⁻ (n.p. Zn: 0 → +2).§§• Oxidation (Zn, reducing agent): Zn → Zn²⁺ + 2e⁻ (o.n. of Zn: 0 → +2).\n• Penurunan (Cu²⁺, agen pengoksidaan): Cu²⁺ + 2e⁻ → Cu (n.p. Cu: +2 → 0).§§• Reduction (Cu²⁺, oxidising agent): Cu²⁺ + 2e⁻ → Cu (o.n. of Cu: +2 → 0).\n• Persamaan ion keseluruhan: Zn + Cu²⁺ → Zn²⁺ + Cu.§§• Overall ionic equation: Zn + Cu²⁺ → Zn²⁺ + Cu.\n\nNota: Jika Cu dimasukkan ke dalam ZnSO₄ → TIADA tindak balas kerana Cu kurang elektropositif daripada Zn.§§Note: If Cu is placed into ZnSO₄ → NO reaction because Cu is less electropositive than Zn.",
+    spmTip: "Semasa menulis inferens, wajib nyatakan perkataan ATOM dan ION dengan tepat: 'ATOM zink menderma elektron membentuk ION zink' dan 'ION kuprum(II) menerima elektron membentuk ATOM kuprum'.§§When writing inferences, you must state the words ATOM and ION accurately: 'Zinc ATOM donates electrons to form zinc ION' and 'Copper(II) ION receives electrons to form copper ATOM'."
   },
   {
     id: "kssm-t5-s3",
     chapterId: "T5-B1",
-    spCode: "T5 • Topik 3",
-    subtopic: "Penyesaran Halogen daripada Larutan Halidanya",
+    spCode: "T5 • Topik 3§§F5 • Topic 3",
+    subtopic: "Penyesaran Halogen daripada Larutan Halidanya§§Displacement of Halogen from Its Halide Solution",
     objectives: [
-      "Menyusun kekuatan agen pengoksidaan Cl₂, Br₂, I₂ dalam tertib menaik.",
-      "Menyatakan warna halogen dalam larutan akueus dan 1,1,1-trikloroetana.",
-      "Menulis setengah persamaan, persamaan ion dan menerangkan penyesaran halogen."
+      "Menyusun kekuatan agen pengoksidaan Cl₂, Br₂, I₂ dalam tertib menaik.§§Arrange the strength of oxidising agents Cl₂, Br₂, I₂ in ascending order.",
+      "Menyatakan warna halogen dalam larutan akueus dan 1,1,1-trikloroetana.§§State the colours of halogens in aqueous solution and in 1,1,1-trichloroethane.",
+      "Menulis setengah persamaan, persamaan ion dan menerangkan penyesaran halogen.§§Write half equations, ionic equations and explain halogen displacement."
     ],
-    definition: "Halogen (Kumpulan 17) cenderung menerima elektron membentuk ion halida (mengalami penurunan dan bertindak sebagai agen pengoksidaan). Halogen yang lebih reaktif (di atas Kumpulan 17) dapat menyesarkan halogen yang kurang reaktif (di bawah) daripada larutan halidanya.",
-    equation: "Kekuatan Agen Pengoksidaan (meningkat ke atas):  I₂ < Br₂ < Cl₂ < F₂\nKekuatan Agen Penurunan (meningkat ke bawah):  F⁻ < Cl⁻ < Br⁻ < I⁻\nContoh: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂   |   Br₂ + 2I⁻ → 2Br⁻ + I₂",
+    definition: "Halogen (Kumpulan 17) cenderung menerima elektron membentuk ion halida (mengalami penurunan dan bertindak sebagai agen pengoksidaan). Halogen yang lebih reaktif (di atas Kumpulan 17) dapat menyesarkan halogen yang kurang reaktif (di bawah) daripada larutan halidanya.§§Halogens (Group 17) tend to receive electrons to form halide ions (undergo reduction and act as oxidising agents). A more reactive halogen (higher in Group 17) can displace a less reactive halogen (lower down) from its halide solution.",
+    equation: "Kekuatan Agen Pengoksidaan (meningkat ke atas):  I₂ < Br₂ < Cl₂ < F₂§§Strength of Oxidising Agent (increases going up):  I₂ < Br₂ < Cl₂ < F₂\nKekuatan Agen Penurunan (meningkat ke bawah):  F⁻ < Cl⁻ < Br⁻ < I⁻§§Strength of Reducing Agent (increases going down):  F⁻ < Cl⁻ < Br⁻ < I⁻\nContoh: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂   |   Br₂ + 2I⁻ → 2Br⁻ + I₂§§Examples: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂   |   Br₂ + 2I⁻ → 2Br⁻ + I₂",
     tables: [
       {
-        title: "Jadual 1: Warna Halogen dalam Air vs 1,1,1-Trikloroetana",
-        headers: ["Halogen", "Warna dalam Larutan Akueus", "Warna dalam 1,1,1-Trikloroetana (CH₃CCl₃)"],
+        title: "Jadual 1: Warna Halogen dalam Air vs 1,1,1-Trikloroetana§§Table 1: Colour of Halogens in Water vs 1,1,1-Trichloroethane",
+        headers: [
+          "Halogen§§Halogen",
+          "Warna dalam Larutan Akueus§§Colour in Aqueous Solution",
+          "Warna dalam 1,1,1-Trikloroetana (CH₃CCl₃)§§Colour in 1,1,1-Trichloroethane (CH₃CCl₃)"
+        ],
         rows: [
-          ["Klorin (Cl₂)", "Kuning pucat", "Tidak berwarna"],
-          ["Bromin (Br₂)", "Perang", "Perang"],
-          ["Iodin (I₂)", "Perang", "UNGU (ujian pengesahan terbaik I₂!)"]
+          ["Klorin (Cl₂)§§Chlorine (Cl₂)", "Kuning pucat§§Pale yellow", "Tidak berwarna§§Colourless"],
+          ["Bromin (Br₂)§§Bromine (Br₂)", "Perang§§Brown", "Perang§§Brown"],
+          ["Iodin (I₂)§§Iodine (I₂)", "Perang§§Brown", "UNGU (ujian pengesahan terbaik I₂!)§§PURPLE (best confirmatory test for I₂!)"]
         ]
       },
       {
-        title: "Jadual 2: Matriks Kejayaan Penyesaran Halogen",
-        headers: ["Larutan Halida \\ Halogen", "Air Klorin (Cl₂)", "Air Bromin (Br₂)", "Larutan Iodin (I₂)"],
+        title: "Jadual 2: Matriks Kejayaan Penyesaran Halogen§§Table 2: Halogen Displacement Matrix",
+        headers: [
+          "Larutan Halida \\ Halogen§§Halide Solution \\ Halogen",
+          "Air Klorin (Cl₂)§§Chlorine Water (Cl₂)",
+          "Air Bromin (Br₂)§§Bromine Water (Br₂)",
+          "Larutan Iodin (I₂)§§Iodine Solution (I₂)"
+        ],
         rows: [
-          ["Kalium klorida (KCl)", "✕ Tiada perubahan", "✕ Tiada perubahan", "✕ Tiada perubahan"],
-          ["Kalium bromida (KBr)", "✓ Berjaya (Br₂ terhasil)", "✕ Tiada perubahan", "✕ Tiada perubahan"],
-          ["Kalium iodida (KI)", "✓ Berjaya (I₂ terhasil)", "✓ Berjaya (I₂ terhasil)", "✕ Tiada perubahan"]
+          ["Kalium klorida (KCl)§§Potassium chloride (KCl)", "✕ Tiada perubahan§§✕ No change", "✕ Tiada perubahan§§✕ No change", "✕ Tiada perubahan§§✕ No change"],
+          ["Kalium bromida (KBr)§§Potassium bromide (KBr)", "✓ Berjaya (Br₂ terhasil)§§✓ Displaced (Br₂ formed)", "✕ Tiada perubahan§§✕ No change", "✕ Tiada perubahan§§✕ No change"],
+          ["Kalium iodida (KI)§§Potassium iodide (KI)", "✓ Berjaya (I₂ terhasil)§§✓ Displaced (I₂ formed)", "✓ Berjaya (I₂ terhasil)§§✓ Displaced (I₂ formed)", "✕ Tiada perubahan§§✕ No change"]
         ]
       }
     ],
-    workedExample: "Contoh KSSM: Air klorin (Cl₂) + Larutan kalium bromida (KBr).\n• Pemerhatian: Larutan KBr tidak berwarna → perang; Air klorin kuning pucat → tidak berwarna.\n• Pengoksidaan (KBr — agen penurunan): 2Br⁻ → Br₂ + 2e⁻ (n.p. Br: −1 → 0).\n• Penurunan (Air klorin — agen pengoksidaan): Cl₂ + 2e⁻ → 2Cl⁻ (n.p. Cl: 0 → −1).\n• Persamaan ion keseluruhan: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂.",
-    spmTip: "Mengapa 1,1,1-trikloroetana ditambah? Kerana dalam air kedua-dua Br₂ dan I₂ berwarna perang, tetapi dalam lapisan 1,1,1-trikloroetana, Br₂ berwarna PERANG manakala I₂ berwarna UNGU!"
+    workedExample: "Contoh KSSM: Air klorin (Cl₂) + Larutan kalium bromida (KBr).§§KSSM Example: Chlorine water (Cl₂) + Potassium bromide (KBr) solution.\n• Pemerhatian: Larutan KBr tidak berwarna → perang; Air klorin kuning pucat → tidak berwarna.§§• Observation: Colourless KBr solution → brown; Pale yellow chlorine water → colourless.\n• Pengoksidaan (KBr — agen penurunan): 2Br⁻ → Br₂ + 2e⁻ (n.p. Br: −1 → 0).§§• Oxidation (KBr — reducing agent): 2Br⁻ → Br₂ + 2e⁻ (o.n. of Br: −1 → 0).\n• Penurunan (Air klorin — agen pengoksidaan): Cl₂ + 2e⁻ → 2Cl⁻ (n.p. Cl: 0 → −1).§§• Reduction (Chlorine water — oxidising agent): Cl₂ + 2e⁻ → 2Cl⁻ (o.n. of Cl: 0 → −1).\n• Persamaan ion keseluruhan: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂.§§• Overall ionic equation: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂.",
+    spmTip: "Mengapa 1,1,1-trikloroetana ditambah? Kerana dalam air kedua-dua Br₂ dan I₂ berwarna perang, tetapi dalam lapisan 1,1,1-trikloroetana, Br₂ berwarna PERANG manakala I₂ berwarna UNGU!§§Why is 1,1,1-trichloroethane added? Because in water both Br₂ and I₂ are brown, whereas in the 1,1,1-trichloroethane layer, Br₂ is BROWN while I₂ is PURPLE!"
   },
   {
     id: "kssm-t5-s4",
     chapterId: "T5-B1",
-    spCode: "T5 • Topik 4",
-    subtopic: "Sel Kimia (Sel Voltan / Sel Galvani)",
+    spCode: "T5 • Topik 4§§F5 • Topic 4",
+    subtopic: "Sel Kimia (Sel Voltan / Sel Galvani)§§Chemical Cell (Voltaic Cell / Galvanic Cell)",
     objectives: [
-      "Mengenal pasti terminal negatif (anod) dan terminal positif (katod) berdasarkan nilai E°.",
-      "Menulis setengah persamaan, pemerhatian dan notasi sel.",
-      "Menghitung nilai voltan sel (E°sel)."
+      "Mengenal pasti terminal negatif (anod) dan terminal positif (katod) berdasarkan nilai E°.§§Identify the negative terminal (anode) and positive terminal (cathode) based on E° values.",
+      "Menulis setengah persamaan, pemerhatian dan notasi sel.§§Write half equations, observations and cell notation.",
+      "Menghitung nilai voltan sel (E°sel).§§Calculate the cell voltage (E°cell)."
     ],
-    definition: "Sel kimia (sel voltan / sel galvani) ialah sel yang menukarkan tenaga kimia kepada tenaga elektrik menggunakan dua kepingan logam berlainan yang dicelup dalam elektrolit dan disambung dengan wayar penyambung.",
-    equation: "Notasi Sel:  Anod(p) | Elektrolit(ak, 1.0 M) || Elektrolit(ak, 1.0 M) | Katod(p)\nVoltan Sel:  E°sel = E°katod (terminal positif) − E°anod (terminal negatif)",
+    definition: "Sel kimia (sel voltan / sel galvani) ialah sel yang menukarkan tenaga kimia kepada tenaga elektrik menggunakan dua kepingan logam berlainan yang dicelup dalam elektrolit dan disambung dengan wayar penyambung.§§A chemical cell (voltaic cell / galvanic cell) is a cell that converts chemical energy into electrical energy using two different metal strips immersed in an electrolyte and connected by connecting wires.",
+    equation: "Notasi Sel:  Anod(p) | Elektrolit(ak, 1.0 M) || Elektrolit(ak, 1.0 M) | Katod(p)§§Cell Notation:  Anode(s) | Electrolyte(aq, 1.0 M) || Electrolyte(aq, 1.0 M) | Cathode(s)\nVoltan Sel:  E°sel = E°katod (terminal positif) − E°anod (terminal negatif)§§Cell Voltage:  E°cell = E°cathode (positive terminal) − E°anode (negative terminal)",
     mindMap: {
       type: "tree",
-      title: "Peta Minda: 5 Prinsip Sel Kimia & Sel Daniell",
-      root: "Sel Kimia (Kimia → Elektrik)",
+      title: "Peta Minda: 5 Prinsip Sel Kimia & Sel Daniell§§Mind Map: 5 Principles of Chemical Cell & Daniell Cell",
+      root: "Sel Kimia (Kimia → Elektrik)§§Chemical Cell (Chemical → Electrical)",
       branches: [
         {
-          label: "Terminal Negatif = ANOD",
+          label: "Terminal Negatif = ANOD§§Negative Terminal = ANODE",
           color: "pink",
           items: [
-            "Logam dengan nilai E° LEBIH NEGATIF / kurang positif",
-            "Berlaku PENGOKSIDAAN (atom logam derma e⁻)",
-            "Elektrod MENIPIS",
-            "Elektron mengalir DARI anod KE katod melalui wayar luar"
+            "Logam dengan nilai E° LEBIH NEGATIF / kurang positif§§Metal with MORE NEGATIVE / less positive E° value",
+            "Berlaku PENGOKSIDAAN (atom logam derma e⁻)§§OXIDATION occurs (metal atom donates e⁻)",
+            "Elektrod MENIPIS§§Electrode becomes THINNER",
+            "Elektron mengalir DARI anod KE katod melalui wayar luar§§Electrons flow FROM anode TO cathode through the external circuit"
           ]
         },
         {
-          label: "Terminal Positif = KATOD",
+          label: "Terminal Positif = KATOD§§Positive Terminal = CATHODE",
           color: "blue",
           items: [
-            "Logam dengan nilai E° LEBIH POSITIF / kurang negatif",
-            "Berlaku PENURUNAN (ion logam terima e⁻)",
-            "Elektrod MENEBAL / pepejal terenap"
+            "Logam dengan nilai E° LEBIH POSITIF / kurang negatif§§Metal with MORE POSITIVE / less negative E° value",
+            "Berlaku PENURUNAN (ion logam terima e⁻)§§REDUCTION occurs (metal ion receives e⁻)",
+            "Elektrod MENEBAL / pepejal terenap§§Electrode becomes THICKER / solid is deposited"
           ]
         },
         {
-          label: "Sel Daniell",
+          label: "Sel Daniell§§Daniell Cell",
           color: "lime",
           items: [
-            "2 logam berbeza dalam 2 elektrolit berbeza",
-            "Disambung dengan TITIAN GARAM atau diasingkan oleh PASU BERLIANG (benarkan ion mengalir melengkapkan litar)",
-            "Zn(p) | Zn²⁺(ak, 1.0 M) || Cu²⁺(ak, 1.0 M) | Cu(p)"
+            "2 logam berbeza dalam 2 elektrolit berbeza§§2 different metals in 2 different electrolytes",
+            "Disambung dengan TITIAN GARAM atau diasingkan oleh PASU BERLIANG (benarkan ion mengalir melengkapkan litar)§§Connected by a SALT BRIDGE or separated by a POROUS POT (allows ions to flow to complete the circuit)",
+            "Zn(p) | Zn²⁺(ak, 1.0 M) || Cu²⁺(ak, 1.0 M) | Cu(p)§§Zn(s) | Zn²⁺(aq, 1.0 M) || Cu²⁺(aq, 1.0 M) | Cu(s)"
           ]
         }
       ]
     },
     tables: [
       {
-        title: "Analisis Sel Ringkas Magnesium–Kuprum dalam Larutan CuSO₄",
-        headers: ["Aspek", "Elektrod Magnesium (E° = −2.38 V)", "Elektrod Kuprum (E° = +0.34 V)"],
+        title: "Analisis Sel Ringkas Magnesium–Kuprum dalam Larutan CuSO₄§§Analysis of Simple Magnesium–Copper Cell in CuSO₄ Solution",
+        headers: [
+          "Aspek§§Aspect",
+          "Elektrod Magnesium (E° = −2.38 V)§§Magnesium Electrode (E° = −2.38 V)",
+          "Elektrod Kuprum (E° = +0.34 V)§§Copper Electrode (E° = +0.34 V)"
+        ],
         rows: [
-          ["Terminal & Sebab", "Terminal Negatif (Anod) — nilai E° lebih negatif", "Terminal Positif (Katod) — nilai E° lebih positif"],
-          ["Tindak Balas & Setengah Persamaan", "Pengoksidaan: Mg → Mg²⁺ + 2e⁻", "Penurunan: Cu²⁺ + 2e⁻ → Cu"],
-          ["Pemerhatian", "Elektrod magnesium menipis", "Elektrod kuprum menebal / pepejal perang terenap"],
-          ["Inferens", "Atom Mg menderma 2e⁻ membentuk ion Mg²⁺", "Ion Cu²⁺ menerima 2e⁻ membentuk atom Cu"]
+          [
+            "Terminal & Sebab§§Terminal & Reason",
+            "Terminal Negatif (Anod) — nilai E° lebih negatif§§Negative Terminal (Anode) — more negative E° value",
+            "Terminal Positif (Katod) — nilai E° lebih positif§§Positive Terminal (Cathode) — more positive E° value"
+          ],
+          [
+            "Tindak Balas & Setengah Persamaan§§Reaction & Half Equation",
+            "Pengoksidaan: Mg → Mg²⁺ + 2e⁻§§Oxidation: Mg → Mg²⁺ + 2e⁻",
+            "Penurunan: Cu²⁺ + 2e⁻ → Cu§§Reduction: Cu²⁺ + 2e⁻ → Cu"
+          ],
+          [
+            "Pemerhatian§§Observation",
+            "Elektrod magnesium menipis§§Magnesium electrode becomes thinner",
+            "Elektrod kuprum menebal / pepejal perang terenap§§Copper electrode becomes thicker / brown solid is deposited"
+          ],
+          [
+            "Inferens§§Inference",
+            "Atom Mg menderma 2e⁻ membentuk ion Mg²⁺§§Mg atom donates 2e⁻ to form Mg²⁺ ion",
+            "Ion Cu²⁺ menerima 2e⁻ membentuk atom Cu§§Cu²⁺ ion receives 2e⁻ to form Cu atom"
+          ]
         ]
       }
     ],
-    workedExample: "Pengiraan E°sel Daniell:\nDiberi Zn²⁺/Zn = −0.76 V dan Cu²⁺/Cu = +0.34 V.\n• Anod (−) = Zn (−0.76 V); Katod (+) = Cu (+0.34 V).\n• Notasi sel: Zn(p) | Zn²⁺(ak, 1.0 mol dm⁻³) || Cu²⁺(ak, 1.0 mol dm⁻³) | Cu(p).\n• E°sel = (+0.34) − (−0.76) = +1.10 V.",
-    spmTip: "AWAS tanda! Dalam Sel Kimia, ANOD = negatif (−) dan KATOD = positif (+). Berlawanan dengan Sel Elektrolisis! Tetapi ANOD sentiasa PENGOKSIDAAN dan KATOD sentiasa PENURUNAN dalam KEDUA-DUA sel!"
+    workedExample: "Pengiraan E°sel Daniell:§§Calculation of Daniell Cell E°cell:\nDiberi Zn²⁺/Zn = −0.76 V dan Cu²⁺/Cu = +0.34 V.§§Given Zn²⁺/Zn = −0.76 V and Cu²⁺/Cu = +0.34 V.\n• Anod (−) = Zn (−0.76 V); Katod (+) = Cu (+0.34 V).§§• Anode (−) = Zn (−0.76 V); Cathode (+) = Cu (+0.34 V).\n• Notasi sel: Zn(p) | Zn²⁺(ak, 1.0 mol dm⁻³) || Cu²⁺(ak, 1.0 mol dm⁻³) | Cu(p).§§• Cell notation: Zn(s) | Zn²⁺(aq, 1.0 mol dm⁻³) || Cu²⁺(aq, 1.0 mol dm⁻³) | Cu(s).\n• E°sel = (+0.34) − (−0.76) = +1.10 V.§§• E°cell = (+0.34) − (−0.76) = +1.10 V.",
+    spmTip: "AWAS tanda! Dalam Sel Kimia, ANOD = negatif (−) dan KATOD = positif (+). Berlawanan dengan Sel Elektrolisis! Tetapi ANOD sentiasa PENGOKSIDAAN dan KATOD sentiasa PENURUNAN dalam KEDUA-DUA sel!§§WATCH the signs! In a Chemical Cell, ANODE = negative (−) and CATHODE = positive (+). Opposite to an Electrolytic Cell! However, ANODE is always OXIDATION and CATHODE is always REDUCTION in BOTH cells!"
   },
   {
     id: "kssm-t5-s5",
     chapterId: "T5-B1",
-    spCode: "T5 • Topik 5",
-    subtopic: "Sel Elektrolisis: Faktor Nilai E°",
+    spCode: "T5 • Topik 5§§F5 • Topic 5",
+    subtopic: "Sel Elektrolisis: Faktor Nilai E°§§Electrolytic Cell: Value of E° Factor",
     objectives: [
-      "Menyatakan 3 faktor pemilihan ion dinyahcas dalam elektrolisis larutan akueus.",
-      "Menentukan ion yang dinyahcas di anod dan katod berdasarkan nilai E°.",
-      "Menulis setengah persamaan, pemerhatian dan tindak balas redoks yang berlaku."
+      "Menyatakan 3 faktor pemilihan ion dinyahcas dalam elektrolisis larutan akueus.§§State the 3 factors affecting selective discharge of ions in electrolysis of aqueous solutions.",
+      "Menentukan ion yang dinyahcas di anod dan katod berdasarkan nilai E°.§§Determine the ions discharged at the anode and cathode based on E° values.",
+      "Menulis setengah persamaan, pemerhatian dan tindak balas redoks yang berlaku.§§Write half equations, observations and the redox reactions occurring."
     ],
-    definition: "Elektrolisis ialah proses penguraian sesuatu elektrolit (leburan atau larutan akueus) kepada unsur juzuknya apabila arus elektrik mengalir melaluinya. Dalam larutan akueus, air turut mengion separa (H₂O ⇌ H⁺ + OH⁻).",
-    equation: "Anod (+) [Pengoksidaan]: Pilih anion nilai E° LEBIH NEGATIF / kurang positif (cth OH⁻: +0.40 V)\nKatod (−) [Penurunan]: Pilih kation nilai E° LEBIH POSITIF / kurang negatif\nSyarat Faktor E°: Elektrod lengai (karbon / platinum) & larutan halida sangat cair (0.0001–0.01 mol dm⁻³)",
+    definition: "Elektrolisis ialah proses penguraian sesuatu elektrolit (leburan atau larutan akueus) kepada unsur juzuknya apabila arus elektrik mengalir melaluinya. Dalam larutan akueus, air turut mengion separa (H₂O ⇌ H⁺ + OH⁻).§§Electrolysis is the process of decomposition of an electrolyte (molten or aqueous solution) into its constituent elements when an electric current flows through it. In aqueous solutions, water also ionises partially (H₂O ⇌ H⁺ + OH⁻).",
+    equation: "Anod (+) [Pengoksidaan]: Pilih anion nilai E° LEBIH NEGATIF / kurang positif (cth OH⁻: +0.40 V)§§Anode (+) [Oxidation]: Select anion with MORE NEGATIVE / less positive E° value (e.g. OH⁻: +0.40 V)\nKatod (−) [Penurunan]: Pilih kation nilai E° LEBIH POSITIF / kurang negatif§§Cathode (−) [Reduction]: Select cation with MORE POSITIVE / less negative E° value\nSyarat Faktor E°: Elektrod lengai (karbon / platinum) & larutan halida sangat cair (0.0001–0.01 mol dm⁻³)§§Conditions for E° Factor: Inert electrodes (carbon / platinum) & very dilute halide solution (0.0001–0.01 mol dm⁻³)",
     tables: [
       {
-        title: "Analisis Penuh Elektrolisis Larutan CuSO₄ Menggunakan Elektrod Karbon",
-        headers: ["Aspek", "Anod (+)", "Katod (−)"],
+        title: "Analisis Penuh Elektrolisis Larutan CuSO₄ Menggunakan Elektrod Karbon§§Full Analysis of Electrolysis of CuSO₄ Solution Using Carbon Electrodes",
+        headers: ["Aspek§§Aspect", "Anod (+)§§Anode (+)", "Katod (−)§§Cathode (−)"],
         rows: [
-          ["Ion Hadir dalam Larutan", "Cu²⁺, H⁺, SO₄²⁻, OH⁻", "Cu²⁺, H⁺, SO₄²⁻, OH⁻"],
-          ["Ion Tertarik", "SO₄²⁻ (+2.01 V), OH⁻ (+0.40 V)", "Cu²⁺ (+0.34 V), H⁺ (0.00 V)"],
-          ["Ion Dipilih Dinyahcas", "OH⁻ (nilai E° kurang positif berbanding SO₄²⁻)", "Cu²⁺ (nilai E° lebih positif berbanding H⁺)"],
-          ["Setengah Persamaan", "4OH⁻ → O₂ + 2H₂O + 4e⁻", "Cu²⁺ + 2e⁻ → Cu"],
-          ["Pemerhatian & Hasil", "Gelembung gas tidak berwarna (Gas oksigen, O₂)", "Pepejal perang terenap (Logam kuprum, Cu)"],
-          ["Tindak Balas", "Pengoksidaan", "Penurunan"]
+          ["Ion Hadir dalam Larutan§§Ions Present in Solution", "Cu²⁺, H⁺, SO₄²⁻, OH⁻", "Cu²⁺, H⁺, SO₄²⁻, OH⁻"],
+          ["Ion Tertarik§§Ions Attracted", "SO₄²⁻ (+2.01 V), OH⁻ (+0.40 V)", "Cu²⁺ (+0.34 V), H⁺ (0.00 V)"],
+          [
+            "Ion Dipilih Dinyahcas§§Ion Selectively Discharged",
+            "OH⁻ (nilai E° kurang positif berbanding SO₄²⁻)§§OH⁻ (E° value is less positive than SO₄²⁻)",
+            "Cu²⁺ (nilai E° lebih positif berbanding H⁺)§§Cu²⁺ (E° value is more positive than H⁺)"
+          ],
+          ["Setengah Persamaan§§Half Equation", "4OH⁻ → O₂ + 2H₂O + 4e⁻", "Cu²⁺ + 2e⁻ → Cu"],
+          [
+            "Pemerhatian & Hasil§§Observation & Product",
+            "Gelembung gas tidak berwarna (Gas oksigen, O₂)§§Colourless gas bubbles (Oxygen gas, O₂)",
+            "Pepejal perang terenap (Logam kuprum, Cu)§§Brown solid is deposited (Copper metal, Cu)"
+          ],
+          ["Tindak Balas§§Reaction", "Pengoksidaan§§Oxidation", "Penurunan§§Reduction"]
         ]
       }
     ],
-    workedExample: "Elektrolisis Larutan 0.0001 M NaCl / H₂SO₄ / K₂SO₄ cair (elektrod karbon):\n• Di Anod (+): OH⁻ (+0.40 V) kurang positif daripada Cl⁻ (+1.36 V) atau SO₄²⁻ (+2.01 V) → 4OH⁻ → O₂ + 2H₂O + 4e⁻ (Gas O₂ nyalakan kayu uji berbara).\n• Di Katod (−): H⁺ (0.00 V) lebih positif daripada Na⁺ (−2.71 V) atau K⁺ (−2.92 V) → 2H⁺ + 2e⁻ → H₂ (Gas H₂ bunyi 'pop').\n• Nota CuSO₄ elektrod karbon selepas 40 minit: Warna biru larutan semakin pudar kerana kepekatan ion Cu²⁺ berkurang.",
-    spmTip: "Hafal setengah persamaan OH⁻ yang sentiasa keluar SPM: 4OH⁻ → O₂ + 2H₂O + 4e⁻ (4, 1, 2, 4)!"
+    workedExample: "Elektrolisis Larutan 0.0001 M NaCl / H₂SO₄ / K₂SO₄ cair (elektrod karbon):§§Electrolysis of Dilute 0.0001 M NaCl / H₂SO₄ / K₂SO₄ Solution (carbon electrodes):\n• Di Anod (+): OH⁻ (+0.40 V) kurang positif daripada Cl⁻ (+1.36 V) atau SO₄²⁻ (+2.01 V) → 4OH⁻ → O₂ + 2H₂O + 4e⁻ (Gas O₂ nyalakan kayu uji berbara).§§• At Anode (+): OH⁻ (+0.40 V) is less positive than Cl⁻ (+1.36 V) or SO₄²⁻ (+2.01 V) → 4OH⁻ → O₂ + 2H₂O + 4e⁻ (O₂ gas relights a glowing wooden splinter).\n• Di Katod (−): H⁺ (0.00 V) lebih positif daripada Na⁺ (−2.71 V) atau K⁺ (−2.92 V) → 2H⁺ + 2e⁻ → H₂ (Gas H₂ bunyi 'pop').§§• At Cathode (−): H⁺ (0.00 V) is more positive than Na⁺ (−2.71 V) or K⁺ (−2.92 V) → 2H⁺ + 2e⁻ → H₂ (H₂ gas gives a 'pop' sound).\n• Nota CuSO₄ elektrod karbon selepas 40 minit: Warna biru larutan semakin pudar kerana kepekatan ion Cu²⁺ berkurang.§§• Note on CuSO₄ with carbon electrodes after 40 minutes: Blue colour of solution becomes paler because the concentration of Cu²⁺ ions decreases.",
+    spmTip: "Hafal setengah persamaan OH⁻ yang sentiasa keluar SPM: 4OH⁻ → O₂ + 2H₂O + 4e⁻ (4, 1, 2, 4)!§§Memorise the OH⁻ half equation frequently tested in SPM: 4OH⁻ → O₂ + 2H₂O + 4e⁻ (4, 1, 2, 4)!"
   },
   {
     id: "kssm-t5-s6",
     chapterId: "T5-B1",
-    spCode: "T5 • Topik 6",
-    subtopic: "Sel Elektrolisis: Faktor Kepekatan Larutan",
+    spCode: "T5 • Topik 6§§F5 • Topic 6",
+    subtopic: "Sel Elektrolisis: Faktor Kepekatan Larutan§§Electrolytic Cell: Concentration of Solution Factor",
     objectives: [
-      "Menentukan ion yang dinyahcas di anod apabila larutan halida pekat digunakan.",
-      "Menulis setengah persamaan, pemerhatian dan ujian pengesahan gas halogen/hidrogen."
+      "Menentukan ion yang dinyahcas di anod apabila larutan halida pekat digunakan.§§Determine the ion discharged at the anode when concentrated halide solution is used.",
+      "Menulis setengah persamaan, pemerhatian dan ujian pengesahan gas halogen/hidrogen.§§Write half equations, observations and confirmatory tests for halogen/hydrogen gases."
     ],
-    definition: "Faktor kepekatan hanya berlaku di ANOD bagi larutan berkepekatan tinggi (M ≥ 0.1 mol dm⁻³) yang mengandungi ION HALIDA (Cl⁻, Br⁻, I⁻) dengan elektrod lengai (karbon/platinum). Di KATOD, pemilihan kation MASIH ditentukan oleh nilai E°!",
-    equation: "Anod (Halida pekat):  2Cl⁻ → Cl₂ + 2e⁻  |  2Br⁻ → Br₂ + 2e⁻  |  2I⁻ → I₂ + 2e⁻\nKatod (Masih ikut nilai E°):  2H⁺ + 2e⁻ → H₂  (bagi NaCl / HCl / KI)  atau  Cu²⁺ + 2e⁻ → Cu (bagi CuCl₂)",
+    definition: "Faktor kepekatan hanya berlaku di ANOD bagi larutan berkepekatan tinggi (M ≥ 0.1 mol dm⁻³) yang mengandungi ION HALIDA (Cl⁻, Br⁻, I⁻) dengan elektrod lengai (karbon/platinum). Di KATOD, pemilihan kation MASIH ditentukan oleh nilai E°!§§The concentration factor only applies at the ANODE for high-concentration solutions (M ≥ 0.1 mol dm⁻³) containing HALIDE IONS (Cl⁻, Br⁻, I⁻) with inert electrodes (carbon/platinum). At the CATHODE, cation selection is STILL determined by the E° value!",
+    equation: "Anod (Halida pekat):  2Cl⁻ → Cl₂ + 2e⁻  |  2Br⁻ → Br₂ + 2e⁻  |  2I⁻ → I₂ + 2e⁻§§Anode (Concentrated halide):  2Cl⁻ → Cl₂ + 2e⁻  |  2Br⁻ → Br₂ + 2e⁻  |  2I⁻ → I₂ + 2e⁻\nKatod (Masih ikut nilai E°):  2H⁺ + 2e⁻ → H₂  (bagi NaCl / HCl / KI)  atau  Cu²⁺ + 2e⁻ → Cu (bagi CuCl₂)§§Cathode (Still follows E° value):  2H⁺ + 2e⁻ → H₂  (for NaCl / HCl / KI)  or  Cu²⁺ + 2e⁻ → Cu (for CuCl₂)",
     tables: [
       {
-        title: "Analisis Penuh Elektrolisis NaCl 1.0 mol dm⁻³ dengan Elektrod Karbon",
-        headers: ["Aspek", "Anod (+)", "Katod (−)"],
+        title: "Analisis Penuh Elektrolisis NaCl 1.0 mol dm⁻³ dengan Elektrod Karbon§§Full Analysis of Electrolysis of 1.0 mol dm⁻³ NaCl with Carbon Electrodes",
+        headers: ["Aspek§§Aspect", "Anod (+)§§Anode (+)", "Katod (−)§§Cathode (−)"],
         rows: [
-          ["Ion Tertarik", "Cl⁻, OH⁻", "Na⁺, H⁺"],
-          ["Ion Dinyahcas & Sebab", "Ion klorida (Cl⁻) — kepekatan ion Cl⁻ lebih tinggi daripada ion OH⁻", "Ion hidrogen (H⁺) — nilai E° H⁺ (0.00 V) kurang negatif daripada Na⁺ (−2.71 V)"],
-          ["Setengah Persamaan", "2Cl⁻ → Cl₂ + 2e⁻ (Pengoksidaan)", "2H⁺ + 2e⁻ → H₂ (Penurunan)"],
-          ["Pemerhatian & Hasil", "Gelembung gas kuning kehijauan (Gas klorin, Cl₂)", "Gelembung gas tidak berwarna (Gas hidrogen, H₂)"],
-          ["Ujian Pengesahan", "Litmus biru lembap → merah → dilunturkan", "Kayu uji bernyala → bunyi 'pop'"]
+          ["Ion Tertarik§§Ions Attracted", "Cl⁻, OH⁻", "Na⁺, H⁺"],
+          [
+            "Ion Dinyahcas & Sebab§§Ion Discharged & Reason",
+            "Ion klorida (Cl⁻) — kepekatan ion Cl⁻ lebih tinggi daripada ion OH⁻§§Chloride ion (Cl⁻) — concentration of Cl⁻ ions is higher than OH⁻ ions",
+            "Ion hidrogen (H⁺) — nilai E° H⁺ (0.00 V) kurang negatif daripada Na⁺ (−2.71 V)§§Hydrogen ion (H⁺) — E° value of H⁺ (0.00 V) is less negative than Na⁺ (−2.71 V)"
+          ],
+          [
+            "Setengah Persamaan§§Half Equation",
+            "2Cl⁻ → Cl₂ + 2e⁻ (Pengoksidaan)§§2Cl⁻ → Cl₂ + 2e⁻ (Oxidation)",
+            "2H⁺ + 2e⁻ → H₂ (Penurunan)§§2H⁺ + 2e⁻ → H₂ (Reduction)"
+          ],
+          [
+            "Pemerhatian & Hasil§§Observation & Product",
+            "Gelembung gas kuning kehijauan (Gas klorin, Cl₂)§§Greenish-yellow gas bubbles (Chlorine gas, Cl₂)",
+            "Gelembung gas tidak berwarna (Gas hidrogen, H₂)§§Colourless gas bubbles (Hydrogen gas, H₂)"
+          ],
+          [
+            "Ujian Pengesahan§§Confirmatory Test",
+            "Litmus biru lembap → merah → dilunturkan§§Moist blue litmus paper → red → bleached",
+            "Kayu uji bernyala → bunyi 'pop'§§Burning wooden splinter → 'pop' sound"
+          ]
         ]
       }
     ],
-    workedExample: "Perbandingan Asid Pekat 1.0 M:\n• HCl 1.0 M (ada halida Cl⁻): Anod hasil gas kuning kehijauan Cl₂; Katod hasil H₂.\n• H₂SO₄ / HNO₃ 1.0 M (TIADA halida): Faktor kepekatan TIDAK terpakai → Anod masih nyahcas OH⁻ hasil gas O₂; Katod hasil H₂.\n• KI 1.0 M: Anod hasil larutan perang I₂ (ujian kanji bertukar biru tua); Katod hasil H₂.",
-    spmTip: "Perangkap SPM! Jangan guna faktor kepekatan untuk SO₄²⁻ atau NO₃⁻ walaupun kepekatan 1.0 M atau 2.0 M! Faktor kepekatan HANYA untuk ion halida (Cl⁻, Br⁻, I⁻) di anod."
+    workedExample: "Perbandingan Asid Pekat 1.0 M:§§Comparison of Concentrated 1.0 M Acids:\n• HCl 1.0 M (ada halida Cl⁻): Anod hasil gas kuning kehijauan Cl₂; Katod hasil H₂.§§• 1.0 M HCl (contains halide Cl⁻): Anode produces greenish-yellow Cl₂ gas; Cathode produces H₂.\n• H₂SO₄ / HNO₃ 1.0 M (TIADA halida): Faktor kepekatan TIDAK terpakai → Anod masih nyahcas OH⁻ hasil gas O₂; Katod hasil H₂.§§• 1.0 M H₂SO₄ / HNO₃ (NO halide): Concentration factor does NOT apply → Anode still discharges OH⁻ to produce O₂ gas; Cathode produces H₂.\n• KI 1.0 M: Anod hasil larutan perang I₂ (ujian kanji bertukar biru tua); Katod hasil H₂.§§• 1.0 M KI: Anode produces brown I₂ solution (turns dark blue with starch test); Cathode produces H₂.",
+    spmTip: "Perangkap SPM! Jangan guna faktor kepekatan untuk SO₄²⁻ atau NO₃⁻ walaupun kepekatan 1.0 M atau 2.0 M! Faktor kepekatan HANYA untuk ion halida (Cl⁻, Br⁻, I⁻) di anod.§§SPM Trap! Do not use the concentration factor for SO₄²⁻ or NO₃⁻ even at 1.0 M or 2.0 M! The concentration factor ONLY applies to halide ions (Cl⁻, Br⁻, I⁻) at the anode."
   },
   {
     id: "kssm-t5-s7",
     chapterId: "T5-B1",
-    spCode: "T5 • Topik 7",
-    subtopic: "Sel Elektrolisis: Faktor Jenis Elektrod (Elektrod Aktif)",
+    spCode: "T5 • Topik 7§§F5 • Topic 7",
+    subtopic: "Sel Elektrolisis: Faktor Jenis Elektrod (Elektrod Aktif)§§Electrolytic Cell: Type of Electrode Factor (Active Electrode)",
     objectives: [
-      "Menerangkan tindak balas di anod dan katod apabila elektrod logam aktif (cth kuprum, argentum) digunakan.",
-      "Membezakan perubahan warna elektrolit antara elektrod karbon dan elektrod kuprum."
+      "Menerangkan tindak balas di anod dan katod apabila elektrod logam aktif (cth kuprum, argentum) digunakan.§§Explain the reactions at the anode and cathode when active metal electrodes (e.g. copper, silver) are used.",
+      "Membezakan perubahan warna elektrolit antara elektrod karbon dan elektrod kuprum.§§Distinguish the colour change of the electrolyte between carbon electrodes and copper electrodes."
     ],
-    definition: "Apabila elektrod logam aktif (seperti kuprum atau argentum) digunakan dalam larutan garam logamnya sendiri, TIADA anion dipilih untuk dinyahcas di anod — sebaliknya atom logam di anod mengion melarut ke dalam elektrolit.",
-    equation: "Anod Aktif (Cu): Cu → Cu²⁺ + 2e⁻ (Menipis)   |   Katod (Cu): Cu²⁺ + 2e⁻ → Cu (Menebal)\nAnod Aktif (Ag): Ag → Ag⁺ + e⁻ (Menipis)    |   Katod (Ag): Ag⁺ + e⁻ → Ag (Menebal)",
+    definition: "Apabila elektrod logam aktif (seperti kuprum atau argentum) digunakan dalam larutan garam logamnya sendiri, TIADA anion dipilih untuk dinyahcas di anod — sebaliknya atom logam di anod mengion melarut ke dalam elektrolit.§§When an active metal electrode (such as copper or silver) is used in its own metal salt solution, NO anion is selectively discharged at the anode — instead, metal atoms at the anode ionise and dissolve into the electrolyte.",
+    equation: "Anod Aktif (Cu): Cu → Cu²⁺ + 2e⁻ (Menipis)   |   Katod (Cu): Cu²⁺ + 2e⁻ → Cu (Menebal)§§Active Anode (Cu): Cu → Cu²⁺ + 2e⁻ (Becomes thinner)   |   Cathode (Cu): Cu²⁺ + 2e⁻ → Cu (Becomes thicker)\nAnod Aktif (Ag): Ag → Ag⁺ + e⁻ (Menipis)    |   Katod (Ag): Ag⁺ + e⁻ → Ag (Menebal)§§Active Anode (Ag): Ag → Ag⁺ + e⁻ (Becomes thinner)    |   Cathode (Ag): Ag⁺ + e⁻ → Ag (Becomes thicker)",
     tables: [
       {
-        title: "Analisis Elektrolisis CuSO₄ Menggunakan Elektrod Kuprum",
-        headers: ["Aspek", "Anod (+) — Elektrod Aktif Cu", "Katod (−) — Elektrod Cu"],
+        title: "Analisis Elektrolisis CuSO₄ Menggunakan Elektrod Kuprum§§Analysis of Electrolysis of CuSO₄ Using Copper Electrodes",
+        headers: [
+          "Aspek§§Aspect",
+          "Anod (+) — Elektrod Aktif Cu§§Anode (+) — Active Cu Electrode",
+          "Katod (−) — Elektrod Cu§§Cathode (−) — Cu Electrode"
+        ],
         rows: [
-          ["Ion Tertarik", "SO₄²⁻, OH⁻", "Cu²⁺, H⁺"],
-          ["Tindak Balas Terpilih & Sebab", "TIADA anion dinyahcas! Atom kuprum mengion kerana anod kuprum ialah elektrod aktif.", "Ion Cu²⁺ dipilih dinyahcas kerana nilai E° Cu²⁺ (+0.34 V) lebih positif daripada H⁺ (0.00 V)."],
-          ["Setengah Persamaan", "Cu → Cu²⁺ + 2e⁻ (Pengoksidaan; Cu agen penurunan)", "Cu²⁺ + 2e⁻ → Cu (Penurunan; Cu²⁺ agen pengoksidaan)"],
-          ["Pemerhatian", "Elektrod kuprum menipis", "Pepejal perang terenap / elektrod menebal"]
+          ["Ion Tertarik§§Ions Attracted", "SO₄²⁻, OH⁻", "Cu²⁺, H⁺"],
+          [
+            "Tindak Balas Terpilih & Sebab§§Selected Reaction & Reason",
+            "TIADA anion dinyahcas! Atom kuprum mengion kerana anod kuprum ialah elektrod aktif.§§NO anion is discharged! Copper atoms ionise because the copper anode is an active electrode.",
+            "Ion Cu²⁺ dipilih dinyahcas kerana nilai E° Cu²⁺ (+0.34 V) lebih positif daripada H⁺ (0.00 V).§§Cu²⁺ ion is selectively discharged because E° of Cu²⁺ (+0.34 V) is more positive than H⁺ (0.00 V)."
+          ],
+          [
+            "Setengah Persamaan§§Half Equation",
+            "Cu → Cu²⁺ + 2e⁻ (Pengoksidaan; Cu agen penurunan)§§Cu → Cu²⁺ + 2e⁻ (Oxidation; Cu is reducing agent)",
+            "Cu²⁺ + 2e⁻ → Cu (Penurunan; Cu²⁺ agen pengoksidaan)§§Cu²⁺ + 2e⁻ → Cu (Reduction; Cu²⁺ is oxidising agent)"
+          ],
+          [
+            "Pemerhatian§§Observation",
+            "Elektrod kuprum menipis§§Copper electrode becomes thinner",
+            "Pepejal perang terenap / elektrod menebal§§Brown solid is deposited / electrode becomes thicker"
+          ]
         ]
       }
     ],
-    workedExample: "Mengapa warna biru larutan CuSO₄ TIDAK BERUBAH apabila elektrod kuprum digunakan?\n• Kerana kadar pembentukan ion Cu²⁺ di anod adalah SAMA dengan kadar penyahcasan ion Cu²⁺ di katod, maka kepekatan ion Cu²⁺ dalam larutan kekal malar!",
-    spmTip: "Elektrod KARBON dan PLATINUM ialah elektrod lengai (tidak menipis di anod). Elektrod logam lain seperti Cu, Ag, Zn, Mg menipis jika dijadikan anod!"
+    workedExample: "Mengapa warna biru larutan CuSO₄ TIDAK BERUBAH apabila elektrod kuprum digunakan?§§Why does the blue colour of CuSO₄ solution REMAIN UNCHANGED when copper electrodes are used?\n• Kerana kadar pembentukan ion Cu²⁺ di anod adalah SAMA dengan kadar penyahcasan ion Cu²⁺ di katod, maka kepekatan ion Cu²⁺ dalam larutan kekal malar!§§• Because the rate of formation of Cu²⁺ ions at the anode is EQUAL to the rate of discharge of Cu²⁺ ions at the cathode, so the concentration of Cu²⁺ ions in the solution remains constant!",
+    spmTip: "Elektrod KARBON dan PLATINUM ialah elektrod lengai (tidak menipis di anod). Elektrod logam lain seperti Cu, Ag, Zn, Mg menipis jika dijadikan anod!§§CARBON and PLATINUM electrodes are inert electrodes (do not become thinner at the anode). Other metal electrodes such as Cu, Ag, Zn, Mg become thinner when made the anode!"
   },
   {
     id: "kssm-t5-s8",
     chapterId: "T5-B1",
-    spCode: "T5 • Topik 8",
-    subtopic: "Pengaratan Besi & Pencegahannya",
+    spCode: "T5 • Topik 8§§F5 • Topic 8",
+    subtopic: "Pengaratan Besi & Pencegahannya§§Rusting of Iron & Its Prevention",
     objectives: [
-      "Menyatakan pemerhatian dan inferens kesan logam lain [MAZ] vs [CuA] terhadap pengaratan besi.",
-      "Menulis setengah persamaan pengoksidaan dan penurunan bagi pengaratan.",
-      "Menghuraikan 3 kaedah pencegahan pengaratan besi."
+      "Menyatakan pemerhatian dan inferens kesan logam lain [MAZ] vs [CuA] terhadap pengaratan besi.§§State the observations and inferences on the effect of other metals [MAZ] vs [CuA] on the rusting of iron.",
+      "Menulis setengah persamaan pengoksidaan dan penurunan bagi pengaratan.§§Write the oxidation and reduction half equations for rusting.",
+      "Menghuraikan 3 kaedah pencegahan pengaratan besi.§§Describe 3 methods of preventing rusting of iron."
     ],
-    definition: "Pengaratan ialah kakisan logam besi (tindak balas redoks apabila besi bersentuh dengan air dan oksigen). Logam lebih elektropositif daripada besi [MAZ: Mg, Al, Zn] mencegah pengaratan besi; logam kurang elektropositif daripada besi [CuA: Cu, Ag] mempercepat pengaratan besi.",
-    equation: "Penurunan (sama bagi kedua-dua kes): O₂ + 2H₂O + 4e⁻ → 4OH⁻\nBesi + Logam lebih elektropositif (Mg/Al/Zn): Mg → Mg²⁺ + 2e⁻ (Besi dilindungi)   |   Besi + Logam kurang elektropositif (Cu/Ag): Fe → Fe²⁺ + 2e⁻ (Besi berkarat)",
+    definition: "Pengaratan ialah kakisan logam besi (tindak balas redoks apabila besi bersentuh dengan air dan oksigen). Logam lebih elektropositif daripada besi [MAZ: Mg, Al, Zn] mencegah pengaratan besi; logam kurang elektropositif daripada besi [CuA: Cu, Ag] mempercepat pengaratan besi.§§Rusting is the corrosion of iron metal (a redox reaction when iron is in contact with water and oxygen). Metals more electropositive than iron [MAZ: Mg, Al, Zn] prevent the rusting of iron; metals less electropositive than iron [CuA: Cu, Ag] speed up the rusting of iron.",
+    equation: "Penurunan (sama bagi kedua-dua kes): O₂ + 2H₂O + 4e⁻ → 4OH⁻§§Reduction (same for both cases): O₂ + 2H₂O + 4e⁻ → 4OH⁻\nBesi + Logam lebih elektropositif (Mg/Al/Zn): Mg → Mg²⁺ + 2e⁻ (Besi dilindungi)   |   Besi + Logam kurang elektropositif (Cu/Ag): Fe → Fe²⁺ + 2e⁻ (Besi berkarat)§§Iron + More electropositive metal (Mg/Al/Zn): Mg → Mg²⁺ + 2e⁻ (Iron is protected)   |   Iron + Less electropositive metal (Cu/Ag): Fe → Fe²⁺ + 2e⁻ (Iron rusts)",
     tables: [
       {
-        title: "Jadual 1: Eksperimen Agar-agar Panas + Fenolftalein + K₃Fe(CN)₆",
-        headers: ["Aspek", "Paku Besi Dililit [MAZ: Mg, Al, Zn]", "Paku Besi Dililit [CuA: Cu, Ag]"],
+        title: "Jadual 1: Eksperimen Agar-agar Panas + Fenolftalein + K₃Fe(CN)₆§§Table 1: Hot Agar-Agar + Phenolphthalein + K₃Fe(CN)₆ Experiment",
+        headers: [
+          "Aspek§§Aspect",
+          "Paku Besi Dililit [MAZ: Mg, Al, Zn]§§Iron Nail Coiled with [MAZ: Mg, Al, Zn]",
+          "Paku Besi Dililit [CuA: Cu, Ag]§§Iron Nail Coiled with [CuA: Cu, Ag]"
+        ],
         rows: [
-          ["Pemerhatian", "Tompok MERAH JAMBU terhasil (kehadiran OH⁻)", "Tompok BIRU TUA terhasil (kehadiran ion Fe²⁺)"],
-          ["Inferens", "Mg/Al/Zn lebih elektropositif daripada besi. Paku besi TIDAK berkarat.", "Cu/Ag kurang elektropositif daripada besi. Paku besi BERKARAT."],
-          ["Pengoksidaan (Agen Penurunan)", "Mg → Mg²⁺ + 2e⁻ (Logam MAZ dioksidakan)", "Fe → Fe²⁺ + 2e⁻ (Besi dioksidakan)"],
-          ["Penurunan", "O₂ + 2H₂O + 4e⁻ → 4OH⁻", "O₂ + 2H₂O + 4e⁻ → 4OH⁻"]
+          [
+            "Pemerhatian§§Observation",
+            "Tompok MERAH JAMBU terhasil (kehadiran OH⁻)§§PINK spots are formed (presence of OH⁻)",
+            "Tompok BIRU TUA terhasil (kehadiran ion Fe²⁺)§§DARK BLUE spots are formed (presence of Fe²⁺ ions)"
+          ],
+          [
+            "Inferens§§Inference",
+            "Mg/Al/Zn lebih elektropositif daripada besi. Paku besi TIDAK berkarat.§§Mg/Al/Zn is more electropositive than iron. Iron nail does NOT rust.",
+            "Cu/Ag kurang elektropositif daripada besi. Paku besi BERKARAT.§§Cu/Ag is less electropositive than iron. Iron nail RUSTS."
+          ],
+          [
+            "Pengoksidaan (Agen Penurunan)§§Oxidation (Reducing Agent)",
+            "Mg → Mg²⁺ + 2e⁻ (Logam MAZ dioksidakan)§§Mg → Mg²⁺ + 2e⁻ (MAZ metal is oxidised)",
+            "Fe → Fe²⁺ + 2e⁻ (Besi dioksidakan)§§Fe → Fe²⁺ + 2e⁻ (Iron is oxidised)"
+          ],
+          ["Penurunan§§Reduction", "O₂ + 2H₂O + 4e⁻ → 4OH⁻", "O₂ + 2H₂O + 4e⁻ → 4OH⁻"]
         ]
       },
       {
-        title: "Jadual 2: 3 Kaedah Pencegahan Pengaratan Besi",
-        headers: ["Kaedah", "Contoh & Penerangan Ringkas"],
+        title: "Jadual 2: 3 Kaedah Pencegahan Pengaratan Besi§§Table 2: 3 Methods of Preventing Rusting of Iron",
+        headers: ["Kaedah§§Method", "Contoh & Penerangan Ringkas§§Examples & Brief Explanation"],
         rows: [
-          ["1. Permukaan Perlindungan", "Cat, gris, lapisan plastik, penggalvanian (lapisan zink), penyaduran timah (stanum), penyaduran kromium — menghalang besi bersentuh dengan air & O₂."],
-          ["2. Perlindungan Logam Korban", "Besi disambung kepada logam lebih elektropositif (Mg / Zn / Al) pada tiang jambatan, paip bawah tanah atau badan kapal — logam korban terkakis terlebih dahulu."],
-          ["3. Pengaloian", "Besi dialoikan dengan karbon, kromium dan nikel membentuk keluli nirkarat (lapisan kromium oksida tahan kakisan)."]
+          [
+            "1. Permukaan Perlindungan§§1. Protective Surface",
+            "Cat, gris, lapisan plastik, penggalvanian (lapisan zink), penyaduran timah (stanum), penyaduran kromium — menghalang besi bersentuh dengan air & O₂.§§Paint, grease, plastic coating, galvanising (zinc layer), tin plating, chromium plating — prevents iron from coming into contact with water & O₂."
+          ],
+          [
+            "2. Perlindungan Logam Korban§§2. Sacrificial Protection",
+            "Besi disambung kepada logam lebih elektropositif (Mg / Zn / Al) pada tiang jambatan, paip bawah tanah atau badan kapal — logam korban terkakis terlebih dahulu.§§Iron is connected to a more electropositive metal (Mg / Zn / Al) on bridge pillars, underground pipes or ship hulls — the sacrificial metal corrodes first."
+          ],
+          [
+            "3. Pengaloian§§3. Alloying",
+            "Besi dialoikan dengan karbon, kromium dan nikel membentuk keluli nirkarat (lapisan kromium oksida tahan kakisan).§§Iron is alloyed with carbon, chromium and nickel to form stainless steel (corrosion-resistant chromium oxide layer)."
+          ]
         ]
       }
     ],
-    workedExample: "Ujian Penunjuk dalam Eksperimen Pengaratan:\n• Larutan kalium heksasianoferat(III), K₃Fe(CN)₆: mengesan kehadiran ion Fe²⁺ (tompok biru tua).\n• Fenolftalein: mengesan kehadiran ion hidroksida, OH⁻ (tompok merah jambu).",
-    spmTip: "Tip hafalan: [MAZ] (Mg, Al, Zn) = Merah Jambu = Mencegah pengaratan! [CuA] (Cu, Ag) = Biru Tua = Mempercepat pengaratan!"
+    workedExample: "Ujian Penunjuk dalam Eksperimen Pengaratan:§§Indicator Tests in the Rusting Experiment:\n• Larutan kalium heksasianoferat(III), K₃Fe(CN)₆: mengesan kehadiran ion Fe²⁺ (tompok biru tua).§§• Potassium hexacyanoferrate(III) solution, K₃Fe(CN)₆: detects the presence of Fe²⁺ ions (dark blue spots).\n• Fenolftalein: mengesan kehadiran ion hidroksida, OH⁻ (tompok merah jambu).§§• Phenolphthalein: detects the presence of hydroxide ions, OH⁻ (pink spots).",
+    spmTip: "Tip hafalan: [MAZ] (Mg, Al, Zn) = Merah Jambu = Mencegah pengaratan! [CuA] (Cu, Ag) = Biru Tua = Mempercepat pengaratan!§§Memory tip: [MAZ] (Mg, Al, Zn) = Pink = Prevents rusting! [CuA] (Cu, Ag) = Dark Blue = Speeds up rusting!"
   },
 
   /* ===================== BAB 2 (10.0): SEBATIAN KARBON (Topik 9–13) ===================== */
   {
     id: "kssm-t5-s9",
     chapterId: "T5-B2",
-    spCode: "T5 • Topik 9",
-    subtopic: "Siri Homolog: Alkana, Alkena, Alkuna, Alkohol & Asid Karboksilik",
+    spCode: "T5 • Topik 9§§F5 • Topic 9",
+    subtopic: "Siri Homolog: Alkana, Alkena, Alkuna, Alkohol & Asid Karboksilik§§Homologous Series: Alkane, Alkene, Alkyne, Alcohol & Carboxylic Acid",
     objectives: [
-      "Menyatakan 5 ciri siri homolog serta kumpulan berfungsi dan formula am setiap siri.",
-      "Membina formula molekul, formula struktur dan nama IUPAC bagi 4 ahli pertama setiap siri homolog."
+      "Menyatakan 5 ciri siri homolog serta kumpulan berfungsi dan formula am setiap siri.§§State the 5 characteristics of a homologous series, along with the functional group and general formula of each series.",
+      "Membina formula molekul, formula struktur dan nama IUPAC bagi 4 ahli pertama setiap siri homolog.§§Construct the molecular formula, structural formula and IUPAC name for the first 4 members of each homologous series."
     ],
-    definition: "Hidrokarbon ialah sebatian organik yang mengandungi unsur karbon dan hidrogen sahaja. Hidrokarbon tepu mempunyai ikatan tunggal antara atom karbon sahaja (alkana); hidrokarbon tak tepu mempunyai sekurang-kurangnya satu ikatan ganda dua (alkena) atau ganda tiga (alkuna) antara atom karbon.",
-    equation: "Nama Induk (C1–C10): 1-Met, 2-Et, 3-Prop, 4-But, 5-Pent, 6-Heks, 7-Hept, 8-Okt, 9-Non, 10-Dek\n5 Ciri Siri Homolog: (1) Formula am sama, (2) Kumpulan berfungsi sama, (3) Sifat kimia sama, (4) Ahli berturutan berbeza CH₂ / JMR=14, (5) Sifat fizik berubah beransur-ansur.",
+    definition: "Hidrokarbon ialah sebatian organik yang mengandungi unsur karbon dan hidrogen sahaja. Hidrokarbon tepu mempunyai ikatan tunggal antara atom karbon sahaja (alkana); hidrokarbon tak tepu mempunyai sekurang-kurangnya satu ikatan ganda dua (alkena) atau ganda tiga (alkuna) antara atom karbon.§§Hydrocarbons are organic compounds containing only carbon and hydrogen elements. Saturated hydrocarbons have only single bonds between carbon atoms (alkanes); unsaturated hydrocarbons have at least one double bond (alkenes) or triple bond (alkynes) between carbon atoms.",
+    equation: "Nama Induk (C1–C10): 1-Met, 2-Et, 3-Prop, 4-But, 5-Pent, 6-Heks, 7-Hept, 8-Okt, 9-Non, 10-Dek§§Root Names (C1–C10): 1-Meth, 2-Eth, 3-Prop, 4-But, 5-Pent, 6-Hex, 7-Hept, 8-Oct, 9-Non, 10-Dec\n5 Ciri Siri Homolog: (1) Formula am sama, (2) Kumpulan berfungsi sama, (3) Sifat kimia sama, (4) Ahli berturutan berbeza CH₂ / JMR=14, (5) Sifat fizik berubah beransur-ansur.§§5 Characteristics of Homologous Series: (1) Same general formula, (2) Same functional group, (3) Same chemical properties, (4) Consecutive members differ by CH₂ / RMM=14, (5) Physical properties change gradually.",
     tables: [
       {
-        title: "Jadual 1: Ringkasan 6 Siri Homolog, Kumpulan Berfungsi & Formula Am",
-        headers: ["Siri Homolog", "Kumpulan Berfungsi", "Formula Am", "Akhiran", "Jenis Sebatian"],
+        title: "Jadual 1: Ringkasan 6 Siri Homolog, Kumpulan Berfungsi & Formula Am§§Table 1: Summary of 6 Homologous Series, Functional Groups & General Formulae",
+        headers: [
+          "Siri Homolog§§Homologous Series",
+          "Kumpulan Berfungsi§§Functional Group",
+          "Formula Am§§General Formula",
+          "Akhiran§§Suffix",
+          "Jenis Sebatian§§Type of Compound"
+        ],
         rows: [
-          ["Alkana", "Ikatan tunggal (−C−C−)", "CₙH₂ₙ₊₂ (n = 1,2,3..)", "−ana", "Hidrokarbon tepu"],
-          ["Alkena", "Ikatan ganda dua (−C=C−)", "CₙH₂ₙ (n = 2,3,4..)", "−ena", "Hidrokarbon tak tepu"],
-          ["Alkuna", "Ikatan ganda tiga (−C≡C−)", "CₙH₂ₙ₋₂ (n = 2,3,4..)", "−una", "Hidrokarbon tak tepu"],
-          ["Alkohol", "Hidroksil (−OH)", "CₙH₂ₙ₊₁OH (n = 1,2,3..)", "−ol", "Bukan hidrokarbon"],
-          ["Asid karboksilik", "Karboksil (−COOH)", "CₙH₂ₙ₊₁COOH (n = 0,1,2,3..)", "−oik", "Bukan hidrokarbon"],
-          ["Ester", "Karboksilat (−COO−)", "CₘH₂ₘ₊₁COOCₙH₂ₙ₊₁ (m=0.., n=1..)", "−oat", "Bukan hidrokarbon"]
+          ["Alkana§§Alkane", "Ikatan tunggal (−C−C−)§§Single bond (−C−C−)", "CₙH₂ₙ₊₂ (n = 1,2,3..)", "−ana§§−ane", "Hidrokarbon tepu§§Saturated hydrocarbon"],
+          ["Alkena§§Alkene", "Ikatan ganda dua (−C=C−)§§Double bond (−C=C−)", "CₙH₂ₙ (n = 2,3,4..)", "−ena§§−ene", "Hidrokarbon tak tepu§§Unsaturated hydrocarbon"],
+          ["Alkuna§§Alkyne", "Ikatan ganda tiga (−C≡C−)§§Triple bond (−C≡C−)", "CₙH₂ₙ₋₂ (n = 2,3,4..)", "−una§§−yne", "Hidrokarbon tak tepu§§Unsaturated hydrocarbon"],
+          ["Alkohol§§Alcohol", "Hidroksil (−OH)§§Hydroxyl (−OH)", "CₙH₂ₙ₊₁OH (n = 1,2,3..)", "−ol", "Bukan hidrokarbon§§Non-hydrocarbon"],
+          ["Asid karboksilik§§Carboxylic acid", "Karboksil (−COOH)§§Carboxyl (−COOH)", "CₙH₂ₙ₊₁COOH (n = 0,1,2,3..)", "−oik§§−oic", "Bukan hidrokarbon§§Non-hydrocarbon"],
+          ["Ester§§Ester", "Karboksilat (−COO−)§§Carboxylate (−COO−)", "CₘH₂ₘ₊₁COOCₙH₂ₙ₊₁ (m=0.., n=1..)", "−oat§§−oate", "Bukan hidrokarbon§§Non-hydrocarbon"]
         ]
       },
       {
-        title: "Jadual 2: 4 Ahli Pertama Setiap Siri Homolog",
-        headers: ["Bil. Ahli", "Alkana", "Alkena", "Alkuna", "Alkohol", "Asid Karboksilik"],
+        title: "Jadual 2: 4 Ahli Pertama Setiap Siri Homolog§§Table 2: First 4 Members of Each Homologous Series",
+        headers: [
+          "Bil. Ahli§§Member No.",
+          "Alkana§§Alkane",
+          "Alkena§§Alkene",
+          "Alkuna§§Alkyne",
+          "Alkohol§§Alcohol",
+          "Asid Karboksilik§§Carboxylic Acid"
+        ],
         rows: [
-          ["Ahli ke-1", "Metana (CH₄)", "Etena (C₂H₄)", "Etuna (C₂H₂)", "Metanol (CH₃OH)", "Asid metanoik (HCOOH)"],
-          ["Ahli ke-2", "Etana (C₂H₆)", "Propena (C₃H₆)", "Propuna (C₃H₄)", "Etanol (C₂H₅OH)", "Asid etanoik (CH₃COOH)"],
-          ["Ahli ke-3", "Propana (C₃H₈)", "But-1-ena (C₄H₈)", "But-1-una (C₄H₆)", "Propan-1-ol (C₃H₇OH)", "Asid propanoik (C₂H₅COOH)"],
-          ["Ahli ke-4", "Butana (C₄H₁₀)", "Pent-1-ena (C₅H₁₀)", "Pent-1-una (C₅H₈)", "Butan-1-ol (C₄H₉OH)", "Asid butanoik (C₃H₇COOH)"]
+          ["Ahli ke-1§§1st member", "Metana (CH₄)§§Methane (CH₄)", "Etena (C₂H₄)§§Ethene (C₂H₄)", "Etuna (C₂H₂)§§Ethyne (C₂H₂)", "Metanol (CH₃OH)§§Methanol (CH₃OH)", "Asid metanoik (HCOOH)§§Methanoic acid (HCOOH)"],
+          ["Ahli ke-2§§2nd member", "Etana (C₂H₆)§§Ethane (C₂H₆)", "Propena (C₃H₆)§§Propene (C₃H₆)", "Propuna (C₃H₄)§§Propyne (C₃H₄)", "Etanol (C₂H₅OH)§§Ethanol (C₂H₅OH)", "Asid etanoik (CH₃COOH)§§Ethanoic acid (CH₃COOH)"],
+          ["Ahli ke-3§§3rd member", "Propana (C₃H₈)§§Propane (C₃H₈)", "But-1-ena (C₄H₈)§§But-1-ene (C₄H₈)", "But-1-una (C₄H₆)§§But-1-yne (C₄H₆)", "Propan-1-ol (C₃H₇OH)", "Asid propanoik (C₂H₅COOH)§§Propanoic acid (C₂H₅COOH)"],
+          ["Ahli ke-4§§4th member", "Butana (C₄H₁₀)§§Butane (C₄H₁₀)", "Pent-1-ena (C₅H₁₀)§§Pent-1-ene (C₅H₁₀)", "Pent-1-una (C₅H₈)§§Pent-1-yne (C₅H₈)", "Butan-1-ol (C₄H₉OH)", "Asid butanoik (C₃H₇COOH)§§Butanoic acid (C₃H₇COOH)"]
         ]
       }
     ],
-    workedExample: "Awas Bilangan Karbon Ahli ke-3 Alkena & Asid Karboksilik!\n• Alkena bermula pada n = 2 (Etena), maka ahli ke-3 ialah But-1-ena (C₄H₈, 4 atom karbon).\n• Asid karboksilik bermula pada n = 0 (HCOOH, 1 karbon), maka ahli ke-3 ialah Asid propanoik (C₂H₅COOH, n = 2, 3 atom karbon).",
-    spmTip: "Semasa melukis formula struktur, pastikan setiap atom karbon mempunyai tepat 4 ikatan, oksigen 2 ikatan, dan hidrogen 1 ikatan! Alkohol & asid karboksilik ialah BUKAN hidrokarbon kerana ada atom oksigen."
+    workedExample: "Awas Bilangan Karbon Ahli ke-3 Alkena & Asid Karboksilik!§§Watch Out for the Carbon Count of the 3rd Member of Alkene & Carboxylic Acid!\n• Alkena bermula pada n = 2 (Etena), maka ahli ke-3 ialah But-1-ena (C₄H₈, 4 atom karbon).§§• Alkenes start at n = 2 (Ethene), so the 3rd member is But-1-ene (C₄H₈, 4 carbon atoms).\n• Asid karboksilik bermula pada n = 0 (HCOOH, 1 karbon), maka ahli ke-3 ialah Asid propanoik (C₂H₅COOH, n = 2, 3 atom karbon).§§• Carboxylic acids start at n = 0 (HCOOH, 1 carbon), so the 3rd member is Propanoic acid (C₂H₅COOH, n = 2, 3 carbon atoms).",
+    spmTip: "Semasa melukis formula struktur, pastikan setiap atom karbon mempunyai tepat 4 ikatan, oksigen 2 ikatan, dan hidrogen 1 ikatan! Alkohol & asid karboksilik ialah BUKAN hidrokarbon kerana ada atom oksigen.§§When drawing structural formulae, ensure every carbon atom has exactly 4 bonds, oxygen has 2 bonds, and hydrogen has 1 bond! Alcohols & carboxylic acids are NON-hydrocarbons because they contain oxygen atoms."
   },
   {
     id: "kssm-t5-s10",
     chapterId: "T5-B2",
-    spCode: "T5 • Topik 10",
-    subtopic: "Siri Homolog Ester & Penamaan IUPAC",
+    spCode: "T5 • Topik 10§§F5 • Topic 10",
+    subtopic: "Siri Homolog Ester & Penamaan IUPAC§§Ester Homologous Series & IUPAC Naming",
     objectives: [
-      "Mengenal pasti kumpulan berfungsi karboksilat (−COO−) dan formula am ester.",
-      "Membina formula molekul, formula struktur dan menamakan ester berdasarkan alkohol dan asid karboksilik."
+      "Mengenal pasti kumpulan berfungsi karboksilat (−COO−) dan formula am ester.§§Identify the carboxylate functional group (−COO−) and the general formula of esters.",
+      "Membina formula molekul, formula struktur dan menamakan ester berdasarkan alkohol dan asid karboksilik.§§Construct the molecular formula, structural formula and name esters based on the alcohol and carboxylic acid."
     ],
-    definition: "Ester ialah sebatian organik bukan hidrokarbon yang mempunyai kumpulan berfungsi karboksilat (−COO−) dan formula am CₘH₂ₘ₊₁COOCₙH₂ₙ₊₁ (m = 0,1,2...; n = 1,2,3...). Nama ester diterbitkan daripada BAHAGIAN ALKOHOL diikuti BAHAGIAN ASID KARBOKSILIK.",
-    equation: "Alkohol (gantikan akhiran '−ol' kepada '−il') + Asid karboksilik (tukar '−oik' kepada '−oat')\nContoh: Etanol + Asid etanoik → Etil etanoat (CH₃COOC₂H₅) + H₂O",
+    definition: "Ester ialah sebatian organik bukan hidrokarbon yang mempunyai kumpulan berfungsi karboksilat (−COO−) dan formula am CₘH₂ₘ₊₁COOCₙH₂ₙ₊₁ (m = 0,1,2...; n = 1,2,3...). Nama ester diterbitkan daripada BAHAGIAN ALKOHOL diikuti BAHAGIAN ASID KARBOKSILIK.§§Esters are non-hydrocarbon organic compounds with the carboxylate functional group (−COO−) and general formula CₘH₂ₘ₊₁COOCₙH₂ₙ₊₁ (m = 0,1,2...; n = 1,2,3...). The name of an ester is derived from the ALCOHOL PART followed by the CARBOXYLIC ACID PART.",
+    equation: "Alkohol (gantikan akhiran '−ol' kepada '−il') + Asid karboksilik (tukar '−oik' kepada '−oat')§§Alcohol (replace suffix '−ol' with '−yl') + Carboxylic acid (change '−oic' to '−oate')\nContoh: Etanol + Asid etanoik → Etil etanoat (CH₃COOC₂H₅) + H₂O§§Example: Ethanol + Ethanoic acid → Ethyl ethanoate (CH₃COOC₂H₅) + H₂O",
     mindMap: {
       type: "flow",
-      title: "Panduan Menamakan Ester daripada Formula Struktur",
+      title: "Panduan Menamakan Ester daripada Formula Struktur§§Guide to Naming Esters from Structural Formula",
       steps: [
-        { title: "1. Cari −C(=O)−O−", desc: "Potong garis putus-putus tepat di antara C=O dan −O− (pisahkan bahagian asid karboksilik dan bahagian alkohol)" },
-        { title: "2. Bahagian C=O (Asid)", desc: "Kira jumlah atom C di bahagian C=O (termasuk C pada C=O) → nama '−oat'" },
-        { title: "3. Bahagian −O− (Alkohol)", desc: "Kira jumlah atom C di bahagian −O− → nama '−il'" },
-        { title: "4. Susun Nama", desc: "Tulis nama ALKOHOL (−il) DI HADAPAN, diikuti nama ASID (−oat) DI BELAKANG!" }
+        {
+          title: "1. Cari −C(=O)−O−§§1. Locate −C(=O)−O−",
+          desc: "Potong garis putus-putus tepat di antara C=O dan −O− (pisahkan bahagian asid karboksilik dan bahagian alkohol)§§Draw a dashed line right between C=O and −O− (separate the carboxylic acid part and the alcohol part)"
+        },
+        {
+          title: "2. Bahagian C=O (Asid)§§2. C=O Part (Acid)",
+          desc: "Kira jumlah atom C di bahagian C=O (termasuk C pada C=O) → nama '−oat'§§Count the total C atoms in the C=O part (including the C in C=O) → name ends with '−oate'"
+        },
+        {
+          title: "3. Bahagian −O− (Alkohol)§§3. −O− Part (Alcohol)",
+          desc: "Kira jumlah atom C di bahagian −O− → nama '−il'§§Count the total C atoms in the −O− part → name ends with '−yl'"
+        },
+        {
+          title: "4. Susun Nama§§4. Arrange the Name",
+          desc: "Tulis nama ALKOHOL (−il) DI HADAPAN, diikuti nama ASID (−oat) DI BELAKANG!§§Write the ALCOHOL name (−yl) IN FRONT, followed by the ACID name (−oate) AT THE BACK!"
+        }
       ]
     },
     tables: [
       {
-        title: "Jadual Penamaan Ester",
-        headers: ["Alkohol (→ −il)", "Asid Karboksilik (→ −oat)", "Formula Molekul Ester", "Nama Ester"],
+        title: "Jadual Penamaan Ester§§Ester Naming Table",
+        headers: [
+          "Alkohol (→ −il)§§Alcohol (→ −yl)",
+          "Asid Karboksilik (→ −oat)§§Carboxylic Acid (→ −oate)",
+          "Formula Molekul Ester§§Molecular Formula of Ester",
+          "Nama Ester§§Name of Ester"
+        ],
         rows: [
-          ["Metanol → Metil", "Asid etanoik → etanoat", "CH₃COOCH₃", "Metil etanoat"],
-          ["Etanol → Etil", "Asid etanoik → etanoat", "CH₃COOC₂H₅", "Etil etanoat"],
-          ["Propanol → Propil", "Asid etanoik → etanoat", "CH₃COOC₃H₇", "Propil etanoat"],
-          ["Metanol → Metil", "Asid butanoik → butanoat", "C₃H₇COOCH₃", "Metil butanoat"],
-          ["Etanol → Etil", "Asid butanoik → butanoat", "C₃H₇COOC₂H₅", "Etil butanoat (bau mangga)"],
-          ["Propan-1-ol → Propil", "Asid metanoik → metanoat", "HCOOC₃H₇", "Propil metanoat"]
+          ["Metanol → Metil§§Methanol → Methyl", "Asid etanoik → etanoat§§Ethanoic acid → ethanoate", "CH₃COOCH₃", "Metil etanoat§§Methyl ethanoate"],
+          ["Etanol → Etil§§Ethanol → Ethyl", "Asid etanoik → etanoat§§Ethanoic acid → ethanoate", "CH₃COOC₂H₅", "Etil etanoat§§Ethyl ethanoate"],
+          ["Propanol → Propil§§Propanol → Propyl", "Asid etanoik → etanoat§§Ethanoic acid → ethanoate", "CH₃COOC₃H₇", "Propil etanoat§§Propyl ethanoate"],
+          ["Metanol → Metil§§Methanol → Methyl", "Asid butanoik → butanoat§§Butanoic acid → butanoate", "C₃H₇COOCH₃", "Metil butanoat§§Methyl butanoate"],
+          ["Etanol → Etil§§Ethanol → Ethyl", "Asid butanoik → butanoat§§Butanoic acid → butanoate", "C₃H₇COOC₂H₅", "Etil butanoat (bau mangga)§§Ethyl butanoate (mango smell)"],
+          ["Propan-1-ol → Propil§§Propan-1-ol → Propyl", "Asid metanoik → metanoat§§Methanoic acid → methanoate", "HCOOC₃H₇", "Propil metanoat§§Propyl methanoate"]
         ]
       }
     ],
-    workedExample: "Contoh KSSM: CH₃−C(=O) | −O−CH₂−CH₂−CH₃.\n• Sebelah C=O ada 2 karbon → daripada asid etanoik → etanoat.\n• Sebelah −O− ada 3 karbon → daripada propanol → propil.\n• Nama ester: Propil etanoat.",
-    spmTip: "Jangan tertukar urutan! Dalam FORMULA molekul ester (R−COO−R'), bahagian ASID ditulis di KIRI dan ALKOHOL di KANAN; tetapi dalam NAMA ester, ALKOHOL (−il) ditulis di DEPAN dan ASID (−oat) di BELAKANG!"
+    workedExample: "Contoh KSSM: CH₃−C(=O) | −O−CH₂−CH₂−CH₃.§§KSSM Example: CH₃−C(=O) | −O−CH₂−CH₂−CH₃.\n• Sebelah C=O ada 2 karbon → daripada asid etanoik → etanoat.§§• The C=O side has 2 carbons → from ethanoic acid → ethanoate.\n• Sebelah −O− ada 3 karbon → daripada propanol → propil.§§• The −O− side has 3 carbons → from propanol → propyl.\n• Nama ester: Propil etanoat.§§• Name of ester: Propyl ethanoate.",
+    spmTip: "Jangan tertukar urutan! Dalam FORMULA molekul ester (R−COO−R'), bahagian ASID ditulis di KIRI dan ALKOHOL di KANAN; tetapi dalam NAMA ester, ALKOHOL (−il) ditulis di DEPAN dan ASID (−oat) di BELAKANG!§§Do not mix up the order! In the molecular FORMULA of an ester (R−COO−R'), the ACID part is written on the LEFT and ALCOHOL on the RIGHT; but in the NAME of the ester, ALCOHOL (−yl) comes FIRST and ACID (−oate) comes SECOND!"
   },
   {
     id: "kssm-t5-s11",
     chapterId: "T5-B2",
-    spCode: "T5 • Topik 11",
-    subtopic: "Isomer dan Penamaan IUPAC",
+    spCode: "T5 • Topik 11§§F5 • Topic 11",
+    subtopic: "Isomer dan Penamaan IUPAC§§Isomers and IUPAC Naming",
     objectives: [
-      "Menyatakan maksud isomer dan keisomeran.",
-      "Membina dan menamakan isomer bagi alkana, alkena dan alkohol (sehingga 4 karbon) mengikut IUPAC."
+      "Menyatakan maksud isomer dan keisomeran.§§State the meaning of isomers and isomerism.",
+      "Membina dan menamakan isomer bagi alkana, alkena dan alkohol (sehingga 4 karbon) mengikut IUPAC.§§Construct and name isomers for alkanes, alkenes and alcohols (up to 4 carbons) according to IUPAC nomenclature."
     ],
-    definition: "Isomer ialah molekul-molekul yang mempunyai formula molekul yang sama tetapi formula struktur yang berbeza. Keisomeran ialah fenomena suatu sebatian yang mempunyai formula molekul sama tetapi dua atau lebih formula struktur yang berbeza.",
-    equation: "Isomer mempunyai: Formula molekul & JMR SAMA, Sifat kimia SAMA (jika siri homolog sama), tetapi Formula struktur & Sifat fizik (takat didih) BERBEZA.",
+    definition: "Isomer ialah molekul-molekul yang mempunyai formula molekul yang sama tetapi formula struktur yang berbeza. Keisomeran ialah fenomena suatu sebatian yang mempunyai formula molekul sama tetapi dua atau lebih formula struktur yang berbeza.§§Isomers are molecules that have the same molecular formula but different structural formulae. Isomerism is the phenomenon where a compound has the same molecular formula but two or more different structural formulae.",
+    equation: "Isomer mempunyai: Formula molekul & JMR SAMA, Sifat kimia SAMA (jika siri homolog sama), tetapi Formula struktur & Sifat fizik (takat didih) BERBEZA.§§Isomers have: SAME molecular formula & RMM, SAME chemical properties (if same homologous series), but DIFFERENT structural formulae & physical properties (boiling point).",
     tables: [
       {
-        title: "Jadual 1: Bilangan Isomer bagi C1 hingga C4",
-        headers: ["Bil. Atom Karbon", "Alkana", "Alkena", "Alkohol"],
+        title: "Jadual 1: Bilangan Isomer bagi C1 hingga C4§§Table 1: Number of Isomers for C1 to C4",
+        headers: ["Bil. Atom Karbon§§No. of Carbon Atoms", "Alkana§§Alkane", "Alkena§§Alkene", "Alkohol§§Alcohol"],
         rows: [
-          ["1 (Met)", "0", "0 (tiada)", "0"],
-          ["2 (Et)", "0", "0", "0"],
+          ["1 (Met)§§1 (Meth)", "0", "0 (tiada)§§0 (none)", "0"],
+          ["2 (Et)§§2 (Eth)", "0", "0", "0"],
           ["3 (Prop)", "0", "0", "2 (Propan-1-ol, Propan-2-ol)"],
           ["4 (But)", "2", "3", "4"]
         ]
       },
       {
-        title: "Jadual 2: Senarai Lengkap Isomer Utama Kimia KSSM",
-        headers: ["Sebatian (Formula)", "Senarai Nama IUPAC Semua Isomer"],
+        title: "Jadual 2: Senarai Lengkap Isomer Utama Kimia KSSM§§Table 2: Complete List of Key Isomers in KSSM Chemistry",
+        headers: ["Sebatian (Formula)§§Compound (Formula)", "Senarai Nama IUPAC Semua Isomer§§List of IUPAC Names of All Isomers"],
         rows: [
-          ["Butana (C₄H₁₀) — 2 isomer", "1. Butana  |  2. 2-metilpropana"],
-          ["Butena (C₄H₈) — 3 isomer", "1. But-1-ena  |  2. But-2-ena  |  3. 2-metilpropena"],
-          ["Propanol (C₃H₇OH) — 2 isomer", "1. Propan-1-ol  |  2. Propan-2-ol"],
-          ["Butanol (C₄H₉OH) — 4 isomer", "1. Butan-1-ol  |  2. Butan-2-ol  |  3. 2-metilpropan-1-ol  |  4. 2-metilpropan-2-ol"]
+          ["Butana (C₄H₁₀) — 2 isomer§§Butane (C₄H₁₀) — 2 isomers", "1. Butana  |  2. 2-metilpropana§§1. Butane  |  2. 2-methylpropane"],
+          ["Butena (C₄H₈) — 3 isomer§§Butene (C₄H₈) — 3 isomers", "1. But-1-ena  |  2. But-2-ena  |  3. 2-metilpropena§§1. But-1-ene  |  2. But-2-ene  |  3. 2-methylpropene"],
+          ["Propanol (C₃H₇OH) — 2 isomer§§Propanol (C₃H₇OH) — 2 isomers", "1. Propan-1-ol  |  2. Propan-2-ol"],
+          ["Butanol (C₄H₉OH) — 4 isomer§§Butanol (C₄H₉OH) — 4 isomers", "1. Butan-1-ol  |  2. Butan-2-ol  |  3. 2-metilpropan-1-ol  |  4. 2-metilpropan-2-ol§§1. Butan-1-ol  |  2. Butan-2-ol  |  3. 2-methylpropan-1-ol  |  4. 2-methylpropan-2-ol"]
         ]
       }
     ],
-    workedExample: "Cara Penamaan IUPAC KSSM:\n1. 2-metilbut-2-ena: Rantai terpanjang = 4 karbon (but), ikatan ganda dua di antara C2–C3 (but-2-ena), kumpulan alkil metil (−CH₃) pada karbon ke-2.\n2. 2-metilpropan-2-ol: Rantai terpanjang = 3 karbon (propan), kumpulan hidroksil (−OH) pada karbon ke-2 (−2-ol), kumpulan metil pada karbon ke-2.",
-    spmTip: "PERINGATAN KERAS KSSM: Apabila melukis kumpulan hidroksil alkohol di bahagian atas/bawah rantai, pastikan ikatan daripada atom karbon dipadankan kepada atom OKSIGEN (C—OH), BUKAN kepada hidrogen (C—HO)!"
+    workedExample: "Cara Penamaan IUPAC KSSM:§§KSSM IUPAC Naming Method:\n1. 2-metilbut-2-ena: Rantai terpanjang = 4 karbon (but), ikatan ganda dua di antara C2–C3 (but-2-ena), kumpulan alkil metil (−CH₃) pada karbon ke-2.§§1. 2-methylbut-2-ene: Longest chain = 4 carbons (but), double bond between C2–C3 (but-2-ene), methyl alkyl group (−CH₃) on the 2nd carbon.\n2. 2-metilpropan-2-ol: Rantai terpanjang = 3 karbon (propan), kumpulan hidroksil (−OH) pada karbon ke-2 (−2-ol), kumpulan metil pada karbon ke-2.§§2. 2-methylpropan-2-ol: Longest chain = 3 carbons (propan), hydroxyl group (−OH) on the 2nd carbon (−2-ol), methyl group on the 2nd carbon.",
+    spmTip: "PERINGATAN KERAS KSSM: Apabila melukis kumpulan hidroksil alkohol di bahagian atas/bawah rantai, pastikan ikatan daripada atom karbon dipadankan kepada atom OKSIGEN (C—OH), BUKAN kepada hidrogen (C—HO)!§§STRICT KSSM REMINDER: When drawing the hydroxyl group of an alcohol above/below the chain, ensure the bond from the carbon atom connects to the OXYGEN atom (C—OH), NOT to hydrogen (C—HO)!"
   },
   {
     id: "kssm-t5-s12",
     chapterId: "T5-B2",
-    spCode: "T5 • Topik 12",
-    subtopic: "Penghidrogenan Alkena → Alkana & Kejelagaan Pembakaran",
+    spCode: "T5 • Topik 12§§F5 • Topic 12",
+    subtopic: "Penghidrogenan Alkena → Alkana & Kejelagaan Pembakaran§§Hydrogenation of Alkene → Alkane & Sootiness of Combustion",
     objectives: [
-      "Membina persamaan kimia bagi penghidrogenan alkena kepada alkana berserta syaratnya.",
-      "Membandingkan kejelagaan pembakaran alkana dan alkena dengan menghitung peratus jisim karbon per molekul."
+      "Membina persamaan kimia bagi penghidrogenan alkena kepada alkana berserta syaratnya.§§Construct the chemical equation for hydrogenation of an alkene to an alkane along with its conditions.",
+      "Membandingkan kejelagaan pembakaran alkana dan alkena dengan menghitung peratus jisim karbon per molekul.§§Compare the sootiness of combustion of alkanes and alkenes by calculating the percentage of carbon by mass per molecule."
     ],
-    definition: "Penghidrogenan (penambahan hidrogen) menukarkan alkena (hidrokarbon tak tepu) kepada alkana (hidrokarbon tepu) dengan kehadiran mangkin Nikel (Ni) atau Platinum (Pt) pada suhu 180 °C.",
-    equation: "Penghidrogenan:  CₙH₂ₙ + H₂  ──(Ni / Pt, 180 °C)──▶  CₙH₂ₙ₊₂   (cth: C₂H₄ + H₂ → C₂H₆)\n% Karbon mengikut jisim = [Jisim atom karbon dalam molekul / JMR molekul] × 100%",
+    definition: "Penghidrogenan (penambahan hidrogen) menukarkan alkena (hidrokarbon tak tepu) kepada alkana (hidrokarbon tepu) dengan kehadiran mangkin Nikel (Ni) atau Platinum (Pt) pada suhu 180 °C.§§Hydrogenation (addition of hydrogen) converts an alkene (unsaturated hydrocarbon) into an alkane (saturated hydrocarbon) in the presence of a Nickel (Ni) or Platinum (Pt) catalyst at 180 °C.",
+    equation: "Penghidrogenan:  CₙH₂ₙ + H₂  ──(Ni / Pt, 180 °C)──▶  CₙH₂ₙ₊₂   (cth: C₂H₄ + H₂ → C₂H₆)§§Hydrogenation:  CₙH₂ₙ + H₂  ──(Ni / Pt, 180 °C)──▶  CₙH₂ₙ₊₂   (e.g. C₂H₄ + H₂ → C₂H₆)\n% Karbon mengikut jisim = [Jisim atom karbon dalam molekul / JMR molekul] × 100%§§% Carbon by mass = [Mass of carbon atoms in molecule / RMM of molecule] × 100%",
     tables: [
       {
-        title: "Perbandingan Pembakaran Heksana vs Heksena",
-        headers: ["Hidrokarbon", "Jenis Hidrokarbon", "Peratus Karbon Mengikut Jisim per Molekul", "Pemerhatian Kejelagaan"],
+        title: "Perbandingan Pembakaran Heksana vs Heksena§§Comparison of Combustion of Hexane vs Hexene",
+        headers: [
+          "Hidrokarbon§§Hydrocarbon",
+          "Jenis Hidrokarbon§§Type of Hydrocarbon",
+          "Peratus Karbon Mengikut Jisim per Molekul§§Percentage of Carbon by Mass per Molecule",
+          "Pemerhatian Kejelagaan§§Sootiness Observation"
+        ],
         rows: [
-          ["Heksana (C₆H₁₄)", "Hidrokarbon tepu (alkana)", "[6(12) / (6(12)+14(1))] × 100% = 72/86 × 100% = 83.72%", "Kurang jelaga dihasilkan"],
-          ["Heksena (C₆H₁₂)", "Hidrokarbon tak tepu (alkena)", "[6(12) / (6(12)+12(1))] × 100% = 72/84 × 100% = 85.71%", "Lebih banyak jelaga dihasilkan"]
+          ["Heksana (C₆H₁₄)§§Hexane (C₆H₁₄)", "Hidrokarbon tepu (alkana)§§Saturated hydrocarbon (alkane)", "[6(12) / (6(12)+14(1))] × 100% = 72/86 × 100% = 83.72%", "Kurang jelaga dihasilkan§§Less soot is produced"],
+          ["Heksena (C₆H₁₂)§§Hexene (C₆H₁₂)", "Hidrokarbon tak tepu (alkena)§§Unsaturated hydrocarbon (alkene)", "[6(12) / (6(12)+12(1))] × 100% = 72/84 × 100% = 85.71%", "Lebih banyak jelaga dihasilkan§§More soot is produced"]
         ]
       }
     ],
-    workedExample: "Klon SPM KSSM: Mengapakah butana (C₄H₁₀) lebih sesuai sebagai bahan api dapur mudah alih berbanding butena (C₄H₈)?\n• % C dalam butana (C₄H₁₀) = [4(12) / (48+10)] × 100% = 82.76%.\n• % C dalam butena (C₄H₈) = [4(12) / (48+8)] × 100% = 85.71%.\n• Peratus karbon mengikut jisim per molekul butana lebih RENDAH daripada butena → pembakaran butana menghasilkan kurang jelaga (nyalaan lebih bersih).",
-    spmTip: "Semakin tinggi peratus karbon mengikut jisim per molekul, semakin banyak jelaga dihasilkan semasa pembakaran. Wajib tunjukkan pengiraan % C jika soalan bernilai 3–4 markah!"
+    workedExample: "Klon SPM KSSM: Mengapakah butana (C₄H₁₀) lebih sesuai sebagai bahan api dapur mudah alih berbanding butena (C₄H₈)?§§KSSM SPM Clone: Why is butane (C₄H₁₀) more suitable as a portable stove fuel compared to butene (C₄H₈)?\n• % C dalam butana (C₄H₁₀) = [4(12) / (48+10)] × 100% = 82.76%.§§• % C in butane (C₄H₁₀) = [4(12) / (48+10)] × 100% = 82.76%.\n• % C dalam butena (C₄H₈) = [4(12) / (48+8)] × 100% = 85.71%.§§• % C in butene (C₄H₈) = [4(12) / (48+8)] × 100% = 85.71%.\n• Peratus karbon mengikut jisim per molekul butana lebih RENDAH daripada butena → pembakaran butana menghasilkan kurang jelaga (nyalaan lebih bersih).§§• The percentage of carbon by mass per molecule of butane is LOWER than butene → combustion of butane produces less soot (cleaner flame).",
+    spmTip: "Semakin tinggi peratus karbon mengikut jisim per molekul, semakin banyak jelaga dihasilkan semasa pembakaran. Wajib tunjukkan pengiraan % C jika soalan bernilai 3–4 markah!§§The higher the percentage of carbon by mass per molecule, the more soot is produced during combustion. You must show the % C calculation if the question is worth 3–4 marks!"
   },
   {
     id: "kssm-t5-s13",
     chapterId: "T5-B2",
-    spCode: "T5 • Topik 13",
-    subtopic: "Carta Alir Pertukaran Siri Homolog: Alkena ⇌ Alkohol → Asid Karboksilik → Ester",
+    spCode: "T5 • Topik 13§§F5 • Topic 13",
+    subtopic: "Carta Alir Pertukaran Siri Homolog: Alkena ⇌ Alkohol → Asid Karboksilik → Ester§§Homologous Series Conversion Flow Chart: Alkene ⇌ Alcohol → Carboxylic Acid → Ester",
     objectives: [
-      "Membina peta minda / carta alir pertukaran antara alkena, alkohol, asid karboksilik dan ester.",
-      "Menulis persamaan kimia seimbang beserta reagen dan syarat tindak balas yang tepat."
+      "Membina peta minda / carta alir pertukaran antara alkena, alkohol, asid karboksilik dan ester.§§Construct a mind map / flow chart of conversions between alkene, alcohol, carboxylic acid and ester.",
+      "Menulis persamaan kimia seimbang beserta reagen dan syarat tindak balas yang tepat.§§Write balanced chemical equations along with the exact reagents and reaction conditions."
     ],
-    definition: "Ahli-ahli siri homolog boleh ditukarkan antara satu sama lain melalui tindak balas penghidratan, pendehidratan, pengoksidaan dan pengesteran.",
-    equation: "Etena + H₂O ⇌ Etanol   |   Etanol + 2[O] → Asid etanoik + H₂O   |   Asid etanoik + Etanol → Etil etanoat + H₂O",
+    definition: "Ahli-ahli siri homolog boleh ditukarkan antara satu sama lain melalui tindak balas penghidratan, pendehidratan, pengoksidaan dan pengesteran.§§Members of homologous series can be converted into one another through hydration, dehydration, oxidation and esterification reactions.",
+    equation: "Etena + H₂O ⇌ Etanol   |   Etanol + 2[O] → Asid etanoik + H₂O   |   Asid etanoik + Etanol → Etil etanoat + H₂O§§Ethene + H₂O ⇌ Ethanol   |   Ethanol + 2[O] → Ethanoic acid + H₂O   |   Ethanoic acid + Ethanol → Ethyl ethanoate + H₂O",
     mindMap: {
       type: "flow",
-      title: "Carta Alir Penukaran 4 Siri Homolog",
+      title: "Carta Alir Penukaran 4 Siri Homolog§§Conversion Flow Chart of 4 Homologous Series",
       steps: [
-        { title: "ALKENA (C₂H₄)", desc: "Penghidratan (+ Stim H₂O; H₃PO₄ pekat, 300 °C, 60 atm) →" },
-        { title: "ALKOHOL (C₂H₅OH)", desc: "Pendehidratan (serpihan porselin panas) ← balik ke Alkena | Pengoksidaan (+ 2[O]; KMnO₄/K₂Cr₂O₇ berasid) →" },
-        { title: "ASID KARBOKSILIK (CH₃COOH)", desc: "Pengesteran (+ Alkohol + H₂SO₄ pekat, panaskan) →" },
-        { title: "ESTER (CH₃COOC₂H₅ + H₂O)", desc: "Sebatian berbau harum / buah-buahan" }
+        {
+          title: "ALKENA (C₂H₄)§§ALKENE (C₂H₄)",
+          desc: "Penghidratan (+ Stim H₂O; H₃PO₄ pekat, 300 °C, 60 atm) →§§Hydration (+ Steam H₂O; concentrated H₃PO₄, 300 °C, 60 atm) →"
+        },
+        {
+          title: "ALKOHOL (C₂H₅OH)§§ALCOHOL (C₂H₅OH)",
+          desc: "Pendehidratan (serpihan porselin panas) ← balik ke Alkena | Pengoksidaan (+ 2[O]; KMnO₄/K₂Cr₂O₇ berasid) →§§Dehydration (heated porcelain chips) ← back to Alkene | Oxidation (+ 2[O]; acidified KMnO₄/K₂Cr₂O₇) →"
+        },
+        {
+          title: "ASID KARBOKSILIK (CH₃COOH)§§CARBOXYLIC ACID (CH₃COOH)",
+          desc: "Pengesteran (+ Alkohol + H₂SO₄ pekat, panaskan) →§§Esterification (+ Alcohol + concentrated H₂SO₄, heat) →"
+        },
+        {
+          title: "ESTER (CH₃COOC₂H₅ + H₂O)§§ESTER (CH₃COOC₂H₅ + H₂O)",
+          desc: "Sebatian berbau harum / buah-buahan§§Sweet / fruity-smelling compound"
+        }
       ]
     },
     tables: [
       {
-        title: "Jadual Induk 4 Tindak Balas Penukaran (Contoh 2 Karbon)",
-        headers: ["Pertukaran", "Nama Tindak Balas", "Reagen & Syarat", "Persamaan Kimia"],
+        title: "Jadual Induk 4 Tindak Balas Penukaran (Contoh 2 Karbon)§§Master Table of 4 Conversion Reactions (2-Carbon Example)",
+        headers: [
+          "Pertukaran§§Conversion",
+          "Nama Tindak Balas§§Reaction Name",
+          "Reagen & Syarat§§Reagents & Conditions",
+          "Persamaan Kimia§§Chemical Equation"
+        ],
         rows: [
-          ["Alkena → Alkohol", "Penghidratan", "Stim (H₂O), Mangkin asid fosforik pekat (H₃PO₄), 300 °C, 60 atm", "C₂H₄ + H₂O → C₂H₅OH"],
-          ["Alkohol → Alkena", "Pendehidratan", "Serpihan porselin panas / aluminium oksida (Al₂O₃)", "C₂H₅OH → C₂H₄ + H₂O"],
-          ["Alkohol → Asid karboksilik", "Pengoksidaan", "Larutan KMnO₄ berasid (ungu → tak berwarna) ATAU K₂Cr₂O₇ berasid (jingga → hijau)", "C₂H₅OH + 2[O] → CH₃COOH + H₂O"],
-          ["Asid + Alkohol → Ester", "Pengesteran", "Mangkin asid sulfurik pekat (H₂SO₄), pemanasan", "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O"]
+          [
+            "Alkena → Alkohol§§Alkene → Alcohol",
+            "Penghidratan§§Hydration",
+            "Stim (H₂O), Mangkin asid fosforik pekat (H₃PO₄), 300 °C, 60 atm§§Steam (H₂O), Concentrated phosphoric acid (H₃PO₄) catalyst, 300 °C, 60 atm",
+            "C₂H₄ + H₂O → C₂H₅OH"
+          ],
+          [
+            "Alkohol → Alkena§§Alcohol → Alkene",
+            "Pendehidratan§§Dehydration",
+            "Serpihan porselin panas / aluminium oksida (Al₂O₃)§§Heated porcelain chips / aluminium oxide (Al₂O₃)",
+            "C₂H₅OH → C₂H₄ + H₂O"
+          ],
+          [
+            "Alkohol → Asid karboksilik§§Alcohol → Carboxylic acid",
+            "Pengoksidaan§§Oxidation",
+            "Larutan KMnO₄ berasid (ungu → tak berwarna) ATAU K₂Cr₂O₇ berasid (jingga → hijau)§§Acidified KMnO₄ solution (purple → colourless) OR acidified K₂Cr₂O₇ (orange → green)",
+            "C₂H₅OH + 2[O] → CH₃COOH + H₂O"
+          ],
+          [
+            "Asid + Alkohol → Ester§§Acid + Alcohol → Ester",
+            "Pengesteran§§Esterification",
+            "Mangkin asid sulfurik pekat (H₂SO₄), pemanasan§§Concentrated sulphuric acid (H₂SO₄) catalyst, heating",
+            "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O"
+          ]
         ]
       }
     ],
-    workedExample: "Penilaian Kendiri KSSM:\n• Penghidratan propena: C₃H₆ + H₂O → C₃H₇OH.\n• Pengoksidaan butanol: C₄H₉OH + 2[O] → C₃H₇COOH + H₂O.\n• Pendehidratan butanol: C₄H₉OH → C₄H₈ + H₂O.\n• Pengesteran asid etanoik + propanol: CH₃COOH + C₃H₇OH → CH₃COOC₃H₇ + H₂O.",
-    spmTip: "Awas! Dalam pengoksidaan alkohol kepada asid karboksilik, formula alkil berkurang 1 karbon kerana satu C masuk ke dalam −COOH: C₄H₉OH → C₃H₇COOH (bukan C₄H₉COOH!)."
+    workedExample: "Penilaian Kendiri KSSM:§§KSSM Self-Assessment:\n• Penghidratan propena: C₃H₆ + H₂O → C₃H₇OH.§§• Hydration of propene: C₃H₆ + H₂O → C₃H₇OH.\n• Pengoksidaan butanol: C₄H₉OH + 2[O] → C₃H₇COOH + H₂O.§§• Oxidation of butanol: C₄H₉OH + 2[O] → C₃H₇COOH + H₂O.\n• Pendehidratan butanol: C₄H₉OH → C₄H₈ + H₂O.§§• Dehydration of butanol: C₄H₉OH → C₄H₈ + H₂O.\n• Pengesteran asid etanoik + propanol: CH₃COOH + C₃H₇OH → CH₃COOC₃H₇ + H₂O.§§• Esterification of ethanoic acid + propanol: CH₃COOH + C₃H₇OH → CH₃COOC₃H₇ + H₂O.",
+    spmTip: "Awas! Dalam pengoksidaan alkohol kepada asid karboksilik, formula alkil berkurang 1 karbon kerana satu C masuk ke dalam −COOH: C₄H₉OH → C₃H₇COOH (bukan C₄H₉COOH!).§§Watch out! In the oxidation of an alcohol to a carboxylic acid, the alkyl formula decreases by 1 carbon because one C enters −COOH: C₄H₉OH → C₃H₇COOH (not C₄H₉COOH!)."
   },
 
   /* ===================== BAB 3 (11.0): TERMOKIMIA (Topik 14–19) ===================== */
   {
     id: "kssm-t5-s14",
     chapterId: "T5-B3",
-    spCode: "T5 • Topik 14",
-    subtopic: "Tindak Balas Eksotermik & Endotermik",
+    spCode: "T5 • Topik 14§§F5 • Topic 14",
+    subtopic: "Tindak Balas Eksotermik & Endotermik§§Exothermic & Endothermic Reactions",
     objectives: [
-      "Mengelaskan contoh tindak balas eksotermik dan endotermik.",
-      "Melukis gambar rajah aras tenaga bagi kedua-dua tindak balas.",
-      "Menyatakan 4 maklumat yang dirumuskan daripada gambar rajah aras tenaga."
+      "Mengelaskan contoh tindak balas eksotermik dan endotermik.§§Classify examples of exothermic and endothermic reactions.",
+      "Melukis gambar rajah aras tenaga bagi kedua-dua tindak balas.§§Draw energy level diagrams for both reactions.",
+      "Menyatakan 4 maklumat yang dirumuskan daripada gambar rajah aras tenaga.§§State 4 pieces of information deduced from an energy level diagram."
     ],
-    definition: "Tindak balas eksotermik membebaskan haba ke persekitaran (ΔH negatif, suhu persekitaran meningkat). Tindak balas endotermik menyerap haba daripada persekitaran (ΔH positif, suhu persekitaran menurun).",
-    equation: "Eksotermik = Haba dibebaskan ke persekitaran (ΔH = −, Suhu ↑)   |   Endotermik = Haba diserap daripada persekitaran (ΔH = +, Suhu ↓)",
+    definition: "Tindak balas eksotermik membebaskan haba ke persekitaran (ΔH negatif, suhu persekitaran meningkat). Tindak balas endotermik menyerap haba daripada persekitaran (ΔH positif, suhu persekitaran menurun).§§An exothermic reaction releases heat to the surroundings (negative ΔH, surrounding temperature increases). An endothermic reaction absorbs heat from the surroundings (positive ΔH, surrounding temperature decreases).",
+    equation: "Eksotermik = Haba dibebaskan ke persekitaran (ΔH = −, Suhu ↑)   |   Endotermik = Haba diserap daripada persekitaran (ΔH = +, Suhu ↓)§§Exothermic = Heat released to surroundings (ΔH = −, Temp ↑)   |   Endothermic = Heat absorbed from surroundings (ΔH = +, Temp ↓)",
     mindMap: {
       type: "flow",
-      title: "5 Langkah Melukis Gambar Rajah Aras Tenaga",
+      title: "5 Langkah Melukis Gambar Rajah Aras Tenaga§§5 Steps to Draw an Energy Level Diagram",
       steps: [
-        { title: "1. Paksi Tenaga", desc: "Lukis anak panah menegak ke atas dan labelkan 'Tenaga'" },
-        { title: "2. Dua Aras", desc: "Lukis 2 garis melintang (Kiri = Bahan tindak balas; Kanan = Hasil tindak balas)" },
-        { title: "3. Anak Panah", desc: "Lukis anak panah dari aras Bahan ke aras Hasil (Turun = Ekso; Naik = Endo)" },
-        { title: "4. Formula Bahan/Hasil", desc: "Tulis formula kimia / ion seimbang pada aras masing-masing" },
-        { title: "5. Label ΔH", desc: "Tulis ΔH dengan tanda + / −, nilai dan unit kJ mol⁻¹ di sisi anak panah" }
+        {
+          title: "1. Paksi Tenaga§§1. Energy Axis",
+          desc: "Lukis anak panah menegak ke atas dan labelkan 'Tenaga'§§Draw an upward vertical arrow and label it 'Energy'"
+        },
+        {
+          title: "2. Dua Aras§§2. Two Levels",
+          desc: "Lukis 2 garis melintang (Kiri = Bahan tindak balas; Kanan = Hasil tindak balas)§§Draw 2 horizontal lines (Left = Reactants; Right = Products)"
+        },
+        {
+          title: "3. Anak Panah§§3. Arrow",
+          desc: "Lukis anak panah dari aras Bahan ke aras Hasil (Turun = Ekso; Naik = Endo)§§Draw an arrow from Reactants level to Products level (Down = Exo; Up = Endo)"
+        },
+        {
+          title: "4. Formula Bahan/Hasil§§4. Reactant/Product Formulae",
+          desc: "Tulis formula kimia / ion seimbang pada aras masing-masing§§Write the balanced chemical / ionic formulae on their respective levels"
+        },
+        {
+          title: "5. Label ΔH§§5. Label ΔH",
+          desc: "Tulis ΔH dengan tanda + / −, nilai dan unit kJ mol⁻¹ di sisi anak panah§§Write ΔH with its + / − sign, value and unit kJ mol⁻¹ beside the arrow"
+        }
       ]
     },
     tables: [
       {
-        title: "Jadual Perbandingan Lengkap Eksotermik vs Endotermik",
-        headers: ["Aspek", "Tindak Balas Eksotermik", "Tindak Balas Endotermik"],
+        title: "Jadual Perbandingan Lengkap Eksotermik vs Endotermik§§Complete Comparison Table: Exothermic vs Endothermic",
+        headers: [
+          "Aspek§§Aspect",
+          "Tindak Balas Eksotermik§§Exothermic Reaction",
+          "Tindak Balas Endotermik§§Endothermic Reaction"
+        ],
         rows: [
-          ["Pemindahan Haba & ΔH", "Membebaskan haba ke persekitaran | ΔH = −x kJ mol⁻¹", "Menyerap haba daripada persekitaran | ΔH = +y kJ mol⁻¹"],
-          ["Suhu Persekitaran (Bekas & Larutan)", "MENINGKAT (bekas terasa panas)", "MENURUN (bekas terasa sejuk)"],
-          ["Jumlah Kandungan Tenaga", "Tenaga bahan tindak balas > Tenaga hasil tindak balas", "Tenaga bahan tindak balas < Tenaga hasil tindak balas"],
-          ["Pemutusan vs Pembentukan Ikatan", "Haba diserap (putus ikatan bahan) < Haba dibebaskan (bentuk ikatan hasil)", "Haba diserap (putus ikatan bahan) > Haba dibebaskan (bentuk ikatan hasil)"],
-          ["Contoh & Aplikasi KSSM", "Respirasi, pembakaran, peneutralan, melarutkan asid/alkali dalam air, Pek Panas (CaCl₂ kontang + air)", "Fotosintesis, penguraian haba karbonat/nitrat, melarutkan NH₄Cl / Na₂S₂O₃ dalam air, Pek Sejuk (NH₄NO₃ + air)"]
+          [
+            "Pemindahan Haba & ΔH§§Heat Transfer & ΔH",
+            "Membebaskan haba ke persekitaran | ΔH = −x kJ mol⁻¹§§Releases heat to the surroundings | ΔH = −x kJ mol⁻¹",
+            "Menyerap haba daripada persekitaran | ΔH = +y kJ mol⁻¹§§Absorbs heat from the surroundings | ΔH = +y kJ mol⁻¹"
+          ],
+          [
+            "Suhu Persekitaran (Bekas & Larutan)§§Surrounding Temperature (Container & Solution)",
+            "MENINGKAT (bekas terasa panas)§§INCREASES (container feels hot)",
+            "MENURUN (bekas terasa sejuk)§§DECREASES (container feels cold)"
+          ],
+          [
+            "Jumlah Kandungan Tenaga§§Total Energy Content",
+            "Tenaga bahan tindak balas > Tenaga hasil tindak balas§§Energy of reactants > Energy of products",
+            "Tenaga bahan tindak balas < Tenaga hasil tindak balas§§Energy of reactants < Energy of products"
+          ],
+          [
+            "Pemutusan vs Pembentukan Ikatan§§Bond Breaking vs Bond Formation",
+            "Haba diserap (putus ikatan bahan) < Haba dibebaskan (bentuk ikatan hasil)§§Heat absorbed (bond breaking in reactants) < Heat released (bond formation in products)",
+            "Haba diserap (putus ikatan bahan) > Haba dibebaskan (bentuk ikatan hasil)§§Heat absorbed (bond breaking in reactants) > Heat released (bond formation in products)"
+          ],
+          [
+            "Contoh & Aplikasi KSSM§§KSSM Examples & Applications",
+            "Respirasi, pembakaran, peneutralan, melarutkan asid/alkali dalam air, Pek Panas (CaCl₂ kontang + air)§§Respiration, combustion, neutralisation, dissolving acid/alkali in water, Hot Pack (anhydrous CaCl₂ + water)",
+            "Fotosintesis, penguraian haba karbonat/nitrat, melarutkan NH₄Cl / Na₂S₂O₃ dalam air, Pek Sejuk (NH₄NO₃ + air)§§Photosynthesis, thermal decomposition of carbonates/nitrates, dissolving NH₄Cl / Na₂S₂O₃ in water, Cold Pack (NH₄NO₃ + water)"
+          ]
         ]
       }
     ],
-    workedExample: "4 Maklumat daripada Gambar Rajah Aras Tenaga HCl + NaOH → NaCl + H₂O, ΔH = −57.3 kJ mol⁻¹:\n1. Tindak balas ini ialah tindak balas eksotermik.\n2. Apabila 1 mol HCl bertindak balas dengan 1 mol NaOH membentuk 1 mol NaCl dan 1 mol H₂O, 57.3 kJ haba dibebaskan ke persekitaran.\n3. Jumlah kandungan tenaga bahan tindak balas lebih tinggi daripada jumlah kandungan tenaga hasil tindak balas.\n4. Tenaga haba yang diserap untuk memutuskan ikatan dalam bahan lebih rendah daripada tenaga haba yang dibebaskan semasa pembentukan ikatan dalam hasil.",
-    spmTip: "Semasa melukis gambar rajah aras tenaga, jangan lupa label 'Tenaga' pada paksi menegak dan tanda negatif/positif pada nilai ΔH! Kehilangan tanda − / + hilang markah."
+    workedExample: "4 Maklumat daripada Gambar Rajah Aras Tenaga HCl + NaOH → NaCl + H₂O, ΔH = −57.3 kJ mol⁻¹:§§4 Pieces of Information from the Energy Level Diagram of HCl + NaOH → NaCl + H₂O, ΔH = −57.3 kJ mol⁻¹:\n1. Tindak balas ini ialah tindak balas eksotermik.§§1. This reaction is an exothermic reaction.\n2. Apabila 1 mol HCl bertindak balas dengan 1 mol NaOH membentuk 1 mol NaCl dan 1 mol H₂O, 57.3 kJ haba dibebaskan ke persekitaran.§§2. When 1 mol of HCl reacts with 1 mol of NaOH to form 1 mol of NaCl and 1 mol of H₂O, 57.3 kJ of heat is released to the surroundings.\n3. Jumlah kandungan tenaga bahan tindak balas lebih tinggi daripada jumlah kandungan tenaga hasil tindak balas.§§3. The total energy content of the reactants is higher than the total energy content of the products.\n4. Tenaga haba yang diserap untuk memutuskan ikatan dalam bahan lebih rendah daripada tenaga haba yang dibebaskan semasa pembentukan ikatan dalam hasil.§§4. Heat energy absorbed to break bonds in the reactants is lower than heat energy released during bond formation in the products.",
+    spmTip: "Semasa melukis gambar rajah aras tenaga, jangan lupa label 'Tenaga' pada paksi menegak dan tanda negatif/positif pada nilai ΔH! Kehilangan tanda − / + hilang markah.§§When drawing an energy level diagram, do not forget to label 'Energy' on the vertical axis and include the negative/positive sign on ΔH! Omitting the − / + sign loses marks."
   },
   {
     id: "kssm-t5-s15",
     chapterId: "T5-B3",
-    spCode: "T5 • Topik 15",
-    subtopic: "Haba Pemendakan",
+    spCode: "T5 • Topik 15§§F5 • Topic 15",
+    subtopic: "Haba Pemendakan§§Heat of Precipitation",
     objectives: [
-      "Menyatakan maksud haba pemendakan.",
-      "Menghitung haba pemendakan menggunakan 3 langkah pengiraan KSSM dan melukis gambar rajah aras tenaga."
+      "Menyatakan maksud haba pemendakan.§§State the meaning of heat of precipitation.",
+      "Menghitung haba pemendakan menggunakan 3 langkah pengiraan KSSM dan melukis gambar rajah aras tenaga.§§Calculate heat of precipitation using the 3-step KSSM calculation method and draw the energy level diagram."
     ],
-    definition: "Haba pemendakan ialah perubahan haba apabila 1 mol mendakan terbentuk daripada ion-ionnya di dalam larutan akueus.",
-    equation: "Langkah 1: n = MV / 1000   |   Langkah 2: Q = mcθ   |   Langkah 3: ΔH = ± Q / n  (kJ mol⁻¹)\n[m = jumlah isi padu kedua-dua larutan; c = 4.2 J g⁻¹ °C⁻¹; ketumpatan = 1 g cm⁻³]",
+    definition: "Haba pemendakan ialah perubahan haba apabila 1 mol mendakan terbentuk daripada ion-ionnya di dalam larutan akueus.§§Heat of precipitation is the heat change when 1 mol of precipitate is formed from its ions in an aqueous solution.",
+    equation: "Langkah 1: n = MV / 1000   |   Langkah 2: Q = mcθ   |   Langkah 3: ΔH = ± Q / n  (kJ mol⁻¹)§§Step 1: n = MV / 1000   |   Step 2: Q = mcθ   |   Step 3: ΔH = ± Q / n  (kJ mol⁻¹)\n[m = jumlah isi padu kedua-dua larutan; c = 4.2 J g⁻¹ °C⁻¹; ketumpatan = 1 g cm⁻³]§§[m = total volume of both solutions; c = 4.2 J g⁻¹ °C⁻¹; density = 1 g cm⁻³]",
     mindMap: {
       type: "flow",
-      title: "Carta Alir 3 Langkah Pengiraan Termokimia",
+      title: "Carta Alir 3 Langkah Pengiraan Termokimia§§3-Step Thermochemistry Calculation Flow Chart",
       steps: [
-        { title: "Langkah 1: Cari Mol (n)", desc: "n = MV/1000 bagi kation & anion (pilih bahan pengehad jika berbeza)" },
-        { title: "Langkah 2: Cari Haba (Q)", desc: "Q = mcθ (m = V₁ + V₂; θ = T akhir − purata T awal) → tukar J kepada kJ (÷1000)" },
-        { title: "Langkah 3: Cari ΔH", desc: "ΔH = Q / n (Letak tanda '−' jika suhu naik/eksotermik; '+' jika suhu turun/endotermik)" }
+        {
+          title: "Langkah 1: Cari Mol (n)§§Step 1: Find Moles (n)",
+          desc: "n = MV/1000 bagi kation & anion (pilih bahan pengehad jika berbeza)§§n = MV/1000 for cation & anion (choose the limiting reactant if different)"
+        },
+        {
+          title: "Langkah 2: Cari Haba (Q)§§Step 2: Find Heat (Q)",
+          desc: "Q = mcθ (m = V₁ + V₂; θ = T akhir − purata T awal) → tukar J kepada kJ (÷1000)§§Q = mcθ (m = V₁ + V₂; θ = T final − average T initial) → convert J to kJ (÷1000)"
+        },
+        {
+          title: "Langkah 3: Cari ΔH§§Step 3: Find ΔH",
+          desc: "ΔH = Q / n (Letak tanda '−' jika suhu naik/eksotermik; '+' jika suhu turun/endotermik)§§ΔH = Q / n (Put '−' sign if temperature rises/exothermic; '+' if temperature drops/endothermic)"
+        }
       ]
     },
-    workedExample: "Contoh 2 KSSM: 50 cm³ AgNO₃ 0.5 M + 50 cm³ NaCl 0.5 M; suhu naik 30.0 °C → 33.0 °C.\n• Persamaan ion: Ag⁺ + Cl⁻ → AgCl\n• Langkah 1: n(Ag⁺) = n(Cl⁻) = (0.5 × 50) / 1000 = 0.025 mol → n(AgCl) = 0.025 mol.\n• Langkah 2: Q = (50 + 50) × 4.2 × (33.0 − 30.0) = 100 × 4.2 × 3.0 = 1260 J = 1.26 kJ.\n• Langkah 3: ΔH = −1.26 / 0.025 = −50.4 kJ mol⁻¹.\n• Persamaan termokimia: AgNO₃ + NaCl → AgCl + NaNO₃   ΔH = −50.4 kJ mol⁻¹.\n\nNota Pemendakan Endotermik (Latihan 2): Pemendakan MgCO₃ menurunkan suhu (28.5 °C → 25.0 °C) → ΔH bertanda POSITIF (+).",
-    spmTip: "Menggantikan K₂SO₄ dengan Na₂SO₄ (pada isi padu & kemolaran sama) untuk memendakkan PbSO₄ menghasilkan perubahan suhu yang SAMA kerana persamaan ion sebenar masih sama (Pb²⁺ + SO₄²⁻ → PbSO₄)!"
+    workedExample: "Contoh 2 KSSM: 50 cm³ AgNO₃ 0.5 M + 50 cm³ NaCl 0.5 M; suhu naik 30.0 °C → 33.0 °C.§§KSSM Example 2: 50 cm³ of 0.5 M AgNO₃ + 50 cm³ of 0.5 M NaCl; temperature rises 30.0 °C → 33.0 °C.\n• Persamaan ion: Ag⁺ + Cl⁻ → AgCl§§• Ionic equation: Ag⁺ + Cl⁻ → AgCl\n• Langkah 1: n(Ag⁺) = n(Cl⁻) = (0.5 × 50) / 1000 = 0.025 mol → n(AgCl) = 0.025 mol.§§• Step 1: n(Ag⁺) = n(Cl⁻) = (0.5 × 50) / 1000 = 0.025 mol → n(AgCl) = 0.025 mol.\n• Langkah 2: Q = (50 + 50) × 4.2 × (33.0 − 30.0) = 100 × 4.2 × 3.0 = 1260 J = 1.26 kJ.§§• Step 2: Q = (50 + 50) × 4.2 × (33.0 − 30.0) = 100 × 4.2 × 3.0 = 1260 J = 1.26 kJ.\n• Langkah 3: ΔH = −1.26 / 0.025 = −50.4 kJ mol⁻¹.§§• Step 3: ΔH = −1.26 / 0.025 = −50.4 kJ mol⁻¹.\n• Persamaan termokimia: AgNO₃ + NaCl → AgCl + NaNO₃   ΔH = −50.4 kJ mol⁻¹.§§• Thermochemical equation: AgNO₃ + NaCl → AgCl + NaNO₃   ΔH = −50.4 kJ mol⁻¹.\n\nNota Pemendakan Endotermik (Latihan 2): Pemendakan MgCO₃ menurunkan suhu (28.5 °C → 25.0 °C) → ΔH bertanda POSITIF (+).§§Note on Endothermic Precipitation (Exercise 2): Precipitation of MgCO₃ lowers temperature (28.5 °C → 25.0 °C) → ΔH has a POSITIVE (+) sign.",
+    spmTip: "Menggantikan K₂SO₄ dengan Na₂SO₄ (pada isi padu & kemolaran sama) untuk memendakkan PbSO₄ menghasilkan perubahan suhu yang SAMA kerana persamaan ion sebenar masih sama (Pb²⁺ + SO₄²⁻ → PbSO₄)!§§Replacing K₂SO₄ with Na₂SO₄ (at the same volume & molarity) to precipitate PbSO₄ gives the SAME temperature change because the actual ionic equation remains the same (Pb²⁺ + SO₄²⁻ → PbSO₄)!"
   },
   {
     id: "kssm-t5-s16",
     chapterId: "T5-B3",
-    spCode: "T5 • Topik 16",
-    subtopic: "Haba Penyesaran",
+    spCode: "T5 • Topik 16§§F5 • Topic 16",
+    subtopic: "Haba Penyesaran§§Heat of Displacement",
     objectives: [
-      "Menyatakan maksud haba penyesaran.",
-      "Menghitung haba penyesaran logam dan melukis gambar rajah aras tenaga."
+      "Menyatakan maksud haba penyesaran.§§State the meaning of heat of displacement.",
+      "Menghitung haba penyesaran logam dan melukis gambar rajah aras tenaga.§§Calculate the heat of displacement of a metal and draw the energy level diagram."
     ],
-    definition: "Haba penyesaran ialah perubahan haba apabila 1 mol logam disesarkan daripada larutan garamnya oleh logam yang lebih elektropositif.",
-    equation: "n = MV / 1000 (daripada larutan garam)  |  Q = mcθ (m = isi padu larutan sahaja)  |  ΔH = − Q / n\nContoh KSSM: Fe + CuSO₄ → FeSO₄ + Cu (ΔH = −250 kJ mol⁻¹)  |  Zn + CuSO₄ → ZnSO₄ + Cu (ΔH = −217 kJ mol⁻¹)",
-    content: "• Mengapa serbuk logam (cth Zn / Mg) ditambah secara BERLEBIHAN? Supaya semua ion logam dalam larutan (cth ion Cu²⁺ / Ag⁺) disesarkan dengan lengkap.\n• Dalam Q = mcθ bagi haba penyesaran, jisim m hanya mengambil kira ISI PADU LARUTAN GARAM sahaja (jisim pepejal logam diabaikan).\n• Jika isi padu larutan digandakan (cth 50 cm³ → 100 cm³ pada kepekatan sama), bilangan mol berganda 2× dan haba Q berganda 2×, maka nilai ΔH (haba penyesaran per 1 mol) KEKAL SAMA!",
-    workedExample: "Soalan KSSM: Serbuk zink berlebihan + 50 cm³ CuSO₄ 0.2 M; suhu naik 28.0 °C → 38.0 °C.\n• Persamaan ion: Zn + Cu²⁺ → Zn²⁺ + Cu.\n• Langkah 1: n(Cu²⁺) = n(Cu) = (0.2 × 50) / 1000 = 0.01 mol.\n• Langkah 2: Q = 50 × 4.2 × (38.0 − 28.0) = 2100 J = 2.1 kJ.\n• Langkah 3: ΔH = −2.1 / 0.01 = −210 kJ mol⁻¹.",
-    spmTip: "Semakin jauh jarak antara dua logam dalam Siri Keupayaan Elektrod Piawai (beza nilai E° lebih besar), semakin tinggi nilai haba penyesaran! (Mg + CuSO₄ > Zn + CuSO₄ > Fe + CuSO₄)."
+    definition: "Haba penyesaran ialah perubahan haba apabila 1 mol logam disesarkan daripada larutan garamnya oleh logam yang lebih elektropositif.§§Heat of displacement is the heat change when 1 mol of a metal is displaced from its salt solution by a more electropositive metal.",
+    equation: "n = MV / 1000 (daripada larutan garam)  |  Q = mcθ (m = isi padu larutan sahaja)  |  ΔH = − Q / n§§n = MV / 1000 (from salt solution)  |  Q = mcθ (m = volume of solution only)  |  ΔH = − Q / n\nContoh KSSM: Fe + CuSO₄ → FeSO₄ + Cu (ΔH = −250 kJ mol⁻¹)  |  Zn + CuSO₄ → ZnSO₄ + Cu (ΔH = −217 kJ mol⁻¹)§§KSSM Examples: Fe + CuSO₄ → FeSO₄ + Cu (ΔH = −250 kJ mol⁻¹)  |  Zn + CuSO₄ → ZnSO₄ + Cu (ΔH = −217 kJ mol⁻¹)",
+    content: "• Mengapa serbuk logam (cth Zn / Mg) ditambah secara BERLEBIHAN? Supaya semua ion logam dalam larutan (cth ion Cu²⁺ / Ag⁺) disesarkan dengan lengkap.§§• Why is metal powder (e.g. Zn / Mg) added in EXCESS? So that all metal ions in the solution (e.g. Cu²⁺ / Ag⁺ ions) are completely displaced.\n• Dalam Q = mcθ bagi haba penyesaran, jisim m hanya mengambil kira ISI PADU LARUTAN GARAM sahaja (jisim pepejal logam diabaikan).§§• In Q = mcθ for heat of displacement, mass m only accounts for the VOLUME OF THE SALT SOLUTION (mass of solid metal is neglected).\n• Jika isi padu larutan digandakan (cth 50 cm³ → 100 cm³ pada kepekatan sama), bilangan mol berganda 2× dan haba Q berganda 2×, maka nilai ΔH (haba penyesaran per 1 mol) KEKAL SAMA!§§• If the volume of solution is doubled (e.g. 50 cm³ → 100 cm³ at the same concentration), the number of moles doubles (2×) and heat Q doubles (2×), so the value of ΔH (heat of displacement per 1 mol) REMAINS THE SAME!",
+    workedExample: "Soalan KSSM: Serbuk zink berlebihan + 50 cm³ CuSO₄ 0.2 M; suhu naik 28.0 °C → 38.0 °C.§§KSSM Question: Excess zinc powder + 50 cm³ of 0.2 M CuSO₄; temperature rises 28.0 °C → 38.0 °C.\n• Persamaan ion: Zn + Cu²⁺ → Zn²⁺ + Cu.§§• Ionic equation: Zn + Cu²⁺ → Zn²⁺ + Cu.\n• Langkah 1: n(Cu²⁺) = n(Cu) = (0.2 × 50) / 1000 = 0.01 mol.§§• Step 1: n(Cu²⁺) = n(Cu) = (0.2 × 50) / 1000 = 0.01 mol.\n• Langkah 2: Q = 50 × 4.2 × (38.0 − 28.0) = 2100 J = 2.1 kJ.§§• Step 2: Q = 50 × 4.2 × (38.0 − 28.0) = 2100 J = 2.1 kJ.\n• Langkah 3: ΔH = −2.1 / 0.01 = −210 kJ mol⁻¹.§§• Step 3: ΔH = −2.1 / 0.01 = −210 kJ mol⁻¹.",
+    spmTip: "Semakin jauh jarak antara dua logam dalam Siri Keupayaan Elektrod Piawai (beza nilai E° lebih besar), semakin tinggi nilai haba penyesaran! (Mg + CuSO₄ > Zn + CuSO₄ > Fe + CuSO₄).§§The further apart two metals are in the Standard Electrode Potential Series (larger difference in E° values), the higher the heat of displacement! (Mg + CuSO₄ > Zn + CuSO₄ > Fe + CuSO₄)."
   },
   {
     id: "kssm-t5-s17",
     chapterId: "T5-B3",
-    spCode: "T5 • Topik 17",
-    subtopic: "Haba Peneutralan — Pengiraan",
+    spCode: "T5 • Topik 17§§F5 • Topic 17",
+    subtopic: "Haba Peneutralan — Pengiraan§§Heat of Neutralisation — Calculations",
     objectives: [
-      "Menyatakan maksud haba peneutralan.",
-      "Menghitung haba peneutralan termasuk purata suhu awal dan melukis gambar rajah aras tenaga."
+      "Menyatakan maksud haba peneutralan.§§State the meaning of heat of neutralisation.",
+      "Menghitung haba peneutralan termasuk purata suhu awal dan melukis gambar rajah aras tenaga.§§Calculate the heat of neutralisation including average initial temperature and draw the energy level diagram."
     ],
-    definition: "Haba peneutralan ialah perubahan haba apabila 1 mol air terbentuk daripada tindak balas peneutralan antara asid dan alkali.",
-    equation: "H⁺(ak) + OH⁻(ak) → H₂O(ce)   |   Purata suhu awal = (T asid + T alkali) / 2\nm = V asid + V alkali   |   Q = mcθ   |   ΔH = − Q / n(H₂O)",
-    content: "• Mengapakah nilai haba peneutralan eksperimen (cth −54.6 kJ mol⁻¹) lebih rendah daripada nilai teori (−57.3 kJ mol⁻¹)? Kerana sebahagian haba hilang ke persekitaran dan diserap oleh cawan polistirena serta termometer.\n• Kesan perubahan isi padu separuh (50+50 cm³ → 25+25 cm³ pada kemolaran sama): Kenaikan suhu θ KEKAL SAMA kerana bilangan mol air menjadi separuh tetapi jumlah isi padu larutan yang dipanaskan juga menjadi separuh!",
-    workedExample: "Contoh KSSM: 50 cm³ HCl 1.0 M (28.0 °C) + 50 cm³ NaOH 1.0 M (29.0 °C); T maks = 35.0 °C.\n• Langkah 1: n(H⁺) = n(OH⁻) = n(H₂O) = (1.0 × 50) / 1000 = 0.05 mol.\n• Langkah 2: Purata suhu awal = (28.0 + 29.0) / 2 = 28.5 °C → θ = 35.0 − 28.5 = 6.5 °C.\n  Q = (50 + 50) × 4.2 × 6.5 = 2730 J = 2.73 kJ.\n• Langkah 3: ΔH = −2.73 / 0.05 = −54.6 kJ mol⁻¹.",
-    spmTip: "Hati-hati dengan definisi: Haba peneutralan merujuk kepada pembentukan '1 MOL AIR', bukan 1 mol asid atau 1 mol garam!"
+    definition: "Haba peneutralan ialah perubahan haba apabila 1 mol air terbentuk daripada tindak balas peneutralan antara asid dan alkali.§§Heat of neutralisation is the heat change when 1 mol of water is formed from the neutralisation reaction between an acid and an alkali.",
+    equation: "H⁺(ak) + OH⁻(ak) → H₂O(ce)   |   Purata suhu awal = (T asid + T alkali) / 2§§H⁺(aq) + OH⁻(aq) → H₂O(l)   |   Average initial temperature = (T acid + T alkali) / 2\nm = V asid + V alkali   |   Q = mcθ   |   ΔH = − Q / n(H₂O)§§m = V acid + V alkali   |   Q = mcθ   |   ΔH = − Q / n(H₂O)",
+    content: "• Mengapakah nilai haba peneutralan eksperimen (cth −54.6 kJ mol⁻¹) lebih rendah daripada nilai teori (−57.3 kJ mol⁻¹)? Kerana sebahagian haba hilang ke persekitaran dan diserap oleh cawan polistirena serta termometer.§§• Why is the experimental heat of neutralisation (e.g. −54.6 kJ mol⁻¹) lower than the theoretical value (−57.3 kJ mol⁻¹)? Because some heat is lost to the surroundings and absorbed by the polystyrene cup and thermometer.\n• Kesan perubahan isi padu separuh (50+50 cm³ → 25+25 cm³ pada kemolaran sama): Kenaikan suhu θ KEKAL SAMA kerana bilangan mol air menjadi separuh tetapi jumlah isi padu larutan yang dipanaskan juga menjadi separuh!§§• Effect of halving the volume (50+50 cm³ → 25+25 cm³ at the same molarity): Temperature rise θ REMAINS THE SAME because the number of moles of water is halved, while the total volume of solution heated is also halved!",
+    workedExample: "Contoh KSSM: 50 cm³ HCl 1.0 M (28.0 °C) + 50 cm³ NaOH 1.0 M (29.0 °C); T maks = 35.0 °C.§§KSSM Example: 50 cm³ of 1.0 M HCl (28.0 °C) + 50 cm³ of 1.0 M NaOH (29.0 °C); T max = 35.0 °C.\n• Langkah 1: n(H⁺) = n(OH⁻) = n(H₂O) = (1.0 × 50) / 1000 = 0.05 mol.§§• Step 1: n(H⁺) = n(OH⁻) = n(H₂O) = (1.0 × 50) / 1000 = 0.05 mol.\n• Langkah 2: Purata suhu awal = (28.0 + 29.0) / 2 = 28.5 °C → θ = 35.0 − 28.5 = 6.5 °C.§§• Step 2: Average initial temperature = (28.0 + 29.0) / 2 = 28.5 °C → θ = 35.0 − 28.5 = 6.5 °C.\n  Q = (50 + 50) × 4.2 × 6.5 = 2730 J = 2.73 kJ.\n• Langkah 3: ΔH = −2.73 / 0.05 = −54.6 kJ mol⁻¹.§§• Step 3: ΔH = −2.73 / 0.05 = −54.6 kJ mol⁻¹.",
+    spmTip: "Hati-hati dengan definisi: Haba peneutralan merujuk kepada pembentukan '1 MOL AIR', bukan 1 mol asid atau 1 mol garam!§§Be careful with the definition: Heat of neutralisation refers to the formation of '1 MOL OF WATER', not 1 mol of acid or 1 mol of salt!"
   },
   {
     id: "kssm-t5-s18",
     chapterId: "T5-B3",
-    spCode: "T5 • Topik 18",
-    subtopic: "Haba Peneutralan: Perbandingan Kekuatan Asid & Alkali",
+    spCode: "T5 • Topik 18§§F5 • Topic 18",
+    subtopic: "Haba Peneutralan: Perbandingan Kekuatan Asid & Alkali§§Heat of Neutralisation: Comparing Strengths of Acids & Alkalis",
     objectives: [
-      "Membandingkan haba peneutralan antara asid kuat/lemah dengan alkali kuat/lemah.",
-      "Menerangkan mengapa haba peneutralan berkurang apabila asid lemah atau alkali lemah digunakan."
+      "Membandingkan haba peneutralan antara asid kuat/lemah dengan alkali kuat/lemah.§§Compare the heat of neutralisation between strong/weak acids and strong/weak alkalis.",
+      "Menerangkan mengapa haba peneutralan berkurang apabila asid lemah atau alkali lemah digunakan.§§Explain why the heat of neutralisation decreases when a weak acid or weak alkali is used."
     ],
-    definition: "Haba peneutralan dipengaruhi oleh kekuatan asid dan alkali. Haba peneutralan paling tinggi (~−57 kJ mol⁻¹) bagi asid kuat + alkali kuat, dan berkurang apabila melibatkan asid lemah (CH₃COOH) dan/atau alkali lemah (NH₃).",
+    definition: "Haba peneutralan dipengaruhi oleh kekuatan asid dan alkali. Haba peneutralan paling tinggi (~−57 kJ mol⁻¹) bagi asid kuat + alkali kuat, dan berkurang apabila melibatkan asid lemah (CH₃COOH) dan/atau alkali lemah (NH₃).§§Heat of neutralisation is affected by the strength of the acid and alkali. It is highest (~−57 kJ mol⁻¹) for strong acid + strong alkali, and decreases when involving a weak acid (CH₃COOH) and/or weak alkali (NH₃).",
     mindMap: {
       type: "flow",
-      title: "Carta Alir 3 Langkah Penerangan Esei Haba Peneutralan Asid/Alkali Lemah",
+      title: "Carta Alir 3 Langkah Penerangan Esei Haba Peneutralan Asid/Alkali Lemah§§3-Step Essay Explanation Flow Chart: Heat of Neutralisation of Weak Acid/Alkali",
       steps: [
-        { title: "Langkah 1: Kenal Pasti & Pengionan", desc: "Asid etanoik (asid lemah) / Ammonia (alkali lemah) mengion SEPARA dalam air" },
-        { title: "Langkah 2: Haba Diserap Semula", desc: "Sebahagian haba yang dibebaskan semasa peneutralan DISERAP dan digunakan untuk MENGIONKAN molekul asid lemah / alkali lemah dengan LENGKAP dalam air" },
-        { title: "Langkah 3: Kesimpulan", desc: "Oleh itu, haba yang dibebaskan (haba peneutralan) menjadi LEBIH RENDAH" }
+        {
+          title: "Langkah 1: Kenal Pasti & Pengionan§§Step 1: Identify & Ionisation",
+          desc: "Asid etanoik (asid lemah) / Ammonia (alkali lemah) mengion SEPARA dalam air§§Ethanoic acid (weak acid) / Ammonia (weak alkali) ionises PARTIALLY in water"
+        },
+        {
+          title: "Langkah 2: Haba Diserap Semula§§Step 2: Heat Reabsorbed",
+          desc: "Sebahagian haba yang dibebaskan semasa peneutralan DISERAP dan digunakan untuk MENGIONKAN molekul asid lemah / alkali lemah dengan LENGKAP dalam air§§Part of the heat released during neutralisation is ABSORBED and used to COMPLETELY IONISE the weak acid / weak alkali molecules in water"
+        },
+        {
+          title: "Langkah 3: Kesimpulan§§Step 3: Conclusion",
+          desc: "Oleh itu, haba yang dibebaskan (haba peneutralan) menjadi LEBIH RENDAH§§Therefore, the heat released (heat of neutralisation) becomes LOWER"
+        }
       ]
     },
     tables: [
       {
-        title: "Jadual 4 Pasangan Kekuatan Asid–Alkali & Nilai ΔH",
-        headers: ["Pasangan Asid + Alkali", "Persamaan Contoh", "Nilai ΔH (kJ mol⁻¹)", "Penerangan Ringkas"],
+        title: "Jadual 4 Pasangan Kekuatan Asid–Alkali & Nilai ΔH§§Table of 4 Acid–Alkali Strength Pairs & ΔH Values",
+        headers: [
+          "Pasangan Asid + Alkali§§Acid + Alkali Pair",
+          "Persamaan Contoh§§Example Equation",
+          "Nilai ΔH (kJ mol⁻¹)§§ΔH Value (kJ mol⁻¹)",
+          "Penerangan Ringkas§§Brief Explanation"
+        ],
         rows: [
-          ["Asid kuat + Alkali kuat", "HCl + NaOH → NaCl + H₂O", "−57 kJ mol⁻¹ (Tertinggi)", "Kedua-dua mengion lengkap dalam air; tiada haba diserap untuk pengionan."],
-          ["Asid lemah + Alkali kuat", "CH₃COOH + NaOH → CH₃COONa + H₂O", "−55 kJ mol⁻¹", "CH₃COOH mengion separa; sebahagian haba diserap untuk pengionan lengkap CH₃COOH."],
-          ["Asid kuat + Alkali lemah", "HCl + NH₃ → NH₄Cl", "−52 kJ mol⁻¹", "NH₃ mengion separa; sebahagian haba diserap untuk pengionan lengkap NH₃."],
-          ["Asid lemah + Alkali lemah", "CH₃COOH + NH₃ → CH₃COONH₄", "−50 kJ mol⁻¹ (Terendah)", "Kedua-dua mengion separa; lebih banyak haba diserap untuk pengionan lengkap kedua-duanya."]
+          [
+            "Asid kuat + Alkali kuat§§Strong acid + Strong alkali",
+            "HCl + NaOH → NaCl + H₂O",
+            "−57 kJ mol⁻¹ (Tertinggi)§§−57 kJ mol⁻¹ (Highest)",
+            "Kedua-dua mengion lengkap dalam air; tiada haba diserap untuk pengionan.§§Both ionise completely in water; no heat is absorbed for ionisation."
+          ],
+          [
+            "Asid lemah + Alkali kuat§§Weak acid + Strong alkali",
+            "CH₃COOH + NaOH → CH₃COONa + H₂O",
+            "−55 kJ mol⁻¹",
+            "CH₃COOH mengion separa; sebahagian haba diserap untuk pengionan lengkap CH₃COOH.§§CH₃COOH ionises partially; some heat is absorbed to completely ionise CH₃COOH."
+          ],
+          [
+            "Asid kuat + Alkali lemah§§Strong acid + Weak alkali",
+            "HCl + NH₃ → NH₄Cl",
+            "−52 kJ mol⁻¹",
+            "NH₃ mengion separa; sebahagian haba diserap untuk pengionan lengkap NH₃.§§NH₃ ionises partially; some heat is absorbed to completely ionise NH₃."
+          ],
+          [
+            "Asid lemah + Alkali lemah§§Weak acid + Weak alkali",
+            "CH₃COOH + NH₃ → CH₃COONH₄",
+            "−50 kJ mol⁻¹ (Terendah)§§−50 kJ mol⁻¹ (Lowest)",
+            "Kedua-dua mengion separa; lebih banyak haba diserap untuk pengionan lengkap kedua-duanya.§§Both ionise partially; more heat is absorbed to completely ionise both."
+          ]
         ]
       }
     ],
-    workedExample: "Nota Pengelasan KSSM:\n• Asid kuat monoprotik: HCl, HNO₃  |  Asid kuat diprotik: H₂SO₄\n• Asid lemah: CH₃COOH\n• Alkali kuat: NaOH, KOH  |  Alkali lemah: NH₃(ak).\nContoh: Untuk meningkatkan ΔH tindak balas HNO₃ + NH₃ (−52) kepada nilai tertinggi (−57), gantikan alkali lemah NH₃ dengan alkali kuat NaOH atau KOH.",
-    spmTip: "Untuk asid kuat diprotik (H₂SO₄) + NaOH: 1 mol H₂SO₄ menghasilkan 2 mol air (114 kJ dibebaskan), tetapi HABA PENEUTRALAN per 1 mol air tetap −57 kJ mol⁻¹!"
+    workedExample: "Nota Pengelasan KSSM:§§KSSM Classification Notes:\n• Asid kuat monoprotik: HCl, HNO₃  |  Asid kuat diprotik: H₂SO₄§§• Strong monoprotic acids: HCl, HNO₃  |  Strong diprotic acid: H₂SO₄\n• Asid lemah: CH₃COOH§§• Weak acid: CH₃COOH\n• Alkali kuat: NaOH, KOH  |  Alkali lemah: NH₃(ak).§§• Strong alkalis: NaOH, KOH  |  Weak alkali: NH₃(aq).\nContoh: Untuk meningkatkan ΔH tindak balas HNO₃ + NH₃ (−52) kepada nilai tertinggi (−57), gantikan alkali lemah NH₃ dengan alkali kuat NaOH atau KOH.§§Example: To increase ΔH of the reaction HNO₃ + NH₃ (−52) to the highest value (−57), replace the weak alkali NH₃ with a strong alkali NaOH or KOH.",
+    spmTip: "Untuk asid kuat diprotik (H₂SO₄) + NaOH: 1 mol H₂SO₄ menghasilkan 2 mol air (114 kJ dibebaskan), tetapi HABA PENEUTRALAN per 1 mol air tetap −57 kJ mol⁻¹!§§For strong diprotic acid (H₂SO₄) + NaOH: 1 mol of H₂SO₄ produces 2 mol of water (114 kJ released), yet the HEAT OF NEUTRALISATION per 1 mol of water remains −57 kJ mol⁻¹!"
   },
   {
     id: "kssm-t5-s19",
     chapterId: "T5-B3",
-    spCode: "T5 • Topik 19",
-    subtopic: "Haba Pembakaran",
+    spCode: "T5 • Topik 19§§F5 • Topic 19",
+    subtopic: "Haba Pembakaran§§Heat of Combustion",
     objectives: [
-      "Menyatakan maksud haba pembakaran dan melukis susunan radas eksperimen.",
-      "Menghitung haba pembakaran alkohol serta melukis gambar rajah aras tenaga.",
-      "Menghubungkaitkan bilangan atom karbon per molekul alkohol dengan nilai haba pembakaran."
+      "Menyatakan maksud haba pembakaran dan melukis susunan radas eksperimen.§§State the meaning of heat of combustion and draw the experimental apparatus set-up.",
+      "Menghitung haba pembakaran alkohol serta melukis gambar rajah aras tenaga.§§Calculate the heat of combustion of alcohols and draw the energy level diagram.",
+      "Menghubungkaitkan bilangan atom karbon per molekul alkohol dengan nilai haba pembakaran.§§Relate the number of carbon atoms per alcohol molecule to the heat of combustion value."
     ],
-    definition: "Haba pembakaran ialah haba yang dibebaskan apabila 1 mol bahan dibakar dengan lengkap dalam oksigen, O₂ yang berlebihan.",
-    equation: "Langkah 1: n = Jisim bahan terbakar / Jisim molar   |   Langkah 2: Q = m air × c × θ   |   Langkah 3: ΔH = − Q / n",
-    content: "• Susunan radas wajib: Pelita berisi alkohol di atas bongkah kayu, bekas kuprum (konduktor haba baik) berisi air, termometer, dan PENGADANG ANGIN untuk mengurangkan kehilangan haba ke persekitaran.\n• Trend Siri Homolog Alkohol: Metanol (−725) → Etanol (−1370) → Propanol (−2021) → Butanol (−2670) → Pentanol (−3310 kJ mol⁻¹).\n• Sebab haba pembakaran meningkat menuruni siri alkohol: Apabila BILANGAN ATOM KARBON PER MOLEKUL bertambah, lebih banyak molekul CO₂ dan H₂O terbentuk, maka lebih banyak haba dibebaskan.",
-    workedExample: "Contoh KSSM: 1.38 g etanol (Jisim molar = 46 g mol⁻¹) terbakar lengkap menaikkan suhu 200 cm³ air sebanyak 40 °C.\n• Langkah 1: n(C₂H₅OH) = 1.38 / 46 = 0.03 mol.\n• Langkah 2: Q = 200 × 4.2 × 40 = 33 600 J = 33.6 kJ.\n• Langkah 3: ΔH = −33.6 / 0.03 = −1120 kJ mol⁻¹.",
-    spmTip: "Dalam Q = mcθ bagi haba pembakaran, m ialah jisim AIR di dalam bekas kuprum (bukan jisim alkohol!). Jisim alkohol yang terbakar hanya digunakan untuk mencari bilangan mol, n."
+    definition: "Haba pembakaran ialah haba yang dibebaskan apabila 1 mol bahan dibakar dengan lengkap dalam oksigen, O₂ yang berlebihan.§§Heat of combustion is the heat released when 1 mol of a substance is completely burnt in excess oxygen, O₂.",
+    equation: "Langkah 1: n = Jisim bahan terbakar / Jisim molar   |   Langkah 2: Q = m air × c × θ   |   Langkah 3: ΔH = − Q / n§§Step 1: n = Mass of fuel burnt / Molar mass   |   Step 2: Q = m water × c × θ   |   Step 3: ΔH = − Q / n",
+    content: "• Susunan radas wajib: Pelita berisi alkohol di atas bongkah kayu, bekas kuprum (konduktor haba baik) berisi air, termometer, dan PENGADANG ANGIN untuk mengurangkan kehilangan haba ke persekitaran.§§• Essential apparatus set-up: Spirit lamp containing alcohol on a wooden block, copper can (good heat conductor) containing water, thermometer, and a WIND SHIELD to reduce heat loss to the surroundings.\n• Trend Siri Homolog Alkohol: Metanol (−725) → Etanol (−1370) → Propanol (−2021) → Butanol (−2670) → Pentanol (−3310 kJ mol⁻¹).§§• Trend in Alcohol Homologous Series: Methanol (−725) → Ethanol (−1370) → Propanol (−2021) → Butanol (−2670) → Pentanol (−3310 kJ mol⁻¹).\n• Sebab haba pembakaran meningkat menuruni siri alkohol: Apabila BILANGAN ATOM KARBON PER MOLEKUL bertambah, lebih banyak molekul CO₂ dan H₂O terbentuk, maka lebih banyak haba dibebaskan.§§• Reason heat of combustion increases down the alcohol series: As the NUMBER OF CARBON ATOMS PER MOLECULE increases, more CO₂ and H₂O molecules are formed, hence more heat is released.",
+    workedExample: "Contoh KSSM: 1.38 g etanol (Jisim molar = 46 g mol⁻¹) terbakar lengkap menaikkan suhu 200 cm³ air sebanyak 40 °C.§§KSSM Example: 1.38 g of ethanol (Molar mass = 46 g mol⁻¹) burns completely raising the temperature of 200 cm³ of water by 40 °C.\n• Langkah 1: n(C₂H₅OH) = 1.38 / 46 = 0.03 mol.§§• Step 1: n(C₂H₅OH) = 1.38 / 46 = 0.03 mol.\n• Langkah 2: Q = 200 × 4.2 × 40 = 33 600 J = 33.6 kJ.§§• Step 2: Q = 200 × 4.2 × 40 = 33 600 J = 33.6 kJ.\n• Langkah 3: ΔH = −33.6 / 0.03 = −1120 kJ mol⁻¹.§§• Step 3: ΔH = −33.6 / 0.03 = −1120 kJ mol⁻¹.",
+    spmTip: "Dalam Q = mcθ bagi haba pembakaran, m ialah jisim AIR di dalam bekas kuprum (bukan jisim alkohol!). Jisim alkohol yang terbakar hanya digunakan untuk mencari bilangan mol, n.§§In Q = mcθ for heat of combustion, m is the mass of WATER in the copper can (not the mass of alcohol!). The mass of alcohol burnt is only used to find the number of moles, n."
   },
 
   /* ===================== BAB 4 (12.0): POLIMER (Topik 20–22) ===================== */
   {
     id: "kssm-t5-s20",
     chapterId: "T5-B4",
-    spCode: "T5 • Topik 20",
-    subtopic: "Tindak Balas Pempolimeran",
+    spCode: "T5 • Topik 20§§F5 • Topic 20",
+    subtopic: "Tindak Balas Pempolimeran§§Polymerisation Reactions",
     objectives: [
-      "Menyatakan maksud polimer, monomer dan pempolimeran.",
-      "Membandingkan pempolimeran penambahan dan pempolimeran kondensasi.",
-      "Melukis persamaan tindak balas pempolimeran penambahan (polietena, polipropena, PVC, polistirena)."
+      "Menyatakan maksud polimer, monomer dan pempolimeran.§§State the meaning of polymer, monomer and polymerisation.",
+      "Membandingkan pempolimeran penambahan dan pempolimeran kondensasi.§§Compare addition polymerisation and condensation polymerisation.",
+      "Melukis persamaan tindak balas pempolimeran penambahan (polietena, polipropena, PVC, polistirena).§§Draw addition polymerisation reaction equations (polyethene, polypropene, PVC, polystyrene)."
     ],
-    definition: "Polimer ialah molekul berantai panjang yang terhasil daripada pencantuman banyak ulangan unit asas. Unit asas polimer dinamakan monomer. Tindak balas pencantuman monomer menghasilkan polimer dinamakan pempolimeran.",
-    equation: "Pempolimeran Etena:  n C₂H₄ → −(−CH₂−CH₂−)ₙ−  (n = bilangan monomer berulang yang banyak)",
+    definition: "Polimer ialah molekul berantai panjang yang terhasil daripada pencantuman banyak ulangan unit asas. Unit asas polimer dinamakan monomer. Tindak balas pencantuman monomer menghasilkan polimer dinamakan pempolimeran.§§A polymer is a long-chain molecule formed from the joining together of many repeating basic units. The basic unit of a polymer is called a monomer. The reaction of joining monomers to produce a polymer is called polymerisation.",
+    equation: "Pempolimeran Etena:  n C₂H₄ → −(−CH₂−CH₂−)ₙ−  (n = bilangan monomer berulang yang banyak)§§Polymerisation of Ethene:  n C₂H₄ → −(−CH₂−CH₂−)ₙ−  (n = large number of repeating monomers)",
     tables: [
       {
-        title: "Jadual 1: Perbandingan Pempolimeran Penambahan vs Kondensasi",
-        headers: ["Aspek", "Pempolimeran Penambahan", "Pempolimeran Kondensasi"],
+        title: "Jadual 1: Perbandingan Pempolimeran Penambahan vs Kondensasi§§Table 1: Comparison of Addition vs Condensation Polymerisation",
+        headers: [
+          "Aspek§§Aspect",
+          "Pempolimeran Penambahan§§Addition Polymerisation",
+          "Pempolimeran Kondensasi§§Condensation Polymerisation"
+        ],
         rows: [
-          ["Jenis Monomer", "Melibatkan jenis monomer yang SAMA", "Melibatkan sekurang-kurangnya DUA jenis monomer yang berbeza"],
-          ["Kumpulan Berfungsi Monomer", "Memiliki kumpulan berfungsi sama iaitu ikatan ganda dua antara atom karbon (C=C)", "Memiliki DUA kumpulan berfungsi yang berbeza (cth −NH₂ & −COCl / −OH & −COOH)"],
-          ["Hasil Tindak Balas", "Polimer SAHAJA (tiada hasil sampingan)", "Polimer + satu hasil sampingan molekul kecil seperti H₂O atau HCl"],
-          ["Contoh Polimer KSSM", "Polietena, Polipropena, Polivinil klorida (PVC), Polistirena", "Nilon (1,6-diaminoheksana + dekanadioil diklorida + HCl), Terilena"]
+          [
+            "Jenis Monomer§§Type of Monomers",
+            "Melibatkan jenis monomer yang SAMA§§Involves the SAME type of monomer",
+            "Melibatkan sekurang-kurangnya DUA jenis monomer yang berbeza§§Involves at least TWO different types of monomers"
+          ],
+          [
+            "Kumpulan Berfungsi Monomer§§Functional Group of Monomers",
+            "Memiliki kumpulan berfungsi sama iaitu ikatan ganda dua antara atom karbon (C=C)§§Has the same functional group, namely a double bond between carbon atoms (C=C)",
+            "Memiliki DUA kumpulan berfungsi yang berbeza (cth −NH₂ & −COCl / −OH & −COOH)§§Has TWO different functional groups (e.g. −NH₂ & −COCl / −OH & −COOH)"
+          ],
+          [
+            "Hasil Tindak Balas§§Reaction Products",
+            "Polimer SAHAJA (tiada hasil sampingan)§§Polymer ONLY (no by-product)",
+            "Polimer + satu hasil sampingan molekul kecil seperti H₂O atau HCl§§Polymer + a small-molecule by-product such as H₂O or HCl"
+          ],
+          [
+            "Contoh Polimer KSSM§§KSSM Polymer Examples",
+            "Polietena, Polipropena, Polivinil klorida (PVC), Polistirena§§Polyethene, Polypropene, Polyvinyl chloride (PVC), Polystyrene",
+            "Nilon (1,6-diaminoheksana + dekanadioil diklorida + HCl), Terilena§§Nylon (1,6-diaminohexane + decanedioyl dichloride + HCl), Terylene"
+          ]
         ]
       },
       {
-        title: "Jadual 2: Polimer, Monomer & Kegunaan dalam Kimia KSSM",
-        headers: ["Polimer", "Monomer", "Jenis Pempolimeran", "Kegunaan"],
+        title: "Jadual 2: Polimer, Monomer & Kegunaan dalam Kimia KSSM§§Table 2: Polymers, Monomers & Uses in KSSM Chemistry",
+        headers: [
+          "Polimer§§Polymer",
+          "Monomer§§Monomer",
+          "Jenis Pempolimeran§§Type of Polymerisation",
+          "Kegunaan§§Uses"
+        ],
         rows: [
-          ["Polietena", "Etena (CH₂=CH₂)", "Penambahan", "Beg plastik, botol plastik"],
-          ["Polipropena", "Propena (CH₂=CH−CH₃)", "Penambahan", "Alat mainan kanak-kanak, tali plastik"],
-          ["Polivinil klorida (PVC)", "Kloroetena (CH₂=CHCl)", "Penambahan", "Paip air, baju hujan"],
-          ["Polistirena", "Stirena (CH₂=CH−C₆H₅)", "Penambahan", "Pembungkus makanan, cawan & pinggan pakai buang"],
-          ["Nilon / Terilena", "2 monomer berbeza", "Kondensasi", "Tali nilon, tekstil / pakaian sintetik"]
+          ["Polietena§§Polyethene", "Etena (CH₂=CH₂)§§Ethene (CH₂=CH₂)", "Penambahan§§Addition", "Beg plastik, botol plastik§§Plastic bags, plastic bottles"],
+          ["Polipropena§§Polypropene", "Propena (CH₂=CH−CH₃)§§Propene (CH₂=CH−CH₃)", "Penambahan§§Addition", "Alat mainan kanak-kanak, tali plastik§§Children's toys, plastic ropes"],
+          ["Polivinil klorida (PVC)§§Polyvinyl chloride (PVC)", "Kloroetena (CH₂=CHCl)§§Chloroethene (CH₂=CHCl)", "Penambahan§§Addition", "Paip air, baju hujan§§Water pipes, raincoats"],
+          ["Polistirena§§Polystyrene", "Stirena (CH₂=CH−C₆H₅)§§Styrene (CH₂=CH−C₆H₅)", "Penambahan§§Addition", "Pembungkus makanan, cawan & pinggan pakai buang§§Food packaging, disposable cups & plates"],
+          ["Nilon / Terilena§§Nylon / Terylene", "2 monomer berbeza§§2 different monomers", "Kondensasi§§Condensation", "Tali nilon, tekstil / pakaian sintetik§§Nylon ropes, textiles / synthetic clothing"]
         ]
       }
     ],
-    workedExample: "Cara Melukis Struktur Polimer Penambahan daripada Monomer:\n1. Buka ikatan ganda dua C=C menjadi ikatan tunggal C−C.\n2. Panjangkan dua ikatan di hujung kiri dan kanan menembusi kurungan petak `[ —C—C— ]ₙ`.\n3. Kekalkan semua atom/kumpulan sisi (H, CH₃, Cl atau gelang benzena) pada posisi atas dan bawah.",
-    spmTip: "Semasa melukis struktur polimer, JANGAN tertinggal huruf 'n' kecil di penjuru kanan bawah kurungan petak dan garisan ikatan yang menembusi kurungan!"
+    workedExample: "Cara Melukis Struktur Polimer Penambahan daripada Monomer:§§How to Draw Addition Polymer Structure from Its Monomer:\n1. Buka ikatan ganda dua C=C menjadi ikatan tunggal C−C.§§1. Open the C=C double bond into a C−C single bond.\n2. Panjangkan dua ikatan di hujung kiri dan kanan menembusi kurungan petak `[ —C—C— ]ₙ`.§§2. Extend the two bonds on the left and right ends through the square brackets `[ —C—C— ]ₙ`.\n3. Kekalkan semua atom/kumpulan sisi (H, CH₃, Cl atau gelang benzena) pada posisi atas dan bawah.§§3. Keep all side atoms/groups (H, CH₃, Cl or benzene ring) in their top and bottom positions.",
+    spmTip: "Semasa melukis struktur polimer, JANGAN tertinggal huruf 'n' kecil di penjuru kanan bawah kurungan petak dan garisan ikatan yang menembusi kurungan!§§When drawing polymer structures, DO NOT forget the small subscript 'n' at the bottom right corner of the square brackets and the bond lines extending through the brackets!"
   },
   {
     id: "kssm-t5-s21",
     chapterId: "T5-B4",
-    spCode: "T5 • Topik 21",
-    subtopic: "Penggumpalan Lateks & Pencegahannya",
+    spCode: "T5 • Topik 21§§F5 • Topic 21",
+    subtopic: "Penggumpalan Lateks & Pencegahannya§§Coagulation of Latex & Its Prevention",
     objectives: [
-      "Menghuraikan proses penggumpalan lateks menggunakan asid dan secara semula jadi.",
-      "Menghuraikan proses pencegahan penggumpalan lateks menggunakan larutan ammonia."
+      "Menghuraikan proses penggumpalan lateks menggunakan asid dan secara semula jadi.§§Describe the coagulation process of latex using acid and naturally.",
+      "Menghuraikan proses pencegahan penggumpalan lateks menggunakan larutan ammonia.§§Describe how to prevent coagulation of latex using ammonia solution."
     ],
-    definition: "Zarah getah dalam lateks diselaputi oleh membran protein yang bercas negatif, menyebabkan zarah-zarah getah saling menolak antara satu sama lain dan kekal dalam bentuk cecair.",
-    equation: "Gumpal Lateks: Asid metanoik (HCOOH) atau asid etanoik (CH₃COOH) → bekalkan ion H⁺\nCegah Gumpal: Larutan ammonia (NH₃) → bekalkan ion OH⁻",
+    definition: "Zarah getah dalam lateks diselaputi oleh membran protein yang bercas negatif, menyebabkan zarah-zarah getah saling menolak antara satu sama lain dan kekal dalam bentuk cecair.§§Rubber particles in latex are surrounded by a negatively charged protein membrane, causing the rubber particles to repel one another and remain in liquid form.",
+    equation: "Gumpal Lateks: Asid metanoik (HCOOH) atau asid etanoik (CH₃COOH) → bekalkan ion H⁺§§Coagulate Latex: Methanoic acid (HCOOH) or ethanoic acid (CH₃COOH) → supply H⁺ ions\nCegah Gumpal: Larutan ammonia (NH₃) → bekalkan ion OH⁻§§Prevent Coagulation: Ammonia solution (NH₃) → supply OH⁻ ions",
     mindMap: {
       type: "tree",
-      title: "Peta Minda: 3 Mekanisme Lateks",
-      root: "Zarah Getah (Membran Protein Bercas Negatif)",
+      title: "Peta Minda: 3 Mekanisme Lateks§§Mind Map: 3 Latex Mechanisms",
+      root: "Zarah Getah (Membran Protein Bercas Negatif)§§Rubber Particles (Negatively Charged Protein Membrane)",
       branches: [
         {
-          label: "1. Penggumpalan dengan Asid (Cepat)",
+          label: "1. Penggumpalan dengan Asid (Cepat)§§1. Coagulation with Acid (Fast)",
           color: "pink",
           items: [
-            "1. Membran protein bercas negatif menyebabkan zarah getah tertolak",
-            "2. Ion hidrogen (H⁺) daripada asid meneutralkan cas negatif pada membran protein",
-            "3. Zarah-zarah getah berlanggar → membran protein pecah",
-            "4. Polimer-polimer getah bergabung → lateks menggumpal"
+            "1. Membran protein bercas negatif menyebabkan zarah getah tertolak§§1. Negatively charged protein membranes cause rubber particles to repel each other",
+            "2. Ion hidrogen (H⁺) daripada asid meneutralkan cas negatif pada membran protein§§2. Hydrogen ions (H⁺) from acid neutralise the negative charges on the protein membranes",
+            "3. Zarah-zarah getah berlanggar → membran protein pecah§§3. Rubber particles collide → protein membranes break",
+            "4. Polimer-polimer getah bergabung → lateks menggumpal§§4. Rubber polymers combine → latex coagulates"
           ]
         },
         {
-          label: "2. Penggumpalan Semula Jadi (Perlahan)",
+          label: "2. Penggumpalan Semula Jadi (Perlahan)§§2. Natural Coagulation (Slow)",
           color: "blue",
           items: [
-            "1. Lateks terdedah kepada udara → bakteria masuk & merembeskan asid laktik",
-            "2. Ion H⁺ daripada asid laktik meneutralkan cas negatif membran protein",
-            "3. Zarah getah berlanggar → membran protein pecah → polimer bergabung & menggumpal",
-            "4. Lebih perlahan kerana kepekatan asid dihasilkan bakteria rendah"
+            "1. Lateks terdedah kepada udara → bakteria masuk & merembeskan asid laktik§§1. Latex exposed to air → bacteria enter & secrete lactic acid",
+            "2. Ion H⁺ daripada asid laktik meneutralkan cas negatif membran protein§§2. H⁺ ions from lactic acid neutralise the negative charges on the protein membranes",
+            "3. Zarah getah berlanggar → membran protein pecah → polimer bergabung & menggumpal§§3. Rubber particles collide → protein membranes break → polymers combine & coagulate",
+            "4. Lebih perlahan kerana kepekatan asid dihasilkan bakteria rendah§§4. Slower because the concentration of acid produced by bacteria is low"
           ]
         },
         {
-          label: "3. Pencegahan Penggumpalan (Alkali NH₃)",
+          label: "3. Pencegahan Penggumpalan (Alkali NH₃)§§3. Prevention of Coagulation (Alkali NH₃)",
           color: "lime",
           items: [
-            "1. Larutan ammonia mengandungi ion hidroksida (OH⁻)",
-            "2. Ion OH⁻ meneutralkan ion H⁺ daripada asid laktik hasil aktiviti bakteria",
-            "3. Membran protein kekal bercas negatif",
-            "4. Zarah getah terus menolak → polimer getah tidak boleh bergabung & menggumpal"
+            "1. Larutan ammonia mengandungi ion hidroksida (OH⁻)§§1. Ammonia solution contains hydroxide ions (OH⁻)",
+            "2. Ion OH⁻ meneutralkan ion H⁺ daripada asid laktik hasil aktiviti bakteria§§2. OH⁻ ions neutralise H⁺ ions from lactic acid produced by bacterial activity",
+            "3. Membran protein kekal bercas negatif§§3. Protein membranes remain negatively charged",
+            "4. Zarah getah terus menolak → polimer getah tidak boleh bergabung & menggumpal§§4. Rubber particles continue to repel → rubber polymers cannot combine & coagulate"
           ]
         }
       ]
     },
-    workedExample: "Soalan Penilai Kendiri KSSM: Penoreh getah mahu mengumpul lateks dalam bentuk cecair tetapi ia menggumpal selepas beberapa jam. Cadangkan cara mengatasi dan terangkan (3m).\n• Tambah larutan ammonia (NH₃) ke dalam lateks.\n• Ion hidroksida (OH⁻) daripada larutan ammonia meneutralkan ion H⁺ daripada asid laktik yang dihasilkan oleh bakteria.\n• Membran protein kekal bercas negatif, zarah getah menolak antara satu sama lain dan lateks tidak menggumpal.",
-    spmTip: "Wajib bezakan: ASID (asid metanoik / asid etanoik) = MENGGUMPALKAN lateks; ALKALI (larutan ammonia) = MENCEGAH penggumpalan / mengekalkan lateks dalam bentuk cecair!"
+    workedExample: "Soalan Penilai Kendiri KSSM: Penoreh getah mahu mengumpul lateks dalam bentuk cecair tetapi ia menggumpal selepas beberapa jam. Cadangkan cara mengatasi dan terangkan (3m).§§KSSM Self-Assessment Question: A rubber tapper wants to collect latex in liquid form, but it coagulates after a few hours. Suggest a way to overcome this and explain (3m).\n• Tambah larutan ammonia (NH₃) ke dalam lateks.§§• Add ammonia solution (NH₃) into the latex.\n• Ion hidroksida (OH⁻) daripada larutan ammonia meneutralkan ion H⁺ daripada asid laktik yang dihasilkan oleh bakteria.§§• Hydroxide ions (OH⁻) from ammonia solution neutralise H⁺ ions from lactic acid produced by bacteria.\n• Membran protein kekal bercas negatif, zarah getah menolak antara satu sama lain dan lateks tidak menggumpal.§§• Protein membranes remain negatively charged, rubber particles repel each other and latex does not coagulate.",
+    spmTip: "Wajib bezakan: ASID (asid metanoik / asid etanoik) = MENGGUMPALKAN lateks; ALKALI (larutan ammonia) = MENCEGAH penggumpalan / mengekalkan lateks dalam bentuk cecair!§§Must distinguish: ACID (methanoic acid / ethanoic acid) = COAGULATES latex; ALKALI (ammonia solution) = PREVENTS coagulation / keeps latex in liquid form!"
   },
   {
     id: "kssm-t5-s22",
     chapterId: "T5-B4",
-    spCode: "T5 • Topik 22",
-    subtopic: "Pemvulkanan Getah",
+    spCode: "T5 • Topik 22§§F5 • Topic 22",
+    subtopic: "Pemvulkanan Getah§§Vulcanisation of Rubber",
     objectives: [
-      "Menyatakan maksud pemvulkanan dan melukis struktur rangkai silang sulfur getah tervulkan.",
-      "Membandingkan 5 sifat getah tervulkan dan getah tak tervulkan berdasarkan kehadiran rangkai silang sulfur."
+      "Menyatakan maksud pemvulkanan dan melukis struktur rangkai silang sulfur getah tervulkan.§§State the meaning of vulcanisation and draw the sulphur cross-link structure of vulcanised rubber.",
+      "Membandingkan 5 sifat getah tervulkan dan getah tak tervulkan berdasarkan kehadiran rangkai silang sulfur.§§Compare 5 properties of vulcanised rubber and unvulcanised rubber based on the presence of sulphur cross-links."
     ],
-    definition: "Pemvulkanan ialah proses penghasilan getah yang lebih kenyal dan berkualiti melalui pembentukan rangkai silang sulfur antara rantai polimer getah. Getah tervulkan dihasilkan dengan memanaskan getah asli bersama sulfur ATAU mencelup kepingan getah asli ke dalam larutan disulfur diklorida, S₂Cl₂.",
-    equation: "5 Sifat Utama Getah Tervulkan:\nKekenyalan (lebih kenyal) | Kekuatan (lebih kuat) | Kekerasan (lebih keras) | Ketahanan haba (lebih tahan haba) | Ketahanan pengoksidaan (lebih tahan pengoksidaan)",
+    definition: "Pemvulkanan ialah proses penghasilan getah yang lebih kenyal dan berkualiti melalui pembentukan rangkai silang sulfur antara rantai polimer getah. Getah tervulkan dihasilkan dengan memanaskan getah asli bersama sulfur ATAU mencelup kepingan getah asli ke dalam larutan disulfur diklorida, S₂Cl₂.§§Vulcanisation is the process of producing more elastic and better quality rubber through the formation of sulphur cross-links between rubber polymer chains. Vulcanised rubber is produced by heating natural rubber with sulphur OR dipping natural rubber strips into disulphur dichloride solution, S₂Cl₂.",
+    equation: "5 Sifat Utama Getah Tervulkan:§§5 Key Properties of Vulcanised Rubber:\nKekenyalan (lebih kenyal) | Kekuatan (lebih kuat) | Kekerasan (lebih keras) | Ketahanan haba (lebih tahan haba) | Ketahanan pengoksidaan (lebih tahan pengoksidaan)§§Elasticity (more elastic) | Strength (stronger) | Hardness (harder) | Heat resistance (more heat resistant) | Resistance to oxidation (more resistant to oxidation)",
     tables: [
       {
-        title: "Perbandingan Getah Tak Tervulkan vs Getah Tervulkan",
-        headers: ["Ciri-ciri", "Getah Tak Tervulkan (Getah Asli)", "Getah Tervulkan"],
+        title: "Perbandingan Getah Tak Tervulkan vs Getah Tervulkan§§Comparison of Unvulcanised Rubber vs Vulcanised Rubber",
+        headers: [
+          "Ciri-ciri§§Characteristics",
+          "Getah Tak Tervulkan (Getah Asli)§§Unvulcanised Rubber (Natural Rubber)",
+          "Getah Tervulkan§§Vulcanised Rubber"
+        ],
         rows: [
-          ["Kekenyalan", "Kurang kenyal (sukar kembali ke panjang asal selepas diregang)", "Lebih kenyal (rangkai silang sulfur halang rantai polimer menggelongsor & tarik kembali ke bentuk asal)"],
-          ["Kekerasan", "Lembut", "Lebih keras"],
-          ["Kekuatan", "Kurang kuat", "Lebih kuat"],
-          ["Ketahanan Haba", "Kurang tahan haba (mudah lembut/melekit)", "Lebih tahan haba"],
-          ["Ketahanan Pengoksidaan", "Mudah teroksida (banyak ikatan C=C)", "Lebih tahan pengoksidaan (sulfur mengurangkan bilangan ikatan ganda dua C=C)"],
-          ["Persamaan", "Kedua-dua getah merupakan PENEBAT haba dan elektrik.", "Kedua-dua getah merupakan PENEBAT haba dan elektrik."]
+          [
+            "Kekenyalan§§Elasticity",
+            "Kurang kenyal (sukar kembali ke panjang asal selepas diregang)§§Less elastic (difficult to return to original length after stretching)",
+            "Lebih kenyal (rangkai silang sulfur halang rantai polimer menggelongsor & tarik kembali ke bentuk asal)§§More elastic (sulphur cross-links prevent polymer chains from sliding & pull them back to original shape)"
+          ],
+          ["Kekerasan§§Hardness", "Lembut§§Soft", "Lebih keras§§Harder"],
+          ["Kekuatan§§Strength", "Kurang kuat§§Less strong", "Lebih kuat§§Stronger"],
+          [
+            "Ketahanan Haba§§Heat Resistance",
+            "Kurang tahan haba (mudah lembut/melekit)§§Less heat resistant (becomes soft/sticky easily)",
+            "Lebih tahan haba§§More heat resistant"
+          ],
+          [
+            "Ketahanan Pengoksidaan§§Resistance to Oxidation",
+            "Mudah teroksida (banyak ikatan C=C)§§Easily oxidised (many C=C bonds)",
+            "Lebih tahan pengoksidaan (sulfur mengurangkan bilangan ikatan ganda dua C=C)§§More resistant to oxidation (sulphur reduces the number of C=C double bonds)"
+          ],
+          [
+            "Persamaan§§Similarity",
+            "Kedua-dua getah merupakan PENEBAT haba dan elektrik.§§Both rubbers are heat and electrical INSULATORS.",
+            "Kedua-dua getah merupakan PENEBAT haba dan elektrik.§§Both rubbers are heat and electrical INSULATORS."
+          ]
         ]
       }
     ],
-    workedExample: "Soalan KSSM: Mengapa getah tervulkan sesuai membuat tayar kereta, tapak kasut sukan dan hos getah?\n• Lebih kenyal (kembali ke bentuk asal), lebih keras & kuat, tahan haba tinggi akibat geseran, serta tahan pengoksidaan di udara kerana kehadiran rangkai silang sulfur mengurangkan bilangan ikatan ganda dua C=C.",
-    spmTip: "Eksperimen jalur getah A & B dengan pemberat: Jalur yang LEBIH PENDEK (kembali hampir panjang asal) selepas pemberat dilepaskan ialah GETAH TERVULKAN!"
+    workedExample: "Soalan KSSM: Mengapa getah tervulkan sesuai membuat tayar kereta, tapak kasut sukan dan hos getah?§§KSSM Question: Why is vulcanised rubber suitable for making car tyres, sports shoe soles and rubber hoses?\n• Lebih kenyal (kembali ke bentuk asal), lebih keras & kuat, tahan haba tinggi akibat geseran, serta tahan pengoksidaan di udara kerana kehadiran rangkai silang sulfur mengurangkan bilangan ikatan ganda dua C=C.§§• More elastic (returns to original shape), harder & stronger, resists high heat from friction, and resists oxidation in air because the presence of sulphur cross-links reduces the number of C=C double bonds.",
+    spmTip: "Eksperimen jalur getah A & B dengan pemberat: Jalur yang LEBIH PENDEK (kembali hampir panjang asal) selepas pemberat dilepaskan ialah GETAH TERVULKAN!§§Rubber strips A & B with weights experiment: The SHORTER strip (returning close to original length) after removing the weight is VULCANISED RUBBER!"
   },
 
   /* ===================== BAB 5 (13.0): KIMIA KONSUMER & INDUSTRI (Topik 23–24) ===================== */
   {
     id: "kssm-t5-s23",
     chapterId: "T5-B5",
-    spCode: "T5 • Topik 23",
-    subtopic: "Tindakan Pencucian Sabun dan Detergen",
+    spCode: "T5 • Topik 23§§F5 • Topic 23",
+    subtopic: "Tindakan Pencucian Sabun dan Detergen§§Cleansing Action of Soap and Detergent",
     objectives: [
-      "Mengenal pasti bahagian hidrofobik dan hidrofilik pada anion sabun dan detergen.",
-      "Membandingkan keberkesanan tindakan pencucian sabun dan detergen dalam air lembut, air liat dan air berasid."
+      "Mengenal pasti bahagian hidrofobik dan hidrofilik pada anion sabun dan detergen.§§Identify the hydrophobic and hydrophilic parts of soap and detergent anions.",
+      "Membandingkan keberkesanan tindakan pencucian sabun dan detergen dalam air lembut, air liat dan air berasid.§§Compare the cleansing effectiveness of soap and detergent in soft water, hard water and acidic water."
     ],
-    definition: "Kedua-dua anion sabun (R−COO⁻) dan anion detergen (R−OSO₃⁻ atau R−C₆H₄−SO₃⁻) mempunyai dua bahagian: bahagian HIDROFOBIK (ekor hidrokarbon, larut dalam minyak atau gris) dan bahagian HIDROFILIK (bahagian ion bercas negatif, larut dalam air).",
-    equation: "Air Liat mengandungi ion kalsium (Ca²⁺) dan ion magnesium (Mg²⁺) [cth: air laut, air telaga]\nAir Berasid mengandungi ion hidrogen (H⁺)",
+    definition: "Kedua-dua anion sabun (R−COO⁻) dan anion detergen (R−OSO₃⁻ atau R−C₆H₄−SO₃⁻) mempunyai dua bahagian: bahagian HIDROFOBIK (ekor hidrokarbon, larut dalam minyak atau gris) dan bahagian HIDROFILIK (bahagian ion bercas negatif, larut dalam air).§§Both soap anions (R−COO⁻) and detergent anions (R−OSO₃⁻ or R−C₆H₄−SO₃⁻) have two parts: the HYDROPHOBIC part (hydrocarbon tail, soluble in oil or grease) and the HYDROPHILIC part (negatively charged ionic head, soluble in water).",
+    equation: "Air Liat mengandungi ion kalsium (Ca²⁺) dan ion magnesium (Mg²⁺) [cth: air laut, air telaga]§§Hard Water contains calcium ions (Ca²⁺) and magnesium ions (Mg²⁺) [e.g. sea water, well water]\nAir Berasid mengandungi ion hidrogen (H⁺)§§Acidic Water contains hydrogen ions (H⁺)",
     tables: [
       {
-        title: "Perbandingan Keberkesanan Pencucian Sabun vs Detergen",
-        headers: ["Jenis Air", "Sabun (R−COO⁻)", "Detergen (R−OSO₃⁻ / R−C₆H₄−SO₃⁻)"],
+        title: "Perbandingan Keberkesanan Pencucian Sabun vs Detergen§§Comparison of Cleansing Effectiveness: Soap vs Detergent",
+        headers: [
+          "Jenis Air§§Type of Water",
+          "Sabun (R−COO⁻)§§Soap (R−COO⁻)",
+          "Detergen (R−OSO₃⁻ / R−C₆H₄−SO₃⁻)§§Detergent (R−OSO₃⁻ / R−C₆H₄−SO₃⁻)"
+        ],
         rows: [
-          ["Air Lembut (cth: air suling, air paip)", "BERKESAN sebagai agen pencuci (mempunyai bahagian hidrofobik & hidrofilik).", "BERKESAN sebagai agen pencuci (mempunyai bahagian hidrofobik & hidrofilik)."],
-          ["Air Liat (ada ion Ca²⁺ & Mg²⁺)", "KURANG BERKESAN. Anion sabun bertindak balas dengan Ca²⁺/Mg²⁺ menghasilkan garam tak terlarutkan → KEKAT terhasil.", "LEBIH BERKESAN. Anion detergen bertindak balas dengan Ca²⁺/Mg²⁺ membentuk garam TERLARUTKAN → TIADA kekat dihasilkan (larut dalam air)."],
-          ["Air Berasid (ada ion H⁺)", "TIDAK BERKESAN. Anion sabun bertindak balas dengan ion H⁺ menghasilkan asid organik TAK LARUT.", "BERKESAN. Anion detergen bertindak balas dengan ion H⁺ membentuk asid organik yang LARUT."]
+          [
+            "Air Lembut (cth: air suling, air paip)§§Soft Water (e.g. distilled water, tap water)",
+            "BERKESAN sebagai agen pencuci (mempunyai bahagian hidrofobik & hidrofilik).§§EFFECTIVE as a cleansing agent (has both hydrophobic & hydrophilic parts).",
+            "BERKESAN sebagai agen pencuci (mempunyai bahagian hidrofobik & hidrofilik).§§EFFECTIVE as a cleansing agent (has both hydrophobic & hydrophilic parts)."
+          ],
+          [
+            "Air Liat (ada ion Ca²⁺ & Mg²⁺)§§Hard Water (contains Ca²⁺ & Mg²⁺ ions)",
+            "KURANG BERKESAN. Anion sabun bertindak balas dengan Ca²⁺/Mg²⁺ menghasilkan garam tak terlarutkan → KEKAT terhasil.§§LESS EFFECTIVE. Soap anions react with Ca²⁺/Mg²⁺ to form insoluble salts → SCUM is formed.",
+            "LEBIH BERKESAN. Anion detergen bertindak balas dengan Ca²⁺/Mg²⁺ membentuk garam TERLARUTKAN → TIADA kekat dihasilkan (larut dalam air).§§MORE EFFECTIVE. Detergent anions react with Ca²⁺/Mg²⁺ to form SOLUBLE salts → NO scum is formed (dissolves in water)."
+          ],
+          [
+            "Air Berasid (ada ion H⁺)§§Acidic Water (contains H⁺ ions)",
+            "TIDAK BERKESAN. Anion sabun bertindak balas dengan ion H⁺ menghasilkan asid organik TAK LARUT.§§NOT EFFECTIVE. Soap anions react with H⁺ ions to form INSOLUBLE organic acid.",
+            "BERKESAN. Anion detergen bertindak balas dengan ion H⁺ membentuk asid organik yang LARUT.§§EFFECTIVE. Detergent anions react with H⁺ ions to form SOLUBLE organic acid."
+          ]
         ]
       }
     ],
-    workedExample: "Soalan Aplikasi KSSM: Murid A mencuci baju menggunakan sabun dengan air telaga/air laut tetapi kesan kotoran kekal. Terangkan.\n• Air telaga/air laut ialah air liat yang mengandungi ion Ca²⁺ dan ion Mg²⁺.\n• Anion sabun bertindak balas dengan ion Ca²⁺ dan Mg²⁺ membentuk garam tak terlarutkan iaitu KEKAT, mengurangkan keberkesanan pencucian.\n• Detergen adalah lebih berkesan kerana membentuk garam terlarutkan dan tiada kekat terhasil.",
-    spmTip: "Bezakan formula struktur sabun dan detergen: Sabun berakhir dengan −COO⁻Na⁺ (karboksilat); Detergen berakhir dengan −O−SO₃⁻Na⁺ (alkil sulfat) atau −C₆H₄−SO₃⁻Na⁺ (alkilbenzena sulfonat)!"
+    workedExample: "Soalan Aplikasi KSSM: Murid A mencuci baju menggunakan sabun dengan air telaga/air laut tetapi kesan kotoran kekal. Terangkan.§§KSSM Application Question: Student A washes clothes using soap with well water/sea water, but dirt stains remain. Explain.\n• Air telaga/air laut ialah air liat yang mengandungi ion Ca²⁺ dan ion Mg²⁺.§§• Well water/sea water is hard water containing Ca²⁺ and Mg²⁺ ions.\n• Anion sabun bertindak balas dengan ion Ca²⁺ dan Mg²⁺ membentuk garam tak terlarutkan iaitu KEKAT, mengurangkan keberkesanan pencucian.§§• Soap anions react with Ca²⁺ and Mg²⁺ ions to form insoluble salts known as SCUM, reducing cleansing effectiveness.\n• Detergen adalah lebih berkesan kerana membentuk garam terlarutkan dan tiada kekat terhasil.§§• Detergent is more effective because it forms soluble salts and no scum is produced.",
+    spmTip: "Bezakan formula struktur sabun dan detergen: Sabun berakhir dengan −COO⁻Na⁺ (karboksilat); Detergen berakhir dengan −O−SO₃⁻Na⁺ (alkil sulfat) atau −C₆H₄−SO₃⁻Na⁺ (alkilbenzena sulfonat)!§§Distinguish the structural formulae of soap and detergent: Soap ends with −COO⁻Na⁺ (carboxylate); Detergent ends with −O−SO₃⁻Na⁺ (alkyl sulphate) or −C₆H₄−SO₃⁻Na⁺ (alkylbenzene sulphonate)!"
   },
   {
     id: "kssm-t5-s24",
     chapterId: "T5-B5",
-    spCode: "T5 • Topik 24",
-    subtopic: "Bahan Tambah Makanan dan Ubat",
+    spCode: "T5 • Topik 24§§F5 • Topic 24",
+    subtopic: "Bahan Tambah Makanan dan Ubat§§Food Additives and Medicines",
     objectives: [
-      "Menyatakan 7 jenis bahan tambah makanan, contoh, fungsi, kesan sampingan serta kewajaran penggunaannya.",
-      "Membezakan ubat tradisional dan 5 jenis ubat moden berserta contoh, fungsi dan kesan sampingan."
+      "Menyatakan 7 jenis bahan tambah makanan, contoh, fungsi, kesan sampingan serta kewajaran penggunaannya.§§State the 7 types of food additives, examples, functions, side effects and justification of their use.",
+      "Membezakan ubat tradisional dan 5 jenis ubat moden berserta contoh, fungsi dan kesan sampingan.§§Distinguish between traditional medicines and 5 types of modern medicines along with examples, functions and side effects."
     ],
-    definition: "Bahan tambah makanan ialah bahan semula jadi atau sintetik yang ditambah pada makanan untuk menghalang kerosakan atau memperbaiki rupa, rasa atau tekstur. Ubat ialah bahan kimia yang digunakan untuk membantu merawat atau mencegah penyakit (terbahagi kepada ubat tradisional & ubat moden).",
+    definition: "Bahan tambah makanan ialah bahan semula jadi atau sintetik yang ditambah pada makanan untuk menghalang kerosakan atau memperbaiki rupa, rasa atau tekstur. Ubat ialah bahan kimia yang digunakan untuk membantu merawat atau mencegah penyakit (terbahagi kepada ubat tradisional & ubat moden).§§Food additives are natural or synthetic substances added to food to prevent spoilage or improve appearance, taste or texture. Medicines are chemical substances used to help treat or prevent diseases (divided into traditional medicines & modern medicines).",
     mindMap: {
       type: "tree",
-      title: "Peta Minda: 5 Jenis Ubat Moden & Ubat Tradisional",
-      root: "Ubat-ubatan (KSSM Topik 24)",
+      title: "Peta Minda: 5 Jenis Ubat Moden & Ubat Tradisional§§Mind Map: 5 Types of Modern Medicines & Traditional Medicines",
+      root: "Ubat-ubatan (KSSM Topik 24)§§Medicines (KSSM Topic 24)",
       branches: [
         {
-          label: "Ubat Tradisional (Herba/Haiwan, tak diproses kimia)",
+          label: "Ubat Tradisional (Herba/Haiwan, tak diproses kimia)§§Traditional Medicines (Herbs/Animals, not chemically processed)",
           color: "lime",
           items: [
-            "Halia: Singkir angin badan, cegah selesema, panaskan badan",
-            "Lidah buaya (Aloe vera): Rawat penyakit kulit, lega luka melecur/terbakar",
-            "Ginseng: Bina pertahanan badan, rendah tekanan darah & kolesterol",
-            "Asam jawa: Jus lega batuk, cerahkan kulit | Bawang putih: lawan bakteria"
+            "Halia: Singkir angin badan, cegah selesema, panaskan badan§§Ginger: Removes wind from body, prevents colds, warms the body",
+            "Lidah buaya (Aloe vera): Rawat penyakit kulit, lega luka melecur/terbakar§§Aloe vera: Treats skin diseases, relieves scalds/burns",
+            "Ginseng: Bina pertahanan badan, rendah tekanan darah & kolesterol§§Ginseng: Builds body immunity, lowers blood pressure & cholesterol",
+            "Asam jawa: Jus lega batuk, cerahkan kulit | Bawang putih: lawan bakteria§§Tamarind: Juice relieves cough, brightens skin | Garlic: fights bacteria"
           ]
         },
         {
-          label: "Ubat Moden: Analgesik & Antimikrob",
+          label: "Ubat Moden: Analgesik & Antimikrob§§Modern Medicines: Analgesics & Antimicrobials",
           color: "blue",
           items: [
-            "Analgesik (lega sakit): Aspirin (asid → ulser perut, elak untuk kanak-kanak/gastrik), Parasetamol (dos tinggi → rosak hati), Kodeina (lega sakit/batuk/cirit-birit → mengantuk)",
-            "Antimikrob: Antibiotik (penisilin, streptomisin — wajib habiskan elak bakteria imun), Antiseptik (H₂O₂, iodin, asid borik — luaran kulit sahaja), Disinfektan (alkohol, formaldehid — objek bukan hidup)"
+            "Analgesik (lega sakit): Aspirin (asid → ulser perut, elak untuk kanak-kanak/gastrik), Parasetamol (dos tinggi → rosak hati), Kodeina (lega sakit/batuk/cirit-birit → mengantuk)§§Analgesics (pain relief): Aspirin (acidic → stomach ulcers, avoid for children/gastric patients), Paracetamol (high dose → liver damage), Codeine (relieves pain/cough/diarrhoea → drowsiness)",
+            "Antimikrob: Antibiotik (penisilin, streptomisin — wajib habiskan elak bakteria imun), Antiseptik (H₂O₂, iodin, asid borik — luaran kulit sahaja), Disinfektan (alkohol, formaldehid — objek bukan hidup)§§Antimicrobials: Antibiotics (penicillin, streptomycin — must complete course to prevent resistant bacteria), Antiseptics (H₂O₂, iodine, boric acid — external skin only), Disinfectants (alcohol, formaldehyde — non-living objects)"
           ]
         },
         {
-          label: "Ubat Moden: Psikotik, Antialergi & Kortikosteroid",
+          label: "Ubat Moden: Psikotik, Antialergi & Kortikosteroid§§Modern Medicines: Psychotic Drugs, Anti-Allergies & Corticosteroids",
           color: "pink",
           items: [
-            "Ubat psikotik (Haloperidol, Klorpromazin, Klozapin): Rawat psikosis | Kesan: pergerakan muka/badan tak normal, kejang & menggeletar",
-            "Antialergi (Antihistamin): Lega hidung berair & gatal | Kesan: mengantuk, mulut kering (xerostomia), kabur penglihatan, sembelit",
-            "Kortikosteroid (Betamethasone valerate, Prednisolone): Lega radang, bengkak, asma, artritis | Kesan jangka panjang: muka sembap (moon face), darah tinggi, gula darah tinggi"
+            "Ubat psikotik (Haloperidol, Klorpromazin, Klozapin): Rawat psikosis | Kesan: pergerakan muka/badan tak normal, kejang & menggeletar§§Psychotic drugs (Haloperidol, Chlorpromazine, Clozapine): Treat psychosis | Side effects: abnormal face/body movements, stiffness & tremors",
+            "Antialergi (Antihistamin): Lega hidung berair & gatal | Kesan: mengantuk, mulut kering (xerostomia), kabur penglihatan, sembelit§§Anti-allergies (Antihistamines): Relieve runny nose & itchiness | Side effects: drowsiness, dry mouth (xerostomia), blurred vision, constipation",
+            "Kortikosteroid (Betamethasone valerate, Prednisolone): Lega radang, bengkak, asma, artritis | Kesan jangka panjang: muka sembap (moon face), darah tinggi, gula darah tinggi§§Corticosteroids (Betamethasone valerate, Prednisolone): Relieve inflammation, swelling, asthma, arthritis | Long-term effects: moon face, high blood pressure, high blood sugar"
           ]
         }
       ]
     },
     tables: [
       {
-        title: "Jadual 1: 7 Jenis Bahan Tambah Makanan, Fungsi & Contoh",
-        headers: ["Jenis Bahan Tambah", "Fungsi Utama", "Contoh dalam Kimia KSSM"],
+        title: "Jadual 1: 7 Jenis Bahan Tambah Makanan, Fungsi & Contoh§§Table 1: 7 Types of Food Additives, Functions & Examples",
+        headers: [
+          "Jenis Bahan Tambah§§Type of Food Additive",
+          "Fungsi Utama§§Main Function",
+          "Contoh dalam Kimia KSSM§§Examples in KSSM Chemistry"
+        ],
         rows: [
-          ["1. Pengawet", "Menghalang/melambatkan pertumbuhan bakteria atau kulat supaya tahan lebih lama", "Garam (ikan kering), Gula (jem), Cuka (jeruk), Asid benzoik (sos cili), Natrium nitrit/nitrat (sosej), Sulfur dioksida (jus buah)"],
-          ["2. Pengantioksida", "Melambatkan pengoksidaan lemak & mencegah ketengikan makanan berminyak", "Asid askorbik (Vit C), Asid sitrik, Tokoferol (Vit E), BHA"],
-          ["3. Perisa", "Mengganti rasa hilang, menyedapkan makanan / bau harum, ganti perisa mahal/bermusim", "Mononatrium glutamat (MSG), Aspartam, Sorbitol, Stevia, Ester (etil butanoat)"],
-          ["4. Penstabil", "Memberikan tekstur yang seragam dan licin", "Pektin (memekatkan jem), Agar-agar (jeli)"],
-          ["5. Pengemulsi", "Membaurkan dua cecair yang tidak bercampur (cth minyak & air)", "Monogliserida, Lesitin"],
-          ["6. Pemekat", "Memekatkan cecair", "Kanji, Gelatin, Gam akasia, Gam xantan"],
-          ["7. Pewarna", "Menambah atau mengembalikan warna makanan supaya kelihatan menarik dan lazat", "Sebatian azo (kuning/merah/perang/hitam cth Tartrazin), Sebatian trifenil (hijau/biru/lembayung), Karamel (perang)"]
+          [
+            "1. Pengawet§§1. Preservatives",
+            "Menghalang/melambatkan pertumbuhan bakteria atau kulat supaya tahan lebih lama§§Prevents/slows down growth of bacteria or fungi so food lasts longer",
+            "Garam (ikan kering), Gula (jem), Cuka (jeruk), Asid benzoik (sos cili), Natrium nitrit/nitrat (sosej), Sulfur dioksida (jus buah)§§Salt (dried fish), Sugar (jam), Vinegar (pickles), Benzoic acid (chilli sauce), Sodium nitrite/nitrate (sausages), Sulphur dioxide (fruit juice)"
+          ],
+          [
+            "2. Pengantioksida§§2. Antioxidants",
+            "Melambatkan pengoksidaan lemak & mencegah ketengikan makanan berminyak§§Slows down oxidation of fats & prevents rancidity in oily foods",
+            "Asid askorbik (Vit C), Asid sitrik, Tokoferol (Vit E), BHA§§Ascorbic acid (Vit C), Citric acid, Tocopherol (Vit E), BHA"
+          ],
+          [
+            "3. Perisa§§3. Flavourings",
+            "Mengganti rasa hilang, menyedapkan makanan / bau harum, ganti perisa mahal/bermusim§§Replaces lost taste, enhances food flavour / aroma, replaces expensive/seasonal flavours",
+            "Mononatrium glutamat (MSG), Aspartam, Sorbitol, Stevia, Ester (etil butanoat)§§Monosodium glutamate (MSG), Aspartame, Sorbitol, Stevia, Esters (ethyl butanoate)"
+          ],
+          [
+            "4. Penstabil§§4. Stabilisers",
+            "Memberikan tekstur yang seragam dan licin§§Provides a uniform and smooth texture",
+            "Pektin (memekatkan jem), Agar-agar (jeli)§§Pectin (thickens jam), Agar-agar (jelly)"
+          ],
+          [
+            "5. Pengemulsi§§5. Emulsifiers",
+            "Membaurkan dua cecair yang tidak bercampur (cth minyak & air)§§Emulsifies two immiscible liquids (e.g. oil & water)",
+            "Monogliserida, Lesitin§§Monoglycerides, Lecithin"
+          ],
+          [
+            "6. Pemekat§§6. Thickeners",
+            "Memekatkan cecair§§Thickens liquids",
+            "Kanji, Gelatin, Gam akasia, Gam xantan§§Starch, Gelatin, Acacia gum, Xanthan gum"
+          ],
+          [
+            "7. Pewarna§§7. Dyes / Colourings",
+            "Menambah atau mengembalikan warna makanan supaya kelihatan menarik dan lazat§§Adds or restores food colour to look attractive and appetising",
+            "Sebatian azo (kuning/merah/perang/hitam cth Tartrazin), Sebatian trifenil (hijau/biru/lembayung), Karamel (perang)§§Azo compounds (yellow/red/brown/black e.g. Tartrazine), Triphenyl compounds (green/blue/violet), Caramel (brown)"
+          ]
         ]
       },
       {
-        title: "Jadual 2: Kesan Sampingan & Kewajaran Bahan Tambah Makanan",
-        headers: ["Bahan Tambah", "Kesan Sampingan Kesihatan", "Kewajaran Penggunaan"],
+        title: "Jadual 2: Kesan Sampingan & Kewajaran Bahan Tambah Makanan§§Table 2: Side Effects & Justification of Food Additives",
+        headers: [
+          "Bahan Tambah§§Food Additive",
+          "Kesan Sampingan Kesihatan§§Health Side Effects",
+          "Kewajaran Penggunaan§§Justification of Use"
+        ],
         rows: [
-          ["Natrium nitrit / Natrium benzoat", "Kanser", "Wajar: Makanan kekal segar lebih lama, kelihatan menarik, rasa lebih sedap, boleh dinikmati sepanjang tahun."],
-          ["Sulfur dioksida", "Alahan (Alergi)", "Tidak wajar: Kesan alahan, asma, ruam dan hiperaktif."],
-          ["Tartrazin", "Hiperaktif", "Pesakit diabetes: Gantikan gula dengan pemanis rendah kalori seperti aspartam / sorbitol / stevia."],
-          ["Gula / MSG", "Gula → Diabetes | MSG → Sakit kepala, sakit dada, muntah", "Ambil secara sederhana dan periksa label ramuan."]
+          [
+            "Natrium nitrit / Natrium benzoat§§Sodium nitrite / Sodium benzoate",
+            "Kanser§§Cancer",
+            "Wajar: Makanan kekal segar lebih lama, kelihatan menarik, rasa lebih sedap, boleh dinikmati sepanjang tahun.§§Justified: Food stays fresh longer, looks attractive, tastes better, can be enjoyed year-round."
+          ],
+          [
+            "Sulfur dioksida§§Sulphur dioxide",
+            "Alahan (Alergi)§§Allergies",
+            "Tidak wajar: Kesan alahan, asma, ruam dan hiperaktif.§§Unjustified: Causes allergies, asthma, rashes and hyperactivity."
+          ],
+          [
+            "Tartrazin§§Tartrazine",
+            "Hiperaktif§§Hyperactivity",
+            "Pesakit diabetes: Gantikan gula dengan pemanis rendah kalori seperti aspartam / sorbitol / stevia.§§Diabetic patients: Replace sugar with low-calorie sweeteners such as aspartame / sorbitol / stevia."
+          ],
+          [
+            "Gula / MSG§§Sugar / MSG",
+            "Gula → Diabetes | MSG → Sakit kepala, sakit dada, muntah§§Sugar → Diabetes | MSG → Headache, chest pain, vomiting",
+            "Ambil secara sederhana dan periksa label ramuan.§§Consume in moderation and check ingredient labels."
+          ]
         ]
       }
     ],
-    workedExample: "Soalan KSSM: Mengapakah pesakit radang paru-paru wajib menghabiskan kesemua antibiotik walaupun telah berasa sihat?\n• Untuk memastikan SEMUA bakteria dibunuh sepenuhnya.\n• Jika tidak dihabiskan, bakteria yang masih hidup akan menjadi IMUN (rintang) terhadap antibiotik tersebut dan penyakit akan berulang semula (memerlukan dos lebih kuat).",
-    spmTip: "Hafal perbezaan 3 Antimikrob: Antibiotik (makan/suntik lawan bakteria), Antiseptik (sapu pada KULIT luka — jangan dimakan), Disinfektan (objek BUKAN HIDUP seperti lantai/longkang)!"
+    workedExample: "Soalan KSSM: Mengapakah pesakit radang paru-paru wajib menghabiskan kesemua antibiotik walaupun telah berasa sihat?§§KSSM Question: Why must a pneumonia patient finish the entire course of antibiotics even after feeling better?\n• Untuk memastikan SEMUA bakteria dibunuh sepenuhnya.§§• To ensure ALL bacteria are completely killed.\n• Jika tidak dihabiskan, bakteria yang masih hidup akan menjadi IMUN (rintang) terhadap antibiotik tersebut dan penyakit akan berulang semula (memerlukan dos lebih kuat).§§• If not completed, the surviving bacteria will become IMMUNE (resistant) to the antibiotic and the illness will recur (requiring a stronger dose).",
+    spmTip: "Hafal perbezaan 3 Antimikrob: Antibiotik (makan/suntik lawan bakteria), Antiseptik (sapu pada KULIT luka — jangan dimakan), Disinfektan (objek BUKAN HIDUP seperti lantai/longkang)!§§Memorise the difference between the 3 Antimicrobials: Antibiotics (taken orally/injected to fight bacteria), Antiseptics (applied on SKIN wounds — do not ingest), Disinfectants (NON-LIVING objects such as floors/drains)!"
   }
 ];

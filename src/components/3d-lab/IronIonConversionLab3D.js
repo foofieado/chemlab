@@ -80,7 +80,7 @@
   function mountIronIonConversionLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="iic3d-shell"><div class="iic3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="iic3d-shell"><div class="iic3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -101,8 +101,8 @@
       completedB: false,
       feedback: {
         kind: "info",
-        title: "Bahagian A — Langkah 1: Tuang Larutan FeSO₄ 0.5 M Baharu Disediakan",
-        text: "Masukkan 2.0 cm³ larutan ferum(II) sulfat 0.5 mol dm⁻³ (hijau muda) baharu disediakan ke dalam tabung didih."
+        title: "Bahagian A — Langkah 1: Tuang Larutan FeSO₄ 0.5 M Baharu Disediakan<span class=\"bi-en\">Part A — Step 1: Pour Freshly Prepared 0.5 M FeSO₄ Solution</span>",
+        text: "Masukkan 2.0 cm³ larutan ferum(II) sulfat 0.5 mol dm⁻³ (hijau muda) baharu disediakan ke dalam tabung didih.<span class=\"bi-en\">Pour 2.0 cm³ of freshly prepared 0.5 mol dm⁻³ iron(II) sulphate solution (pale green) into the boiling tube.</span>"
       }
     };
 
@@ -110,23 +110,23 @@
       <div class="iic3d-shell">
         <div class="iic3d-head">
           <div>
-            <span class="iic3d-pill">Amali Wajib T5 Bab 1 • Simulasi 3D (SP 9.1.2 • Aktiviti Makmal 1B)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Pertukaran Ion Ferum(II) Fe²⁺ ↔ Ion Ferum(III) Fe³⁺</h3>
+            <span class="iic3d-pill">Amali Wajib T5 Bab 1 • Simulasi 3D (SP 9.1.2 • Aktiviti Makmal 1B) <em class="bi-en-inline">Compulsory F5 Ch. 1 • 3D Simulation (LS 9.1.2 • Lab Activity 1B)</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Pertukaran Ion Ferum(II) Fe²⁺ ↔ Ion Ferum(III) Fe³⁺<span class="bi-en">Conversion of Iron(II) Ion Fe²⁺ ↔ Iron(III) Ion Fe³⁺</span></h3>
           </div>
           <div class="iic3d-cam-bar">
-            <button type="button" class="iic3d-cam-btn active" data-cam="overview">🔬 Pandangan Penuh</button>
-            <button type="button" class="iic3d-cam-btn" data-cam="reaction">🧪 Zum Tabung Tindak Balas</button>
-            <button type="button" class="iic3d-cam-btn" data-cam="confirm">💧 Zum Ujian Pengesahan</button>
+            <button type="button" class="iic3d-cam-btn active" data-cam="overview">🔬 Pandangan Penuh <em class="bi-en-inline">Full View</em></button>
+            <button type="button" class="iic3d-cam-btn" data-cam="reaction">🧪 Zum Tabung Tindak Balas <em class="bi-en-inline">Zoom Reaction Tube</em></button>
+            <button type="button" class="iic3d-cam-btn" data-cam="confirm">💧 Zum Ujian Pengesahan <em class="bi-en-inline">Zoom Confirmatory Test</em></button>
           </div>
         </div>
 
         <div class="iic3d-tabs">
           <button type="button" class="iic3d-tab active" data-part="A" id="iicTabA">
-            <span><strong>Bahagian A:</strong> Pengoksidaan Fe²⁺ → Fe³⁺ <small style="opacity:0.8;">(Air Bromin, Br₂)</small></span>
+            <span><strong>Bahagian A:</strong> Pengoksidaan Fe²⁺ → Fe³⁺ <small style="opacity:0.8;">(Air Bromin, Br₂)</small><span class="bi-en">Part A: Oxidation of Fe²⁺ → Fe³⁺ (Bromine Water, Br₂)</span></span>
             <span id="iicStatusA">⏳</span>
           </button>
           <button type="button" class="iic3d-tab" data-part="B" id="iicTabB">
-            <span><strong>Bahagian B:</strong> Penurunan Fe³⁺ → Fe²⁺ <small style="opacity:0.8;">(Serbuk Zink, Zn)</small></span>
+            <span><strong>Bahagian B:</strong> Penurunan Fe³⁺ → Fe²⁺ <small style="opacity:0.8;">(Serbuk Zink, Zn)</small><span class="bi-en">Part B: Reduction of Fe³⁺ → Fe²⁺ (Zinc Powder, Zn)</span></span>
             <span id="iicStatusB">⏳</span>
           </button>
         </div>
@@ -135,10 +135,10 @@
           <div class="iic3d-stage" id="iicStageWrap">
             <div class="iic3d-badge-left" id="iicBadgeLeft"></div>
             <div class="iic3d-hud">
-              <div style="font-size:0.62rem;color:#6ee7b7;font-weight:800;" id="iicHudK">BAHAGIAN A • PENGOKSIDAAN</div>
+              <div style="font-size:0.62rem;color:#6ee7b7;font-weight:800;" id="iicHudK">BAHAGIAN A • PENGOKSIDAAN / PART A • OXIDATION</div>
               <div id="iicHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.84rem;font-weight:800;color:#f8fafc;">Fe²⁺ → Fe³⁺</div>
             </div>
-            <div class="iic3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Lengkapkan Bahagian A (Fe²⁺ → Fe³⁺) &amp; Bahagian B (Fe³⁺ → Fe²⁺) untuk membuka rumusan lengkap</div>
+            <div class="iic3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Lengkapkan Bahagian A (Fe²⁺ → Fe³⁺) &amp; Bahagian B (Fe³⁺ → Fe²⁺) untuk membuka rumusan lengkap <em class="bi-en-inline">Drag to rotate • Scroll/Pinch to zoom • Complete Part A (Fe²⁺ → Fe³⁺) &amp; Part B (Fe³⁺ → Fe²⁺) to unlock the full summary</em></div>
           </div>
 
           <div class="iic3d-panel">
@@ -146,8 +146,8 @@
             <div id="iicFeedbackSlot"></div>
             <div class="iic3d-card" id="iicActionCard"></div>
             <div class="iic3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula bahagian semasa</span>
-              <button type="button" id="iicResetBtn" class="iic3d-btn iic3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula bahagian semasa <em class="bi-en-inline">Reset current part</em></span>
+              <button type="button" id="iicResetBtn" class="iic3d-btn iic3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -288,7 +288,7 @@
 
     scene.add(mainPivot);
 
-    const lblMain = APP.createLabelSign("Tabung Didih", "FeSO₄ 0.5 M (Hijau)", {
+    const lblMain = APP.createLabelSign("Tabung Didih / Boiling Tube", "FeSO₄ 0.5 M (Hijau / Green)", {
       width: 1.32,
       height: 0.42,
       borderColor: "#38bdf8"
@@ -296,7 +296,7 @@
     lblMain.mesh.position.set(-1.82, 3.45, 0.0);
     scene.add(lblMain.mesh);
 
-    const lblBurner = APP.createLabelSign("Penunu Bunsen", "Panaskan Perlahan", {
+    const lblBurner = APP.createLabelSign("Penunu Bunsen / Burner", "Panaskan Perlahan / Heat Gently", {
       width: 1.06,
       height: 0.34,
       borderColor: "#fb923c"
@@ -306,12 +306,12 @@
     scene.add(lblBurner.mesh);
 
     // 3. Botol Penitis Air Bromin (Br₂) di sebelah tabung utama (Bahagian A)
-    const br2Bottle = APP.createDropperBottle("Air Bromin", "Br₂(ak)", 0xd97706);
+    const br2Bottle = APP.createDropperBottle("Air Bromin / Bromine", "Br₂(ak/aq)", 0xd97706);
     br2Bottle.group.position.set(0.28, 0.0, 0.22);
     br2Bottle.group.scale.setScalar(0.92);
     scene.add(br2Bottle.group);
 
-    const lblBr2 = APP.createLabelSign("Air Bromin", "Br₂ (Pengoksidaan)", {
+    const lblBr2 = APP.createLabelSign("Air Bromin / Bromine Water", "Br₂ (Pengoksidaan / Oxidation)", {
       width: 0.98,
       height: 0.34,
       borderColor: "#f59e0b"
@@ -412,13 +412,13 @@
     confirmStation.add(confTubePivot);
 
     // Botol Penitis NaOH
-    const naohBottle = APP.createDropperBottle("NaOH(ak)", "2.0 M", 0x3b82f6);
+    const naohBottle = APP.createDropperBottle("NaOH(ak/aq)", "2.0 M", 0x3b82f6);
     naohBottle.group.position.set(0.95, 0.0, 0.15);
     naohBottle.group.scale.setScalar(0.9);
     confirmStation.add(naohBottle.group);
 
     // Botol Penitis KSCN (untuk ujian pilihan merah darah Fe³⁺ pada Bahagian A)
-    const kscnBottle = APP.createDropperBottle("KSCN(ak)", "Pengesahan", 0xef4444);
+    const kscnBottle = APP.createDropperBottle("KSCN(ak/aq)", "Ujian / Test", 0xef4444);
     kscnBottle.group.position.set(0.95, 0.0, -0.78);
     kscnBottle.group.scale.setScalar(0.88);
     confirmStation.add(kscnBottle.group);
@@ -431,7 +431,7 @@
       confDrops.push(dm);
     }
 
-    const lblConfirm = APP.createLabelSign("Tabung Pengesahan", "Ujian NaOH / KSCN", {
+    const lblConfirm = APP.createLabelSign("Pengesahan / Confirmatory", "Ujian / Test NaOH / KSCN", {
       width: 1.32,
       height: 0.42,
       borderColor: "#34d399"
@@ -439,7 +439,7 @@
     lblConfirm.mesh.position.set(0.08, 3.25, 0.0);
     confirmStation.add(lblConfirm.mesh);
 
-    const lblNaOH = APP.createLabelSign("NaOH 2.0 M", "Mendakan Hidroksida", {
+    const lblNaOH = APP.createLabelSign("NaOH 2.0 M", "Mendakan / Ppt Fe(OH)ₙ", {
       width: 1.02,
       height: 0.34,
       borderColor: "#60a5fa"
@@ -448,7 +448,7 @@
     lblNaOH.mesh.rotation.x = -0.35;
     confirmStation.add(lblNaOH.mesh);
 
-    const lblKSCN = APP.createLabelSign("KSCN (ak)", "Ujian Fe³⁺ (Merah)", {
+    const lblKSCN = APP.createLabelSign("KSCN (ak/aq)", "Ujian Fe³⁺ (Merah / Red)", {
       width: 1.02,
       height: 0.34,
       borderColor: "#f87171"
@@ -542,13 +542,13 @@
       naohBottle.dropperGroup.position.set(0, 1.08, 0);
       kscnBottle.dropperGroup.position.set(0, 1.08, 0);
       lblMain.setText(
-        "Tabung Didih",
-        state.part === "A" ? "FeSO₄ 0.5 M (Hijau)" : "FeCl₃ 0.5 M + Zn",
+        "Tabung Didih / Boiling Tube",
+        state.part === "A" ? "FeSO₄ 0.5 M (Hijau / Green)" : "FeCl₃ 0.5 M + Zn",
         state.part === "A" ? "#38bdf8" : "#f59e0b"
       );
       lblConfirm.setText(
-        "Tabung Pengesahan",
-        state.part === "A" ? "Ujian Fe³⁺ (NaOH/KSCN)" : "Hasil Turasan + NaOH",
+        "Pengesahan / Confirmatory",
+        state.part === "A" ? "Ujian Fe³⁺ / Test (NaOH/KSCN)" : "Hasil Turasan / Filtrate + NaOH",
         "#34d399"
       );
 
@@ -569,14 +569,14 @@
       if (state.part === "A") {
         state.feedback = {
           kind: "info",
-          title: "Bahagian A — Langkah 1: Tuang 2.0 cm³ Larutan FeSO₄ 0.5 M",
-          text: "Masukkan 2.0 cm³ larutan ferum(II) sulfat 0.5 mol dm⁻³ (hijau muda) baharu disediakan ke dalam tabung didih."
+          title: "Bahagian A — Langkah 1: Tuang 2.0 cm³ Larutan FeSO₄ 0.5 M<span class=\"bi-en\">Part A — Step 1: Pour 2.0 cm³ of 0.5 M FeSO₄ Solution</span>",
+          text: "Masukkan 2.0 cm³ larutan ferum(II) sulfat 0.5 mol dm⁻³ (hijau muda) baharu disediakan ke dalam tabung didih.<span class=\"bi-en\">Pour 2.0 cm³ of freshly prepared 0.5 mol dm⁻³ iron(II) sulphate solution (pale green) into the boiling tube.</span>"
         };
       } else {
         state.feedback = {
           kind: "info",
-          title: "Bahagian B — Langkah 1: Tuang FeCl₃ 0.5 M & Tambah Serbuk Zink",
-          text: "Masukkan 2.0 cm³ larutan ferum(III) klorida 0.5 mol dm⁻³ (perang) dan setengah spatula serbuk zink (Zn) ke dalam tabung didih."
+          title: "Bahagian B — Langkah 1: Tuang FeCl₃ 0.5 M & Tambah Serbuk Zink<span class=\"bi-en\">Part B — Step 1: Pour 0.5 M FeCl₃ & Add Zinc Powder</span>",
+          text: "Masukkan 2.0 cm³ larutan ferum(III) klorida 0.5 mol dm⁻³ (perang) dan setengah spatula serbuk zink (Zn) ke dalam tabung didih.<span class=\"bi-en\">Pour 2.0 cm³ of 0.5 mol dm⁻³ iron(III) chloride solution (brown) and half a spatula of zinc powder (Zn) into the boiling tube.</span>"
         };
       }
       setCameraPreset("overview");
@@ -596,8 +596,8 @@
         mainLiqMat.opacity = 0.62;
         state.feedback = {
           kind: "success",
-          title: "Larutan FeSO₄ 0.5 M (Hijau Muda) Dimasukkan",
-          text: "2.0 cm³ larutan FeSO₄ 0.5 mol dm⁻³ baharu disediakan berwarna hijau muda (kehadiran ion Fe²⁺). Seterusnya, titiskan air bromin (Br₂), goncang & panaskan perlahan."
+          title: "Larutan FeSO₄ 0.5 M (Hijau Muda) Dimasukkan<span class=\"bi-en\">0.5 M FeSO₄ Solution (Pale Green) Added</span>",
+          text: "2.0 cm³ larutan FeSO₄ 0.5 mol dm⁻³ baharu disediakan berwarna hijau muda (kehadiran ion Fe²⁺). Seterusnya, titiskan air bromin (Br₂), goncang & panaskan perlahan.<span class=\"bi-en\">2.0 cm³ of freshly prepared 0.5 mol dm⁻³ FeSO₄ solution is pale green (presence of Fe²⁺ ions). Next, add bromine water (Br₂) dropwise, shake & heat gently.</span>"
         };
       } else {
         mainLiqMat.color.copy(COL_FE3);
@@ -605,8 +605,8 @@
         znGroup.visible = true;
         state.feedback = {
           kind: "success",
-          title: "Larutan FeCl₃ 0.5 M (Perang) + Serbuk Zink (Zn) Sedia",
-          text: "Serbuk zink kelabu berada di dasar larutan FeCl₃ 0.5 mol dm⁻³ berwarna perang. Panaskan perlahan-lahan dengan penunu Bunsen & goncang!"
+          title: "Larutan FeCl₃ 0.5 M (Perang) + Serbuk Zink (Zn) Sedia<span class=\"bi-en\">0.5 M FeCl₃ Solution (Brown) + Zinc Powder (Zn) Ready</span>",
+          text: "Serbuk zink kelabu berada di dasar larutan FeCl₃ 0.5 mol dm⁻³ berwarna perang. Panaskan perlahan-lahan dengan penunu Bunsen & goncang!<span class=\"bi-en\">Grey zinc powder is at the bottom of the brown 0.5 mol dm⁻³ FeCl₃ solution. Heat gently with a Bunsen burner & shake!</span>"
         };
       }
       setCameraPreset("reaction");
@@ -622,15 +622,15 @@
         autoHand.pulse(burner.group, 0.95);
         state.feedback = {
           kind: "info",
-          title: "Memanaskan Perlahan & Menggoncang Campuran FeCl₃ + Zn...",
-          text: "Serbuk zink menderma elektron kepada ion Fe³⁺. Perhatikan larutan perang bertukar menjadi hijau muda (ion Fe²⁺) dengan zink berlebihan kekal di dasar."
+          title: "Memanaskan Perlahan & Menggoncang Campuran FeCl₃ + Zn...<span class=\"bi-en\">Heating Gently & Shaking FeCl₃ + Zn Mixture...</span>",
+          text: "Serbuk zink menderma elektron kepada ion Fe³⁺. Perhatikan larutan perang bertukar menjadi hijau muda (ion Fe²⁺) dengan zink berlebihan kekal di dasar.<span class=\"bi-en\">Zinc powder donates electrons to Fe³⁺ ions. Observe the brown solution turning pale green (Fe²⁺ ions) with excess zinc remaining at the bottom.</span>"
         };
       } else {
         autoHand.pulse(br2Bottle.dropperGroup, 1.0);
         state.feedback = {
           kind: "info",
-          title: "Menitiskan Air Bromin (Br₂), Menggoncang & Memanaskan Perlahan...",
-          text: "Air bromin (agen pengoksidaan) menerima elektron daripada ion Fe²⁺ dan campuran dipanaskan perlahan-lahan. Perhatikan larutan hijau muda bertukar menjadi kuning/perang (ion Fe³⁺)."
+          title: "Menitiskan Air Bromin (Br₂), Menggoncang & Memanaskan Perlahan...<span class=\"bi-en\">Adding Bromine Water (Br₂) Dropwise, Shaking & Heating Gently...</span>",
+          text: "Air bromin (agen pengoksidaan) menerima elektron daripada ion Fe²⁺ dan campuran dipanaskan perlahan-lahan. Perhatikan larutan hijau muda bertukar menjadi kuning/perang (ion Fe³⁺).<span class=\"bi-en\">Bromine water (oxidising agent) accepts electrons from Fe²⁺ ions and the mixture is heated gently. Observe the pale green solution turning yellow/brown (Fe³⁺ ions).</span>"
         };
       }
       setCameraPreset("reaction");
@@ -655,16 +655,16 @@
           pptGroup.visible = true;
           state.feedback = {
             kind: "success",
-            title: "Ujian NaOH: Mendakan Perang Fe(OH)₃ Terbentuk!",
-            text: "Mendakan perang Fe(OH)₃ yang tidak larut dalam larutan NaOH berlebihan mengesahkan ion Fe²⁺ telah dioksidakan kepada ion Fe³⁺!"
+            title: "Ujian NaOH: Mendakan Perang Fe(OH)₃ Terbentuk!<span class=\"bi-en\">NaOH Test: Brown Precipitate Fe(OH)₃ Formed!</span>",
+            text: "Mendakan perang Fe(OH)₃ yang tidak larut dalam larutan NaOH berlebihan mengesahkan ion Fe²⁺ telah dioksidakan kepada ion Fe³⁺!<span class=\"bi-en\">The brown precipitate Fe(OH)₃ insoluble in excess NaOH solution confirms that Fe²⁺ ions have been oxidised to Fe³⁺ ions!</span>"
           };
         } else {
           pptGroup.visible = false;
           state.kscnTested = true;
           state.feedback = {
             kind: "success",
-            title: "Ujian Tambahan KSCN: Larutan Merah Darah Terbentuk!",
-            text: "Penambahan larutan kalium tiosianat (KSCN) menghasilkan larutan berwarna merah darah yang terang — ujian pengesahan paling peka bagi ion Fe³⁺!"
+            title: "Ujian Tambahan KSCN: Larutan Merah Darah Terbentuk!<span class=\"bi-en\">Additional KSCN Test: Blood-Red Solution Formed!</span>",
+            text: "Penambahan larutan kalium tiosianat (KSCN) menghasilkan larutan berwarna merah darah yang terang — ujian pengesahan paling peka bagi ion Fe³⁺!<span class=\"bi-en\">Adding potassium thiocyanate (KSCN) solution produces a bright blood-red solution — the most sensitive confirmatory test for Fe³⁺ ions!</span>"
           };
         }
       } else {
@@ -676,8 +676,8 @@
         pptGroup.visible = true;
         state.feedback = {
           kind: "success",
-          title: "Ujian NaOH ke atas Hasil Turasan: Mendakan Hijau Fe(OH)₂ Terbentuk!",
-          text: "Hasil turasan hijau muda (bebas serbuk zink berlebihan) menghasilkan mendakan hijau kotor Fe(OH)₂ apabila ditambah NaOH — mengesahkan kehadiran ion Fe²⁺!"
+          title: "Ujian NaOH ke atas Hasil Turasan: Mendakan Hijau Fe(OH)₂ Terbentuk!<span class=\"bi-en\">NaOH Test on Filtrate: Green Precipitate Fe(OH)₂ Formed!</span>",
+          text: "Hasil turasan hijau muda (bebas serbuk zink berlebihan) menghasilkan mendakan hijau kotor Fe(OH)₂ apabila ditambah NaOH — mengesahkan kehadiran ion Fe²⁺!<span class=\"bi-en\">The pale green filtrate (free of excess zinc powder) produces a dirty green precipitate Fe(OH)₂ upon adding NaOH — confirming the presence of Fe²⁺ ions!</span>"
         };
       }
       setCameraPreset("confirm");
@@ -690,12 +690,12 @@
       tabB.classList.toggle("active", state.part === "B");
       tabA.classList.toggle("done", state.completedA);
       tabB.classList.toggle("done", state.completedB);
-      statusA.textContent = state.completedA ? "✅ Selesai" : "⏳";
-      statusB.textContent = state.completedB ? "✅ Selesai" : "⏳";
+      statusA.textContent = state.completedA ? "✅ Selesai / Done" : "⏳";
+      statusB.textContent = state.completedB ? "✅ Selesai / Done" : "⏳";
 
       const labels = state.part === "A"
-        ? ["1. FeSO₄ (Hijau)", "2. + Br₂ & Goncang", "3. Uji NaOH / KSCN"]
-        : ["1. FeCl₃ + Zn", "2. Panas & Goncang", "3. Turas & Uji NaOH"];
+        ? ["1. FeSO₄ (Hijau / Green)", "2. + Br₂ & Goncang / Shake", "3. Uji / Test NaOH / KSCN"]
+        : ["1. FeCl₃ + Zn", "2. Panas & Goncang / Heat & Shake", "3. Turas & Uji / Filter & NaOH"];
       stepTags.innerHTML = labels
         .map((lb, idx) => {
           const n = idx + 1;
@@ -713,32 +713,32 @@
       `;
 
       const curColText = state.part === "A"
-        ? (state.step === 0 ? "Kosong" : state.reactProg > 0.65 ? "Kuning / Perang (Fe³⁺)" : "Hijau Muda (Fe²⁺)")
-        : (state.step === 0 ? "Kosong" : state.reactProg > 0.65 ? "Hijau Muda (Fe²⁺) + baki Zn" : "Perang (Fe³⁺) + Zn");
+        ? (state.step === 0 ? "Kosong <em class=\"bi-en-inline\">Empty</em>" : state.reactProg > 0.65 ? "Kuning / Perang (Fe³⁺) <em class=\"bi-en-inline\">Yellow / Brown</em>" : "Hijau Muda (Fe²⁺) <em class=\"bi-en-inline\">Pale Green</em>")
+        : (state.step === 0 ? "Kosong <em class=\"bi-en-inline\">Empty</em>" : state.reactProg > 0.65 ? "Hijau Muda (Fe²⁺) + baki Zn <em class=\"bi-en-inline\">Pale Green + excess Zn</em>" : "Perang (Fe³⁺) + Zn <em class=\"bi-en-inline\">Brown + Zn</em>");
 
       badgeLeft.innerHTML = `
-        <div style="font-weight:800;color:#7dd3fc;">Bahagian ${state.part}: ${state.part === "A" ? "Fe²⁺ → Fe³⁺" : "Fe³⁺ → Fe²⁺"}</div>
-        <div style="color:#cbd5e1;margin-top:2px;">Tabung Utama: <strong>${curColText}</strong></div>
+        <div style="font-weight:800;color:#7dd3fc;">Bahagian ${state.part} <em class="bi-en-inline">Part ${state.part}</em>: ${state.part === "A" ? "Fe²⁺ → Fe³⁺" : "Fe³⁺ → Fe²⁺"}</div>
+        <div style="color:#cbd5e1;margin-top:2px;">Tabung Utama <em class="bi-en-inline">Main Tube</em>: <strong>${curColText}</strong></div>
       `;
 
-      hudK.textContent = state.part === "A" ? "BAHAGIAN A • PENGOKSIDAAN" : "BAHAGIAN B • PENURUNAN";
+      hudK.textContent = state.part === "A" ? "BAHAGIAN A • PENGOKSIDAAN / PART A • OXIDATION" : "BAHAGIAN B • PENURUNAN / PART B • REDUCTION";
       hudV.textContent = state.part === "A" ? "Fe²⁺ (+2) → Fe³⁺ (+3)" : "Fe³⁺ (+3) → Fe²⁺ (+2)";
 
       if (state.step === 0) {
         if (state.part === "A") {
           actionCard.innerHTML = `
-            <h4>Langkah 1: Tuang Larutan FeSO₄ 0.5 M (Baharu Disediakan)</h4>
-            <p>Tuang <strong>2.0 cm³ larutan FeSO₄ 0.5 mol dm⁻³</strong> berwarna hijau muda ke dalam tabung didih. (Mesti baharu disediakan kerana ion Fe²⁺ mudah teroksida oleh oksigen udara).</p>
+            <h4>Langkah 1: Tuang Larutan FeSO₄ 0.5 M (Baharu Disediakan)<span class="bi-en">Step 1: Pour Freshly Prepared 0.5 M FeSO₄ Solution</span></h4>
+            <p>Tuang <strong>2.0 cm³ larutan FeSO₄ 0.5 mol dm⁻³</strong> berwarna hijau muda ke dalam tabung didih. (Mesti baharu disediakan kerana ion Fe²⁺ mudah teroksida oleh oksigen udara).<span class="bi-en">Pour <strong>2.0 cm³ of pale green 0.5 mol dm⁻³ FeSO₄ solution</strong> into the boiling tube. (Must be freshly prepared as Fe²⁺ ions are easily oxidised by oxygen in air).</span></p>
             <div class="iic3d-btn-stack">
-              <button type="button" id="iicBtn1" class="iic3d-btn iic3d-btn-emerald">🧪 Tuang 2.0 cm³ Larutan FeSO₄ 0.5 M (Hijau Muda)</button>
+              <button type="button" id="iicBtn1" class="iic3d-btn iic3d-btn-emerald"><span>🧪 Tuang 2.0 cm³ Larutan FeSO₄ 0.5 M (Hijau Muda) <em class="bi-en-inline">Pour 2.0 cm³ of 0.5 M FeSO₄ (Pale Green)</em></span></button>
             </div>
           `;
         } else {
           actionCard.innerHTML = `
-            <h4>Langkah 1: Tuang FeCl₃ 0.5 M &amp; Tambah Serbuk Zink (Zn)</h4>
-            <p>Tuang <strong>2.0 cm³ larutan FeCl₃ 0.5 mol dm⁻³</strong> (perang) ke dalam tabung didih dan tambahkan setengah spatula <strong>serbuk zink (Zn)</strong> sebagai agen penurunan.</p>
+            <h4>Langkah 1: Tuang FeCl₃ 0.5 M &amp; Tambah Serbuk Zink (Zn)<span class="bi-en">Step 1: Pour 0.5 M FeCl₃ &amp; Add Zinc Powder (Zn)</span></h4>
+            <p>Tuang <strong>2.0 cm³ larutan FeCl₃ 0.5 mol dm⁻³</strong> (perang) ke dalam tabung didih dan tambahkan setengah spatula <strong>serbuk zink (Zn)</strong> sebagai agen penurunan.<span class="bi-en">Pour <strong>2.0 cm³ of 0.5 mol dm⁻³ FeCl₃ solution</strong> (brown) into the boiling tube and add half a spatula of <strong>zinc powder (Zn)</strong> as the reducing agent.</span></p>
             <div class="iic3d-btn-stack">
-              <button type="button" id="iicBtn1" class="iic3d-btn iic3d-btn-amber">🧪 Tuang FeCl₃ 0.5 M (Perang) &amp; Tambah Serbuk Zn</button>
+              <button type="button" id="iicBtn1" class="iic3d-btn iic3d-btn-amber"><span>🧪 Tuang FeCl₃ 0.5 M (Perang) &amp; Tambah Serbuk Zn <em class="bi-en-inline">Pour 0.5 M FeCl₃ (Brown) &amp; Add Zn Powder</em></span></button>
             </div>
           `;
         }
@@ -746,21 +746,21 @@
       } else if (state.step === 1) {
         if (state.part === "A") {
           actionCard.innerHTML = `
-            <h4>Langkah 2: Titiskan Air Bromin (Br₂), Goncang &amp; Panaskan Perlahan</h4>
-            <p>Titiskan beberapa titis <strong>air bromin (Br₂)</strong> setitik demi setitik ke dalam larutan FeSO₄, goncangkan dan panaskan campuran perlahan-lahan dengan penunu Bunsen.</p>
+            <h4>Langkah 2: Titiskan Air Bromin (Br₂), Goncang &amp; Panaskan Perlahan<span class="bi-en">Step 2: Add Bromine Water (Br₂) Dropwise, Shake &amp; Heat Gently</span></h4>
+            <p>Titiskan beberapa titis <strong>air bromin (Br₂)</strong> setitik demi setitik ke dalam larutan FeSO₄, goncangkan dan panaskan campuran perlahan-lahan dengan penunu Bunsen.<span class="bi-en">Add several drops of <strong>bromine water (Br₂)</strong> dropwise into the FeSO₄ solution, shake and heat the mixture gently with a Bunsen burner.</span></p>
             <div class="iic3d-btn-stack">
               <button type="button" id="iicBtn2" class="iic3d-btn iic3d-btn-amber" ${state.reacting ? "disabled" : ""}>
-                ${state.reacting ? "⏳ Sedang Bertindak Balas & Dipanaskan..." : "💧 Titiskan Air Bromin (Br₂), Goncang & Panaskan"}
+                <span>${state.reacting ? "⏳ Sedang Bertindak Balas & Dipanaskan... <em class=\"bi-en-inline\">Reacting & Heating...</em>" : "💧 Titiskan Air Bromin (Br₂), Goncang & Panaskan <em class=\"bi-en-inline\">Add Bromine Water (Br₂), Shake & Heat</em>"}</span>
               </button>
             </div>
           `;
         } else {
           actionCard.innerHTML = `
-            <h4>Langkah 2: Panaskan Perlahan &amp; Goncang Campuran</h4>
-            <p>Panaskan campuran <code>FeCl₃ + Zn</code> secara perlahan-lahan dengan penunu Bunsen sambil digoncang sehingga perubahan warna lengkap.</p>
+            <h4>Langkah 2: Panaskan Perlahan &amp; Goncang Campuran<span class="bi-en">Step 2: Heat Gently &amp; Shake Mixture</span></h4>
+            <p>Panaskan campuran <code>FeCl₃ + Zn</code> secara perlahan-lahan dengan penunu Bunsen sambil digoncang sehingga perubahan warna lengkap.<span class="bi-en">Heat the <code>FeCl₃ + Zn</code> mixture gently with a Bunsen burner while shaking until the colour change is complete.</span></p>
             <div class="iic3d-btn-stack">
               <button type="button" id="iicBtn2" class="iic3d-btn iic3d-btn-flame" ${state.reacting ? "disabled" : ""}>
-                ${state.reacting ? "🔥 Sedang Dipanaskan..." : "🔥 Panaskan Perlahan (Bunsen) & Goncang"}
+                <span>${state.reacting ? "🔥 Sedang Dipanaskan... <em class=\"bi-en-inline\">Heating...</em>" : "🔥 Panaskan Perlahan (Bunsen) & Goncang <em class=\"bi-en-inline\">Heat Gently (Bunsen) & Shake</em>"}</span>
               </button>
             </div>
           `;
@@ -769,21 +769,21 @@
       } else if (state.step === 2) {
         if (state.part === "A") {
           actionCard.innerHTML = `
-            <h4>Langkah 3: Ujian Pengesahan Ion Fe³⁺</h4>
-            <p>Larutan bertukar daripada <strong>hijau muda → kuning/perang</strong>. Sahkan kehadiran ion <code>Fe³⁺</code> dengan larutan <code>NaOH</code> (atau ujian tambahan <code>KSCN</code>):</p>
+            <h4>Langkah 3: Ujian Pengesahan Ion Fe³⁺<span class="bi-en">Step 3: Confirmatory Test for Fe³⁺ Ions</span></h4>
+            <p>Larutan bertukar daripada <strong>hijau muda → kuning/perang</strong>. Sahkan kehadiran ion <code>Fe³⁺</code> dengan larutan <code>NaOH</code> (atau ujian tambahan <code>KSCN</code>):<span class="bi-en">The solution turns from <strong>pale green → yellow/brown</strong>. Confirm the presence of <code>Fe³⁺</code> ions using <code>NaOH</code> solution (or optional <code>KSCN</code> test):</span></p>
             <div class="iic3d-btn-stack">
-              <button type="button" id="iicBtnNaOH" class="iic3d-btn iic3d-btn-blue" ${state.confirming ? "disabled" : ""}>🧪 Titiskan NaOH Berlebihan (Mendakan Perang Fe(OH)₃)</button>
-              <button type="button" id="iicBtnKSCN" class="iic3d-btn iic3d-btn-crimson" ${state.confirming ? "disabled" : ""}>🩸 Ujian Pilihan: Titiskan KSCN (Larutan Merah Darah)</button>
+              <button type="button" id="iicBtnNaOH" class="iic3d-btn iic3d-btn-blue" ${state.confirming ? "disabled" : ""}><span>🧪 Titiskan NaOH Berlebihan (Mendakan Perang Fe(OH)₃) <em class="bi-en-inline">Add Excess NaOH (Brown Ppt Fe(OH)₃)</em></span></button>
+              <button type="button" id="iicBtnKSCN" class="iic3d-btn iic3d-btn-crimson" ${state.confirming ? "disabled" : ""}><span>🩸 Ujian Pilihan: Titiskan KSCN (Larutan Merah Darah) <em class="bi-en-inline">Optional Test: Add KSCN (Blood-Red Solution)</em></span></button>
             </div>
           `;
           actionCard.querySelector("#iicBtnNaOH").addEventListener("click", () => handleStep3Confirm("naoh"));
           actionCard.querySelector("#iicBtnKSCN").addEventListener("click", () => handleStep3Confirm("kscn"));
         } else {
           actionCard.innerHTML = `
-            <h4>Langkah 3: Turas &amp; Ujian Pengesahan Ion Fe²⁺</h4>
-            <p>Larutan perang telah bertukar menjadi <strong>hijau muda</strong> dengan serbuk zink berlebihan mendap di dasar. Turas campuran ke dalam tabung uji bersih dan tambahkan larutan <code>NaOH</code>.</p>
+            <h4>Langkah 3: Turas &amp; Ujian Pengesahan Ion Fe²⁺<span class="bi-en">Step 3: Filter &amp; Confirmatory Test for Fe²⁺ Ions</span></h4>
+            <p>Larutan perang telah bertukar menjadi <strong>hijau muda</strong> dengan serbuk zink berlebihan mendap di dasar. Turas campuran ke dalam tabung uji bersih dan tambahkan larutan <code>NaOH</code>.<span class="bi-en">The brown solution has turned <strong>pale green</strong> with excess zinc powder settled at the bottom. Filter the mixture into a clean test tube and add <code>NaOH</code> solution.</span></p>
             <div class="iic3d-btn-stack">
-              <button type="button" id="iicBtnNaOH" class="iic3d-btn iic3d-btn-emerald" ${state.confirming ? "disabled" : ""}>🧪 Turas Hasil &amp; Titiskan NaOH (Mendakan Hijau Fe(OH)₂)</button>
+              <button type="button" id="iicBtnNaOH" class="iic3d-btn iic3d-btn-emerald" ${state.confirming ? "disabled" : ""}><span>🧪 Turas Hasil &amp; Titiskan NaOH (Mendakan Hijau Fe(OH)₂) <em class="bi-en-inline">Filter &amp; Add NaOH (Green Ppt Fe(OH)₂)</em></span></button>
             </div>
           `;
           actionCard.querySelector("#iicBtnNaOH").addEventListener("click", () => handleStep3Confirm("naoh"));
@@ -791,16 +791,16 @@
       } else {
         if (state.part === "A") {
           actionCard.innerHTML = `
-            <h4>✅ Bahagian A Selesai (Pengoksidaan Fe²⁺ → Fe³⁺)</h4>
+            <h4>✅ Bahagian A Selesai (Pengoksidaan Fe²⁺ → Fe³⁺)<span class="bi-en">Part A Complete (Oxidation of Fe²⁺ → Fe³⁺)</span></h4>
             <ul class="iic3d-obs-list">
-              <li><strong>Perubahan Warna:</strong> Hijau muda → Kuning / Perang</li>
-              ${state.naohTested ? `<li><strong>Ujian NaOH:</strong> Mendakan perang <code>Fe(OH)₃</code> tidak larut dalam NaOH berlebihan.</li>` : ""}
-              ${state.kscnTested ? `<li><strong>Ujian KSCN:</strong> Larutan <strong>merah darah</strong> terbentuk (mengesahkan Fe³⁺).</li>` : ""}
+              <li><strong>Perubahan Warna:</strong> Hijau muda → Kuning / Perang<span class="bi-en"><strong>Colour Change:</strong> Pale green → Yellow / Brown</span></li>
+              ${state.naohTested ? `<li><strong>Ujian NaOH:</strong> Mendakan perang <code>Fe(OH)₃</code> tidak larut dalam NaOH berlebihan.<span class="bi-en"><strong>NaOH Test:</strong> Brown precipitate <code>Fe(OH)₃</code> insoluble in excess NaOH.</span></li>` : ""}
+              ${state.kscnTested ? `<li><strong>Ujian KSCN:</strong> Larutan <strong>merah darah</strong> terbentuk (mengesahkan Fe³⁺).<span class="bi-en"><strong>KSCN Test:</strong> <strong>Blood-red</strong> solution formed (confirms Fe³⁺).</span></li>` : ""}
             </ul>
             <div class="iic3d-btn-stack">
-              <button type="button" id="iicOptKSCN" class="iic3d-btn iic3d-btn-crimson" ${state.confirming ? "disabled" : ""}>🩸 ${state.kscnTested ? "Ulang Ujian KSCN (Merah Darah)" : "Cuba Ujian KSCN (Merah Darah)"}</button>
-              <button type="button" id="iicOptNaOH" class="iic3d-btn iic3d-btn-blue" ${state.confirming ? "disabled" : ""}>🧪 ${state.naohTested ? "Ulang Ujian NaOH (Mendakan Perang)" : "Cuba Ujian NaOH (Mendakan Perang)"}</button>
-              ${!state.completedB ? `<button type="button" id="iicGoB" class="iic3d-btn iic3d-btn-emerald">➡️ Teruskan ke Bahagian B (Fe³⁺ → Fe²⁺)</button>` : ""}
+              <button type="button" id="iicOptKSCN" class="iic3d-btn iic3d-btn-crimson" ${state.confirming ? "disabled" : ""}><span>🩸 ${state.kscnTested ? "Ulang Ujian KSCN (Merah Darah) <em class=\"bi-en-inline\">Repeat KSCN Test (Blood Red)</em>" : "Cuba Ujian KSCN (Merah Darah) <em class=\"bi-en-inline\">Try KSCN Test (Blood Red)</em>"}</span></button>
+              <button type="button" id="iicOptNaOH" class="iic3d-btn iic3d-btn-blue" ${state.confirming ? "disabled" : ""}><span>🧪 ${state.naohTested ? "Ulang Ujian NaOH (Mendakan Perang) <em class=\"bi-en-inline\">Repeat NaOH Test (Brown Ppt)</em>" : "Cuba Ujian NaOH (Mendakan Perang) <em class=\"bi-en-inline\">Try NaOH Test (Brown Ppt)</em>"}</span></button>
+              ${!state.completedB ? `<button type="button" id="iicGoB" class="iic3d-btn iic3d-btn-emerald"><span>➡️ Teruskan ke Bahagian B (Fe³⁺ → Fe²⁺) <em class="bi-en-inline">Proceed to Part B (Fe³⁺ → Fe²⁺)</em></span></button>` : ""}
             </div>
           `;
           actionCard.querySelector("#iicOptKSCN").addEventListener("click", () => handleStep3Confirm("kscn"));
@@ -809,15 +809,15 @@
           if (goB) goB.addEventListener("click", () => resetPart("B"));
         } else {
           actionCard.innerHTML = `
-            <h4>✅ Bahagian B Selesai (Penurunan Fe³⁺ → Fe²⁺)</h4>
+            <h4>✅ Bahagian B Selesai (Penurunan Fe³⁺ → Fe²⁺)<span class="bi-en">Part B Complete (Reduction of Fe³⁺ → Fe²⁺)</span></h4>
             <ul class="iic3d-obs-list">
-              <li><strong>Perubahan Warna:</strong> Perang → Hijau muda (baki serbuk Zn mendap di dasar).</li>
-              <li><strong>Ujian NaOH:</strong> Mendakan hijau kotor <code>Fe(OH)₂</code> tidak larut dalam NaOH berlebihan.</li>
+              <li><strong>Perubahan Warna:</strong> Perang → Hijau muda (baki serbuk Zn mendap di dasar).<span class="bi-en"><strong>Colour Change:</strong> Brown → Pale green (excess Zn powder settles at the bottom).</span></li>
+              <li><strong>Ujian NaOH:</strong> Mendakan hijau kotor <code>Fe(OH)₂</code> tidak larut dalam NaOH berlebihan.<span class="bi-en"><strong>NaOH Test:</strong> Dirty green precipitate <code>Fe(OH)₂</code> insoluble in excess NaOH.</span></li>
             </ul>
             <div class="iic3d-btn-stack">
               ${!state.completedA
-                ? `<button type="button" id="iicGoA" class="iic3d-btn iic3d-btn-blue">➡️ Lengkapkan Bahagian A (Fe²⁺ → Fe³⁺)</button>`
-                : `<div class="iic3d-alert success"><strong>🏆 Tahniah!</strong> Kedua-dua Bahagian A &amp; B Aktiviti Makmal 1B telah diselesaikan!</div>`
+                ? `<button type="button" id="iicGoA" class="iic3d-btn iic3d-btn-blue"><span>➡️ Lengkapkan Bahagian A (Fe²⁺ → Fe³⁺) <em class="bi-en-inline">Complete Part A (Fe²⁺ → Fe³⁺)</em></span></button>`
+                : `<div class="iic3d-alert success"><strong>🏆 Tahniah!</strong> Kedua-dua Bahagian A &amp; B Aktiviti Makmal 1B telah diselesaikan!<span class="bi-en"><strong>Congratulations!</strong> Both Part A &amp; Part B of Lab Activity 1B have been completed!</span></div>`
               }
             </div>
           `;
@@ -829,50 +829,50 @@
       if (state.completedA || state.completedB) {
         summarySlot.innerHTML = `
           <div class="iic3d-summary">
-            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan Pertukaran Ion Fe²⁺ ↔ Ion Fe³⁺ (SP 9.1.2 • Aktiviti Makmal 1B)</strong>
+            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan Pertukaran Ion Fe²⁺ ↔ Ion Fe³⁺ (SP 9.1.2 • Aktiviti Makmal 1B)<span class="bi-en">Summary of Conversion of Fe²⁺ Ion ↔ Fe³⁺ Ion (LS 9.1.2 • Lab Activity 1B)</span></strong>
             <table class="iic3d-table">
               <thead>
                 <tr>
-                  <th>Perbandingan</th>
-                  <th>Bahagian A: Pengoksidaan (Fe²⁺ → Fe³⁺)</th>
-                  <th>Bahagian B: Penurunan (Fe³⁺ → Fe²⁺)</th>
+                  <th>Perbandingan<span class="bi-en">Comparison</span></th>
+                  <th>Bahagian A: Pengoksidaan (Fe²⁺ → Fe³⁺)<span class="bi-en">Part A: Oxidation (Fe²⁺ → Fe³⁺)</span></th>
+                  <th>Bahagian B: Penurunan (Fe³⁺ → Fe²⁺)<span class="bi-en">Part B: Reduction (Fe³⁺ → Fe²⁺)</span></th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Bahan Tindak Balas</strong></td>
-                  <td>Larutan <code>FeSO₄</code> + Air Bromin (<code>Br₂</code>)</td>
-                  <td>Larutan <code>FeCl₃</code> + Serbuk Zink (<code>Zn</code>)</td>
+                  <td><strong>Bahan Tindak Balas</strong><span class="bi-en">Reactants</span></td>
+                  <td>Larutan <code>FeSO₄</code> + Air Bromin (<code>Br₂</code>)<span class="bi-en"><code>FeSO₄</code> solution + Bromine water (<code>Br₂</code>)</span></td>
+                  <td>Larutan <code>FeCl₃</code> + Serbuk Zink (<code>Zn</code>)<span class="bi-en"><code>FeCl₃</code> solution + Zinc powder (<code>Zn</code>)</span></td>
                 </tr>
                 <tr>
-                  <td><strong>Perubahan Warna</strong></td>
-                  <td>Hijau muda → Kuning / Perang</td>
-                  <td>Perang → Hijau muda</td>
+                  <td><strong>Perubahan Warna</strong><span class="bi-en">Colour Change</span></td>
+                  <td>Hijau muda → Kuning / Perang<span class="bi-en">Pale green → Yellow / Brown</span></td>
+                  <td>Perang → Hijau muda<span class="bi-en">Brown → Pale green</span></td>
                 </tr>
                 <tr>
-                  <td><strong>Pemindahan Elektron</strong></td>
-                  <td>Ion <code>Fe²⁺</code> <strong>menderma 1e⁻</strong> → teroksida (+2 → +3)</td>
-                  <td>Ion <code>Fe³⁺</code> <strong>menerima 1e⁻</strong> → terturun (+3 → +2)</td>
+                  <td><strong>Pemindahan Elektron</strong><span class="bi-en">Electron Transfer</span></td>
+                  <td>Ion <code>Fe²⁺</code> <strong>menderma 1e⁻</strong> → teroksida (+2 → +3)<span class="bi-en"><code>Fe²⁺</code> ion <strong>donates 1e⁻</strong> → oxidised (+2 → +3)</span></td>
+                  <td>Ion <code>Fe³⁺</code> <strong>menerima 1e⁻</strong> → terturun (+3 → +2)<span class="bi-en"><code>Fe³⁺</code> ion <strong>receives 1e⁻</strong> → reduced (+3 → +2)</span></td>
                 </tr>
                 <tr>
-                  <td><strong>Agen Redoks</strong></td>
-                  <td>Agen pengoksidaan: <code>Br₂</code> | Agen penurunan: <code>Fe²⁺</code></td>
-                  <td>Agen penurunan: <code>Zn</code> | Agen pengoksidaan: <code>Fe³⁺</code></td>
+                  <td><strong>Agen Redoks</strong><span class="bi-en">Redox Agents</span></td>
+                  <td>Agen pengoksidaan: <code>Br₂</code> | Agen penurunan: <code>Fe²⁺</code><span class="bi-en">Oxidising agent: <code>Br₂</code> | Reducing agent: <code>Fe²⁺</code></span></td>
+                  <td>Agen penurunan: <code>Zn</code> | Agen pengoksidaan: <code>Fe³⁺</code><span class="bi-en">Reducing agent: <code>Zn</code> | Oxidising agent: <code>Fe³⁺</code></span></td>
                 </tr>
                 <tr>
-                  <td><strong>Setengah Persamaan</strong></td>
+                  <td><strong>Setengah Persamaan</strong><span class="bi-en">Half Equations</span></td>
                   <td><code>Fe²⁺ → Fe³⁺ + e⁻</code><br/><code>Br₂ + 2e⁻ → 2Br⁻</code></td>
                   <td><code>Zn → Zn²⁺ + 2e⁻</code><br/><code>Fe³⁺ + e⁻ → Fe²⁺</code></td>
                 </tr>
                 <tr>
-                  <td><strong>Persamaan Ion Keseluruhan</strong></td>
-                  <td><code>2Fe²⁺(ak) + Br₂(ak) → 2Fe³⁺(ak) + 2Br⁻(ak)</code></td>
-                  <td><code>2Fe³⁺(ak) + Zn(p) → 2Fe²⁺(ak) + Zn²⁺(ak)</code></td>
+                  <td><strong>Persamaan Ion Keseluruhan</strong><span class="bi-en">Overall Ionic Equation</span></td>
+                  <td><code>2Fe²⁺(ak) + Br₂(ak) → 2Fe³⁺(ak) + 2Br⁻(ak)</code><span class="bi-en"><code>2Fe²⁺(aq) + Br₂(aq) → 2Fe³⁺(aq) + 2Br⁻(aq)</code></span></td>
+                  <td><code>2Fe³⁺(ak) + Zn(p) → 2Fe²⁺(ak) + Zn²⁺(ak)</code><span class="bi-en"><code>2Fe³⁺(aq) + Zn(s) → 2Fe²⁺(aq) + Zn²⁺(aq)</code></span></td>
                 </tr>
                 <tr>
-                  <td><strong>Ujian Pengesahan</strong></td>
-                  <td><code>NaOH</code>: <strong>Mendakan perang Fe(OH)₃</strong><br/><code>KSCN</code>: <strong>Larutan merah darah</strong></td>
-                  <td><code>NaOH</code>: <strong>Mendakan hijau Fe(OH)₂</strong></td>
+                  <td><strong>Ujian Pengesahan</strong><span class="bi-en">Confirmatory Test</span></td>
+                  <td><code>NaOH</code>: <strong>Mendakan perang Fe(OH)₃</strong><br/><code>KSCN</code>: <strong>Larutan merah darah</strong><span class="bi-en"><code>NaOH</code>: <strong>Brown ppt Fe(OH)₃</strong> | <code>KSCN</code>: <strong>Blood-red solution</strong></span></td>
+                  <td><code>NaOH</code>: <strong>Mendakan hijau Fe(OH)₂</strong><span class="bi-en"><code>NaOH</code>: <strong>Green ppt Fe(OH)₂</strong></span></td>
                 </tr>
               </tbody>
             </table>
@@ -952,14 +952,14 @@
           if (state.part === "A") {
             state.feedback = {
               kind: "success",
-              title: "Pengoksidaan Selesai: Hijau Muda → Kuning/Perang!",
-              text: "Ion Fe²⁺ telah dioksidakan kepada ion Fe³⁺. Sekarang jalankan ujian pengesahan menggunakan larutan NaOH (dan boleh cuba KSCN!)."
+              title: "Pengoksidaan Selesai: Hijau Muda → Kuning/Perang!<span class=\"bi-en\">Oxidation Complete: Pale Green → Yellow/Brown!</span>",
+              text: "Ion Fe²⁺ telah dioksidakan kepada ion Fe³⁺. Sekarang jalankan ujian pengesahan menggunakan larutan NaOH (dan boleh cuba KSCN!).<span class=\"bi-en\">Fe²⁺ ions have been oxidised to Fe³⁺ ions. Now carry out the confirmatory test using NaOH solution (and optionally KSCN!).</span>"
             };
           } else {
             state.feedback = {
               kind: "success",
-              title: "Penurunan Selesai: Perang → Hijau Muda!",
-              text: "Ion Fe³⁺ telah diturunkan kepada ion Fe²⁺ oleh serbuk zink (zink berlebihan mendap di dasar). Turas hasil & sahkan dengan larutan NaOH!"
+              title: "Penurunan Selesai: Perang → Hijau Muda!<span class=\"bi-en\">Reduction Complete: Brown → Pale Green!</span>",
+              text: "Ion Fe³⁺ telah diturunkan kepada ion Fe²⁺ oleh serbuk zink (zink berlebihan mendap di dasar). Turas hasil & sahkan dengan larutan NaOH!<span class=\"bi-en\">Fe³⁺ ions have been reduced to Fe²⁺ ions by zinc powder (excess zinc settles at the bottom). Filter the product & confirm with NaOH solution!</span>"
             };
           }
           renderUI();

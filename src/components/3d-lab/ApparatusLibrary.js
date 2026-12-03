@@ -1433,7 +1433,7 @@ function createCrossPaper() {
   ctx.fillStyle = "#64748b";
   ctx.font = "700 22px 'Plus Jakarta Sans', sans-serif";
   ctx.textAlign = "right";
-  ctx.fillText("TANDA 'X'", 482, 480);
+  ctx.fillText("TANDA 'X' / MARK 'X'", 482, 480);
 
   const paperTex = applySRGB(new THREE.CanvasTexture(canvas));
   paperTex.anisotropy = 8;
@@ -1987,7 +1987,7 @@ function createStopwatch3D() {
     lctx.fillStyle = "#94a3b8";
     lctx.font = "700 18px 'Plus Jakarta Sans', sans-serif";
     lctx.textAlign = "center";
-    lctx.fillText("JAM RANDIK", 128, 52);
+    lctx.fillText("JAM RANDIK / STOPWATCH", 128, 52);
 
     lctx.fillStyle = running ? "#6ee7b7" : "#f8fafc";
     lctx.font = "700 48px 'JetBrains Mono', monospace";
@@ -1995,7 +1995,7 @@ function createStopwatch3D() {
 
     lctx.fillStyle = running ? "#34d399" : "#fbbf24";
     lctx.font = "700 17px 'Plus Jakarta Sans', sans-serif";
-    lctx.fillText(running ? "● BERJALAN" : "■ SEDIA", 128, 208);
+    lctx.fillText(running ? "● BERJALAN / RUN" : "■ SEDIA / READY", 128, 208);
 
     lcdTex.needsUpdate = true;
   }
@@ -2253,7 +2253,7 @@ function createCarbonElectrode(polarity = "anode") {
   tctx.font = "800 28px 'Space Grotesk', sans-serif";
   tctx.textAlign = "center";
   tctx.textBaseline = "middle";
-  tctx.fillText(isAnode ? "+ ANOD" : "− KATOD", 96, 38);
+  tctx.fillText(isAnode ? "+ ANOD / ANODE" : "− KATOD / CATHODE", 96, 38);
 
   const tagTex = applySRGB(new THREE.CanvasTexture(tCanvas));
   const tagMesh = new THREE.Mesh(
@@ -2461,7 +2461,7 @@ function createBatteryAndSwitch() {
   bctx.fillStyle = "#facc15";
   bctx.font = "800 32px 'Space Grotesk', sans-serif";
   bctx.textAlign = "center";
-  bctx.fillText("BATERI 6V DC", 128, 52);
+  bctx.fillText("BATERI / BATTERY 6V DC", 128, 52);
   const bTex = applySRGB(new THREE.CanvasTexture(bCanvas));
   const bLbl = new THREE.Mesh(new THREE.PlaneGeometry(1.15, 0.32), new THREE.MeshBasicMaterial({ map: bTex }));
   bLbl.position.set(0, 0.44, 0);
@@ -3119,7 +3119,7 @@ function createVoltmeter() {
     ctx.fillStyle = active ? "#34d399" : "#f59e0b";
     ctx.font = "700 20px 'JetBrains Mono', monospace";
     ctx.textAlign = "right";
-    ctx.fillText(active ? "● LITAR LENGKAP" : "○ TIADA ARUS", 484, 48);
+    ctx.fillText(active ? "● LITAR / CLOSED" : "○ TIADA ARUS / OPEN", 484, 48);
 
     // Nilai voltan besar
     ctx.fillStyle = active ? "#6ee7b7" : "#64748b";
@@ -3132,10 +3132,10 @@ function createVoltmeter() {
     ctx.font = "700 22px 'Plus Jakarta Sans', sans-serif";
     ctx.fillStyle = "#93c5fd";
     ctx.textAlign = "left";
-    ctx.fillText("(−) ANOD", 32, 262);
+    ctx.fillText("(−) ANOD / ANODE", 32, 262);
     ctx.fillStyle = "#fca5a5";
     ctx.textAlign = "right";
-    ctx.fillText("KATOD (+)", 480, 262);
+    ctx.fillText("KATOD / CATHODE (+)", 480, 262);
 
     tex.needsUpdate = true;
   }
@@ -3226,7 +3226,7 @@ function createSaltBridge(spanHalfX = 1.15, legHeight = 1.15) {
   lctx.font = "800 22px 'Plus Jakarta Sans', sans-serif";
   lctx.textAlign = "center";
   lctx.textBaseline = "middle";
-  lctx.fillText("Titian Garam (KNO₃)", 128, 34);
+  lctx.fillText("Titian Garam / Salt Bridge", 128, 34);
 
   const lTex = applySRGB(new THREE.CanvasTexture(lCanvas));
   const lMesh = new THREE.Mesh(

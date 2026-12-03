@@ -18,53 +18,61 @@
       id: "naoh",
       formula: "NaOH",
       name: "Pepejal Natrium Hidroksida",
+      nameEn: "Solid Sodium Hydroxide",
       mass: "5.0 g",
       tInitial: 28.0,
       tFinal: 35.5,
       deltaT: +7.5,
       type: "Eksotermik",
+      typeEn: "Exothermic",
       colorHex: 0xf8fafc,
-      feel: "Cawan berasa panas (haba dibebaskan ke persekitaran)",
-      note: "Pelarutan NaOH membebaskan tenaga haba ke air suling sehingga suhu meningkat daripada 28.0 °C kepada 35.5 °C (ΔT = +7.5 °C)."
+      feel: 'Cawan berasa panas (haba dibebaskan ke persekitaran)<span class="bi-en">Cup feels hot (heat is released to the surroundings)</span>',
+      note: 'Pelarutan NaOH membebaskan tenaga haba ke air suling sehingga suhu meningkat daripada 28.0 °C kepada 35.5 °C (ΔT = +7.5 °C).<span class="bi-en">Dissolution of NaOH releases heat energy to distilled water so the temperature increases from 28.0 °C to 35.5 °C (ΔT = +7.5 °C).</span>'
     },
     {
       id: "cacl2",
       formula: "CaCl₂",
       name: "Kalsium Klorida Kontang",
+      nameEn: "Anhydrous Calcium Chloride",
       mass: "5.0 g",
       tInitial: 28.0,
       tFinal: 34.0,
       deltaT: +6.0,
       type: "Eksotermik",
+      typeEn: "Exothermic",
       colorHex: 0xf1f5f9,
-      feel: "Cawan berasa panas (haba dibebaskan ke persekitaran)",
-      note: "Pelarutan CaCl₂ kontang membebaskan tenaga haba ke persekitaran sehingga suhu meningkat daripada 28.0 °C kepada 34.0 °C (ΔT = +6.0 °C)."
+      feel: 'Cawan berasa panas (haba dibebaskan ke persekitaran)<span class="bi-en">Cup feels hot (heat is released to the surroundings)</span>',
+      note: 'Pelarutan CaCl₂ kontang membebaskan tenaga haba ke persekitaran sehingga suhu meningkat daripada 28.0 °C kepada 34.0 °C (ΔT = +6.0 °C).<span class="bi-en">Dissolution of anhydrous CaCl₂ releases heat energy to the surroundings so the temperature increases from 28.0 °C to 34.0 °C (ΔT = +6.0 °C).</span>'
     },
     {
       id: "nh4no3",
       formula: "NH₄NO₃",
       name: "Ammonium Nitrat",
+      nameEn: "Ammonium Nitrate",
       mass: "5.0 g",
       tInitial: 28.0,
       tFinal: 22.5,
       deltaT: -5.5,
       type: "Endotermik",
+      typeEn: "Endothermic",
       colorHex: 0xe2e8f0,
-      feel: "Cawan berasa sejuk (haba diserap dari persekitaran)",
-      note: "Pelarutan NH₄NO₃ menyerap tenaga haba daripada air suling sehingga suhu menurun daripada 28.0 °C kepada 22.5 °C (ΔT = −5.5 °C)."
+      feel: 'Cawan berasa sejuk (haba diserap dari persekitaran)<span class="bi-en">Cup feels cold (heat is absorbed from the surroundings)</span>',
+      note: 'Pelarutan NH₄NO₃ menyerap tenaga haba daripada air suling sehingga suhu menurun daripada 28.0 °C kepada 22.5 °C (ΔT = −5.5 °C).<span class="bi-en">Dissolution of NH₄NO₃ absorbs heat energy from distilled water so the temperature decreases from 28.0 °C to 22.5 °C (ΔT = −5.5 °C).</span>'
     },
     {
       id: "na2s2o3",
       formula: "Na₂S₂O₃",
       name: "Natrium Tiosulfat",
+      nameEn: "Sodium Thiosulphate",
       mass: "5.0 g",
       tInitial: 28.0,
       tFinal: 24.0,
       deltaT: -4.0,
       type: "Endotermik",
+      typeEn: "Endothermic",
       colorHex: 0xf8fafc,
-      feel: "Cawan berasa sejuk (haba diserap dari persekitaran)",
-      note: "Pelarutan Na₂S₂O₃ menyerap tenaga haba daripada persekitaran sehingga suhu menurun daripada 28.0 °C kepada 24.0 °C (ΔT = −4.0 °C)."
+      feel: 'Cawan berasa sejuk (haba diserap dari persekitaran)<span class="bi-en">Cup feels cold (heat is absorbed from the surroundings)</span>',
+      note: 'Pelarutan Na₂S₂O₃ menyerap tenaga haba daripada persekitaran sehingga suhu menurun daripada 28.0 °C kepada 24.0 °C (ΔT = −4.0 °C).<span class="bi-en">Dissolution of Na₂S₂O₃ absorbs heat energy from the surroundings so the temperature decreases from 28.0 °C to 24.0 °C (ΔT = −4.0 °C).</span>'
     }
   ];
 
@@ -137,7 +145,7 @@
     return `
       <div class="ee3d-svg-grid">
         <div class="ee3d-svg-box" style="border-color:${exoActive ? "rgba(251,113,133,0.75)" : "rgba(148,163,184,0.24)"};">
-          <div style="font-size:0.78rem;font-weight:800;color:#fda4af;margin-bottom:6px;">🔥 Gambar Rajah Aras Tenaga: Eksotermik (NaOH, CaCl₂)</div>
+          <div style="font-size:0.78rem;font-weight:800;color:#fda4af;margin-bottom:6px;">🔥 Gambar Rajah Aras Tenaga: Eksotermik (NaOH, CaCl₂)<span class="bi-en">Energy Level Diagram: Exothermic (NaOH, CaCl₂)</span></div>
           <svg viewBox="0 0 320 190" width="100%" style="display:block;font-family:'Plus Jakarta Sans',sans-serif;">
             <defs>
               <marker id="eeArrDown" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
@@ -148,23 +156,23 @@
               </marker>
             </defs>
             <line x1="42" y1="168" x2="42" y2="20" stroke="#94a3b8" stroke-width="2" marker-end="url(#eeAxisY1)"/>
-            <text x="16" y="96" fill="#cbd5e1" font-size="11" font-weight="700" transform="rotate(-90 16 96)" text-anchor="middle">Tenaga</text>
+            <text x="16" y="96" fill="#cbd5e1" font-size="10" font-weight="700" transform="rotate(-90 16 96)" text-anchor="middle">Tenaga / Energy</text>
             <line x1="65" y1="54" x2="178" y2="54" stroke="#f8fafc" stroke-width="3"/>
-            <text x="121" y="44" fill="#f8fafc" font-size="10.5" font-weight="700" text-anchor="middle">Bahan tindak balas</text>
-            <text x="121" y="68" fill="#fde68a" font-size="9.5" text-anchor="middle">cth: NaOH(p) + H₂O(ce)</text>
+            <text x="121" y="42" fill="#f8fafc" font-size="9.5" font-weight="700" text-anchor="middle">Bahan / Reactants</text>
+            <text x="121" y="68" fill="#fde68a" font-size="9" text-anchor="middle">NaOH(p/s) + H₂O(ce/l)</text>
             <line x1="158" y1="138" x2="294" y2="138" stroke="#6ee7b7" stroke-width="3"/>
-            <text x="226" y="153" fill="#6ee7b7" font-size="10.5" font-weight="700" text-anchor="middle">Hasil tindak balas</text>
-            <text x="226" y="167" fill="#a7f3d0" font-size="9.5" text-anchor="middle">cth: Na⁺(ak) + OH⁻(ak)</text>
+            <text x="226" y="153" fill="#6ee7b7" font-size="9.5" font-weight="700" text-anchor="middle">Hasil / Products</text>
+            <text x="226" y="167" fill="#a7f3d0" font-size="9" text-anchor="middle">Na⁺(ak/aq) + OH⁻(ak/aq)</text>
             <line x1="178" y1="54" x2="220" y2="54" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3"/>
             <line x1="196" y1="57" x2="196" y2="131" stroke="#fb7185" stroke-width="2.6" marker-end="url(#eeArrDown)"/>
-            <text x="206" y="92" fill="#fda4af" font-size="11" font-weight="800">ΔH = negatif</text>
-            <text x="206" y="107" fill="#fecdd3" font-size="9.5">Haba dibebaskan</text>
-            <text x="206" y="120" fill="#fecdd3" font-size="9.5">(Suhu meningkat)</text>
+            <text x="206" y="90" fill="#fda4af" font-size="10.5" font-weight="800">ΔH = negatif / negative</text>
+            <text x="206" y="105" fill="#fecdd3" font-size="8.8">Haba dibebas / Heat released</text>
+            <text x="206" y="118" fill="#fecdd3" font-size="8.8">(Suhu naik / Temp rises)</text>
           </svg>
         </div>
 
         <div class="ee3d-svg-box" style="border-color:${endoActive ? "rgba(56,189,248,0.75)" : "rgba(148,163,184,0.24)"};">
-          <div style="font-size:0.78rem;font-weight:800;color:#7dd3fc;margin-bottom:6px;">❄️ Gambar Rajah Aras Tenaga: Endotermik (NH₄NO₃, Na₂S₂O₃)</div>
+          <div style="font-size:0.78rem;font-weight:800;color:#7dd3fc;margin-bottom:6px;">❄️ Gambar Rajah Aras Tenaga: Endotermik (NH₄NO₃, Na₂S₂O₃)<span class="bi-en">Energy Level Diagram: Endothermic (NH₄NO₃, Na₂S₂O₃)</span></div>
           <svg viewBox="0 0 320 190" width="100%" style="display:block;font-family:'Plus Jakarta Sans',sans-serif;">
             <defs>
               <marker id="eeArrUp" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
@@ -175,18 +183,18 @@
               </marker>
             </defs>
             <line x1="42" y1="168" x2="42" y2="20" stroke="#94a3b8" stroke-width="2" marker-end="url(#eeAxisY2)"/>
-            <text x="16" y="96" fill="#cbd5e1" font-size="11" font-weight="700" transform="rotate(-90 16 96)" text-anchor="middle">Tenaga</text>
+            <text x="16" y="96" fill="#cbd5e1" font-size="10" font-weight="700" transform="rotate(-90 16 96)" text-anchor="middle">Tenaga / Energy</text>
             <line x1="65" y1="138" x2="178" y2="138" stroke="#f8fafc" stroke-width="3"/>
-            <text x="121" y="153" fill="#f8fafc" font-size="10.5" font-weight="700" text-anchor="middle">Bahan tindak balas</text>
-            <text x="121" y="167" fill="#fde68a" font-size="9.5" text-anchor="middle">cth: NH₄NO₃(p) + H₂O(ce)</text>
+            <text x="121" y="153" fill="#f8fafc" font-size="9.5" font-weight="700" text-anchor="middle">Bahan / Reactants</text>
+            <text x="121" y="167" fill="#fde68a" font-size="9" text-anchor="middle">NH₄NO₃(p/s) + H₂O(ce/l)</text>
             <line x1="158" y1="54" x2="294" y2="54" stroke="#7dd3fc" stroke-width="3"/>
-            <text x="226" y="42" fill="#7dd3fc" font-size="10.5" font-weight="700" text-anchor="middle">Hasil tindak balas</text>
-            <text x="226" y="68" fill="#bae6fd" font-size="9.5" text-anchor="middle">cth: NH₄⁺(ak) + NO₃⁻(ak)</text>
+            <text x="226" y="42" fill="#7dd3fc" font-size="9.5" font-weight="700" text-anchor="middle">Hasil / Products</text>
+            <text x="226" y="68" fill="#bae6fd" font-size="9" text-anchor="middle">NH₄⁺(ak/aq) + NO₃⁻(ak/aq)</text>
             <line x1="178" y1="138" x2="220" y2="138" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3"/>
             <line x1="196" y1="135" x2="196" y2="61" stroke="#38bdf8" stroke-width="2.6" marker-end="url(#eeArrUp)"/>
-            <text x="206" y="92" fill="#7dd3fc" font-size="11" font-weight="800">ΔH = positif</text>
-            <text x="206" y="107" fill="#bae6fd" font-size="9.5">Haba diserap</text>
-            <text x="206" y="120" fill="#bae6fd" font-size="9.5">(Suhu menurun)</text>
+            <text x="206" y="90" fill="#7dd3fc" font-size="10.5" font-weight="800">ΔH = positif / positive</text>
+            <text x="206" y="105" fill="#bae6fd" font-size="8.8">Haba diserap / Heat absorbed</text>
+            <text x="206" y="118" fill="#bae6fd" font-size="8.8">(Suhu turun / Temp drops)</text>
           </svg>
         </div>
       </div>
@@ -196,7 +204,7 @@
   function mountExoEndoLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="ee3d-shell"><div class="ee3d-alert info">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="ee3d-shell"><div class="ee3d-alert info">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -220,13 +228,13 @@
       <div class="ee3d-shell">
         <div class="ee3d-head">
           <div>
-            <span class="ee3d-pill">T5 Bab 3 • Termokimia • SP 11.1.1 (Aktiviti 3A)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Tindak Balas Eksotermik &amp; Endotermik (Pelarutan Pepejal dalam Air)</h3>
+            <span class="ee3d-pill">T5 Bab 3 • Termokimia • SP 11.1.1 (Aktiviti 3A) <em class="bi-en-inline">F5 Ch.3 • Thermochemistry • Act 3A</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Tindak Balas Eksotermik &amp; Endotermik (Pelarutan Pepejal dalam Air)<span class="bi-en">Exothermic &amp; Endothermic Reactions (Dissolving Solids in Water)</span></h3>
           </div>
           <div class="ee3d-cam-bar">
-            <button type="button" class="ee3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="ee3d-cam-btn" data-cam="cup">🥤 Zum Cawan</button>
-            <button type="button" class="ee3d-cam-btn" data-cam="thermometer">🌡️ Zum Termometer</button>
+            <button type="button" class="ee3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="ee3d-cam-btn" data-cam="cup">🥤 Zum Cawan <em class="bi-en-inline">Zoom Cup</em></button>
+            <button type="button" class="ee3d-cam-btn" data-cam="thermometer">🌡️ Zum Termometer <em class="bi-en-inline">Zoom Thermometer</em></button>
           </div>
         </div>
 
@@ -235,11 +243,11 @@
         <div class="ee3d-grid">
           <div class="ee3d-stage" id="ee3StageWrap">
             <div class="ee3d-hud">
-              <div style="font-size:0.63rem;color:#7dd3fc;font-weight:800;" id="ee3HudLabel">SUHU TERMOMETER</div>
+              <div style="font-size:0.63rem;color:#7dd3fc;font-weight:800;" id="ee3HudLabel">SUHU TERMOMETER / THERMOMETER TEMP</div>
               <div class="ee3d-hud-temp" id="ee3HudTemp">28.0 °C</div>
-              <div id="ee3HudBadge" class="ee3d-hud-badge neutral">Suhu Awal</div>
+              <div id="ee3HudBadge" class="ee3d-hud-badge neutral">Suhu Awal / Initial Temp</div>
             </div>
-            <div class="ee3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik <strong>Zum Termometer</strong> untuk membaca senggatan merkuri 3D</div>
+            <div class="ee3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik <strong>Zum Termometer</strong> untuk membaca senggatan merkuri 3D<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • Click <strong>Zoom Thermometer</strong> to read the 3D mercury scale</span></div>
           </div>
 
           <div class="ee3d-panel">
@@ -247,8 +255,8 @@
             <div class="ee3d-card" id="ee3ActionCard"></div>
             <div class="ee3d-card" id="ee3TableCard"></div>
             <div class="ee3d-card" style="display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula semua bacaan &amp; radas</span>
-              <button type="button" id="ee3ResetBtn" class="ee3d-btn ee3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula semua bacaan &amp; radas<span class="bi-en">Reset all readings &amp; apparatus</span></span>
+              <button type="button" id="ee3ResetBtn" class="ee3d-btn ee3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -310,7 +318,7 @@
     scene.add(cup.group);
 
     // 2. Silinder Penyukat 20 cm³ Air Suling (kiri)
-    const cylinder = APP.createMeasuringCylinder(50, "Air Suling", "20 cm³ H₂O", 0xbae6fd);
+    const cylinder = APP.createMeasuringCylinder(50, "Air Suling / Distilled H₂O", "20 cm³", 0xbae6fd);
     const CYL_REST_POS = new THREE.Vector3(-1.85, 0, 0.15);
     const CYL_POUR_POS = new THREE.Vector3(-2.45, 0.90, 0.02);
     cylinder.group.position.copy(CYL_REST_POS);
@@ -318,7 +326,7 @@
     scene.add(cylinder.group);
 
     // Papan label 3D 512px berkontras tinggi bagi setiap radas utama
-    const lblCup = APP.createLabelSign("Cawan Polistirena", "Penebat Haba", {
+    const lblCup = APP.createLabelSign("Cawan Polistirena / Polystyrene Cup", "Penebat Haba / Heat Insulator", {
       width: 1.28,
       height: 0.38,
       borderColor: "#34d399"
@@ -327,7 +335,7 @@
     lblCup.mesh.rotation.x = -0.36;
     scene.add(lblCup.mesh);
 
-    const lblCyl = APP.createLabelSign("Silinder Penyukat", "20 cm³ Air Suling", {
+    const lblCyl = APP.createLabelSign("Silinder Penyukat / Measuring Cyl.", "20 cm³ Air Suling / Distilled Water", {
       width: 1.24,
       height: 0.38,
       borderColor: "#38bdf8"
@@ -336,7 +344,7 @@
     lblCyl.mesh.rotation.x = -0.36;
     scene.add(lblCyl.mesh);
 
-    const lblTherm = APP.createLabelSign("Termometer", "Bacaan ±0.5 °C", {
+    const lblTherm = APP.createLabelSign("Termometer / Thermometer", "Bacaan / Reading ±0.5 °C", {
       width: 1.16,
       height: 0.36,
       borderColor: "#facc15"
@@ -385,7 +393,7 @@
     sampleDish.add(solidHeap);
 
     // Label 3D 512px pada piring timbang sampel pepejal
-    const lblSample = APP.createLabelSign("NaOH", "1 Spatula Pepejal", {
+    const lblSample = APP.createLabelSign("NaOH", "1 Spatula Pepejal / Solid", {
       width: 1.08,
       height: 0.38,
       borderColor: "#fb7185"
@@ -398,7 +406,7 @@
     function updateSampleLabel(solid) {
       lblSample.setText(
         solid.formula,
-        "1 Spatula Pepejal",
+        "1 Spatula Pepejal / Solid",
         solid.type === "Eksotermik" ? "#fb7185" : "#38bdf8"
       );
     }
@@ -514,7 +522,7 @@
       thermalLight.intensity = 0;
 
       setCameraPreset("overview");
-      setFeedback("info", `🧪 <strong>Pepejal dipilih: ${solid.name} (${solid.formula}, 1 spatula).</strong> Mulakan Langkah 1 dengan menyukat dan menuang 20 cm³ air suling ke dalam cawan polistirena.`);
+      setFeedback("info", `🧪 <strong>Pepejal dipilih: ${solid.name} (${solid.formula}, 1 spatula).</strong> Mulakan Langkah 1 dengan menyukat dan menuang 20 cm³ air suling ke dalam cawan polistirena.<span class="bi-en"><strong>Solid selected: ${solid.nameEn} (${solid.formula}, 1 spatula).</strong> Start Step 1 by measuring and pouring 20 cm³ of distilled water into the polystyrene cup.</span>`);
       renderUI();
     }
 
@@ -530,7 +538,7 @@
               <span>${s.formula}</span>
               <span>${done ? "✅" : s.type === "Eksotermik" ? "🔥" : "❄️"}</span>
             </span>
-            <span style="font-size:0.66rem;opacity:0.84;font-weight:600;">${s.name}</span>
+            <span style="font-size:0.66rem;opacity:0.84;font-weight:600;">${s.name}<span class="bi-en">${s.nameEn}</span></span>
           </button>
         `;
       }).join("");
@@ -546,20 +554,20 @@
       const pouringWater = state.waterPourAnim > 0;
       const waitingFinalTemp = state.step === 3 && !state.tempStabilized;
       actionCard.innerHTML = `
-        <h4>Prosedur Aktiviti 3A — ${solid.name} (${solid.formula})</h4>
-        <p>Uji pelarutan <strong>satu spatula pepejal ${solid.formula}</strong> dalam <strong>20 cm³ air suling</strong> menggunakan cawan polistirena berpenutup sebagai penebat haba.</p>
+        <h4>Prosedur Aktiviti 3A — ${solid.name} (${solid.formula})<span class="bi-en">Activity 3A Procedure — ${solid.nameEn} (${solid.formula})</span></h4>
+        <p>Uji pelarutan <strong>satu spatula pepejal ${solid.formula}</strong> dalam <strong>20 cm³ air suling</strong> menggunakan cawan polistirena berpenutup sebagai penebat haba.<span class="bi-en">Test dissolving <strong>one spatula of solid ${solid.formula}</strong> in <strong>20 cm³ of distilled water</strong> using a lidded polystyrene cup as a heat insulator.</span></p>
         <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
           <button type="button" id="ee3Step1" class="ee3d-btn ee3d-btn-blue" ${state.step !== 0 ? "disabled" : ""}>
-            💧 1. Sukat &amp; Tuang 20 cm³ Air Suling ke dalam Cawan
+            💧 1. Sukat &amp; Tuang 20 cm³ Air Suling ke dalam Cawan <em class="bi-en-inline">Measure &amp; Pour Distilled Water</em>
           </button>
           <button type="button" id="ee3Step2" class="ee3d-btn ee3d-btn-amber" ${state.step !== 1 || pouringWater ? "disabled" : ""}>
-            ${pouringWater ? "⏳ Menuang Air Suling..." : "🌡️ 2. Tutup Cawan, Masukkan Termometer (Biarkan 2 Minit) &amp; Rekod Suhu Awal (28.0 °C)"}
+            ${pouringWater ? '⏳ Menuang Air Suling... <em class="bi-en-inline">Pouring Water...</em>' : '🌡️ 2. Tutup Cawan, Masukkan Termometer (2 Minit) &amp; Rekod Suhu Awal (28.0 °C) <em class="bi-en-inline">Record Initial Temp</em>'}
           </button>
           <button type="button" id="ee3Step3" class="ee3d-btn ${solid.type === "Eksotermik" ? "ee3d-btn-rose" : "ee3d-btn-primary"}" ${state.step !== 2 ? "disabled" : ""}>
-            🥄 3. Tambah Satu Spatula ${solid.formula} &amp; Kacau dengan Cermat Menggunakan Termometer
+            🥄 3. Tambah Satu Spatula ${solid.formula} &amp; Kacau dengan Cermat <em class="bi-en-inline">Add ${solid.formula} &amp; Stir</em>
           </button>
           <button type="button" id="ee3Step4" class="ee3d-btn ee3d-btn-primary" ${state.step !== 3 || waitingFinalTemp ? "disabled" : ""}>
-            ${waitingFinalTemp ? "⏳ Menunggu Suhu Stabil pada Termometer..." : `📝 4. Rekod Suhu Akhir (${solid.tFinal.toFixed(1)} °C) ke Jadual Keputusan`}
+            ${waitingFinalTemp ? '⏳ Menunggu Suhu Stabil... <em class="bi-en-inline">Waiting for Temp to Stabilise...</em>' : `📝 4. Rekod Suhu Akhir (${solid.tFinal.toFixed(1)} °C) ke Jadual <em class="bi-en-inline">Record Final Temp</em>`}
           </button>
         </div>
       `;
@@ -570,7 +578,7 @@
         pourStream.visible = true;
         autoHand.pulse(cylinder.group, 1.0);
         setCameraPreset("cup");
-        setFeedback("info", "💧 <strong>20 cm³ air suling</strong> dituangkan ke dalam cawan polistirena. Cawan polistirena mengurangkan kehilangan haba ke persekitaran.");
+        setFeedback("info", '💧 <strong>20 cm³ air suling</strong> dituangkan ke dalam cawan polistirena. Cawan polistirena mengurangkan kehilangan haba ke persekitaran.<span class="bi-en"><strong>20 cm³ of distilled water</strong> is poured into the polystyrene cup. The polystyrene cup reduces heat loss to the surroundings.</span>');
         renderUI();
       });
 
@@ -582,7 +590,7 @@
         thermometer.setTemperature(T_INITIAL);
         autoHand.pulse(thermometer.group, 1.15);
         setCameraPreset("thermometer");
-        setFeedback("info", `🌡️ <strong>Cawan polistirena ditutup &amp; biarkan 2 minit untuk suhu awal stabil: T<sub>awal</sub> = 28.0 °C.</strong> Sekarang tambahkan satu spatula pepejal <strong>${solid.formula}</strong> dan kacau dengan cermat menggunakan termometer!`);
+        setFeedback("info", `🌡️ <strong>Cawan polistirena ditutup &amp; biarkan 2 minit untuk suhu awal stabil: T<sub>awal</sub> = 28.0 °C.</strong> Sekarang tambahkan satu spatula pepejal <strong>${solid.formula}</strong> dan kacau dengan cermat menggunakan termometer!<span class="bi-en"><strong>Polystyrene cup covered &amp; left 2 minutes for initial temperature to stabilise: T<sub>initial</sub> = 28.0 °C.</strong> Now add one spatula of solid <strong>${solid.formula}</strong> and stir gently with the thermometer!</span>`);
         renderUI();
       });
 
@@ -604,7 +612,7 @@
         setCameraPreset("thermometer");
         setFeedback(
           isExo ? "exo" : "endo",
-          `${isExo ? "🔥" : "❄️"} <strong>${solid.type}!</strong> Kacau dengan cermat menggunakan termometer. ${solid.note} <em>${solid.feel}.</em>`
+          `${isExo ? "🔥" : "❄️"} <strong>${solid.type} <em class="bi-en-inline">${solid.typeEn}</em>!</strong> Kacau dengan cermat menggunakan termometer.<span class="bi-en">Stir gently using the thermometer.</span> ${solid.note} ${solid.feel}`
         );
         renderUI();
       });
@@ -613,7 +621,7 @@
         state.step = 4;
         state.recorded[solid.id] = true;
         const doneCount = Object.keys(state.recorded).length;
-        setFeedback("success", `✅ Bacaan <strong>${solid.formula}</strong> (ΔT = ${solid.deltaT > 0 ? "+" : ""}${solid.deltaT.toFixed(1)} °C — <strong>${solid.type}</strong>) telah direkodkan! (${doneCount}/4 pepejal diuji). Pilih pepejal lain di bar atas untuk melengkapkan jadual.`);
+        setFeedback("success", `✅ Bacaan <strong>${solid.formula}</strong> (ΔT = ${solid.deltaT > 0 ? "+" : ""}${solid.deltaT.toFixed(1)} °C — <strong>${solid.type} / ${solid.typeEn}</strong>) telah direkodkan! (${doneCount}/4 pepejal diuji). Pilih pepejal lain di bar atas untuk melengkapkan jadual.<span class="bi-en">Reading for <strong>${solid.formula}</strong> recorded! (${doneCount}/4 solids tested). Select another solid in the top bar to complete the table.</span>`);
         renderUI();
       });
 
@@ -621,24 +629,24 @@
       const rowsHtml = SOLIDS.map((s) => {
         const rec = state.recorded[s.id];
         if (!rec) {
-          return `<tr><td>${s.formula}</td><td>—</td><td>—</td><td>—</td><td style="color:#64748b;">Belum diuji</td></tr>`;
+          return `<tr><td>${s.formula}</td><td>—</td><td>—</td><td>—</td><td style="color:#64748b;">Belum diuji <em class="bi-en-inline">Untested</em></td></tr>`;
         }
         const deltaStr = `${s.deltaT > 0 ? "+" : "−"}${Math.abs(s.deltaT).toFixed(1)}`;
         const tag = s.type === "Eksotermik"
-          ? `<span class="ee3d-tag-exo">Eksotermik</span>`
-          : `<span class="ee3d-tag-endo">Endotermik</span>`;
+          ? `<span class="ee3d-tag-exo">Eksotermik <em class="bi-en-inline">Exothermic</em></span>`
+          : `<span class="ee3d-tag-endo">Endotermik <em class="bi-en-inline">Endothermic</em></span>`;
         return `<tr><td>${s.formula}</td><td>${s.tInitial.toFixed(1)}</td><td>${s.tFinal.toFixed(1)}</td><td style="font-family:'JetBrains Mono',monospace;font-weight:800;color:${s.deltaT > 0 ? "#fda4af" : "#7dd3fc"};">${deltaStr}</td><td>${tag}</td></tr>`;
       }).join("");
 
       const testedCount = Object.keys(state.recorded).length;
       tableCard.innerHTML = `
         <div style="display:flex;justify-content:space-between;align-items:center;">
-          <h4 style="margin:0;">📊 Jadual Keputusan Langsung</h4>
-          <span style="font-size:0.7rem;color:#7dd3fc;font-weight:700;">${testedCount}/4 direkod</span>
+          <h4 style="margin:0;">📊 Jadual Keputusan Langsung <em class="bi-en-inline">Live Results Table</em></h4>
+          <span style="font-size:0.7rem;color:#7dd3fc;font-weight:700;">${testedCount}/4 direkod <em class="bi-en-inline">recorded</em></span>
         </div>
         <table class="ee3d-table">
           <thead>
-            <tr><th>Pepejal (1 Spatula)</th><th>T<sub>awal</sub> (°C)</th><th>T<sub>akhir</sub> (°C)</th><th>ΔT (°C)</th><th>Jenis</th></tr>
+            <tr><th>Pepejal (1 Spatula)<span class="bi-en">Solid</span></th><th>T<sub>awal/init</sub> (°C)</th><th>T<sub>akhir/final</sub> (°C)</th><th>ΔT (°C)</th><th>Jenis<span class="bi-en">Type</span></th></tr>
           </thead>
           <tbody>${rowsHtml}</tbody>
         </table>
@@ -651,16 +659,17 @@
         summarySlot.innerHTML = `
           <div class="ee3d-summary">
             <h4 style="margin:0 0 4px 0;color:#6ee7b7;font-size:0.95rem;">
-              ${hasExo && hasEndo ? "✅" : "📈"} Perbandingan Gambar Rajah Aras Tenaga: Eksotermik vs Endotermik (SP 11.1.1)
+              ${hasExo && hasEndo ? "✅" : "📈"} Perbandingan Gambar Rajah Aras Tenaga: Eksotermik vs Endotermik (SP 11.1.1)<span class="bi-en">Comparison of Energy Level Diagrams: Exothermic vs Endothermic (SP 11.1.1)</span>
             </h4>
             <p style="margin:0;font-size:0.78rem;color:#cbd5e1;">
               ${hasExo && hasEndo
-                ? "Tahniah! Anda telah memerhatikan kedua-dua tindak balas <strong>Eksotermik</strong> (membebaskan haba, suhu meningkat, ΔH negatif) dan <strong>Endotermik</strong> (menyerap haba, suhu menurun, ΔH positif)."
-                : "Uji sekurang-kurangnya satu pepejal Eksotermik (NaOH / CaCl₂) dan satu pepejal Endotermik (NH₄NO₃ / Na₂S₂O₃) untuk membandingkan perubahan suhu secara langsung."}
+                ? 'Tahniah! Anda telah memerhatikan kedua-dua tindak balas <strong>Eksotermik</strong> (membebaskan haba, suhu meningkat, ΔH negatif) dan <strong>Endotermik</strong> (menyerap haba, suhu menurun, ΔH positif).<span class="bi-en">Congratulations! You have observed both <strong>Exothermic</strong> (releases heat, temperature increases, negative ΔH) and <strong>Endothermic</strong> (absorbs heat, temperature decreases, positive ΔH) reactions.</span>'
+                : 'Uji sekurang-kurangnya satu pepejal Eksotermik (NaOH / CaCl₂) dan satu pepejal Endotermik (NH₄NO₃ / Na₂S₂O₃) untuk membandingkan perubahan suhu secara langsung.<span class="bi-en">Test at least one Exothermic solid (NaOH / CaCl₂) and one Endothermic solid (NH₄NO₃ / Na₂S₂O₃) to compare temperature changes directly.</span>'}
             </p>
             ${buildEnergyDiagramsHTML(state.step >= 3 ? solid : null)}
             <div class="ee3d-alert info" style="margin-top:10px;">
-              <strong>Kata Kunci Esei SPM:</strong> Dalam tindak balas <strong>eksotermik</strong>, jumlah kandungan tenaga bahan tindak balas adalah <strong>lebih tinggi</strong> daripada hasil tindak balas, maka haba <strong>dibebaskan ke persekitaran</strong> (suhu meningkat). Dalam tindak balas <strong>endotermik</strong>, jumlah kandungan tenaga bahan tindak balas adalah <strong>lebih rendah</strong> daripada hasil tindak balas, maka haba <strong>diserap dari persekitaran</strong> (suhu menurun).
+              <strong>Kata Kunci Esei SPM <em class="bi-en-inline">SPM Essay Keywords</em>:</strong> Dalam tindak balas <strong>eksotermik</strong>, jumlah kandungan tenaga bahan tindak balas adalah <strong>lebih tinggi</strong> daripada hasil tindak balas, maka haba <strong>dibebaskan ke persekitaran</strong> (suhu meningkat). Dalam tindak balas <strong>endotermik</strong>, jumlah kandungan tenaga bahan tindak balas adalah <strong>lebih rendah</strong> daripada hasil tindak balas, maka haba <strong>diserap dari persekitaran</strong> (suhu menurun).
+              <span class="bi-en">In an <strong>exothermic</strong> reaction, the total energy content of the reactants is <strong>higher</strong> than that of the products, so heat is <strong>released to the surroundings</strong> (temperature rises). In an <strong>endothermic</strong> reaction, the total energy content of the reactants is <strong>lower</strong> than that of the products, so heat is <strong>absorbed from the surroundings</strong> (temperature drops).</span>
             </div>
           </div>
         `;
@@ -766,18 +775,18 @@
       }
 
       // Kemas kini HUD suhu secara langsung
-      hudLabel.textContent = `${solid.formula} • ${state.step >= 3 ? solid.type.toUpperCase() : "AIR SULING 20 cm³"}`;
+      hudLabel.textContent = `${solid.formula} • ${state.step >= 3 ? (solid.type.toUpperCase() + " / " + solid.typeEn.toUpperCase()) : "AIR SULING / DISTILLED WATER 20 cm³"}`;
       hudTemp.textContent = `${state.currentTemp.toFixed(1)} °C`;
       const deltaNow = state.currentTemp - T_INITIAL;
       if (Math.abs(deltaNow) < 0.15) {
         hudBadge.className = "ee3d-hud-badge neutral";
-        hudBadge.textContent = state.step >= 2 ? "T_awal = 28.0 °C" : "Sedia Diukur";
+        hudBadge.textContent = state.step >= 2 ? "T_awal / init = 28.0 °C" : "Sedia / Ready";
       } else if (deltaNow > 0) {
         hudBadge.className = "ee3d-hud-badge exo";
-        hudBadge.textContent = `▲ +${deltaNow.toFixed(1)} °C (Eksotermik)`;
+        hudBadge.textContent = `▲ +${deltaNow.toFixed(1)} °C (Eksotermik / Exothermic)`;
       } else {
         hudBadge.className = "ee3d-hud-badge endo";
-        hudBadge.textContent = `▼ −${Math.abs(deltaNow).toFixed(1)} °C (Endotermik)`;
+        hudBadge.textContent = `▼ −${Math.abs(deltaNow).toFixed(1)} °C (Endotermik / Endothermic)`;
       }
 
       autoHand.update(dt);

@@ -21,83 +21,90 @@
   // Data Kation KSSM T4 Bab 6 (7 Kation Utama)
   const CATIONS = {
     Cu2: {
-      id: "Cu2", formula: "Cu²⁺", name: "Ion Kuprum(II)", salt: "CuSO₄(ak)",
-      initColor: 0x38bdf8, initOpacity: 0.56, initDesc: "Larutan biru muda",
-      naohLittle: { ppt: true, color: 0x2563eb, text: "Mendakan biru Cu(OH)₂ terbentuk" },
-      naohExcess: { dissolve: false, solColor: 0x38bdf8, text: "Mendakan biru tidak larut dalam NaOH berlebihan" },
-      nh3Little: { ppt: true, color: 0x2563eb, text: "Mendakan biru Cu(OH)₂ terbentuk" },
-      nh3Excess: { dissolve: true, solColor: 0x1d4ed8, solOpacity: 0.88, text: "Mendakan biru larut dalam NH₃ berlebihan membentuk larutan biru tua" },
+      id: "Cu2", formula: "Cu²⁺", name: "Ion Kuprum(II)", nameEn: "Copper(II) Ion", salt: "CuSO₄(ak)",
+      initColor: 0x38bdf8, initOpacity: 0.56, initDesc: "Larutan biru muda", initDescEn: "Light blue solution",
+      naohLittle: { ppt: true, color: 0x2563eb, text: "Mendakan biru Cu(OH)₂ terbentuk", textEn: "Blue precipitate of Cu(OH)₂ is formed" },
+      naohExcess: { dissolve: false, solColor: 0x38bdf8, text: "Mendakan biru tidak larut dalam NaOH berlebihan", textEn: "Blue precipitate is insoluble in excess NaOH" },
+      nh3Little: { ppt: true, color: 0x2563eb, text: "Mendakan biru Cu(OH)₂ terbentuk", textEn: "Blue precipitate of Cu(OH)₂ is formed" },
+      nh3Excess: { dissolve: true, solColor: 0x1d4ed8, solOpacity: 0.88, text: "Mendakan biru larut dalam NH₃ berlebihan membentuk larutan biru tua", textEn: "Blue precipitate dissolves in excess NH₃ to form a dark blue solution" },
       confirmReagent: "NH3",
-      confirmNote: "Mendakan biru larut dalam larutan NH₃ berlebihan membentuk larutan biru tua."
+      confirmNote: "Mendakan biru larut dalam larutan NH₃ berlebihan membentuk larutan biru tua.",
+      confirmNoteEn: "Blue precipitate dissolves in excess NH₃ solution to form a dark blue solution."
     },
     Fe2: {
-      id: "Fe2", formula: "Fe²⁺", name: "Ion Ferum(II)", salt: "FeSO₄(ak)",
-      initColor: 0x4ade80, initOpacity: 0.46, initDesc: "Larutan hijau pucat",
-      naohLittle: { ppt: true, color: 0x15803d, text: "Mendakan hijau kotor Fe(OH)₂ terbentuk" },
-      naohExcess: { dissolve: false, solColor: 0x4ade80, text: "Mendakan hijau tidak larut dalam NaOH berlebihan" },
-      nh3Little: { ppt: true, color: 0x15803d, text: "Mendakan hijau kotor Fe(OH)₂ terbentuk" },
-      nh3Excess: { dissolve: false, solColor: 0x4ade80, text: "Mendakan hijau tidak larut dalam NH₃ berlebihan" },
+      id: "Fe2", formula: "Fe²⁺", name: "Ion Ferum(II)", nameEn: "Iron(II) Ion", salt: "FeSO₄(ak)",
+      initColor: 0x4ade80, initOpacity: 0.46, initDesc: "Larutan hijau pucat", initDescEn: "Pale green solution",
+      naohLittle: { ppt: true, color: 0x15803d, text: "Mendakan hijau kotor Fe(OH)₂ terbentuk", textEn: "Dirty green precipitate of Fe(OH)₂ is formed" },
+      naohExcess: { dissolve: false, solColor: 0x4ade80, text: "Mendakan hijau tidak larut dalam NaOH berlebihan", textEn: "Green precipitate is insoluble in excess NaOH" },
+      nh3Little: { ppt: true, color: 0x15803d, text: "Mendakan hijau kotor Fe(OH)₂ terbentuk", textEn: "Dirty green precipitate of Fe(OH)₂ is formed" },
+      nh3Excess: { dissolve: false, solColor: 0x4ade80, text: "Mendakan hijau tidak larut dalam NH₃ berlebihan", textEn: "Green precipitate is insoluble in excess NH₃" },
       confirmReagent: "K3FeCN6",
-      confirmNote: "Dengan K₃[Fe(CN)₆], mendakan biru tua terbentuk (ujian pengesahan Fe²⁺)."
+      confirmNote: "Dengan K₃[Fe(CN)₆], mendakan biru tua terbentuk (ujian pengesahan Fe²⁺).",
+      confirmNoteEn: "With K₃[Fe(CN)₆], a dark blue precipitate is formed (confirmatory test for Fe²⁺)."
     },
     Fe3: {
-      id: "Fe3", formula: "Fe³⁺", name: "Ion Ferum(III)", salt: "FeCl₃(ak)",
-      initColor: 0xd97706, initOpacity: 0.54, initDesc: "Larutan kuning keperangan",
-      naohLittle: { ppt: true, color: 0x92400e, text: "Mendakan perang Fe(OH)₃ terbentuk" },
-      naohExcess: { dissolve: false, solColor: 0xd97706, text: "Mendakan perang tidak larut dalam NaOH berlebihan" },
-      nh3Little: { ppt: true, color: 0x92400e, text: "Mendakan perang Fe(OH)₃ terbentuk" },
-      nh3Excess: { dissolve: false, solColor: 0xd97706, text: "Mendakan perang tidak larut dalam NH₃ berlebihan" },
+      id: "Fe3", formula: "Fe³⁺", name: "Ion Ferum(III)", nameEn: "Iron(III) Ion", salt: "FeCl₃(ak)",
+      initColor: 0xd97706, initOpacity: 0.54, initDesc: "Larutan kuning keperangan", initDescEn: "Brownish-yellow solution",
+      naohLittle: { ppt: true, color: 0x92400e, text: "Mendakan perang Fe(OH)₃ terbentuk", textEn: "Brown precipitate of Fe(OH)₃ is formed" },
+      naohExcess: { dissolve: false, solColor: 0xd97706, text: "Mendakan perang tidak larut dalam NaOH berlebihan", textEn: "Brown precipitate is insoluble in excess NaOH" },
+      nh3Little: { ppt: true, color: 0x92400e, text: "Mendakan perang Fe(OH)₃ terbentuk", textEn: "Brown precipitate of Fe(OH)₃ is formed" },
+      nh3Excess: { dissolve: false, solColor: 0xd97706, text: "Mendakan perang tidak larut dalam NH₃ berlebihan", textEn: "Brown precipitate is insoluble in excess NH₃" },
       confirmReagent: "KSCN",
-      confirmNote: "Dengan larutan KSCN, larutan merah darah terbentuk (atau biru tua dengan K₄[Fe(CN)₆])."
+      confirmNote: "Dengan larutan KSCN, larutan merah darah terbentuk (atau biru tua dengan K₄[Fe(CN)₆]).",
+      confirmNoteEn: "With KSCN solution, a blood-red solution is formed (or dark blue with K₄[Fe(CN)₆])."
     },
     Pb2: {
-      id: "Pb2", formula: "Pb²⁺", name: "Ion Plumbum(II)", salt: "Pb(NO₃)₂(ak)",
-      initColor: 0xe0f2fe, initOpacity: 0.34, initDesc: "Larutan tidak berwarna",
-      naohLittle: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Pb(OH)₂ terbentuk" },
-      naohExcess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Mendakan putih larut dalam NaOH berlebihan membentuk larutan tidak berwarna" },
-      nh3Little: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Pb(OH)₂ terbentuk" },
-      nh3Excess: { dissolve: false, solColor: 0xe0f2fe, text: "Mendakan putih tidak larut dalam NH₃ berlebihan" },
+      id: "Pb2", formula: "Pb²⁺", name: "Ion Plumbum(II)", nameEn: "Lead(II) Ion", salt: "Pb(NO₃)₂(ak)",
+      initColor: 0xe0f2fe, initOpacity: 0.34, initDesc: "Larutan tidak berwarna", initDescEn: "Colourless solution",
+      naohLittle: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Pb(OH)₂ terbentuk", textEn: "White precipitate of Pb(OH)₂ is formed" },
+      naohExcess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Mendakan putih larut dalam NaOH berlebihan membentuk larutan tidak berwarna", textEn: "White precipitate dissolves in excess NaOH to form a colourless solution" },
+      nh3Little: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Pb(OH)₂ terbentuk", textEn: "White precipitate of Pb(OH)₂ is formed" },
+      nh3Excess: { dissolve: false, solColor: 0xe0f2fe, text: "Mendakan putih tidak larut dalam NH₃ berlebihan", textEn: "White precipitate is insoluble in excess NH₃" },
       confirmReagent: "KI",
-      confirmNote: "Dengan larutan KI, mendakan kuning PbI₂ terbentuk; larut apabila dipanaskan dan membentuk hablur kuning berkilau (hujan emas) apabila disejukkan."
+      confirmNote: "Dengan larutan KI, mendakan kuning PbI₂ terbentuk; larut apabila dipanaskan dan membentuk hablur kuning berkilau (hujan emas) apabila disejukkan.",
+      confirmNoteEn: "With KI solution, a yellow precipitate of PbI₂ is formed; dissolves on heating and forms shiny yellow crystals (golden rain) upon cooling."
     },
     Zn2: {
-      id: "Zn2", formula: "Zn²⁺", name: "Ion Zink", salt: "ZnSO₄(ak)",
-      initColor: 0xe0f2fe, initOpacity: 0.34, initDesc: "Larutan tidak berwarna",
-      naohLittle: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Zn(OH)₂ terbentuk" },
-      naohExcess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Mendakan putih larut dalam NaOH berlebihan membentuk larutan tidak berwarna" },
-      nh3Little: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Zn(OH)₂ terbentuk" },
-      nh3Excess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Mendakan putih larut dalam NH₃ berlebihan membentuk larutan tidak berwarna" },
+      id: "Zn2", formula: "Zn²⁺", name: "Ion Zink", nameEn: "Zinc Ion", salt: "ZnSO₄(ak)",
+      initColor: 0xe0f2fe, initOpacity: 0.34, initDesc: "Larutan tidak berwarna", initDescEn: "Colourless solution",
+      naohLittle: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Zn(OH)₂ terbentuk", textEn: "White precipitate of Zn(OH)₂ is formed" },
+      naohExcess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Mendakan putih larut dalam NaOH berlebihan membentuk larutan tidak berwarna", textEn: "White precipitate dissolves in excess NaOH to form a colourless solution" },
+      nh3Little: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Zn(OH)₂ terbentuk", textEn: "White precipitate of Zn(OH)₂ is formed" },
+      nh3Excess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Mendakan putih larut dalam NH₃ berlebihan membentuk larutan tidak berwarna", textEn: "White precipitate dissolves in excess NH₃ to form a colourless solution" },
       confirmReagent: "NH3",
-      confirmNote: "Satu-satunya kation mendakan putih yang larut dalam kedua-dua NaOH berlebihan DAN NH₃ berlebihan."
+      confirmNote: "Satu-satunya kation mendakan putih yang larut dalam kedua-dua NaOH berlebihan DAN NH₃ berlebihan.",
+      confirmNoteEn: "The only white-precipitate cation that dissolves in both excess NaOH AND excess NH₃."
     },
     Al3: {
-      id: "Al3", formula: "Al³⁺", name: "Ion Aluminium", salt: "Al(NO₃)₃(ak)",
-      initColor: 0xe0f2fe, initOpacity: 0.34, initDesc: "Larutan tidak berwarna",
-      naohLittle: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Al(OH)₃ terbentuk" },
-      naohExcess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Mendakan putih larut dalam NaOH berlebihan membentuk larutan tidak berwarna" },
-      nh3Little: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Al(OH)₃ terbentuk" },
-      nh3Excess: { dissolve: false, solColor: 0xe0f2fe, text: "Mendakan putih tidak larut dalam NH₃ berlebihan" },
+      id: "Al3", formula: "Al³⁺", name: "Ion Aluminium", nameEn: "Aluminium Ion", salt: "Al(NO₃)₃(ak)",
+      initColor: 0xe0f2fe, initOpacity: 0.34, initDesc: "Larutan tidak berwarna", initDescEn: "Colourless solution",
+      naohLittle: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Al(OH)₃ terbentuk", textEn: "White precipitate of Al(OH)₃ is formed" },
+      naohExcess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Mendakan putih larut dalam NaOH berlebihan membentuk larutan tidak berwarna", textEn: "White precipitate dissolves in excess NaOH to form a colourless solution" },
+      nh3Little: { ppt: true, color: 0xf8fafc, text: "Mendakan putih Al(OH)₃ terbentuk", textEn: "White precipitate of Al(OH)₃ is formed" },
+      nh3Excess: { dissolve: false, solColor: 0xe0f2fe, text: "Mendakan putih tidak larut dalam NH₃ berlebihan", textEn: "White precipitate is insoluble in excess NH₃" },
       confirmReagent: "KI",
-      confirmNote: "Larut dalam NaOH berlebihan, tidak larut dalam NH₃ berlebihan, dan TIADA mendakan kuning dengan larutan KI (membezakannya daripada Pb²⁺)."
+      confirmNote: "Larut dalam NaOH berlebihan, tidak larut dalam NH₃ berlebihan, dan TIADA mendakan kuning dengan larutan KI (membezakannya daripada Pb²⁺).",
+      confirmNoteEn: "Dissolves in excess NaOH, insoluble in excess NH₃, and NO yellow precipitate with KI solution (distinguishes it from Pb²⁺)."
     },
     NH4: {
-      id: "NH4", formula: "NH₄⁺", name: "Ion Ammonium", salt: "NH₄Cl(ak)",
-      initColor: 0xe0f2fe, initOpacity: 0.34, initDesc: "Larutan tidak berwarna",
-      naohLittle: { ppt: false, color: 0xe0f2fe, text: "Tiada mendakan terbentuk. Panaskan campuran untuk membebaskan gas NH₃." },
-      naohExcess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Kekal larutan tidak berwarna. Apabila dipanaskan, gas NH₃ berbau sengit menukarkan litmus merah lembap kepada biru." },
-      nh3Little: { ppt: false, color: 0xe0f2fe, text: "Tiada perubahan / tiada mendakan terbentuk." },
-      nh3Excess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Tiada perubahan (larutan tidak berwarna)." },
+      id: "NH4", formula: "NH₄⁺", name: "Ion Ammonium", nameEn: "Ammonium Ion", salt: "NH₄Cl(ak)",
+      initColor: 0xe0f2fe, initOpacity: 0.34, initDesc: "Larutan tidak berwarna", initDescEn: "Colourless solution",
+      naohLittle: { ppt: false, color: 0xe0f2fe, text: "Tiada mendakan terbentuk. Panaskan campuran untuk membebaskan gas NH₃.", textEn: "No precipitate formed. Heat the mixture to release NH₃ gas." },
+      naohExcess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Kekal larutan tidak berwarna. Apabila dipanaskan, gas NH₃ berbau sengit menukarkan litmus merah lembap kepada biru.", textEn: "Remains a colourless solution. When heated, pungent NH₃ gas turns moist red litmus paper blue." },
+      nh3Little: { ppt: false, color: 0xe0f2fe, text: "Tiada perubahan / tiada mendakan terbentuk.", textEn: "No change / no precipitate formed." },
+      nh3Excess: { dissolve: true, solColor: 0xe0f2fe, solOpacity: 0.36, text: "Tiada perubahan (larutan tidak berwarna).", textEn: "No change (colourless solution)." },
       confirmReagent: "Nessler",
-      confirmNote: "Dengan Reagen Nessler, mendakan perang terbentuk; apabila dipanaskan dengan NaOH, gas NH₃ menukarkan kertas litmus merah lembap kepada biru."
+      confirmNote: "Dengan Reagen Nessler, mendakan perang terbentuk; apabila dipanaskan dengan NaOH, gas NH₃ menukarkan kertas litmus merah lembap kepada biru.",
+      confirmNoteEn: "With Nessler's Reagent, a brown precipitate is formed; when heated with NaOH, NH₃ gas turns moist red litmus paper blue."
     }
   };
 
   const CONFIRM_REAGENTS = {
-    KI: { id: "KI", label: "Larutan KI", full: "Kalium Iodida (KI)" },
-    K3FeCN6: { id: "K3FeCN6", label: "K₃[Fe(CN)₆]", full: "Kalium Heksasianoferat(III)" },
-    K4FeCN6: { id: "K4FeCN6", label: "K₄[Fe(CN)₆]", full: "Kalium Heksasianoferat(II)" },
-    KSCN: { id: "KSCN", label: "Larutan KSCN", full: "Kalium Tiosianat (KSCN)" },
-    Nessler: { id: "Nessler", label: "Reagen Nessler", full: "Reagen Nessler" }
+    KI: { id: "KI", label: "Larutan KI", labelEn: "KI Solution", full: "Kalium Iodida (KI)", fullEn: "Potassium Iodide (KI)" },
+    K3FeCN6: { id: "K3FeCN6", label: "K₃[Fe(CN)₆]", labelEn: "K₃[Fe(CN)₆]", full: "Kalium Heksasianoferat(III)", fullEn: "Potassium Hexacyanoferrate(III)" },
+    K4FeCN6: { id: "K4FeCN6", label: "K₄[Fe(CN)₆]", labelEn: "K₄[Fe(CN)₆]", full: "Kalium Heksasianoferat(II)", fullEn: "Potassium Hexacyanoferrate(II)" },
+    KSCN: { id: "KSCN", label: "Larutan KSCN", labelEn: "KSCN Solution", full: "Kalium Tiosianat (KSCN)", fullEn: "Potassium Thiocyanate (KSCN)" },
+    Nessler: { id: "Nessler", label: "Reagen Nessler", labelEn: "Nessler's Reagent", full: "Reagen Nessler", fullEn: "Nessler's Reagent" }
   };
 
   // Hasil Ujian Pengesahan Spesifik (Langkah 4)
@@ -106,94 +113,112 @@
       return {
         positive: true, ppt: true, pptColor: 0xfacc15, solColor: 0xfef08a, solOpacity: 0.52, goldenRain: true,
         obs: "Mendakan kuning PbI₂ terbentuk! (Klik Panaskan & Sejukkan untuk uji hablur hujan emas)",
-        inf: "Kehadiran ion Pb²⁺ disahkan (Pb²⁺ + 2I⁻ → PbI₂)."
+        obsEn: "Yellow precipitate of PbI₂ is formed! (Click Heat & Cool to test golden rain crystals)",
+        inf: "Kehadiran ion Pb²⁺ disahkan (Pb²⁺ + 2I⁻ → PbI₂).",
+        infEn: "Presence of Pb²⁺ ions confirmed (Pb²⁺ + 2I⁻ → PbI₂)."
       };
     }
     if (cationId === "Fe2" && reagentId === "K3FeCN6") {
       return {
         positive: true, ppt: true, pptColor: 0x1e3a8a, solColor: 0x1d4ed8, solOpacity: 0.72,
         obs: "Mendakan biru tua terbentuk serta-merta!",
-        inf: "Kehadiran ion Fe²⁺ disahkan dengan K₃[Fe(CN)₆]."
+        obsEn: "Dark blue precipitate is formed immediately!",
+        inf: "Kehadiran ion Fe²⁺ disahkan dengan K₃[Fe(CN)₆].",
+        infEn: "Presence of Fe²⁺ ions confirmed with K₃[Fe(CN)₆]."
       };
     }
     if (cationId === "Fe2" && reagentId === "K4FeCN6") {
       return {
         positive: true, ppt: true, pptColor: 0x93c5fd, solColor: 0xbae6fd, solOpacity: 0.58,
         obs: "Mendakan biru muda terbentuk.",
-        inf: "Menunjukkan kehadiran ion Fe²⁺ (biru muda dengan K₄[Fe(CN)₆])."
+        obsEn: "Light blue precipitate is formed.",
+        inf: "Menunjukkan kehadiran ion Fe²⁺ (biru muda dengan K₄[Fe(CN)₆]).",
+        infEn: "Indicates presence of Fe²⁺ ions (light blue with K₄[Fe(CN)₆])."
       };
     }
     if (cationId === "Fe3" && reagentId === "K4FeCN6") {
       return {
         positive: true, ppt: true, pptColor: 0x1e3a8a, solColor: 0x1d4ed8, solOpacity: 0.78,
         obs: "Mendakan biru tua (Biru Prusia) terbentuk!",
-        inf: "Kehadiran ion Fe³⁺ disahkan dengan K₄[Fe(CN)₆]."
+        obsEn: "Dark blue precipitate (Prussian Blue) is formed!",
+        inf: "Kehadiran ion Fe³⁺ disahkan dengan K₄[Fe(CN)₆].",
+        infEn: "Presence of Fe³⁺ ions confirmed with K₄[Fe(CN)₆]."
       };
     }
     if (cationId === "Fe3" && reagentId === "KSCN") {
       return {
         positive: true, ppt: false, solColor: 0x991b1b, solOpacity: 0.88,
         obs: "Larutan merah darah pekat terbentuk!",
-        inf: "Kehadiran ion Fe³⁺ disahkan dengan larutan KSCN."
+        obsEn: "Deep blood-red solution is formed!",
+        inf: "Kehadiran ion Fe³⁺ disahkan dengan larutan KSCN.",
+        infEn: "Presence of Fe³⁺ ions confirmed with KSCN solution."
       };
     }
     if (cationId === "Fe3" && reagentId === "K3FeCN6") {
       return {
         positive: false, ppt: false, solColor: 0x92400e, solOpacity: 0.62,
         obs: "Larutan perang kehijauan terbentuk (tiada mendakan biru tua).",
-        inf: "Ion Fe²⁺ tidak hadir; konsisten dengan ion Fe³⁺."
+        obsEn: "Greenish-brown solution is formed (no dark blue precipitate).",
+        inf: "Ion Fe²⁺ tidak hadir; konsisten dengan ion Fe³⁺.",
+        infEn: "Fe²⁺ ions absent; consistent with Fe³⁺ ions."
       };
     }
     if (cationId === "NH4" && reagentId === "Nessler") {
       return {
         positive: true, ppt: true, pptColor: 0x9a3412, solColor: 0xd97706, solOpacity: 0.65,
         obs: "Mendakan perang terbentuk dengan Reagen Nessler!",
-        inf: "Kehadiran ion ammonium, NH₄⁺ disahkan."
+        obsEn: "Brown precipitate is formed with Nessler's Reagent!",
+        inf: "Kehadiran ion ammonium, NH₄⁺ disahkan.",
+        infEn: "Presence of ammonium ions, NH₄⁺ confirmed."
       };
     }
     if (cationId === "Al3" && reagentId === "KI") {
       return {
         positive: false, ppt: false, solColor: 0xe0f2fe, solOpacity: 0.36,
         obs: "Tiada perubahan / tiada mendakan kuning terbentuk.",
-        inf: "Ion Pb²⁺ tidak hadir; mengesahkan kehadiran ion Al³⁺."
+        obsEn: "No change / no yellow precipitate formed.",
+        inf: "Ion Pb²⁺ tidak hadir; mengesahkan kehadiran ion Al³⁺.",
+        infEn: "Pb²⁺ ions absent; confirms the presence of Al³⁺ ions."
       };
     }
     return {
       positive: false, ppt: false, solColor: CATIONS[cationId].initColor, solOpacity: CATIONS[cationId].initOpacity,
       obs: `Tiada tindak balas pengesahan positif dengan ${CONFIRM_REAGENTS[reagentId].label}.`,
-      inf: `Cuba reagen pengesahan yang khusus untuk ${CATIONS[cationId].formula}.`
+      obsEn: `No positive confirmatory reaction with ${CONFIRM_REAGENTS[reagentId].labelEn}.`,
+      inf: `Cuba reagen pengesahan yang khusus untuk ${CATIONS[cationId].formula}.`,
+      infEn: `Try the specific confirmatory reagent for ${CATIONS[cationId].formula}.`
     };
   }
 
   // Data Anion KSSM T4 Bab 6 (4 Anion Utama — SP 6.11.1 Eksperimen 6.9)
   const ANIONS = {
     CO3: {
-      id: "CO3", formula: "CO₃²⁻", name: "Ion Karbonat", salt: "Na₂CO₃(ak)",
+      id: "CO3", formula: "CO₃²⁻", name: "Ion Karbonat", nameEn: "Carbonate Ion", salt: "Na₂CO₃(ak)",
       steps: [
-        { btn: "1. Tambah 2 cm³ Asid Hidroklorik (HCl 2.0 M)", obs: "Pembuakan gas tidak berwarna berlaku dengan cergas!", inf: "Gas CO₂ dibebaskan (CO₃²⁻ + 2H⁺ → H₂O + CO₂)." },
-        { btn: "2. Alirkan Gas ke dalam Air Kapur", obs: "Air kapur di tabung uji sebelah bertukar menjadi keruh!", inf: "Gas CO₂ disahkan → Kehadiran ion karbonat, CO₃²⁻ disahkan." }
+        { btn: "1. Tambah 2 cm³ Asid Hidroklorik (HCl 2.0 M)", btnEn: "1. Add 2 cm³ Hydrochloric Acid (2.0 M HCl)", obs: "Pembuakan gas tidak berwarna berlaku dengan cergas!", obsEn: "Effervescence of a colourless gas occurs vigorously!", inf: "Gas CO₂ dibebaskan (CO₃²⁻ + 2H⁺ → H₂O + CO₂).", infEn: "CO₂ gas is released (CO₃²⁻ + 2H⁺ → H₂O + CO₂)." },
+        { btn: "2. Alirkan Gas ke dalam Air Kapur", btnEn: "2. Bubble Gas into Limewater", obs: "Air kapur di tabung uji sebelah bertukar menjadi keruh!", obsEn: "Limewater in the adjacent test tube turns chalky/cloudy!", inf: "Gas CO₂ disahkan → Kehadiran ion karbonat, CO₃²⁻ disahkan.", infEn: "CO₂ gas confirmed → Presence of carbonate ions, CO₃²⁻ confirmed." }
       ]
     },
     Cl: {
-      id: "Cl", formula: "Cl⁻", name: "Ion Klorida", salt: "NaCl(ak)",
+      id: "Cl", formula: "Cl⁻", name: "Ion Klorida", nameEn: "Chloride Ion", salt: "NaCl(ak)",
       steps: [
-        { btn: "1. Tambah 2 cm³ Asid Nitrik (HNO₃ 2.0 M)", obs: "Larutan kekal jernih (mengelakkan gangguan ion CO₃²⁻).", inf: "Larutan diasidkan dengan HNO₃ 2.0 mol dm⁻³." },
-        { btn: "2. Tambah 2 cm³ Larutan AgNO₃ 0.1 M", obs: "Mendakan putih tebal AgCl terbentuk!", inf: "Kehadiran ion klorida, Cl⁻ disahkan (Ag⁺ + Cl⁻ → AgCl)." }
+        { btn: "1. Tambah 2 cm³ Asid Nitrik (HNO₃ 2.0 M)", btnEn: "1. Add 2 cm³ Nitric Acid (2.0 M HNO₃)", obs: "Larutan kekal jernih (mengelakkan gangguan ion CO₃²⁻).", obsEn: "Solution remains clear (prevents interference from CO₃²⁻ ions).", inf: "Larutan diasidkan dengan HNO₃ 2.0 mol dm⁻³.", infEn: "Solution is acidified with 2.0 mol dm⁻³ HNO₃." },
+        { btn: "2. Tambah 2 cm³ Larutan AgNO₃ 0.1 M", btnEn: "2. Add 2 cm³ 0.1 M AgNO₃ Solution", obs: "Mendakan putih tebal AgCl terbentuk!", obsEn: "Thick white precipitate of AgCl is formed!", inf: "Kehadiran ion klorida, Cl⁻ disahkan (Ag⁺ + Cl⁻ → AgCl).", infEn: "Presence of chloride ions, Cl⁻ confirmed (Ag⁺ + Cl⁻ → AgCl)." }
       ]
     },
     SO4: {
-      id: "SO4", formula: "SO₄²⁻", name: "Ion Sulfat", salt: "Na₂SO₄(ak)",
+      id: "SO4", formula: "SO₄²⁻", name: "Ion Sulfat", nameEn: "Sulphate Ion", salt: "Na₂SO₄(ak)",
       steps: [
-        { btn: "1. Tambah 2 cm³ Asid Hidroklorik (HCl 2.0 M)", obs: "Larutan kekal jernih (menyingkirkan gangguan ion CO₃²⁻).", inf: "Larutan diasidkan dengan HCl 2.0 mol dm⁻³." },
-        { btn: "2. Tambah 2 cm³ Larutan BaCl₂ 1.0 M", obs: "Mendakan putih tebal BaSO₄ terbentuk!", inf: "Kehadiran ion sulfat, SO₄²⁻ disahkan (Ba²⁺ + SO₄²⁻ → BaSO₄)." }
+        { btn: "1. Tambah 2 cm³ Asid Hidroklorik (HCl 2.0 M)", btnEn: "1. Add 2 cm³ Hydrochloric Acid (2.0 M HCl)", obs: "Larutan kekal jernih (menyingkirkan gangguan ion CO₃²⁻).", obsEn: "Solution remains clear (eliminates interference from CO₃²⁻ ions).", inf: "Larutan diasidkan dengan HCl 2.0 mol dm⁻³.", infEn: "Solution is acidified with 2.0 mol dm⁻³ HCl." },
+        { btn: "2. Tambah 2 cm³ Larutan BaCl₂ 1.0 M", btnEn: "2. Add 2 cm³ 1.0 M BaCl₂ Solution", obs: "Mendakan putih tebal BaSO₄ terbentuk!", obsEn: "Thick white precipitate of BaSO₄ is formed!", inf: "Kehadiran ion sulfat, SO₄²⁻ disahkan (Ba²⁺ + SO₄²⁻ → BaSO₄).", infEn: "Presence of sulphate ions, SO₄²⁻ confirmed (Ba²⁺ + SO₄²⁻ → BaSO₄)." }
       ]
     },
     NO3: {
-      id: "NO3", formula: "NO₃⁻", name: "Ion Nitrat", salt: "NaNO₃(ak)",
+      id: "NO3", formula: "NO₃⁻", name: "Ion Nitrat", nameEn: "Nitrate Ion", salt: "NaNO₃(ak)",
       steps: [
-        { btn: "1. Tambah 2 cm³ Asid Sulfurik (H₂SO₄ 1.0 M)", obs: "Larutan kekal tidak berwarna.", inf: "Larutan diasidkan dengan H₂SO₄ 1.0 mol dm⁻³." },
-        { btn: "2. Tambah 2 cm³ Larutan FeSO₄ 1.0 M & Goncang", obs: "Larutan bertukar hijau sangat pucat & digoncang sekata.", inf: "Ion Fe²⁺ ditambah untuk persediaan Ujian Cincin Perang." },
-        { btn: "3. Condongkan Tabung & Titis H₂SO₄ Pekat Perlahan-lahan", obs: "Cincin perang terbentuk dengan jelas di antara dua lapisan cecair!", inf: "Kehadiran ion nitrat, NO₃⁻ disahkan melalui Ujian Cincin Perang." }
+        { btn: "1. Tambah 2 cm³ Asid Sulfurik (H₂SO₄ 1.0 M)", btnEn: "1. Add 2 cm³ Sulphuric Acid (1.0 M H₂SO₄)", obs: "Larutan kekal tidak berwarna.", obsEn: "Solution remains colourless.", inf: "Larutan diasidkan dengan H₂SO₄ 1.0 mol dm⁻³.", infEn: "Solution is acidified with 1.0 mol dm⁻³ H₂SO₄." },
+        { btn: "2. Tambah 2 cm³ Larutan FeSO₄ 1.0 M & Goncang", btnEn: "2. Add 2 cm³ 1.0 M FeSO₄ Solution & Shake", obs: "Larutan bertukar hijau sangat pucat & digoncang sekata.", obsEn: "Solution turns very pale green & is shaken evenly.", inf: "Ion Fe²⁺ ditambah untuk persediaan Ujian Cincin Perang.", infEn: "Fe²⁺ ions are added in preparation for the Brown Ring Test." },
+        { btn: "3. Condongkan Tabung & Titis H₂SO₄ Pekat Perlahan-lahan", btnEn: "3. Tilt Tube & Add Concentrated H₂SO₄ Slowly", obs: "Cincin perang terbentuk dengan jelas di antara dua lapisan cecair!", obsEn: "A brown ring is clearly formed between the two liquid layers!", inf: "Kehadiran ion nitrat, NO₃⁻ disahkan melalui Ujian Cincin Perang.", infEn: "Presence of nitrate ions, NO₃⁻ confirmed via the Brown Ring Test." }
       ]
     }
   };
@@ -305,7 +330,7 @@
   function mountQualitativeAnalysisLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="q3d-shell"><div class="q3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui. Sila muat semula halaman (Ctrl+F5).</div></div>`;
+      container.innerHTML = `<div class="q3d-shell"><div class="q3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui. Sila muat semula halaman (Ctrl+F5).<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found. Please reload the page (Ctrl+F5).</span></div></div>`;
       return () => {};
     }
 
@@ -352,30 +377,30 @@
         <div class="q3d-header">
           <div>
             <div class="q3d-badges">
-              <span class="q3d-pill">Eksperimen Wajib T4 Bab 6 • 3D (SP 6.11.1)</span>
-              <span id="q3ModePill" class="q3d-pill" style="background:rgba(56,189,248,0.16);border-color:rgba(56,189,248,0.45);color:#bae6fd;">Bahagian A: Ujian Kation</span>
+              <span class="q3d-pill">Eksperimen Wajib T4 Bab 6 • 3D (SP 6.11.1) <em class="bi-en-inline">Compulsory Exp F4 Ch 6 (LS 6.11.1)</em></span>
+              <span id="q3ModePill" class="q3d-pill" style="background:rgba(56,189,248,0.16);border-color:rgba(56,189,248,0.45);color:#bae6fd;">Bahagian A: Ujian Kation <em class="bi-en-inline">Part A: Cation Tests</em></span>
             </div>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Analisis Kualitatif Garam: Ujian Pengesahan Kation &amp; Anion</h3>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Analisis Kualitatif Garam: Ujian Pengesahan Kation &amp; Anion<span class="bi-en">Qualitative Analysis of Salts: Confirmatory Tests for Cations &amp; Anions</span></h3>
           </div>
           <div class="q3d-cam-bar">
-            <button type="button" class="q3d-cam-btn active" data-cam="rack">🧪 Zum Rak Tabung Uji</button>
-            <button type="button" class="q3d-cam-btn" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="q3d-cam-btn" data-cam="burner">🔥 Zum Penunu Bunsen</button>
+            <button type="button" class="q3d-cam-btn active" data-cam="rack">🧪 Zum Rak Tabung Uji <em class="bi-en-inline">Test Tube Rack</em></button>
+            <button type="button" class="q3d-cam-btn" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="q3d-cam-btn" data-cam="burner">🔥 Zum Penunu Bunsen <em class="bi-en-inline">Bunsen Burner</em></button>
           </div>
         </div>
 
         <div class="q3d-mode-bar">
-          <button type="button" id="q3ModeCation" class="q3d-mode-btn active">⚗️ Bahagian A: Ujian Kation (7 Kation + Pengesahan)</button>
-          <button type="button" id="q3ModeAnion" class="q3d-mode-btn">🧪 Bahagian B: Ujian Anion (CO₃²⁻, Cl⁻, SO₄²⁻, NO₃⁻)</button>
+          <button type="button" id="q3ModeCation" class="q3d-mode-btn active">⚗️ Bahagian A: Ujian Kation (7 Kation + Pengesahan)<span class="bi-en">Part A: Cation Tests (7 Cations + Confirmatory)</span></button>
+          <button type="button" id="q3ModeAnion" class="q3d-mode-btn">🧪 Bahagian B: Ujian Anion (CO₃²⁻, Cl⁻, SO₄²⁻, NO₃⁻)<span class="bi-en">Part B: Anion Tests (CO₃²⁻, Cl⁻, SO₄²⁻, NO₃⁻)</span></button>
         </div>
 
         <div class="q3d-grid">
           <div class="q3d-stage" id="q3StageWrap">
             <div class="q3d-hud">
-              <div class="q3d-hud-k" id="q3HudK">SAMPEL AKTIF</div>
+              <div class="q3d-hud-k" id="q3HudK">SAMPEL AKTIF / ACTIVE SAMPLE</div>
               <div class="q3d-hud-v" id="q3HudV">Cu²⁺ • CuSO₄(ak)</div>
             </div>
-            <div class="q3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik penitis dalam ruang 3D atau guna panel prosedur</div>
+            <div class="q3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik penitis dalam ruang 3D atau guna panel prosedur <em class="bi-en-inline">Drag to orbit • Scroll/Pinch to zoom • Click dropper in 3D or use procedure panel</em></div>
           </div>
 
           <div class="q3d-panel">
@@ -387,16 +412,16 @@
 
         <div class="q3d-log-wrap">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-            <h4 style="margin:0;font-size:0.9rem;color:#fde68a;">📋 Jadual Pemerhatian &amp; Inferens (Analisis Kualitatif KSSM)</h4>
-            <button type="button" id="q3ClearLogBtn" class="q3d-btn q3d-btn-ghost">🗑️ Kosongkan Rekod</button>
+            <h4 style="margin:0;font-size:0.9rem;color:#fde68a;">📋 Jadual Pemerhatian &amp; Inferens (Analisis Kualitatif KSSM)<span class="bi-en">Observation &amp; Inference Table (KSSM Qualitative Analysis)</span></h4>
+            <button type="button" id="q3ClearLogBtn" class="q3d-btn q3d-btn-ghost">🗑️ Kosongkan Rekod <em class="bi-en-inline">Clear Log</em></button>
           </div>
           <table class="q3d-table">
             <thead>
               <tr>
-                <th style="width:18%;">Sampel</th>
-                <th style="width:24%;">Ujian / Reagen</th>
-                <th style="width:30%;">Pemerhatian</th>
-                <th style="width:28%;">Inferens</th>
+                <th style="width:18%;">Sampel <em class="bi-en-inline">Sample</em></th>
+                <th style="width:24%;">Ujian / Reagen <em class="bi-en-inline">Test / Reagent</em></th>
+                <th style="width:30%;">Pemerhatian <em class="bi-en-inline">Observation</em></th>
+                <th style="width:28%;">Inferens <em class="bi-en-inline">Inference</em></th>
               </tr>
             </thead>
             <tbody id="q3LogBody"></tbody>
@@ -690,7 +715,7 @@
     scene.add(burner.group);
 
     // 8. Papan Label 3D Jelas untuk Semua Tabung Uji & Stesen
-    const refTubeSign = APP.createLabelSign("Kawalan Asal", "CuSO₄(ak) • 2 cm³", {
+    const refTubeSign = APP.createLabelSign("Kawalan / Control", "CuSO₄(ak) • 2 cm³", {
       width: 0.78,
       height: 0.30,
       borderColor: "#94a3b8"
@@ -699,7 +724,7 @@
     refTubeSign.mesh.rotation.x = -0.42;
     scene.add(refTubeSign.mesh);
 
-    const mainTubeSign = APP.createLabelSign("Tabung Ujian", "Cu²⁺ • 2 cm³", {
+    const mainTubeSign = APP.createLabelSign("Tabung Uji / Test Tube", "Cu²⁺ • 2 cm³", {
       width: 0.84,
       height: 0.30,
       borderColor: "#38bdf8"
@@ -708,7 +733,7 @@
     mainTubeSign.mesh.rotation.x = -0.42;
     scene.add(mainTubeSign.mesh);
 
-    const limeTubeSign = APP.createLabelSign("Air Kapur", "Ca(OH)₂(ak)", {
+    const limeTubeSign = APP.createLabelSign("Air Kapur / Limewater", "Ca(OH)₂(ak)", {
       width: 0.78,
       height: 0.30,
       borderColor: "#a7f3d0"
@@ -717,7 +742,7 @@
     limeTubeSign.mesh.rotation.x = -0.42;
     scene.add(limeTubeSign.mesh);
 
-    const dropperSign = APP.createLabelSign("Botol Penitis", "NaOH 2.0 M", {
+    const dropperSign = APP.createLabelSign("Penitis / Dropper", "NaOH 2.0 M", {
       width: 1.05,
       height: 0.34,
       borderColor: "#facc15"
@@ -726,7 +751,7 @@
     dropperSign.mesh.rotation.x = -0.42;
     scene.add(dropperSign.mesh);
 
-    const burnerSign = APP.createLabelSign("Penunu Bunsen", "Pemanasan & Ujian Gas", {
+    const burnerSign = APP.createLabelSign("Penunu Bunsen / Burner", "Haba & Gas / Heat & Gas", {
       width: 1.18,
       height: 0.34,
       borderColor: "#f97316"
@@ -788,7 +813,7 @@
 
     function renderLogs() {
       if (!state.logs.length) {
-        logBody.innerHTML = `<tr><td colspan="4" style="text-align:center;color:#94a3b8;padding:12px;">Belum ada ujian direkodkan. Jalankan langkah pertama untuk mula merekod pemerhatian &amp; inferens.</td></tr>`;
+        logBody.innerHTML = `<tr><td colspan="4" style="text-align:center;color:#94a3b8;padding:12px;">Belum ada ujian direkodkan. Jalankan langkah pertama untuk mula merekod pemerhatian &amp; inferens.<span class="bi-en">No tests recorded yet. Run the first step to start recording observations &amp; inferences.</span></td></tr>`;
         return;
       }
       logBody.innerHTML = state.logs
@@ -829,7 +854,7 @@
       litmusAnimT = 0;
       litmusStrip.position.set(0.85, 2.34, 0.06);
       litmus.setOriginalColor("red");
-      litmus.setTag("LITMUS MERAH", "#f87171");
+      litmus.setTag("LITMUS MERAH / RED", "#f87171");
       state.heatedNH4 = false;
       state.confirmDone = false;
       state.goldenRainState = "none";
@@ -851,18 +876,20 @@
       const isCat = state.mode === "cation";
       container.querySelector("#q3ModeCation").classList.toggle("active", isCat);
       container.querySelector("#q3ModeAnion").classList.toggle("active", !isCat);
-      modePill.textContent = isCat ? "Bahagian A: Ujian Kation" : "Bahagian B: Ujian Anion";
+      modePill.innerHTML = isCat
+        ? `Bahagian A: Ujian Kation <em class="bi-en-inline">Part A: Cation Tests</em>`
+        : `Bahagian B: Ujian Anion <em class="bi-en-inline">Part B: Anion Tests</em>`;
 
       if (isCat) {
         const c = CATIONS[activeCationKey()];
-        hudK.textContent = state.mysteryMode ? "SAMPEL MISTERI X" : "SAMPEL KATION AKTIF";
+        hudK.textContent = state.mysteryMode ? "SAMPEL MISTERI X / MYSTERY X" : "SAMPEL KATION / CATION SAMPLE";
         hudV.textContent = state.mysteryMode
-          ? (state.mysteryGuessed === state.mysteryTarget ? `✓ Misteri X = ${c.formula}` : `Misteri X (${c.initDesc})`)
+          ? (state.mysteryGuessed === state.mysteryTarget ? `✓ Misteri / Mystery X = ${c.formula}` : `Misteri / Mystery X (${c.initDesc} / ${c.initDescEn})`)
           : `${c.formula} • ${c.salt}`;
-        refTubeSign.setText("Kawalan Asal", state.mysteryMode ? "Misteri X (2 cm³)" : `${c.salt}`, "#94a3b8");
-        mainTubeSign.setText("Tabung Ujian", state.mysteryMode ? "Misteri X (2 cm³)" : `${c.formula} • 2 cm³`, "#38bdf8");
+        refTubeSign.setText("Kawalan / Control", state.mysteryMode ? "Misteri/Myst. X (2 cm³)" : `${c.salt}`, "#94a3b8");
+        mainTubeSign.setText("Tabung Uji / Test Tube", state.mysteryMode ? "Misteri/Myst. X (2 cm³)" : `${c.formula} • 2 cm³`, "#38bdf8");
         dropperSign.setText(
-          "Botol Penitis",
+          "Penitis / Dropper",
           state.cationStep === 4 ? CONFIRM_REAGENTS[state.confirmReagent].label : `${state.reagent} 2.0 M`,
           "#facc15"
         );
@@ -874,14 +901,14 @@
 
         selectorCard.innerHTML = `
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
-            <h4 style="margin:0;">Langkah 1: Pilih Larutan Garam &amp; Bahan Uji</h4>
-            <button type="button" id="q3NewTubeBtn" class="q3d-btn q3d-btn-ghost">🧪 Tabung Baru</button>
+            <h4 style="margin:0;">Langkah 1: Pilih Larutan Garam &amp; Bahan Uji<span class="bi-en">Step 1: Select Salt Solution &amp; Reagent</span></h4>
+            <button type="button" id="q3NewTubeBtn" class="q3d-btn q3d-btn-ghost">🧪 Tabung Baru <em class="bi-en-inline">New Tube</em></button>
           </div>
           <div class="q3d-chip-grid">
             ${catBtns}
-            <button type="button" id="q3MystBtn" class="q3d-ion-btn amber ${state.mysteryMode ? "active" : ""}">❓ Misteri X</button>
+            <button type="button" id="q3MystBtn" class="q3d-ion-btn amber ${state.mysteryMode ? "active" : ""}">❓ Misteri X <em class="bi-en-inline">Mystery X</em></button>
           </div>
-          <div style="margin-top:9px;font-size:0.74rem;color:#94a3b8;font-weight:700;">PILIH BAHAN UJI ALKALI (LANGKAH 2 &amp; 3):</div>
+          <div style="margin-top:9px;font-size:0.74rem;color:#94a3b8;font-weight:700;">PILIH BAHAN UJI ALKALI (LANGKAH 2 &amp; 3): <em class="bi-en-inline">SELECT ALKALI REAGENT (STEPS 2 &amp; 3)</em></div>
           <div class="q3d-chip-grid">
             <button type="button" class="q3d-ion-btn ${state.reagent === "NaOH" ? "active" : ""}" data-reag="NaOH">NaOH 2.0 M</button>
             <button type="button" class="q3d-ion-btn ${state.reagent === "NH3" ? "active" : ""}" data-reag="NH3">NH₃ 2.0 M</button>
@@ -895,7 +922,8 @@
             state.cationStep = 1;
             resetTubeVisuals();
             setCameraPreset("rack");
-            setFeedback("info", `🧪 Sampel baharu: <strong>${CATIONS[state.cationId].name} (${CATIONS[state.cationId].salt})</strong> — ${CATIONS[state.cationId].initDesc}.`);
+            const sel = CATIONS[state.cationId];
+            setFeedback("info", `🧪 Sampel baharu: <strong>${sel.name} (${sel.salt})</strong> — ${sel.initDesc}.<span class="bi-en">New sample: <strong>${sel.nameEn} (${sel.salt})</strong> — ${sel.initDescEn}.</span>`);
             renderUI();
           });
         });
@@ -908,7 +936,7 @@
           state.cationStep = 1;
           resetTubeVisuals();
           setCameraPreset("rack");
-          setFeedback("warn", `❓ <strong>Cabaran Sampel Misteri X!</strong> Jalankan ujian NaOH, NH₃ dan reagen pengesahan untuk mengenal pasti kation misteri.`);
+          setFeedback("warn", `❓ <strong>Cabaran Sampel Misteri X!</strong> Jalankan ujian NaOH, NH₃ dan reagen pengesahan untuk mengenal pasti kation misteri.<span class="bi-en"><strong>Mystery Sample X Challenge!</strong> Run NaOH, NH₃ and confirmatory reagent tests to identify the mystery cation.</span>`);
           renderUI();
         });
 
@@ -917,7 +945,7 @@
             state.reagent = btn.getAttribute("data-reag");
             state.cationStep = 1;
             resetTubeVisuals();
-            setFeedback("info", `💧 Bahan uji ditukar kepada <strong>Larutan ${state.reagent}</strong>. Klik Langkah 2 untuk menambah sedikit demi sedikit.`);
+            setFeedback("info", `💧 Bahan uji ditukar kepada <strong>Larutan ${state.reagent}</strong>. Klik Langkah 2 untuk menambah sedikit demi sedikit.<span class="bi-en">Reagent switched to <strong>${state.reagent} Solution</strong>. Click Step 2 to add a few drops.</span>`);
             renderUI();
           });
         });
@@ -926,13 +954,13 @@
           state.cationStep = 1;
           resetTubeVisuals();
           setCameraPreset("rack");
-          setFeedback("info", "🧪 Tabung uji telah dibilas & diisi sampel larutan garam baharu.");
+          setFeedback("info", "🧪 Tabung uji telah dibilas &amp; diisi sampel larutan garam baharu.<span class=\"bi-en\">Test tube has been rinsed &amp; filled with a fresh salt solution sample.</span>");
           renderUI();
         });
 
         // Kad Tindakan Langkah 2, 3, 4
         const confBtns = Object.values(CONFIRM_REAGENTS)
-          .map((r) => `<button type="button" class="q3d-ion-btn ${state.confirmReagent === r.id ? "active" : ""}" data-conf="${r.id}">${r.label}</button>`)
+          .map((r) => `<button type="button" class="q3d-ion-btn ${state.confirmReagent === r.id ? "active" : ""}" data-conf="${r.id}">${r.label}${r.labelEn !== r.label ? ` <em class="bi-en-inline">${r.labelEn}</em>` : ""}</button>`)
           .join("");
 
         const showHeatNH4Btn = activeCationKey() === "NH4" && state.reagent === "NaOH" && state.cationStep >= 2 && !state.heatedNH4;
@@ -942,7 +970,7 @@
         if (state.mysteryMode) {
           guessHtml = `
             <div style="margin-top:10px;padding-top:9px;border-top:1px dashed rgba(148,163,184,0.25);">
-              <div style="font-size:0.72rem;color:#fde68a;font-weight:800;margin-bottom:5px;">TEKA IDENTITI KATION MISTERI X:</div>
+              <div style="font-size:0.72rem;color:#fde68a;font-weight:800;margin-bottom:5px;">TEKA IDENTITI KATION MISTERI X: <em class="bi-en-inline">GUESS MYSTERY X CATION</em></div>
               <div class="q3d-chip-grid">
                 ${Object.values(CATIONS).map((it) => `<button type="button" class="q3d-ion-btn" data-guess="${it.id}">${it.formula}</button>`).join("")}
               </div>
@@ -950,28 +978,31 @@
           `;
         }
 
+        const activeConf = CONFIRM_REAGENTS[state.confirmReagent];
         actionCard.innerHTML = `
-          <h4>Prosedur Ujian Kation (Langkah 2 – 4)</h4>
+          <h4>Prosedur Ujian Kation (Langkah 2 – 4)<span class="bi-en">Cation Test Procedure (Steps 2 – 4)</span></h4>
           <div style="display:flex;flex-direction:column;gap:7px;margin-top:8px;">
             <button type="button" id="q3AddLittleBtn" class="q3d-btn q3d-btn-primary" ${state.cationStep >= 2 ? "disabled" : ""}>
-              💧 Langkah 2: Tambah ${state.reagent} Sedikit (2–3 Titis)
+              <span>💧 Langkah 2: Tambah ${state.reagent} Sedikit (2–3 Titis) <em class="bi-en-inline">Step 2: Add Little ${state.reagent} (2–3 Drops)</em></span>
             </button>
             <button type="button" id="q3AddExcessBtn" class="q3d-btn q3d-btn-blue" ${state.cationStep !== 2 ? "disabled" : ""}>
-              🌊 Langkah 3: Tambah ${state.reagent} Secara Berlebihan
+              <span>🌊 Langkah 3: Tambah ${state.reagent} Secara Berlebihan <em class="bi-en-inline">Step 3: Add ${state.reagent} in Excess</em></span>
             </button>
-            ${showHeatNH4Btn ? `<button type="button" id="q3HeatNH4Btn" class="q3d-btn q3d-btn-rose">🔥 Panaskan + Uji Kertas Litmus Merah Lembap</button>` : ""}
+            ${showHeatNH4Btn ? `<button type="button" id="q3HeatNH4Btn" class="q3d-btn q3d-btn-rose"><span>🔥 Panaskan + Uji Kertas Litmus Merah Lembap <em class="bi-en-inline">Heat + Test Moist Red Litmus</em></span></button>` : ""}
           </div>
 
           <div style="margin-top:11px;padding-top:10px;border-top:1px solid rgba(148,163,184,0.2);">
-            <div style="font-size:0.73rem;color:#fde68a;font-weight:800;margin-bottom:4px;">LANGKAH 4: UJIAN PENGESAHAN SPESIFIK</div>
+            <div style="font-size:0.73rem;color:#fde68a;font-weight:800;margin-bottom:4px;">LANGKAH 4: UJIAN PENGESAHAN SPESIFIK <em class="bi-en-inline">STEP 4: CONFIRMATORY TEST</em></div>
             <div class="q3d-chip-grid">${confBtns}</div>
             <button type="button" id="q3RunConfirmBtn" class="q3d-btn q3d-btn-amber" style="margin-top:8px;">
-              🔬 Uji Pengesahan dengan ${CONFIRM_REAGENTS[state.confirmReagent].label}
+              <span>🔬 Uji Pengesahan dengan ${activeConf.label} <em class="bi-en-inline">Confirmatory Test with ${activeConf.labelEn}</em></span>
             </button>
             ${
               showGoldBtns
                 ? `<button type="button" id="q3GoldRainBtn" class="q3d-btn q3d-btn-rose" style="margin-top:7px;">
-                    ${state.goldenRainState === "ppt" ? "🔥 Panaskan Mendakan Kuning PbI₂ (Larut)" : "❄️ Sejukkan Larutan (Hablur Hujan Emas!)"}
+                    ${state.goldenRainState === "ppt"
+                      ? `<span>🔥 Panaskan Mendakan Kuning PbI₂ (Larut) <em class="bi-en-inline">Heat Yellow PbI₂ Precipitate (Dissolves)</em></span>`
+                      : `<span>❄️ Sejukkan Larutan (Hablur Hujan Emas!) <em class="bi-en-inline">Cool Solution (Golden Rain Crystals!)</em></span>`}
                    </button>`
                 : ""
             }
@@ -999,9 +1030,9 @@
             const g = b.getAttribute("data-guess");
             state.mysteryGuessed = g;
             if (g === state.mysteryTarget) {
-              setFeedback("success", `🎉 <strong>TEPAT SEKALI!</strong> Sampel Misteri X ialah <strong>${CATIONS[g].name} (${CATIONS[g].formula})</strong>.`);
+              setFeedback("success", `🎉 <strong>TEPAT SEKALI!</strong> Sampel Misteri X ialah <strong>${CATIONS[g].name} (${CATIONS[g].formula})</strong>.<span class="bi-en"><strong>SPOT ON!</strong> Mystery Sample X is <strong>${CATIONS[g].nameEn} (${CATIONS[g].formula})</strong>.</span>`);
             } else {
-              setFeedback("warn", `❌ Belum tepat (${CATIONS[g].formula}). Semak jadual pemerhatian NaOH, NH₃ dan ujian pengesahan di bawah lalu cuba lagi!`);
+              setFeedback("warn", `❌ Belum tepat (${CATIONS[g].formula}). Semak jadual pemerhatian NaOH, NH₃ dan ujian pengesahan di bawah lalu cuba lagi!<span class="bi-en">Not quite right (${CATIONS[g].formula}). Check the NaOH, NH₃ and confirmatory test observations below and try again!</span>`);
             }
             renderUI();
           });
@@ -1009,12 +1040,12 @@
       } else {
         // BAHAGIAN B: UJIAN ANION
         const an = ANIONS[state.anionId];
-        hudK.textContent = "UJIAN ANION AKTIF";
+        hudK.textContent = "UJIAN ANION / ANION TEST";
         hudV.textContent = `${an.formula} • ${an.salt}`;
-        refTubeSign.setText("Kawalan Asal", `${an.salt}`, "#94a3b8");
-        mainTubeSign.setText("Tabung Ujian", `${an.formula} • 2 cm³`, "#38bdf8");
-        const activeReagSub = state.anionId === "CO3" ? "HCl 2.0 M" : state.anionId === "Cl" ? (state.anionStep < 1 ? "HNO₃ 2.0 M" : "AgNO₃ 0.1 M") : state.anionId === "SO4" ? (state.anionStep < 1 ? "HCl 2.0 M" : "BaCl₂ 1.0 M") : (state.anionStep === 0 ? "H₂SO₄ 1.0 M" : state.anionStep === 1 ? "FeSO₄ 1.0 M" : "H₂SO₄ Pekat");
-        dropperSign.setText("Botol Penitis", activeReagSub, "#facc15");
+        refTubeSign.setText("Kawalan / Control", `${an.salt}`, "#94a3b8");
+        mainTubeSign.setText("Tabung Uji / Test Tube", `${an.formula} • 2 cm³`, "#38bdf8");
+        const activeReagSub = state.anionId === "CO3" ? "HCl 2.0 M" : state.anionId === "Cl" ? (state.anionStep < 1 ? "HNO₃ 2.0 M" : "AgNO₃ 0.1 M") : state.anionId === "SO4" ? (state.anionStep < 1 ? "HCl 2.0 M" : "BaCl₂ 1.0 M") : (state.anionStep === 0 ? "H₂SO₄ 1.0 M" : state.anionStep === 1 ? "FeSO₄ 1.0 M" : "H₂SO₄ Pekat/Conc.");
+        dropperSign.setText("Penitis / Dropper", activeReagSub, "#facc15");
 
         const anBtns = Object.values(ANIONS)
           .map((item) => `<button type="button" class="q3d-ion-btn ${state.anionId === item.id ? "active" : ""}" data-an="${item.id}">${item.formula}</button>`)
@@ -1022,11 +1053,11 @@
 
         selectorCard.innerHTML = `
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
-            <h4 style="margin:0;">Pilih Anion untuk Diuji (SP 6.11.1)</h4>
-            <button type="button" id="q3ResetAnionBtn" class="q3d-btn q3d-btn-ghost">🔄 Ulang</button>
+            <h4 style="margin:0;">Pilih Anion untuk Diuji (SP 6.11.1)<span class="bi-en">Select Anion to Test (LS 6.11.1)</span></h4>
+            <button type="button" id="q3ResetAnionBtn" class="q3d-btn q3d-btn-ghost">🔄 Ulang <em class="bi-en-inline">Reset</em></button>
           </div>
           <div class="q3d-chip-grid">${anBtns}</div>
-          <p style="margin-top:8px;">Sampel: <strong>${an.name} (${an.salt})</strong>. Jalankan penambahan reagen mengikut urutan KSSM di bawah.</p>
+          <p style="margin-top:8px;">Sampel <em class="bi-en-inline">Sample</em>: <strong>${an.name} / ${an.nameEn} (${an.salt})</strong>. Jalankan penambahan reagen mengikut urutan KSSM di bawah.<span class="bi-en">Add reagents following the KSSM sequence below.</span></p>
         `;
 
         selectorCard.querySelectorAll("[data-an]").forEach((b) => {
@@ -1035,7 +1066,8 @@
             state.anionStep = 0;
             resetTubeVisuals();
             setCameraPreset("rack");
-            setFeedback("info", `🧪 Sedia menguji <strong>${ANIONS[state.anionId].name} (${ANIONS[state.anionId].formula})</strong>.`);
+            const picked = ANIONS[state.anionId];
+            setFeedback("info", `🧪 Sedia menguji <strong>${picked.name} (${picked.formula})</strong>.<span class="bi-en">Ready to test <strong>${picked.nameEn} (${picked.formula})</strong>.</span>`);
             renderUI();
           });
         });
@@ -1043,7 +1075,7 @@
           state.anionStep = 0;
           resetTubeVisuals();
           setCameraPreset("rack");
-          setFeedback("info", "🔄 Tabung uji anion telah ditetapkan semula.");
+          setFeedback("info", "🔄 Tabung uji anion telah ditetapkan semula.<span class=\"bi-en\">Anion test tube has been reset.</span>");
           renderUI();
         });
 
@@ -1053,20 +1085,21 @@
             const unlocked = state.anionStep === idx;
             return `
               <button type="button" class="q3d-btn ${done ? "q3d-btn-ghost" : unlocked ? "q3d-btn-primary" : "q3d-btn-blue"}" data-astep="${idx}" ${!unlocked ? "disabled" : ""}>
-                ${done ? "✓ " : "💧 "}${st.btn}
+                <span>${done ? "✓ " : "💧 "}${st.btn} <em class="bi-en-inline">${st.btnEn}</em></span>
               </button>
             `;
           })
           .join("");
 
+        const lastStep = an.steps[an.steps.length - 1];
         actionCard.innerHTML = `
-          <h4>Prosedur Ujian ${an.name} (${an.formula})</h4>
+          <h4>Prosedur Ujian ${an.name} (${an.formula})<span class="bi-en">${an.nameEn} (${an.formula}) Test Procedure</span></h4>
           <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
             ${stepBtns}
           </div>
           ${
             state.anionStep >= an.steps.length
-              ? `<div class="q3d-alert success" style="margin-top:9px;">✅ <strong>Ujian ${an.formula} Lengkap!</strong> ${an.steps[an.steps.length - 1].inf}</div>`
+              ? `<div class="q3d-alert success" style="margin-top:9px;">✅ <strong>Ujian ${an.formula} Lengkap! <em class="bi-en-inline">${an.formula} Test Complete!</em></strong> ${lastStep.inf}<span class="bi-en">${lastStep.infEn}</span></div>`
               : ""
           }
         `;
@@ -1103,9 +1136,16 @@
         state.pptAmount = 0;
       }
 
-      const lbl = state.mysteryMode ? "Misteri X" : `${c.formula}`;
-      addLog(lbl, `${state.reagent} (Sedikit)`, res.text, res.ppt ? `Mendakan hidroksida logam terbentuk.` : `Tiada mendakan; mungkin ion NH₄⁺.`);
-      setFeedback("info", `💧 <strong>${state.reagent} sedikit:</strong> ${res.text}`);
+      const lbl = state.mysteryMode ? `Misteri X <em class="bi-en-inline">Mystery X</em>` : `${c.formula}`;
+      addLog(
+        lbl,
+        `${state.reagent} (Sedikit)<span class="bi-en">${state.reagent} (A little)</span>`,
+        `${res.text}<span class="bi-en">${res.textEn}</span>`,
+        res.ppt
+          ? `Mendakan hidroksida logam terbentuk.<span class="bi-en">Metal hydroxide precipitate is formed.</span>`
+          : `Tiada mendakan; mungkin ion NH₄⁺.<span class="bi-en">No precipitate; possibly NH₄⁺ ion.</span>`
+      );
+      setFeedback("info", `💧 <strong>${state.reagent} sedikit <em class="bi-en-inline">A little ${state.reagent}</em>:</strong> ${res.text}<span class="bi-en">${res.textEn}</span>`);
       renderUI();
     }
 
@@ -1126,9 +1166,16 @@
         state.pptAmount = 1.0;
       }
 
-      const lbl = state.mysteryMode ? "Misteri X" : `${c.formula}`;
-      addLog(lbl, `${state.reagent} (Berlebihan)`, res.text, state.mysteryMode ? "Catat keterlarutan untuk deduksi kation." : c.confirmNote);
-      setFeedback("success", `🌊 <strong>${state.reagent} berlebihan:</strong> ${res.text}`);
+      const lbl = state.mysteryMode ? `Misteri X <em class="bi-en-inline">Mystery X</em>` : `${c.formula}`;
+      addLog(
+        lbl,
+        `${state.reagent} (Berlebihan)<span class="bi-en">${state.reagent} (In excess)</span>`,
+        `${res.text}<span class="bi-en">${res.textEn}</span>`,
+        state.mysteryMode
+          ? `Catat keterlarutan untuk deduksi kation.<span class="bi-en">Note solubility to deduce the cation.</span>`
+          : `${c.confirmNote}<span class="bi-en">${c.confirmNoteEn}</span>`
+      );
+      setFeedback("success", `🌊 <strong>${state.reagent} berlebihan <em class="bi-en-inline">Excess ${state.reagent}</em>:</strong> ${res.text}<span class="bi-en">${res.textEn}</span>`);
       renderUI();
     }
 
@@ -1141,7 +1188,7 @@
       litmusAnimT = 0.001;
       litmusStrip.position.set(0.85, 2.34, 0.06);
       litmus.setOriginalColor("red");
-      litmus.setTag("LITMUS MERAH", "#f87171");
+      litmus.setTag("LITMUS MERAH / RED", "#f87171");
       burner.setLit(true);
       autoHand.pulse(burner.group, 0.95, {
         offset: [0.16, 0.34, 0.14],
@@ -1150,9 +1197,14 @@
         scale: 0.82
       });
       setCameraPreset("burner");
-      const lbl = state.mysteryMode ? "Misteri X" : "NH₄⁺";
-      addLog(lbl, "NaOH + Panaskan + Litmus Merah", "Gas berbau sengit dibebaskan; kertas litmus merah lembap bertukar biru.", "Gas ammonia (NH₃) hadir → Ion NH₄⁺ disahkan.");
-      setFeedback("success", "🔥 <strong>Gas NH₃ berbau sengit dibebaskan!</strong> Kertas litmus merah lembap di mulut tabung uji bertukar <strong>biru</strong> (ion NH₄⁺ hadir).");
+      const lbl = state.mysteryMode ? `Misteri X <em class="bi-en-inline">Mystery X</em>` : "NH₄⁺";
+      addLog(
+        lbl,
+        `NaOH + Panaskan + Litmus Merah<span class="bi-en">NaOH + Heat + Red Litmus</span>`,
+        `Gas berbau sengit dibebaskan; kertas litmus merah lembap bertukar biru.<span class="bi-en">Pungent gas released; moist red litmus paper turns blue.</span>`,
+        `Gas ammonia (NH₃) hadir → Ion NH₄⁺ disahkan.<span class="bi-en">Ammonia gas (NH₃) present → NH₄⁺ ion confirmed.</span>`
+      );
+      setFeedback("success", "🔥 <strong>Gas NH₃ berbau sengit dibebaskan!</strong> Kertas litmus merah lembap di mulut tabung uji bertukar <strong>biru</strong> (ion NH₄⁺ hadir).<span class=\"bi-en\"><strong>Pungent NH₃ gas released!</strong> Moist red litmus paper at the mouth of the test tube turns <strong>blue</strong> (NH₄⁺ ion present).</span>");
       renderUI();
     }
 
@@ -1178,13 +1230,20 @@
       }
       state.goldenRainState = out.goldenRain ? "ppt" : "none";
 
-      const lbl = state.mysteryMode ? "Misteri X" : c.formula;
-      addLog(lbl, `Pengesahan: ${CONFIRM_REAGENTS[rId].label}`, out.obs, out.inf);
-      setFeedback(out.positive ? "success" : "warn", `🔬 <strong>${CONFIRM_REAGENTS[rId].label}:</strong> ${out.obs}`);
+      const lbl = state.mysteryMode ? `Misteri X <em class="bi-en-inline">Mystery X</em>` : c.formula;
+      const cr = CONFIRM_REAGENTS[rId];
+      addLog(
+        lbl,
+        `Pengesahan: ${cr.label}<span class="bi-en">Confirmatory: ${cr.labelEn}</span>`,
+        `${out.obs}<span class="bi-en">${out.obsEn}</span>`,
+        `${out.inf}<span class="bi-en">${out.infEn}</span>`
+      );
+      setFeedback(out.positive ? "success" : "warn", `🔬 <strong>${cr.label} <em class="bi-en-inline">${cr.labelEn}</em>:</strong> ${out.obs}<span class="bi-en">${out.obsEn}</span>`);
       renderUI();
     }
 
     function doGoldenRainToggle() {
+      const lbl = state.mysteryMode ? `Misteri X <em class="bi-en-inline">Mystery X</em>` : "Pb²⁺";
       if (state.goldenRainState === "ppt") {
         // Panaskan -> PbI₂ larut menjadi larutan tidak berwarna
         state.goldenRainState = "hot";
@@ -1197,8 +1256,13 @@
         state.liqColor.setHex(0xfef9c3);
         state.liqOpacity = 0.36;
         setCameraPreset("burner");
-        addLog(state.mysteryMode ? "Misteri X" : "Pb²⁺", "Panaskan PbI₂", "Mendakan kuning PbI₂ larut dalam air panas membentuk larutan hampir tidak berwarna.", "Keterlarutan PbI₂ tinggi dalam air panas.");
-        setFeedback("warn", "🔥 <strong>Dipanaskan:</strong> Mendakan kuning PbI₂ melarut! Kini klik <em>Sejukkan</em> untuk menyaksikan fenomena <strong>Hujan Emas</strong>.");
+        addLog(
+          lbl,
+          `Panaskan PbI₂<span class="bi-en">Heat PbI₂</span>`,
+          `Mendakan kuning PbI₂ larut dalam air panas membentuk larutan hampir tidak berwarna.<span class="bi-en">Yellow PbI₂ precipitate dissolves in hot water to form a nearly colourless solution.</span>`,
+          `Keterlarutan PbI₂ tinggi dalam air panas.<span class="bi-en">Solubility of PbI₂ is high in hot water.</span>`
+        );
+        setFeedback("warn", "🔥 <strong>Dipanaskan:</strong> Mendakan kuning PbI₂ melarut! Kini klik <em>Sejukkan</em> untuk menyaksikan fenomena <strong>Hujan Emas</strong>.<span class=\"bi-en\"><strong>Heated:</strong> Yellow PbI₂ precipitate dissolves! Now click <em>Cool</em> to witness the <strong>Golden Rain</strong> phenomenon.</span>");
       } else if (state.goldenRainState === "hot") {
         // Sejukkan -> hablur kuning berkilau (hujan emas)
         state.goldenRainState = "cool";
@@ -1210,8 +1274,13 @@
         state.pptColor.setHex(0xfacc15);
         state.sparkleGold = true;
         setCameraPreset("rack");
-        addLog(state.mysteryMode ? "Misteri X" : "Pb²⁺", "Sejukkan Larutan PbI₂", "Hablur kuning berkilau (hujan emas) terbentuk semula apabila disejukkan!", "Ujian pengesahan ion plumbum(II), Pb²⁺ berjaya sepenuhnya.");
-        setFeedback("success", "✨ <strong>Hujan Emas!</strong> Hablur kuning berkilau PbI₂ menghablur semula semasa penyejukan — mengesahkan <strong>ion Pb²⁺</strong>.");
+        addLog(
+          lbl,
+          `Sejukkan Larutan PbI₂<span class="bi-en">Cool PbI₂ Solution</span>`,
+          `Hablur kuning berkilau (hujan emas) terbentuk semula apabila disejukkan!<span class="bi-en">Shiny yellow crystals (golden rain) re-form upon cooling!</span>`,
+          `Ujian pengesahan ion plumbum(II), Pb²⁺ berjaya sepenuhnya.<span class="bi-en">Confirmatory test for lead(II) ions, Pb²⁺ completely successful.</span>`
+        );
+        setFeedback("success", "✨ <strong>Hujan Emas!</strong> Hablur kuning berkilau PbI₂ menghablur semula semasa penyejukan — mengesahkan <strong>ion Pb²⁺</strong>.<span class=\"bi-en\"><strong>Golden Rain!</strong> Shiny yellow PbI₂ crystals recrystallise upon cooling — confirming <strong>Pb²⁺ ions</strong>.</span>");
       }
       renderUI();
     }
@@ -1251,8 +1320,13 @@
         }
       }
 
-      addLog(an.formula, st.btn, st.obs, st.inf);
-      setFeedback(state.anionStep >= an.steps.length ? "success" : "info", `🧪 <strong>${an.formula}:</strong> ${st.obs}`);
+      addLog(
+        an.formula,
+        `${st.btn}<span class="bi-en">${st.btnEn}</span>`,
+        `${st.obs}<span class="bi-en">${st.obsEn}</span>`,
+        `${st.inf}<span class="bi-en">${st.infEn}</span>`
+      );
+      setFeedback(state.anionStep >= an.steps.length ? "success" : "info", `🧪 <strong>${an.formula}:</strong> ${st.obs}<span class="bi-en">${st.obsEn}</span>`);
       renderUI();
     }
 
@@ -1262,7 +1336,7 @@
       state.cationStep = 1;
       resetTubeVisuals();
       setCameraPreset("rack");
-      setFeedback("info", "⚗️ <strong>Bahagian A: Ujian Kation</strong> — Pilih larutan garam, bahan uji NaOH/NH₃ dan ikuti Langkah 2 hingga 4.");
+      setFeedback("info", "⚗️ <strong>Bahagian A: Ujian Kation</strong> — Pilih larutan garam, bahan uji NaOH/NH₃ dan ikuti Langkah 2 hingga 4.<span class=\"bi-en\"><strong>Part A: Cation Tests</strong> — Select a salt solution, NaOH/NH₃ reagent and follow Steps 2 to 4.</span>");
       renderUI();
     });
     container.querySelector("#q3ModeAnion").addEventListener("click", () => {
@@ -1270,7 +1344,7 @@
       state.anionStep = 0;
       resetTubeVisuals();
       setCameraPreset("rack");
-      setFeedback("info", "🧪 <strong>Bahagian B: Ujian Anion</strong> — Pilih salah satu daripada 4 anion (CO₃²⁻, Cl⁻, SO₄²⁻, NO₃⁻) dan jalankan prosedur.");
+      setFeedback("info", "🧪 <strong>Bahagian B: Ujian Anion</strong> — Pilih salah satu daripada 4 anion (CO₃²⁻, Cl⁻, SO₄²⁻, NO₃⁻) dan jalankan prosedur.<span class=\"bi-en\"><strong>Part B: Anion Tests</strong> — Select one of the 4 anions (CO₃²⁻, Cl⁻, SO₄²⁻, NO₃⁻) and run the procedure.</span>");
       renderUI();
     });
     container.querySelector("#q3ClearLogBtn").addEventListener("click", () => {
@@ -1409,11 +1483,11 @@
           if (litmusAnimT > 0.35) {
             const cK = Math.min(1, (litmusAnimT - 0.35) / 0.65);
             litmus.setReactionProgress(cK, "blue");
-            if (cK > 0.25) litmus.setTag("MERAH → BIRU (NH₃)!", "#60a5fa");
+            if (cK > 0.25) litmus.setTag("MERAH → BIRU / BLUE (NH₃)!", "#60a5fa");
           }
         } else {
           litmus.setOriginalColor("red");
-          litmus.setTag("LITMUS MERAH", "#f87171");
+          litmus.setTag("LITMUS MERAH / RED", "#f87171");
         }
       }
 
@@ -1467,7 +1541,7 @@
     window.addEventListener("resize", handleResize);
 
     resetTubeVisuals();
-    setFeedback("info", "⚗️ <strong>Bahagian A: Ujian Kation</strong> — Pilih larutan garam (cth. Cu²⁺, Pb²⁺, Fe²⁺, Fe³⁺, Zn²⁺, Al³⁺, NH₄⁺ atau Misteri X), pilih NaOH/NH₃ dan mula menitis!");
+    setFeedback("info", "⚗️ <strong>Bahagian A: Ujian Kation</strong> — Pilih larutan garam (cth. Cu²⁺, Pb²⁺, Fe²⁺, Fe³⁺, Zn²⁺, Al³⁺, NH₄⁺ atau Misteri X), pilih NaOH/NH₃ dan mula menitis!<span class=\"bi-en\"><strong>Part A: Cation Tests</strong> — Select a salt solution (e.g. Cu²⁺, Pb²⁺, Fe²⁺, Fe³⁺, Zn²⁺, Al³⁺, NH₄⁺ or Mystery X), select NaOH/NH₃ and start adding drops!</span>");
     renderUI();
     rafId = requestAnimationFrame(animate);
 

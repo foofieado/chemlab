@@ -24,111 +24,136 @@
       id: "CuCO3",
       formula: "CuCO₃",
       name: "Kuprum(II) karbonat",
+      nameEn: "Copper(II) carbonate",
       group: "Garam Karbonat",
+      groupEn: "Carbonate Salt",
       initColorHex: 0x10b981,
-      initColorText: "Pepejal hijau",
+      initColorText: "Pepejal hijau / Green solid",
+      initColorHtml: 'Pepejal hijau <em class="bi-en-inline">Green solid</em>',
       hotColorHex: 0x1c1917,
-      hotColorText: "Pepejal hitam (CuO)",
+      hotColorText: "Pepejal hitam / Black solid (CuO)",
+      hotColorHtml: 'Pepejal hitam (CuO) <em class="bi-en-inline">Black solid</em>',
       coolColorHex: 0x1c1917,
-      coolColorText: "Pepejal hitam (CuO)",
+      coolColorText: "Pepejal hitam / Black solid (CuO)",
+      coolColorHtml: 'Pepejal hitam (CuO) <em class="bi-en-inline">Black solid</em>',
       oxideFormula: "CuO",
-      gasList: "CO₂ (tidak berwarna)",
+      gasList: 'CO₂ (tidak berwarna) <em class="bi-en-inline">(colourless)</em>',
       hasCO2: true,
       hasNO2: false,
       hasO2: false,
-      limeResult: "Air kapur menjadi keruh (mendakan putih CaCO₃ terbentuk).",
-      litmusResult: "Tiada gas perang terbebas; kertas litmus biru lembap tidak menunjukkan perubahan gas berasid kuat (CO₂ hanya berasid sangat lemah).",
-      splintResult: "Kayu uji berbara tidak menyala semula (terpadam kerana gas CO₂ tidak menyokong pembakaran).",
-      equation: "CuCO₃(p) → CuO(p) + CO₂(g)",
-      examTip: "CuCO₃ (hijau) terurai menghasilkan baki hitam CuO dan gas CO₂ yang mengeruhkan air kapur."
+      limeResult: 'Air kapur menjadi keruh (mendakan putih CaCO₃ terbentuk).<span class="bi-en">Limewater turns chalky/cloudy (white CaCO₃ precipitate formed).</span>',
+      litmusResult: 'Tiada gas perang terbebas; kertas litmus biru lembap tidak menunjukkan perubahan gas berasid kuat (CO₂ hanya berasid sangat lemah).<span class="bi-en">No brown gas released; damp blue litmus paper shows no strong acidic gas change (CO₂ is only very weakly acidic).</span>',
+      splintResult: 'Kayu uji berbara tidak menyala semula (terpadam kerana gas CO₂ tidak menyokong pembakaran).<span class="bi-en">Glowing wooden splinter does not relight (extinguished as CO₂ gas does not support combustion).</span>',
+      equation: "CuCO₃(p/s) → CuO(p/s) + CO₂(g)",
+      examTip: 'CuCO₃ (hijau) terurai menghasilkan baki hitam CuO dan gas CO₂ yang mengeruhkan air kapur.<span class="bi-en">CuCO₃ (green) decomposes to produce a black residue of CuO and CO₂ gas which turns limewater chalky.</span>'
     },
     ZnCO3: {
       id: "ZnCO3",
       formula: "ZnCO₃",
       name: "Zink karbonat",
+      nameEn: "Zinc carbonate",
       group: "Garam Karbonat",
+      groupEn: "Carbonate Salt",
       initColorHex: 0xf1f5f9,
-      initColorText: "Pepejal putih",
+      initColorText: "Pepejal putih / White solid",
+      initColorHtml: 'Pepejal putih <em class="bi-en-inline">White solid</em>',
       hotColorHex: 0xfacc15,
-      hotColorText: "Kuning semasa panas (ZnO)",
+      hotColorText: "Kuning panas / Yellow hot (ZnO)",
+      hotColorHtml: 'Kuning semasa panas (ZnO) <em class="bi-en-inline">Yellow when hot</em>',
       coolColorHex: 0xf8fafc,
-      coolColorText: "Putih semasa sejuk (ZnO)",
+      coolColorText: "Putih sejuk / White cold (ZnO)",
+      coolColorHtml: 'Putih semasa sejuk (ZnO) <em class="bi-en-inline">White when cold</em>',
       oxideFormula: "ZnO",
-      gasList: "CO₂ (tidak berwarna)",
+      gasList: 'CO₂ (tidak berwarna) <em class="bi-en-inline">(colourless)</em>',
       hasCO2: true,
       hasNO2: false,
       hasO2: false,
-      limeResult: "Air kapur menjadi keruh (kehadiran gas karbon dioksida, CO₂).",
-      litmusResult: "Tiada gas perang terbebas; tiada perubahan ketara daripada gas berasid kuat.",
-      splintResult: "Kayu uji berbara tidak menyala semula (terpadam oleh gas CO₂).",
-      equation: "ZnCO₃(p) → ZnO(p) + CO₂(g)",
-      examTip: "Ciri khas ZnO: kuning semasa panas, bertukar kembali menjadi putih semasa sejuk!"
+      limeResult: 'Air kapur menjadi keruh (kehadiran gas karbon dioksida, CO₂).<span class="bi-en">Limewater turns chalky/cloudy (presence of carbon dioxide gas, CO₂).</span>',
+      litmusResult: 'Tiada gas perang terbebas; tiada perubahan ketara daripada gas berasid kuat.<span class="bi-en">No brown gas released; no significant change from strong acidic gas.</span>',
+      splintResult: 'Kayu uji berbara tidak menyala semula (terpadam oleh gas CO₂).<span class="bi-en">Glowing wooden splinter does not relight (extinguished by CO₂ gas).</span>',
+      equation: "ZnCO₃(p/s) → ZnO(p/s) + CO₂(g)",
+      examTip: 'Ciri khas ZnO: kuning semasa panas, bertukar kembali menjadi putih semasa sejuk!<span class="bi-en">Special characteristic of ZnO: yellow when hot, turns back to white when cold!</span>'
     },
     PbCO3: {
       id: "PbCO3",
       formula: "PbCO₃",
       name: "Plumbum(II) karbonat",
+      nameEn: "Lead(II) carbonate",
       group: "Garam Karbonat",
+      groupEn: "Carbonate Salt",
       initColorHex: 0xf1f5f9,
-      initColorText: "Pepejal putih",
+      initColorText: "Pepejal putih / White solid",
+      initColorHtml: 'Pepejal putih <em class="bi-en-inline">White solid</em>',
       hotColorHex: 0x92400e,
-      hotColorText: "Perang semasa panas (PbO)",
+      hotColorText: "Perang panas / Brown hot (PbO)",
+      hotColorHtml: 'Perang semasa panas (PbO) <em class="bi-en-inline">Brown when hot</em>',
       coolColorHex: 0xfbbf24,
-      coolColorText: "Kuning semasa sejuk (PbO)",
+      coolColorText: "Kuning sejuk / Yellow cold (PbO)",
+      coolColorHtml: 'Kuning semasa sejuk (PbO) <em class="bi-en-inline">Yellow when cold</em>',
       oxideFormula: "PbO",
-      gasList: "CO₂ (tidak berwarna)",
+      gasList: 'CO₂ (tidak berwarna) <em class="bi-en-inline">(colourless)</em>',
       hasCO2: true,
       hasNO2: false,
       hasO2: false,
-      limeResult: "Air kapur menjadi keruh (kehadiran gas karbon dioksida, CO₂).",
-      litmusResult: "Tiada gas perang terbebas; tiada perubahan ketara daripada gas berasid kuat.",
-      splintResult: "Kayu uji berbara tidak menyala semula (terpadam oleh gas CO₂).",
-      equation: "PbCO₃(p) → PbO(p) + CO₂(g)",
-      examTip: "Ciri khas PbO: perang semasa panas, bertukar menjadi kuning semasa sejuk!"
+      limeResult: 'Air kapur menjadi keruh (kehadiran gas karbon dioksida, CO₂).<span class="bi-en">Limewater turns chalky/cloudy (presence of carbon dioxide gas, CO₂).</span>',
+      litmusResult: 'Tiada gas perang terbebas; tiada perubahan ketara daripada gas berasid kuat.<span class="bi-en">No brown gas released; no significant change from strong acidic gas.</span>',
+      splintResult: 'Kayu uji berbara tidak menyala semula (terpadam oleh gas CO₂).<span class="bi-en">Glowing wooden splinter does not relight (extinguished by CO₂ gas).</span>',
+      equation: "PbCO₃(p/s) → PbO(p/s) + CO₂(g)",
+      examTip: 'Ciri khas PbO: perang semasa panas, bertukar menjadi kuning semasa sejuk!<span class="bi-en">Special characteristic of PbO: brown when hot, turns yellow when cold!</span>'
     },
     CuNO3: {
       id: "CuNO3",
       formula: "Cu(NO₃)₂",
       name: "Kuprum(II) nitrat",
+      nameEn: "Copper(II) nitrate",
       group: "Garam Nitrat",
+      groupEn: "Nitrate Salt",
       initColorHex: 0x2563eb,
-      initColorText: "Pepejal biru",
+      initColorText: "Pepejal biru / Blue solid",
+      initColorHtml: 'Pepejal biru <em class="bi-en-inline">Blue solid</em>',
       hotColorHex: 0x1c1917,
-      hotColorText: "Pepejal hitam (CuO)",
+      hotColorText: "Pepejal hitam / Black solid (CuO)",
+      hotColorHtml: 'Pepejal hitam (CuO) <em class="bi-en-inline">Black solid</em>',
       coolColorHex: 0x1c1917,
-      coolColorText: "Pepejal hitam (CuO)",
+      coolColorText: "Pepejal hitam / Black solid (CuO)",
+      coolColorHtml: 'Pepejal hitam (CuO) <em class="bi-en-inline">Black solid</em>',
       oxideFormula: "CuO",
-      gasList: "NO₂ (gas perang) + O₂ (tidak berwarna)",
+      gasList: 'NO₂ (gas perang <em class="bi-en-inline">brown gas</em>) + O₂ (tidak berwarna <em class="bi-en-inline">colourless</em>)',
       hasCO2: false,
       hasNO2: true,
       hasO2: true,
-      limeResult: "Air kapur kekal jernih (tiada gas CO₂ terbebas).",
-      litmusResult: "Gas perang (NO₂) menukarkan kertas litmus biru lembap menjadi merah (gas bersifat asid).",
-      splintResult: "Kayu uji berbara menyala semula dengan marak (mengesahkan kehadiran gas oksigen, O₂).",
-      equation: "2Cu(NO₃)₂(p) → 2CuO(p) + 4NO₂(g) + O₂(g)",
-      examTip: "Garam nitrat logam (kecuali Na/K) membebaskan DUA gas: NO₂ (perang, asid) dan O₂ (menyala semula kayu uji berbara)."
+      limeResult: 'Air kapur kekal jernih (tiada gas CO₂ terbebas).<span class="bi-en">Limewater remains clear (no CO₂ gas released).</span>',
+      litmusResult: 'Gas perang (NO₂) menukarkan kertas litmus biru lembap menjadi merah (gas bersifat asid).<span class="bi-en">Brown gas (NO₂) turns damp blue litmus paper red (acidic gas).</span>',
+      splintResult: 'Kayu uji berbara menyala semula dengan marak (mengesahkan kehadiran gas oksigen, O₂).<span class="bi-en">Glowing wooden splinter relights brightly (confirming presence of oxygen gas, O₂).</span>',
+      equation: "2Cu(NO₃)₂(p/s) → 2CuO(p/s) + 4NO₂(g) + O₂(g)",
+      examTip: 'Garam nitrat logam (kecuali Na/K) membebaskan DUA gas: NO₂ (perang, asid) dan O₂ (menyala semula kayu uji berbara).<span class="bi-en">Metal nitrate salts (except Na/K) release TWO gases: NO₂ (brown, acidic) and O₂ (relights glowing wooden splinter).</span>'
     },
     PbNO3: {
       id: "PbNO3",
       formula: "Pb(NO₃)₂",
       name: "Plumbum(II) nitrat",
+      nameEn: "Lead(II) nitrate",
       group: "Garam Nitrat",
+      groupEn: "Nitrate Salt",
       initColorHex: 0xf1f5f9,
-      initColorText: "Pepejal putih",
+      initColorText: "Pepejal putih / White solid",
+      initColorHtml: 'Pepejal putih <em class="bi-en-inline">White solid</em>',
       hotColorHex: 0x92400e,
-      hotColorText: "Perang semasa panas (PbO)",
+      hotColorText: "Perang panas / Brown hot (PbO)",
+      hotColorHtml: 'Perang semasa panas (PbO) <em class="bi-en-inline">Brown when hot</em>',
       coolColorHex: 0xfbbf24,
-      coolColorText: "Kuning semasa sejuk (PbO)",
+      coolColorText: "Kuning sejuk / Yellow cold (PbO)",
+      coolColorHtml: 'Kuning semasa sejuk (PbO) <em class="bi-en-inline">Yellow when cold</em>',
       oxideFormula: "PbO",
-      gasList: "NO₂ (gas perang) + O₂ (tidak berwarna)",
+      gasList: 'NO₂ (gas perang <em class="bi-en-inline">brown gas</em>) + O₂ (tidak berwarna <em class="bi-en-inline">colourless</em>)',
       hasCO2: false,
       hasNO2: true,
       hasO2: true,
-      limeResult: "Air kapur kekal jernih (tiada gas CO₂ terbebas).",
-      litmusResult: "Gas perang (NO₂) menukarkan kertas litmus biru lembap menjadi merah (gas bersifat asid).",
-      splintResult: "Kayu uji berbara menyala semula dengan marak (mengesahkan kehadiran gas oksigen, O₂).",
-      equation: "2Pb(NO₃)₂(p) → 2PbO(p) + 4NO₂(g) + O₂(g)",
-      examTip: "Pb(NO₃)₂ menghasilkan bunyi meretik ringan, gas perang NO₂, gas O₂ dan baki PbO (perang panas → kuning sejuk)."
+      limeResult: 'Air kapur kekal jernih (tiada gas CO₂ terbebas).<span class="bi-en">Limewater remains clear (no CO₂ gas released).</span>',
+      litmusResult: 'Gas perang (NO₂) menukarkan kertas litmus biru lembap menjadi merah (gas bersifat asid).<span class="bi-en">Brown gas (NO₂) turns damp blue litmus paper red (acidic gas).</span>',
+      splintResult: 'Kayu uji berbara menyala semula dengan marak (mengesahkan kehadiran gas oksigen, O₂).<span class="bi-en">Glowing wooden splinter relights brightly (confirming presence of oxygen gas, O₂).</span>',
+      equation: "2Pb(NO₃)₂(p/s) → 2PbO(p/s) + 4NO₂(g) + O₂(g)",
+      examTip: 'Pb(NO₃)₂ menghasilkan bunyi meretik ringan, gas perang NO₂, gas O₂ dan baki PbO (perang panas → kuning sejuk).<span class="bi-en">Pb(NO₃)₂ produces slight crackling sound, brown NO₂ gas, O₂ gas, and PbO residue (brown when hot → yellow when cold).</span>'
     }
   };
 
@@ -196,7 +221,7 @@
   function mountHeatSaltLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="hs3d-shell"><div class="hs3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="hs3d-shell"><div class="hs3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -217,8 +242,8 @@
       completed: {}, // { CuCO3: true, ... }
       feedback: {
         kind: "info",
-        title: "Langkah 1: Susun Radas Pemanasan & Air Kapur",
-        text: "Pilih mana-mana daripada 5 garam utama di atas, kemudian apit tabung didih berisi serbuk garam dan celupkan salur penghantar ke dalam air kapur jernih."
+        title: 'Langkah 1: Susun Radas Pemanasan & Air Kapur<span class="bi-en">Step 1: Set Up Heating Apparatus & Limewater</span>',
+        text: 'Pilih mana-mana daripada 5 garam utama di atas, kemudian apit tabung didih berisi serbuk garam dan celupkan salur penghantar ke dalam air kapur jernih.<span class="bi-en">Choose any of the 5 main salts above, then clamp the boiling tube containing the salt powder and dip the delivery tube into clear limewater.</span>'
       }
     };
 
@@ -226,13 +251,13 @@
       <div class="hs3d-shell">
         <div class="hs3d-head">
           <div>
-            <span class="hs3d-pill">Amali Wajib T4 Bab 6 • Simulasi 3D (SP 6.10.2)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kesan Haba ke atas Garam Karbonat &amp; Garam Nitrat</h3>
+            <span class="hs3d-pill">Amali Wajib T4 Bab 6 • Simulasi 3D (SP 6.10.2) <em class="bi-en-inline">Compulsory Practical F4 Ch.6</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kesan Haba ke atas Garam Karbonat &amp; Garam Nitrat<span class="bi-en">Action of Heat on Carbonate &amp; Nitrate Salts</span></h3>
           </div>
           <div class="hs3d-cam-bar">
-            <button type="button" class="hs3d-cam-btn active" data-cam="overview">🔬 Pandangan Penuh</button>
-            <button type="button" class="hs3d-cam-btn" data-cam="heating">🔥 Zum Tabung Didih</button>
-            <button type="button" class="hs3d-cam-btn" data-cam="limewater">🧪 Zum Air Kapur &amp; Gas</button>
+            <button type="button" class="hs3d-cam-btn active" data-cam="overview">🔬 Pandangan Penuh <em class="bi-en-inline">Full View</em></button>
+            <button type="button" class="hs3d-cam-btn" data-cam="heating">🔥 Zum Tabung Didih <em class="bi-en-inline">Zoom Boiling Tube</em></button>
+            <button type="button" class="hs3d-cam-btn" data-cam="limewater">🧪 Zum Air Kapur &amp; Gas <em class="bi-en-inline">Zoom Limewater &amp; Gas</em></button>
           </div>
         </div>
 
@@ -242,10 +267,10 @@
           <div class="hs3d-stage" id="hs3StageWrap">
             <div class="hs3d-badge-left" id="hs3SaltBadge"></div>
             <div class="hs3d-hud">
-              <div style="font-size:0.62rem;color:#fdba74;font-weight:800;" id="hs3HudK">STATUS PEMANASAN</div>
-              <div id="hs3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">28 °C (Sedia)</div>
+              <div style="font-size:0.62rem;color:#fdba74;font-weight:800;" id="hs3HudK">STATUS PEMANASAN / HEATING STATUS</div>
+              <div id="hs3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">28 °C (Sedia / Ready)</div>
             </div>
-            <div class="hs3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikut urutan KSSM: Susun Radas → Panaskan &amp; Uji Gas → Keluarkan Salur Penghantar SEBELUM Padam Api</div>
+            <div class="hs3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikut urutan KSSM: Susun Radas → Panaskan &amp; Uji Gas → Keluarkan Salur Penghantar SEBELUM Padam Api<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • Follow KSSM order: Assemble → Heat &amp; Test Gas → Remove Delivery Tube BEFORE Turning Off Burner</span></div>
           </div>
 
           <div class="hs3d-panel">
@@ -253,8 +278,8 @@
             <div id="hs3FeedbackSlot"></div>
             <div class="hs3d-card" id="hs3ActionCard"></div>
             <div class="hs3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula eksperimen garam semasa</span>
-              <button type="button" id="hs3ResetBtn" class="hs3d-btn hs3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula eksperimen garam semasa<span class="bi-en">Reset current salt experiment</span></span>
+              <button type="button" id="hs3ResetBtn" class="hs3d-btn hs3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -496,28 +521,28 @@
     scene.add(splint.group);
 
     // 9. Papan Label 3D Berkontras Tinggi (APP.createLabelSign)
-    const boilSign = APP.createLabelSign("TABUNG DIDIH", "CuCO₃ (Pepejal hijau)", {
+    const boilSign = APP.createLabelSign("TABUNG DIDIH / BOILING TUBE", "CuCO₃ (Pepejal hijau / Green)", {
       width: 1.48, height: 0.42, borderColor: "#fb923c"
     });
     boilSign.mesh.position.set(-2.05, 2.52, 0.28);
     boilSign.mesh.rotation.y = 0.16;
     scene.add(boilSign.mesh);
 
-    const limeSign = APP.createLabelSign("AIR KAPUR Ca(OH)₂", "Jernih (Sedia Uji CO₂)", {
+    const limeSign = APP.createLabelSign("AIR KAPUR / LIMEWATER", "Jernih / Clear (Test CO₂)", {
       width: 1.48, height: 0.42, borderColor: "#38bdf8"
     });
     limeSign.mesh.position.set(2.42, 1.42, 0.28);
     limeSign.mesh.rotation.y = -0.18;
     scene.add(limeSign.mesh);
 
-    const burnerSign = APP.createLabelSign("PENUNU BUNSEN", "Pemanasan Kuat", {
+    const burnerSign = APP.createLabelSign("PENUNU BUNSEN / BURNER", "Pemanasan Kuat / Strong Heat", {
       width: 1.24, height: 0.34, borderColor: "#f97316"
     });
     burnerSign.mesh.position.set(-1.05, 0.20, 0.88);
     burnerSign.mesh.rotation.x = -0.36;
     scene.add(burnerSign.mesh);
 
-    const deliverySign = APP.createLabelSign("SALUR PENGHANTAR", "Keluarkan Sebelum Padam Api", {
+    const deliverySign = APP.createLabelSign("SALUR PENGHANTAR / DELIVERY", "Keluarkan Dulu / Remove First", {
       width: 1.52, height: 0.36, borderColor: "#fbbf24"
     });
     deliverySign.mesh.position.set(0.20, 4.62, 0.08);
@@ -597,7 +622,7 @@
       splint.group.visible = false;
       litmusGroup.visible = false;
       litmus.setOriginalColor("blue");
-      litmus.setTag("LITMUS BIRU", "#60a5fa");
+      litmus.setTag("LITMUS BIRU / BLUE LITMUS", "#60a5fa");
 
       powderMat.color.setHex(s.initColorHex);
       powderMat.emissive.setHex(0x000000);
@@ -609,13 +634,13 @@
       suctionWarnMat.opacity = 0;
 
       deliveryTargetPos.set(0.0, 1.85, 0.0);
-      boilSign.setText(`TABUNG DIDIH (${s.formula})`, s.initColorText, "#fb923c");
-      limeSign.setText("AIR KAPUR Ca(OH)₂", "Jernih (Sedia Uji CO₂)", "#38bdf8");
+      boilSign.setText(`TABUNG DIDIH / TUBE (${s.formula})`, s.initColorText, "#fb923c");
+      limeSign.setText("AIR KAPUR / LIMEWATER", "Jernih / Clear (Test CO₂)", "#38bdf8");
 
       state.feedback = {
         kind: "info",
-        title: `Langkah 1 (${s.formula}): Susun Radas Pemanasan & Air Kapur`,
-        text: `Tabung didih mengandungi serbuk ${s.name} (${s.initColorText.toLowerCase()}). Klik butang di bawah untuk mengapit tabung didih dan mencelupkan salur penghantar ke dalam air kapur jernih.`
+        title: `Langkah 1 (${s.formula}): Susun Radas Pemanasan & Air Kapur<span class="bi-en">Step 1 (${s.formula}): Set Up Heating Apparatus & Limewater</span>`,
+        text: `Tabung didih mengandungi serbuk ${s.name} (${s.initColorHtml}). Klik butang di bawah untuk mengapit tabung didih dan mencelupkan salur penghantar ke dalam air kapur jernih.<span class="bi-en">The boiling tube contains ${s.nameEn} powder. Click below to clamp the boiling tube and dip the delivery tube into clear limewater.</span>`
       };
       renderUI();
     }
@@ -628,8 +653,8 @@
       autoHand.pulse(delivery.group, 1.15);
       state.feedback = {
         kind: "info",
-        title: "Langkah 2: Panaskan Garam & Uji Gas yang Terbebas",
-        text: `Radas telah disusun kemas! Salur penghantar kini tercelup di dalam air kapur jernih. Nyalakan penunu Bunsen untuk memanaskan ${s.formula} dengan kuat.`
+        title: 'Langkah 2: Panaskan Garam & Uji Gas yang Terbebas<span class="bi-en">Step 2: Heat Salt & Test Gas Released</span>',
+        text: `Radas telah disusun kemas! Salur penghantar kini tercelup di dalam air kapur jernih. Nyalakan penunu Bunsen untuk memanaskan ${s.formula} dengan kuat.<span class="bi-en">Apparatus is set up! The delivery tube is now dipped in clear limewater. Light the Bunsen burner to heat ${s.formula} strongly.</span>`
       };
       renderUI();
     }
@@ -641,13 +666,13 @@
       state.heatProg = 0.02;
       burner.setLit(true);
       autoHand.pulse(burner.group, 1.2);
-      boilSign.setText(`PANAS: ${s.formula} → ${s.oxideFormula}`, s.hotColorText, "#f97316");
+      boilSign.setText(`PANAS / HOT: ${s.formula} → ${s.oxideFormula}`, s.hotColorText, "#f97316");
       state.feedback = {
         kind: "warn",
-        title: `Sedang Memanaskan ${s.formula} dengan Kuat...`,
+        title: `Sedang Memanaskan ${s.formula} dengan Kuat...<span class="bi-en">Heating ${s.formula} Strongly...</span>`,
         text: s.hasCO2
-          ? `Perhatikan perubahan warna pepejal dalam tabung didih (${s.initColorText} → ${s.hotColorText}) serta gelembung gas CO₂ dalam air kapur. Sila jalankan ketiga-tiga ujian gas di bawah!`
-          : `Perhatikan gas perang (NO₂) mula terbebas dan perubahan warna pepejal (${s.initColorText} → ${s.hotColorText}). Sila jalankan ujian air kapur, kertas litmus biru lembap, dan kayu uji berbara di bawah!`
+          ? `Perhatikan perubahan warna pepejal dalam tabung didih (${s.initColorHtml} → ${s.hotColorHtml}) serta gelembung gas CO₂ dalam air kapur. Sila jalankan ketiga-tiga ujian gas di bawah!<span class="bi-en">Observe the colour change of the solid in the boiling tube and CO₂ gas bubbles in limewater. Run all three gas tests below!</span>`
+          : `Perhatikan gas perang (NO₂) mula terbebas dan perubahan warna pepejal (${s.initColorHtml} → ${s.hotColorHtml}). Sila jalankan ujian air kapur, kertas litmus biru lembap, dan kayu uji berbara di bawah!<span class="bi-en">Observe brown gas (NO₂) released and solid colour change. Run the limewater, damp blue litmus paper, and glowing splinter tests below!</span>`
       };
       renderUI();
     }
@@ -664,7 +689,7 @@
         setCameraPreset("limewater");
         state.feedback = {
           kind: s.hasCO2 ? "success" : "info",
-          title: "Ujian 1: Air Kapur (Ca(OH)₂)",
+          title: 'Ujian 1: Air Kapur (Ca(OH)₂)<span class="bi-en">Test 1: Limewater (Ca(OH)₂)</span>',
           text: s.limeResult
         };
       } else if (testType === "litmus") {
@@ -678,7 +703,7 @@
         setCameraPreset("limewater");
         state.feedback = {
           kind: s.hasNO2 ? "success" : "info",
-          title: "Ujian 2: Kertas Litmus Biru Lembap",
+          title: 'Ujian 2: Kertas Litmus Biru Lembap<span class="bi-en">Test 2: Damp Blue Litmus Paper</span>',
           text: s.litmusResult
         };
       } else if (testType === "splint") {
@@ -691,7 +716,7 @@
         setCameraPreset("limewater");
         state.feedback = {
           kind: s.hasO2 ? "success" : "info",
-          title: "Ujian 3: Kayu Uji Berbara",
+          title: 'Ujian 3: Kayu Uji Berbara<span class="bi-en">Test 3: Glowing Wooden Splinter</span>',
           text: s.splintResult
         };
       }
@@ -711,8 +736,8 @@
       setCameraPreset("overview");
       state.feedback = {
         kind: "success",
-        title: "Langkah Berjaga-jaga Dipatuhi! (Tiada Sedutan Balik)",
-        text: "Syabas! Salur penghantar telah dikeluarkan daripada air kapur terlebih dahulu. Sekarang anda boleh memadamkan penunu Bunsen dengan selamat untuk memerhatikan warna baki apabila sejuk."
+        title: 'Langkah Berjaga-jaga Dipatuhi! (Tiada Sedutan Balik)<span class="bi-en">Safety Precaution Followed! (No Back-Suction)</span>',
+        text: 'Syabas! Salur penghantar telah dikeluarkan daripada air kapur terlebih dahulu. Sekarang anda boleh memadamkan penunu Bunsen dengan selamat untuk memerhatikan warna baki apabila sejuk.<span class="bi-en">Well done! The delivery tube was removed from the limewater first. Now you can safely turn off the Bunsen burner to observe the residue colour when cold.</span>'
       };
       renderUI();
     }
@@ -726,8 +751,8 @@
         setCameraPreset("limewater");
         state.feedback = {
           kind: "danger",
-          title: "⚠️ AMARAN SEDUTAN BALIK (BACK-SUCTION)!",
-          text: "JANGAN padamkan penunu Bunsen dahulu! Jika api dipadamkan semasa salur penghantar masih tercelup, penurunan tekanan udara dalam tabung didih akan menyedut air kapur sejuk masuk ke tabung didih panas dan memecahkannya. Sila klik 'Keluarkan Salur Penghantar' dahulu!"
+          title: '⚠️ AMARAN SEDUTAN BALIK (BACK-SUCTION)!<span class="bi-en">WARNING: BACK-SUCTION RISK!</span>',
+          text: 'JANGAN padamkan penunu Bunsen dahulu! Jika api dipadamkan semasa salur penghantar masih tercelup, penurunan tekanan udara dalam tabung didih akan menyedut air kapur sejuk masuk ke tabung didih panas dan memecahkannya. Sila klik \'Keluarkan Salur Penghantar\' dahulu!<span class="bi-en">DO NOT turn off the Bunsen burner first! If the flame is extinguished while the delivery tube is still immersed, the drop in air pressure in the boiling tube will suck cold limewater into the hot boiling tube and crack it. Click \'Remove Delivery Tube\' first!</span>'
         };
         renderUI();
         return;
@@ -738,13 +763,13 @@
       state.coolProg = 0.02;
       burner.setLit(false);
       autoHand.pulse(burner.group, 1.1);
-      boilSign.setText(`SEJUK: Baki ${s.oxideFormula}`, s.coolColorText, "#34d399");
+      boilSign.setText(`SEJUK / COLD: ${s.oxideFormula}`, s.coolColorText, "#34d399");
       state.completed[s.id] = true;
       setCameraPreset("heating");
       state.feedback = {
         kind: "success",
-        title: `Eksperimen ${s.formula} Selesai! Baki Menyejuk...`,
-        text: `Baki ${s.oxideFormula}: ${s.hotColorText} → ${s.coolColorText}. Jadual Rumusan KSSM (Bahasa Melayu) di bawah telah dikemas kini. Cuba uji garam lain untuk melengkapkan kesemua 5 garam!`
+        title: `Eksperimen ${s.formula} Selesai! Baki Menyejuk...<span class="bi-en">Experiment ${s.formula} Complete! Residue Cooling...</span>`,
+        text: `Baki ${s.oxideFormula}: ${s.hotColorHtml} → ${s.coolColorHtml}. Jadual Rumusan KSSM di bawah telah dikemas kini. Cuba uji garam lain untuk melengkapkan kesemua 5 garam!<span class="bi-en">Residue ${s.oxideFormula} cooled. Summary Table below has been updated. Test other salts to complete all 5!</span>`
       };
       renderUI();
     }
@@ -762,7 +787,7 @@
         return `
           <button type="button" class="hs3d-salt-btn ${isActive ? "active" : ""} ${isDone ? "done" : ""}" data-salt="${id}">
             <span><span class="hs3d-dot" style="background:#${item.initColorHex.toString(16).padStart(6, "0")};"></span>${item.formula} ${isDone ? "✅" : ""}</span>
-            <span class="hs3d-salt-sub">${item.name}</span>
+            <span class="hs3d-salt-sub">${item.name}<span class="bi-en">${item.nameEn}</span></span>
           </button>
         `;
       }).join("");
@@ -773,8 +798,8 @@
 
       // Badge garam kiri atas
       saltBadge.innerHTML = `
-        <div style="font-weight:800;color:#f8fafc;">${s.formula} — ${s.name}</div>
-        <div style="font-size:0.67rem;color:#93c5fd;">${s.group} • Warna asal: ${s.initColorText}</div>
+        <div style="font-weight:800;color:#f8fafc;">${s.formula} — ${s.name} <em class="bi-en-inline">${s.nameEn}</em></div>
+        <div style="font-size:0.67rem;color:#93c5fd;">${s.group} <em class="bi-en-inline">${s.groupEn}</em> • Warna asal <em class="bi-en-inline">Initial</em>: ${s.initColorHtml}</div>
       `;
 
       // Indikator 3 langkah KSSM
@@ -782,9 +807,9 @@
       const st2 = state.step >= 3 ? "done" : (state.step >= 1 ? "active" : "");
       const st3 = state.step === 4 ? "done" : (state.step >= 2 ? "active" : "");
       stepTags.innerHTML = `
-        <div class="hs3d-step-tag ${st1}">L1: Susun Radas</div>
-        <div class="hs3d-step-tag ${st2}">L2: Panas &amp; Uji Gas</div>
-        <div class="hs3d-step-tag ${st3}">L3: Elak Sedutan Balik</div>
+        <div class="hs3d-step-tag ${st1}">L1: Susun Radas <em class="bi-en-inline">Setup</em></div>
+        <div class="hs3d-step-tag ${st2}">L2: Panas &amp; Uji Gas <em class="bi-en-inline">Heat &amp; Test</em></div>
+        <div class="hs3d-step-tag ${st3}">L3: Elak Sedutan Balik <em class="bi-en-inline">Safety</em></div>
       `;
 
       // Slot maklum balas
@@ -798,50 +823,50 @@
       // Kad tindakan mengikut state
       if (state.step === 0) {
         actionCard.innerHTML = `
-          <h4>Langkah 1: Susun Radas Pemanasan &amp; Air Kapur</h4>
-          <p>Apit tabung didih berisi 1 spatula <strong>${s.name} (${s.formula})</strong> pada kaki retort dan sambungkan salur penghantar supaya hujungnya tercelup dalam air kapur jernih.</p>
+          <h4>Langkah 1: Susun Radas Pemanasan &amp; Air Kapur<span class="bi-en">Step 1: Set Up Heating Apparatus &amp; Limewater</span></h4>
+          <p>Apit tabung didih berisi 1 spatula <strong>${s.name} (${s.formula})</strong> pada kaki retort dan sambungkan salur penghantar supaya hujungnya tercelup dalam air kapur jernih.<span class="bi-en">Clamp the boiling tube containing 1 spatula of <strong>${s.nameEn} (${s.formula})</strong> onto the retort stand and connect the delivery tube so its end is dipped in clear limewater.</span></p>
           <div class="hs3d-btn-stack">
-            <button type="button" id="hs3DoSetup" class="hs3d-btn hs3d-btn-blue">🔧 Apit Tabung Didih &amp; Celup Salur ke Air Kapur</button>
+            <button type="button" id="hs3DoSetup" class="hs3d-btn hs3d-btn-blue">🔧 Apit Tabung Didih &amp; Celup Salur ke Air Kapur <em class="bi-en-inline">Clamp Tube &amp; Dip Delivery Tube</em></button>
           </div>
         `;
         actionCard.querySelector("#hs3DoSetup").addEventListener("click", handleStep1Setup);
       } else if (state.step === 1) {
         actionCard.innerHTML = `
-          <h4>Langkah 2: Panaskan Garam ${s.formula}</h4>
-          <p>Radas telah siap dipasang. Nyalakan penunu Bunsen dan panaskan serbuk <strong>${s.formula}</strong> dengan kuat sambil memerhatikan perubahan warna baki dan gas yang terbebas.</p>
+          <h4>Langkah 2: Panaskan Garam ${s.formula}<span class="bi-en">Step 2: Heat ${s.formula} Salt</span></h4>
+          <p>Radas telah siap dipasang. Nyalakan penunu Bunsen dan panaskan serbuk <strong>${s.formula}</strong> dengan kuat sambil memerhatikan perubahan warna baki dan gas yang terbebas.<span class="bi-en">Apparatus is ready. Light the Bunsen burner and heat the <strong>${s.formula}</strong> powder strongly while observing residue colour changes and gases released.</span></p>
           <div class="hs3d-btn-stack">
-            <button type="button" id="hs3DoBurn" class="hs3d-btn hs3d-btn-flame">🔥 Nyalakan Penunu Bunsen &amp; Panaskan Kuat</button>
+            <button type="button" id="hs3DoBurn" class="hs3d-btn hs3d-btn-flame">🔥 Nyalakan Penunu Bunsen &amp; Panaskan Kuat <em class="bi-en-inline">Light Bunsen Burner &amp; Heat Strongly</em></button>
           </div>
         `;
         actionCard.querySelector("#hs3DoBurn").addEventListener("click", handleIgniteBurner);
       } else if (state.step === 2) {
         actionCard.innerHTML = `
-          <h4>Langkah 2 &amp; 3: Uji Gas &amp; Langkah Berjaga-jaga</h4>
-          <p>Jalankan 3 ujian gas di bawah, kemudian tamatkan pemanasan mengikut urutan keselamatan KSSM yang betul:</p>
+          <h4>Langkah 2 &amp; 3: Uji Gas &amp; Langkah Berjaga-jaga<span class="bi-en">Step 2 &amp; 3: Test Gas &amp; Safety Precaution</span></h4>
+          <p>Jalankan 3 ujian gas di bawah, kemudian tamatkan pemanasan mengikut urutan keselamatan KSSM yang betul:<span class="bi-en">Run the 3 gas tests below, then stop heating following the correct KSSM safety sequence:</span></p>
           <div class="hs3d-test-grid">
             <button type="button" id="hs3TestLime" class="hs3d-btn ${state.testedLime ? "hs3d-btn-primary" : "hs3d-btn-blue"}">
-              ${state.testedLime ? "✅" : "🧪"} Uji Air Kapur (Kesan Gas CO₂)
+              ${state.testedLime ? "✅" : "🧪"} Uji Air Kapur (Kesan Gas CO₂) <em class="bi-en-inline">Test Limewater</em>
             </button>
             <button type="button" id="hs3TestLitmus" class="hs3d-btn ${state.testedLitmus ? "hs3d-btn-primary" : "hs3d-btn-blue"}">
-              ${state.testedLitmus ? "✅" : "📄"} Uji Kertas Litmus Biru Lembap (Gas Berasid NO₂)
+              ${state.testedLitmus ? "✅" : "📄"} Uji Litmus Biru Lembap (Gas NO₂) <em class="bi-en-inline">Damp Blue Litmus</em>
             </button>
             <button type="button" id="hs3TestSplint" class="hs3d-btn ${state.testedSplint ? "hs3d-btn-primary" : "hs3d-btn-blue"}">
-              ${state.testedSplint ? "✅" : "🪵"} Uji Kayu Uji Berbara (Kesan Gas O₂)
+              ${state.testedSplint ? "✅" : "🪵"} Uji Kayu Uji Berbara (Gas O₂) <em class="bi-en-inline">Glowing Splinter</em>
             </button>
           </div>
           <ul class="hs3d-obs-list">
-            <li><strong>Baki (Panas):</strong> ${s.hotColorText}</li>
-            ${state.testedLime ? `<li><strong>Air Kapur:</strong> ${s.limeResult}</li>` : ""}
-            ${state.testedLitmus ? `<li><strong>Litmus Biru Lembap:</strong> ${s.litmusResult}</li>` : ""}
-            ${state.testedSplint ? `<li><strong>Kayu Uji Berbara:</strong> ${s.splintResult}</li>` : ""}
+            <li><strong>Baki (Panas) <em class="bi-en-inline">Residue (Hot)</em>:</strong> ${s.hotColorHtml}</li>
+            ${state.testedLime ? `<li><strong>Air Kapur <em class="bi-en-inline">Limewater</em>:</strong> ${s.limeResult}</li>` : ""}
+            ${state.testedLitmus ? `<li><strong>Litmus Biru Lembap <em class="bi-en-inline">Damp Blue Litmus</em>:</strong> ${s.litmusResult}</li>` : ""}
+            ${state.testedSplint ? `<li><strong>Kayu Uji Berbara <em class="bi-en-inline">Glowing Splinter</em>:</strong> ${s.splintResult}</li>` : ""}
           </ul>
           <div style="margin-top:10px;padding-top:9px;border-top:1px solid rgba(148,163,184,0.22);">
             <div style="font-size:0.74rem;font-weight:800;color:#fde68a;margin-bottom:6px;">
-              Langkah 3 (Langkah Berjaga-jaga): Pilih tindakan PERTAMA yang betul sebelum menamatkan pemanasan:
+              Langkah 3 (Langkah Berjaga-jaga): Pilih tindakan PERTAMA yang betul sebelum menamatkan pemanasan:<span class="bi-en">Step 3 (Safety Precaution): Choose the FIRST correct action before ending heating:</span>
             </div>
             <div class="hs3d-btn-stack" style="margin-top:0;">
-              <button type="button" id="hs3RemoveTube" class="hs3d-btn hs3d-btn-amber">⬆️ Keluarkan Salur Penghantar daripada Air Kapur</button>
-              <button type="button" id="hs3OffBurnerEarly" class="hs3d-btn hs3d-btn-danger">🧯 Padamkan Penunu Bunsen</button>
+              <button type="button" id="hs3RemoveTube" class="hs3d-btn hs3d-btn-amber">⬆️ Keluarkan Salur Penghantar daripada Air Kapur <em class="bi-en-inline">Remove Delivery Tube</em></button>
+              <button type="button" id="hs3OffBurnerEarly" class="hs3d-btn hs3d-btn-danger">🧯 Padamkan Penunu Bunsen <em class="bi-en-inline">Turn Off Bunsen Burner</em></button>
             </div>
           </div>
         `;
@@ -852,29 +877,29 @@
         actionCard.querySelector("#hs3OffBurnerEarly").addEventListener("click", handleTurnOffBurner);
       } else if (state.step === 3) {
         actionCard.innerHTML = `
-          <h4>Langkah 3: Padamkan Penunu Bunsen &amp; Sejukkan Baki</h4>
-          <p>Salur penghantar sudah selamat dikeluarkan daripada air kapur. Sekarang padamkan penunu Bunsen dan perhatikan warna baki <strong>${s.oxideFormula}</strong> apabila sejuk!</p>
+          <h4>Langkah 3: Padamkan Penunu Bunsen &amp; Sejukkan Baki<span class="bi-en">Step 3: Turn Off Bunsen Burner &amp; Cool Residue</span></h4>
+          <p>Salur penghantar sudah selamat dikeluarkan daripada air kapur. Sekarang padamkan penunu Bunsen dan perhatikan warna baki <strong>${s.oxideFormula}</strong> apabila sejuk!<span class="bi-en">The delivery tube has been safely removed from the limewater. Now turn off the Bunsen burner and observe the colour of residue <strong>${s.oxideFormula}</strong> when cold!</span></p>
           <div class="hs3d-btn-stack">
-            <button type="button" id="hs3OffBurnerSafe" class="hs3d-btn hs3d-btn-primary">🧯 Padamkan Penunu Bunsen &amp; Perhatikan Baki Sejuk</button>
+            <button type="button" id="hs3OffBurnerSafe" class="hs3d-btn hs3d-btn-primary">🧯 Padamkan Penunu Bunsen &amp; Perhatikan Baki Sejuk <em class="bi-en-inline">Turn Off Burner &amp; Cool</em></button>
           </div>
         `;
         actionCard.querySelector("#hs3OffBurnerSafe").addEventListener("click", handleTurnOffBurner);
       } else {
         const nextSalt = SALT_ORDER.find((id) => !state.completed[id]);
         actionCard.innerHTML = `
-          <h4>✅ Pemerhatian Lengkap: ${s.name} (${s.formula})</h4>
+          <h4>✅ Pemerhatian Lengkap: ${s.name} (${s.formula})<span class="bi-en">Complete Observations: ${s.nameEn} (${s.formula})</span></h4>
           <ul class="hs3d-obs-list">
-            <li><strong>Warna Asal:</strong> ${s.initColorText}</li>
-            <li><strong>Baki Semasa Panas:</strong> ${s.hotColorText}</li>
-            <li><strong>Baki Semasa Sejuk:</strong> ${s.coolColorText}</li>
-            <li><strong>Gas Terbebas:</strong> ${s.gasList}</li>
-            <li><strong>Persamaan Kimia:</strong> <code>${s.equation}</code></li>
-            <li><strong>Tip SPM:</strong> ${s.examTip}</li>
+            <li><strong>Warna Asal <em class="bi-en-inline">Initial Colour</em>:</strong> ${s.initColorHtml}</li>
+            <li><strong>Baki Semasa Panas <em class="bi-en-inline">Residue When Hot</em>:</strong> ${s.hotColorHtml}</li>
+            <li><strong>Baki Semasa Sejuk <em class="bi-en-inline">Residue When Cold</em>:</strong> ${s.coolColorHtml}</li>
+            <li><strong>Gas Terbebas <em class="bi-en-inline">Gas Released</em>:</strong> ${s.gasList}</li>
+            <li><strong>Persamaan Kimia <em class="bi-en-inline">Chemical Equation</em>:</strong> <code>${s.equation}</code></li>
+            <li><strong>Tip SPM <em class="bi-en-inline">SPM Tip</em>:</strong> ${s.examTip}</li>
           </ul>
           <div class="hs3d-btn-stack">
             ${nextSalt
-              ? `<button type="button" id="hs3NextSalt" class="hs3d-btn hs3d-btn-blue">➡️ Uji Garam Seterusnya: ${SALTS[nextSalt].formula} (${SALTS[nextSalt].name})</button>`
-              : `<div class="hs3d-alert success"><strong>🏆 Tahniah!</strong> Kesemua 5 garam utama KSSM (SP 6.10.2) telah berjaya diuji!</div>`
+              ? `<button type="button" id="hs3NextSalt" class="hs3d-btn hs3d-btn-blue">➡️ Uji Garam Seterusnya: ${SALTS[nextSalt].formula} (${SALTS[nextSalt].name}) <em class="bi-en-inline">Next Salt</em></button>`
+              : `<div class="hs3d-alert success"><strong>🏆 Tahniah!</strong> Kesemua 5 garam utama KSSM (SP 6.10.2) telah berjaya diuji!<span class="bi-en"><strong>Congratulations!</strong> All 5 main KSSM salts (SP 6.10.2) have been successfully tested!</span></div>`
             }
           </div>
         `;
@@ -889,15 +914,15 @@
           const done = !!state.completed[id];
           return `
             <tr style="${done ? "" : "opacity:0.48;"}">
-              <td><strong>${item.formula}</strong><br/><span style="font-size:0.68rem;color:#94a3b8;">${item.name}</span></td>
-              <td>${item.initColorText}</td>
-              <td>${done ? `${item.hotColorText}<br/><strong>Sejuk:</strong> ${item.coolColorText}` : "<em>Belum diuji</em>"}</td>
+              <td><strong>${item.formula}</strong><br/><span style="font-size:0.68rem;color:#94a3b8;">${item.name}<span class="bi-en">${item.nameEn}</span></span></td>
+              <td>${item.initColorHtml}</td>
+              <td>${done ? `${item.hotColorHtml}<br/><strong>Sejuk <em class="bi-en-inline">Cold</em>:</strong> ${item.coolColorHtml}` : 'Belum diuji<span class="bi-en">Not yet tested</span>'}</td>
               <td>${done ? item.gasList : "<em>—</em>"}</td>
               <td>${done
                 ? (item.hasCO2
-                    ? "Air kapur mengeruh; kayu uji berbara tidak menyala semula."
-                    : "Air kapur kekal jernih; gas perang menukarkan litmus biru lembap → merah; kayu uji berbara menyala semula.")
-                : "<em>Selesaikan Langkah 3 untuk membuka rekod</em>"}</td>
+                    ? 'Air kapur mengeruh; kayu uji berbara tidak menyala semula.<span class="bi-en">Limewater turns chalky; glowing splinter does not relight.</span>'
+                    : 'Air kapur kekal jernih; gas perang menukarkan litmus biru lembap → merah; kayu uji berbara menyala semula.<span class="bi-en">Limewater remains clear; brown gas turns damp blue litmus → red; glowing splinter relights.</span>')
+                : 'Selesaikan Langkah 3 untuk membuka rekod<span class="bi-en">Complete Step 3 to unlock record</span>'}</td>
               <td>${done ? `<code>${item.equation}</code>` : "<em>—</em>"}</td>
             </tr>
           `;
@@ -907,30 +932,32 @@
           <div class="hs3d-summary">
             <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
               <div>
-                <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Jadual Rumusan Kesan Haba ke atas Garam Karbonat &amp; Garam Nitrat (SP 6.10.2)</strong>
-                <div style="font-size:0.74rem;color:#cbd5e1;margin-top:2px;">Kemajuan rekod eksperimen: <strong>${completedCount} / 5 garam</strong> telah diselesaikan mengikut prosedur keselamatan KSSM.</div>
+                <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Jadual Rumusan Kesan Haba ke atas Garam Karbonat &amp; Garam Nitrat (SP 6.10.2)<span class="bi-en">Summary Table: Action of Heat on Carbonate &amp; Nitrate Salts (SP 6.10.2)</span></strong>
+                <div style="font-size:0.74rem;color:#cbd5e1;margin-top:2px;">Kemajuan rekod eksperimen: <strong>${completedCount} / 5 garam</strong> telah diselesaikan mengikut prosedur keselamatan KSSM.<span class="bi-en">Experiment record progress: <strong>${completedCount} / 5 salts</strong> completed following KSSM safety procedures.</span></div>
               </div>
             </div>
             <table class="hs3d-table">
               <thead>
                 <tr>
-                  <th>Garam</th>
-                  <th>Warna Asal</th>
-                  <th>Warna Baki Oksida (Panas → Sejuk)</th>
-                  <th>Gas Terbebas</th>
-                  <th>Pemerhatian Ujian Gas</th>
-                  <th>Persamaan Kimia Seimbang</th>
+                  <th>Garam<span class="bi-en">Salt</span></th>
+                  <th>Warna Asal<span class="bi-en">Initial Colour</span></th>
+                  <th>Warna Baki Oksida (Panas → Sejuk)<span class="bi-en">Oxide Residue Colour (Hot → Cold)</span></th>
+                  <th>Gas Terbebas<span class="bi-en">Gas Released</span></th>
+                  <th>Pemerhatian Ujian Gas<span class="bi-en">Gas Test Observations</span></th>
+                  <th>Persamaan Kimia Seimbang<span class="bi-en">Balanced Chemical Equation</span></th>
                 </tr>
               </thead>
               <tbody>${rows}</tbody>
             </table>
             <div class="hs3d-alert info" style="margin-top:10px;">
-              <strong>🛡️ Mengapa salur penghantar MESTI dikeluarkan daripada air kapur sebelum memadamkan penunu Bunsen?</strong>
+              <strong>🛡️ Mengapa salur penghantar MESTI dikeluarkan daripada air kapur sebelum memadamkan penunu Bunsen? <em class="bi-en-inline">Why MUST the delivery tube be removed from limewater before turning off the Bunsen burner?</em></strong><br/>
               Apabila pemanasan dihentikan, udara di dalam tabung didih menyejuk dan mengecut lalu menurunkan tekanan dalaman. Jika salur penghantar masih tercelup, air kapur sejuk akan disedut masuk ke dalam tabung didih yang panas (<strong>sedutan balik / back-suction</strong>) dan boleh menyebabkan tabung didih kaca retak atau pecah.
+              <span class="bi-en">When heating stops, the air inside the boiling tube cools and contracts, lowering the internal pressure. If the delivery tube remains immersed, cold limewater will be sucked back into the hot boiling tube (<strong>back-suction</strong>) and may cause the glass boiling tube to crack or shatter.</span>
             </div>
             <div class="hs3d-alert warn" style="margin-top:8px;">
-              <strong>📌 Nota Kestabilan Terma KSSM (Na₂CO₃ &amp; NaNO₃):</strong>
-              Garam karbonat logam Kumpulan 1 seperti <strong>Na₂CO₃</strong> dan <strong>K₂CO₃</strong> adalah stabil terhadap haba dan <strong>tidak terurai</strong> apabila dipanaskan (tiada gas CO₂ dibebaskan). Bagi garam nitrat Kumpulan 1 seperti <strong>NaNO₃</strong> dan <strong>KNO₃</strong>, pemanasan hanya menguraikannya kepada garam nitrit dan gas oksigen sahaja (<code>2NaNO₃(p) → 2NaNO₂(p) + O₂(g)</code>), tanpa membebaskan gas perang NO₂.
+              <strong>📌 Nota Kestabilan Terma KSSM (Na₂CO₃ &amp; NaNO₃) <em class="bi-en-inline">KSSM Thermal Stability Note</em>:</strong><br/>
+              Garam karbonat logam Kumpulan 1 seperti <strong>Na₂CO₃</strong> dan <strong>K₂CO₃</strong> adalah stabil terhadap haba dan <strong>tidak terurai</strong> apabila dipanaskan (tiada gas CO₂ dibebaskan). Bagi garam nitrat Kumpulan 1 seperti <strong>NaNO₃</strong> dan <strong>KNO₃</strong>, pemanasan hanya menguraikannya kepada garam nitrit dan gas oksigen sahaja (<code>2NaNO₃(p/s) → 2NaNO₂(p/s) + O₂(g)</code>), tanpa membebaskan gas perang NO₂.
+              <span class="bi-en">Group 1 metal carbonates such as <strong>Na₂CO₃</strong> and <strong>K₂CO₃</strong> are thermally stable and <strong>do not decompose</strong> when heated (no CO₂ released). For Group 1 nitrates like <strong>NaNO₃</strong> and <strong>KNO₃</strong>, heating decomposes them into nitrite salt and oxygen gas only (<code>2NaNO₃(s) → 2NaNO₂(s) + O₂(g)</code>), without releasing brown NO₂ gas.</span>
             </div>
           </div>
         `;
@@ -949,19 +976,19 @@
     function updateHud() {
       const s = getSalt();
       if (state.step === 0) {
-        hudK.textContent = "LANGKAH 1 • SEDIA";
+        hudK.textContent = "LANGKAH 1 / STEP 1 • SEDIA / READY";
         hudV.textContent = `28 °C • ${s.formula}`;
       } else if (state.step === 1) {
-        hudK.textContent = "RADAS TERSUSUN";
-        hudV.textContent = `28 °C • Sedia Panas`;
+        hudK.textContent = "RADAS TERSUSUN / ASSEMBLED";
+        hudV.textContent = `28 °C • Sedia Panas / Ready`;
       } else if (state.step === 2 || state.step === 3) {
         const temp = Math.round(28 + state.heatProg * 420);
-        hudK.textContent = state.step === 3 ? "SALUR DIKELUARKAN" : "PEMANASAN KUAT";
-        hudV.textContent = `${temp} °C • ${s.oxideFormula} (Panas)`;
+        hudK.textContent = state.step === 3 ? "SALUR KELUAR / TUBE REMOVED" : "PEMANASAN / HEATING";
+        hudV.textContent = `${temp} °C • ${s.oxideFormula} (Panas / Hot)`;
       } else {
         const temp = Math.round(448 - state.coolProg * 418);
-        hudK.textContent = state.coolProg >= 0.98 ? "SEJUK • SELESAI" : "MENYEJUK...";
-        hudV.textContent = `${temp} °C • ${s.oxideFormula} (Sejuk)`;
+        hudK.textContent = state.coolProg >= 0.98 ? "SEJUK • SELESAI / DONE" : "MENYEJUK / COOLING...";
+        hudV.textContent = `${temp} °C • ${s.oxideFormula} (Sejuk / Cold)`;
       }
     }
 
@@ -997,7 +1024,7 @@
           limeLiqMat.opacity = 0.42 + state.limeCloudy * 0.50;
           limeTopMat.opacity = 0.38 + state.limeCloudy * 0.52;
           if (prevCloudy <= 0.35 && state.limeCloudy > 0.35) {
-            limeSign.setText("AIR KAPUR KERUH!", "Mendakan CaCO₃ (CO₂ Hadir)", "#34d399");
+            limeSign.setText("AIR KAPUR KERUH! / CLOUDY!", "Mendakan CaCO₃ (CO₂ Hadir / Present)", "#34d399");
           }
         }
       } else if (state.step === 4) {
@@ -1064,14 +1091,14 @@
           if (distLit < 0.35) {
             litmusColorProg = Math.min(1, litmusColorProg + dt * 0.65);
             litmus.setReactionProgress(litmusColorProg, "red");
-            if (litmusColorProg > 0.25) litmus.setTag("BIRU → MERAH (NO₂)!", "#f87171");
+            if (litmusColorProg > 0.25) litmus.setTag("BIRU → MERAH / BLUE → RED (NO₂)!", "#f87171");
           } else {
             litmus.setOriginalColor("blue");
-            litmus.setTag("LITMUS BIRU", "#60a5fa");
+            litmus.setTag("LITMUS BIRU / BLUE LITMUS", "#60a5fa");
           }
         } else {
           litmus.setOriginalColor("blue");
-          if (distLit < 0.35) litmus.setTag("KEKAL BIRU", "#60a5fa");
+          if (distLit < 0.35) litmus.setTag("KEKAL BIRU / REMAINS BLUE", "#60a5fa");
         }
       }
 

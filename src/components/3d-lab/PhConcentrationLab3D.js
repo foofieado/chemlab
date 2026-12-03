@@ -17,33 +17,43 @@
     acid: {
       id: "acid",
       code: "Eksperimen 6.3",
+      codeEn: "Experiment 6.3",
       title: "Asid Hidroklorik (HCl) — Kepekatan Berbeza",
+      titleEn: "Hydrochloric Acid (HCl) — Different Concentrations",
       reagent: "HCl",
       reagentName: "Asid Hidroklorik",
+      reagentNameEn: "Hydrochloric Acid",
       ionSym: "H⁺",
       ionName: "ion hidrogen, H⁺",
+      ionNameEn: "hydrogen ions, H⁺",
       formulaRule: "pH = −log₁₀[H⁺]",
       conclusionRule: "Semakin tinggi kepekatan ion H⁺, semakin rendah nilai pH (semakin kuat sifat keasidan).",
+      conclusionRuleEn: "The higher the concentration of H⁺ ions, the lower the pH value (the stronger the acidity).",
       samples: [
-        { idx: 0, conc: "0.1", concLabel: "0.1 mol dm⁻³", ionConc: "0.1 mol dm⁻³", ph: 1.0, colorHex: 0xdc2626, colorName: "Merah", calc: "−log(0.1) = 1.0" },
-        { idx: 1, conc: "0.01", concLabel: "0.01 mol dm⁻³", ionConc: "0.01 mol dm⁻³", ph: 2.0, colorHex: 0xf97316, colorName: "Merah jambu / Jingga", calc: "−log(0.01) = 2.0" },
-        { idx: 2, conc: "0.001", concLabel: "0.001 mol dm⁻³", ionConc: "0.001 mol dm⁻³", ph: 3.0, colorHex: 0xfbbf24, colorName: "Jingga kekuningan", calc: "−log(0.001) = 3.0" }
+        { idx: 0, conc: "0.1", concLabel: "0.1 mol dm⁻³", ionConc: "0.1 mol dm⁻³", ph: 1.0, colorHex: 0xdc2626, colorName: "Merah", colorNameEn: "Red", calc: "−log(0.1) = 1.0" },
+        { idx: 1, conc: "0.01", concLabel: "0.01 mol dm⁻³", ionConc: "0.01 mol dm⁻³", ph: 2.0, colorHex: 0xf97316, colorName: "Merah jambu / Jingga", colorNameEn: "Pink / Orange", calc: "−log(0.01) = 2.0" },
+        { idx: 2, conc: "0.001", concLabel: "0.001 mol dm⁻³", ionConc: "0.001 mol dm⁻³", ph: 3.0, colorHex: 0xfbbf24, colorName: "Jingga kekuningan", colorNameEn: "Yellowish-orange", calc: "−log(0.001) = 3.0" }
       ]
     },
     alkali: {
       id: "alkali",
       code: "Eksperimen 6.4",
+      codeEn: "Experiment 6.4",
       title: "Natrium Hidroksida (NaOH) — Kepekatan Berbeza",
+      titleEn: "Sodium Hydroxide (NaOH) — Different Concentrations",
       reagent: "NaOH",
       reagentName: "Natrium Hidroksida",
+      reagentNameEn: "Sodium Hydroxide",
       ionSym: "OH⁻",
       ionName: "ion hidroksida, OH⁻",
+      ionNameEn: "hydroxide ions, OH⁻",
       formulaRule: "pOH = −log₁₀[OH⁻]  •  pH = 14 − pOH",
       conclusionRule: "Semakin tinggi kepekatan ion OH⁻, semakin tinggi nilai pH (semakin kuat sifat kealkalian).",
+      conclusionRuleEn: "The higher the concentration of OH⁻ ions, the higher the pH value (the stronger the alkalinity).",
       samples: [
-        { idx: 0, conc: "0.1", concLabel: "0.1 mol dm⁻³", ionConc: "0.1 mol dm⁻³", ph: 13.0, colorHex: 0x581c87, colorName: "Ungu tua", calc: "14 − (−log 0.1) = 13.0" },
-        { idx: 1, conc: "0.01", concLabel: "0.01 mol dm⁻³", ionConc: "0.01 mol dm⁻³", ph: 12.0, colorHex: 0x7c3aed, colorName: "Ungu", calc: "14 − (−log 0.01) = 12.0" },
-        { idx: 2, conc: "0.001", concLabel: "0.001 mol dm⁻³", ionConc: "0.001 mol dm⁻³", ph: 11.0, colorHex: 0x1d4ed8, colorName: "Biru tua", calc: "14 − (−log 0.001) = 11.0" }
+        { idx: 0, conc: "0.1", concLabel: "0.1 mol dm⁻³", ionConc: "0.1 mol dm⁻³", ph: 13.0, colorHex: 0x581c87, colorName: "Ungu tua", colorNameEn: "Dark purple", calc: "14 − (−log 0.1) = 13.0" },
+        { idx: 1, conc: "0.01", concLabel: "0.01 mol dm⁻³", ionConc: "0.01 mol dm⁻³", ph: 12.0, colorHex: 0x7c3aed, colorName: "Ungu", colorNameEn: "Purple", calc: "14 − (−log 0.01) = 12.0" },
+        { idx: 2, conc: "0.001", concLabel: "0.001 mol dm⁻³", ionConc: "0.001 mol dm⁻³", ph: 11.0, colorHex: 0x1d4ed8, colorName: "Biru tua", colorNameEn: "Dark blue", calc: "14 − (−log 0.001) = 11.0" }
       ]
     }
   };
@@ -194,7 +204,7 @@
       ctx.fillStyle = "#94a3b8";
       ctx.font = "700 18px 'Plus Jakarta Sans', sans-serif";
       ctx.textAlign = "left";
-      ctx.fillText("METER pH DIGITAL", 18, 32);
+      ctx.fillText("METER pH / pH METER", 18, 32);
       ctx.textAlign = "right";
       ctx.fillText("25.0 °C", 302, 32);
 
@@ -205,11 +215,11 @@
 
       ctx.fillStyle = "#e2e8f0";
       ctx.font = "700 20px 'JetBrains Mono', monospace";
-      ctx.fillText(subText || "SEDIA DIUJI", 160, 152);
+      ctx.fillText(subText || "SEDIA / READY", 160, 152);
       lcdTex.needsUpdate = true;
     }
 
-    setReading(7.0, "AIR SULING (SEDIA)", "#34d399");
+    setReading(7.0, "AIR SULING / WATER", "#34d399");
 
     return { consoleGroup, probeGroup, setReading };
   }
@@ -265,7 +275,7 @@
   function mountPhConcentrationLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="phc-shell"><div class="phc-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="phc-shell"><div class="phc-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -280,8 +290,8 @@
       livePh: 7.0,
       feedback: {
         kind: "info",
-        title: "Eksperimen 6.3: Ukur pH Asid Hidroklorik (HCl) pada 3 Kepekatan",
-        text: "Pilih kepekatan 0.1, 0.01, atau 0.001 mol dm⁻³ di atas, kemudian celup Prob Meter pH dan titiskan Penunjuk Semesta."
+        title: "Eksperimen 6.3: Ukur pH Asid Hidroklorik (HCl) pada 3 Kepekatan<span class=\"bi-en\">Experiment 6.3: Measure pH of Hydrochloric Acid (HCl) at 3 Concentrations</span>",
+        text: "Pilih kepekatan 0.1, 0.01, atau 0.001 mol dm⁻³ di atas, kemudian celup Prob Meter pH dan titiskan Penunjuk Semesta.<span class=\"bi-en\">Select a concentration of 0.1, 0.01, or 0.001 mol dm⁻³ above, then dip the pH Meter Probe and add drops of Universal Indicator.</span>"
       }
     };
 
@@ -289,13 +299,13 @@
       <div class="phc-shell">
         <div class="phc-head">
           <div>
-            <span class="phc-pill">Eksperimen Wajib 6.3 &amp; 6.4 • T4 Bab 6 • Simulasi 3D (SP 6.2.3)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Hubungan Nilai pH dengan Kepekatan Ion H⁺ &amp; Ion OH⁻</h3>
+            <span class="phc-pill">Eksperimen Wajib 6.3 &amp; 6.4 • T4 Bab 6 • Simulasi 3D (SP 6.2.3) <em class="bi-en-inline">Compulsory Exp 6.3 &amp; 6.4 • F4 Ch 6 (LS 6.2.3)</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Hubungan Nilai pH dengan Kepekatan Ion H⁺ &amp; Ion OH⁻<span class="bi-en">Relationship Between pH Value and Concentration of H⁺ &amp; OH⁻ Ions</span></h3>
           </div>
           <div class="phc-cam-bar">
-            <button type="button" class="phc-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="phc-cam-btn" data-cam="meter">📟 Zum Meter pH</button>
-            <button type="button" class="phc-cam-btn" data-cam="beakers">🧪 Zum Bikar &amp; Warna pH</button>
+            <button type="button" class="phc-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="phc-cam-btn" data-cam="meter">📟 Zum Meter pH <em class="bi-en-inline">pH Meter</em></button>
+            <button type="button" class="phc-cam-btn" data-cam="beakers">🧪 Zum Bikar &amp; Warna pH <em class="bi-en-inline">Beakers &amp; pH</em></button>
           </div>
         </div>
 
@@ -306,18 +316,18 @@
           <div class="phc-stage" id="phcStageWrap">
             <div class="phc-badge-left" id="phcLeftBadge"></div>
             <div class="phc-hud">
-              <div style="font-size:0.62rem;color:#6ee7b7;font-weight:800;" id="phcHudK">METER pH DIGITAL</div>
+              <div style="font-size:0.62rem;color:#6ee7b7;font-weight:800;" id="phcHudK">METER pH / pH METER</div>
               <div id="phcHudV" style="font-family:'JetBrains Mono',monospace;font-size:1.02rem;font-weight:800;color:#f8fafc;">pH 7.00</div>
             </div>
-            <div class="phc-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Celup Prob Meter pH &amp; titis Penunjuk Semesta bagi ketiga-tiga kepekatan</div>
+            <div class="phc-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Celup Prob Meter pH &amp; titis Penunjuk Semesta bagi ketiga-tiga kepekatan <em class="bi-en-inline">Drag to orbit • Scroll/Pinch to zoom • Dip pH Probe &amp; add Universal Indicator for all 3 concentrations</em></div>
           </div>
 
           <div class="phc-panel">
             <div id="phcFeedbackSlot"></div>
             <div class="phc-card" id="phcActionCard"></div>
             <div class="phc-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula eksperimen semasa</span>
-              <button type="button" id="phcResetBtn" class="phc-btn phc-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula eksperimen semasa <em class="bi-en-inline">Reset current experiment</em></span>
+              <button type="button" id="phcResetBtn" class="phc-btn phc-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -392,7 +402,7 @@
     scene.add(miniRack.group);
 
     // 3. Botol Penitis Penunjuk Semesta (Kiri, x = -2.55)
-    const dropper = APP.createDropperBottle("Penunjuk", "Semesta pH", 0x16a34a);
+    const dropper = APP.createDropperBottle("Penunjuk / Ind.", "Semesta / Univ. pH", 0x16a34a);
     dropper.group.position.set(-2.55, 0.0, 0.35);
     scene.add(dropper.group);
 
@@ -400,7 +410,7 @@
     scene.add(droplet);
 
     // 4. Bikar Bilas Air Suling untuk membilas elektrod meter pH antara setiap kepekatan
-    const rinseBeaker = APP.createBeaker("Bilas", "Air Suling", 0xbae6fd);
+    const rinseBeaker = APP.createBeaker("Bilas / Rinse", "Air / Water", 0xbae6fd);
     rinseBeaker.group.scale.setScalar(0.78);
     rinseBeaker.group.position.set(1.95, 0.0, -0.65);
     rinseBeaker.setLiquidState(0.68, new THREE.Color(0xbae6fd), 0.46);
@@ -434,7 +444,7 @@
     updateProbeWire();
 
     // 6. Papan Label 3D Berkontras Tinggi (APP.createLabelSign)
-    const dropperSign = APP.createLabelSign("PENUNJUK SEMESTA", "Uji Warna pH", {
+    const dropperSign = APP.createLabelSign("PENUNJUK / INDICATOR", "Uji Warna / pH Colour", {
       width: 1.24, height: 0.34, borderColor: "#22c55e"
     });
     dropperSign.mesh.position.set(-2.55, 0.20, 1.16);
@@ -443,7 +453,7 @@
 
     const beakerSigns = beakerXs.map((bx, idx) => {
       const lbl = ["0.1 M", "0.01 M", "0.001 M"][idx];
-      const sign = APP.createLabelSign(`HCl ${lbl}`, "20 cm³ • Belum Diukur", {
+      const sign = APP.createLabelSign(`HCl ${lbl}`, "20 cm³ • Sedia / Ready", {
         width: 1.12, height: 0.34, borderColor: "#38bdf8"
       });
       sign.mesh.position.set(bx, 0.20, 1.18);
@@ -452,13 +462,13 @@
       return sign;
     });
 
-    const rinseSign = APP.createLabelSign("BIKAR BILAS", "Air Suling (pH 7.0)", {
+    const rinseSign = APP.createLabelSign("BIKAR BILAS / RINSE", "Air Suling / Water (pH 7.0)", {
       width: 1.16, height: 0.32, borderColor: "#38bdf8"
     });
     rinseSign.mesh.position.set(1.95, 1.22, -1.24);
     scene.add(rinseSign.mesh);
 
-    const meterSign = APP.createLabelSign("METER pH DIGITAL", "Elektrod Kaca (25 °C)", {
+    const meterSign = APP.createLabelSign("METER pH / pH METER", "Elektrod Kaca / Probe (25°C)", {
       width: 1.28, height: 0.34, borderColor: "#34d399"
     });
     meterSign.mesh.position.set(2.45, 0.20, 1.18);
@@ -555,7 +565,7 @@
         const hexCol = `#${smp.colorHex.toString(16).padStart(6, "0")}`;
         beakerSigns[i].setText(
           `${exp.reagent} ${smp.conc} M`,
-          probeArr[i] ? `pH ${smp.ph.toFixed(1)}${indArr[i] ? " • " + smp.colorName.split(" ")[0] : ""}` : "20 cm³ • Sedia",
+          probeArr[i] ? `pH ${smp.ph.toFixed(1)}${indArr[i] ? " • " + smp.colorName.split(" ")[0] : ""}` : "20 cm³ • Sedia/Ready",
           probeArr[i] || indArr[i] ? hexCol : (i === state.activeIdx ? "#38bdf8" : "#64748b")
         );
       });
@@ -567,13 +577,13 @@
       state.activeIdx = 0;
       state.livePh = 7.0;
       moveProbeTo(probeHomePos);
-      phMeter.setReading(7.0, `${getExp().reagent} (BILAS)`, "#34d399");
+      phMeter.setReading(7.0, `${getExp().reagent} (BILAS/RINSE)`, "#34d399");
       syncSceneColors();
       const exp = getExp();
       state.feedback = {
         kind: "info",
-        title: `${exp.code}: ${exp.title}`,
-        text: `Uji 20 cm³ larutan ${exp.reagent} pada kepekatan 0.1, 0.01 dan 0.001 mol dm⁻³. Bilas elektrod meter pH dengan air suling antara setiap kepekatan untuk bacaan tepat.`
+        title: `${exp.code}: ${exp.title}<span class="bi-en">${exp.codeEn}: ${exp.titleEn}</span>`,
+        text: `Uji 20 cm³ larutan ${exp.reagent} pada kepekatan 0.1, 0.01 dan 0.001 mol dm⁻³. Bilas elektrod meter pH dengan air suling antara setiap kepekatan untuk bacaan tepat.<span class="bi-en">Test 20 cm³ of ${exp.reagent} solution at concentrations of 0.1, 0.01 and 0.001 mol dm⁻³. Rinse the pH meter electrode with distilled water between each concentration for accurate readings.</span>`
       };
       renderUI();
     }
@@ -598,12 +608,12 @@
       } else {
         state.livePh = 7.0;
         moveProbeTo(probeHomePos);
-        phMeter.setReading(7.0, "BILAS AIR SULING", "#34d399");
+        phMeter.setReading(7.0, "BILAS / RINSE", "#34d399");
       }
       state.feedback = {
         kind: "info",
-        title: `Bikar Dipilih: 20 cm³ ${exp.reagent} ${smp.concLabel}`,
-        text: "Elektrod dibilas dengan air suling dahulu (pH 7.00). Jalankan Langkah 1 (celup Prob Meter pH) dan Langkah 2 (titis Penunjuk Semesta) untuk merekod nilai pH dan warna."
+        title: `Bikar Dipilih: 20 cm³ ${exp.reagent} ${smp.concLabel}<span class="bi-en">Beaker Selected: 20 cm³ ${exp.reagent} ${smp.concLabel}</span>`,
+        text: "Elektrod dibilas dengan air suling dahulu (pH 7.00). Jalankan Langkah 1 (celup Prob Meter pH) dan Langkah 2 (titis Penunjuk Semesta) untuk merekod nilai pH dan warna.<span class=\"bi-en\">The electrode is rinsed with distilled water first (pH 7.00). Perform Step 1 (dip pH Meter Probe) and Step 2 (add Universal Indicator) to record the pH value and colour.</span>"
       };
       renderUI();
     }
@@ -617,8 +627,8 @@
       moveProbeTo(new THREE.Vector3(beakerXs[state.activeIdx], 0.32, 0.35));
       state.feedback = {
         kind: "warn",
-        title: `Mengukur pH 20 cm³ ${exp.reagent} ${smp.concLabel}...`,
-        text: "Prob elektrod Meter pH diangkat dari bikar bilas air suling dan dicelupkan ke dalam larutan. Perhatikan bacaan stabil pada skrin LCD digital!"
+        title: `Mengukur pH 20 cm³ ${exp.reagent} ${smp.concLabel}...<span class="bi-en">Measuring pH of 20 cm³ ${exp.reagent} ${smp.concLabel}...</span>`,
+        text: "Prob elektrod Meter pH diangkat dari bikar bilas air suling dan dicelupkan ke dalam larutan. Perhatikan bacaan stabil pada skrin LCD digital!<span class=\"bi-en\">The pH Meter electrode probe is lifted from the distilled water rinse beaker and dipped into the solution. Observe the steady reading on the digital LCD screen!</span>"
       };
       renderUI();
     }
@@ -633,8 +643,8 @@
       setCameraPreset("beakers");
       state.feedback = {
         kind: "info",
-        title: `Menitiskan Penunjuk Semesta ke dalam 20 cm³ ${exp.reagent} ${smp.concLabel}...`,
-        text: "Prob meter pH dikembalikan ke bikar bilas air suling sementara Penunjuk Semesta dititiskan ke dalam bikar dan tabung uji rujukan."
+        title: `Menitiskan Penunjuk Semesta ke dalam 20 cm³ ${exp.reagent} ${smp.concLabel}...<span class="bi-en">Adding Universal Indicator into 20 cm³ ${exp.reagent} ${smp.concLabel}...</span>`,
+        text: "Prob meter pH dikembalikan ke bikar bilas air suling sementara Penunjuk Semesta dititiskan ke dalam bikar dan tabung uji rujukan.<span class=\"bi-en\">The pH meter probe is returned to the distilled water rinse beaker while Universal Indicator is dropped into the beaker and reference test tube.</span>"
       };
       renderUI();
     }
@@ -652,10 +662,10 @@
 
       modeBar.innerHTML = `
         <button type="button" id="phcAcidBtn" class="phc-mode-btn ${state.mode === "acid" ? "active" : ""} ${acidDone ? "done" : ""}">
-          🍋 Eksperimen 6.3: Asid Hidroklorik, HCl (pH 1–3) ${acidDone ? "✅" : ""}
+          🍋 Eksperimen 6.3: Asid Hidroklorik, HCl (pH 1–3) ${acidDone ? "✅" : ""}<span class="bi-en">Experiment 6.3: Hydrochloric Acid, HCl (pH 1–3)</span>
         </button>
         <button type="button" id="phcAlkBtn" class="phc-mode-btn ${state.mode === "alkali" ? "active" : ""} ${alkDone ? "done" : ""}">
-          🧼 Eksperimen 6.4: Natrium Hidroksida, NaOH (pH 11–13) ${alkDone ? "✅" : ""}
+          🧼 Eksperimen 6.4: Natrium Hidroksida, NaOH (pH 11–13) ${alkDone ? "✅" : ""}<span class="bi-en">Experiment 6.4: Sodium Hydroxide, NaOH (pH 11–13)</span>
         </button>
       `;
       modeBar.querySelector("#phcAcidBtn").addEventListener("click", () => selectMode("acid"));
@@ -666,7 +676,7 @@
         return `
           <button type="button" class="phc-conc-btn ${state.activeIdx === i ? "active" : ""} ${done ? "done" : ""}" data-idx="${i}">
             <span>${exp.reagent} ${item.conc} M ${done ? "✅" : ""}</span>
-            <span class="phc-conc-sub">${state.probed[state.mode][i] ? `pH ${item.ph.toFixed(1)}` : "Belum diuji"}</span>
+            <span class="phc-conc-sub">${state.probed[state.mode][i] ? `pH ${item.ph.toFixed(1)}` : "Belum diuji / Not tested"}</span>
           </button>
         `;
       }).join("");
@@ -675,8 +685,8 @@
       });
 
       leftBadge.innerHTML = `
-        <div style="font-weight:800;color:#f8fafc;">${exp.code}: 20 cm³ ${exp.reagent} ${smp.concLabel}</div>
-        <div style="font-size:0.67rem;color:#7dd3fc;">[${exp.ionSym}] = ${smp.ionConc} • Isi padu dimalarkan: 20 cm³</div>
+        <div style="font-weight:800;color:#f8fafc;">${exp.code}: 20 cm³ ${exp.reagent} ${smp.concLabel} <em class="bi-en-inline">${exp.codeEn}</em></div>
+        <div style="font-size:0.67rem;color:#7dd3fc;">[${exp.ionSym}] = ${smp.ionConc} • Isi padu dimalarkan: 20 cm³ <em class="bi-en-inline">Fixed vol: 20 cm³</em></div>
       `;
 
       feedbackSlot.innerHTML = `
@@ -689,22 +699,22 @@
       const nextIdx = exp.samples.findIndex((_, i) => !(state.probed[state.mode][i] && state.indicated[state.mode][i]));
 
       actionCard.innerHTML = `
-        <h4>Ujian Larutan: 20 cm³ ${exp.reagent} ${smp.concLabel}</h4>
-        <p>Formula: <code>${exp.formulaRule}</code> • <em>Isi padu larutan: 20 cm³</em></p>
+        <h4>Ujian Larutan: 20 cm³ ${exp.reagent} ${smp.concLabel}<span class="bi-en">Solution Test: 20 cm³ ${exp.reagent} ${smp.concLabel}</span></h4>
+        <p>Formula: <code>${exp.formulaRule}</code> • <em>Isi padu larutan / Solution volume: 20 cm³</em></p>
         <div class="phc-btn-stack">
           <button type="button" id="phcProbeBtn" class="phc-btn ${isProbed ? "phc-btn-primary" : "phc-btn-blue"}" ${busy ? "disabled" : ""}>
-            ${isProbed ? "✅" : "📟"} Langkah 1: Celup Prob Meter pH Digital (${isProbed ? `pH ${smp.ph.toFixed(1)}` : "Ukur pH"})
+            <span>${isProbed ? "✅" : "📟"} Langkah 1: Celup Prob Meter pH Digital (${isProbed ? `pH ${smp.ph.toFixed(1)}` : "Ukur pH"}) <em class="bi-en-inline">Step 1: Dip Digital pH Meter Probe (${isProbed ? `pH ${smp.ph.toFixed(1)}` : "Measure pH"})</em></span>
           </button>
           <button type="button" id="phcIndBtn" class="phc-btn ${isInd ? "phc-btn-primary" : "phc-btn-purple"}" ${busy || !isProbed ? "disabled" : ""}>
-            ${isInd ? "✅" : "💧"} Langkah 2: Titis Penunjuk Semesta (${isInd ? smp.colorName : "Uji Warna pH"})
+            <span>${isInd ? "✅" : "💧"} Langkah 2: Titis Penunjuk Semesta (${isInd ? `${smp.colorName} / ${smp.colorNameEn}` : "Uji Warna pH"}) <em class="bi-en-inline">Step 2: Add Universal Indicator (${isInd ? smp.colorNameEn : "pH Colour Test"})</em></span>
           </button>
           ${isProbed && isInd && nextIdx !== -1 ? `
             <button type="button" id="phcNextConcBtn" class="phc-btn phc-btn-blue">
-              ➡️ Uji Kepekatan Seterusnya: ${exp.reagent} ${exp.samples[nextIdx].conc} M
+              <span>➡️ Uji Kepekatan Seterusnya: ${exp.reagent} ${exp.samples[nextIdx].conc} M <em class="bi-en-inline">Test Next Concentration</em></span>
             </button>
           ` : ""}
         </div>
-        <div class="phc-ph-scale" aria-label="Skala Penunjuk Semesta">
+        <div class="phc-ph-scale" aria-label="Skala Penunjuk Semesta / Universal Indicator Scale">
           <div class="phc-ph-chip" style="background:#dc2626;">pH 1</div>
           <div class="phc-ph-chip" style="background:#f97316;">pH 2</div>
           <div class="phc-ph-chip" style="background:#fbbf24;color:#111827;">pH 3</div>
@@ -720,7 +730,7 @@
       const nc = actionCard.querySelector("#phcNextConcBtn");
       if (nc) nc.addEventListener("click", () => selectConc(nextIdx));
 
-      // Jadual Keputusan & Inferens Langsung (Bahasa Melayu)
+      // Jadual Keputusan & Inferens Langsung (Dwibahasa)
       const rows = exp.samples.map((item, i) => {
         const pOk = state.probed[state.mode][i];
         const cOk = state.indicated[state.mode][i];
@@ -729,8 +739,8 @@
           <tr style="${pOk || cOk ? "" : "opacity:0.48;"}">
             <td><strong>${exp.reagent} ${item.concLabel}</strong><br/><span style="font-size:0.66rem;color:#94a3b8;">20 cm³</span></td>
             <td><code>${item.ionConc}</code></td>
-            <td>${pOk ? `<strong style="color:#6ee7b7;font-size:0.86rem;">pH ${item.ph.toFixed(1)}</strong>` : "<em>Belum diukur</em>"}</td>
-            <td>${cOk ? `<span class="phc-swatch" style="background:${hexStr};"></span>${item.colorName}` : "<em>Belum dititis</em>"}</td>
+            <td>${pOk ? `<strong style="color:#6ee7b7;font-size:0.86rem;">pH ${item.ph.toFixed(1)}</strong>` : "<em>Belum diukur / Not measured</em>"}</td>
+            <td>${cOk ? `<span class="phc-swatch" style="background:${hexStr};"></span>${item.colorName}<span class="bi-en">${item.colorNameEn}</span>` : "<em>Belum dititis / Not added</em>"}</td>
             <td>${pOk ? `<code>${item.calc}</code>` : "<em>—</em>"}</td>
           </tr>
         `;
@@ -740,23 +750,27 @@
 
       summarySlot.innerHTML = `
         <div class="phc-summary">
-          <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Jadual Keputusan &amp; Inferens — ${exp.code} (${exp.reagentName}, 20 cm³)</strong>
+          <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Jadual Keputusan &amp; Inferens — ${exp.code} (${exp.reagentName}, 20 cm³)<span class="bi-en">Results &amp; Inference Table — ${exp.codeEn} (${exp.reagentNameEn}, 20 cm³)</span></strong>
           <table class="phc-table">
             <thead>
               <tr>
-                <th>Kepekatan Larutan (20 cm³)</th>
-                <th>Kepekatan Ion [${exp.ionSym}]</th>
-                <th>Bacaan Meter pH</th>
-                <th>Warna Penunjuk Semesta</th>
-                <th>Pengiraan Logaritma KSSM</th>
+                <th>Kepekatan Larutan (20 cm³)<span class="bi-en">Solution Concentration</span></th>
+                <th>Kepekatan Ion [${exp.ionSym}]<span class="bi-en">[${exp.ionSym}] Ion Concentration</span></th>
+                <th>Bacaan Meter pH<span class="bi-en">pH Meter Reading</span></th>
+                <th>Warna Penunjuk Semesta<span class="bi-en">Universal Indicator Colour</span></th>
+                <th>Pengiraan Logaritma KSSM<span class="bi-en">KSSM Logarithmic Calculation</span></th>
               </tr>
             </thead>
             <tbody>${rows}</tbody>
           </table>
           <div class="phc-alert ${completedAllThis ? "success" : "info"}" style="margin-top:10px;">
-            <strong>📌 Hubungan &amp; Inferens KSSM (SP 6.2.3):</strong> ${exp.conclusionRule}<br/>
-            <strong>🧼 Langkah Berjaga-jaga Amali:</strong> Bilas elektrod meter pH dengan air suling antara setiap kepekatan (dan lap perlahan) bagi mengelakkan pencemaran silang serta memastikan bacaan pH tepat.
-            ${completedAllThis ? `<br/><em>✅ Kesemua 3 kepekatan ${exp.reagent} telah lengkap direkod! Cuba tukar ke ${state.mode === "acid" ? "Eksperimen 6.4 (NaOH)" : "Eksperimen 6.3 (HCl)"} untuk membandingkan trend asid dan alkali.</em>` : ""}
+            <strong>📌 Hubungan &amp; Inferens KSSM (SP 6.2.3) <em class="bi-en-inline">Relationship &amp; Inference (LS 6.2.3)</em>:</strong> ${exp.conclusionRule}
+            <span class="bi-en">${exp.conclusionRuleEn}</span>
+            <div style="margin-top:6px;">
+              <strong>🧼 Langkah Berjaga-jaga Amali <em class="bi-en-inline">Practical Precaution</em>:</strong> Bilas elektrod meter pH dengan air suling antara setiap kepekatan (dan lap perlahan) bagi mengelakkan pencemaran silang serta memastikan bacaan pH tepat.
+              <span class="bi-en">Rinse the pH meter electrode with distilled water between each concentration (and blot dry gently) to avoid cross-contamination and ensure accurate pH readings.</span>
+            </div>
+            ${completedAllThis ? `<div style="margin-top:6px;"><em>✅ Kesemua 3 kepekatan ${exp.reagent} telah lengkap direkod! Cuba tukar ke ${state.mode === "acid" ? "Eksperimen 6.4 (NaOH)" : "Eksperimen 6.3 (HCl)"} untuk membandingkan trend asid dan alkali.</em><span class="bi-en">All 3 concentrations of ${exp.reagent} have been completely recorded! Try switching to ${state.mode === "acid" ? "Experiment 6.4 (NaOH)" : "Experiment 6.3 (HCl)"} to compare acid and alkali trends.</span></div>` : ""}
           </div>
         </div>
       `;
@@ -828,8 +842,8 @@
           syncSceneColors();
           state.feedback = {
             kind: "success",
-            title: `Bacaan Meter pH Stabil: pH ${smp.ph.toFixed(1)} (20 cm³ ${exp.reagent} ${smp.concLabel})`,
-            text: `Pengiraan: ${smp.calc}. Bilas elektrod meter pH dengan air suling antara setiap kepekatan. Sekarang klik Langkah 2 untuk menitiskan Penunjuk Semesta.`
+            title: `Bacaan Meter pH Stabil: pH ${smp.ph.toFixed(1)} (20 cm³ ${exp.reagent} ${smp.concLabel})<span class="bi-en">Steady pH Meter Reading: pH ${smp.ph.toFixed(1)} (20 cm³ ${exp.reagent} ${smp.concLabel})</span>`,
+            text: `Pengiraan: ${smp.calc}. Bilas elektrod meter pH dengan air suling antara setiap kepekatan. Sekarang klik Langkah 2 untuk menitiskan Penunjuk Semesta.<span class="bi-en">Calculation: ${smp.calc}. Rinse the pH meter electrode with distilled water between each concentration. Now click Step 2 to add Universal Indicator.</span>`
           };
           renderUI();
         }
@@ -875,8 +889,8 @@
             syncSceneColors();
             state.feedback = {
               kind: "success",
-              title: `Penunjuk Semesta: ${smp.colorName} (pH ${smp.ph.toFixed(1)})`,
-              text: `20 cm³ ${exp.reagent} ${smp.concLabel} memberikan warna ${smp.colorName.toLowerCase()} (pH ${smp.ph.toFixed(1)}). Data telah direkod ke dalam Jadual Keputusan di bawah.`
+              title: `Penunjuk Semesta: ${smp.colorName} (pH ${smp.ph.toFixed(1)})<span class="bi-en">Universal Indicator: ${smp.colorNameEn} (pH ${smp.ph.toFixed(1)})</span>`,
+              text: `20 cm³ ${exp.reagent} ${smp.concLabel} memberikan warna ${smp.colorName.toLowerCase()} (pH ${smp.ph.toFixed(1)}). Data telah direkod ke dalam Jadual Keputusan di bawah.<span class="bi-en">20 cm³ of ${exp.reagent} ${smp.concLabel} gives a ${smp.colorNameEn.toLowerCase()} colour (pH ${smp.ph.toFixed(1)}). Data has been recorded in the Results Table below.</span>`
             };
             renderUI();
           }
@@ -884,7 +898,7 @@
       }
 
       // Kemas kini HUD
-      hudK.textContent = `METER pH • ${exp.reagent} ${smp.conc} M`;
+      hudK.textContent = `METER pH / pH METER • ${exp.reagent} ${smp.conc} M`;
       hudV.textContent = `pH ${state.livePh.toFixed(2)}`;
 
       // Pratetap kamera licin

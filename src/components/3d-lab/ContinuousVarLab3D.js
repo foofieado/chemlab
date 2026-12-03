@@ -270,8 +270,8 @@
         <line x1="${eqX}" y1="${eqY}" x2="${xOf(7.2)}" y2="${eqY}" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
         <line x1="${eqX}" y1="${eqY}" x2="${eqX}" y2="${padT + ph}" stroke="#f97316" stroke-width="1.8" stroke-dasharray="5,4"/>
         <line x1="${padL}" y1="${eqY}" x2="${eqX}" y2="${eqY}" stroke="#f97316" stroke-width="1.8" stroke-dasharray="5,4"/>
-        <rect x="${eqX - 66}" y="${eqY - 30}" width="132" height="22" rx="6" fill="rgba(15,23,42,0.92)" stroke="#f97316" stroke-width="1.2"/>
-        <text x="${eqX}" y="${eqY - 15.5}" fill="#fde68a" font-size="10.5" font-weight="800" text-anchor="middle">Titik Kesetaraan (5.0 cm³)</text>
+        <rect x="${eqX - 88}" y="${eqY - 30}" width="176" height="22" rx="6" fill="rgba(15,23,42,0.92)" stroke="#f97316" stroke-width="1.2"/>
+        <text x="${eqX}" y="${eqY - 15.5}" fill="#fde68a" font-size="9.5" font-weight="800" text-anchor="middle">Titik Kesetaraan / Equivalence (5.0 cm³)</text>
       `;
     }
 
@@ -294,8 +294,8 @@
         <line x1="${padL}" y1="${padT + ph}" x2="${padL + pw}" y2="${padT + ph}" stroke="#cbd5e1" stroke-width="2"/>
         ${plotLines}
         ${dots}
-        <text x="${padL + pw / 2}" y="${H - 8}" fill="#e2e8f0" font-size="11.5" font-weight="700" text-anchor="middle">Isi Padu Larutan KI 1.0 mol dm⁻³ (cm³)</text>
-        <text x="15" y="${padT + ph / 2}" fill="#e2e8f0" font-size="11.5" font-weight="700" text-anchor="middle" transform="rotate(-90 15 ${padT + ph / 2})">Tinggi Mendakan PbI₂ (cm)</text>
+        <text x="${padL + pw / 2}" y="${H - 8}" fill="#e2e8f0" font-size="10.5" font-weight="700" text-anchor="middle">Isi Padu Larutan KI 1.0 M / Volume of KI Solution (cm³)</text>
+        <text x="15" y="${padT + ph / 2}" fill="#e2e8f0" font-size="10.2" font-weight="700" text-anchor="middle" transform="rotate(-90 15 ${padT + ph / 2})">Tinggi Mendakan / Precipitate Height (cm)</text>
       </svg>
     `;
   }
@@ -303,7 +303,7 @@
   function mountContinuousVarLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="cv3d-shell"><div class="cv3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="cv3d-shell"><div class="cv3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -317,8 +317,8 @@
       simMinutes: 0,
       feedback: {
         kind: "info",
-        title: "Langkah 1: Tambah 5.00 cm³ Pb(NO₃)₂ (0.5 mol dm⁻³) ke dalam Tabung 1–7",
-        text: "Gunakan Buret 1 untuk memasukkan isi padu malar 5.00 cm³ larutan plumbum(II) nitrat ke dalam kesemua 7 tabung uji."
+        title: 'Langkah 1: Tambah 5.00 cm³ Pb(NO₃)₂ (0.5 mol dm⁻³) ke dalam Tabung 1–7<span class="bi-en">Step 1: Add 5.00 cm³ of Pb(NO₃)₂ (0.5 mol dm⁻³) into Tubes 1–7</span>',
+        text: 'Gunakan Buret 1 untuk memasukkan isi padu malar 5.00 cm³ larutan plumbum(II) nitrat ke dalam kesemua 7 tabung uji.<span class="bi-en">Use Burette 1 to dispense a constant volume of 5.00 cm³ of lead(II) nitrate solution into all 7 test tubes.</span>'
       }
     };
 
@@ -326,14 +326,14 @@
       <div class="cv3d-shell">
         <div class="cv3d-head">
           <div>
-            <span class="cv3d-pill">Eksperimen Wajib 6.6 • T4 Bab 6 • Simulasi 3D (SP 6.9.4)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kaedah Perubahan Berterusan — Membina Persamaan Ion Pembentukan PbI₂</h3>
+            <span class="cv3d-pill">Eksperimen Wajib 6.6 • T4 Bab 6 • Simulasi 3D (SP 6.9.4) <em class="bi-en-inline">Compulsory Experiment 6.6 • F4 Ch.6</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kaedah Perubahan Berterusan — Membina Persamaan Ion Pembentukan PbI₂<span class="bi-en">Continuous Variation Method — Constructing the Ionic Equation for PbI₂ Formation</span></h3>
           </div>
           <div class="cv3d-cam-bar">
-            <button type="button" class="cv3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="cv3d-cam-btn" data-cam="burettes">🧪 Zum Buret</button>
-            <button type="button" class="cv3d-cam-btn" data-cam="tubes">🟡 Zum 7 Tabung</button>
-            <button type="button" class="cv3d-cam-btn" data-cam="ruler">📏 Zum Pembaris</button>
+            <button type="button" class="cv3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="cv3d-cam-btn" data-cam="burettes">🧪 Zum Buret <em class="bi-en-inline">Zoom Burettes</em></button>
+            <button type="button" class="cv3d-cam-btn" data-cam="tubes">🟡 Zum 7 Tabung <em class="bi-en-inline">Zoom 7 Tubes</em></button>
+            <button type="button" class="cv3d-cam-btn" data-cam="ruler">📏 Zum Pembaris <em class="bi-en-inline">Zoom Ruler</em></button>
           </div>
         </div>
 
@@ -341,10 +341,10 @@
           <div class="cv3d-stage" id="cv3dStage">
             <div class="cv3d-badge-left" id="cv3dLeftBadge"></div>
             <div class="cv3d-hud">
-              <div style="font-size:0.62rem;color:#fde68a;font-weight:800;" id="cv3dHudK">KAEDAH PERUBAHAN BERTERUSAN</div>
-              <div id="cv3dHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">Sedia (Langkah 1)</div>
+              <div style="font-size:0.62rem;color:#fde68a;font-weight:800;" id="cv3dHudK">KAEDAH PERUBAHAN BERTERUSAN / CONTINUOUS VARIATION</div>
+              <div id="cv3dHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">Sedia / Ready (L1)</div>
             </div>
-            <div class="cv3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • 5.00 cm³ Pb(NO₃)₂ 0.5 M + (1–7 cm³) KI 1.0 M → 30 min → Ukur tinggi mendakan → Plot Graf</div>
+            <div class="cv3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • 5.00 cm³ Pb(NO₃)₂ 0.5 M + (1–7 cm³) KI 1.0 M → 30 min → Ukur tinggi mendakan → Plot Graf<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • 5.00 cm³ Pb(NO₃)₂ 0.5 M + (1–7 cm³) KI 1.0 M → 30 min → Measure precipitate height → Plot Graph</span></div>
           </div>
 
           <div class="cv3d-panel">
@@ -352,8 +352,8 @@
             <div id="cv3dFeedback"></div>
             <div class="cv3d-card" id="cv3dActionCard"></div>
             <div class="cv3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.75rem;color:#cbd5e1;">Set semula eksperimen</span>
-              <button type="button" id="cv3dResetBtn" class="cv3d-btn cv3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.75rem;color:#cbd5e1;">Set semula eksperimen<span class="bi-en">Reset experiment</span></span>
+              <button type="button" id="cv3dResetBtn" class="cv3d-btn cv3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -421,7 +421,7 @@
     bur1.setReading(5.0, true);
     scene.add(bur1.group);
 
-    const b1Sign = APP.createLabelSign("Buret 1", "Pb(NO₃)₂ 0.5 M", { width: 1.38, height: 0.42, borderColor: "#38bdf8" });
+    const b1Sign = APP.createLabelSign("Buret 1 / Burette 1", "Pb(NO₃)₂ 0.5 M", { width: 1.38, height: 0.42, borderColor: "#38bdf8" });
     b1Sign.mesh.position.set(-1.32, 3.65, -0.45);
     scene.add(b1Sign.mesh);
 
@@ -439,7 +439,7 @@
     bur2.setReading(10.0, true);
     scene.add(bur2.group);
 
-    const b2Sign = APP.createLabelSign("Buret 2", "KI 1.0 M", { width: 1.38, height: 0.42, borderColor: "#facc15" });
+    const b2Sign = APP.createLabelSign("Buret 2 / Burette 2", "KI 1.0 M", { width: 1.38, height: 0.42, borderColor: "#facc15" });
     b2Sign.mesh.position.set(1.32, 3.65, -0.45);
     scene.add(b2Sign.mesh);
 
@@ -565,8 +565,8 @@
       setCameraPreset("overview");
       state.feedback = {
         kind: "info",
-        title: "Langkah 1: Tambah 5.00 cm³ Pb(NO₃)₂ (0.5 mol dm⁻³) ke dalam Tabung 1–7",
-        text: "Klik butang Langkah 1 untuk menyalurkan tepat 5.00 cm³ larutan plumbum(II) nitrat daripada Buret 1 ke dalam semua 7 tabung uji."
+        title: 'Langkah 1: Tambah 5.00 cm³ Pb(NO₃)₂ (0.5 mol dm⁻³) ke dalam Tabung 1–7<span class="bi-en">Step 1: Add 5.00 cm³ of Pb(NO₃)₂ (0.5 mol dm⁻³) into Tubes 1–7</span>',
+        text: 'Klik butang Langkah 1 untuk menyalurkan tepat 5.00 cm³ larutan plumbum(II) nitrat daripada Buret 1 ke dalam semua 7 tabung uji.<span class="bi-en">Click Step 1 to dispense exactly 5.00 cm³ of lead(II) nitrate solution from Burette 1 into all 7 test tubes.</span>'
       };
       renderUI();
     }
@@ -579,8 +579,8 @@
       setCameraPreset("overview");
       state.feedback = {
         kind: "info",
-        title: "Langkah 1: Menambah 5.00 cm³ Pb(NO₃)₂ 0.5 M daripada Buret 1...",
-        text: "Setiap tabung uji (Tabung 1 hingga Tabung 7) menerima isi padu tepat 5.00 cm³ larutan Pb(NO₃)₂ (0.0025 mol ion Pb²⁺)."
+        title: 'Langkah 1: Menambah 5.00 cm³ Pb(NO₃)₂ 0.5 M daripada Buret 1...<span class="bi-en">Step 1: Adding 5.00 cm³ of 0.5 M Pb(NO₃)₂ from Burette 1...</span>',
+        text: 'Setiap tabung uji (Tabung 1 hingga Tabung 7) menerima isi padu tepat 5.00 cm³ larutan Pb(NO₃)₂ (0.0025 mol ion Pb²⁺).<span class="bi-en">Each test tube (Tube 1 to Tube 7) receives an exact volume of 5.00 cm³ of Pb(NO₃)₂ solution (0.0025 mol of Pb²⁺ ions).</span>'
       };
       renderUI();
     }
@@ -593,8 +593,8 @@
       setCameraPreset("overview");
       state.feedback = {
         kind: "warn",
-        title: "Langkah 2: Menambah 1.00–7.00 cm³ KI 1.0 M daripada Buret 2 + Air Suling...",
-        text: "Mendakan kuning PbI₂ terbentuk serta-merta! Air suling ditambah supaya jumlah isi padu cecair dalam kesemua 7 tabung uji malar (12.00 cm³)."
+        title: 'Langkah 2: Menambah 1.00–7.00 cm³ KI 1.0 M daripada Buret 2 + Air Suling...<span class="bi-en">Step 2: Adding 1.00–7.00 cm³ of 1.0 M KI from Burette 2 + Distilled Water...</span>',
+        text: 'Mendakan kuning PbI₂ terbentuk serta-merta! Air suling ditambah supaya jumlah isi padu cecair dalam kesemua 7 tabung uji malar (12.00 cm³).<span class="bi-en">Yellow PbI₂ precipitate forms immediately! Distilled water is added so that the total volume of liquid in all 7 test tubes is constant (12.00 cm³).</span>'
       };
       renderUI();
     }
@@ -607,8 +607,8 @@
       setCameraPreset("tubes");
       state.feedback = {
         kind: "info",
-        title: "Langkah 3: Kacau dengan Rod Kaca, Bilas Sisa Dinding & Mendap 30 Minit...",
-        text: "Campuran dikacau dengan rod kaca, sisa mendakan pada dinding tabung dibilas turun, dan dibiarkan 30 minit supaya mendakan kuning PbI₂ mendap rata ke dasar tabung uji."
+        title: 'Langkah 3: Kacau dengan Rod Kaca, Bilas Sisa Dinding & Mendap 30 Minit...<span class="bi-en">Step 3: Stir with Glass Rod, Rinse Wall Residue & Settle for 30 Minutes...</span>',
+        text: 'Campuran dikacau dengan rod kaca, sisa mendakan pada dinding tabung dibilas turun, dan dibiarkan 30 minit supaya mendakan kuning PbI₂ mendap rata ke dasar tabung uji.<span class="bi-en">The mixture is stirred with a glass rod, precipitate residue on the tube walls is rinsed down, and left for 30 minutes so the yellow PbI₂ precipitate settles evenly to the bottom.</span>'
       };
       renderUI();
     }
@@ -627,10 +627,10 @@
       }
       state.feedback = {
         kind: d.num === 5 ? "warn" : "success",
-        title: `Bacaan Pembaris Tabung ${d.num} (${d.kiVol.toFixed(2)} cm³ KI): Tinggi Mendakan = ${d.heightCm.toFixed(1)} cm`,
+        title: `Bacaan Pembaris Tabung ${d.num} (${d.kiVol.toFixed(2)} cm³ KI): Tinggi Mendakan = ${d.heightCm.toFixed(1)} cm<span class="bi-en">Ruler Reading Tube ${d.num} (${d.kiVol.toFixed(2)} cm³ KI): Precipitate Height = ${d.heightCm.toFixed(1)} cm</span>`,
         text: d.num === 5
-          ? "Tabung 5 ialah TITIK KESETARAAN! Mulai 5.00 cm³ KI, tinggi mendakan mencapai maksimum 3.0 cm dan kekal malar."
-          : `Semua 7 tabung diukur: ${count}/7. ${count === 7 ? "Klik Langkah 5 untuk memplot graf & menghitung persamaan ion!" : "Pilih tabung lain atau klik Ukur Semua Tabung."}`
+          ? 'Tabung 5 ialah TITIK KESETARAAN! Mulai 5.00 cm³ KI, tinggi mendakan mencapai maksimum 3.0 cm dan kekal malar.<span class="bi-en">Tube 5 is the EQUIVALENCE POINT! Starting at 5.00 cm³ KI, precipitate height reaches a maximum of 3.0 cm and remains constant.</span>'
+          : `Semua 7 tabung diukur: ${count}/7. ${count === 7 ? "Klik Langkah 5 untuk memplot graf & menghitung persamaan ion!" : "Pilih tabung lain atau klik Ukur Semua Tabung."}<span class="bi-en">All 7 tubes measured: ${count}/7. ${count === 7 ? "Click Step 5 to plot the graph & calculate the ionic equation!" : "Select another tube or click Measure Precipitate Height."}</span>`
       };
       renderUI();
     }
@@ -641,8 +641,8 @@
       state.animT = 0.001;
       state.feedback = {
         kind: "info",
-        title: "Langkah 4 (Zum Pembaris): Mengukur Tinggi Mendakan Tabung 1 hingga 7...",
-        text: "Pembaris 3D bergerak merentasi Tabung 1–7 untuk merekodkan bacaan 0.6, 1.2, 1.8, 2.4, 3.0, 3.0 dan 3.0 cm."
+        title: 'Langkah 4 (Zum Pembaris): Mengukur Tinggi Mendakan Tabung 1 hingga 7...<span class="bi-en">Step 4 (Zoom Ruler): Measuring Precipitate Height of Tubes 1 to 7...</span>',
+        text: 'Pembaris 3D bergerak merentasi Tabung 1–7 untuk merekodkan bacaan 0.6, 1.2, 1.8, 2.4, 3.0, 3.0 dan 3.0 cm.<span class="bi-en">The 3D ruler moves across Tubes 1–7 to record readings of 0.6, 1.2, 1.8, 2.4, 3.0, 3.0, and 3.0 cm.</span>'
       };
       renderUI();
     }
@@ -654,8 +654,8 @@
       positionRulerAtTube(5);
       state.feedback = {
         kind: "success",
-        title: "Langkah 5 Selesai: Graf Diplot & Persamaan Ion Pb²⁺(ak) + 2I⁻(ak) → PbI₂(p) Disahkan!",
-        text: "Pada titik kesetaraan (5.00 cm³ KI), nisbah mol n(Pb²⁺) : n(I⁻) = 0.0025 : 0.0050 = 1 : 2. Semak graf SVG & pengiraan lengkap di bawah."
+        title: 'Langkah 5 Selesai: Graf Diplot & Persamaan Ion Pb²⁺(ak) + 2I⁻(ak) → PbI₂(p) Disahkan!<span class="bi-en">Step 5 Complete: Graph Plotted & Ionic Equation Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s) Verified!</span>',
+        text: 'Pada titik kesetaraan (5.00 cm³ KI), nisbah mol n(Pb²⁺) : n(I⁻) = 0.0025 : 0.0050 = 1 : 2. Semak graf SVG & pengiraan lengkap di bawah.<span class="bi-en">At the equivalence point (5.00 cm³ KI), mole ratio n(Pb²⁺) : n(I⁻) = 0.0025 : 0.0050 = 1 : 2. Check the SVG graph & full calculation below.</span>'
       };
       renderUI();
     }
@@ -666,11 +666,17 @@
       const mCount = Object.keys(state.measured).length;
 
       leftBadge.innerHTML = `
-        <div style="font-weight:800;color:#f8fafc;">Eksperimen 6.6 • Kaedah Perubahan Berterusan</div>
+        <div style="font-weight:800;color:#f8fafc;">Eksperimen 6.6 • Kaedah Perubahan Berterusan<span class="bi-en">Experiment 6.6 • Continuous Variation Method</span></div>
         <div style="font-size:0.67rem;color:#fde68a;">Pb(NO₃)₂ 0.5 M (5.00 cm³) + KI 1.0 M (1.00–7.00 cm³)</div>
       `;
 
-      const tagNames = ["L1: Pb(NO₃)₂", "L2: KI+Air", "L3: 30 Min", "L4: Ukur", "L5: Graf"];
+      const tagNames = [
+        'L1: Pb(NO₃)₂',
+        'L2: KI+Air <em class="bi-en-inline">Water</em>',
+        'L3: 30 Min',
+        'L4: Ukur <em class="bi-en-inline">Measure</em>',
+        'L5: Graf <em class="bi-en-inline">Graph</em>'
+      ];
       stepTags.innerHTML = tagNames.map((nm, idx) => {
         const n = idx + 1;
         const cls = state.step >= n ? "done" : (state.step === n - 1 ? "active" : "");
@@ -685,26 +691,26 @@
       `;
 
       actionCard.innerHTML = `
-        <h4>Prosedur 5 Langkah KSSM (Tabung 1 – Tabung 7)</h4>
+        <h4>Prosedur 5 Langkah KSSM (Tabung 1 – Tabung 7)<span class="bi-en">5-Step KSSM Procedure (Tube 1 – Tube 7)</span></h4>
         <div class="cv3d-btn-stack">
           <button type="button" id="cv3dBtn1" class="cv3d-btn ${state.step >= 1 ? "cv3d-btn-primary" : "cv3d-btn-blue"}" ${busy || state.step !== 0 ? "disabled" : ""}>
-            ${state.step >= 1 ? "✅" : "1️⃣"} Langkah 1: Tambah 5.00 cm³ Pb(NO₃)₂ (Buret 1 → T1–T7)
+            ${state.step >= 1 ? "✅" : "1️⃣"} Langkah 1: Tambah 5.00 cm³ Pb(NO₃)₂ (Buret 1 → T1–T7) <em class="bi-en-inline">Step 1: Add Pb(NO₃)₂</em>
           </button>
           <button type="button" id="cv3dBtn2" class="cv3d-btn ${state.step >= 2 ? "cv3d-btn-primary" : "cv3d-btn-amber"}" ${busy || state.step !== 1 ? "disabled" : ""}>
-            ${state.step >= 2 ? "✅" : "2️⃣"} Langkah 2: Tambah 1–7 cm³ KI (Buret 2) + Air Suling
+            ${state.step >= 2 ? "✅" : "2️⃣"} Langkah 2: Tambah 1–7 cm³ KI (Buret 2) + Air Suling <em class="bi-en-inline">Step 2: Add KI + Distilled Water</em>
           </button>
           <button type="button" id="cv3dBtn3" class="cv3d-btn ${state.step >= 3 ? "cv3d-btn-primary" : "cv3d-btn-blue"}" ${busy || state.step !== 2 ? "disabled" : ""}>
-            ${state.step >= 3 ? "✅" : "⏱️"} Langkah 3: Kacau (Rod Kaca), Bilas &amp; Mendap 30 Minit
+            ${state.step >= 3 ? "✅" : "⏱️"} Langkah 3: Kacau (Rod Kaca), Bilas &amp; Mendap 30 Minit <em class="bi-en-inline">Step 3: Stir, Rinse &amp; Settle 30 Min</em>
           </button>
           <button type="button" id="cv3dBtn4" class="cv3d-btn ${state.step >= 4 ? "cv3d-btn-primary" : "cv3d-btn-amber"}" ${busy || state.step < 3 || state.step >= 5 ? "disabled" : ""}>
-            ${state.step >= 4 ? "✅" : "📏"} Langkah 4: Ukur Tinggi Mendakan (Pembaris 3D: ${mCount}/7)
+            ${state.step >= 4 ? "✅" : "📏"} Langkah 4: Ukur Tinggi Mendakan (Pembaris 3D: ${mCount}/7) <em class="bi-en-inline">Step 4: Measure Height</em>
           </button>
           <button type="button" id="cv3dBtn5" class="cv3d-btn ${state.step >= 5 ? "cv3d-btn-primary" : "cv3d-btn-blue"}" ${busy || state.step < 4 || state.step >= 5 ? "disabled" : ""}>
-            ${state.step >= 5 ? "✅" : "📈"} Langkah 5: Plot Graf &amp; Sahkan Persamaan Ion PbI₂
+            ${state.step >= 5 ? "✅" : "📈"} Langkah 5: Plot Graf &amp; Sahkan Persamaan Ion PbI₂ <em class="bi-en-inline">Step 5: Plot Graph &amp; Verify Ionic Eq.</em>
           </button>
         </div>
         ${state.step >= 3 ? `
-          <div style="margin-top:9px;font-size:0.71rem;color:#94a3b8;font-weight:700;">Klik tabung untuk gerakkan Pembaris 3D (Zum Pembaris):</div>
+          <div style="margin-top:9px;font-size:0.71rem;color:#94a3b8;font-weight:700;">Klik tabung untuk gerakkan Pembaris 3D (Zum Pembaris):<span class="bi-en">Click a tube to move the 3D Ruler (Zoom Ruler):</span></div>
           <div class="cv3d-tube-pills">
             ${TUBES_DATA.map((d) => `
               <button type="button" class="cv3d-tpill ${state.selectedTube === d.num ? "active" : ""} ${state.measured[d.num] ? "measured" : ""}" data-tnum="${d.num}">
@@ -729,7 +735,7 @@
           const ok = !!state.measured[d.num] || state.step >= 5;
           return `
             <tr class="${d.num === 5 && ok ? "cv3d-eq-row" : ""}">
-              <td>Tabung ${d.num}${d.num === 5 ? " ⭐" : ""}</td>
+              <td>Tabung ${d.num} <em class="bi-en-inline">Tube ${d.num}</em>${d.num === 5 ? " ⭐" : ""}</td>
               <td>${d.pbVol.toFixed(2)}</td>
               <td>${d.kiVol.toFixed(2)}</td>
               <td>${d.waterVol.toFixed(2)}</td>
@@ -740,36 +746,36 @@
 
         summarySlot.innerHTML = `
           <div class="cv3d-summary">
-            <strong style="color:#fef08a;font-size:0.94rem;">📊 Graf &amp; Analisis Kaedah Perubahan Berterusan (SP 6.9.4)</strong>
+            <strong style="color:#fef08a;font-size:0.94rem;">📊 Graf &amp; Analisis Kaedah Perubahan Berterusan (SP 6.9.4)<span class="bi-en">Graph &amp; Continuous Variation Method Analysis (SP 6.9.4)</span></strong>
             <div class="cv3d-plot-grid">
               <div class="cv3d-svg-wrap">
-                <div style="font-size:0.74rem;font-weight:800;color:#e2e8f0;margin-bottom:6px;">Graf Tinggi Mendakan PbI₂ (cm) melawan Isi Padu KI (cm³)</div>
+                <div style="font-size:0.74rem;font-weight:800;color:#e2e8f0;margin-bottom:6px;">Graf Tinggi Mendakan PbI₂ (cm) melawan Isi Padu KI (cm³)<span class="bi-en">Graph of Height of PbI₂ Precipitate (cm) against Volume of KI (cm³)</span></div>
                 ${buildGraphSvg(state.measured, state.step >= 5)}
               </div>
               <div>
                 <table class="cv3d-table">
                   <thead>
                     <tr>
-                      <th>Tabung</th>
+                      <th>Tabung<span class="bi-en">Tube</span></th>
                       <th>Pb(NO₃)₂ 0.5 M (cm³)</th>
                       <th>KI 1.0 M (cm³)</th>
-                      <th>Air Suling (cm³)</th>
-                      <th>Tinggi Mendakan (cm)</th>
+                      <th>Air Suling (cm³)<span class="bi-en">Distilled Water</span></th>
+                      <th>Tinggi Mendakan (cm)<span class="bi-en">Precipitate Height</span></th>
                     </tr>
                   </thead>
                   <tbody>${rows}</tbody>
                 </table>
                 ${state.step >= 5 ? `
                   <div class="cv3d-calc">
-                    <strong style="color:#6ee7b7;">🧮 Pengiraan Nisbah Mol pada Titik Kesetaraan (Tabung 5):</strong><br/>
-                    • Bilangan mol ion Pb²⁺: <code>n(Pb²⁺) = (0.5 × 5.00) / 1000 = 0.0025 mol</code><br/>
-                    • Bilangan mol ion I⁻: <code>n(I⁻) = (1.0 × 5.00) / 1000 = 0.0050 mol</code><br/>
-                    • Nisbah mol paling ringkas: <code>n(Pb²⁺) : n(I⁻) = 0.0025 : 0.0050 = 1 : 2</code><br/>
-                    • <strong>Persamaan Ion Disahkan:</strong> <code>Pb²⁺(ak) + 2I⁻(ak) → PbI₂(p)</code>
+                    <strong style="color:#6ee7b7;">🧮 Pengiraan Nisbah Mol pada Titik Kesetaraan (Tabung 5):<span class="bi-en">Mole Ratio Calculation at the Equivalence Point (Tube 5):</span></strong>
+                    • Bilangan mol ion Pb²⁺ <em class="bi-en-inline">Number of moles of Pb²⁺ ions</em>: <code>n(Pb²⁺) = (0.5 × 5.00) / 1000 = 0.0025 mol</code><br/>
+                    • Bilangan mol ion I⁻ <em class="bi-en-inline">Number of moles of I⁻ ions</em>: <code>n(I⁻) = (1.0 × 5.00) / 1000 = 0.0050 mol</code><br/>
+                    • Nisbah mol paling ringkas <em class="bi-en-inline">Simplest mole ratio</em>: <code>n(Pb²⁺) : n(I⁻) = 0.0025 : 0.0050 = 1 : 2</code><br/>
+                    • <strong>Persamaan Ion Disahkan <em class="bi-en-inline">Verified Ionic Equation</em>:</strong> <code>Pb²⁺(ak/aq) + 2I⁻(ak/aq) → PbI₂(p/s)</code>
                   </div>
                 ` : `
                   <div class="cv3d-alert info" style="margin-top:8px;">
-                    Lengkapkan ukuran kesemua 7 tabung dan klik <strong>Langkah 5</strong> untuk memplot garis lurus + dataran mendatar dan membuka kunci pengiraan nisbah mol.
+                    Lengkapkan ukuran kesemua 7 tabung dan klik <strong>Langkah 5</strong> untuk memplot garis lurus + dataran mendatar dan membuka kunci pengiraan nisbah mol.<span class="bi-en">Complete measurements for all 7 tubes and click <strong>Step 5</strong> to plot the straight lines + horizontal plateau and unlock the mole ratio calculation.</span>
                   </div>
                 `}
               </div>
@@ -835,8 +841,8 @@
           }
         });
 
-        hudK.textContent = "BURET 1 • Pb(NO₃)₂ 0.5 M";
-        hudV.textContent = `Tabung ${idx + 1}: 5.00 cm³`;
+        hudK.textContent = "BURET 1 / BURETTE 1 • Pb(NO₃)₂ 0.5 M";
+        hudV.textContent = `Tabung / Tube ${idx + 1}: 5.00 cm³`;
 
         if (p >= 1) {
           state.activeAnim = "none";
@@ -849,8 +855,8 @@
           });
           state.feedback = {
             kind: "success",
-            title: "Langkah 1 Selesai: 5.00 cm³ Pb(NO₃)₂ dalam Kesemua 7 Tabung Uji!",
-            text: "Teruskan ke Langkah 2 untuk menambahkan 1.00–7.00 cm³ KI 1.0 M daripada Buret 2 serta air suling bagi menyamakan jumlah isi padu."
+            title: 'Langkah 1 Selesai: 5.00 cm³ Pb(NO₃)₂ dalam Kesemua 7 Tabung Uji!<span class="bi-en">Step 1 Complete: 5.00 cm³ of Pb(NO₃)₂ in All 7 Test Tubes!</span>',
+            text: 'Teruskan ke Langkah 2 untuk menambahkan 1.00–7.00 cm³ KI 1.0 M daripada Buret 2 serta air suling bagi menyamakan jumlah isi padu.<span class="bi-en">Proceed to Step 2 to add 1.00–7.00 cm³ of 1.0 M KI from Burette 2 along with distilled water to make the total volume equal.</span>'
           };
           renderUI();
         }
@@ -894,8 +900,8 @@
           }
         });
 
-        hudK.textContent = "BURET 2 • KI 1.0 M";
-        hudV.textContent = `Tabung ${idx + 1}: ${TUBES_DATA[idx].kiVol.toFixed(2)} cm³`;
+        hudK.textContent = "BURET 2 / BURETTE 2 • KI 1.0 M";
+        hudV.textContent = `Tabung / Tube ${idx + 1}: ${TUBES_DATA[idx].kiVol.toFixed(2)} cm³`;
 
         if (p >= 1) {
           state.activeAnim = "none";
@@ -908,8 +914,8 @@
           });
           state.feedback = {
             kind: "success",
-            title: "Langkah 2 Selesai: Campuran Kuning Keruh PbI₂ Terbentuk dalam T1–T7!",
-            text: "Klik Langkah 3 untuk mengacau campuran dengan rod kaca, membilas sisa mendakan pada dinding tabung, dan membiarkannya 30 minit supaya PbI₂ mendap rata."
+            title: 'Langkah 2 Selesai: Campuran Kuning Keruh PbI₂ Terbentuk dalam T1–T7!<span class="bi-en">Step 2 Complete: Cloudy Yellow Mixture of PbI₂ Formed in T1–T7!</span>',
+            text: 'Klik Langkah 3 untuk mengacau campuran dengan rod kaca, membilas sisa mendakan pada dinding tabung, dan membiarkannya 30 minit supaya PbI₂ mendap rata.<span class="bi-en">Click Step 3 to stir the mixture with a glass rod, rinse the precipitate residue off the tube walls, and leave it for 30 minutes so PbI₂ settles evenly.</span>'
           };
           renderUI();
         }
@@ -927,8 +933,8 @@
             tu.pivot.rotation.z = Math.sin(elapsed * 22 + i) * 0.14;
             tu.setContents(1.0, 0.03, 0.96);
           });
-          hudK.textContent = "LANGKAH 3 • KACAU & BILAS";
-          hudV.textContent = "Rod kaca & bilas T1–T7...";
+          hudK.textContent = "LANGKAH 3 • KACAU & BILAS / STIR & RINSE";
+          hudV.textContent = "Rod kaca / Glass rod T1–T7...";
         } else {
           const k = (p - 0.26) / 0.74;
           state.simMinutes = Math.round(k * 30);
@@ -939,8 +945,8 @@
             const targetH = TUBES_DATA[i].heightCm * CM_SCALE;
             tu.setContents(1.0, 0.03 + (targetH - 0.03) * k, 0.96 * (1 - k));
           });
-          hudK.textContent = "PECUT MASA (MENDAP)";
-          hudV.textContent = `${state.simMinutes} / 30 Minit`;
+          hudK.textContent = "MENDAP / SETTLING";
+          hudV.textContent = `${state.simMinutes} / 30 Min`;
         }
 
         if (p >= 1) {
@@ -956,8 +962,8 @@
           setCameraPreset("ruler", rack.slotX[0]);
           state.feedback = {
             kind: "success",
-            title: "30 Minit Berlalu: Mendakan Kuning PbI₂ Mendap Rata!",
-            text: "Gunakan Langkah 4 (Zum Pembaris) untuk mengukur tinggi mendakan bagi kesemua 7 tabung uji (Tabung 1 hingga 7)."
+            title: '30 Minit Berlalu: Mendakan Kuning PbI₂ Mendap Rata!<span class="bi-en">30 Minutes Elapsed: Yellow PbI₂ Precipitate Settled Evenly!</span>',
+            text: 'Gunakan Langkah 4 (Zum Pembaris) untuk mengukur tinggi mendakan bagi kesemua 7 tabung uji (Tabung 1 hingga 7).<span class="bi-en">Use Step 4 (Zoom Ruler) to measure the height of precipitate for all 7 test tubes (Tube 1 to 7).</span>'
           };
           renderUI();
         }
@@ -975,8 +981,8 @@
         camera.position.x += ((rack.slotX[idx] + 0.12) - camera.position.x) * 0.12;
         controls.target.x += ((rack.slotX[idx] + 0.12) - controls.target.x) * 0.12;
 
-        hudK.textContent = `ZUM PEMBARIS • TABUNG ${tNum}`;
-        hudV.textContent = `Tinggi = ${TUBES_DATA[idx].heightCm.toFixed(1)} cm`;
+        hudK.textContent = `ZUM PEMBARIS / ZOOM RULER • T${tNum}`;
+        hudV.textContent = `h = ${TUBES_DATA[idx].heightCm.toFixed(1)} cm`;
 
         if (p >= 1) {
           state.activeAnim = "none";
@@ -986,8 +992,8 @@
           setCameraPreset("ruler", rack.slotX[4]);
           state.feedback = {
             kind: "success",
-            title: "Semua 7 Tabung Diukur: 0.6, 1.2, 1.8, 2.4, 3.0, 3.0, 3.0 cm!",
-            text: "Perhatikan tinggi mendakan meningkat sekata hingga Tabung 5 (3.0 cm) dan kekal malar pada Tabung 6 & 7. Klik Langkah 5 untuk memplot graf & mengesahkan persamaan ion."
+            title: 'Semua 7 Tabung Diukur: 0.6, 1.2, 1.8, 2.4, 3.0, 3.0, 3.0 cm!<span class="bi-en">All 7 Tubes Measured: 0.6, 1.2, 1.8, 2.4, 3.0, 3.0, 3.0 cm!</span>',
+            text: 'Perhatikan tinggi mendakan meningkat sekata hingga Tabung 5 (3.0 cm) dan kekal malar pada Tabung 6 & 7. Klik Langkah 5 untuk memplot graf & mengesahkan persamaan ion.<span class="bi-en">Observe that the precipitate height increases steadily up to Tube 5 (3.0 cm) and remains constant in Tubes 6 & 7. Click Step 5 to plot the graph & verify the ionic equation.</span>'
           };
           renderUI();
         }
@@ -996,11 +1002,11 @@
       if (state.activeAnim === "none") {
         if (state.step >= 3) {
           const d = TUBES_DATA[state.selectedTube - 1];
-          hudK.textContent = `TABUNG ${d.num} (${d.kiVol.toFixed(1)} cm³ KI)`;
+          hudK.textContent = `TABUNG / TUBE ${d.num} (${d.kiVol.toFixed(1)} cm³ KI)`;
           hudV.textContent = `h = ${d.heightCm.toFixed(1)} cm`;
         } else {
-          hudK.textContent = "KAEDAH PERUBAHAN BERTERUSAN";
-          hudV.textContent = `Langkah ${state.step + 1} / 5`;
+          hudK.textContent = "KAEDAH PERUBAHAN BERTERUSAN / CONTINUOUS VARIATION";
+          hudV.textContent = `Langkah / Step ${state.step + 1} / 5`;
         }
       }
 

@@ -21,21 +21,29 @@
   const CURVES = {
     size: {
       title: "Bahagian A: Kesan Saiz Marmar (Eksp 7.1 — CaCO₃ + HCl)",
+      titleEn: "Part A: Effect of Marble Size (Exp 7.1 — CaCO₃ + HCl)",
       gas: "CO₂",
       set1Label: "Set I: Ketulan Marmar Besar (5.0 g)",
+      set1LabelEn: "Set I: Large Marble Chips (5.0 g)",
       set2Label: "Set II: Ketulan Kecil Marmar (5.0 g)",
+      set2LabelEn: "Set II: Small Marble Chips (5.0 g)",
       set1: [0, 10.5, 19.0, 26.5, 32.5, 36.8, 39.2, 40.0],
       set2: [0, 22.0, 33.5, 38.5, 40.0, 40.0, 40.0, 40.0],
-      theory: "Saiz ketulan marmar yang lebih kecil meningkatkan <strong>jumlah luas permukaan terdedah</strong> bagi perlanggaran antara ion H⁺ dan CaCO₃ → <strong>frekuensi perlanggaran berkesan meningkat</strong> → kadar tindak balas meningkat (kecerunan awal Lengkung II lebih curam). Isi padu maksimum CO₂ sama (40.0 cm³) kerana bilangan mol asid HCl (bahan pengehad) adalah sama."
+      theory: "Saiz ketulan marmar yang lebih kecil meningkatkan <strong>jumlah luas permukaan terdedah</strong> bagi perlanggaran antara ion H⁺ dan CaCO₃ → <strong>frekuensi perlanggaran berkesan meningkat</strong> → kadar tindak balas meningkat (kecerunan awal Lengkung II lebih curam). Isi padu maksimum CO₂ sama (40.0 cm³) kerana bilangan mol asid HCl (bahan pengehad) adalah sama.",
+      theoryEn: "Smaller marble chips increase the <strong>total exposed surface area</strong> for collisions between H⁺ ions and CaCO₃ → <strong>frequency of effective collisions increases</strong> → rate of reaction increases (steeper initial gradient of Curve II). Maximum CO₂ volume is the same (40.0 cm³) because the number of moles of HCl acid (limiting reactant) is the same."
     },
     catalyst: {
       title: "Bahagian B: Kesan Mangkin (Eksp 7.4 — Penguraian H₂O₂ ± MnO₂)",
+      titleEn: "Part B: Effect of Catalyst (Exp 7.4 — Decomposition of H₂O₂ ± MnO₂)",
       gas: "O₂",
       set1Label: "Set I: H₂O₂ (20 isi padu) Tanpa Mangkin",
+      set1LabelEn: "Set I: H₂O₂ (20-volume) Without Catalyst",
       set2Label: "Set II: H₂O₂ + 0.5 g Serbuk Mangkin MnO₂",
+      set2LabelEn: "Set II: H₂O₂ + 0.5 g MnO₂ Catalyst Powder",
       set1: [0, 8.0, 15.5, 22.0, 28.0, 33.5, 37.5, 40.0],
       set2: [0, 25.0, 35.5, 39.2, 40.0, 40.0, 40.0, 40.0],
-      theory: "Kehadiran mangkin <strong>mangan(IV) oksida (MnO₂)</strong> menyediakan <strong>laluan tindak balas alternatif dengan tenaga pengaktifan (Eₐ) yang lebih rendah</strong> → lebih banyak molekul H₂O₂ mencapai tenaga ≥ Eₐ → <strong>frekuensi perlanggaran berkesan meningkat</strong> → kadar tindak balas lebih tinggi (kecerunan awal lebih curam), manakala isi padu maksimum gas O₂ tetap sama (40.0 cm³)."
+      theory: "Kehadiran mangkin <strong>mangan(IV) oksida (MnO₂)</strong> menyediakan <strong>laluan tindak balas alternatif dengan tenaga pengaktifan (Eₐ) yang lebih rendah</strong> → lebih banyak molekul H₂O₂ mencapai tenaga ≥ Eₐ → <strong>frekuensi perlanggaran berkesan meningkat</strong> → kadar tindak balas lebih tinggi (kecerunan awal lebih curam), manakala isi padu maksimum gas O₂ tetap sama (40.0 cm³).",
+      theoryEn: "The presence of <strong>manganese(IV) oxide (MnO₂)</strong> catalyst provides an <strong>alternative reaction pathway with lower activation energy (Eₐ)</strong> → more H₂O₂ molecules achieve energy ≥ Eₐ → <strong>frequency of effective collisions increases</strong> → higher rate of reaction (steeper initial gradient), while the maximum volume of O₂ gas remains the same (40.0 cm³)."
     }
   };
 
@@ -81,7 +89,7 @@
   function mountRateSizeCatLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="sc3d-shell"><div class="sc3d-alert info">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="sc3d-shell"><div class="sc3d-alert info">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D Engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -101,29 +109,29 @@
       <div class="sc3d-shell">
         <div class="sc3d-head">
           <div>
-            <span class="sc3d-pill">Eksperimen Wajib T4 Bab 7 • 3D (Sesaran Air)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Kesan Saiz Bahan Tindak Balas &amp; Kehadiran Mangkin terhadap Kadar Tindak Balas</h3>
+            <span class="sc3d-pill">Eksperimen Wajib T4 Bab 7 • 3D (Sesaran Air) <em class="bi-en-inline">Compulsory Exp F4 Ch 7 • Water Displacement</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Kesan Saiz Bahan Tindak Balas &amp; Kehadiran Mangkin terhadap Kadar Tindak Balas<span class="bi-en">Effect of Size of Reactant &amp; Presence of Catalyst on Rate of Reaction</span></h3>
           </div>
           <div class="sc3d-cam-bar">
-            <button type="button" class="sc3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="sc3d-cam-btn" data-cam="burette">📏 Zum Meniskus Buret Gas</button>
-            <button type="button" class="sc3d-cam-btn" data-cam="flask">⚗️ Zum Kelalang Tindak Balas</button>
+            <button type="button" class="sc3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="sc3d-cam-btn" data-cam="burette">📏 Zum Meniskus Buret Gas <em class="bi-en-inline">Gas Burette</em></button>
+            <button type="button" class="sc3d-cam-btn" data-cam="flask">⚗️ Zum Kelalang Tindak Balas <em class="bi-en-inline">Reaction Flask</em></button>
           </div>
         </div>
 
         <div class="sc3d-modes">
-          <button type="button" id="sc3ModeSize" class="sc3d-mode-btn active">🪨 Bahagian A: Kesan Saiz (Ketulan Marmar Besar vs Kecil)</button>
-          <button type="button" id="sc3ModeCat" class="sc3d-mode-btn">⚡ Bahagian B: Kesan Mangkin (H₂O₂ Tanpa vs + MnO₂)</button>
+          <button type="button" id="sc3ModeSize" class="sc3d-mode-btn active">🪨 Bahagian A: Kesan Saiz (Ketulan Marmar Besar vs Kecil)<span class="bi-en">Part A: Effect of Size (Large vs Small Marble Chips)</span></button>
+          <button type="button" id="sc3ModeCat" class="sc3d-mode-btn">⚡ Bahagian B: Kesan Mangkin (H₂O₂ Tanpa vs + MnO₂)<span class="bi-en">Part B: Effect of Catalyst (H₂O₂ Without vs + MnO₂)</span></button>
         </div>
 
         <div class="sc3d-grid">
           <div class="sc3d-stage" id="sc3StageWrap">
             <div class="sc3d-hud">
-              <div style="font-size:0.63rem;color:#7dd3fc;font-weight:800;">ISI PADU GAS • MASA</div>
+              <div style="font-size:0.63rem;color:#7dd3fc;font-weight:800;">ISI PADU GAS • MASA <em class="bi-en-inline">GAS VOL • TIME</em></div>
               <div id="sc3HudVal" style="font-family:'JetBrains Mono',monospace;font-size:0.96rem;font-weight:800;color:#f8fafc;">0.0 cm³ • 0 s</div>
-              <div id="sc3HudRead" style="font-size:0.72rem;color:#a7f3d0;font-weight:700;">Bacaan Buret: 50.00 cm³</div>
+              <div id="sc3HudRead" style="font-size:0.72rem;color:#a7f3d0;font-weight:700;">Bacaan Buret / Burette: 50.00 cm³</div>
             </div>
-            <div class="sc3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Gas menyesarkan air ke bawah dalam buret terbalik</div>
+            <div class="sc3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Gas menyesarkan air ke bawah dalam buret terbalik <em class="bi-en-inline">Drag to orbit • Scroll/Pinch to zoom • Gas displaces water downward in inverted burette</em></div>
           </div>
 
           <div class="sc3d-panel">
@@ -131,8 +139,8 @@
             <div class="sc3d-card" id="sc3ActionCard"></div>
             <div class="sc3d-card">
               <div style="display:flex;justify-content:space-between;align-items:center;">
-                <h4 style="margin:0;font-size:0.84rem;color:#fde68a;">BACAAN GAS SETIAP 30 SAAT</h4>
-                <button type="button" id="sc3ResetBtn" class="sc3d-btn sc3d-btn-ghost">🔄 Set Semula</button>
+                <h4 style="margin:0;font-size:0.84rem;color:#fde68a;">BACAAN GAS SETIAP 30 SAAT <em class="bi-en-inline">GAS READINGS EVERY 30 s</em></h4>
+                <button type="button" id="sc3ResetBtn" class="sc3d-btn sc3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
               </div>
               <div id="sc3DataChips" style="display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:0.71rem;"></div>
             </div>
@@ -141,8 +149,8 @@
 
         <div class="sc3d-graph">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
-            <h4 style="margin:0;color:#7dd3fc;font-size:0.94rem;">📈 Graf Isi Padu Gas (cm³) melawan Masa (s) — Lengkung I vs Lengkung II</h4>
-            <span class="sc3d-pill">Isi Padu Maksimum = 40.0 cm³</span>
+            <h4 style="margin:0;color:#7dd3fc;font-size:0.94rem;">📈 Graf Isi Padu Gas (cm³) melawan Masa (s) — Lengkung I vs Lengkung II<span class="bi-en">Graph of Gas Volume (cm³) against Time (s) — Curve I vs Curve II</span></h4>
+            <span class="sc3d-pill">Isi Padu Maksimum = 40.0 cm³ <em class="bi-en-inline">Max Vol = 40.0 cm³</em></span>
           </div>
           <canvas id="sc3GraphCanvas" width="760" height="260"></canvas>
           <div id="sc3TheorySlot" style="margin-top:10px;"></div>
@@ -213,7 +221,7 @@
     trough.group.position.set(1.55, 0.0, 0.0);
     scene.add(trough.group);
 
-    const gasTube = APP.createInvertedTestTube("Buret Gas");
+    const gasTube = APP.createInvertedTestTube("Buret Gas / Burette");
     gasTube.group.scale.set(1.35, 1.65, 1.35);
     gasTube.group.position.set(1.55, 0.35, 0.0);
     gasTube.setGasFraction(0.0);
@@ -271,16 +279,16 @@
     scene.add(splint.group);
 
     // 5. Papan Label 3D Berkontras Tinggi
-    const lblFlask = APP.createLabelSign("Kelalang Kon", "CaCO₃ (Besar 5.0g) + HCl", { width: 1.68, height: 0.44, borderColor: "#38bdf8" });
+    const lblFlask = APP.createLabelSign("Kelalang Kon / Flask", "CaCO₃ (Besar/Large 5g) + HCl", { width: 1.68, height: 0.44, borderColor: "#38bdf8" });
     lblFlask.mesh.position.set(-1.15, 0.22, 1.05);
     lblFlask.mesh.rotation.x = -0.40;
     scene.add(lblFlask.mesh);
 
-    const lblBurette = APP.createLabelSign("Buret Gas CO₂", "Bacaan: 50.00 cm³", { width: 1.62, height: 0.44, borderColor: "#34d399" });
+    const lblBurette = APP.createLabelSign("Buret Gas / Burette CO₂", "Bacaan / Reading: 50.00 cm³", { width: 1.62, height: 0.44, borderColor: "#34d399" });
     lblBurette.mesh.position.set(1.55, 3.40, 0.0);
     scene.add(lblBurette.mesh);
 
-    const lblTrough = APP.createLabelSign("Takung Air", "Kaedah Sesaran Air", { width: 1.44, height: 0.38, borderColor: "#60a5fa" });
+    const lblTrough = APP.createLabelSign("Takung Air / Trough", "Sesaran Air / Water Displ.", { width: 1.44, height: 0.38, borderColor: "#60a5fa" });
     lblTrough.mesh.position.set(1.55, 0.22, 1.24);
     lblTrough.mesh.rotation.x = -0.40;
     scene.add(lblTrough.mesh);
@@ -356,8 +364,8 @@
       plotCurve(state.rec2, "#f59e0b");
 
       gctx.textAlign = "left"; gctx.font = "800 12px 'Plus Jakarta Sans', sans-serif";
-      gctx.fillStyle = "#7dd3fc"; gctx.fillText("● Lengkung I (Kadar Perlahan)", padL + 12, padT + 14);
-      gctx.fillStyle = "#fbbf24"; gctx.fillText("● Lengkung II (Kecerunan Awal Lebih Curam)", padL + 225, padT + 14);
+      gctx.fillStyle = "#7dd3fc"; gctx.fillText("● Lengkung / Curve I (Perlahan / Slower)", padL + 12, padT + 14);
+      gctx.fillStyle = "#fbbf24"; gctx.fillText("● Lengkung / Curve II (Lebih Curam / Steeper)", padL + 285, padT + 14);
     }
 
     function setFeedback(type, html) {
@@ -376,22 +384,22 @@
 
       // Kemas kini label 3D dinamik
       const flaskSub = state.mode === "size"
-        ? (state.activeSet === 1 ? "CaCO₃ Besar (5.0 g) + HCl" : "CaCO₃ Kecil (5.0 g) + HCl")
-        : (state.activeSet === 1 ? "H₂O₂ Tanpa Mangkin" : "H₂O₂ + 0.5 g MnO₂");
-      lblFlask.setText("Kelalang Kon", flaskSub, state.activeSet === 2 ? "#f59e0b" : "#38bdf8");
-      lblBurette.setText(`Buret Gas ${cfg.gas}`, `Gas: ${state.gasVol.toFixed(1)} cm³ (${(50 - state.gasVol).toFixed(1)})`, "#34d399");
+        ? (state.activeSet === 1 ? "CaCO₃ Besar/Large (5g) + HCl" : "CaCO₃ Kecil/Small (5g) + HCl")
+        : (state.activeSet === 1 ? "H₂O₂ Tanpa/No Mangkin" : "H₂O₂ + 0.5 g MnO₂");
+      lblFlask.setText("Kelalang Kon / Flask", flaskSub, state.activeSet === 2 ? "#f59e0b" : "#38bdf8");
+      lblBurette.setText(`Buret Gas / Burette ${cfg.gas}`, `Gas: ${state.gasVol.toFixed(1)} cm³ (${(50 - state.gasVol).toFixed(1)})`, "#34d399");
 
       const done1 = state.rec1.length >= TIMES.length;
       const done2 = state.rec2.length >= TIMES.length;
 
       actionCard.innerHTML = `
-        <h4>${cfg.title}</h4>
-        <p>Sediakan susunan sesaran air (bacaan awal buret 50.00 cm³), kemudian jalankan <strong>Set I</strong> dan <strong>Set II</strong> untuk membandingkan kecerunan graf gas ${cfg.gas}.</p>
+        <h4>${cfg.title}<span class="bi-en">${cfg.titleEn}</span></h4>
+        <p>Sediakan susunan sesaran air (bacaan awal buret 50.00 cm³), kemudian jalankan <strong>Set I</strong> dan <strong>Set II</strong> untuk membandingkan kecerunan graf gas ${cfg.gas}.<span class="bi-en">Set up the water displacement apparatus (initial burette reading 50.00 cm³), then run <strong>Set I</strong> and <strong>Set II</strong> to compare the gradient of the ${cfg.gas} gas graph.</span></p>
         <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
-          <button type="button" id="sc3PrepBtn" class="sc3d-btn sc3d-btn-primary" ${state.setupReady ? "disabled" : ""}>💧 1. Sedia Buret Penuh Air &amp; Rekod Bacaan Awal (50.00 cm³)</button>
-          <button type="button" id="sc3Run1Btn" class="sc3d-btn sc3d-btn-blue" ${!state.setupReady || state.running || done1 ? "disabled" : ""}>▶️ 2A. Jalankan ${cfg.set1Label}</button>
-          <button type="button" id="sc3Run2Btn" class="sc3d-btn sc3d-btn-amber" ${!state.setupReady || state.running || done2 ? "disabled" : ""}>⚡ 2B. Jalankan ${cfg.set2Label}</button>
-          ${state.mode === "catalyst" && done2 ? `<button type="button" id="sc3SplintBtn" class="sc3d-btn sc3d-btn-primary">🔥 3. Uji Gas O₂ dengan Kayu Uji Berbara (Eksp 7.4)</button>` : ""}
+          <button type="button" id="sc3PrepBtn" class="sc3d-btn sc3d-btn-primary" ${state.setupReady ? "disabled" : ""}><span>💧 1. Sedia Buret Penuh Air &amp; Rekod Bacaan Awal (50.00 cm³) <em class="bi-en-inline">Prepare Water-Filled Burette &amp; Initial Reading</em></span></button>
+          <button type="button" id="sc3Run1Btn" class="sc3d-btn sc3d-btn-blue" ${!state.setupReady || state.running || done1 ? "disabled" : ""}><span>▶️ 2A. Jalankan ${cfg.set1Label} <em class="bi-en-inline">Run ${cfg.set1LabelEn}</em></span></button>
+          <button type="button" id="sc3Run2Btn" class="sc3d-btn sc3d-btn-amber" ${!state.setupReady || state.running || done2 ? "disabled" : ""}><span>⚡ 2B. Jalankan ${cfg.set2Label} <em class="bi-en-inline">Run ${cfg.set2LabelEn}</em></span></button>
+          ${state.mode === "catalyst" && done2 ? `<button type="button" id="sc3SplintBtn" class="sc3d-btn sc3d-btn-primary"><span>🔥 3. Uji Gas O₂ dengan Kayu Uji Berbara (Eksp 7.4) <em class="bi-en-inline">Test O₂ Gas with Glowing Wooden Splinter</em></span></button>` : ""}
         </div>
       `;
       actionCard.querySelector("#sc3PrepBtn").addEventListener("click", () => {
@@ -399,7 +407,7 @@
         gasTube.setGasFraction(0);
         autoHand.pulse(gasTube.group, 1.25, { offset: [0.22, 1.15, 0.08], rot: [0.08, 0.14, -0.06], pose: "grip" });
         setCameraPreset("burette");
-        setFeedback("info", "💧 Susunan sesaran air sedia (bacaan awal = <strong>50.00 cm³</strong>). Jalankan Set I dan Set II!");
+        setFeedback("info", "💧 Susunan sesaran air sedia (bacaan awal = <strong>50.00 cm³</strong>). Jalankan Set I dan Set II!<span class=\"bi-en\">Water displacement setup is ready (initial reading = <strong>50.00 cm³</strong>). Run Set I and Set II!</span>");
         renderUI();
       });
       actionCard.querySelector("#sc3Run1Btn").addEventListener("click", () => startRun(1));
@@ -410,16 +418,16 @@
         splint.group.visible = true;
         splint.setMode("relight");
         setCameraPreset("flask");
-        setFeedback("success", "🔥 <strong>Kayu uji berbara menyala semula dengan terang!</strong> Mengesahkan pembebasan pantas gas oksigen (O₂) dengan kehadiran mangkin MnO₂ (Eksp 7.4).");
+        setFeedback("success", "🔥 <strong>Kayu uji berbara menyala semula dengan terang!</strong> Mengesahkan pembebasan pantas gas oksigen (O₂) dengan kehadiran mangkin MnO₂ (Eksp 7.4).<span class=\"bi-en\"><strong>The glowing wooden splinter relights brightly!</strong> Confirms rapid release of oxygen gas (O₂) in the presence of MnO₂ catalyst (Exp 7.4).</span>");
       });
 
       const activeRec = state.activeSet === 1 ? state.rec1 : state.rec2;
       dataChips.innerHTML = activeRec.length
         ? activeRec.map((p) => `<span style="padding:3px 6px;border-radius:6px;background:rgba(30,41,59,0.9);border:1px solid rgba(148,163,184,0.25);">${p.t}s: ${p.v.toFixed(1)} cm³</span>`).join("")
-        : `<span style="color:#94a3b8;">Belum ada bacaan gas direkodkan.</span>`;
+        : `<span style="color:#94a3b8;">Belum ada bacaan gas direkodkan. <em class="bi-en-inline">No gas readings recorded yet.</em></span>`;
 
       theorySlot.innerHTML = done1 || done2
-        ? `<div class="sc3d-alert success"><strong>💡 Penerangan Teori Perlanggaran (KSSM Bab 7):</strong> ${cfg.theory}</div>`
+        ? `<div class="sc3d-alert success"><strong>💡 Penerangan Teori Perlanggaran (KSSM Bab 7) <em class="bi-en-inline">Collision Theory Explanation (F4 Ch 7)</em>:</strong> ${cfg.theory}<span class="bi-en">${cfg.theoryEn}</span></div>`
         : "";
       drawGraph();
     }
@@ -436,7 +444,7 @@
       else state.rec2 = [{ t: 0, v: 0 }];
       autoHand.pulse(sw.group, 0.72, { offset: [0.05, 0.72, 0.12], rot: [0.14, 0.12, -0.22], pose: "press" });
       setCameraPreset("overview");
-      setFeedback("info", `⏱️ Tindak balas <strong>Set ${setNum === 1 ? "I" : "II"}</strong> sedang berjalan! Gas ${CURVES[state.mode].gas} menyesarkan air dalam buret setiap 30 saat.`);
+      setFeedback("info", `⏱️ Tindak balas <strong>Set ${setNum === 1 ? "I" : "II"}</strong> sedang berjalan! Gas ${CURVES[state.mode].gas} menyesarkan air dalam buret setiap 30 saat.<span class="bi-en">Reaction <strong>Set ${setNum === 1 ? "I" : "II"}</strong> is running! ${CURVES[state.mode].gas} gas displaces water in the burette every 30 seconds.</span>`);
       renderUI();
     }
 
@@ -450,7 +458,7 @@
       gasTube.setGasFraction(0);
       sw.setTime(0, false);
       hudVal.textContent = "0.0 cm³ • 0 s";
-      hudRead.textContent = "Bacaan Buret: 50.00 cm³";
+      hudRead.textContent = "Bacaan Buret / Burette: 50.00 cm³";
       setCameraPreset("overview");
       renderUI();
     }
@@ -489,11 +497,11 @@
             gasTube.setGasFraction((v / 45) * 0.82);
             sw.setTime(t, true);
             hudVal.textContent = `${v.toFixed(1)} cm³ • ${t} s`;
-            hudRead.textContent = `Bacaan Buret: ${(50 - v).toFixed(2)} cm³`;
+            hudRead.textContent = `Bacaan Buret / Burette: ${(50 - v).toFixed(2)} cm³`;
             if (state.stepIdx === TIMES.length - 1) {
               state.running = false;
               sw.setTime(t, false);
-              setFeedback("success", `✅ <strong>Set ${state.activeSet === 1 ? "I" : "II"} selesai!</strong> Isi padu gas maksimum = <strong>40.0 cm³</strong>. Bandingkan kecerunan awal Lengkung I vs Lengkung II pada graf di bawah.`);
+              setFeedback("success", `✅ <strong>Set ${state.activeSet === 1 ? "I" : "II"} selesai!</strong> Isi padu gas maksimum = <strong>40.0 cm³</strong>. Bandingkan kecerunan awal Lengkung I vs Lengkung II pada graf di bawah.<span class="bi-en"><strong>Set ${state.activeSet === 1 ? "I" : "II"} completed!</strong> Maximum gas volume = <strong>40.0 cm³</strong>. Compare the initial gradient of Curve I vs Curve II on the graph below.</span>`);
             }
             renderUI();
           }
@@ -538,7 +546,7 @@
     if (ro) ro.observe(stageWrap);
     window.addEventListener("resize", onResize);
 
-    setFeedback("info", "💧 <strong>Langkah 1:</strong> Sediakan susunan sesaran air dengan buret penuh air (50.00 cm³).");
+    setFeedback("info", "💧 <strong>Langkah 1:</strong> Sediakan susunan sesaran air dengan buret penuh air (50.00 cm³).<span class=\"bi-en\"><strong>Step 1:</strong> Prepare the water displacement setup with a water-filled burette (50.00 cm³).</span>");
     renderUI();
     rafId = requestAnimationFrame(animate);
 

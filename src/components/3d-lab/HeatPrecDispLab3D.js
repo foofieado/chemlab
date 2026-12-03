@@ -63,7 +63,7 @@
   function mountHeatPrecDispLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="hp3d-shell"><div class="hp3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="hp3d-shell"><div class="hp3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -82,37 +82,37 @@
       <div class="hp3d-shell">
         <div class="hp3d-head">
           <div>
-            <span class="hp3d-pill">Eksperimen Wajib T5 Bab 3 • 3D (SP 11.2.1 &amp; 11.2.2)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Haba Pemendakan (AgCl) &amp; Haba Penyesaran (Zn + CuSO₄)</h3>
+            <span class="hp3d-pill">Eksperimen Wajib T5 Bab 3 • 3D (SP 11.2.1 &amp; 11.2.2) <em class="bi-en-inline">Compulsory Exp F5 Ch 3</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Haba Pemendakan (AgCl) &amp; Haba Penyesaran (Zn + CuSO₄)<span class="bi-en">Heat of Precipitation (AgCl) &amp; Heat of Displacement (Zn + CuSO₄)</span></h3>
           </div>
           <div class="hp3d-cam-bar">
-            <button type="button" class="hp3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="hp3d-cam-btn" data-cam="thermometer">🌡️ Zum Termometer</button>
-            <button type="button" class="hp3d-cam-btn" data-cam="cup">🥤 Zum Cawan Polistirena</button>
+            <button type="button" class="hp3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="hp3d-cam-btn" data-cam="thermometer">🌡️ Zum Termometer <em class="bi-en-inline">Thermometer</em></button>
+            <button type="button" class="hp3d-cam-btn" data-cam="cup">🥤 Zum Cawan Polistirena <em class="bi-en-inline">Polystyrene Cup</em></button>
           </div>
         </div>
 
         <div class="hp3d-modes">
-          <button type="button" id="hp3PartPrec" class="hp3d-mode-btn active">⚪ Bahagian A: Haba Pemendakan AgCl (AgNO₃ + NaCl)</button>
-          <button type="button" id="hp3PartDisp" class="hp3d-mode-btn">🟤 Bahagian B: Haba Penyesaran Kuprum (Zn + CuSO₄)</button>
+          <button type="button" id="hp3PartPrec" class="hp3d-mode-btn active">⚪ Bahagian A: Haba Pemendakan AgCl (AgNO₃ + NaCl)<span class="bi-en">Part A: Heat of Precipitation of AgCl (AgNO₃ + NaCl)</span></button>
+          <button type="button" id="hp3PartDisp" class="hp3d-mode-btn">🟤 Bahagian B: Haba Penyesaran Kuprum (Zn + CuSO₄)<span class="bi-en">Part B: Heat of Displacement of Copper (Zn + CuSO₄)</span></button>
         </div>
 
         <div class="hp3d-grid">
           <div class="hp3d-stage" id="hp3StageWrap">
             <div class="hp3d-hud">
-              <div style="font-size:0.63rem;color:#fda4af;font-weight:800;">🌡️ BACAAN TERMOMETER</div>
+              <div style="font-size:0.63rem;color:#fda4af;font-weight:800;">🌡️ BACAAN TERMOMETER <em class="bi-en-inline">THERMOMETER</em></div>
               <div id="hp3TempVal" style="font-family:'JetBrains Mono',monospace;font-size:1.12rem;font-weight:800;color:#f8fafc;">28.0 °C</div>
-              <div id="hp3DeltaVal" style="font-size:0.72rem;color:#6ee7b7;font-weight:700;">T_awal = 28.0 °C</div>
+              <div id="hp3DeltaVal" style="font-size:0.72rem;color:#6ee7b7;font-weight:700;">T_awal / T_init = 28.0 °C</div>
             </div>
-            <div class="hp3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Perhati mendakan putih AgCl atau enapan perang Cu dalam cawan polistirena</div>
+            <div class="hp3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Perhati mendakan putih AgCl atau enapan perang Cu dalam cawan polistirena <em class="bi-en-inline">Drag to orbit • Scroll/Pinch to zoom • Observe white AgCl precipitate or brown Cu deposit in the cup</em></div>
           </div>
 
           <div class="hp3d-panel">
             <div id="hp3FeedbackSlot"></div>
             <div class="hp3d-card" id="hp3ActionCard"></div>
             <div class="hp3d-card" style="display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:0.78rem;color:#cbd5e1;">Ulang semula bahagian eksperimen semasa</span>
-              <button type="button" id="hp3ResetBtn" class="hp3d-btn hp3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.78rem;color:#cbd5e1;">Ulang semula bahagian eksperimen semasa<span class="bi-en">Repeat current experiment part</span></span>
+              <button type="button" id="hp3ResetBtn" class="hp3d-btn hp3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -207,7 +207,7 @@
     scene.add(thermo.group);
 
     // 4. Papan Label 3D Berkontras Tinggi
-    const lblCup = APP.createLabelSign("Cawan Polistirena", "Kalorimeter Penebat", { width: 1.62, height: 0.42, borderColor: "#f43f5e" });
+    const lblCup = APP.createLabelSign("Cawan / Cup", "Kalorimeter / Calorimeter", { width: 1.62, height: 0.42, borderColor: "#f43f5e" });
     lblCup.mesh.position.set(0.0, 0.22, 1.06);
     lblCup.mesh.rotation.x = -0.40;
     scene.add(lblCup.mesh);
@@ -220,7 +220,7 @@
     lblRight.mesh.position.set(2.65, 2.86, 0.15);
     scene.add(lblRight.mesh);
 
-    const lblTemp = APP.createLabelSign("Termometer", "T = 28.0 °C", { width: 1.38, height: 0.40, borderColor: "#fb7185" });
+    const lblTemp = APP.createLabelSign("Termometer / Thermometer", "T = 28.0 °C", { width: 1.38, height: 0.40, borderColor: "#fb7185" });
     lblTemp.mesh.position.set(1.05, 2.38, 0.0);
     scene.add(lblTemp.mesh);
 
@@ -254,14 +254,14 @@
       ctx.fillStyle = "#070d1a";
       ctx.fillRect(0, 0, W, H);
 
-      ctx.fillStyle = "#e2e8f0"; ctx.font = "800 13px 'Plus Jakarta Sans', sans-serif";
-      ctx.fillText(isPrec ? "Gambar Rajah Aras Tenaga — Haba Pemendakan AgCl (Eksotermik)" : "Gambar Rajah Aras Tenaga — Haba Penyesaran Cu oleh Zn (Eksotermik)", 16, 22);
+      ctx.fillStyle = "#e2e8f0"; ctx.font = "800 11.5px 'Plus Jakarta Sans', sans-serif";
+      ctx.fillText(isPrec ? "Aras Tenaga / Energy Level — Pemendakan / Precipitation AgCl" : "Aras Tenaga / Energy Level — Penyesaran / Displacement Cu", 14, 22);
 
       // Paksi tenaga menegak
       ctx.strokeStyle = "#94a3b8"; ctx.lineWidth = 2;
       ctx.beginPath(); ctx.moveTo(46, 195); ctx.lineTo(46, 44); ctx.stroke();
       ctx.beginPath(); ctx.moveTo(41, 52); ctx.lineTo(46, 42); ctx.lineTo(51, 52); ctx.stroke();
-      ctx.save(); ctx.translate(22, 130); ctx.rotate(-Math.PI / 2); ctx.fillStyle = "#94a3b8"; ctx.font = "700 12px 'Plus Jakarta Sans', sans-serif"; ctx.fillText("Tenaga", 0, 0); ctx.restore();
+      ctx.save(); ctx.translate(22, 130); ctx.rotate(-Math.PI / 2); ctx.fillStyle = "#94a3b8"; ctx.font = "700 11px 'Plus Jakarta Sans', sans-serif"; ctx.fillText("Tenaga / Energy", 0, 0); ctx.restore();
 
       // Garis bahan tindak balas (atas)
       ctx.strokeStyle = "#38bdf8"; ctx.lineWidth = 3.5;
@@ -291,44 +291,44 @@
       cylRight.group.visible = isPrec;
       znDish.visible = !isPrec;
       lblLeft.setText(isPrec ? "AgNO₃ 0.5 M" : "CuSO₄ 0.1 M", isPrec ? "25.0 cm³" : "50.0 cm³", "#38bdf8");
-      lblRight.setText(isPrec ? "NaCl 0.5 M" : "Serbuk Zink (Zn)", isPrec ? "25.0 cm³" : "0.5 g (Berlebihan)", "#f59e0b");
+      lblRight.setText(isPrec ? "NaCl 0.5 M" : "Serbuk Zn / Zn Powder", isPrec ? "25.0 cm³" : "0.5 g (Berlebihan / Excess)", "#f59e0b");
       lblRight.mesh.position.y = isPrec ? 2.86 : 0.88;
 
       const calcSteps = isPrec
         ? [
-            "1. Perubahan suhu, θ = 31.9 − 28.0 = 3.9 °C",
-            "2. Haba dibebaskan, Q = mcθ = 50 g × 4.2 J g⁻¹ °C⁻¹ × 3.9 °C = 819 J = 0.819 kJ",
-            "3. Bilangan mol AgCl, n = MV/1000 = (0.5 × 25)/1000 = 0.0125 mol",
-            "4. Haba pemendakan, ΔH = −0.819 / 0.0125 = −65.5 kJ mol⁻¹"
+            '1. Perubahan suhu / <em>Temperature change</em>, θ = 31.9 − 28.0 = 3.9 °C',
+            '2. Haba dibebaskan / <em>Heat released</em>, Q = mcθ = 50 g × 4.2 J g⁻¹ °C⁻¹ × 3.9 °C = 819 J = 0.819 kJ',
+            '3. Bilangan mol / <em>Moles of</em> AgCl, n = MV/1000 = (0.5 × 25)/1000 = 0.0125 mol',
+            '4. Haba pemendakan / <em>Heat of precipitation</em>, ΔH = −0.819 / 0.0125 = −65.5 kJ mol⁻¹'
           ]
         : [
-            "1. Perubahan suhu, θ = 33.2 − 28.0 = 5.2 °C",
-            "2. Haba dibebaskan, Q = mcθ = 50 g × 4.2 J g⁻¹ °C⁻¹ × 5.2 °C = 1092 J = 1.092 kJ",
-            "3. Bilangan mol Cu, n = MV/1000 = (0.1 × 50)/1000 = 0.005 mol",
-            "4. Haba penyesaran, ΔH = −1.092 / 0.005 = −218.4 kJ mol⁻¹"
+            '1. Perubahan suhu / <em>Temperature change</em>, θ = 33.2 − 28.0 = 5.2 °C',
+            '2. Haba dibebaskan / <em>Heat released</em>, Q = mcθ = 50 g × 4.2 J g⁻¹ °C⁻¹ × 5.2 °C = 1092 J = 1.092 kJ',
+            '3. Bilangan mol / <em>Moles of</em> Cu, n = MV/1000 = (0.1 × 50)/1000 = 0.005 mol',
+            '4. Haba penyesaran / <em>Heat of displacement</em>, ΔH = −1.092 / 0.005 = −218.4 kJ mol⁻¹'
           ];
 
       const calcHtml = calcSteps.slice(0, state.calcRevealed).map((t) => `<div class="hp3d-calc-step">${t}</div>`).join("");
 
       if (isPrec) {
         actionCard.innerHTML = `
-          <h4>Bahagian A: Haba Pemendakan Argentum Klorida (AgCl — Akt 3B)</h4>
-          <p>Sukat 25.0 cm³ AgNO₃ 0.5 M &amp; 25.0 cm³ NaCl 0.5 M (T₁ = T₂ = 28.0 °C), campurkan dengan pantas, kacau &amp; kira ΔH.</p>
+          <h4>Bahagian A: Haba Pemendakan Argentum Klorida (AgCl — Akt 3B)<span class="bi-en">Part A: Heat of Precipitation of Silver Chloride (AgCl — Act 3B)</span></h4>
+          <p>Sukat 25.0 cm³ AgNO₃ 0.5 M &amp; 25.0 cm³ NaCl 0.5 M (T₁ = T₂ = 28.0 °C), campurkan dengan pantas, kacau &amp; kira ΔH.<span class="bi-en">Measure 25.0 cm³ of 0.5 M AgNO₃ &amp; 25.0 cm³ of 0.5 M NaCl (T₁ = T₂ = 28.0 °C), mix quickly, stir &amp; calculate ΔH.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
-            <button type="button" id="hp3S1" class="hp3d-btn hp3d-btn-primary" ${state.step !== 0 ? "disabled" : ""}>🌡️ Langkah 1: Tuang 25.0 cm³ AgNO₃ 0.5 M &amp; Rekod T₁, T₂ (28.0 °C)</button>
-            <button type="button" id="hp3S2" class="hp3d-btn hp3d-btn-amber" ${state.step !== 1 ? "disabled" : ""}>⚪ Langkah 2: Tuang 25.0 cm³ NaCl Pantas, Tutup &amp; Kacau (31.9 °C)</button>
-            <button type="button" id="hp3S3" class="hp3d-btn hp3d-btn-blue" ${state.step < 2 || state.calcRevealed >= 4 ? "disabled" : ""}>🧮 Langkah 3: Semak Pengiraan (${state.calcRevealed}/4) &amp; Rajah Aras Tenaga</button>
+            <button type="button" id="hp3S1" class="hp3d-btn hp3d-btn-primary" ${state.step !== 0 ? "disabled" : ""}>🌡️ Langkah 1: Tuang 25.0 cm³ AgNO₃ 0.5 M &amp; Rekod T₁, T₂ (28.0 °C) <em class="bi-en-inline">Pour AgNO₃ &amp; Record Initial Temp</em></button>
+            <button type="button" id="hp3S2" class="hp3d-btn hp3d-btn-amber" ${state.step !== 1 ? "disabled" : ""}>⚪ Langkah 2: Tuang 25.0 cm³ NaCl Pantas, Tutup &amp; Kacau (31.9 °C) <em class="bi-en-inline">Pour NaCl Quickly, Lid &amp; Stir</em></button>
+            <button type="button" id="hp3S3" class="hp3d-btn hp3d-btn-blue" ${state.step < 2 || state.calcRevealed >= 4 ? "disabled" : ""}>🧮 Langkah 3: Semak Pengiraan (${state.calcRevealed}/4) &amp; Rajah Aras Tenaga <em class="bi-en-inline">Check Calculation &amp; Energy Diagram</em></button>
           </div>
           ${calcHtml}
         `;
       } else {
         actionCard.innerHTML = `
-          <h4>Bahagian B: Haba Penyesaran Kuprum oleh Zink (Zn + CuSO₄ — Akt 3C)</h4>
-          <p>Sukat 50.0 cm³ larutan biru CuSO₄ 0.1 M (n = 0.005 mol, T₁ = 28.0 °C), tambah 0.5 g serbuk zink berlebihan, kacau dengan termometer &amp; kira ΔH.</p>
+          <h4>Bahagian B: Haba Penyesaran Kuprum oleh Zink (Zn + CuSO₄ — Akt 3C)<span class="bi-en">Part B: Heat of Displacement of Copper by Zinc (Zn + CuSO₄ — Act 3C)</span></h4>
+          <p>Sukat 50.0 cm³ larutan biru CuSO₄ 0.1 M (n = 0.005 mol, T₁ = 28.0 °C), tambah 0.5 g serbuk zink berlebihan, kacau dengan termometer &amp; kira ΔH.<span class="bi-en">Measure 50.0 cm³ of 0.1 M blue CuSO₄ solution (n = 0.005 mol, T₁ = 28.0 °C), add 0.5 g excess zinc powder, stir with thermometer &amp; calculate ΔH.</span></p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
-            <button type="button" id="hp3S1" class="hp3d-btn hp3d-btn-primary" ${state.step !== 0 ? "disabled" : ""}>🌡️ Langkah 1: Tuang 50.0 cm³ CuSO₄ Biru &amp; Rekod Suhu Awal (28.0 °C)</button>
-            <button type="button" id="hp3S2" class="hp3d-btn hp3d-btn-amber" ${state.step !== 1 ? "disabled" : ""}>🟤 Langkah 2: Tambah 0.5 g Serbuk Zn, Tutup &amp; Kacau (33.2 °C)</button>
-            <button type="button" id="hp3S3" class="hp3d-btn hp3d-btn-blue" ${state.step < 2 || state.calcRevealed >= 4 ? "disabled" : ""}>🧮 Langkah 3: Semak Pengiraan (${state.calcRevealed}/4) &amp; Rajah Aras Tenaga</button>
+            <button type="button" id="hp3S1" class="hp3d-btn hp3d-btn-primary" ${state.step !== 0 ? "disabled" : ""}>🌡️ Langkah 1: Tuang 50.0 cm³ CuSO₄ Biru &amp; Rekod Suhu Awal (28.0 °C) <em class="bi-en-inline">Pour Blue CuSO₄ &amp; Record Initial Temp</em></button>
+            <button type="button" id="hp3S2" class="hp3d-btn hp3d-btn-amber" ${state.step !== 1 ? "disabled" : ""}>🟤 Langkah 2: Tambah 0.5 g Serbuk Zn, Tutup &amp; Kacau (33.2 °C) <em class="bi-en-inline">Add Zn Powder, Lid &amp; Stir</em></button>
+            <button type="button" id="hp3S3" class="hp3d-btn hp3d-btn-blue" ${state.step < 2 || state.calcRevealed >= 4 ? "disabled" : ""}>🧮 Langkah 3: Semak Pengiraan (${state.calcRevealed}/4) &amp; Rajah Aras Tenaga <em class="bi-en-inline">Check Calculation &amp; Energy Diagram</em></button>
           </div>
           ${calcHtml}
         `;
@@ -345,8 +345,8 @@
         autoHand.pulse(cylLeft.group, 1.15, { offset: [0.22, 1.35, 0.08], rot: [0.08, 0.14, -0.06], pose: "grip" });
         setCameraPreset("cup");
         setFeedback("info", isPrec
-          ? "🌡️ 25.0 cm³ AgNO₃ 0.5 M dituang ke dalam cawan polistirena. Suhu awal direkodkan: <strong>T₁ = 28.0 °C, T₂ = 28.0 °C (Purata = 28.0 °C)</strong>."
-          : "🌡️ 50.0 cm³ larutan biru CuSO₄ 0.1 M (0.005 mol) dituang ke dalam cawan polistirena. Suhu awal direkodkan: <strong>28.0 °C</strong>.");
+          ? '🌡️ 25.0 cm³ AgNO₃ 0.5 M dituang ke dalam cawan polistirena. Suhu awal direkodkan: <strong>T₁ = 28.0 °C, T₂ = 28.0 °C (Purata = 28.0 °C)</strong>.<span class="bi-en">25.0 cm³ of 0.5 M AgNO₃ poured into the polystyrene cup. Initial temperatures recorded: <strong>T₁ = 28.0 °C, T₂ = 28.0 °C (Average = 28.0 °C)</strong>.</span>'
+          : '🌡️ 50.0 cm³ larutan biru CuSO₄ 0.1 M (0.005 mol) dituang ke dalam cawan polistirena. Suhu awal direkodkan: <strong>28.0 °C</strong>.<span class="bi-en">50.0 cm³ of 0.1 M blue CuSO₄ solution (0.005 mol) poured into the polystyrene cup. Initial temperature recorded: <strong>28.0 °C</strong>.</span>');
         renderUI();
       });
 
@@ -360,16 +360,16 @@
           cylRight.setFillFraction(0.0);
           pptMat.color.setHex(0xf8fafc); // Mendakan putih AgCl
           state.targetTemp = 31.9;
-          deltaVal.textContent = "T_tertinggi = 31.9 °C (+3.9 °C)";
+          deltaVal.textContent = "T_maks / T_max = 31.9 °C (+3.9 °C)";
           autoHand.pulse(cylRight.group, 0.65, { offset: [0.22, 1.35, 0.08], rot: [0.08, 0.14, -0.06], pose: "grip" });
-          setFeedback("success", "⚪ <strong>Mendakan putih AgCl terbentuk serta-merta!</strong> Suhu meningkat daripada 28.0 °C kepada <strong>31.9 °C</strong> (+3.9 °C). Klik Langkah 3 untuk pengiraan ΔH.");
+          setFeedback("success", '⚪ <strong>Mendakan putih AgCl terbentuk serta-merta!</strong> Suhu meningkat daripada 28.0 °C kepada <strong>31.9 °C</strong> (+3.9 °C). Klik Langkah 3 untuk pengiraan ΔH.<span class="bi-en"><strong>White precipitate of AgCl formed immediately!</strong> Temperature rose from 28.0 °C to <strong>31.9 °C</strong> (+3.9 °C). Click Step 3 for ΔH calculation.</span>');
         } else {
           znHeap.visible = false;
           pptMat.color.setHex(0xb45309); // Enapan perang Cu
           state.targetTemp = 33.2;
-          deltaVal.textContent = "T_tertinggi = 33.2 °C (+5.2 °C)";
+          deltaVal.textContent = "T_maks / T_max = 33.2 °C (+5.2 °C)";
           autoHand.pulse(znDish, 0.65, { offset: [0.16, 0.25, 0.08], rot: [0.10, 0.14, -0.08], pose: "pinch" });
-          setFeedback("success", "🟤 <strong>Larutan biru menyahwarna &amp; enapan perang kuprum (Cu) mendap di dasar!</strong> Suhu meningkat kepada <strong>33.2 °C</strong> (+5.2 °C). Klik Langkah 3 untuk pengiraan ΔH.");
+          setFeedback("success", '🟤 <strong>Larutan biru menyahwarna &amp; enapan perang kuprum (Cu) mendap di dasar!</strong> Suhu meningkat kepada <strong>33.2 °C</strong> (+5.2 °C). Klik Langkah 3 untuk pengiraan ΔH.<span class="bi-en"><strong>Blue solution decolourises &amp; brown copper (Cu) solid deposits at the bottom!</strong> Temperature rose to <strong>33.2 °C</strong> (+5.2 °C). Click Step 3 for ΔH calculation.</span>');
         }
         pptDisk.visible = true;
         setCameraPreset("thermometer");
@@ -387,11 +387,11 @@
             <div class="hp3d-diag-grid">
               <canvas id="hp3DiagCanvas" width="440" height="215"></canvas>
               <div>
-                <h4 style="margin:0 0 6px 0;color:#6ee7b7;font-size:0.92rem;">✅ Persamaan Termokimia &amp; Kesimpulan SPM</h4>
+                <h4 style="margin:0 0 6px 0;color:#6ee7b7;font-size:0.92rem;">✅ Persamaan Termokimia &amp; Kesimpulan SPM<span class="bi-en">Thermochemical Equation &amp; SPM Conclusion</span></h4>
                 <div class="hp3d-calc-step">${isPrec ? "Ag⁺(ak) + Cl⁻(ak) → AgCl(p)   ΔH = −65.5 kJ mol⁻¹" : "Zn(p) + Cu²⁺(ak) → Zn²⁺(ak) + Cu(p)   ΔH = −218.4 kJ mol⁻¹"}</div>
                 <p style="margin:8px 0 0 0;font-size:0.78rem;color:#cbd5e1;">${isPrec
-                  ? "Tindak balas pemendakan AgCl ialah <strong>eksotermik</strong>: 65.5 kJ tenaga haba dibebaskan apabila <strong>1 mol</strong> mendakan AgCl terbentuk daripada ion-ionnya."
-                  : "Tindak balas penyesaran kuprum oleh zink ialah <strong>eksotermik</strong>: 218.4 kJ haba dibebaskan apabila <strong>1 mol</strong> logam kuprum disesarkan daripada larutan garamnya oleh zink berlebihan."}</p>
+                  ? 'Tindak balas pemendakan AgCl ialah <strong>eksotermik</strong>: 65.5 kJ tenaga haba dibebaskan apabila <strong>1 mol</strong> mendakan AgCl terbentuk daripada ion-ionnya.<span class="bi-en">The precipitation reaction of AgCl is <strong>exothermic</strong>: 65.5 kJ of heat energy is released when <strong>1 mol</strong> of AgCl precipitate is formed from its ions.</span>'
+                  : 'Tindak balas penyesaran kuprum oleh zink ialah <strong>eksotermik</strong>: 218.4 kJ haba dibebaskan apabila <strong>1 mol</strong> logam kuprum disesarkan daripada larutan garamnya oleh zink berlebihan.<span class="bi-en">The displacement reaction of copper by zinc is <strong>exothermic</strong>: 218.4 kJ of heat is released when <strong>1 mol</strong> of copper metal is displaced from its salt solution by excess zinc.</span>'}</p>
               </div>
             </div>
           </div>
@@ -409,11 +409,11 @@
       customLiqMat.opacity = 0; pptDisk.visible = false; pptMat.opacity = 0;
       cylLeft.setFillFraction(0.55); cylRight.setFillFraction(0.55); znHeap.visible = true;
       thermo.setTemperature(28.0);
-      lblTemp.setText("Termometer", "T = 28.0 °C", "#fb7185");
+      lblTemp.setText("Termometer / Thermometer", "T = 28.0 °C", "#fb7185");
       tempVal.textContent = "28.0 °C";
-      deltaVal.textContent = "T_awal = 28.0 °C";
+      deltaVal.textContent = "T_awal / T_init = 28.0 °C";
       setCameraPreset("overview");
-      setFeedback("info", "🌡️ Mulakan <strong>Langkah 1</strong> untuk menyukat larutan &amp; merekod suhu awal 28.0 °C.");
+      setFeedback("info", '🌡️ Mulakan <strong>Langkah 1</strong> untuk menyukat larutan &amp; merekod suhu awal 28.0 °C.<span class="bi-en">Start <strong>Step 1</strong> to measure the solution &amp; record the initial temperature of 28.0 °C.</span>');
       renderUI();
     }
 
@@ -453,7 +453,7 @@
         if (Math.abs(state.targetTemp - state.temp) < 0.03) state.temp = state.targetTemp;
         thermo.setTemperature(state.temp);
         tempVal.textContent = `${state.temp.toFixed(1)} °C`;
-        lblTemp.setText(Math.abs(state.targetTemp - state.temp) < 0.08 ? "Suhu Puncak!" : "Memanas...", `T = ${state.temp.toFixed(1)} °C`, "#fb7185");
+        lblTemp.setText(Math.abs(state.targetTemp - state.temp) < 0.08 ? "Suhu Puncak / Peak!" : "Memanas / Heating...", `T = ${state.temp.toFixed(1)} °C`, "#fb7185");
         pptMat.opacity = state.rxProg * 0.96;
         cup.setWarmTint(state.rxProg * 0.7);
         if (state.part === "disp") {

@@ -34,55 +34,76 @@
   const COLOR_CLEAR = new THREE.Color(0xeef6ff);
 
   const TEMP_SETS = [
-    { id: "s1", num: 1, label: "Set 1", temp: 28.0, needsHeat: false, trueTime: 45.0, desc: "Suhu Bilik (~28.0 °C, tanpa pemanasan)" },
-    { id: "s2", num: 2, label: "Set 2", temp: 35.0, needsHeat: true,  trueTime: 32.0, desc: "Panaskan hingga 35.0 °C" },
-    { id: "s3", num: 3, label: "Set 3", temp: 40.0, needsHeat: true,  trueTime: 23.0, desc: "Panaskan hingga 40.0 °C" },
-    { id: "s4", num: 4, label: "Set 4", temp: 45.0, needsHeat: true,  trueTime: 16.0, desc: "Panaskan hingga 45.0 °C" },
-    { id: "s5", num: 5, label: "Set 5", temp: 50.0, needsHeat: true,  trueTime: 11.0, desc: "Panaskan hingga 50.0 °C" }
+    { id: "s1", num: 1, label: "Set 1", temp: 28.0, needsHeat: false, trueTime: 45.0, desc: "Suhu Bilik (~28.0 °C, tanpa pemanasan)", descEn: "Room Temperature (~28.0 °C, no heating)" },
+    { id: "s2", num: 2, label: "Set 2", temp: 35.0, needsHeat: true,  trueTime: 32.0, desc: "Panaskan hingga 35.0 °C", descEn: "Heat to 35.0 °C" },
+    { id: "s3", num: 3, label: "Set 3", temp: 40.0, needsHeat: true,  trueTime: 23.0, desc: "Panaskan hingga 40.0 °C", descEn: "Heat to 40.0 °C" },
+    { id: "s4", num: 4, label: "Set 4", temp: 45.0, needsHeat: true,  trueTime: 16.0, desc: "Panaskan hingga 45.0 °C", descEn: "Heat to 45.0 °C" },
+    { id: "s5", num: 5, label: "Set 5", temp: 50.0, needsHeat: true,  trueTime: 11.0, desc: "Panaskan hingga 50.0 °C", descEn: "Heat to 50.0 °C" }
   ];
 
   const STEP_META = [
     {
       num: 1,
       short: "Sukat Na₂S₂O₃",
+      shortEn: "Measure Na₂S₂O₃",
       title: "Langkah 1: Sukat 50.0 cm³ Larutan Natrium Tiosulfat (Na₂S₂O₃ 0.2 mol dm⁻³)",
-      desc: "Klik Silinder Penyukat 50 cm³ untuk menyukat dan menuangkan 50.0 cm³ larutan Na₂S₂O₃ 0.2 mol dm⁻³ ke dalam kelalang kon bersih."
+      titleEn: "Step 1: Measure 50.0 cm³ of Sodium Thiosulphate Solution (0.2 mol dm⁻³ Na₂S₂O₃)",
+      desc: "Klik Silinder Penyukat 50 cm³ untuk menyukat dan menuangkan 50.0 cm³ larutan Na₂S₂O₃ 0.2 mol dm⁻³ ke dalam kelalang kon bersih.",
+      descEn: "Click the 50 cm³ Measuring Cylinder to measure and pour 50.0 cm³ of 0.2 mol dm⁻³ Na₂S₂O₃ solution into a clean conical flask."
     },
     {
       num: 2,
       short: "Panaskan Suhu",
+      shortEn: "Heat to Target",
       title: "Langkah 2: Pilih & Panaskan Larutan ke Suhu Sasaran (Set 1–5)",
-      desc: "Pilih set suhu eksperimen. Bagi Set 2–5, letakkan kelalang kon di atas kasa dawai, masukkan termometer, nyalakan penunu Bunsen dan padamkan api sebaik suhu sasaran dicapai."
+      titleEn: "Step 2: Select & Heat Solution to Target Temperature (Set 1–5)",
+      desc: "Pilih set suhu eksperimen. Bagi Set 2–5, letakkan kelalang kon di atas kasa dawai, masukkan termometer, nyalakan penunu Bunsen dan padamkan api sebaik suhu sasaran dicapai.",
+      descEn: "Select the experiment temperature set. For Sets 2–5, place the conical flask on the wire gauze, insert the thermometer, light the Bunsen burner and turn off the flame once the target temperature is reached."
     },
     {
       num: 3,
       short: "Tanda 'X' & Suhu",
+      shortEn: "'X' Mark & Temp",
       title: "Langkah 3: Letakkan Kelalang Kon di Atas Tanda 'X' & Rekod Suhu Awal",
-      desc: "Pindahkan kelalang kon ke atas kertas putih bertanda 'X' dan rekodkan bacaan suhu awal larutan (1 tempat perpuluhan, °C) ke dalam Jadual Keputusan."
+      titleEn: "Step 3: Place Conical Flask on 'X' Mark & Record Initial Temperature",
+      desc: "Pindahkan kelalang kon ke atas kertas putih bertanda 'X' dan rekodkan bacaan suhu awal larutan (1 tempat perpuluhan, °C) ke dalam Jadual Keputusan.",
+      descEn: "Transfer the conical flask onto the white paper marked 'X' and record the initial solution temperature reading (1 decimal place, °C) into the Results Table."
     },
     {
       num: 4,
       short: "Tuang H₂SO₄",
+      shortEn: "Pour H₂SO₄",
       title: "Langkah 4: Sukat & Tuang 5.0 cm³ H₂SO₄ + Mulakan Jam Randik Serentak",
-      desc: "Klik Silinder Penyukat 10 cm³ untuk menuangkan 5.0 cm³ asid sulfurik 1.0 mol dm⁻³ dengan pantas ke dalam kelalang kon, goncangkan seketika dan mulakan jam randik secara serentak."
+      titleEn: "Step 4: Measure & Pour 5.0 cm³ H₂SO₄ + Start Stopwatch Simultaneously",
+      desc: "Klik Silinder Penyukat 10 cm³ untuk menuangkan 5.0 cm³ asid sulfurik 1.0 mol dm⁻³ dengan pantas ke dalam kelalang kon, goncangkan seketika dan mulakan jam randik secara serentak.",
+      descEn: "Click the 10 cm³ Measuring Cylinder to quickly pour 5.0 cm³ of 1.0 mol dm⁻³ sulphuric acid into the conical flask, swirl briefly and start the stopwatch simultaneously."
     },
     {
       num: 5,
       short: "Perhati 'X' & Stop",
+      shortEn: "Observe 'X' & Stop",
       title: "Langkah 5: Perhatikan Tanda 'X' dari Atas & Hentikan Jam Randik",
-      desc: "Gunakan kamera 'Pandangan Atas (Tanda X)'. Sebaik sahaja mendakan kuning sulfur menutupi tanda 'X' sehingga tidak lagi kelihatan, klik Hentikan Jam Randik."
+      titleEn: "Step 5: Observe the 'X' Mark from Above & Stop the Stopwatch",
+      desc: "Gunakan kamera 'Pandangan Atas (Tanda X)'. Sebaik sahaja mendakan kuning sulfur menutupi tanda 'X' sehingga tidak lagi kelihatan, klik Hentikan Jam Randik.",
+      descEn: "Use the 'Top View ('X' Mark)' camera. As soon as the yellow sulphur precipitate covers the 'X' mark so it is no longer visible, click Stop Stopwatch."
     },
     {
       num: 6,
       short: "Ulang & Graf",
+      shortEn: "Repeat & Graph",
       title: "Langkah 6: Ulang bagi Suhu Lain (Set 1–5) & Plot Graf Langsung",
-      desc: "Ulang eksperimen bagi set suhu yang lain untuk melengkapkan Jadual Keputusan serta memerhati pola graf Suhu melawan Masa (t) dan Suhu melawan 1/masa."
+      titleEn: "Step 6: Repeat for Other Temperatures (Set 1–5) & Plot Live Graphs",
+      desc: "Ulang eksperimen bagi set suhu yang lain untuk melengkapkan Jadual Keputusan serta memerhati pola graf Suhu melawan Masa (t) dan Suhu melawan 1/masa.",
+      descEn: "Repeat the experiment for the remaining temperature sets to complete the Results Table and observe the patterns of Temperature vs Time (t) and Temperature vs 1/time graphs."
     },
     {
       num: 7,
       short: "Rumusan KSSM",
+      shortEn: "KSSM Summary",
       title: "Langkah 7: Analisis Graf, Persamaan Kimia & Teori Perlanggaran",
-      desc: "Semak kesimpulan eksperimen, persamaan kimia & ion, pemboleh ubah Kertas 3 SPM serta penerangan lengkap Teori Perlanggaran."
+      titleEn: "Step 7: Graph Analysis, Chemical Equations & Collision Theory",
+      desc: "Semak kesimpulan eksperimen, persamaan kimia & ion, pemboleh ubah Kertas 3 SPM serta penerangan lengkap Teori Perlanggaran.",
+      descEn: "Review the experiment conclusion, chemical & ionic equations, SPM Paper 3 variables and the complete Collision Theory explanation."
     }
   ];
 
@@ -100,8 +121,8 @@
       container.innerHTML = `
         <div class="sim-dark-stage stack-sm">
           <div class="tit3d-alert error">
-            <strong>⚠️ WebGL Tidak Disokong pada Pelayar Ini</strong>
-            <p>Sila aktifkan Hardware Acceleration atau gunakan pelayar moden untuk menjalankan Simulasi Makmal 3D.</p>
+            <strong>⚠️ WebGL Tidak Disokong pada Pelayar Ini<span class="bi-en">WebGL Is Not Supported on This Browser</span></strong>
+            <p>Sila aktifkan Hardware Acceleration atau gunakan pelayar moden untuk menjalankan Simulasi Makmal 3D.<span class="bi-en">Please enable Hardware Acceleration or use a modern browser to run the 3D Virtual Lab Simulation.</span></p>
           </div>
         </div>
       `;
@@ -115,22 +136,22 @@
         <div class="tit3d-topbar">
           <div class="tit3d-title-wrap">
             <div class="tit3d-badges">
-              <span class="hero-pill pill-lime">EKSPERIMEN 7.3 (SP 7.2.1) • 3D</span>
+              <span class="hero-pill pill-lime">EKSPERIMEN 7.3 (SP 7.2.1) • 3D <em class="bi-en-inline">EXP 7.3 (LS 7.2.1)</em></span>
               <span class="hero-pill pill-white" id="r3SetPill">Set 1 (28.0 °C)</span>
-              <span class="hero-pill pill-pink" id="r3StepBadge">Langkah 1 / 7</span>
+              <span class="hero-pill pill-pink" id="r3StepBadge">Langkah 1 / 7 <em class="bi-en-inline">Step 1 / 7</em></span>
             </div>
-            <h4 class="tit3d-heading">Kesan Suhu terhadap Kadar Tindak Balas (Na₂S₂O₃ + H₂SO₄)</h4>
+            <h4 class="tit3d-heading">Kesan Suhu terhadap Kadar Tindak Balas (Na₂S₂O₃ + H₂SO₄)<span class="bi-en">Effect of Temperature on Rate of Reaction (Na₂S₂O₃ + H₂SO₄)</span></h4>
           </div>
 
           <div class="tit3d-cam-bar" role="group" aria-label="Pratetap Kamera 3D">
             <button type="button" class="btn btn-sm btn-brand r3-cam-btn active" data-cam="overview" id="r3CamOverview">
-              🖥️ Pandangan Meja
+              🖥️ Pandangan Meja <em class="bi-en-inline">Bench View</em>
             </button>
             <button type="button" class="btn btn-sm btn-dark r3-cam-btn" data-cam="topx" id="r3CamTopX">
-              👁️ Pandangan Atas (Tanda 'X')
+              👁️ Pandangan Atas (Tanda 'X') <em class="bi-en-inline">Top View ('X')</em>
             </button>
             <button type="button" class="btn btn-sm btn-dark r3-cam-btn" data-cam="heat" id="r3CamHeat">
-              🔥 Zum Termometer &amp; Api
+              🔥 Zum Termometer &amp; Api <em class="bi-en-inline">Thermometer &amp; Flame</em>
             </button>
           </div>
         </div>
@@ -147,12 +168,12 @@
 
               <!-- Panduan Pandangan Atas (Tanda 'X') -->
               <div class="tit3d-meniscus-hud hidden" id="r3TopXHud" aria-hidden="true">
-                <div class="tit3d-meniscus-tag" id="r3TopXTag">👁️ Pandangan Menegak dari Atas — Hentikan Jam Randik Sebaik Tanda 'X' Hilang!</div>
+                <div class="tit3d-meniscus-tag" id="r3TopXTag">👁️ Pandangan Atas / Top View — Hentikan Jam Sebaik Tanda 'X' Hilang! / Stop When 'X' Disappears!</div>
               </div>
 
               <!-- Paparan Suhu Terapung Semasa Pemanasan -->
               <div class="r3-temp-badge hidden" id="r3TempOverlay">
-                <span>🌡️ Suhu Larutan</span>
+                <span>🌡️ Suhu Larutan <em class="bi-en-inline">Temp</em></span>
                 <strong id="r3TempOverlayVal">28.0 °C</strong>
               </div>
 
@@ -161,23 +182,23 @@
 
               <!-- Petunjuk Kawalan -->
               <div class="tit3d-orbit-hint">
-                <span>🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus radas 3D atau guna butang kawalan</span>
+                <span>🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Klik terus radas 3D atau guna butang kawalan <em class="bi-en-inline">Drag to orbit • Scroll/Pinch to zoom • Click 3D apparatus or control buttons</em></span>
               </div>
             </div>
 
             <!-- Readouts Langsung -->
             <div class="readout-row three tit3d-readouts">
               <div class="readout-card">
-                <span>SUHU LARUTAN</span>
+                <span>SUHU LARUTAN <em class="bi-en-inline">SOLUTION TEMP</em></span>
                 <strong id="r3TempReadout" style="color:#38bdf8;">28.0 °C</strong>
               </div>
               <div class="readout-card">
-                <span>JAM RANDIK</span>
+                <span>JAM RANDIK <em class="bi-en-inline">STOPWATCH</em></span>
                 <strong id="r3TimerReadout" style="color:#34d399;">0.0 s</strong>
               </div>
               <div class="readout-card">
-                <span>KEKERUHAN SULFUR</span>
-                <strong id="r3CloudReadout" style="color:#cbd5e1;">Jernih (0%)</strong>
+                <span>KEKERUHAN SULFUR <em class="bi-en-inline">TURBIDITY</em></span>
+                <strong id="r3CloudReadout" style="color:#cbd5e1;">Jernih / Clear (0%)</strong>
               </div>
             </div>
           </div>
@@ -189,7 +210,7 @@
             <!-- Kad Langkah Semasa -->
             <div class="sim-subpanel tit3d-step-card stack-sm">
               <div class="tit3d-step-head">
-                <span class="micro-label" style="color:#38bdf8;" id="r3StepKicker">PROSEDUR KSSM • LANGKAH 1</span>
+                <span class="micro-label" style="color:#38bdf8;" id="r3StepKicker">PROSEDUR KSSM • LANGKAH 1 <em class="bi-en-inline">STEP 1</em></span>
                 <h5 id="r3StepTitle" class="tit3d-step-title"></h5>
               </div>
               <p id="r3StepDesc" class="tit3d-step-desc"></p>
@@ -200,8 +221,8 @@
             <div class="sim-subpanel stack-sm">
               <div class="tit3d-table-head">
                 <div>
-                  <span class="micro-label" style="color:#6ee7b7;">JADUAL KEPUTUSAN (FORMAT SPM KERTAS 3)</span>
-                  <div class="tit3d-table-sub">Suhu direkod kepada <strong>1 t.p. (°C)</strong> • Kadar tindak balas ∝ <strong>1/masa (s⁻¹)</strong></div>
+                  <span class="micro-label" style="color:#6ee7b7;">JADUAL KEPUTUSAN (FORMAT SPM KERTAS 3) <em class="bi-en-inline">RESULTS TABLE (PAPER 3)</em></span>
+                  <div class="tit3d-table-sub">Suhu direkod kepada <strong>1 t.p. (°C)</strong> • Kadar tindak balas ∝ <strong>1/masa (s⁻¹)</strong> <em class="bi-en-inline">Temp to 1 d.p. • Rate ∝ 1/time</em></div>
                 </div>
                 <div class="tit3d-trial-pills" id="r3SetSwitcher"></div>
               </div>
@@ -210,9 +231,9 @@
                   <thead>
                     <tr>
                       <th>Set</th>
-                      <th>Suhu / °C</th>
-                      <th>Masa, t / s</th>
-                      <th>1/masa / s⁻¹</th>
+                      <th>Suhu / °C <em class="bi-en-inline">Temp</em></th>
+                      <th>Masa, t / s <em class="bi-en-inline">Time</em></th>
+                      <th>1/masa / s⁻¹ <em class="bi-en-inline">1/time</em></th>
                     </tr>
                   </thead>
                   <tbody id="r3TableBody"></tbody>
@@ -226,12 +247,12 @@
         <div class="sim-subpanel stack-sm" id="r3GraphPanel">
           <div class="tit3d-table-head">
             <div>
-              <span class="micro-label" style="color:#38bdf8;">GRAF ANALISIS LANGSUNG (SKEMA SPM)</span>
-              <div class="tit3d-table-sub">Titik diplot secara automatik bagi setiap set suhu yang lengkap direkodkan</div>
+              <span class="micro-label" style="color:#38bdf8;">GRAF ANALISIS LANGSUNG (SKEMA SPM) <em class="bi-en-inline">LIVE ANALYSIS GRAPHS (SPM SCHEME)</em></span>
+              <div class="tit3d-table-sub">Titik diplot secara automatik bagi setiap set suhu yang lengkap direkodkan <em class="bi-en-inline">Points are plotted automatically for each completed temperature set</em></div>
             </div>
             <div class="btn-row">
-              <button type="button" class="btn btn-dark btn-sm" id="r3ShowSummaryBtn">📋 Rumusan &amp; Teori Perlanggaran</button>
-              <button type="button" class="btn btn-dark btn-sm" id="r3ResetAllBtn">🔄 Set Semula Semua</button>
+              <button type="button" class="btn btn-dark btn-sm" id="r3ShowSummaryBtn">📋 Rumusan &amp; Teori Perlanggaran <em class="bi-en-inline">Summary &amp; Theory</em></button>
+              <button type="button" class="btn btn-dark btn-sm" id="r3ResetAllBtn">🔄 Set Semula Semua <em class="bi-en-inline">Reset All</em></button>
             </div>
           </div>
           <div class="grid-2">
@@ -384,30 +405,30 @@
     scene.add(stopwatch3d.group);
 
     // ==================== PAPAN LABEL 3D BERKONTRAS TINGGI ====================
-    const signHeat = createLabelSign("Stesen Pemanasan", "Tungku + Penunu Bunsen", { width: 1.56, height: 0.38, borderColor: "#f97316" });
+    const signHeat = createLabelSign("Pemanasan / Heating", "Tungku + Penunu Bunsen", { width: 1.56, height: 0.38, borderColor: "#f97316" });
     signHeat.mesh.position.set(HEAT_X, 0.24, 1.28);
     signHeat.mesh.rotation.x = -0.40;
     scene.add(signHeat.mesh);
 
-    const signTherm = createLabelSign("Termometer", "0–110 °C (±0.5 °C)", { width: 1.24, height: 0.36, borderColor: "#fb7185" });
+    const signTherm = createLabelSign("Termometer / Therm.", "0–110 °C (±0.5 °C)", { width: 1.24, height: 0.36, borderColor: "#fb7185" });
     signTherm.mesh.position.set(-4.05, 0.24, 0.52);
     signTherm.mesh.rotation.x = -0.38;
     scene.add(signTherm.mesh);
 
-    const signCross = createLabelSign("Kertas Bertanda 'X'", "Kelalang Kon 250 cm³", { width: 1.56, height: 0.38, borderColor: "#facc15" });
+    const signCross = createLabelSign("Kertas 'X' / 'X' Mark", "Kelalang Kon / Flask 250 cm³", { width: 1.56, height: 0.38, borderColor: "#facc15" });
     signCross.mesh.position.set(0.0, 0.22, 1.62);
     signCross.mesh.rotation.x = -0.44;
     scene.add(signCross.mesh);
 
-    const signCyl50 = createLabelSign("Na₂S₂O₃ 0.2 M", "Silinder 50 cm³", { width: 1.26, height: 0.36, borderColor: "#38bdf8" });
+    const signCyl50 = createLabelSign("Na₂S₂O₃ 0.2 M", "Silinder / Cyl. 50 cm³", { width: 1.26, height: 0.36, borderColor: "#38bdf8" });
     signCyl50.mesh.position.set(2.35, 2.48, -0.45);
     scene.add(signCyl50.mesh);
 
-    const signCyl10 = createLabelSign("H₂SO₄ 1.0 M", "Silinder 10 cm³ (5 cm³)", { width: 1.32, height: 0.36, borderColor: "#fbbf24" });
+    const signCyl10 = createLabelSign("H₂SO₄ 1.0 M", "Silinder / Cyl. 10 cm³ (5 cm³)", { width: 1.32, height: 0.36, borderColor: "#fbbf24" });
     signCyl10.mesh.position.set(3.45, 2.02, 0.45);
     scene.add(signCyl10.mesh);
 
-    const signWatch = createLabelSign("Jam Randik Digital", "Rekod Masa (t / s)", { width: 1.34, height: 0.36, borderColor: "#34d399" });
+    const signWatch = createLabelSign("Jam Randik / Stopwatch", "Rekod Masa / Time (t / s)", { width: 1.34, height: 0.36, borderColor: "#34d399" });
     signWatch.mesh.position.set(2.30, 0.22, 2.15);
     signWatch.mesh.rotation.x = -0.42;
     scene.add(signWatch.mesh);
@@ -417,13 +438,13 @@
 
     // Objek klik raycast 3D
     const interactables = [
-      { root: cyl50.group, action: "pour_thio", tip: "Silinder Penyukat 50 cm³ (Na₂S₂O₃ 0.2 M) — Klik untuk tuang ke kelalang kon" },
-      { root: tripod.group, action: "place_gauze", tip: "Tungku Kaki Tiga & Kasa Dawai — Klik untuk letakkan kelalang kon" },
-      { root: bunsen.group, action: "toggle_burner", tip: "Penunu Bunsen — Klik untuk nyalakan / padamkan api" },
-      { root: crossPaper.group, action: "place_paper", tip: "Kertas Putih Bertanda 'X' — Klik untuk letakkan kelalang kon di atas 'X'" },
-      { root: cyl10.group, action: "pour_acid", tip: "Silinder Penyukat 10 cm³ (H₂SO₄ 1.0 M) — Klik untuk tuang asid & mula jam randik" },
-      { root: stopwatch3d.group, action: "stop_watch", tip: "Jam Randik Digital — Klik untuk hentikan masa sebaik tanda 'X' hilang" },
-      { root: flask.group, action: "flask_click", tip: "Kelalang Kon 250 cm³ — Klik untuk goncang larutan" }
+      { root: cyl50.group, action: "pour_thio", tip: "Silinder 50 cm³ (Na₂S₂O₃ 0.2 M) — Klik untuk tuang / Click to pour into flask" },
+      { root: tripod.group, action: "place_gauze", tip: "Tungku & Kasa Dawai / Tripod & Wire Gauze — Klik untuk letak kelalang / Click to place flask" },
+      { root: bunsen.group, action: "toggle_burner", tip: "Penunu Bunsen / Bunsen Burner — Klik untuk nyala / padam api / Click to light / extinguish" },
+      { root: crossPaper.group, action: "place_paper", tip: "Kertas Bertanda 'X' / 'X' Mark Paper — Klik untuk letak kelalang / Click to place flask" },
+      { root: cyl10.group, action: "pour_acid", tip: "Silinder 10 cm³ (H₂SO₄ 1.0 M) — Klik untuk tuang & mula jam / Click to pour & start timer" },
+      { root: stopwatch3d.group, action: "stop_watch", tip: "Jam Randik / Stopwatch — Klik untuk hentikan masa / Click to stop when 'X' disappears" },
+      { root: flask.group, action: "flask_click", tip: "Kelalang Kon / Conical Flask 250 cm³ — Klik untuk goncang / Click to swirl" }
     ];
 
     // ==================== KEADAAN SIMULASI 7 LANGKAH ====================
@@ -553,8 +574,8 @@
       alertBox.classList.add("hidden");
     }
 
-    function blockOutOfOrder(msg) {
-      showAlert(`⛔ <strong>Prosedur KSSM Mengikut Urutan!</strong> ${msg}`, "error");
+    function blockOutOfOrder(msg, msgEn) {
+      showAlert(`⛔ <strong>Prosedur KSSM Mengikut Urutan! <em class="bi-en-inline">Follow KSSM Procedure in Order!</em></strong> ${msg}${msgEn ? `<span class="bi-en">${msgEn}</span>` : ""}`, "error");
     }
 
     // ==================== ANIMASI PROSEDURAL ====================
@@ -593,7 +614,7 @@
           flask.setTurbidity(0);
           sim.step = 2;
           showAlert(
-            "✅ <strong>50.0 cm³ larutan Na₂S₂O₃ 0.2 mol dm⁻³</strong> telah dituangkan ke dalam kelalang kon. Seterusnya, pilih set suhu eksperimen pada <strong>Langkah 2</strong>.",
+            "✅ <strong>50.0 cm³ larutan Na₂S₂O₃ 0.2 mol dm⁻³</strong> telah dituangkan ke dalam kelalang kon. Seterusnya, pilih set suhu eksperimen pada <strong>Langkah 2</strong>.<span class=\"bi-en\"><strong>50.0 cm³ of 0.2 mol dm⁻³ Na₂S₂O₃ solution</strong> has been poured into the conical flask. Next, choose the experiment temperature set in <strong>Step 2</strong>.</span>",
             "success"
           );
           renderUI();
@@ -629,7 +650,7 @@
           thermometer.setTemperature(sim.currentTemp);
           setCameraPreset("heat");
           showAlert(
-            "🔥 Kelalang kon berada di atas kasa dawai dan termometer dimasukkan. Klik <strong>Nyalakan Penunu Bunsen</strong> dan perhatikan kenaikan suhu pada termometer!",
+            "🔥 Kelalang kon berada di atas kasa dawai dan termometer dimasukkan. Klik <strong>Nyalakan Penunu Bunsen</strong> dan perhatikan kenaikan suhu pada termometer!<span class=\"bi-en\">The conical flask is on the wire gauze and the thermometer is inserted. Click <strong>Light Bunsen Burner</strong> and observe the temperature rise on the thermometer!</span>",
             "info"
           );
           renderUI();
@@ -664,7 +685,7 @@
           sim.thermInserted = false;
           setCameraPreset("overview");
           showAlert(
-            `✅ Kelalang kon telah diletakkan tepat di atas <strong>tanda 'X'</strong>! Rekodkan suhu awal larutan (<strong>${sim.currentTemp.toFixed(1)} °C</strong>) ke dalam Jadual Keputusan.`,
+            `✅ Kelalang kon telah diletakkan tepat di atas <strong>tanda 'X'</strong>! Rekodkan suhu awal larutan (<strong>${sim.currentTemp.toFixed(1)} °C</strong>) ke dalam Jadual Keputusan.<span class="bi-en">The conical flask has been placed right on top of the <strong>'X' mark</strong>! Record the initial solution temperature (<strong>${sim.currentTemp.toFixed(1)} °C</strong>) into the Results Table.</span>`,
             "success"
           );
           renderUI();
@@ -712,7 +733,7 @@
           autoHand.pulse(stopwatch3d.group, 0.9);
           setCameraPreset("topx");
           showAlert(
-            "⏱️ <strong>5.0 cm³ H₂SO₄ ditambah &amp; Jam Randik dimulakan serentak!</strong> Perhatikan tanda 'X' dari atas — klik <strong>Hentikan Jam Randik</strong> sebaik sahaja tanda 'X' tidak lagi kelihatan.",
+            "⏱️ <strong>5.0 cm³ H₂SO₄ ditambah &amp; Jam Randik dimulakan serentak!</strong> Perhatikan tanda 'X' dari atas — klik <strong>Hentikan Jam Randik</strong> sebaik sahaja tanda 'X' tidak lagi kelihatan.<span class=\"bi-en\"><strong>5.0 cm³ H₂SO₄ added &amp; Stopwatch started simultaneously!</strong> Observe the 'X' mark from above — click <strong>Stop Stopwatch</strong> as soon as the 'X' mark is no longer visible.</span>",
             "info"
           );
           renderUI();
@@ -724,14 +745,17 @@
     // ==================== PENGENDALI TINDAKAN KETAT 7 LANGKAH ====================
     function handleAction(actionId) {
       if (sim.busyAnim) {
-        showAlert("⏳ Sila tunggu animasi radas semasa selesai terlebih dahulu.", "info");
+        showAlert("⏳ Sila tunggu animasi radas semasa selesai terlebih dahulu.<span class=\"bi-en\">Please wait for the current apparatus animation to finish first.</span>", "info");
         return;
       }
       const curSet = getCurrentSet();
 
       if (actionId === "pour_thio") {
         if (sim.step !== 1) {
-          return blockOutOfOrder(`Anda sedang berada di <strong>Langkah ${sim.step}</strong> (${STEP_META[sim.step - 1].short}). Larutan Na₂S₂O₃ 50.0 cm³ sudah disukat.`);
+          return blockOutOfOrder(
+            `Anda sedang berada di <strong>Langkah ${sim.step}</strong> (${STEP_META[sim.step - 1].short}). Larutan Na₂S₂O₃ 50.0 cm³ sudah disukat.`,
+            `You are currently on <strong>Step ${sim.step}</strong> (${STEP_META[sim.step - 1].shortEn}). 50.0 cm³ of Na₂S₂O₃ solution has already been measured.`
+          );
         }
         runPourThioAnim();
         return;
@@ -739,13 +763,16 @@
 
       if (actionId === "place_gauze") {
         if (sim.step !== 2) {
-          return blockOutOfOrder(`Pemanasan di atas tungku kaki tiga hanya dijalankan pada <strong>Langkah 2</strong> (selepas menyukat 50.0 cm³ Na₂S₂O₃).`);
+          return blockOutOfOrder(
+            `Pemanasan di atas tungku kaki tiga hanya dijalankan pada <strong>Langkah 2</strong> (selepas menyukat 50.0 cm³ Na₂S₂O₃).`,
+            `Heating on the tripod stand is only carried out in <strong>Step 2</strong> (after measuring 50.0 cm³ of Na₂S₂O₃).`
+          );
         }
         if (!curSet.needsHeat) {
-          return showAlert("ℹ️ Set 1 ialah eksperimen pada <strong>suhu bilik (28.0 °C)</strong> — tiada pemanasan diperlukan. Pilih Set 2–5 jika ingin memanaskan larutan, atau teruskan ke Langkah 3.", "info");
+          return showAlert("ℹ️ Set 1 ialah eksperimen pada <strong>suhu bilik (28.0 °C)</strong> — tiada pemanasan diperlukan. Pilih Set 2–5 jika ingin memanaskan larutan, atau teruskan ke Langkah 3.<span class=\"bi-en\">Set 1 is at <strong>room temperature (28.0 °C)</strong> — no heating is required. Select Sets 2–5 if you wish to heat the solution, or proceed to Step 3.</span>", "info");
         }
         if (sim.flaskLocation === "gauze") {
-          return showAlert("ℹ️ Kelalang kon sudah berada di atas kasa dawai. Klik <strong>Penunu Bunsen</strong> untuk menyalakan api.", "info");
+          return showAlert("ℹ️ Kelalang kon sudah berada di atas kasa dawai. Klik <strong>Penunu Bunsen</strong> untuk menyalakan api.<span class=\"bi-en\">The conical flask is already on the wire gauze. Click the <strong>Bunsen Burner</strong> to light the flame.</span>", "info");
         }
         runMoveFlaskToGauzeAnim();
         return;
@@ -753,20 +780,26 @@
 
       if (actionId === "toggle_burner") {
         if (sim.step !== 2) {
-          return blockOutOfOrder("Penunu Bunsen hanya boleh dinyalakan pada <strong>Langkah 2</strong> semasa memanaskan larutan Na₂S₂O₃.");
+          return blockOutOfOrder(
+            "Penunu Bunsen hanya boleh dinyalakan pada <strong>Langkah 2</strong> semasa memanaskan larutan Na₂S₂O₃.",
+            "The Bunsen burner can only be lit in <strong>Step 2</strong> while heating the Na₂S₂O₃ solution."
+          );
         }
         if (!curSet.needsHeat) {
-          return showAlert("ℹ️ Set 1 menggunakan suhu bilik (28.0 °C) tanpa pemanasan. Tukar ke Set 2–5 untuk memanaskan larutan.", "info");
+          return showAlert("ℹ️ Set 1 menggunakan suhu bilik (28.0 °C) tanpa pemanasan. Tukar ke Set 2–5 untuk memanaskan larutan.<span class=\"bi-en\">Set 1 uses room temperature (28.0 °C) without heating. Switch to Sets 2–5 to heat the solution.</span>", "info");
         }
         if (sim.flaskLocation !== "gauze") {
-          return blockOutOfOrder("Letakkan kelalang kon di atas <strong>Tungku Kaki Tiga &amp; Kasa Dawai</strong> terlebih dahulu sebelum menyalakan penunu Bunsen!");
+          return blockOutOfOrder(
+            "Letakkan kelalang kon di atas <strong>Tungku Kaki Tiga &amp; Kasa Dawai</strong> terlebih dahulu sebelum menyalakan penunu Bunsen!",
+            "Place the conical flask on the <strong>Tripod Stand &amp; Wire Gauze</strong> first before lighting the Bunsen burner!"
+          );
         }
         if (!sim.burnerLit) {
           sim.burnerLit = true;
           bunsen.setLit(true);
           autoHand.pulse(bunsen.group, 1.05);
           flask.setSteamIntensity(0.25);
-          showAlert(`🔥 Penunu Bunsen dinyalakan! Perhatikan termometer dan <strong>padamkan api</strong> sebaik suhu mencapai <strong>${curSet.temp.toFixed(1)} °C</strong>.`, "info");
+          showAlert(`🔥 Penunu Bunsen dinyalakan! Perhatikan termometer dan <strong>padamkan api</strong> sebaik suhu mencapai <strong>${curSet.temp.toFixed(1)} °C</strong>.<span class="bi-en">Bunsen burner is lit! Watch the thermometer and <strong>turn off the flame</strong> as soon as the temperature reaches <strong>${curSet.temp.toFixed(1)} °C</strong>.</span>`, "info");
           renderUI();
         } else {
           // Semak sama ada suhu sasaran sudah hampir dicapai
@@ -774,7 +807,7 @@
           if (sim.currentTemp < curSet.temp - 1.5) {
             sim.burnerLit = false;
             bunsen.setLit(false);
-            showAlert(`⚠️ Api dipadamkan terlalu awal! Suhu baru mencapai <strong>${sim.currentTemp.toFixed(1)} °C</strong> (sasaran: ${curSet.temp.toFixed(1)} °C). Nyalakan semula penunu Bunsen.`, "warn");
+            showAlert(`⚠️ Api dipadamkan terlalu awal! Suhu baru mencapai <strong>${sim.currentTemp.toFixed(1)} °C</strong> (sasaran: ${curSet.temp.toFixed(1)} °C). Nyalakan semula penunu Bunsen.<span class="bi-en">Flame turned off too early! Temperature has only reached <strong>${sim.currentTemp.toFixed(1)} °C</strong> (target: ${curSet.temp.toFixed(1)} °C). Relight the Bunsen burner.</span>`, "warn");
             renderUI();
             return;
           }
@@ -784,7 +817,7 @@
           thermometer.setTemperature(sim.currentTemp);
           sim.heatingDone = true;
           sim.step = 3;
-          showAlert(`✅ Suhu sasaran <strong>${sim.currentTemp.toFixed(1)} °C</strong> tercapai dan api dipadamkan! Teruskan ke <strong>Langkah 3</strong>: Pindahkan kelalang kon ke atas tanda 'X' dan rekod suhu awal.`, "success");
+          showAlert(`✅ Suhu sasaran <strong>${sim.currentTemp.toFixed(1)} °C</strong> tercapai dan api dipadamkan! Teruskan ke <strong>Langkah 3</strong>: Pindahkan kelalang kon ke atas tanda 'X' dan rekod suhu awal.<span class="bi-en">Target temperature <strong>${sim.currentTemp.toFixed(1)} °C</strong> reached and flame turned off! Proceed to <strong>Step 3</strong>: Move the conical flask onto the 'X' mark and record the initial temperature.</span>`, "success");
           renderUI();
         }
         return;
@@ -796,18 +829,27 @@
           return;
         }
         if (sim.step < 3) {
-          return blockOutOfOrder(`Sila lengkapkan <strong>Langkah ${sim.step}</strong> (${STEP_META[sim.step - 1].short}) terlebih dahulu.`);
+          return blockOutOfOrder(
+            `Sila lengkapkan <strong>Langkah ${sim.step}</strong> (${STEP_META[sim.step - 1].short}) terlebih dahulu.`,
+            `Please complete <strong>Step ${sim.step}</strong> (${STEP_META[sim.step - 1].shortEn}) first.`
+          );
         }
-        showAlert("ℹ️ Kelalang kon sudah berada tepat di atas kertas putih bertanda 'X'.", "info");
+        showAlert("ℹ️ Kelalang kon sudah berada tepat di atas kertas putih bertanda 'X'.<span class=\"bi-en\">The conical flask is already placed right on top of the white paper marked 'X'.</span>", "info");
         return;
       }
 
       if (actionId === "pour_acid") {
         if (sim.step < 4) {
-          return blockOutOfOrder(`Anda mesti melengkapkan <strong>Langkah ${sim.step} (${STEP_META[sim.step - 1].short})</strong> terlebih dahulu sebelum menuangkan asid sulfurik (H₂SO₄)!`);
+          return blockOutOfOrder(
+            `Anda mesti melengkapkan <strong>Langkah ${sim.step} (${STEP_META[sim.step - 1].short})</strong> terlebih dahulu sebelum menuangkan asid sulfurik (H₂SO₄)!`,
+            `You must complete <strong>Step ${sim.step} (${STEP_META[sim.step - 1].shortEn})</strong> first before pouring sulphuric acid (H₂SO₄)!`
+          );
         }
         if (sim.step > 4) {
-          return blockOutOfOrder("5.0 cm³ asid sulfurik telah dituangkan bagi set ini.");
+          return blockOutOfOrder(
+            "5.0 cm³ asid sulfurik telah dituangkan bagi set ini.",
+            "5.0 cm³ of sulphuric acid has already been poured for this set."
+          );
         }
         runPourAcidAndStartTimerAnim();
         return;
@@ -815,12 +857,15 @@
 
       if (actionId === "stop_watch") {
         if (sim.step !== 5 || !sim.reactionRunning) {
-          return blockOutOfOrder("Jam randik hanya boleh dihentikan semasa <strong>Langkah 5</strong> selepas asid sulfurik dituangkan.");
+          return blockOutOfOrder(
+            "Jam randik hanya boleh dihentikan semasa <strong>Langkah 5</strong> selepas asid sulfurik dituangkan.",
+            "The stopwatch can only be stopped during <strong>Step 5</strong> after sulphuric acid has been poured."
+          );
         }
         const progress = sim.stopwatchTime / curSet.trueTime;
         if (progress < 0.86) {
           showAlert(
-            `👀 <strong>Tanda 'X' masih kelihatan dengan jelas!</strong> (Kekeruhan baru ${Math.round(sim.turbidity * 100)}%). Tunggu mendakan kuning sulfur menutupi tanda 'X' sepenuhnya sebelum menghentikan jam randik.`,
+            `👀 <strong>Tanda 'X' masih kelihatan dengan jelas!</strong> (Kekeruhan baru ${Math.round(sim.turbidity * 100)}%). Tunggu mendakan kuning sulfur menutupi tanda 'X' sepenuhnya sebelum menghentikan jam randik.<span class="bi-en"><strong>The 'X' mark is still clearly visible!</strong> (Turbidity only ${Math.round(sim.turbidity * 100)}%). Wait until the yellow sulphur precipitate completely hides the 'X' mark before stopping the stopwatch.</span>`,
             "warn"
           );
           return;
@@ -835,7 +880,7 @@
         stopwatch3d.setTime(recordedTime, false);
         sim.step = 6;
         showAlert(
-          `🎯 <strong>Tepat!</strong> Tanda 'X' tidak lagi kelihatan pada <strong>t = ${recordedTime.toFixed(1)} s</strong> (1/masa = <strong>${rec.invTime.toFixed(4)} s⁻¹</strong>). Data telah direkod dan diplot pada graf!`,
+          `🎯 <strong>Tepat!</strong> Tanda 'X' tidak lagi kelihatan pada <strong>t = ${recordedTime.toFixed(1)} s</strong> (1/masa = <strong>${rec.invTime.toFixed(4)} s⁻¹</strong>). Data telah direkod dan diplot pada graf!<span class="bi-en"><strong>Spot on!</strong> The 'X' mark is no longer visible at <strong>t = ${recordedTime.toFixed(1)} s</strong> (1/time = <strong>${rec.invTime.toFixed(4)} s⁻¹</strong>). Data has been recorded and plotted on the graphs!</span>`,
           "success"
         );
         updateTableAndGraphs();
@@ -845,7 +890,10 @@
 
       if (actionId === "flask_click") {
         if (sim.flaskVolume <= 0.1) {
-          return blockOutOfOrder("Kelalang kon masih kosong! Sukat 50.0 cm³ larutan Na₂S₂O₃ terlebih dahulu (Langkah 1).");
+          return blockOutOfOrder(
+            "Kelalang kon masih kosong! Sukat 50.0 cm³ larutan Na₂S₂O₃ terlebih dahulu (Langkah 1).",
+            "The conical flask is still empty! Measure 50.0 cm³ of Na₂S₂O₃ solution first (Step 1)."
+          );
         }
         sim.swirlEnergy = 0.85;
         autoHand.pulse(flask.group, 1.05);
@@ -856,12 +904,12 @@
     function confirmInitialTemp(rawVal) {
       const val = String(rawVal || "").trim();
       if (!val) {
-        showAlert("⚠️ Sila masukkan bacaan suhu awal larutan (°C).", "error");
+        showAlert("⚠️ Sila masukkan bacaan suhu awal larutan (°C).<span class=\"bi-en\">Please enter the initial solution temperature reading (°C).</span>", "error");
         return;
       }
       if (!/^\d+(\.\d)$/.test(val)) {
         showAlert(
-          `⚠️ <strong>Format Tempat Perpuluhan Tidak Tepat!</strong> Mengikut piawaian Kertas 3 SPM, bacaan termometer mesti direkod kepada <strong>1 tempat perpuluhan</strong> (contoh: <code>${sim.currentTemp.toFixed(1)}</code> °C).`,
+          `⚠️ <strong>Format Tempat Perpuluhan Tidak Tepat!</strong> Mengikut piawaian Kertas 3 SPM, bacaan termometer mesti direkod kepada <strong>1 tempat perpuluhan</strong> (contoh: <code>${sim.currentTemp.toFixed(1)}</code> °C).<span class="bi-en"><strong>Incorrect Decimal Place Format!</strong> According to SPM Paper 3 standards, thermometer readings must be recorded to <strong>1 decimal place</strong> (example: <code>${sim.currentTemp.toFixed(1)}</code> °C).</span>`,
           "error"
         );
         return;
@@ -869,7 +917,7 @@
       const parsed = parseFloat(val);
       if (Math.abs(parsed - sim.currentTemp) > 0.6) {
         showAlert(
-          `🌡️ Bacaan suhu tidak sepadan dengan termometer semasa (<strong>${sim.currentTemp.toFixed(1)} °C</strong>). Sila semak semula.`,
+          `🌡️ Bacaan suhu tidak sepadan dengan termometer semasa (<strong>${sim.currentTemp.toFixed(1)} °C</strong>). Sila semak semula.<span class="bi-en">Temperature reading does not match the current thermometer (<strong>${sim.currentTemp.toFixed(1)} °C</strong>). Please check again.</span>`,
           "error"
         );
         return;
@@ -879,7 +927,7 @@
       sim.step = 4;
       updateTableAndGraphs();
       showAlert(
-        `✅ Suhu awal <strong>${parsed.toFixed(1)} °C</strong> telah direkodkan! Sekarang klik <strong>Silinder Penyukat 10 cm³ (H₂SO₄)</strong> untuk menuang asid &amp; memulakan jam randik serentak (Langkah 4).`,
+        `✅ Suhu awal <strong>${parsed.toFixed(1)} °C</strong> telah direkodkan! Sekarang klik <strong>Silinder Penyukat 10 cm³ (H₂SO₄)</strong> untuk menuang asid &amp; memulakan jam randik serentak (Langkah 4).<span class="bi-en">Initial temperature <strong>${parsed.toFixed(1)} °C</strong> has been recorded! Now click the <strong>10 cm³ Measuring Cylinder (H₂SO₄)</strong> to pour acid &amp; start the stopwatch simultaneously (Step 4).</span>`,
         "success"
       );
       renderUI();
@@ -920,7 +968,7 @@
       setCameraPreset("overview");
       const s = getCurrentSet();
       if (!keepStep1IfFresh) {
-        showAlert(`🔄 Memulakan <strong>${s.label} (${s.temp.toFixed(1)} °C)</strong>. Kelalang kon telah dibilas bersih. Mulakan Langkah 1: Sukat 50.0 cm³ Na₂S₂O₃.`, "info");
+        showAlert(`🔄 Memulakan <strong>${s.label} (${s.temp.toFixed(1)} °C)</strong>. Kelalang kon telah dibilas bersih. Mulakan Langkah 1: Sukat 50.0 cm³ Na₂S₂O₃.<span class="bi-en">Starting <strong>${s.label} (${s.temp.toFixed(1)} °C)</strong>. The conical flask has been rinsed clean. Start Step 1: Measure 50.0 cm³ Na₂S₂O₃.</span>`, "info");
       }
       updateTableAndGraphs();
       renderUI();
@@ -932,7 +980,7 @@
       }
       sim.showSummary = false;
       startSet("s1", true);
-      showAlert("🔄 Semua 5 set eksperimen, jadual dan graf telah ditetapkan semula.", "info");
+      showAlert("🔄 Semua 5 set eksperimen, jadual dan graf telah ditetapkan semula.<span class=\"bi-en\">All 5 experiment sets, table and graphs have been reset.</span>", "info");
     }
 
     // ==================== GRAF CANVAS 2D SPM (SUHU VS MASA & SUHU VS 1/MASA) ====================
@@ -1015,9 +1063,9 @@
       const pts = opts.points.slice().sort((a, b) => a.x - b.x);
       if (!pts.length) {
         ctx.fillStyle = "rgba(148,163,184,0.6)";
-        ctx.font = "600 11px 'Plus Jakarta Sans', sans-serif";
+        ctx.font = "600 10.5px 'Plus Jakarta Sans', sans-serif";
         ctx.textAlign = "center";
-        ctx.fillText("Rekod sekurang-kurangnya 1 set suhu untuk memplot graf", padL + plotW / 2, padT + plotH / 2);
+        ctx.fillText("Rekod sekurang-kurangnya 1 set / Record at least 1 set", padL + plotW / 2, padT + plotH / 2);
         return;
       }
 
@@ -1080,9 +1128,9 @@
       const completed = TEMP_SETS.map((s) => sim.records[s.id]).filter((r) => r.temp !== null && r.time !== null);
 
       drawChart(chartTimeCanvas, {
-        title: "Graf 1: Masa (t) melawan Suhu Larutan",
-        xLabel: "Suhu Larutan Na₂S₂O₃ / °C",
-        yLabel: "Masa, t / s",
+        title: "Graf 1: Masa (t) vs Suhu / Time vs Temp",
+        xLabel: "Suhu / Temp Na₂S₂O₃ (°C)",
+        yLabel: "Masa / Time, t (s)",
         yMin: 0,
         yMax: 50,
         yFmt: (v) => v.toFixed(0),
@@ -1092,9 +1140,9 @@
       });
 
       drawChart(chartInvCanvas, {
-        title: "Graf 2: 1/masa (Kadar) melawan Suhu Larutan",
-        xLabel: "Suhu Larutan Na₂S₂O₃ / °C",
-        yLabel: "1/masa / s⁻¹",
+        title: "Graf 2: 1/Masa (Kadar) vs Suhu / 1/Time vs Temp",
+        xLabel: "Suhu / Temp Na₂S₂O₃ (°C)",
+        yLabel: "1/masa / 1/time (s⁻¹)",
         yMin: 0,
         yMax: 0.11,
         yFmt: (v) => v.toFixed(2),
@@ -1115,51 +1163,52 @@
       summaryCard.innerHTML = `
         <div class="tit3d-sum-head">
           <div>
-            <span class="hero-pill pill-lime">RUMUSAN EKSPERIMEN 7.3 (SP 7.2.1) • KSSM TINGKATAN 4</span>
-            <h4 style="margin-top:0.35rem;color:#f8fafc;">Analisis Graf, Persamaan Kimia &amp; Teori Perlanggaran (${completedCount}/5 Set Direkod)</h4>
+            <span class="hero-pill pill-lime">RUMUSAN EKSPERIMEN 7.3 (SP 7.2.1) • KSSM TINGKATAN 4 <em class="bi-en-inline">SUMMARY EXP 7.3 (LS 7.2.1)</em></span>
+            <h4 style="margin-top:0.35rem;color:#f8fafc;">Analisis Graf, Persamaan Kimia &amp; Teori Perlanggaran (${completedCount}/5 Set Direkod)<span class="bi-en">Graph Analysis, Chemical Equations &amp; Collision Theory (${completedCount}/5 Sets Recorded)</span></h4>
           </div>
           <div class="btn-row">
-            <button type="button" class="btn btn-dark btn-sm" id="r3CloseSumBtn">✕ Tutup Rumusan</button>
+            <button type="button" class="btn btn-dark btn-sm" id="r3CloseSumBtn">✕ Tutup Rumusan <em class="bi-en-inline">Close</em></button>
           </div>
         </div>
 
         <div class="grid-2" style="margin-top:0.75rem;">
           <div class="tit3d-sum-box">
-            <strong class="tit3d-sum-kicker">👁️ Pemerhatian &amp; Kesimpulan</strong>
-            <p>Mendakan <strong>kuning sulfur, S(p)</strong> terbentuk dan menyebabkan larutan menjadi keruh sehingga tanda <strong>'X'</strong> tidak kelihatan dari atas. <strong>Semakin tinggi suhu larutan Na₂S₂O₃, semakin singkat masa</strong> yang diambil (nilai 1/masa semakin besar), maka <strong>kadar tindak balas semakin tinggi</strong>.</p>
+            <strong class="tit3d-sum-kicker">👁️ Pemerhatian &amp; Kesimpulan<span class="bi-en">Observation &amp; Conclusion</span></strong>
+            <p>Mendakan <strong>kuning sulfur, S(p)</strong> terbentuk dan menyebabkan larutan menjadi keruh sehingga tanda <strong>'X'</strong> tidak kelihatan dari atas. <strong>Semakin tinggi suhu larutan Na₂S₂O₃, semakin singkat masa</strong> yang diambil (nilai 1/masa semakin besar), maka <strong>kadar tindak balas semakin tinggi</strong>.<span class="bi-en">A <strong>yellow precipitate of sulphur, S(s)</strong> is formed, turning the solution cloudy until the <strong>'X'</strong> mark is no longer visible from above. <strong>The higher the temperature of Na₂S₂O₃ solution, the shorter the time</strong> taken (higher 1/time value), hence the <strong>higher the rate of reaction</strong>.</span></p>
           </div>
           <div class="tit3d-sum-box">
-            <strong class="tit3d-sum-kicker">📋 Pemboleh Ubah (Kertas 3 SPM)</strong>
-            <p><strong>PM:</strong> Suhu larutan Na₂S₂O₃ (°C)<br/>
-            <strong>PB:</strong> Masa untuk tanda 'X' tidak kelihatan (s) / Kadar tindak balas (1/masa)<br/>
-            <strong>PD:</strong> 50.0 cm³ Na₂S₂O₃ 0.2 mol dm⁻³, 5.0 cm³ H₂SO₄ 1.0 mol dm⁻³, saiz kelalang kon &amp; tanda 'X'.</p>
+            <strong class="tit3d-sum-kicker">📋 Pemboleh Ubah (Kertas 3 SPM)<span class="bi-en">Variables (SPM Paper 3)</span></strong>
+            <p><strong>PM <em class="bi-en-inline">MV</em>:</strong> Suhu larutan Na₂S₂O₃ (°C) <em class="bi-en-inline">Temp of Na₂S₂O₃</em><br/>
+            <strong>PB <em class="bi-en-inline">RV</em>:</strong> Masa untuk tanda 'X' tidak kelihatan (s) / Kadar tindak balas (1/masa) <em class="bi-en-inline">Time for 'X' to disappear / Rate</em><br/>
+            <strong>PD <em class="bi-en-inline">CV</em>:</strong> 50.0 cm³ Na₂S₂O₃ 0.2 mol dm⁻³, 5.0 cm³ H₂SO₄ 1.0 mol dm⁻³, saiz kelalang kon &amp; tanda 'X' <em class="bi-en-inline">flask size &amp; 'X' mark</em>.</p>
           </div>
         </div>
 
         <div class="grid-2" style="margin-top:0.65rem;">
           <div class="eq-box" style="margin:0;">
-            <span class="micro-label" style="color:#6ee7b7;display:block;margin-bottom:0.25rem;">PERSAMAAN KIMIA SEIMBANG</span>
+            <span class="micro-label" style="color:#6ee7b7;display:block;margin-bottom:0.25rem;">PERSAMAAN KIMIA SEIMBANG <em class="bi-en-inline">BALANCED CHEMICAL EQUATION</em></span>
             <strong style="font-family:var(--font-mono);font-size:0.86rem;color:#f8fafc;">Na₂S₂O₃(ak) + H₂SO₄(ak) → Na₂SO₄(ak) + S(p) + SO₂(g) + H₂O(ce)</strong>
           </div>
           <div class="eq-box" style="margin:0;">
-            <span class="micro-label" style="color:#38bdf8;display:block;margin-bottom:0.25rem;">PERSAMAAN ION</span>
+            <span class="micro-label" style="color:#38bdf8;display:block;margin-bottom:0.25rem;">PERSAMAAN ION <em class="bi-en-inline">IONIC EQUATION</em></span>
             <strong style="font-family:var(--font-mono);font-size:0.86rem;color:#f8fafc;">S₂O₃²⁻(ak) + 2H⁺(ak) → S(p) + SO₂(g) + H₂O(ce)</strong>
           </div>
         </div>
 
         <div class="tit3d-sum-box" style="margin-top:0.65rem;border-color:rgba(56,189,248,0.45);">
-          <strong class="tit3d-sum-kicker" style="color:#38bdf8;">⚡ Penerangan Teori Perlanggaran (Skema Esei Skor A+ SPM)</strong>
+          <strong class="tit3d-sum-kicker" style="color:#38bdf8;">⚡ Penerangan Teori Perlanggaran (Skema Esei Skor A+ SPM)<span class="bi-en">Collision Theory Explanation (SPM A+ Essay Scheme)</span></strong>
           <ol style="margin:0.35rem 0 0 1.2rem;padding:0;line-height:1.6;">
-            <li>Apabila suhu larutan natrium tiosulfat meningkat, <strong>tenaga kinetik</strong> ion tiosulfat (S₂O₃²⁻) dan ion hidrogen (H⁺) meningkat.</li>
-            <li>Ion-ion bergerak lebih pantas, maka lebih banyak ion mencapai atau melebihi <strong>tenaga pengaktifan (Eₐ)</strong>.</li>
-            <li><strong>Frekuensi perlanggaran antara ion S₂O₃²⁻ dengan ion H⁺</strong> meningkat.</li>
-            <li><strong>Frekuensi perlanggaran berkesan</strong> meningkat; oleh itu, <strong>kadar tindak balas meningkat</strong>.</li>
+            <li>Apabila suhu larutan natrium tiosulfat meningkat, <strong>tenaga kinetik</strong> ion tiosulfat (S₂O₃²⁻) dan ion hidrogen (H⁺) meningkat.<span class="bi-en">When the temperature of sodium thiosulphate solution increases, the <strong>kinetic energy</strong> of thiosulphate ions (S₂O₃²⁻) and hydrogen ions (H⁺) increases.</span></li>
+            <li>Ion-ion bergerak lebih pantas, maka lebih banyak ion mencapai atau melebihi <strong>tenaga pengaktifan (Eₐ)</strong>.<span class="bi-en">The ions move faster, so more ions achieve or exceed the <strong>activation energy (Eₐ)</strong>.</span></li>
+            <li><strong>Frekuensi perlanggaran antara ion S₂O₃²⁻ dengan ion H⁺</strong> meningkat.<span class="bi-en">The <strong>frequency of collisions between S₂O₃²⁻ ions and H⁺ ions</strong> increases.</span></li>
+            <li><strong>Frekuensi perlanggaran berkesan</strong> meningkat; oleh itu, <strong>kadar tindak balas meningkat</strong>.<span class="bi-en">The <strong>frequency of effective collisions</strong> increases; therefore, the <strong>rate of reaction increases</strong>.</span></li>
           </ol>
         </div>
 
         <div class="tit3d-tip-strip">
-          <strong>🎯 Tip Kertas 3 SPM (Definisi Secara Operasi — DSO):</strong>
+          <strong>🎯 Tip Kertas 3 SPM (Definisi Secara Operasi — DSO) <em class="bi-en-inline">SPM Paper 3 Tip (Operational Definition)</em>:</strong>
           Kadar tindak balas ialah <em>masa yang diambil untuk tanda 'X' tidak kelihatan lagi</em> apabila asid sulfurik 1.0 mol dm⁻³ ditambahkan kepada larutan natrium tiosulfat 0.2 mol dm⁻³ pada suhu berbeza. (<strong>Kadar tindak balas ∝ 1/masa</strong> kerana kuantiti mendakan sulfur yang diperlukan untuk menyembunyikan tanda 'X' adalah sama bagi semua set).
+          <span class="bi-en">Rate of reaction is <em>the time taken for the 'X' mark to disappear from sight</em> when 1.0 mol dm⁻³ sulphuric acid is added to 0.2 mol dm⁻³ sodium thiosulphate solution at different temperatures. (<strong>Rate of reaction ∝ 1/time</strong> because the amount of sulphur precipitate needed to obscure the 'X' mark is the same for all sets).</span>
         </div>
       `;
 
@@ -1185,23 +1234,23 @@
 
       const pct = Math.round(sim.turbidity * 100);
       if (pct <= 2) {
-        cloudReadout.textContent = "Jernih (0%)";
+        cloudReadout.textContent = "Jernih / Clear (0%)";
         cloudReadout.style.color = "#cbd5e1";
       } else if (pct < 85) {
-        cloudReadout.textContent = `Keruh Kuning (${pct}%)`;
+        cloudReadout.textContent = `Keruh Kuning / Cloudy (${pct}%)`;
         cloudReadout.style.color = "#fde047";
       } else {
-        cloudReadout.textContent = `Legap — 'X' Hilang! (${pct}%)`;
+        cloudReadout.textContent = `Legap — 'X' Hilang / Hidden! (${pct}%)`;
         cloudReadout.style.color = "#34d399";
       }
 
       if (sim.camPreset === "topx" && sim.step === 5) {
         if (pct >= 88) {
-          topXTag.textContent = "🎯 TANDA 'X' TIDAK KELIHATAN! KLIK HENTIKAN JAM RANDIK SEKARANG!";
+          topXTag.textContent = "🎯 TANDA 'X' HILANG / DISAPPEARED! KLIK HENTIKAN JAM / STOP WATCH!";
           topXTag.style.borderColor = "#34d399";
           topXTag.style.color = "#6ee7b7";
         } else {
-          topXTag.textContent = `👁️ Pandangan Atas — Kekeruhan Sulfur: ${pct}% (Tunggu tanda 'X' hilang)`;
+          topXTag.textContent = `👁️ Pandangan Atas / Top View — Kekeruhan / Turbidity: ${pct}%`;
           topXTag.style.borderColor = "rgba(56,189,248,0.55)";
           topXTag.style.color = "#bae6fd";
         }
@@ -1225,17 +1274,17 @@
       const curSet = getCurrentSet();
 
       setPill.textContent = `${curSet.label} (${curSet.temp.toFixed(1)} °C)`;
-      stepBadge.textContent = `Langkah ${sim.step} / 7`;
-      stepKicker.textContent = `PROSEDUR KSSM • LANGKAH ${sim.step} DARIPADA 7`;
-      stepTitle.textContent = meta.title;
-      stepDesc.textContent = meta.desc;
+      stepBadge.innerHTML = `Langkah ${sim.step} / 7 <em class="bi-en-inline">Step ${sim.step} / 7</em>`;
+      stepKicker.innerHTML = `PROSEDUR KSSM • LANGKAH ${sim.step} DARIPADA 7 <em class="bi-en-inline">STEP ${sim.step} OF 7</em>`;
+      stepTitle.innerHTML = `${meta.title}<span class="bi-en">${meta.titleEn}</span>`;
+      stepDesc.innerHTML = `${meta.desc}<span class="bi-en">${meta.descEn}</span>`;
 
       stepperEl.innerHTML = STEP_META.map((s) => {
         const cls = s.num < sim.step ? "done" : s.num === sim.step ? "active" : "locked";
         return `
-          <div class="tit3d-step-chip ${cls}" title="${s.title}">
+          <div class="tit3d-step-chip ${cls}" title="${s.title} / ${s.titleEn}">
             <span class="tit3d-snum">${s.num < sim.step ? "✓" : s.num}</span>
-            <span class="tit3d-slabel">${s.short}</span>
+            <span class="tit3d-slabel">${s.short} <em class="bi-en-inline">${s.shortEn}</em></span>
           </div>
         `;
       }).join("");
@@ -1253,9 +1302,9 @@
             `).join("")}
           </div>
           <button type="button" id="r3PourThioBtn" class="btn btn-lime" ${busyDis}>
-            🧪 Sukat &amp; Tuang 50.0 cm³ Na₂S₂O₃ 0.2 mol dm⁻³
+            🧪 Sukat &amp; Tuang 50.0 cm³ Na₂S₂O₃ 0.2 mol dm⁻³ <em class="bi-en-inline">Measure &amp; Pour Na₂S₂O₃</em>
           </button>
-          <small class="tit3d-micro-hint">💡 Anda juga boleh klik terus <strong>Silinder Penyukat 50 cm³</strong> di sebelah kanan meja 3D.</small>
+          <small class="tit3d-micro-hint">💡 Anda juga boleh klik terus <strong>Silinder Penyukat 50 cm³</strong> di sebelah kanan meja 3D.<span class="bi-en">You can also click the <strong>50 cm³ Measuring Cylinder</strong> directly on the right of the 3D bench.</span></small>
         `;
       } else if (sim.step === 2) {
         const setPickHtml = `
@@ -1270,18 +1319,18 @@
         if (!curSet.needsHeat) {
           html = `
             ${setPickHtml}
-            <div class="tit3d-substep-ok">🌡️ Set 1 (Suhu Bilik ~28.0 °C): Tidak memerlukan pemanasan penunu Bunsen.</div>
+            <div class="tit3d-substep-ok">🌡️ Set 1 (Suhu Bilik ~28.0 °C): Tidak memerlukan pemanasan penunu Bunsen.<span class="bi-en">Set 1 (Room Temp ~28.0 °C): Does not require Bunsen burner heating.</span></div>
             <button type="button" id="r3SkipHeatBtn" class="btn btn-lime" ${busyDis}>
-              ✓ Teruskan dengan Suhu Bilik (28.0 °C) &rarr; Langkah 3
+              ✓ Teruskan dengan Suhu Bilik (28.0 °C) &rarr; Langkah 3 <em class="bi-en-inline">Continue at Room Temp → Step 3</em>
             </button>
           `;
         } else if (sim.flaskLocation !== "gauze") {
           html = `
             ${setPickHtml}
             <button type="button" id="r3PlaceGauzeBtn" class="btn btn-brand" ${busyDis}>
-              🔥 2A. Letakkan Kelalang Kon di Atas Kasa Dawai &amp; Masukkan Termometer
+              🔥 2A. Letakkan Kelalang Kon di Atas Kasa Dawai &amp; Masukkan Termometer <em class="bi-en-inline">Place Flask on Gauze &amp; Insert Thermometer</em>
             </button>
-            <small class="tit3d-micro-hint">💡 Atau klik terus <strong>Tungku Kaki Tiga &amp; Kasa Dawai</strong> di sebelah kiri meja 3D.</small>
+            <small class="tit3d-micro-hint">💡 Atau klik terus <strong>Tungku Kaki Tiga &amp; Kasa Dawai</strong> di sebelah kiri meja 3D.<span class="bi-en">Or click the <strong>Tripod Stand &amp; Wire Gauze</strong> directly on the left of the 3D bench.</span></small>
           `;
         } else {
           const reached = sim.currentTemp >= curSet.temp - 0.5;
@@ -1289,77 +1338,77 @@
             ${setPickHtml}
             <div class="tit3d-progress-wrap">
               <div class="tit3d-progress-meta">
-                <span>Suhu semasa: <strong id="r3HeatCurLbl">${sim.currentTemp.toFixed(1)} °C</strong></span>
-                <span>Sasaran: <strong style="color:#fbbf24;">${curSet.temp.toFixed(1)} °C</strong></span>
+                <span>Suhu semasa <em class="bi-en-inline">Current</em>: <strong id="r3HeatCurLbl">${sim.currentTemp.toFixed(1)} °C</strong></span>
+                <span>Sasaran <em class="bi-en-inline">Target</em>: <strong style="color:#fbbf24;">${curSet.temp.toFixed(1)} °C</strong></span>
               </div>
               <div class="tit3d-progress-track">
                 <div class="tit3d-progress-fill" id="r3HeatProgBar" style="width:${Math.min(100, Math.max(0, Math.round(((sim.currentTemp - 28) / Math.max(1, curSet.temp - 28)) * 100)))}%"></div>
               </div>
             </div>
             <button type="button" id="r3BurnerBtn" class="btn ${sim.burnerLit ? (reached ? "btn-lime" : "btn-danger") : "btn-brand"}" ${busyDis}>
-              ${sim.burnerLit ? (reached ? `✓ Padamkan Api Sekarang (${curSet.temp.toFixed(1)} °C Tercapai!)` : "⏹ Padamkan Api Penunu Bunsen") : "🔥 2B. Nyalakan Penunu Bunsen"}
+              ${sim.burnerLit ? (reached ? `✓ Padamkan Api Sekarang (${curSet.temp.toFixed(1)} °C Tercapai!) <em class="bi-en-inline">Extinguish Flame Now!</em>` : "⏹ Padamkan Api Penunu Bunsen <em class=\"bi-en-inline\">Extinguish Burner</em>") : "🔥 2B. Nyalakan Penunu Bunsen <em class=\"bi-en-inline\">Light Bunsen Burner</em>"}
             </button>
-            <small class="tit3d-micro-hint">💡 Klik <strong>Penunu Bunsen</strong> di dalam 3D atau butang di atas. Padamkan api sebaik sahaja suhu mencecah ${curSet.temp.toFixed(1)} °C.</small>
+            <small class="tit3d-micro-hint">💡 Klik <strong>Penunu Bunsen</strong> di dalam 3D atau butang di atas. Padamkan api sebaik sahaja suhu mencecah ${curSet.temp.toFixed(1)} °C.<span class="bi-en">Click the <strong>Bunsen Burner</strong> in 3D or the button above. Extinguish the flame as soon as the temperature reaches ${curSet.temp.toFixed(1)} °C.</span></small>
           `;
         }
       } else if (sim.step === 3) {
         if (sim.flaskLocation === "gauze") {
           html = `
             <button type="button" id="r3MovePaperBtn" class="btn btn-brand" ${busyDis}>
-              📄 3A. Pindahkan Kelalang Kon ke Atas Kertas Bertanda 'X'
+              📄 3A. Pindahkan Kelalang Kon ke Atas Kertas Bertanda 'X' <em class="bi-en-inline">Move Flask onto 'X' Mark Paper</em>
             </button>
-            <small class="tit3d-micro-hint">💡 Atau klik terus <strong>Kertas Putih Bertanda 'X'</strong> di tengah meja 3D.</small>
+            <small class="tit3d-micro-hint">💡 Atau klik terus <strong>Kertas Putih Bertanda 'X'</strong> di tengah meja 3D.<span class="bi-en">Or click the <strong>White Paper Marked 'X'</strong> directly at the centre of the 3D bench.</span></small>
           `;
         } else {
           html = `
-            <div class="tit3d-substep-ok">✓ Kelalang kon berada tepat di atas tanda 'X'. Suhu dibaca: <strong>${sim.currentTemp.toFixed(1)} °C</strong></div>
+            <div class="tit3d-substep-ok">✓ Kelalang kon berada tepat di atas tanda 'X'. Suhu dibaca: <strong>${sim.currentTemp.toFixed(1)} °C</strong><span class="bi-en">Conical flask is placed right over the 'X' mark. Temperature read: <strong>${sim.currentTemp.toFixed(1)} °C</strong></span></div>
             <div class="tit3d-reading-row">
-              <input type="text" inputmode="decimal" id="r3TempInput" class="input-field tit3d-input" placeholder="cth: ${sim.currentTemp.toFixed(1)}" value="${sim.currentTemp.toFixed(1)}" autocomplete="off" />
+              <input type="text" inputmode="decimal" id="r3TempInput" class="input-field tit3d-input" placeholder="cth/e.g: ${sim.currentTemp.toFixed(1)}" value="${sim.currentTemp.toFixed(1)}" autocomplete="off" />
               <span class="tit3d-unit">°C</span>
-              <button type="button" id="r3ConfirmTempBtn" class="btn btn-lime btn-sm">✓ Rekod Suhu Awal</button>
+              <button type="button" id="r3ConfirmTempBtn" class="btn btn-lime btn-sm">✓ Rekod Suhu Awal <em class="bi-en-inline">Record Temp</em></button>
             </div>
-            <small class="tit3d-micro-hint">📏 Rekod bacaan termometer kepada <strong>1 tempat perpuluhan</strong> mengikut piawaian Kertas 3 SPM.</small>
+            <small class="tit3d-micro-hint">📏 Rekod bacaan termometer kepada <strong>1 tempat perpuluhan</strong> mengikut piawaian Kertas 3 SPM.<span class="bi-en">Record thermometer reading to <strong>1 decimal place</strong> according to SPM Paper 3 standards.</span></small>
           `;
         }
       } else if (sim.step === 4) {
         html = `
           <button type="button" id="r3PourAcidBtn" class="btn btn-lime" ${busyDis}>
-            ⏱️ Tuang 5.0 cm³ H₂SO₄ 1.0 M &amp; Mulakan Jam Randik Serentak!
+            ⏱️ Tuang 5.0 cm³ H₂SO₄ 1.0 M &amp; Mulakan Jam Randik Serentak! <em class="bi-en-inline">Pour H₂SO₄ &amp; Start Stopwatch</em>
           </button>
-          <small class="tit3d-micro-hint">💡 Atau klik terus <strong>Silinder Penyukat 10 cm³ (H₂SO₄)</strong> di kanan meja 3D.</small>
+          <small class="tit3d-micro-hint">💡 Atau klik terus <strong>Silinder Penyukat 10 cm³ (H₂SO₄)</strong> di kanan meja 3D.<span class="bi-en">Or click the <strong>10 cm³ Measuring Cylinder (H₂SO₄)</strong> directly on the right of the 3D bench.</span></small>
         `;
       } else if (sim.step === 5) {
         const pct = Math.round(sim.turbidity * 100);
         html = `
           <div class="tit3d-drop-banner">
-            ⏱️ <strong>Tindak balas sedang berlaku!</strong> Perhatikan tanda 'X' dari atas. Hentikan jam randik sebaik tanda 'X' hilang!
+            ⏱️ <strong>Tindak balas sedang berlaku!</strong> Perhatikan tanda 'X' dari atas. Hentikan jam randik sebaik tanda 'X' hilang!<span class="bi-en"><strong>Reaction in progress!</strong> Observe the 'X' mark from above. Stop the stopwatch as soon as the 'X' mark disappears!</span>
           </div>
           <div class="tit3d-progress-wrap">
             <div class="tit3d-progress-meta">
-              <span>Masa Jam Randik: <strong id="r3LiveSwLbl">${sim.stopwatchTime.toFixed(1)} s</strong></span>
-              <strong id="r3LivePctLbl">Kekeruhan: ${pct}%</strong>
+              <span>Masa Jam Randik <em class="bi-en-inline">Stopwatch</em>: <strong id="r3LiveSwLbl">${sim.stopwatchTime.toFixed(1)} s</strong></span>
+              <strong id="r3LivePctLbl">Kekeruhan / Turbidity: ${pct}%</strong>
             </div>
             <div class="tit3d-progress-track"><div class="tit3d-progress-fill" id="r3LiveCloudBar" style="width:${pct}%;background:linear-gradient(90deg,#38bdf8,#facc15);"></div></div>
           </div>
           <div class="btn-row">
-            <button type="button" id="r3StopWatchBtn" class="btn btn-danger">⏹ Hentikan Jam Randik (Stop)</button>
+            <button type="button" id="r3StopWatchBtn" class="btn btn-danger">⏹ Hentikan Jam Randik <em class="bi-en-inline">Stop</em></button>
             <button type="button" id="r3SpeedBtn" class="btn ${sim.speedMultiplier === 2 ? "btn-brand" : "btn-dark"} btn-sm">
-              ${sim.speedMultiplier === 2 ? "⏩ Kelajuan: 2× (Aktif)" : "⏩ Lajukan Masa 2×"}
+              ${sim.speedMultiplier === 2 ? "⏩ Kelajuan: 2× (Aktif) <em class=\"bi-en-inline\">Speed: 2×</em>" : "⏩ Lajukan Masa 2× <em class=\"bi-en-inline\">2× Speed</em>"}
             </button>
-            <button type="button" id="r3ResetWatchBtn" class="btn btn-dark btn-sm">↺ Set Semula Set</button>
+            <button type="button" id="r3ResetWatchBtn" class="btn btn-dark btn-sm">↺ Set Semula Set <em class="bi-en-inline">Reset Set</em></button>
           </div>
-          <small class="tit3d-micro-hint">💡 Mod <strong>Lajukan Masa 2×</strong> mempercepatkan masa menunggu kelas sambil mengekalkan bacaan saat tindak balas yang sebenar.</small>
+          <small class="tit3d-micro-hint">💡 Mod <strong>Lajukan Masa 2×</strong> mempercepatkan masa menunggu kelas sambil mengekalkan bacaan saat tindak balas yang sebenar.<span class="bi-en"><strong>2× Speed</strong> mode shortens waiting time while preserving the actual reaction time readings.</span></small>
         `;
       } else if (sim.step === 6 || sim.step === 7) {
         const nextSet = TEMP_SETS.find((s) => sim.records[s.id].time === null);
         const doneCount = TEMP_SETS.filter((s) => sim.records[s.id].time !== null).length;
         html = `
-          <div class="tit3d-substep-ok">🎉 Data ${curSet.label} telah direkodkan! (${doneCount}/5 set suhu lengkap)</div>
+          <div class="tit3d-substep-ok">🎉 Data ${curSet.label} telah direkodkan! (${doneCount}/5 set suhu lengkap)<span class="bi-en">${curSet.label} data recorded! (${doneCount}/5 temperature sets completed)</span></div>
           <div class="btn-row">
-            ${nextSet ? `<button type="button" id="r3NextSetBtn" class="btn btn-lime">▶ Jalankan ${nextSet.label} (${nextSet.temp.toFixed(1)} °C)</button>` : ""}
-            <button type="button" id="r3OpenSumBtn" class="btn btn-brand btn-sm">📋 Langkah 7: Rumusan &amp; Teori Perlanggaran</button>
+            ${nextSet ? `<button type="button" id="r3NextSetBtn" class="btn btn-lime">▶ Jalankan ${nextSet.label} (${nextSet.temp.toFixed(1)} °C) <em class="bi-en-inline">Run ${nextSet.label}</em></button>` : ""}
+            <button type="button" id="r3OpenSumBtn" class="btn btn-brand btn-sm">📋 Langkah 7: Rumusan &amp; Teori Perlanggaran <em class="bi-en-inline">Step 7: Summary &amp; Theory</em></button>
           </div>
-          <small class="tit3d-micro-hint">📊 Semak <strong>Graf Suhu vs Masa</strong> dan <strong>Graf Suhu vs 1/masa</strong> di bawah!</small>
+          <small class="tit3d-micro-hint">📊 Semak <strong>Graf Suhu vs Masa</strong> dan <strong>Graf Suhu vs 1/masa</strong> di bawah!<span class="bi-en">Check the <strong>Temperature vs Time</strong> and <strong>Temperature vs 1/time</strong> graphs below!</span></small>
         `;
       }
 
@@ -1585,7 +1634,7 @@
         const reachedNow = sim.currentTemp >= curSet.temp - 0.3;
         if (reachedNow && !prevReachedFlag) {
           prevReachedFlag = true;
-          showAlert(`🔔 Suhu sasaran <strong>${curSet.temp.toFixed(1)} °C</strong> telah dicapai! Klik <strong>Padamkan Api</strong> sekarang.`, "success");
+          showAlert(`🔔 Suhu sasaran <strong>${curSet.temp.toFixed(1)} °C</strong> telah dicapai! Klik <strong>Padamkan Api</strong> sekarang.<span class="bi-en">Target temperature <strong>${curSet.temp.toFixed(1)} °C</strong> reached! Click <strong>Extinguish Flame</strong> now.</span>`, "success");
           renderUI();
         }
         updateLiveReadouts();
@@ -1612,7 +1661,7 @@
         const cBar = actionArea.querySelector("#r3LiveCloudBar");
         const pct = Math.round(sim.turbidity * 100);
         if (swLbl) swLbl.textContent = `${sim.stopwatchTime.toFixed(1)} s`;
-        if (pctLbl) pctLbl.textContent = `Kekeruhan: ${pct}%`;
+        if (pctLbl) pctLbl.textContent = `Kekeruhan / Turbidity: ${pct}%`;
         if (cBar) cBar.style.width = `${pct}%`;
 
         updateLiveReadouts();

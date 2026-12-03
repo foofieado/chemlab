@@ -81,7 +81,7 @@
   function mountLatexDippingLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="ld3d-shell"><div class="ld3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="ld3d-shell"><div class="ld3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -104,13 +104,13 @@
       <div class="ld3d-shell">
         <div class="ld3d-head">
           <div>
-            <span class="ld3d-pill">T5 Bab 4 • Polimer • SP 12.2.2b (Aktiviti Makmal 4B)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Penghasilan Produk Lateks: Kaedah Celupan Acuan (Sarung Jari Getah)</h3>
+            <span class="ld3d-pill">T5 Bab 4 • Polimer • SP 12.2.2b (Aktiviti Makmal 4B) <em class="bi-en-inline">F5 Ch.4 • Polymers • Lab Activity 4B</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.04rem;color:#f8fafc;">Penghasilan Produk Lateks: Kaedah Celupan Acuan (Sarung Jari Getah)<span class="bi-en">Production of Latex Products: Mould Dipping Process (Rubber Finger Cot)</span></h3>
           </div>
           <div class="ld3d-cam-bar">
-            <button type="button" class="ld3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="ld3d-cam-btn" data-cam="beakers">🧪 Zum Bikar Celupan</button>
-            <button type="button" class="ld3d-cam-btn" data-cam="mold">🧤 Zum Acuan &amp; Sarung</button>
+            <button type="button" class="ld3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="ld3d-cam-btn" data-cam="beakers">🧪 Zum Bikar Celupan <em class="bi-en-inline">Zoom Dipping Beakers</em></button>
+            <button type="button" class="ld3d-cam-btn" data-cam="mold">🧤 Zum Acuan &amp; Sarung <em class="bi-en-inline">Zoom Mould &amp; Cot</em></button>
           </div>
         </div>
 
@@ -119,18 +119,18 @@
         <div class="ld3d-grid">
           <div class="ld3d-stage" id="ld3StageWrap">
             <div class="ld3d-hud">
-              <div style="font-size:0.63rem;color:#6ee7b7;font-weight:800;" id="ld3HudK">KAEDAH CELUPAN ACUAN</div>
-              <div id="ld3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Acuan Porselin Bersih</div>
+              <div style="font-size:0.63rem;color:#6ee7b7;font-weight:800;" id="ld3HudK">KAEDAH CELUPAN ACUAN / DIPPING PROCESS</div>
+              <div id="ld3HudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">Acuan Porselin Bersih / Clean Porcelain Mould</div>
             </div>
-            <div class="ld3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikuti kitaran celupan penggumpal → lateks → pengeringan → kupas &amp; uji</div>
+            <div class="ld3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikuti kitaran celupan penggumpal → lateks → pengeringan → kupas &amp; uji<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • Follow dipping cycle: coagulant → latex → drying → peel &amp; test</span></div>
           </div>
 
           <div class="ld3d-panel">
             <div id="ld3FeedbackSlot"></div>
             <div class="ld3d-card" id="ld3ActionCard"></div>
             <div class="ld3d-card" style="display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula proses celupan lateks</span>
-              <button type="button" id="ld3ResetBtn" class="ld3d-btn ld3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Set semula proses celupan lateks<span class="bi-en">Reset latex dipping process</span></span>
+              <button type="button" id="ld3ResetBtn" class="ld3d-btn ld3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -184,7 +184,7 @@
 
     // 1. Bikar 1: Larutan Penggumpal Ca(NO₃)₂ / Asid Etanoik Cair (kiri)
     const X_COAG = -1.45;
-    const beakerCoag = APP.createBeaker("Bikar 1", "Penggumpal (Asid/Ca²⁺)", 0xbae6fd);
+    const beakerCoag = APP.createBeaker("Bikar 1 / Beaker 1", "Penggumpal / Coagulant", 0xbae6fd);
     beakerCoag.group.scale.setScalar(1.22);
     beakerCoag.group.position.set(X_COAG, 0, 0);
     beakerCoag.setLiquidState(0.76, new THREE.Color(0xbae6fd), 0.44);
@@ -192,7 +192,7 @@
 
     // 2. Bikar 2: Lateks Pekat Putih (tengah)
     const X_LATEX = 0.25;
-    const beakerLatex = APP.createBeaker("Bikar 2", "Lateks Pekat", 0xf8fafc);
+    const beakerLatex = APP.createBeaker("Bikar 2 / Beaker 2", "Lateks Pekat / Conc. Latex", 0xf8fafc);
     beakerLatex.group.scale.setScalar(1.22);
     beakerLatex.group.position.set(X_LATEX, 0, 0);
     beakerLatex.setLiquidState(0.78, new THREE.Color(0xf8fafc), 0.92);
@@ -352,7 +352,7 @@
     scene.add(peeledGroup);
 
     // Papan label 3D 512px berkontras tinggi bagi setiap stesen utama (berbaris kemas di belakang z = -0.85 tanpa bertindih)
-    const lblCoag = APP.createLabelSign("Bikar 1: Penggumpal", "Asid Etanoik / Ca²⁺", {
+    const lblCoag = APP.createLabelSign("Bikar 1: Penggumpal / Coagulant", "Asid Etanoik / Ca²⁺", {
       width: 1.36,
       height: 0.38,
       borderColor: "#38bdf8"
@@ -360,7 +360,7 @@
     lblCoag.mesh.position.set(X_COAG, 2.18, -0.85);
     scene.add(lblCoag.mesh);
 
-    const lblLatex = APP.createLabelSign("Bikar 2: Lateks Segar", "Zarah Getah (Cas −)", {
+    const lblLatex = APP.createLabelSign("Bikar 2: Lateks / Latex", "Zarah Getah (−) / Rubber (−)", {
       width: 1.36,
       height: 0.38,
       borderColor: "#e2e8f0"
@@ -368,7 +368,7 @@
     lblLatex.mesh.position.set(X_LATEX, 2.18, -0.85);
     scene.add(lblLatex.mesh);
 
-    const lblDryer = APP.createLabelSign("Pengering Udara", "Ketuhar Panas 65 °C", {
+    const lblDryer = APP.createLabelSign("Pengering Udara / Air Dryer", "Ketuhar / Oven 65 °C", {
       width: 1.36,
       height: 0.38,
       borderColor: "#fb923c"
@@ -376,7 +376,7 @@
     lblDryer.mesh.position.set(X_DRYER, 2.18, -0.85);
     scene.add(lblDryer.mesh);
 
-    const lblPeeled = APP.createLabelSign("Produk Getah Terkupas", "Kenyal & Kalis Air", {
+    const lblPeeled = APP.createLabelSign("Produk Getah / Rubber Product", "Kenyal & Kalis Air / Elastic & Waterproof", {
       width: 1.32,
       height: 0.36,
       borderColor: "#34d399"
@@ -436,11 +436,11 @@
 
     function renderUI() {
       const stepLabels = [
-        "1. Penggumpal",
-        "2. Lateks (10s)",
-        "3. Keringkan",
-        "4. Talkum & Kupas",
-        "5. Uji Sifat"
+        `1. Penggumpal <em class="bi-en-inline">Coagulant</em>`,
+        `2. Lateks (10s) <em class="bi-en-inline">Latex</em>`,
+        `3. Keringkan <em class="bi-en-inline">Dry</em>`,
+        `4. Talkum &amp; Kupas <em class="bi-en-inline">Talc &amp; Peel</em>`,
+        `5. Uji Sifat <em class="bi-en-inline">Test</em>`
       ];
       stepBar.innerHTML = stepLabels.map((lbl, i) => {
         const done = (i < 4 && state.step > i) || (i === 4 && state.stretchedOnce && state.waterTestActive);
@@ -448,54 +448,54 @@
         return `<div class="ld3d-step-chip ${done ? "done" : active ? "active" : ""}">${done ? "✅ " : ""}${lbl}</div>`;
       }).join("");
 
-      hudK.textContent = `KITARAN CELUPAN: ${state.dipCycles}×`;
+      hudK.textContent = `KITARAN CELUPAN / DIP CYCLES: ${state.dipCycles}×`;
       hudV.textContent =
-        state.dipPhase === "latex" ? `Rendaman: ${state.immersionSec.toFixed(1)} / 10.0 s` :
-        state.dipPhase === "dry" ? "Mengering (65 °C)..." :
-        state.dipPhase === "peel" ? "Mengupas Sarung Getah..." :
-        state.step >= 5 ? "Sarung Jari Kenyal & Kalis Air" :
-        state.step === 4 ? "Sarung Getah Dikupas" :
-        state.step === 3 ? `Salutan Kering (${state.dipCycles} Lapis)` :
-        state.step === 2 ? "Salutan Lateks Putih" :
-        state.step === 1 ? "Tersalut Penggumpal" : "Acuan Porselin Bersih";
+        state.dipPhase === "latex" ? `Rendaman / Immersion: ${state.immersionSec.toFixed(1)} / 10.0 s` :
+        state.dipPhase === "dry" ? "Mengering / Drying (65 °C)..." :
+        state.dipPhase === "peel" ? "Mengupas Sarung / Peeling Cot..." :
+        state.step >= 5 ? "Sarung Jari Kenyal & Kalis Air / Elastic & Waterproof" :
+        state.step === 4 ? "Sarung Getah Dikupas / Rubber Cot Peeled" :
+        state.step === 3 ? `Salutan Kering / Dry Coat (${state.dipCycles}×)` :
+        state.step === 2 ? "Salutan Lateks Putih / White Latex Coat" :
+        state.step === 1 ? "Tersalut Penggumpal / Coagulant Coated" : "Acuan Porselin Bersih / Clean Porcelain Mould";
 
       const busy = state.dipPhase !== "idle";
 
       actionCard.innerHTML = `
-        <h4>Prosedur Aktiviti 4B: Kaedah Celupan Acuan</h4>
-        <p>Hasilkan <strong>sarung jari / tiub getah</strong> menggunakan acuan porselin, larutan penggumpal dan lateks pekat.</p>
+        <h4>Prosedur Aktiviti 4B: Kaedah Celupan Acuan<span class="bi-en">Activity 4B Procedure: Mould Dipping Method</span></h4>
+        <p>Hasilkan <strong>sarung jari / tiub getah</strong> menggunakan acuan porselin, larutan penggumpal dan lateks pekat.<span class="bi-en">Produce a <strong>rubber finger cot / tube</strong> using a porcelain mould, coagulant solution and concentrated latex.</span></p>
         <div style="margin-top:10px;display:flex;flex-direction:column;gap:7px;">
           <button type="button" id="ld3S1" class="ld3d-btn ld3d-btn-blue" ${state.step !== 0 || busy ? "disabled" : ""}>
-            🧪 Langkah 1: Celup Acuan ke Bikar 1 (Penggumpal Asid / Ca²⁺) &amp; Angkat
+            <span>🧪 Langkah 1: Celup Acuan ke Bikar 1 (Penggumpal Asid / Ca²⁺) &amp; Angkat<span class="bi-en">Step 1: Dip Mould into Beaker 1 (Acid / Ca²⁺ Coagulant) &amp; Lift</span></span>
           </button>
           <button type="button" id="ld3S2" class="ld3d-btn ld3d-btn-amber" ${state.step !== 1 || busy ? "disabled" : ""}>
-            🥛 Langkah 2: Rendam dalam Bikar 2 (Lateks Pekat) Selama 10 Saat
+            <span>🥛 Langkah 2: Rendam dalam Bikar 2 (Lateks Pekat) Selama 10 Saat<span class="bi-en">Step 2: Immerse in Beaker 2 (Concentrated Latex) for 10 Seconds</span></span>
           </button>
           ${state.dipPhase === "latex" ? `
             <div style="font-size:0.72rem;color:#fde68a;display:flex;justify-content:space-between;">
-              <span>Masa Rendaman Lateks (Menggumpal Sekata)</span>
+              <span>Masa Rendaman Lateks (Menggumpal Sekata) <em class="bi-en-inline">Latex Immersion Time (Uniform Coagulation)</em></span>
               <strong id="ld3SecTxt" style="font-family:'JetBrains Mono',monospace;">${state.immersionSec.toFixed(1)} s / 10.0 s</strong>
             </div>
             <div class="ld3d-meter"><div class="ld3d-meter-fill" id="ld3SecBar" style="width:${(state.immersionSec / 10) * 100}%"></div></div>
           ` : ""}
           <button type="button" id="ld3S3" class="ld3d-btn ld3d-btn-teal" ${state.step !== 2 || busy ? "disabled" : ""}>
-            🔥 Langkah 3: Angkat &amp; Keringkan di Udara Panas / Ketuhar (65 °C)
+            <span>🔥 Langkah 3: Angkat &amp; Keringkan di Udara Panas / Ketuhar (65 °C)<span class="bi-en">Step 3: Lift &amp; Dry in Warm Air / Oven (65 °C)</span></span>
           </button>
           ${state.step === 3 && state.dipCycles < 2 && !busy ? `
             <button type="button" id="ld3Dip2" class="ld3d-btn ld3d-btn-amber">
-              ➕ Kitaran Celupan Ke-2 (Pilihan: Tebalkan Lapisan Getah!)
+              <span>➕ Kitaran Celupan Ke-2 (Pilihan: Tebalkan Lapisan Getah!)<span class="bi-en">2nd Dipping Cycle (Optional: Thicken Rubber Layer!)</span></span>
             </button>
           ` : ""}
           <button type="button" id="ld3S4" class="ld3d-btn ld3d-btn-primary" ${state.step !== 3 || busy ? "disabled" : ""}>
-            💨 Langkah 4: Tabur Serbuk Talkum &amp; Kupas Sarung Getah
+            <span>💨 Langkah 4: Tabur Serbuk Talkum &amp; Kupas Sarung Getah<span class="bi-en">Step 4: Dust Talcum Powder &amp; Peel Off Rubber Cot</span></span>
           </button>
           ${state.step >= 4 ? `
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;">
               <button type="button" id="ld3Stretch" class="ld3d-btn ld3d-btn-blue" ${busy ? "disabled" : ""}>
-                💪 Langkah 5a: Regang &amp; Lepas
+                <span>💪 Langkah 5a: Regang &amp; Lepas<span class="bi-en">Step 5a: Stretch &amp; Release</span></span>
               </button>
               <button type="button" id="ld3Water" class="ld3d-btn ld3d-btn-teal" ${busy ? "disabled" : ""}>
-                💧 Langkah 5b: Uji Kalis Air
+                <span>💧 Langkah 5b: Uji Kalis Air<span class="bi-en">Step 5b: Waterproof Test</span></span>
               </button>
             </div>
           ` : ""}
@@ -507,7 +507,7 @@
         state.phaseTimer = 0;
         autoHand.pulse(moldRig, 1.0);
         setCameraPreset("beakers");
-        setFeedback("info", "🧪 <strong>Langkah 1:</strong> Acuan porselin dicelup ke dalam <strong>Bikar 1 (larutan penggumpal Ca(NO₃)₂ / asid etanoik cair)</strong>. Ion positif (Ca²⁺ / H⁺) melekat pada permukaan acuan.");
+        setFeedback("info", `🧪 <strong>Langkah 1:</strong> Acuan porselin dicelup ke dalam <strong>Bikar 1 (larutan penggumpal Ca(NO₃)₂ / asid etanoik cair)</strong>. Ion positif (Ca²⁺ / H⁺) melekat pada permukaan acuan.<span class="bi-en">Step 1: The porcelain mould is dipped into Beaker 1 (Ca(NO₃)₂ / dilute ethanoic acid coagulant solution). Positive ions (Ca²⁺ / H⁺) adhere to the mould surface.</span>`);
         renderUI();
       });
 
@@ -517,7 +517,7 @@
         state.immersionSec = 0;
         autoHand.pulse(moldRig, 1.0);
         setCameraPreset("beakers");
-        setFeedback("warn", "🥛 <strong>Langkah 2:</strong> Acuan bersalut penggumpal direndam perlahan ke dalam <strong>Bikar 2 (Lateks Pekat)</strong> selama 10 saat → ion penggumpal meneutralkan cas negatif zarah getah lalu membentuk lapisan getah putih sekata!");
+        setFeedback("warn", `🥛 <strong>Langkah 2:</strong> Acuan bersalut penggumpal direndam perlahan ke dalam <strong>Bikar 2 (Lateks Pekat)</strong> selama 10 saat → ion penggumpal meneutralkan cas negatif zarah getah lalu membentuk lapisan getah putih sekata!<span class="bi-en">Step 2: The coagulant-coated mould is immersed slowly into Beaker 2 (Concentrated Latex) for 10 seconds → coagulant ions neutralise the negative charges on rubber particles to form a uniform white rubber layer!</span>`);
         renderUI();
       });
 
@@ -526,7 +526,7 @@
         state.phaseTimer = 0;
         autoHand.pulse(moldRig, 1.0);
         setCameraPreset("overview");
-        setFeedback("info", "🔥 <strong>Langkah 3:</strong> Acuan diangkat ke stesen <strong>udara panas / ketuhar (65 °C)</strong>. Air tersejat dan salutan getah putih berubah menjadi lebih lut cahaya dan kukuh.");
+        setFeedback("info", `🔥 <strong>Langkah 3:</strong> Acuan diangkat ke stesen <strong>udara panas / ketuhar (65 °C)</strong>. Air tersejat dan salutan getah putih berubah menjadi lebih lut cahaya dan kukuh.<span class="bi-en">Step 3: The mould is moved to the warm air / oven station (65 °C). Water evaporates and the white rubber coating becomes more translucent and firm.</span>`);
         renderUI();
       });
 
@@ -536,7 +536,7 @@
           state.step = 0;
           moldTargetPos.set(X_COAG, 1.58, 0);
           autoHand.pulse(moldRig, 0.9);
-          setFeedback("info", "➕ <strong>Kitaran Celupan Ke-2 dimulakan!</strong> Acuan diangkat tinggi melepasi bikar kembali ke Bikar 1. Ulangi Langkah 1 → 2 → 3 untuk membina lapisan sarung getah yang lebih tebal dan kuat.");
+          setFeedback("info", `➕ <strong>Kitaran Celupan Ke-2 dimulakan!</strong> Acuan diangkat tinggi melepasi bikar kembali ke Bikar 1. Ulangi Langkah 1 → 2 → 3 untuk membina lapisan sarung getah yang lebih tebal dan kuat.<span class="bi-en">2nd Dipping Cycle started! The mould returns to Beaker 1. Repeat Steps 1 → 2 → 3 to build a thicker and stronger rubber layer.</span>`);
           renderUI();
         });
       }
@@ -549,7 +549,7 @@
         peelCuffMesh.visible = true;
         autoHand.pulse(moldRig, 1.0);
         setCameraPreset("mold");
-        setFeedback("info", "💨 <strong>Langkah 4:</strong> Serbuk <strong>talkum</strong> ditabur nipis supaya getah tidak melekat pada dirinya sendiri, lalu <strong>sarung jari getah</strong> digulung dan dikupas keluar dari acuan porselin!");
+        setFeedback("info", `💨 <strong>Langkah 4:</strong> Serbuk <strong>talkum</strong> ditabur nipis supaya getah tidak melekat pada dirinya sendiri, lalu <strong>sarung jari getah</strong> digulung dan dikupas keluar dari acuan porselin!<span class="bi-en">Step 4: Talcum powder is dusted thinly so the rubber does not stick to itself, then the rubber finger cot is rolled and peeled off the porcelain mould!</span>`);
         renderUI();
       });
 
@@ -561,7 +561,7 @@
           state.stretchCycle = 1.0;
           autoHand.pulse(peeledGroup, 1.1);
           setCameraPreset("mold");
-          setFeedback("success", "💪 <strong>Ujian Kekenyalan &amp; Sifat Fizikal:</strong> Sarung jari getah asli ini <strong>lembut, kenyal dan kembali ke bentuk asal</strong> selepas diregang, namun <strong>kurang keras dan mempunyai ketahanan haba yang rendah</strong> (menjadi lembut &amp; melekit apabila dipanaskan) berbanding <strong>getah tervulkan</strong> yang mempunyai rangkai silang sulfur.");
+          setFeedback("success", `💪 <strong>Ujian Kekenyalan &amp; Sifat Fizikal:</strong> Sarung jari getah asli ini <strong>lembut, kenyal dan kembali ke bentuk asal</strong> selepas diregang, namun <strong>kurang keras dan mempunyai ketahanan haba yang rendah</strong> (menjadi lembut &amp; melekit apabila dipanaskan) berbanding <strong>getah tervulkan</strong> yang mempunyai rangkai silang sulfur.<span class="bi-en">Elasticity &amp; Physical Property Test: This natural rubber finger cot is soft, elastic and returns to its original shape after stretching, but has lower hardness and low heat resistance (becomes soft &amp; sticky when heated) compared to vulcanised rubber with sulphur cross-links.</span>`);
           renderUI();
         });
       }
@@ -575,26 +575,27 @@
           autoHand.pulse(peeledGroup, 0.95);
           setCameraPreset("mold");
           setFeedback("success", state.waterTestActive
-            ? "💧 <strong>Ujian Kalis Air:</strong> Air yang diisi ke dalam sarung jari getah <strong>tidak menitis atau bocor</strong>! Filem getah yang sekata bersifat kalis air, namun untuk kegunaan bersuhu tinggi atau tahan lasak, getah asli perlu melalui <strong>pemvulkanan</strong> bagi meningkatkan <strong>kekerasan &amp; ketahanan haba</strong>."
-            : "💧 Air ujian telah dikosongkan daripada sarung jari getah.");
+            ? `💧 <strong>Ujian Kalis Air:</strong> Air yang diisi ke dalam sarung jari getah <strong>tidak menitis atau bocor</strong>! Filem getah yang sekata bersifat kalis air, namun untuk kegunaan bersuhu tinggi atau tahan lasak, getah asli perlu melalui <strong>pemvulkanan</strong> bagi meningkatkan <strong>kekerasan &amp; ketahanan haba</strong>.<span class="bi-en">Waterproof Test: Water poured into the rubber finger cot does not drip or leak! The uniform rubber film is waterproof, but for high-temperature or heavy-duty use, natural rubber must undergo vulcanisation to increase hardness &amp; heat resistance.</span>`
+            : `💧 Air ujian telah dikosongkan daripada sarung jari getah.<span class="bi-en">Test water has been emptied from the rubber finger cot.</span>`);
           renderUI();
         });
       }
 
       summarySlot.innerHTML = state.step >= 5 ? `
         <div class="ld3d-summary">
-          <h4 style="margin:0 0 6px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan Kaedah Celupan Acuan Produk Lateks (SP 12.2.2b)</h4>
+          <h4 style="margin:0 0 6px 0;color:#6ee7b7;font-size:0.95rem;">✅ Rumusan Kaedah Celupan Acuan Produk Lateks (SP 12.2.2b)<span class="bi-en">Summary of Latex Product Mould Dipping Process (SP 12.2.2b)</span></h4>
           <p style="margin:0;font-size:0.78rem;color:#cbd5e1;">
             Proses celupan (<em>latex dipping</em>) digunakan secara meluas dalam industri getah Malaysia untuk menghasilkan produk berdinding nipis, anjal dan kalis air seperti <strong>sarung tangan perubatan, belon, tiub getah dan puting botol bayi</strong>.
+            <span class="bi-en">The latex dipping process is widely used in the Malaysian rubber industry to produce thin-walled, elastic and waterproof products such as medical gloves, balloons, rubber tubing and baby bottle teats.</span>
           </p>
           <table class="ld3d-table">
-            <thead><tr><th>Peringkat Proses / Sifat</th><th>Fungsi &amp; Prinsip Kimia (KSSM SPM)</th></tr></thead>
+            <thead><tr><th>Peringkat Proses / Sifat<span class="bi-en">Process Stage / Property</span></th><th>Fungsi &amp; Prinsip Kimia (KSSM SPM)<span class="bi-en">Function &amp; Chemical Principle (KSSM SPM)</span></th></tr></thead>
             <tbody>
-              <tr><td><strong>Celupan Penggumpal (Asid / Ca²⁺)</strong></td><td>Menyaluti acuan dengan kation (H⁺ / Ca²⁺) yang meneutralkan cas negatif membran protein zarah getah sebaik menyentuh lateks.</td></tr>
-              <tr><td><strong>Rendaman Lateks (10 saat / ulang)</strong></td><td>Membentuk lapisan getah tergumpal yang sekata di sekeliling acuan. Tempoh rendaman atau celupan ke-2 meningkatkan ketebalan dinding produk.</td></tr>
-              <tr><td><strong>Pengeringan Udara Panas</strong></td><td>Menyingkirkan air supaya salutan lateks putih menjadi lut cahaya, kering, kukuh dan tidak mudah koyak.</td></tr>
-              <tr><td><strong>Taburan Serbuk Talkum</strong></td><td>Mengelakkan permukaan getah yang melekit daripada bercantum ketika dikupas daripada acuan porselin.</td></tr>
-              <tr><td><strong>Kekerasan, Ketahanan Haba &amp; Perbandingan dengan Getah Tervulkan</strong></td><td>Produk <strong>getah asli tak tervulkan</strong> lebih <strong>lembut</strong>, <strong>kekerasan rendah</strong> dan <strong>ketahanan haba rendah</strong> (mudah melembut/melekit bila panas). Sebaliknya, <strong>getah tervulkan</strong> mempunyai <strong>rangkai silang sulfur (–S–S–)</strong> antara rantai polimer → lebih <strong>keras, lebih kenyal, lebih kuat</strong> dan mempunyai <strong>ketahanan haba lebih tinggi</strong>.</td></tr>
+              <tr><td><strong>Celupan Penggumpal (Asid / Ca²⁺)</strong><span class="bi-en">Coagulant Dipping (Acid / Ca²⁺)</span></td><td>Menyaluti acuan dengan kation (H⁺ / Ca²⁺) yang meneutralkan cas negatif membran protein zarah getah sebaik menyentuh lateks.<span class="bi-en">Coats the mould with cations (H⁺ / Ca²⁺) that neutralise the negative charge on the protein membrane of rubber particles upon contact with latex.</span></td></tr>
+              <tr><td><strong>Rendaman Lateks (10 saat / ulang)</strong><span class="bi-en">Latex Immersion (10 s / repeat)</span></td><td>Membentuk lapisan getah tergumpal yang sekata di sekeliling acuan. Tempoh rendaman atau celupan ke-2 meningkatkan ketebalan dinding produk.<span class="bi-en">Forms a uniform coagulated rubber layer around the mould. Longer immersion or a 2nd dip increases the wall thickness of the product.</span></td></tr>
+              <tr><td><strong>Pengeringan Udara Panas</strong><span class="bi-en">Warm Air Drying</span></td><td>Menyingkirkan air supaya salutan lateks putih menjadi lut cahaya, kering, kukuh dan tidak mudah koyak.<span class="bi-en">Removes water so the white latex coating becomes translucent, dry, firm and tear-resistant.</span></td></tr>
+              <tr><td><strong>Taburan Serbuk Talkum</strong><span class="bi-en">Talcum Powder Dusting</span></td><td>Mengelakkan permukaan getah yang melekit daripada bercantum ketika dikupas daripada acuan porselin.<span class="bi-en">Prevents sticky rubber surfaces from sticking together when peeled off the porcelain mould.</span></td></tr>
+              <tr><td><strong>Kekerasan, Ketahanan Haba &amp; Perbandingan dengan Getah Tervulkan</strong><span class="bi-en">Hardness, Heat Resistance &amp; Comparison with Vulcanised Rubber</span></td><td>Produk <strong>getah asli tak tervulkan</strong> lebih <strong>lembut</strong>, <strong>kekerasan rendah</strong> dan <strong>ketahanan haba rendah</strong> (mudah melembut/melekit bila panas). Sebaliknya, <strong>getah tervulkan</strong> mempunyai <strong>rangkai silang sulfur (–S–S–)</strong> antara rantai polimer → lebih <strong>keras, lebih kenyal, lebih kuat</strong> dan mempunyai <strong>ketahanan haba lebih tinggi</strong>.<span class="bi-en">Unvulcanised natural rubber products are softer with low hardness and low heat resistance (soften/turn sticky when heated). In contrast, vulcanised rubber has sulphur cross-links (–S–S–) between polymer chains → harder, more elastic, stronger and higher heat resistance.</span></td></tr>
             </tbody>
           </table>
         </div>
@@ -632,7 +633,7 @@
       heaterCoil.material.emissiveIntensity = 0.2;
 
       setCameraPreset("overview");
-      setFeedback("info", "🧪 <strong>Langkah 1:</strong> Celupkan acuan porselin bersih ke dalam <strong>Bikar 1 (larutan penggumpal Asid / Ca²⁺)</strong> dan angkat keluar.");
+      setFeedback("info", `🧪 <strong>Langkah 1:</strong> Celupkan acuan porselin bersih ke dalam <strong>Bikar 1 (larutan penggumpal Asid / Ca²⁺)</strong> dan angkat keluar.<span class="bi-en">Step 1: Dip the clean porcelain mould into Beaker 1 (Acid / Ca²⁺ coagulant solution) and lift it out.</span>`);
       renderUI();
     }
 
@@ -694,14 +695,14 @@
           const barEl = actionCard.querySelector("#ld3SecBar");
           if (secEl) secEl.textContent = `${state.immersionSec.toFixed(1)} s / 10.0 s`;
           if (barEl) barEl.style.width = `${frac * 100}%`;
-          hudV.textContent = `Rendaman: ${state.immersionSec.toFixed(1)} / 10.0 s`;
+          hudV.textContent = `Rendaman / Immersion: ${state.immersionSec.toFixed(1)} / 10.0 s`;
         } else if (t < 3.95) {
           moldTargetPos.set(X_LATEX, 1.58, 0);
         } else {
           state.dipCycles += 1;
           state.dipPhase = "idle";
           state.step = 2;
-          setFeedback("success", `🥛 <strong>Lapisan Lateks #${state.dipCycles} Terbentuk!</strong> Salutan getah putih yang sekata telah tergumpal pada acuan porselin. Teruskan ke <strong>Langkah 3</strong> untuk mengeringkannya.`);
+          setFeedback("success", `🥛 <strong>Lapisan Lateks #${state.dipCycles} Terbentuk!</strong> Salutan getah putih yang sekata telah tergumpal pada acuan porselin. Teruskan ke <strong>Langkah 3</strong> untuk mengeringkannya.<span class="bi-en">Latex Layer #${state.dipCycles} Formed! A uniform white rubber coating has coagulated on the porcelain mould. Proceed to Step 3 to dry it.</span>`);
           renderUI();
         }
       } else if (state.dipPhase === "dry") {
@@ -733,8 +734,8 @@
           heaterCoil.material.emissiveIntensity = 0.2;
           warmAirMeshes.forEach((w) => { w.mesh.visible = false; });
           setFeedback("success", state.dipCycles < 2
-            ? "🔥 <strong>Salutan Kering & Kukuh (1 Lapisan)!</strong> Anda boleh lakukan <strong>Celupan Ke-2 (Pilihan)</strong> untuk menebalkan sarung getah, ATAU terus ke <strong>Langkah 4</strong> untuk menabur talkum dan mengupasnya."
-            : "🔥 <strong>Salutan 2 Lapisan Kering & Sangat Tebal!</strong> Teruskan ke <strong>Langkah 4</strong> untuk menabur serbuk talkum dan mengupas sarung jari getah.");
+            ? `🔥 <strong>Salutan Kering &amp; Kukuh (1 Lapisan)!</strong> Anda boleh lakukan <strong>Celupan Ke-2 (Pilihan)</strong> untuk menebalkan sarung getah, ATAU terus ke <strong>Langkah 4</strong> untuk menabur talkum dan mengupasnya.<span class="bi-en">Coating Dry &amp; Firm (1 Layer)! You may perform a 2nd Dip (Optional) to thicken the rubber cot, OR proceed to Step 4 to dust talc and peel it off.</span>`
+            : `🔥 <strong>Salutan 2 Lapisan Kering &amp; Sangat Tebal!</strong> Teruskan ke <strong>Langkah 4</strong> untuk menabur serbuk talkum dan mengupas sarung jari getah.<span class="bi-en">2-Layer Coating Dry &amp; Very Thick! Proceed to Step 4 to dust talcum powder and peel off the rubber finger cot.</span>`);
           renderUI();
         }
       } else if (state.dipPhase === "peel") {
@@ -772,7 +773,7 @@
           peeledGroup.position.set(0.25, 0.56, 1.12);
           const thk = state.dipCycles >= 2 ? 1.12 : 1.04;
           peeledGroup.scale.set(thk, 1.0, thk);
-          setFeedback("success", "🧤 <strong>Sarung Jari Getah Berjaya Dikupas!</strong> Sekarang lakukan <strong>Langkah 5a (Regang & Lepas)</strong> dan <strong>Langkah 5b (Uji Kalis Air)</strong> untuk membuktikan sifat fizikal produk lateks.");
+          setFeedback("success", `🧤 <strong>Sarung Jari Getah Berjaya Dikupas!</strong> Sekarang lakukan <strong>Langkah 5a (Regang &amp; Lepas)</strong> dan <strong>Langkah 5b (Uji Kalis Air)</strong> untuk membuktikan sifat fizikal produk lateks.<span class="bi-en">Rubber Finger Cot Peeled Off Successfully! Now carry out Step 5a (Stretch &amp; Release) and Step 5b (Waterproof Test) to verify the physical properties of latex products.</span>`);
           renderUI();
         }
       } else {

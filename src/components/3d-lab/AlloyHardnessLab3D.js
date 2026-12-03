@@ -18,25 +18,27 @@
   const MATERIALS = {
     copper: {
       id: "copper",
-      name: "Bongkah Kuprum Tulen",
-      short: "Kuprum Tulen (Cu)",
-      composition: "100% atom Kuprum (Cu) sama saiz",
+      name: 'Bongkah Kuprum Tulen<span class="bi-en">Pure Copper Block</span>',
+      short: "Kuprum Tulen / Pure Copper (Cu)",
+      shortHtml: 'Kuprum Tulen <em class="bi-en-inline">Pure Copper</em> (Cu)',
+      composition: '100% atom Kuprum (Cu) sama saiz<span class="bi-en">100% Copper (Cu) atoms of the same size</span>',
       blockHex: 0xd97746,
       dentHex: 0x7c2d12,
       trials: [3.8, 3.9, 3.7], // Purata = 3.80 mm
       avg: 3.80,
-      hardness: "Lebih lembut (diameter lekuk lebih besar)"
+      hardness: 'Lebih lembut (diameter lekuk lebih besar)<span class="bi-en">Softer (larger diameter of dent)</span>'
     },
     bronze: {
       id: "bronze",
-      name: "Bongkah Aloi Gangsa",
-      short: "Aloi Gangsa (Cu + Sn)",
-      composition: "90% Kuprum (Cu) + 10% Stanum (Sn)",
+      name: 'Bongkah Aloi Gangsa<span class="bi-en">Bronze Alloy Block</span>',
+      short: "Aloi Gangsa / Bronze Alloy (Cu + Sn)",
+      shortHtml: 'Aloi Gangsa <em class="bi-en-inline">Bronze Alloy</em> (Cu + Sn)',
+      composition: '90% Kuprum (Cu) + 10% Stanum (Sn)<span class="bi-en">90% Copper (Cu) + 10% Tin (Sn)</span>',
       blockHex: 0xb08441,
       dentHex: 0x5c4014,
       trials: [2.4, 2.5, 2.3], // Purata = 2.40 mm
       avg: 2.40,
-      hardness: "Lebih keras (diameter lekuk lebih kecil)"
+      hardness: 'Lebih keras (diameter lekuk lebih kecil)<span class="bi-en">Harder (smaller diameter of dent)</span>'
     }
   };
 
@@ -118,7 +120,7 @@
     group.add(blockMesh);
 
     // Label hadapan bongkah (512px crisp)
-    const frontLbl = APP.createLabelSign("KUPRUM TULEN", "100% Cu", { width: 1.42, height: 0.32, borderColor: "#fb923c" });
+    const frontLbl = APP.createLabelSign("KUPRUM TULEN / PURE COPPER", "100% Cu", { width: 1.42, height: 0.32, borderColor: "#fb923c" });
     frontLbl.mesh.position.set(0, 0.18, 0.468);
     group.add(frontLbl.mesh);
 
@@ -156,7 +158,7 @@
       blockMat.color.setHex(m.blockHex);
       blockMat.roughness = matKey === "copper" ? 0.22 : 0.26;
       frontLbl.setText(
-        matKey === "copper" ? "KUPRUM TULEN" : "ALOI GANGSA",
+        matKey === "copper" ? "KUPRUM TULEN / PURE COPPER" : "ALOI GANGSA / BRONZE ALLOY",
         matKey === "copper" ? "100% Cu" : "90% Cu + 10% Sn",
         matKey === "copper" ? "#fb923c" : "#facc15"
       );
@@ -240,7 +242,7 @@
     pureGroup.add(pureLower);
     pureGroup.add(pureUpper);
 
-    const pureBanner = APP.createLabelSign("KUPRUM TULEN (Cu)", "Lapisan Mudah Menggelongsor", { width: 2.35, height: 0.64, borderColor: "#fb923c" });
+    const pureBanner = APP.createLabelSign("KUPRUM TULEN / PURE COPPER (Cu)", "Mudah Menggelongsor / Slides Easily", { width: 2.35, height: 0.64, borderColor: "#fb923c" });
     pureBanner.mesh.position.set(0, 1.84, 0);
     pureGroup.add(pureBanner.mesh);
 
@@ -278,7 +280,7 @@
     alloyGroup.add(alloyLower);
     alloyGroup.add(alloyUpper);
 
-    const alloyBanner = APP.createLabelSign("ALOI GANGSA (Cu + Sn)", "Atom Sn Halang Gelongsor!", { width: 2.45, height: 0.64, borderColor: "#facc15" });
+    const alloyBanner = APP.createLabelSign("ALOI GANGSA / BRONZE (Cu + Sn)", "Atom Sn Halang / Sn Blocks Sliding!", { width: 2.45, height: 0.64, borderColor: "#facc15" });
     alloyBanner.mesh.position.set(0, 1.84, 0);
     alloyGroup.add(alloyBanner.mesh);
 
@@ -305,7 +307,7 @@
   function mountAlloyHardnessLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="ahl3d-shell"><div class="ahl3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="ahl3d-shell"><div class="ahl3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -322,8 +324,8 @@
       threadCut: false,
       feedback: {
         kind: "info",
-        title: "Langkah 1: Lekatkan Bebola Keluli di atas Bongkah Kuprum Tulen",
-        text: "Lekatkan bebola keluli pada permukaan rata bongkah kuprum tulen menggunakan pita selofan."
+        title: 'Langkah 1: Lekatkan Bebola Keluli di atas Bongkah Kuprum Tulen<span class="bi-en">Step 1: Stick the Steel Ball Bearing onto the Pure Copper Block</span>',
+        text: 'Lekatkan bebola keluli pada permukaan rata bongkah kuprum tulen menggunakan pita selofan.<span class="bi-en">Stick the steel ball bearing onto the flat surface of the pure copper block using cellophane tape.</span>'
       }
     };
 
@@ -331,14 +333,14 @@
       <div class="ahl3d-shell">
         <div class="ahl3d-head">
           <div>
-            <span class="ahl3d-pill">Eksperimen Wajib 8.1 • T4 Bab 8 • Simulasi 3D (SP 8.1.2)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kekerasan Aloi Gangsa berbanding Logam Tulen Kuprum</h3>
+            <span class="ahl3d-pill">Eksperimen Wajib 8.1 • T4 Bab 8 • Simulasi 3D (SP 8.1.2) <em class="bi-en-inline">Compulsory Experiment 8.1 • F4 Ch.8</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kekerasan Aloi Gangsa berbanding Logam Tulen Kuprum<span class="bi-en">Hardness of Bronze Alloy Compared to Pure Copper Metal</span></h3>
           </div>
           <div class="ahl3d-cam-bar">
-            <button type="button" class="ahl3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja</button>
-            <button type="button" class="ahl3d-cam-btn" data-cam="ruler">📏 Zum Pembaris (50 cm)</button>
-            <button type="button" class="ahl3d-cam-btn" data-cam="topDent">🔍 Zum Atas (Ukur Lekuk)</button>
-            <button type="button" class="ahl3d-cam-btn" data-cam="atoms">⚛️ Model Atom 3D</button>
+            <button type="button" class="ahl3d-cam-btn active" data-cam="overview">🔬 Pandangan Meja <em class="bi-en-inline">Bench View</em></button>
+            <button type="button" class="ahl3d-cam-btn" data-cam="ruler">📏 Zum Pembaris <em class="bi-en-inline">Zoom Ruler</em> (50 cm)</button>
+            <button type="button" class="ahl3d-cam-btn" data-cam="topDent">🔍 Zum Atas (Ukur Lekuk) <em class="bi-en-inline">Top Zoom (Measure Dent)</em></button>
+            <button type="button" class="ahl3d-cam-btn" data-cam="atoms">⚛️ Model Atom 3D <em class="bi-en-inline">3D Atomic Model</em></button>
           </div>
         </div>
 
@@ -346,10 +348,10 @@
           <div class="ahl3d-stage" id="ahl3dStage">
             <div class="ahl3d-badge-left" id="ahl3dLeftBadge"></div>
             <div class="ahl3d-hud">
-              <div style="font-size:0.62rem;color:#fed7aa;font-weight:800;" id="ahl3dHudK">EKSPERIMEN KEKERASAN</div>
+              <div style="font-size:0.62rem;color:#fed7aa;font-weight:800;" id="ahl3dHudK">EKSPERIMEN KEKERASAN / HARDNESS EXPERIMENT</div>
               <div id="ahl3dHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.86rem;font-weight:800;color:#f8fafc;">h = 50.0 cm • 1 kg</div>
             </div>
-            <div class="ahl3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Jatuhkan pemberat 1 kg dari ketinggian 50.0 cm (3 ulangan Kuprum &amp; 3 ulangan Gangsa)</div>
+            <div class="ahl3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Jatuhkan pemberat 1 kg dari ketinggian 50.0 cm (3 ulangan Kuprum &amp; 3 ulangan Gangsa)<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • Drop the 1 kg weight from 50.0 cm height (3 trials Copper &amp; 3 trials Bronze)</span></div>
           </div>
 
           <div class="ahl3d-panel">
@@ -357,8 +359,8 @@
             <div id="ahl3dFeedback"></div>
             <div class="ahl3d-card" id="ahl3dActionCard"></div>
             <div class="ahl3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.75rem;color:#cbd5e1;">Set semula eksperimen</span>
-              <button type="button" id="ahl3dResetBtn" class="ahl3d-btn ahl3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.75rem;color:#cbd5e1;">Set semula eksperimen<span class="bi-en">Reset experiment</span></span>
+              <button type="button" id="ahl3dResetBtn" class="ahl3d-btn ahl3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -457,11 +459,11 @@
     vertRuler.group.position.set(1.72, ballTopY + dropSpanWorld, 0.0);
     rigGroup.add(vertRuler.group);
 
-    const heightBadge = APP.createLabelSign("TINGGI = 50.0 cm", "Pemboleh Ubah Malar", { width: 1.24, height: 0.38, borderColor: "#38bdf8" });
+    const heightBadge = APP.createLabelSign("TINGGI / HEIGHT = 50.0 cm", "Pemalar / Constant", { width: 1.24, height: 0.38, borderColor: "#38bdf8" });
     heightBadge.mesh.position.set(2.55, ballTopY + dropSpanWorld * 0.52, 0.05);
     rigGroup.add(heightBadge.mesh);
 
-    const weightBadge = APP.createLabelSign("Pemberat 1 kg", "Jatuh Bebas 50 cm", { width: 1.24, height: 0.36, borderColor: "#f59e0b" });
+    const weightBadge = APP.createLabelSign("Pemberat 1 kg / 1 kg Weight", "Jatuh Bebas / Free Fall 50 cm", { width: 1.24, height: 0.36, borderColor: "#f59e0b" });
     weightBadge.mesh.position.set(-1.55, weightHangY - 0.18, 0.10);
     rigGroup.add(weightBadge.mesh);
 
@@ -560,8 +562,8 @@
 
       state.feedback = {
         kind: "info",
-        title: "Langkah 1: Lekatkan Bebola Keluli di atas Bongkah Kuprum Tulen",
-        text: "Klik Langkah 1 untuk melekatkan bebola keluli dengan pita selofan di atas permukaan bongkah kuprum tulen."
+        title: 'Langkah 1: Lekatkan Bebola Keluli di atas Bongkah Kuprum Tulen<span class="bi-en">Step 1: Stick the Steel Ball Bearing onto the Pure Copper Block</span>',
+        text: 'Klik Langkah 1 untuk melekatkan bebola keluli dengan pita selofan di atas permukaan bongkah kuprum tulen.<span class="bi-en">Click Step 1 to stick the steel ball bearing with cellophane tape onto the surface of the pure copper block.</span>'
       };
       renderUI();
     }
@@ -575,8 +577,8 @@
       setCameraPreset("overview");
       state.feedback = {
         kind: "success",
-        title: "Langkah 1 Selesai: Bebola Keluli Dilekatkan pada Kuprum Tulen!",
-        text: "Teruskan ke Langkah 2 untuk menggantung pemberat berslot 1 kg tepat 50.0 cm di atas bebola keluli."
+        title: 'Langkah 1 Selesai: Bebola Keluli Dilekatkan pada Kuprum Tulen!<span class="bi-en">Step 1 Complete: Steel Ball Bearing Attached to Pure Copper!</span>',
+        text: 'Teruskan ke Langkah 2 untuk menggantung pemberat berslot 1 kg tepat 50.0 cm di atas bebola keluli.<span class="bi-en">Proceed to Step 2 to hang the 1 kg slotted weight exactly 50.0 cm above the steel ball bearing.</span>'
       };
       renderUI();
     }
@@ -593,8 +595,8 @@
       setCameraPreset("ruler");
       state.feedback = {
         kind: "success",
-        title: "Langkah 2 Selesai: Pemberat 1 kg Digantung Tepat 50.0 cm!",
-        text: "Semak ketinggian 50.0 cm pada pembaris, kemudian klik 'Potong Benang / Jatuhkan Pemberat' untuk merekodkan 3 ulangan pada Kuprum Tulen."
+        title: 'Langkah 2 Selesai: Pemberat 1 kg Digantung Tepat 50.0 cm!<span class="bi-en">Step 2 Complete: 1 kg Weight Hung at Exactly 50.0 cm!</span>',
+        text: 'Semak ketinggian 50.0 cm pada pembaris, kemudian klik \'Potong Benang / Jatuhkan Pemberat\' untuk merekodkan 3 ulangan pada Kuprum Tulen.<span class="bi-en">Check the 50.0 cm height on the ruler, then click \'Cut Thread / Drop Weight\' to record 3 trials on Pure Copper.</span>'
       };
       renderUI();
     }
@@ -617,8 +619,8 @@
       const m = MATERIALS[state.activeMaterial];
       state.feedback = {
         kind: "warn",
-        title: `Memotong Benang — Pemberat 1 kg Jatuh (${m.short}, Ujian ${trials.length + 1}/3)...`,
-        text: "Pemberat 1 kg jatuh bebas dari ketinggian 50.0 cm dan menghentam bebola keluli menghasilkan lekuk."
+        title: `Memotong Benang — Pemberat 1 kg Jatuh (${m.shortHtml}, Ujian ${trials.length + 1}/3)...<span class="bi-en">Cutting Thread — 1 kg Weight Dropping (${m.short}, Trial ${trials.length + 1}/3)...</span>`,
+        text: 'Pemberat 1 kg jatuh bebas dari ketinggian 50.0 cm dan menghentam bebola keluli menghasilkan lekuk.<span class="bi-en">The 1 kg weight falls freely from a height of 50.0 cm and hits the steel ball bearing, forming a dent.</span>'
       };
       renderUI();
     }
@@ -638,8 +640,8 @@
       setCameraPreset("ruler");
       state.feedback = {
         kind: "info",
-        title: "Langkah 4: Bongkah Aloi Gangsa (90% Cu + 10% Sn) Sedia Diuji!",
-        text: "Pemberat 1 kg digantung pada ketinggian yang tepat sama (50.0 cm). Jatuhkan pemberat untuk 3 ulangan pada Aloi Gangsa."
+        title: 'Langkah 4: Bongkah Aloi Gangsa (90% Cu + 10% Sn) Sedia Diuji!<span class="bi-en">Step 4: Bronze Alloy Block (90% Cu + 10% Sn) Ready for Testing!</span>',
+        text: 'Pemberat 1 kg digantung pada ketinggian yang tepat sama (50.0 cm). Jatuhkan pemberat untuk 3 ulangan pada Aloi Gangsa.<span class="bi-en">The 1 kg weight is hung at the exact same height (50.0 cm). Drop the weight for 3 trials on the Bronze Alloy.</span>'
       };
       renderUI();
     }
@@ -653,8 +655,8 @@
         setCameraPreset("atoms");
         state.feedback = {
           kind: "success",
-          title: "Langkah 5: Model Susunan Atom 3D — Kuprum Tulen vs Aloi Gangsa!",
-          text: "Perhatikan lapisan atom Kuprum Tulen (kiri) mudah menggelongsor, manakala atom asing Stanum (kelabu besar) dalam Aloi Gangsa (kanan) mengganggu susunan teratur dan menghalang lapisan atom daripada menggelongsor!"
+          title: 'Langkah 5: Model Susunan Atom 3D — Kuprum Tulen vs Aloi Gangsa!<span class="bi-en">Step 5: 3D Atomic Arrangement Model — Pure Copper vs Bronze Alloy!</span>',
+          text: 'Perhatikan lapisan atom Kuprum Tulen (kiri) mudah menggelongsor, manakala atom asing Stanum (kelabu besar) dalam Aloi Gangsa (kanan) mengganggu susunan teratur dan menghalang lapisan atom daripada menggelongsor!<span class="bi-en">Observe that layers of Pure Copper atoms (left) slide easily over one another, whereas foreign Tin atoms (large grey) in Bronze Alloy (right) disrupt the orderly arrangement and prevent the layers of atoms from sliding!</span>'
         };
       }
       renderUI();
@@ -669,11 +671,17 @@
       const activeArr = getActiveTrials();
 
       leftBadge.innerHTML = `
-        <div style="font-weight:800;color:#f8fafc;">${state.showAtoms ? "⚛️ Model Susunan Atom 3D" : activeM.name}</div>
-        <div style="font-size:0.67rem;color:#fed7aa;">${state.showAtoms ? "Kuprum Tulen (Cu) vs Aloi Gangsa (Cu + Sn)" : activeM.composition}</div>
+        <div style="font-weight:800;color:#f8fafc;">${state.showAtoms ? '⚛️ Model Susunan Atom 3D<span class="bi-en">3D Atomic Arrangement Model</span>' : activeM.name}</div>
+        <div style="font-size:0.67rem;color:#fed7aa;">${state.showAtoms ? 'Kuprum Tulen (Cu) vs Aloi Gangsa (Cu + Sn)<span class="bi-en">Pure Copper (Cu) vs Bronze Alloy (Cu + Sn)</span>' : activeM.composition}</div>
       `;
 
-      const tagNames = ["L1: Bebola", "L2: 50 cm", "L3: Kuprum", "L4: Gangsa", "L5: Atom 3D"];
+      const tagNames = [
+        'L1: Bebola <em class="bi-en-inline">Ball</em>',
+        'L2: 50 cm',
+        'L3: Kuprum <em class="bi-en-inline">Copper</em>',
+        'L4: Gangsa <em class="bi-en-inline">Bronze</em>',
+        'L5: Atom 3D <em class="bi-en-inline">3D Atoms</em>'
+      ];
       stepTags.innerHTML = tagNames.map((nm, idx) => {
         const n = idx + 1;
         const done = (n === 1 && state.step >= 1) || (n === 2 && state.step >= 2) || (n === 3 && cuN === 3) || (n === 4 && brN === 3) || (n === 5 && state.step >= 5);
@@ -699,39 +707,39 @@
       const canDropBronze = state.activeMaterial === "bronze" && brN < 3;
 
       actionCard.innerHTML = `
-        <h4>Prosedur 5 Langkah KSSM (Eksperimen 8.1)</h4>
+        <h4>Prosedur 5 Langkah KSSM (Eksperimen 8.1)<span class="bi-en">5-Step KSSM Procedure (Experiment 8.1)</span></h4>
         <div class="ahl3d-btn-stack">
           <button type="button" id="ahl3dBtn1" class="ahl3d-btn ${state.step >= 1 ? "ahl3d-btn-primary" : "ahl3d-btn-blue"}" ${busy || state.step !== 0 ? "disabled" : ""}>
-            ${state.step >= 1 ? "✅" : "1️⃣"} Langkah 1: Lekat Bebola Keluli pada Kuprum Tulen
+            ${state.step >= 1 ? "✅" : "1️⃣"} Langkah 1: Lekat Bebola Keluli pada Kuprum Tulen <em class="bi-en-inline">Step 1: Stick Steel Ball on Pure Copper</em>
           </button>
           <button type="button" id="ahl3dBtn2" class="ahl3d-btn ${state.step >= 2 ? "ahl3d-btn-primary" : "ahl3d-btn-blue"}" ${busy || state.step !== 1 ? "disabled" : ""}>
-            ${state.step >= 2 ? "✅" : "2️⃣"} Langkah 2: Gantung Pemberat 1 kg (Tinggi 50.0 cm)
+            ${state.step >= 2 ? "✅" : "2️⃣"} Langkah 2: Gantung Pemberat 1 kg (Tinggi 50.0 cm) <em class="bi-en-inline">Step 2: Hang 1 kg Weight (50.0 cm)</em>
           </button>
           ${canDropCu ? `
             <button type="button" id="ahl3dDropBtn" class="ahl3d-btn ahl3d-btn-drop" ${busy ? "disabled" : ""}>
-              ✂️ Langkah 3: Potong Benang / Jatuhkan Pemberat — Kuprum (Ujian ${cuN + 1}/3)
+              ✂️ Langkah 3: Potong Benang / Jatuhkan Pemberat — Kuprum (Ujian ${cuN + 1}/3) <em class="bi-en-inline">Cut Thread / Drop Weight — Copper (Trial ${cuN + 1}/3)</em>
             </button>
           ` : ""}
           ${canSwitchBronze ? `
             <button type="button" id="ahl3dBronzeBtn" class="ahl3d-btn ahl3d-btn-amber" ${busy ? "disabled" : ""}>
-              🥉 Langkah 4: Tukar ke Bongkah Aloi Gangsa (Tinggi 50.0 cm)
+              🥉 Langkah 4: Tukar ke Bongkah Aloi Gangsa (50.0 cm) <em class="bi-en-inline">Step 4: Switch to Bronze Alloy Block</em>
             </button>
           ` : ""}
           ${canDropBronze ? `
             <button type="button" id="ahl3dDropBtn" class="ahl3d-btn ahl3d-btn-drop" ${busy ? "disabled" : ""}>
-              ✂️ Langkah 4: Potong Benang / Jatuhkan Pemberat — Gangsa (Ujian ${brN + 1}/3)
+              ✂️ Langkah 4: Potong Benang / Jatuhkan Pemberat — Gangsa (Ujian ${brN + 1}/3) <em class="bi-en-inline">Cut Thread / Drop Weight — Bronze (Trial ${brN + 1}/3)</em>
             </button>
           ` : ""}
           <button type="button" id="ahl3dAtomBtn" class="ahl3d-btn ${state.showAtoms ? "ahl3d-btn-primary" : "ahl3d-btn-purple"}" ${busy || brN < 3 ? "disabled" : ""}>
-            ${state.showAtoms ? "🔬 Kembali ke Radas Eksperimen 3D" : "⚛️ Langkah 5: Buka Model Lapisan Atom 3D (Cu vs Gangsa)"}
+            ${state.showAtoms ? '🔬 Kembali ke Radas Eksperimen 3D <em class="bi-en-inline">Back to 3D Apparatus</em>' : '⚛️ Langkah 5: Model Lapisan Atom 3D (Cu vs Gangsa) <em class="bi-en-inline">Step 5: 3D Atomic Layer Model</em>'}
           </button>
         </div>
         ${state.step >= 2 ? `
-          <div style="margin-top:9px;font-size:0.71rem;color:#94a3b8;font-weight:700;">Rekod 3 Ulangan Semasa (${activeM.short}):</div>
+          <div style="margin-top:9px;font-size:0.71rem;color:#94a3b8;font-weight:700;">Rekod 3 Ulangan Semasa (${activeM.shortHtml}):<span class="bi-en">Current 3 Trials Record:</span></div>
           <div class="ahl3d-trials-row">
             ${[0, 1, 2].map((i) => `
               <div class="ahl3d-trial-chip ${activeArr[i] ? "done" : ""}">
-                <div>Ujian ${i + 1}</div>
+                <div>Ujian ${i + 1} <em class="bi-en-inline">Trial ${i + 1}</em></div>
                 <strong style="font-family:'JetBrains Mono',monospace;">${activeArr[i] ? activeArr[i].toFixed(1) + " mm" : "—"}</strong>
               </div>
             `).join("")}
@@ -752,45 +760,47 @@
         const brAvg = brN === 3 ? MATERIALS.bronze.avg.toFixed(2) + " mm" : "—";
         summarySlot.innerHTML = `
           <div class="ahl3d-summary">
-            <strong style="color:#6ee7b7;font-size:0.94rem;">📋 Jadual Keputusan &amp; Rumusan Kekerasan Aloi (Eksperimen 8.1 • SP 8.1.2)</strong>
+            <strong style="color:#6ee7b7;font-size:0.94rem;">📋 Jadual Keputusan &amp; Rumusan Kekerasan Aloi (Eksperimen 8.1 • SP 8.1.2)<span class="bi-en">Results Table &amp; Summary of Alloy Hardness (Experiment 8.1 • SP 8.1.2)</span></strong>
             <table class="ahl3d-table">
               <thead>
                 <tr>
-                  <th>Jenis Bongkah Logam</th>
-                  <th>Ujian 1 (mm)</th>
-                  <th>Ujian 2 (mm)</th>
-                  <th>Ujian 3 (mm)</th>
-                  <th>Diameter Purata Lekuk (mm)</th>
-                  <th>Inferens Kekerasan</th>
+                  <th>Jenis Bongkah Logam<span class="bi-en">Type of Metal Block</span></th>
+                  <th>Ujian 1 (mm)<span class="bi-en">Trial 1</span></th>
+                  <th>Ujian 2 (mm)<span class="bi-en">Trial 2</span></th>
+                  <th>Ujian 3 (mm)<span class="bi-en">Trial 3</span></th>
+                  <th>Diameter Purata Lekuk (mm)<span class="bi-en">Average Diameter of Dent</span></th>
+                  <th>Inferens Kekerasan<span class="bi-en">Hardness Inference</span></th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Kuprum Tulen (Logam Tulen)</strong></td>
+                  <td><strong>Kuprum Tulen (Logam Tulen)<span class="bi-en">Pure Copper (Pure Metal)</span></strong></td>
                   <td>${state.copperTrials[0] ? state.copperTrials[0].toFixed(1) : "—"}</td>
                   <td>${state.copperTrials[1] ? state.copperTrials[1].toFixed(1) : "—"}</td>
                   <td>${state.copperTrials[2] ? state.copperTrials[2].toFixed(1) : "—"}</td>
                   <td><strong style="color:#fb923c;">${cuAvg}</strong></td>
-                  <td>${cuN === 3 ? MATERIALS.copper.hardness : "<em>Sedang diuji</em>"}</td>
+                  <td>${cuN === 3 ? MATERIALS.copper.hardness : 'Sedang diuji<span class="bi-en">Testing in progress</span>'}</td>
                 </tr>
                 <tr>
-                  <td><strong>Aloi Gangsa (90% Cu + 10% Sn)</strong></td>
+                  <td><strong>Aloi Gangsa (90% Cu + 10% Sn)<span class="bi-en">Bronze Alloy (90% Cu + 10% Sn)</span></strong></td>
                   <td>${state.bronzeTrials[0] ? state.bronzeTrials[0].toFixed(1) : "—"}</td>
                   <td>${state.bronzeTrials[1] ? state.bronzeTrials[1].toFixed(1) : "—"}</td>
                   <td>${state.bronzeTrials[2] ? state.bronzeTrials[2].toFixed(1) : "—"}</td>
                   <td><strong style="color:#6ee7b7;">${brAvg}</strong></td>
-                  <td>${brN === 3 ? MATERIALS.bronze.hardness : "<em>Belum lengkap</em>"}</td>
+                  <td>${brN === 3 ? MATERIALS.bronze.hardness : 'Belum lengkap<span class="bi-en">Incomplete</span>'}</td>
                 </tr>
               </tbody>
             </table>
             <div class="ahl3d-atom-legend">
               <div class="ahl3d-atom-box" style="border-color:rgba(251,146,60,0.5);">
-                <strong style="color:#fdba74;">🟠 Logam Tulen (Kuprum, Cu)</strong><br/>
+                <strong style="color:#fdba74;">🟠 Logam Tulen (Kuprum, Cu) <em class="bi-en-inline">Pure Metal (Copper, Cu)</em></strong><br/>
                 Terdiri daripada atom kuprum yang <strong>sama saiz</strong> dan tersusun secara teratur dalam lapisan. Apabila daya dikenakan, <strong>lapisan atom mudah menggelongsor</strong> di atas satu sama lain → logam tulen lebih lembut &amp; membentuk lekuk lebih besar (~3.80 mm).
+                <span class="bi-en">Consists of copper atoms of the <strong>same size</strong> arranged in orderly layers. When a force is applied, the <strong>layers of atoms slide easily</strong> over one another → pure metal is softer &amp; forms a larger dent (~3.80 mm).</span>
               </div>
               <div class="ahl3d-atom-box" style="border-color:rgba(250,204,21,0.5);">
-                <strong style="color:#fde047;">🟡 Aloi Gangsa (Cu + Stanum, Sn)</strong><br/>
+                <strong style="color:#fde047;">🟡 Aloi Gangsa (Cu + Stanum, Sn) <em class="bi-en-inline">Bronze Alloy (Cu + Tin, Sn)</em></strong><br/>
                 Kehadiran <strong>atom asing stanum (Sn) yang berlainan saiz</strong> mengganggu susunan teratur atom kuprum dan <strong>menghalang lapisan atom daripada menggelongsor</strong> apabila dikenakan daya → aloi gangsa lebih keras &amp; membentuk lekuk lebih kecil (~2.40 mm).
+                <span class="bi-en">The presence of <strong>foreign tin (Sn) atoms of different sizes</strong> disrupts the orderly arrangement of copper atoms and <strong>prevents the layers of atoms from sliding</strong> when a force is applied → bronze alloy is harder &amp; forms a smaller dent (~2.40 mm).</span>
               </div>
             </div>
           </div>
@@ -830,7 +840,7 @@
           threadUpper.position.y = clampWorldY - (threadLen * threadUpper.scale.y) / 2;
           weight1kg.group.position.y = weightHangY - (weightHangY - weightLandY) * easeIn;
           state.weightHeightCm = 50.0 * (1 - easeIn);
-          hudK.textContent = "JATUH BEBAS (1 kg)";
+          hudK.textContent = "JATUH BEBAS / FREE FALL (1 kg)";
           hudV.textContent = `h = ${state.weightHeightCm.toFixed(1)} cm`;
         } else if (p < 0.65) {
           // Hentaman & lantunan mikro + lekuk terbentuk!
@@ -840,8 +850,8 @@
           state.weightHeightCm = 0;
           const previewArr = arr.concat([m.trials[trialIdx]]);
           metalBlock.setDents(previewArr);
-          hudK.textContent = "HENTAMAN BEBOLA!";
-          hudV.textContent = `Lekuk = ${m.trials[trialIdx].toFixed(1)} mm`;
+          hudK.textContent = "HENTAMAN BEBOLA! / BALL IMPACT!";
+          hudV.textContent = `Lekuk / Dent = ${m.trials[trialIdx].toFixed(1)} mm`;
         } else {
           // Alihkan pemberat & bebola ke tepi seketika supaya lekuk jelas semasa Zum Atas
           const k = (p - 0.65) / 0.35;
@@ -861,21 +871,21 @@
               state.step = 3;
               state.feedback = {
                 kind: "success",
-                title: `3 Ulangan Kuprum Tulen Selesai! Purata Diameter Lekuk = ${MATERIALS.copper.avg.toFixed(2)} mm`,
-                text: "Lihat 3 lekuk besar pada permukaan kuprum tulen dalam Zum Atas. Teruskan ke Langkah 4 untuk menukar kepada Bongkah Aloi Gangsa."
+                title: `3 Ulangan Kuprum Tulen Selesai! Purata Diameter Lekuk = ${MATERIALS.copper.avg.toFixed(2)} mm<span class="bi-en">3 Pure Copper Trials Complete! Average Dent Diameter = ${MATERIALS.copper.avg.toFixed(2)} mm</span>`,
+                text: 'Lihat 3 lekuk besar pada permukaan kuprum tulen dalam Zum Atas. Teruskan ke Langkah 4 untuk menukar kepada Bongkah Aloi Gangsa.<span class="bi-en">Observe the 3 large dents on the pure copper surface in Top Zoom. Proceed to Step 4 to switch to the Bronze Alloy Block.</span>'
               };
             } else if (state.activeMaterial === "bronze" && arr.length === 3) {
               state.step = 4;
               state.feedback = {
                 kind: "success",
-                title: `3 Ulangan Aloi Gangsa Selesai! Purata Diameter Lekuk = ${MATERIALS.bronze.avg.toFixed(2)} mm`,
-                text: "Diameter lekuk Aloi Gangsa (2.40 mm) jauh lebih kecil daripada Kuprum Tulen (3.80 mm) — membuktikan aloi lebih keras! Klik Langkah 5 untuk melihat Model Susunan Atom 3D."
+                title: `3 Ulangan Aloi Gangsa Selesai! Purata Diameter Lekuk = ${MATERIALS.bronze.avg.toFixed(2)} mm<span class="bi-en">3 Bronze Alloy Trials Complete! Average Dent Diameter = ${MATERIALS.bronze.avg.toFixed(2)} mm</span>`,
+                text: 'Diameter lekuk Aloi Gangsa (2.40 mm) jauh lebih kecil daripada Kuprum Tulen (3.80 mm) — membuktikan aloi lebih keras! Klik Langkah 5 untuk melihat Model Susunan Atom 3D.<span class="bi-en">The dent diameter of Bronze Alloy (2.40 mm) is much smaller than Pure Copper (3.80 mm) — proving alloy is harder! Click Step 5 to view the 3D Atomic Arrangement Model.</span>'
               };
             } else {
               state.feedback = {
                 kind: "success",
-                title: `Ujian ${arr.length}/3 (${m.short}): Diameter Lekuk = ${recorded.toFixed(1)} mm`,
-                text: `Lekuk diukur melalui Zum Atas. Klik butang Potong Benang sekali lagi untuk Ujian ${arr.length + 1}/3 di kedudukan baharu pada bongkah.`
+                title: `Ujian ${arr.length}/3 (${m.shortHtml}): Diameter Lekuk = ${recorded.toFixed(1)} mm<span class="bi-en">Trial ${arr.length}/3 (${m.short}): Dent Diameter = ${recorded.toFixed(1)} mm</span>`,
+                text: `Lekuk diukur melalui Zum Atas. Klik butang Potong Benang sekali lagi untuk Ujian ${arr.length + 1}/3 di kedudukan baharu pada bongkah.<span class="bi-en">Dent measured via Top Zoom. Click the Cut Thread button again for Trial ${arr.length + 1}/3 at a new position on the block.</span>`
               };
             }
             renderUI();
@@ -883,8 +893,8 @@
         }
       } else {
         if (state.showAtoms) {
-          hudK.textContent = "MODEL LAPISAN ATOM 3D";
-          hudV.textContent = "Cu (Lapisan Gelongsor) vs Gangsa";
+          hudK.textContent = "MODEL LAPISAN ATOM 3D / 3D ATOMIC LAYER MODEL";
+          hudV.textContent = "Cu (Gelongsor / Slides) vs Gangsa / Bronze";
         } else {
           hudK.textContent = MATERIALS[state.activeMaterial].short.toUpperCase();
           hudV.textContent = `h = ${state.weightHeightCm.toFixed(1)} cm • 1 kg`;

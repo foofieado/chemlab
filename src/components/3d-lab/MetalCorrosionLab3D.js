@@ -75,7 +75,7 @@
   function mountMetalCorrosionLab3D(container) {
     if (!container) return () => {};
     if (!THREE || !APP) {
-      container.innerHTML = `<div class="mcr3d-shell"><div class="mcr3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.</div></div>`;
+      container.innerHTML = `<div class="mcr3d-shell"><div class="mcr3d-alert warn">Enjin 3D (Three.js) atau ApparatusLibrary tidak ditemui.<span class="bi-en">3D engine (Three.js) or ApparatusLibrary not found.</span></div></div>`;
       return () => {};
     }
     injectStyles();
@@ -92,8 +92,8 @@
       hours: 0, // 0 -> 48 jam
       feedback: {
         kind: "info",
-        title: "Langkah 1: Gosok Paku Besi (Fe) & Jalur Kuprum (Cu)",
-        text: "Gosok paku besi dan jalur kuprum dengan kertas pasir sehingga permukaan berkilat (menyingkirkan lapisan oksida), lalu masukkan ke dalam Tabung Uji A dan Tabung Uji B."
+        title: `Langkah 1: Gosok Paku Besi (Fe) &amp; Jalur Kuprum (Cu) <em class="bi-en-inline">Step 1: Clean Iron Nail (Fe) &amp; Copper Strip (Cu)</em>`,
+        text: `Gosok paku besi dan jalur kuprum dengan kertas pasir sehingga permukaan berkilat (menyingkirkan lapisan oksida), lalu masukkan ke dalam Tabung Uji A dan Tabung Uji B.<span class="bi-en">Rub the iron nail and copper strip with sandpaper until shiny (to remove the oxide layer), then place them into Test Tube A and Test Tube B.</span>`
       }
     };
 
@@ -101,13 +101,13 @@
       <div class="mcr3d-shell">
         <div class="mcr3d-head">
           <div>
-            <span class="mcr3d-pill">Amali Wajib T5 Bab 1 • Simulasi 3D (SP 9.6.1 • Eksperimen 1D)</span>
-            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kakisan Logam pada Kuprum dan Besi (Agar-agar Penunjuk)</h3>
+            <span class="mcr3d-pill">Amali Wajib T5 Bab 1 • Simulasi 3D (SP 9.6.1 • Eksperimen 1D) <em class="bi-en-inline">Compulsory Practical F5 Ch.1 • Experiment 1D</em></span>
+            <h3 style="margin:6px 0 0 0;font-size:1.05rem;color:#f8fafc;">Kakisan Logam pada Kuprum dan Besi (Agar-agar Penunjuk)<span class="bi-en">Corrosion of Metals on Copper and Iron (Indicator Agar)</span></h3>
           </div>
           <div class="mcr3d-cam-bar">
-            <button type="button" class="mcr3d-cam-btn active" data-cam="overview">🔬 Pandangan Penuh</button>
-            <button type="button" class="mcr3d-cam-btn" data-cam="tubeA">🔩 Zum Tabung A (Fe)</button>
-            <button type="button" class="mcr3d-cam-btn" data-cam="tubeB">🟠 Zum Tabung B (Cu)</button>
+            <button type="button" class="mcr3d-cam-btn active" data-cam="overview">🔬 Pandangan Penuh <em class="bi-en-inline">Full View</em></button>
+            <button type="button" class="mcr3d-cam-btn" data-cam="tubeA">🔩 Zum Tabung A (Fe) <em class="bi-en-inline">Zoom Tube A</em></button>
+            <button type="button" class="mcr3d-cam-btn" data-cam="tubeB">🟠 Zum Tabung B (Cu) <em class="bi-en-inline">Zoom Tube B</em></button>
           </div>
         </div>
 
@@ -115,10 +115,10 @@
           <div class="mcr3d-stage" id="mcrStageWrap">
             <div class="mcr3d-badge-left" id="mcrBadgeLeft"></div>
             <div class="mcr3d-hud">
-              <div style="font-size:0.62rem;color:#f9a8d4;font-weight:800;" id="mcrHudK">TEMPOH PEMERHATIAN</div>
-              <div id="mcrHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">0 Jam (Baru Disedia)</div>
+              <div style="font-size:0.62rem;color:#f9a8d4;font-weight:800;" id="mcrHudK">TEMPOH PEMERHATIAN / DURATION</div>
+              <div id="mcrHudV" style="font-family:'JetBrains Mono',monospace;font-size:0.88rem;font-weight:800;color:#f8fafc;">0 Jam / 0 h (Sedia / Ready)</div>
             </div>
-            <div class="mcr3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikut urutan KSSM: Gosok Logam → Tuang Agar-agar Panas (K₃[Fe(CN)₆] + Fenolftalein) → Langkau 48 Jam</div>
+            <div class="mcr3d-hint">🖱️ Seret untuk putar • Skrol/Cubit untuk zum • Ikut urutan KSSM: Gosok Logam → Tuang Agar-agar Panas (K₃[Fe(CN)₆] + Fenolftalein) → Langkau 48 Jam<span class="bi-en">Drag to rotate • Scroll/Pinch to zoom • Follow KSSM sequence: Clean Metals → Pour Hot Agar (K₃[Fe(CN)₆] + Phenolphthalein) → Skip 48 Hours</span></div>
           </div>
 
           <div class="mcr3d-panel">
@@ -126,8 +126,8 @@
             <div id="mcrFeedbackSlot"></div>
             <div class="mcr3d-card" id="mcrActionCard"></div>
             <div class="mcr3d-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <span style="font-size:0.76rem;color:#cbd5e1;">Ulang semula eksperimen kakisan logam</span>
-              <button type="button" id="mcrResetBtn" class="mcr3d-btn mcr3d-btn-ghost">🔄 Set Semula</button>
+              <span style="font-size:0.76rem;color:#cbd5e1;">Ulang semula eksperimen kakisan logam<span class="bi-en">Restart metal corrosion experiment</span></span>
+              <button type="button" id="mcrResetBtn" class="mcr3d-btn mcr3d-btn-ghost">🔄 Set Semula <em class="bi-en-inline">Reset</em></button>
             </div>
           </div>
         </div>
@@ -274,7 +274,7 @@
     const tubeA = createUprightTubeRig("TabungA_Fe", -1.05);
     const tubeB = createUprightTubeRig("TabungB_Cu", 0.45);
 
-    const lblA = APP.createLabelSign("Tabung Uji A", "Paku Besi (Fe)", {
+    const lblA = APP.createLabelSign("Tabung Uji A / Test Tube A", "Paku Besi / Iron Nail (Fe)", {
       width: 1.24,
       height: 0.40,
       borderColor: "#38bdf8"
@@ -282,7 +282,7 @@
     lblA.mesh.position.set(-1.05, 3.36, 0.0);
     scene.add(lblA.mesh);
 
-    const lblB = APP.createLabelSign("Tabung Uji B", "Jalur Kuprum (Cu)", {
+    const lblB = APP.createLabelSign("Tabung Uji B / Test Tube B", "Jalur Kuprum / Copper Strip (Cu)", {
       width: 1.24,
       height: 0.40,
       borderColor: "#fb923c"
@@ -402,7 +402,7 @@
 
     // 6. Bikar Agar-agar Panas (guna semula createBeaker) di sebelah kanan (x = 2.15)
     const BEAKER_HOME = new THREE.Vector3(2.15, 0.0, 0.15);
-    const agarBeaker = APP.createBeaker("Agar-agar", "K₃[Fe(CN)₆]+Feno", 0xfef08a);
+    const agarBeaker = APP.createBeaker("Agar-agar / Agar", "K₃[Fe(CN)₆]+Phen.", 0xfef08a);
     agarBeaker.group.position.copy(BEAKER_HOME);
     agarBeaker.setLiquidState(0.88, new THREE.Color(0xfef9c3), 0.56);
     scene.add(agarBeaker.group);
@@ -415,7 +415,7 @@
     pourStream.visible = false;
     scene.add(pourStream);
 
-    const lblBeaker = APP.createLabelSign("Agar-agar Panas", "K₃[Fe(CN)₆] + Feno", {
+    const lblBeaker = APP.createLabelSign("Agar-agar Panas / Hot Agar", "K₃[Fe(CN)₆] + Feno/Phen.", {
       width: 1.28,
       height: 0.40,
       borderColor: "#facc15"
@@ -424,7 +424,7 @@
     lblBeaker.mesh.rotation.x = -0.36;
     scene.add(lblBeaker.mesh);
 
-    const lblIndicator = APP.createLabelSign("Penunjuk Ion", "Biru: Fe²⁺ | Pink: OH⁻", {
+    const lblIndicator = APP.createLabelSign("Penunjuk Ion / Ion Indicators", "Biru/Blue: Fe²⁺ | Pink: OH⁻", {
       width: 1.38,
       height: 0.40,
       borderColor: "#f472b6"
@@ -484,8 +484,8 @@
       state.hours = 0;
       state.feedback = {
         kind: "info",
-        title: "Langkah 1: Gosok Paku Besi (Fe) & Jalur Kuprum (Cu)",
-        text: "Gosok paku besi dan jalur kuprum dengan kertas pasir sehingga berkilat, kemudian masukkan ke dalam Tabung Uji A (Fe) dan Tabung Uji B (Cu)."
+        title: `Langkah 1: Gosok Paku Besi (Fe) &amp; Jalur Kuprum (Cu) <em class="bi-en-inline">Step 1: Clean Iron Nail (Fe) &amp; Copper Strip (Cu)</em>`,
+        text: `Gosok paku besi dan jalur kuprum dengan kertas pasir sehingga berkilat, kemudian masukkan ke dalam Tabung Uji A (Fe) dan Tabung Uji B (Cu).<span class="bi-en">Rub the iron nail and copper strip with sandpaper until shiny, then place them into Test Tube A (Fe) and Test Tube B (Cu).</span>`
       };
 
       // Letak logam baring di atas meja hadapan pada mulanya (berpusat tepat pada x = -1.05 & x = +0.45 supaya kertas pasir menggosok logam)
@@ -512,8 +512,8 @@
       pinkSpots.forEach((m) => { m.visible = false; m.scale.setScalar(0.1); });
       blueSpotMat.opacity = 0;
       pinkSpotMat.opacity = 0;
-      lblA.setText("Tabung Uji A", "Paku Besi (Fe)", "#38bdf8");
-      lblB.setText("Tabung Uji B", "Jalur Kuprum (Cu)", "#fb923c");
+      lblA.setText("Tabung Uji A / Test Tube A", "Paku Besi / Iron Nail (Fe)", "#38bdf8");
+      lblB.setText("Tabung Uji B / Test Tube B", "Jalur Kuprum / Copper Strip (Cu)", "#fb923c");
 
       setCameraPreset("overview");
       renderUI();
@@ -526,8 +526,8 @@
       autoHand.pulse(sandpaper, 1.0);
       state.feedback = {
         kind: "info",
-        title: "Menggosok Paku Besi & Jalur Kuprum dengan Kertas Pasir...",
-        text: "Lapisan oksida dan kotoran pada permukaan logam disingkirkan supaya permukaan logam bersih dan berkilat sebelum dimasukkan ke dalam tabung uji."
+        title: `Menggosok Paku Besi &amp; Jalur Kuprum dengan Kertas Pasir... <em class="bi-en-inline">Cleaning Iron Nail &amp; Copper Strip with Sandpaper...</em>`,
+        text: `Lapisan oksida dan kotoran pada permukaan logam disingkirkan supaya permukaan logam bersih dan berkilat sebelum dimasukkan ke dalam tabung uji.<span class="bi-en">The oxide layer and impurities on the metal surfaces are removed so the metals are clean and shiny before placing them into the test tubes.</span>`
       };
       renderUI();
     }
@@ -538,8 +538,8 @@
       autoHand.pulse(agarBeaker.group, 1.05);
       state.feedback = {
         kind: "info",
-        title: "Menuang Larutan Agar-agar Panas (K₃[Fe(CN)₆] + Fenolftalein)...",
-        text: "Agar-agar panas mengandungi dua penunjuk kimia dituang ke dalam Tabung Uji A (Fe) dan Tabung Uji B (Cu) sehingga menutupi logam sepenuhnya."
+        title: `Menuang Larutan Agar-agar Panas (K₃[Fe(CN)₆] + Fenolftalein)... <em class="bi-en-inline">Pouring Hot Agar Solution (K₃[Fe(CN)₆] + Phenolphthalein)...</em>`,
+        text: `Agar-agar panas mengandungi dua penunjuk kimia dituang ke dalam Tabung Uji A (Fe) dan Tabung Uji B (Cu) sehingga menutupi logam sepenuhnya.<span class="bi-en">Hot agar containing two chemical indicators is poured into Test Tube A (Fe) and Test Tube B (Cu) until the metals are completely immersed.</span>`
       };
       setCameraPreset("overview");
       renderUI();
@@ -552,8 +552,8 @@
       pinkSpots.forEach((m) => { m.visible = true; });
       state.feedback = {
         kind: "info",
-        title: "Melangkau Masa 48 Jam...",
-        text: "Perhatikan perubahan warna di dalam gel agar-agar bagi Tabung Uji A (Ferum) dan Tabung Uji B (Kuprum) selepas dibiarkan selama 2 hari."
+        title: `Melangkau Masa 48 Jam... <em class="bi-en-inline">Skipping 48 Hours...</em>`,
+        text: `Perhatikan perubahan warna di dalam gel agar-agar bagi Tabung Uji A (Ferum) dan Tabung Uji B (Kuprum) selepas dibiarkan selama 2 hari.<span class="bi-en">Observe the colour changes inside the agar gel for Test Tube A (Iron) and Test Tube B (Copper) after being left aside for 2 days.</span>`
       };
       renderUI();
     }
@@ -561,9 +561,9 @@
     // ======================== UI RENDERING ========================
     function renderUI() {
       const stepsMeta = [
-        { num: 1, label: "1. Gosok & Isi" },
-        { num: 2, label: "2. Tuang Agar-agar" },
-        { num: 3, label: "3. Selepas 48 Jam" }
+        { num: 1, label: `1. Gosok &amp; Isi <em class="bi-en-inline">Clean &amp; Place</em>` },
+        { num: 2, label: `2. Tuang Agar-agar <em class="bi-en-inline">Pour Agar</em>` },
+        { num: 3, label: `3. Selepas 48 Jam <em class="bi-en-inline">After 48 h</em>` }
       ];
       stepTags.innerHTML = stepsMeta
         .map((st) => {
@@ -581,54 +581,54 @@
       `;
 
       badgeLeft.innerHTML = `
-        <div style="font-weight:800;color:#7dd3fc;">Eksperimen 1D (SP 9.6.1)</div>
-        <div style="color:#cbd5e1;margin-top:2px;">Tabung A (Fe): <strong>${state.step < 3 ? "Belum 48 Jam" : "Tompok Biru Tua + Merah Jambu"}</strong></div>
-        <div style="color:#cbd5e1;">Tabung B (Cu): <strong>${state.step < 3 ? "Belum 48 Jam" : "Tiada Perubahan Warna"}</strong></div>
+        <div style="font-weight:800;color:#7dd3fc;">Eksperimen 1D (SP 9.6.1) <em class="bi-en-inline">Exp. 1D</em></div>
+        <div style="color:#cbd5e1;margin-top:2px;">Tabung A <em class="bi-en-inline">Tube A</em> (Fe): <strong>${state.step < 3 ? `Belum 48 Jam <em class="bi-en-inline">Before 48 h</em>` : `Tompok Biru Tua + Merah Jambu <em class="bi-en-inline">Dark Blue + Pink Spots</em>`}</strong></div>
+        <div style="color:#cbd5e1;">Tabung B <em class="bi-en-inline">Tube B</em> (Cu): <strong>${state.step < 3 ? `Belum 48 Jam <em class="bi-en-inline">Before 48 h</em>` : `Tiada Perubahan Warna <em class="bi-en-inline">No Colour Change</em>`}</strong></div>
       `;
 
       if (state.step === 0) {
         actionCard.innerHTML = `
-          <h4>Langkah 1: Gosok Logam &amp; Masukkan ke Tabung Uji</h4>
-          <p>Gosok <strong>paku besi (Fe)</strong> dan <strong>jalur kuprum (Cu)</strong> menggunakan kertas pasir hingga berkilat, kemudian masukkan ke dalam Tabung Uji A dan Tabung Uji B.</p>
+          <h4>Langkah 1: Gosok Logam &amp; Masukkan ke Tabung Uji<span class="bi-en">Step 1: Clean Metals &amp; Place in Test Tubes</span></h4>
+          <p>Gosok <strong>paku besi (Fe)</strong> dan <strong>jalur kuprum (Cu)</strong> menggunakan kertas pasir hingga berkilat, kemudian masukkan ke dalam Tabung Uji A dan Tabung Uji B.<span class="bi-en">Clean the <strong>iron nail (Fe)</strong> and <strong>copper strip (Cu)</strong> with sandpaper until shiny, then place them into Test Tube A and Test Tube B.</span></p>
           <div class="mcr3d-btn-stack">
             <button type="button" id="mcrBtn1" class="mcr3d-btn mcr3d-btn-blue" ${state.polishing ? "disabled" : ""}>
-              ${state.polishing ? "✨ Sedang Menggosok & Memasukkan..." : "✨ Gosok dengan Kertas Pasir & Masukkan ke Tabung A & B"}
+              <span>${state.polishing ? `✨ Sedang Menggosok &amp; Memasukkan...<span class="bi-en">Cleaning &amp; Placing Metals...</span>` : `✨ Gosok dengan Kertas Pasir &amp; Masukkan ke Tabung A &amp; B<span class="bi-en">Clean with Sandpaper &amp; Place into Tubes A &amp; B</span>`}</span>
             </button>
           </div>
         `;
         actionCard.querySelector("#mcrBtn1").addEventListener("click", handleStep1Polish);
       } else if (state.step === 1) {
         actionCard.innerHTML = `
-          <h4>Langkah 2: Tuang Agar-agar Panas Berpenunjuk</h4>
-          <p>Tuang larutan <strong>agar-agar panas</strong> yang mengandungi larutan <strong>kalium heksasianoferat(III), K₃[Fe(CN)₆]</strong> dan <strong>fenolftalein</strong> daripada bikar ke dalam kedua-dua tabung uji.</p>
+          <h4>Langkah 2: Tuang Agar-agar Panas Berpenunjuk<span class="bi-en">Step 2: Pour Hot Agar with Indicators</span></h4>
+          <p>Tuang larutan <strong>agar-agar panas</strong> yang mengandungi larutan <strong>kalium heksasianoferat(III), K₃[Fe(CN)₆]</strong> dan <strong>fenolftalein</strong> daripada bikar ke dalam kedua-dua tabung uji.<span class="bi-en">Pour <strong>hot agar</strong> containing <strong>potassium hexacyanoferrate(III), K₃[Fe(CN)₆]</strong> and <strong>phenolphthalein</strong> from the beaker into both test tubes.</span></p>
           <div class="mcr3d-btn-stack">
             <button type="button" id="mcrBtn2" class="mcr3d-btn mcr3d-btn-amber" ${state.pouring ? "disabled" : ""}>
-              ${state.pouring ? "🫗 Sedang Menuang Agar-agar..." : "🫗 Tuang Agar-agar Panas (K₃[Fe(CN)₆] + Fenolftalein)"}
+              <span>${state.pouring ? `🫗 Sedang Menuang Agar-agar...<span class="bi-en">Pouring Hot Agar...</span>` : `🫗 Tuang Agar-agar Panas (K₃[Fe(CN)₆] + Fenolftalein)<span class="bi-en">Pour Hot Agar (K₃[Fe(CN)₆] + Phenolphthalein)</span>`}</span>
             </button>
           </div>
         `;
         actionCard.querySelector("#mcrBtn2").addEventListener("click", handleStep2PourAgar);
       } else if (state.step === 2) {
         actionCard.innerHTML = `
-          <h4>Langkah 3: Biarkan Selama 48 Jam &amp; Perhatikan</h4>
-          <p>Gel agar-agar telah menyejuk dan memejal (memerangkap warna penunjuk di sekitar permukaan logam). Klik butang di bawah untuk melihat pemerhatian selepas 48 jam!</p>
+          <h4>Langkah 3: Biarkan Selama 48 Jam &amp; Perhatikan<span class="bi-en">Step 3: Leave for 48 Hours &amp; Observe</span></h4>
+          <p>Gel agar-agar telah menyejuk dan memejal (memerangkap warna penunjuk di sekitar permukaan logam). Klik butang di bawah untuk melihat pemerhatian selepas 48 jam!<span class="bi-en">The agar gel has cooled and solidified (trapping the indicator colours around the metal surfaces). Click the button below to observe after 48 hours!</span></p>
           <div class="mcr3d-btn-stack">
             <button type="button" id="mcrBtn3" class="mcr3d-btn mcr3d-btn-pink" ${state.timeSkipping ? "disabled" : ""}>
-              ${state.timeSkipping ? "⏩ Masa Berlalu (0 → 48 Jam)..." : "⏩ Langkau Masa (48 Jam)"}
+              <span>${state.timeSkipping ? `⏩ Masa Berlalu (0 → 48 Jam)...<span class="bi-en">Time Elapsing (0 → 48 Hours)...</span>` : `⏩ Langkau Masa (48 Jam)<span class="bi-en">Skip Time (48 Hours)</span>`}</span>
             </button>
           </div>
         `;
         actionCard.querySelector("#mcrBtn3").addEventListener("click", handleStep3Skip48h);
       } else {
         actionCard.innerHTML = `
-          <h4>✅ Pemerhatian Selepas 48 Jam Lengkap!</h4>
+          <h4>✅ Pemerhatian Selepas 48 Jam Lengkap!<span class="bi-en">Observations After 48 Hours Complete!</span></h4>
           <ul class="mcr3d-obs-list">
-            <li><strong>Tabung Uji A (Paku Besi, Fe):</strong> Banyak <span style="color:#60a5fa;font-weight:800;">tompok biru tua</span> (ion <code>Fe²⁺</code>) dan <span style="color:#f472b6;font-weight:800;">tompok merah jambu</span> (ion <code>OH⁻</code>) → <strong>Besi berkarat (mengalami kakisan)</strong>.</li>
-            <li><strong>Tabung Uji B (Jalur Kuprum, Cu):</strong> <strong>Tiada warna biru tua atau merah jambu</strong> → <strong>Kuprum tidak terkakis</strong> kerana kuprum kurang elektropositif (E° lebih positif daripada Fe).</li>
+            <li><strong>Tabung Uji A (Paku Besi, Fe):</strong> Banyak <span style="color:#60a5fa;font-weight:800;">tompok biru tua</span> (ion <code>Fe²⁺</code>) dan <span style="color:#f472b6;font-weight:800;">tompok merah jambu</span> (ion <code>OH⁻</code>) → <strong>Besi berkarat (mengalami kakisan)</strong>.<span class="bi-en">Test Tube A (Iron Nail, Fe): Many dark blue spots (Fe²⁺ ions) and pink spots (OH⁻ ions) → Iron rusts (undergoes corrosion).</span></li>
+            <li><strong>Tabung Uji B (Jalur Kuprum, Cu):</strong> <strong>Tiada warna biru tua atau merah jambu</strong> → <strong>Kuprum tidak terkakis</strong> kerana kuprum kurang elektropositif (E° lebih positif daripada Fe).<span class="bi-en">Test Tube B (Copper Strip, Cu): No dark blue or pink colouration → Copper does not corrode because copper is less electropositive (E° is more positive than Fe).</span></li>
           </ul>
           <div class="mcr3d-btn-stack">
-            <button type="button" id="mcrZoomA" class="mcr3d-btn mcr3d-btn-blue">🔍 Zum Dekat Tabung A (Tompok Biru &amp; Merah Jambu)</button>
-            <button type="button" id="mcrZoomB" class="mcr3d-btn mcr3d-btn-amber">🔍 Zum Dekat Tabung B (Kuprum Bersih)</button>
+            <button type="button" id="mcrZoomA" class="mcr3d-btn mcr3d-btn-blue"><span>🔍 Zum Dekat Tabung A (Tompok Biru &amp; Merah Jambu)<span class="bi-en">Close-up Tube A (Dark Blue &amp; Pink Spots)</span></span></button>
+            <button type="button" id="mcrZoomB" class="mcr3d-btn mcr3d-btn-amber"><span>🔍 Zum Dekat Tabung B (Kuprum Bersih)<span class="bi-en">Close-up Tube B (Unchanged Copper)</span></span></button>
           </div>
         `;
         actionCard.querySelector("#mcrZoomA").addEventListener("click", () => setCameraPreset("tubeA"));
@@ -638,41 +638,41 @@
       if (state.step >= 3) {
         summarySlot.innerHTML = `
           <div class="mcr3d-summary">
-            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan Kakisan Logam pada Besi dan Kuprum (SP 9.6.1 • Eksperimen 1D)</strong>
+            <strong style="color:#6ee7b7;font-size:0.92rem;">📋 Rumusan Kakisan Logam pada Besi dan Kuprum (SP 9.6.1 • Eksperimen 1D)<span class="bi-en">Summary of Corrosion of Metals on Iron and Copper (SP 9.6.1 • Experiment 1D)</span></strong>
             <table class="mcr3d-table">
               <thead>
                 <tr>
-                  <th>Tabung Uji</th>
-                  <th>Logam</th>
-                  <th>Pemerhatian dalam Agar-agar (Selepas 48 Jam)</th>
-                  <th>Inferens &amp; Kesimpulan</th>
+                  <th>Tabung Uji<span class="bi-en">Test Tube</span></th>
+                  <th>Logam<span class="bi-en">Metal</span></th>
+                  <th>Pemerhatian dalam Agar-agar (Selepas 48 Jam)<span class="bi-en">Observation in Agar (After 48 Hours)</span></th>
+                  <th>Inferens &amp; Kesimpulan<span class="bi-en">Inference &amp; Conclusion</span></th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Tabung Uji A</strong></td>
-                  <td>Paku Besi (<code>Fe</code>)</td>
-                  <td>Tompok <strong>biru tua</strong> dan tompok <strong>merah jambu</strong> terbentuk di sekeliling paku besi.</td>
-                  <td>Besi mengalami <strong>kakisan (pengaratan)</strong> membentuk ion <code>Fe²⁺</code> (biru tua dengan <code>K₃[Fe(CN)₆]</code>) dan ion <code>OH⁻</code> (merah jambu dengan fenolftalein).</td>
+                  <td><strong>Tabung Uji A</strong><span class="bi-en">Test Tube A</span></td>
+                  <td>Paku Besi (<code>Fe</code>)<span class="bi-en">Iron Nail (Fe)</span></td>
+                  <td>Tompok <strong>biru tua</strong> dan tompok <strong>merah jambu</strong> terbentuk di sekeliling paku besi.<span class="bi-en">Dark blue spots and pink spots are formed around the iron nail.</span></td>
+                  <td>Besi mengalami <strong>kakisan (pengaratan)</strong> membentuk ion <code>Fe²⁺</code> (biru tua dengan <code>K₃[Fe(CN)₆]</code>) dan ion <code>OH⁻</code> (merah jambu dengan fenolftalein).<span class="bi-en">Iron undergoes corrosion (rusting) forming Fe²⁺ ions (dark blue with K₃[Fe(CN)₆]) and OH⁻ ions (pink with phenolphthalein).</span></td>
                 </tr>
                 <tr>
-                  <td><strong>Tabung Uji B</strong></td>
-                  <td>Jalur Kuprum (<code>Cu</code>)</td>
-                  <td><strong>Tiada warna biru tua</strong> dan <strong>tiada warna merah jambu</strong> terbentuk.</td>
-                  <td>Kuprum <strong>tidak mengalami kakisan</strong> kerana kuprum kurang elektropositif (nilai keupayaan elektrod piawai E° = +0.34 V lebih positif berbanding Fe = −0.44 V).</td>
+                  <td><strong>Tabung Uji B</strong><span class="bi-en">Test Tube B</span></td>
+                  <td>Jalur Kuprum (<code>Cu</code>)<span class="bi-en">Copper Strip (Cu)</span></td>
+                  <td><strong>Tiada warna biru tua</strong> dan <strong>tiada warna merah jambu</strong> terbentuk.<span class="bi-en">No dark blue colouration and no pink colouration are formed.</span></td>
+                  <td>Kuprum <strong>tidak mengalami kakisan</strong> kerana kuprum kurang elektropositif (nilai keupayaan elektrod piawai E° = +0.34 V lebih positif berbanding Fe = −0.44 V).<span class="bi-en">Copper does not corrode because copper is less electropositive (standard electrode potential E° = +0.34 V is more positive than Fe = −0.44 V).</span></td>
                 </tr>
               </tbody>
             </table>
             <div class="mcr3d-eq-box">
-              <div><span style="color:#60a5fa;font-weight:800;">Setengah Persamaan Pengoksidaan (Anod — Pengaratan Besi):</span> Fe(p) → Fe²⁺(ak) + 2e⁻</div>
-              <div><span style="color:#f472b6;font-weight:800;">Setengah Persamaan Penurunan (Katod — Oksigen &amp; Air):</span> O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)</div>
-              <div><span style="color:#fde68a;font-weight:800;">Persamaan Ion Keseluruhan:</span> 2Fe(p) + O₂(g) + 2H₂O(ce) → 2Fe²⁺(ak) + 4OH⁻(ak)</div>
+              <div><span style="color:#60a5fa;font-weight:800;">Setengah Persamaan Pengoksidaan (Anod — Pengaratan Besi) <em class="bi-en-inline">Oxidation Half-Equation (Anode — Rusting of Iron)</em>:</span> Fe(p/s) → Fe²⁺(ak/aq) + 2e⁻</div>
+              <div><span style="color:#f472b6;font-weight:800;">Setengah Persamaan Penurunan (Katod — Oksigen &amp; Air) <em class="bi-en-inline">Reduction Half-Equation (Cathode — Oxygen &amp; Water)</em>:</span> O₂(g) + 2H₂O(ce/l) + 4e⁻ → 4OH⁻(ak/aq)</div>
+              <div><span style="color:#fde68a;font-weight:800;">Persamaan Ion Keseluruhan <em class="bi-en-inline">Overall Ionic Equation</em>:</span> 2Fe(p/s) + O₂(g) + 2H₂O(ce/l) → 2Fe²⁺(ak/aq) + 4OH⁻(ak/aq)</div>
             </div>
             <div class="mcr3d-alert info" style="margin-top:10px;">
-              <strong>💡 Peranan Bahan dalam Agar-agar:</strong><br/>
-              • <strong>Kalium heksasianoferat(III), K₃[Fe(CN)₆]:</strong> Mengesan kehadiran ion <code>Fe²⁺</code> dengan menghasilkan <strong>warna biru tua</strong>.<br/>
-              • <strong>Fenolftalein:</strong> Mengesan kehadiran ion hidroksida <code>OH⁻</code> (beralkali) dengan menghasilkan <strong>warna merah jambu</strong>.<br/>
-              • <strong>Agar-agar:</strong> Memerangkap dan memperlahankan resapan ion supaya tompok warna dapat dilihat dengan jelas.
+              <strong>💡 Peranan Bahan dalam Agar-agar <em class="bi-en-inline">Roles of Substances in Agar</em>:</strong><br/>
+              • <strong>Kalium heksasianoferat(III), K₃[Fe(CN)₆]:</strong> Mengesan kehadiran ion <code>Fe²⁺</code> dengan menghasilkan <strong>warna biru tua</strong>.<span class="bi-en">Potassium hexacyanoferrate(III), K₃[Fe(CN)₆]: Detects the presence of Fe²⁺ ions by producing a dark blue colouration.</span>
+              • <strong>Fenolftalein:</strong> Mengesan kehadiran ion hidroksida <code>OH⁻</code> (beralkali) dengan menghasilkan <strong>warna merah jambu</strong>.<span class="bi-en">Phenolphthalein: Detects the presence of hydroxide ions, OH⁻ (alkaline) by producing a pink colouration.</span>
+              • <strong>Agar-agar:</strong> Memerangkap dan memperlahankan resapan ion supaya tompok warna dapat dilihat dengan jelas.<span class="bi-en">Agar: Traps and slows down the diffusion of ions so that the coloured spots can be observed clearly.</span>
             </div>
           </div>
         `;
@@ -758,8 +758,8 @@
           copperStrip.rotation.set(0, 0, 0.06);
           state.feedback = {
             kind: "success",
-            title: "Logam Berkilat & Dimasukkan ke Tabung A & B",
-            text: "Paku besi (Fe) berada di dalam Tabung Uji A dan jalur kuprum (Cu) di dalam Tabung Uji B. Seterusnya, tuang agar-agar panas berpenunjuk daripada bikar."
+            title: `Logam Berkilat &amp; Dimasukkan ke Tabung A &amp; B <em class="bi-en-inline">Metals Cleaned &amp; Placed in Tubes A &amp; B</em>`,
+            text: `Paku besi (Fe) berada di dalam Tabung Uji A dan jalur kuprum (Cu) di dalam Tabung Uji B. Seterusnya, tuang agar-agar panas berpenunjuk daripada bikar.<span class="bi-en">The iron nail (Fe) is in Test Tube A and the copper strip (Cu) is in Test Tube B. Next, pour the hot indicator agar from the beaker.</span>`
           };
           renderUI();
         }
@@ -801,8 +801,8 @@
           agarBeaker.group.rotation.set(0, 0, 0);
           state.feedback = {
             kind: "success",
-            title: "Agar-agar Panas (K₃[Fe(CN)₆] + Fenolftalein) Dituang!",
-            text: "Kedua-dua logam kini terendam dalam gel agar-agar berpenunjuk. Klik 'Langkau Masa (48 Jam)' untuk memerhatikan kesan kakisan!"
+            title: `Agar-agar Panas (K₃[Fe(CN)₆] + Fenolftalein) Dituang! <em class="bi-en-inline">Hot Agar (K₃[Fe(CN)₆] + Phenolphthalein) Poured!</em>`,
+            text: `Kedua-dua logam kini terendam dalam gel agar-agar berpenunjuk. Klik 'Langkau Masa (48 Jam)' untuk memerhatikan kesan kakisan!<span class="bi-en">Both metals are now immersed in the indicator agar gel. Click 'Skip Time (48 Hours)' to observe the corrosion effects!</span>`
           };
           renderUI();
         }
@@ -825,12 +825,12 @@
         if (state.hours >= 48) {
           state.timeSkipping = false;
           state.step = 3;
-          lblA.setText("Tabung Uji A (Fe)", "Biru Fe²⁺ + Pink OH⁻", "#60a5fa");
-          lblB.setText("Tabung Uji B (Cu)", "Tiada Kakisan", "#34d399");
+          lblA.setText("Tabung A / Tube A (Fe)", "Biru/Blue Fe²⁺ + Pink OH⁻", "#60a5fa");
+          lblB.setText("Tabung B / Tube B (Cu)", "Tiada Kakisan / No Corrosion", "#34d399");
           state.feedback = {
             kind: "success",
-            title: "Selepas 48 Jam: Besi Berkarat, Kuprum Tidak Terkakis!",
-            text: "Tabung A (Fe) menunjukkan tompok biru tua (Fe²⁺) & tompok merah jambu (OH⁻) yang jelas. Tabung B (Cu) kekal jernih tanpa sebarang tompok warna!"
+            title: `Selepas 48 Jam: Besi Berkarat, Kuprum Tidak Terkakis! <em class="bi-en-inline">After 48 Hours: Iron Rusts, Copper Does Not Corrode!</em>`,
+            text: `Tabung A (Fe) menunjukkan tompok biru tua (Fe²⁺) &amp; tompok merah jambu (OH⁻) yang jelas. Tabung B (Cu) kekal jernih tanpa sebarang tompok warna!<span class="bi-en">Tube A (Fe) shows distinct dark blue spots (Fe²⁺) &amp; pink spots (OH⁻). Tube B (Cu) remains clear with no coloured spots!</span>`
           };
           setCameraPreset("tubeA");
           renderUI();
@@ -839,11 +839,11 @@
 
       // Kemas kini HUD masa
       if (state.hours <= 0.1) {
-        hudK.textContent = "TEMPOH PEMERHATIAN";
-        hudV.textContent = state.step < 2 ? "0 Jam (Penyediaan)" : "0 Jam (Gel Sedia)";
+        hudK.textContent = "TEMPOH PEMERHATIAN / DURATION";
+        hudV.textContent = state.step < 2 ? "0 Jam / 0 h (Penyediaan / Setup)" : "0 Jam / 0 h (Gel Sedia / Gel Ready)";
       } else {
-        hudK.textContent = state.hours >= 48 ? "SELEPAS 2 HARI • SELESAI" : "MELANGKAU MASA...";
-        hudV.textContent = `${Math.round(state.hours)} Jam`;
+        hudK.textContent = state.hours >= 48 ? "SELEPAS 2 HARI / AFTER 2 DAYS • SELESAI" : "MELANGKAU MASA / SKIPPING TIME...";
+        hudV.textContent = `${Math.round(state.hours)} Jam / ${Math.round(state.hours)} h`;
       }
 
       // Interpolasi kamera pratetap
