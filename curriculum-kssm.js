@@ -49,22 +49,99 @@
       .toUpperCase();
   }
 
-  function getSchoolLabel(kod) {
+  /**
+   * Menyeragamkan nama kelas: buang ruang berganda & huruf besar.
+   */
+  function normalisasiNamaKelas(kelas) {
+    return String(kelas ?? "")
+      .replace(/\s+/g, " ")
+      .trim()
+      .toUpperCase();
+  }
+
+  /**
+   * Kunci perbandingan longgar nama kelas (cth: "4 SAINS 1" == "4SAINS1").
+   */
+  function kelasMatchKey(kelas) {
+    return String(kelas ?? "").replace(/[^A-Za-z0-9]/g, "").toUpperCase();
+  }
+
+  function resolveGasUrlFromParams(gasRaw, gasIdRaw) {
+    const g = String(gasRaw || "").trim();
+    if (g && /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec/i.test(g)) return g;
+    const id = String(gasIdRaw || "").trim();
+    if (id && /^[A-Za-z0-9_-]{20,}$/.test(id)) {
+      return `https://script.google.com/macros/s/${id}/exec`;
+    }
+    return "";
+  }
+
+  function extractGasScriptId(url) {
+    const m = String(url || "").trim().match(/\/macros\/s\/([A-Za-z0-9_-]+)\/exec/i);
+    return m ? m[1] : "";
+  }
+
+  function getSchoolProfile(kod, stateOrProfiles) {
+    const norm = normalisasiKodSekolah(kod);
+    const profiles = stateOrProfiles?.settings?.schoolProfilesByCode
+      || stateOrProfiles?.schoolProfilesByCode
+      || stateOrProfiles
+      || {};
+    const custom = (norm && profiles && typeof profiles === "object" && profiles[norm]) ? profiles[norm] : {};
+    const isDefault = norm === DEFAULT_SCHOOL_CODE;
+    const defaultName = isDefault ? DEFAULT_SCHOOL_NAME : (norm ? `Sekolah (${norm})` : "");
+    return {
+      code: norm || DEFAULT_SCHOOL_CODE,
+      name: String(custom.name || "").trim() || defaultName,
+      ppdState: String(custom.ppdState || "").trim() || (isDefault ? "Wilayah Persekutuan Labuan" : ""),
+      logoDataUrl: String(custom.logoDataUrl || "").trim(),
+      headPanelName: String(custom.headPanelName || "").trim(),
+      principalName: String(custom.principalName || "").trim(),
+      teacherName: String(custom.teacherName || "").trim(),
+      gasUrl: String(custom.gasUrl || "").trim(),
+      pinHash: String(custom.pinHash || "").trim(),
+      hasCustomName: !!String(custom.name || "").trim()
+    };
+  }
+
+  function getSchoolLabel(kod, stateOrProfiles) {
     const norm = normalisasiKodSekolah(kod);
     if (!norm) return "";
-    if (norm === DEFAULT_SCHOOL_CODE) return DEFAULT_SCHOOL_NAME;
-    return `Sekolah (${norm})`;
+    return getSchoolProfile(norm, stateOrProfiles).name;
+  }
+
+  function getUrlParams() {
+    try {
+      const params = new URLSearchParams(global.location ? global.location.search : "");
+      const rawSchool = params.get("school") || "";
+      const normalized = normalisasiKodSekolah(rawSchool);
+      const rawLang = String(params.get("lang") || "").trim().toLowerCase();
+      const lang = ["bm", "en", "dlp"].includes(rawLang) ? rawLang : "";
+      const gas = resolveGasUrlFromParams(params.get("gas"), params.get("gasId"));
+      return {
+        raw: rawSchool,
+        normalized,
+        hasParam: !!normalized,
+        school: normalized,
+        name: String(params.get("name") || "").trim(),
+        ppd: String(params.get("ppd") || "").trim(),
+        kelas: normalisasiNamaKelas(params.get("kelas") || params.get("class") || ""),
+        lang,
+        gas,
+        gasId: String(params.get("gasId") || "").trim(),
+        bab: String(params.get("bab") || params.get("ch") || "").trim().toUpperCase(),
+        tab: String(params.get("tab") || "").trim().toLowerCase(),
+        view: String(params.get("view") || "").trim().toLowerCase(),
+        mode: String(params.get("mode") || "").trim().toLowerCase()
+      };
+    } catch (_) {
+      return { raw: "", normalized: "", hasParam: false, school: "", name: "", ppd: "", kelas: "", lang: "", gas: "", gasId: "", bab: "", tab: "", view: "", mode: "" };
+    }
   }
 
   function getUrlSchoolParam() {
-    try {
-      const params = new URLSearchParams(global.location ? global.location.search : "");
-      const raw = params.get("school");
-      const normalized = normalisasiKodSekolah(raw);
-      return { raw: raw || "", normalized, hasParam: !!normalized };
-    } catch (_) {
-      return { raw: "", normalized: "", hasParam: false };
-    }
+    const p = getUrlParams();
+    return { raw: p.raw, normalized: p.normalized, hasParam: p.hasParam };
   }
 
   global.normalisasiKodSekolah = normalisasiKodSekolah;
@@ -901,18 +978,21 @@
     return { diag, pbdOverall, chapterEvidence, tpDist };
   }
 
-  function exportPanitiaCsv(state, chapters, spmBank) {
+  function exportPanitiaCsv(state, chapters, spmBank, schoolInfo) {
     const { diag, pbdOverall, chapterEvidence, tpDist } = buildPanitiaSummaryData(state, chapters, spmBank);
+    const activeCode = normalisasiKodSekolah(schoolInfo?.code || state?.pbdFilterSchool || state?.studentProfile?.schoolCode) || DEFAULT_SCHOOL_CODE;
+    const prof = Object.assign({}, getSchoolProfile(activeCode, state), schoolInfo || {});
+    const schoolTitleUpper = String(prof.name || DEFAULT_SCHOOL_NAME).toUpperCase();
     const today = new Date().toISOString().slice(0, 10);
     const lines = [];
 
-    lines.push(["LAPORAN EVIDEN & KEMAJUAN PANITIA KIMIA — SMK MUTIARA, W.P. LABUAN (KOD SEKOLAH: WEE1015)"].map(csvCell).join(","));
-    lines.push(["Tarikh Dijana", today, "Kod Sekolah", DEFAULT_SCHOOL_CODE, "Nama Sekolah", DEFAULT_SCHOOL_NAME, "Portal", biBm(state.settings?.siteTitle || "Mutiara ChemLab")].map(csvCell).join(","));
+    lines.push([`LAPORAN EVIDEN & KEMAJUAN PANITIA KIMIA — ${schoolTitleUpper} (KOD SEKOLAH: ${prof.code})`].map(csvCell).join(","));
+    lines.push(["Tarikh Dijana", today, "Kod Sekolah", prof.code, "Nama Sekolah", prof.name, "PPD / Negeri", prof.ppdState || "—", "Portal", biBm(state.settings?.siteTitle || "ChemLab KSSM")].map(csvCell).join(","));
     lines.push([
       "Purata Penguasaan Keseluruhan (%)",
       `${diag.overallPbdPct != null ? diag.overallPbdPct : diag.overallMastery}%`,
       "Anggaran Tahap Penguasaan PBD",
-      `${pbdOverall.band} (${biBm(pbdOverall.shortLabel)})`,
+      `${pbdOverall.band} (${pbdOverall.exact} • ${biBm(pbdOverall.shortLabel)})`,
       "Liputan Amali Wajib",
       `${diag.doneAmali}/${diag.totalAmali}`,
       "Skor Klinik Asas",
@@ -931,7 +1011,7 @@
       "Tingkatan", "Kod Bab", "Tajuk Bab", "Bil. SK/SP DSKP", "Nota SP Guru",
       "Nota (Dibaca/Jumlah)", "Amali Wajib (Selesai/Jumlah)", "Bil. Simulasi",
       "Kuiz (Betul/Jumlah)", "Bahan & Modul", "Status Muat Naik",
-      "Penguasaan (%)", "Anggaran PBD (TP)", "Kategori Intervensi"
+      "Penguasaan (%)", "Julat PBD (TP)", "Cadangan TP (idMe)", "Kategori Intervensi"
     ].map(csvCell).join(","));
 
     chapterEvidence.forEach((r) => {
@@ -949,6 +1029,7 @@
         r.uploadStatus,
         `${r.mastery}%`,
         r.tp.band,
+        r.tp.exact,
         biBm(r.tp.shortLabel)
       ].map(csvCell).join(","));
     });
@@ -977,15 +1058,18 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `laporan-eviden-panitia-kimia-smkm-${today}.csv`;
+    a.download = `laporan-eviden-panitia-kimia-${prof.code.toLowerCase()}-${today}.csv`;
     document.body.appendChild(a);
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
-  function openPanitiaPrintReport(state, chapters, spmBank) {
+  function openPanitiaPrintReport(state, chapters, spmBank, schoolInfo) {
     const { diag, pbdOverall, chapterEvidence, tpDist } = buildPanitiaSummaryData(state, chapters, spmBank);
+    const activeCode = normalisasiKodSekolah(schoolInfo?.code || state?.pbdFilterSchool || state?.studentProfile?.schoolCode) || DEFAULT_SCHOOL_CODE;
+    const prof = Object.assign({}, getSchoolProfile(activeCode, state), schoolInfo || {});
+    const portalName = biBm(state?.settings?.siteTitle || "ChemLab KSSM");
     const w = global.open("", "_blank");
     if (!w) return false;
 
@@ -1001,7 +1085,7 @@
     const t5Done = t5Amali.filter((a) => state.amaliCompleted[a.id]).length;
     const overallScore = diag.overallPbdPct != null ? diag.overallPbdPct : diag.overallMastery;
 
-    const logoSvg = `<svg viewBox="0 0 64 64" width="58" height="58" xmlns="http://www.w3.org/2000/svg">
+    const fallbackSvg = `<svg viewBox="0 0 64 64" width="58" height="58" xmlns="http://www.w3.org/2000/svg">
       <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="55%" stop-color="#0284c7"/><stop offset="100%" stop-color="#059669"/></linearGradient></defs>
       <rect width="64" height="64" rx="14" fill="url(#lg)"/>
       <ellipse cx="32" cy="32" rx="26" ry="10" fill="none" stroke="rgba(165,243,252,0.55)" stroke-width="1.6" transform="rotate(-26 32 32)"/>
@@ -1009,12 +1093,18 @@
       <path d="M19 39.5H45L48.3 46.2C49.2 48.2 47.8 50.5 45.4 50.5H18.6C16.2 50.5 14.8 48.2 15.7 46.2L19 39.5Z" fill="#67e8f9"/>
       <circle cx="27" cy="45" r="2.4" fill="#0f172a"/><circle cx="36" cy="42.8" r="2" fill="#ffffff"/>
     </svg>`;
+    const logoMarkup = prof.logoDataUrl && /^data:image\//i.test(prof.logoDataUrl)
+      ? `<img src="${prof.logoDataUrl}" alt="Logo ${esc(prof.name)}" style="width:60px;height:60px;object-fit:contain;border-radius:10px;border:1px solid #cbd5e1;padding:2px;background:#fff;" />`
+      : fallbackSvg;
+    const schoolFullHeading = prof.ppdState && !prof.name.toLowerCase().includes(prof.ppdState.toLowerCase())
+      ? `${prof.name}, ${prof.ppdState}`
+      : prof.name;
 
     w.document.write(`<!DOCTYPE html>
 <html lang="ms">
 <head>
   <meta charset="UTF-8" />
-  <title>Fail Eviden Panitia Kimia — SMK Mutiara, Labuan</title>
+  <title>Fail Eviden Panitia Kimia — ${esc(prof.name)} (${esc(prof.code)})</title>
   <style>
     @page { size: A4; margin: 14mm; }
     * { box-sizing: border-box; }
@@ -1063,15 +1153,15 @@
   </div>
 
   <header class="letterhead">
-    ${logoSvg}
+    ${logoMarkup}
     <div class="lh-text">
-      <h1>SMK MUTIARA, WILAYAH PERSEKUTUAN LABUAN</h1>
-      <h2>PANITIA KIMIA &bull; PORTAL DIGITAL MUTIARA CHEMLAB (KSSM 4541)</h2>
+      <h1>${esc(schoolFullHeading)}</h1>
+      <h2>PANITIA KIMIA &bull; PORTAL DIGITAL ${esc(portalName.toUpperCase())} (KSSM 4541)</h2>
       <p>Ringkasan Rasmi Fail Panitia, Pematuhan DSKP, Liputan 46 Amali Wajib &amp; Analisis PBD</p>
     </div>
     <div class="lh-meta">
       <strong>FAIL EVIDEN PANITIA</strong>
-      <span>Kod Sekolah: <strong>${DEFAULT_SCHOOL_CODE}</strong></span><br/>
+      <span>Kod Sekolah: <strong>${esc(prof.code)}</strong></span><br/>
       <span>Tarikh Cetakan: ${esc(todayStr)}</span><br/>
       <span>Kod Mata Pelajaran: Kimia 4541</span>
     </div>
@@ -1079,7 +1169,7 @@
 
   <div class="doc-title">
     <strong>LAPORAN RINGKASAN EVIDEN PELAKSANAAN KURIKULUM KIMIA KSSM (TINGKATAN 4 &amp; 5)</strong>
-    <span>Dokumen ini dijana secara automatik daripada rekod aktif Mutiara ChemLab untuk semakan Fail Panitia, SKPM Kualiti@Sekolah dan pemantauan PBD.</span>
+    <span>Dokumen ini dijana secara automatik daripada rekod aktif ${esc(portalName)} (${esc(prof.code)}) untuk semakan Fail Panitia, SKPM Kualiti@Sekolah dan pemantauan PBD.</span>
   </div>
 
   <div class="kpi-grid">
@@ -1090,7 +1180,7 @@
     </div>
     <div class="kpi">
       <small>Anggaran PBD Keseluruhan</small>
-      <strong>${pbdOverall.band}</strong>
+      <strong>${pbdOverall.exact} (${pbdOverall.band})</strong>
       <span>${overallScore}% &bull; ${esc(biBm(pbdOverall.shortLabel))}</span>
     </div>
     <div class="kpi">
@@ -1154,7 +1244,7 @@
           <td>${r.corQuests}/${r.totalQuests}</td>
           <td>${r.modsCount}</td>
           <td><span class="pill ${r.uploadStatus === "Lengkap" ? "p-ok" : "p-mid"}">${r.uploadStatus}</span></td>
-          <td><strong>${r.mastery}%</strong> <span class="pill ${tpCls}">${r.tp.band}</span></td>
+          <td><strong>${r.mastery}%</strong> <span class="pill ${tpCls}">${r.tp.exact}</span></td>
         </tr>`;
       }).join("")}
     </tbody>
@@ -1177,16 +1267,18 @@
     <div>
       <strong>Disediakan oleh:</strong>
       <div class="sig-line">
+        ${prof.headPanelName ? `<strong>${esc(prof.headPanelName)}</strong><br/>` : ""}
         <strong>Ketua Panitia Kimia</strong><br/>
-        SMK Mutiara, Wilayah Persekutuan Labuan<br/>
+        ${esc(schoolFullHeading)} (${esc(prof.code)})<br/>
         Tarikh: ________________________
       </div>
     </div>
     <div>
       <strong>Disemak &amp; Disahkan oleh:</strong>
       <div class="sig-line">
+        ${prof.principalName ? `<strong>${esc(prof.principalName)}</strong><br/>` : ""}
         <strong>Pengetua / GKMP Sains &amp; Matematik</strong><br/>
-        SMK Mutiara, Wilayah Persekutuan Labuan<br/>
+        ${esc(schoolFullHeading)} (${esc(prof.code)})<br/>
         Tarikh: ________________________
       </div>
     </div>
@@ -1201,6 +1293,14 @@
     const o = opts || {};
     const kodSekolah = normalisasiKodSekolah(o.kodSekolah) || DEFAULT_SCHOOL_CODE;
     const namaSekolah = o.namaSekolah || getSchoolLabel(kodSekolah);
+    const ppdState = String(o.ppdState || "").trim();
+    const logoDataUrl = String(o.logoDataUrl || "").trim();
+    const headPanelName = String(o.headPanelName || "").trim();
+    const teacherName = String(o.teacherName || "").trim();
+    const portalTitle = String(o.portalTitle || "ChemLab KSSM").trim();
+    const schoolFullHeading = ppdState && !namaSekolah.toLowerCase().includes(ppdState.toLowerCase())
+      ? `${namaSekolah}, ${ppdState}`
+      : namaSekolah;
     const kelasLabel = o.kelasLabel || "Semua Kelas";
     const records = Array.isArray(o.records) ? o.records : [];
     const total = records.length;
@@ -1210,18 +1310,27 @@
       return s >= 40 && s <= 69;
     }).length;
     const highCnt = records.filter((r) => Number(r.skorPeratus ?? r.overallPbdPct ?? 0) >= 70).length;
+    const tpCounts = { TP1: 0, TP2: 0, TP3: 0, TP4: 0, TP5: 0, TP6: 0 };
+    records.forEach((r) => {
+      const s = Number(r.skorPeratus ?? r.overallPbdPct ?? 0);
+      const exact = r.tpTunggal || getPbdBand(s).exact;
+      if (tpCounts[exact] != null) tpCounts[exact]++;
+    });
     const pctOf = (n) => (total > 0 ? Math.round((n / total) * 100) : 0);
     const todayStr = new Date().toLocaleDateString("ms-MY", { day: "2-digit", month: "long", year: "numeric" });
 
     const w = global.open("", "_blank");
     if (!w) return false;
 
-    const logoSvg = `<svg viewBox="0 0 64 64" width="54" height="54" xmlns="http://www.w3.org/2000/svg">
+    const fallbackSvg = `<svg viewBox="0 0 64 64" width="54" height="54" xmlns="http://www.w3.org/2000/svg">
       <defs><linearGradient id="lgp" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="55%" stop-color="#0284c7"/><stop offset="100%" stop-color="#059669"/></linearGradient></defs>
       <rect width="64" height="64" rx="14" fill="url(#lgp)"/>
       <path d="M23 11H41M26 11V24L14.5 47C13 50 15.2 53.5 18.6 53.5H45.4C48.8 53.5 51 50 49.5 47L38 24V11" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M19 39.5H45L48.3 46.2C49.2 48.2 47.8 50.5 45.4 50.5H18.6C16.2 50.5 14.8 48.2 15.7 46.2L19 39.5Z" fill="#67e8f9"/>
     </svg>`;
+    const logoMarkup = logoDataUrl && /^data:image\//i.test(logoDataUrl)
+      ? `<img src="${logoDataUrl}" alt="Logo ${esc(namaSekolah)}" style="width:56px;height:56px;object-fit:contain;border-radius:10px;border:1px solid #cbd5e1;padding:2px;background:#fff;" />`
+      : fallbackSvg;
 
     w.document.write(`<!DOCTYPE html>
 <html lang="ms">
@@ -1231,7 +1340,7 @@
   <style>
     @page { size: A4; margin: 14mm; }
     * { box-sizing: border-box; }
-    body { font-family: 'Segoe UI', Arial, sans-serif; max-width: 900px; margin: 18px auto; padding: 0 18px 28px; color: #0f172a; line-height: 1.45; font-size: 12px; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; max-width: 920px; margin: 18px auto; padding: 0 18px 28px; color: #0f172a; line-height: 1.45; font-size: 12px; }
     .bar { display: flex; justify-content: flex-end; gap: 8px; margin-bottom: 12px; }
     .btn { background: #0284c7; color: #fff; border: none; padding: 8px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 12.5px; }
     .btn-sec { background: #e2e8f0; color: #0f172a; }
@@ -1239,14 +1348,17 @@
     .lh h1 { margin: 0; font-size: 16px; text-transform: uppercase; }
     .lh h2 { margin: 2px 0 0; font-size: 12.5px; color: #0369a1; }
     .lh-meta { margin-left: auto; text-align: right; font-size: 11px; color: #334155; }
-    .tp-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0; }
+    .tp-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0 8px; }
     .tp-box { border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 10px; text-align: center; }
     .tp-box small { display: block; font-size: 10px; text-transform: uppercase; font-weight: 700; color: #475569; }
     .tp-box strong { display: block; font-size: 16px; margin: 2px 0; }
+    .idme-strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin: 0 0 12px; }
+    .idme-cell { border: 1px solid #cbd5e1; border-radius: 6px; padding: 5px 6px; text-align: center; background: #f8fafc; font-size: 11px; }
+    .idme-cell strong { display: block; font-size: 13px; color: #0f172a; }
     table { width: 100%; border-collapse: collapse; font-size: 11px; margin-top: 10px; }
-    th, td { border: 1px solid #cbd5e1; padding: 5px 7px; text-align: left; vertical-align: top; }
+    th, td { border: 1px solid #cbd5e1; padding: 5px 6px; text-align: left; vertical-align: top; }
     th { background: #eff6ff; color: #1e3a8a; font-weight: 700; }
-    .pill { display: inline-block; padding: 2px 7px; border-radius: 999px; font-weight: 700; font-size: 10px; }
+    .pill { display: inline-block; padding: 2px 7px; border-radius: 999px; font-weight: 700; font-size: 10px; white-space: nowrap; }
     .p-low { background: #ffe4e6; color: #be123c; }
     .p-mid { background: #fef3c7; color: #b45309; }
     .p-high { background: #d1fae5; color: #047857; }
@@ -1261,11 +1373,11 @@
     <button class="btn btn-sec" onclick="window.close()">✕ Tutup</button>
   </div>
   <header class="lh">
-    ${logoSvg}
+    ${logoMarkup}
     <div>
-      <h1>${esc(namaSekolah)} (${esc(kodSekolah)})</h1>
+      <h1>${esc(schoolFullHeading)} (${esc(kodSekolah)})</h1>
       <h2>PELAPORAN PENTAKSIRAN BILIK DARJAH (PBD) KIMIA KSSM 4541 — RUJUKAN idMe</h2>
-      <div style="font-size:11px;color:#475569;">Kelas: <strong>${esc(kelasLabel)}</strong> &bull; Dijana melalui Mutiara ChemLab</div>
+      <div style="font-size:11px;color:#475569;">Kelas: <strong>${esc(kelasLabel)}</strong> &bull; Dijana melalui ${esc(portalTitle)}</div>
     </div>
     <div class="lh-meta">
       <strong>FAIL PANITIA KIMIA</strong><br/>
@@ -1275,22 +1387,27 @@
   </header>
 
   <div class="tp-grid">
-    <div class="tp-box"><small>Jumlah Rekod Murid</small><strong style="color:#0369a1;">${total}</strong><span>Kelas: ${esc(kelasLabel)}</span></div>
+    <div class="tp-box"><small>Jumlah Murid</small><strong style="color:#0369a1;">${total}</strong><span>Kelas: ${esc(kelasLabel)}</span></div>
     <div class="tp-box" style="border-left:4px solid #e11d48;"><small>TP1 – TP2 (Pemulihan)</small><strong style="color:#be123c;">${lowCnt} (${pctOf(lowCnt)}%)</strong><span>Skor 0% – 39%</span></div>
     <div class="tp-box" style="border-left:4px solid #d97706;"><small>TP3 – TP4 (Pengukuhan)</small><strong style="color:#b45309;">${midCnt} (${pctOf(midCnt)}%)</strong><span>Skor 40% – 69%</span></div>
     <div class="tp-box" style="border-left:4px solid #059669;"><small>TP5 – TP6 (Pengayaan)</small><strong style="color:#047857;">${highCnt} (${pctOf(highCnt)}%)</strong><span>Skor 70% – 100%</span></div>
+  </div>
+
+  <div class="idme-strip">
+    ${["TP1", "TP2", "TP3", "TP4", "TP5", "TP6"].map((tp) => `<div class="idme-cell"><span>${tp} (idMe)</span><strong>${tpCounts[tp]}</strong></div>`).join("")}
   </div>
 
   <table>
     <thead>
       <tr>
         <th style="width:4%;">Bil</th>
-        <th style="width:26%;">Nama Murid</th>
-        <th style="width:14%;">Kelas</th>
-        <th style="width:24%;">Bab / Aktiviti Terkini</th>
-        <th style="width:9%;">Skor (%)</th>
-        <th style="width:10%;">Amali</th>
-        <th style="width:13%;">Tahap Penguasaan</th>
+        <th style="width:23%;">Nama Murid</th>
+        <th style="width:12%;">Kelas</th>
+        <th style="width:23%;">Bab / Aktiviti Terkini</th>
+        <th style="width:8%;">Skor</th>
+        <th style="width:9%;">Amali</th>
+        <th style="width:11%;">Julat PBD</th>
+        <th style="width:10%;">TP idMe</th>
       </tr>
     </thead>
     <tbody>
@@ -1301,17 +1418,19 @@
               const band = getPbdBand(skor);
               const cls = band.tier === "high" ? "p-high" : band.tier === "mid" ? "p-mid" : "p-low";
               const actLabel = [r.jenisAktiviti, r.tajukBab].filter(Boolean).join(" — ") || "Diagnostik PBD";
+              const singleTp = r.tpTunggal || band.exact;
               return `<tr>
                 <td>${i + 1}</td>
-                <td><strong>${esc(r.namaMurid || r.studentName || "—")}</strong></td>
+                <td><strong>${esc(r.namaMurid || r.studentName || "—")}</strong>${r.bilAktiviti > 1 ? `<br/><small style="color:#475569;">(${r.bilAktiviti} aktiviti direkod)</small>` : ""}</td>
                 <td>${esc(r.kelas || r.className || "—")}</td>
                 <td>${esc(actLabel)}</td>
                 <td><strong>${skor}%</strong></td>
                 <td>${Number(r.bilAmaliSelesai ?? r.amaliDone ?? 0)} / 46</td>
                 <td><span class="pill ${cls}">${esc(r.tahapPenguasaan || band.band)}</span></td>
+                <td><strong><span class="pill ${cls}">${esc(singleTp)}</span></strong></td>
               </tr>`;
             }).join("")
-          : `<tr><td colspan="7" style="text-align:center;padding:18px;color:#64748b;">Tiada rekod murid bagi tapisan ini.</td></tr>`
+          : `<tr><td colspan="8" style="text-align:center;padding:18px;color:#64748b;">Tiada rekod murid bagi tapisan ini.</td></tr>`
       }
     </tbody>
   </table>
@@ -1319,11 +1438,11 @@
   <div class="sigs">
     <div>
       <strong>Disediakan oleh:</strong>
-      <div class="sig-line"><strong>Guru Mata Pelajaran Kimia</strong><br/>${esc(namaSekolah)} (${esc(kodSekolah)})<br/>Tarikh: ________________________</div>
+      <div class="sig-line">${teacherName ? `<strong>${esc(teacherName)}</strong><br/>` : ""}<strong>Guru Mata Pelajaran Kimia</strong><br/>${esc(schoolFullHeading)} (${esc(kodSekolah)})<br/>Tarikh: ________________________</div>
     </div>
     <div>
       <strong>Disemak &amp; Disahkan oleh:</strong>
-      <div class="sig-line"><strong>Ketua Panitia Kimia / GKMP Sains</strong><br/>${esc(namaSekolah)} (${esc(kodSekolah)})<br/>Tarikh: ________________________</div>
+      <div class="sig-line">${headPanelName ? `<strong>${esc(headPanelName)}</strong><br/>` : ""}<strong>Ketua Panitia Kimia / GKMP Sains</strong><br/>${esc(schoolFullHeading)} (${esc(kodSekolah)})<br/>Tarikh: ________________________</div>
     </div>
   </div>
 </body>
@@ -1339,7 +1458,13 @@
     DEFAULT_SMKM_CLASSES,
     parseClassListString,
     normalisasiKodSekolah,
+    normalisasiNamaKelas,
+    kelasMatchKey,
+    resolveGasUrlFromParams,
+    extractGasScriptId,
+    getSchoolProfile,
     getSchoolLabel,
+    getUrlParams,
     getUrlSchoolParam,
     DEFAULT_DSKP,
     CHAPTER_CLINIC_MAP,

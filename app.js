@@ -87,7 +87,15 @@
 
   const saved = loadStore();
   const isFreshHudMigration = !window.localStorage.getItem(LS_KEY);
+  const KSSM = window.KIMIA_KSSM;
+  const BOOT_URL_PARAMS = (KSSM && typeof KSSM.getUrlParams === "function")
+    ? KSSM.getUrlParams()
+    : { school: "", normalized: "", hasParam: false, name: "", ppd: "", kelas: "", lang: "", gas: "", gasId: "", bab: "", tab: "", view: "", mode: "" };
+
   const storedLang = (() => {
+    if (BOOT_URL_PARAMS.lang && ["bm", "en", "dlp"].includes(BOOT_URL_PARAMS.lang)) {
+      return BOOT_URL_PARAMS.lang;
+    }
     try {
       const k = window.localStorage.getItem("mutiaraChemLab_lang");
       if (["bm", "en", "dlp"].includes(k)) return k;
@@ -105,6 +113,8 @@
       projectorMode: false,
       projectorPrevSettings: null,
       pbdSyncUrl: "https://script.google.com/macros/s/AKfycbw4DY9PEPlhhbRrnn3kR9KUKTtAithAKZI0cLaJCOR71RIvA5XNbO0xmRAlExYTog3d/exec",
+      schoolProfilesByCode: {},
+      schoolClassesByCode: {},
       schoolClasses: {
         t4: ["4 AL-BUKHARI", "4 AL-GHAZALI", "4 AL-KHAWARIZMI", "4 AS-SYAFIE", "4 IBNU SINA", "4 HEBAT"],
         t5: ["5 AL-BUKHARI", "5 AL-GHAZALI", "5 AL-KHAWARIZMI", "5 AS-SYAFIE", "5 IBNU SINA"]
@@ -114,6 +124,26 @@
     isFreshHudMigration ? { darkMode: true, themeColor: "blue" } : {},
     { langMode: storedLang }
   );
+  if (!initialSettings.schoolProfilesByCode || typeof initialSettings.schoolProfilesByCode !== "object") {
+    initialSettings.schoolProfilesByCode = {};
+  }
+  if (!initialSettings.schoolClassesByCode || typeof initialSettings.schoolClassesByCode !== "object") {
+    initialSettings.schoolClassesByCode = {};
+  }
+  // Terapkan parameter URL pintar bagi sekolah lain (nama sekolah, PPD, URL GAS)
+  if (BOOT_URL_PARAMS.school) {
+    const existingProf = initialSettings.schoolProfilesByCode[BOOT_URL_PARAMS.school] || {};
+    const mergedProf = Object.assign({}, existingProf, { code: BOOT_URL_PARAMS.school });
+    if (BOOT_URL_PARAMS.name) mergedProf.name = BOOT_URL_PARAMS.name;
+    if (BOOT_URL_PARAMS.ppd) mergedProf.ppdState = BOOT_URL_PARAMS.ppd;
+    if (BOOT_URL_PARAMS.gas) {
+      mergedProf.gasUrl = BOOT_URL_PARAMS.gas;
+      initialSettings.pbdSyncUrl = BOOT_URL_PARAMS.gas;
+    }
+    initialSettings.schoolProfilesByCode[BOOT_URL_PARAMS.school] = mergedProf;
+  } else if (BOOT_URL_PARAMS.gas) {
+    initialSettings.pbdSyncUrl = BOOT_URL_PARAMS.gas;
+  }
   delete initialSettings.deviceView;
   if (window.BI && typeof window.BI.setLang === "function") {
     window.BI.setLang(initialSettings.langMode);
@@ -130,6 +160,18 @@
     ...cloneData(MASTER_DEFAULT_QUESTIONS).filter((q) => !savedDeletedQIds[q.id]),
     ...cloneData(savedCustomQuestions)
   ];
+
+  const bootChapterObj = BOOT_URL_PARAMS.bab ? CHAPTERS.find((c) => c.id.toUpperCase() === BOOT_URL_PARAMS.bab) : null;
+  const bootTab = ["nota", "amali", "simulasi", "modul", "bahan", "spm"].includes(BOOT_URL_PARAMS.tab)
+    ? BOOT_URL_PARAMS.tab
+    : "nota";
+  const bootSubView = BOOT_URL_PARAMS.view === "amali"
+    ? "masterAmali"
+    : BOOT_URL_PARAMS.view === "clinic"
+      ? "basicClinic"
+      : BOOT_URL_PARAMS.view === "diag"
+        ? "diagReport"
+        : "chapter";
 
   let state = {
     settings: initialSettings,
@@ -154,26 +196,28 @@
     dskpCustomSps: Object.assign({}, saved?.dskpCustomSps || {}),
     studentProfile: (() => {
       const savedProf = saved?.studentProfile || {};
-      let urlSchool = "";
-      try {
-        urlSchool = String(new URLSearchParams(window.location.search).get("school") || "").replace(/[@\s]+/g, "").trim().toUpperCase();
-      } catch (_) {}
+      const urlSchool = BOOT_URL_PARAMS.school || "";
+      const urlKelas = BOOT_URL_PARAMS.kelas || "";
       return {
         schoolCode: urlSchool || String(savedProf.schoolCode || "").replace(/[@\s]+/g, "").trim().toUpperCase(),
-        className: savedProf.className || "",
+        className: urlKelas || String(savedProf.className || "").replace(/\s+/g, " ").trim().toUpperCase(),
         name: savedProf.name || ""
       };
     })(),
     pbdRecords: Array.isArray(saved?.pbdRecords) ? saved.pbdRecords : [],
-    pbdFilterSchool: String(saved?.pbdFilterSchool || "WEE1015").replace(/[@\s]+/g, "").trim().toUpperCase() || "WEE1015",
+    pbdFilterSchool: BOOT_URL_PARAMS.school || String(saved?.pbdFilterSchool || "WEE1015").replace(/[@\s]+/g, "").trim().toUpperCase() || "WEE1015",
     pbdFilterClass: "ALL",
     pbdFilterTp: "ALL",
+    pbdFilterChapter: "ALL",
+    pbdSearchQuery: "",
+    pbdSortBy: "name",
+    pbdViewMode: "summary",
     mode: "student",
-    studentSubView: "chapter",
-    selectedForm: 4,
-    selectedChapterId: "T4-B2",
-    cmsDskpChapterId: "T4-B1",
-    activeWsTab: "nota",
+    studentSubView: bootSubView,
+    selectedForm: bootChapterObj ? bootChapterObj.form : 4,
+    selectedChapterId: bootChapterObj ? bootChapterObj.id : "T4-B2",
+    cmsDskpChapterId: bootChapterObj ? bootChapterObj.id : "T4-B1",
+    activeWsTab: bootTab,
     activeQuizSlotFilter: "ALL",
     activeQuizSourceFilter: "ALL",
     activeQuizStatusFilter: "ALL",
@@ -191,6 +235,10 @@
     masterViewMode: "grid",
     activeCmsTab: "notes",
     teacherUnlocked: false,
+    teacherRole: null,
+    teacherSchoolCode: "",
+    teacherSessionPin: "",
+    guestTeacherMode: !!saved?.guestTeacherMode,
     masterFilters: { form: "ALL", theme: "ALL", status: "ALL", query: "" }
   };
 
@@ -220,7 +268,8 @@
           dskpCustomSps: state.dskpCustomSps,
           studentProfile: state.studentProfile,
           pbdRecords: state.pbdRecords,
-          pbdFilterSchool: state.pbdFilterSchool
+          pbdFilterSchool: state.pbdFilterSchool,
+          guestTeacherMode: !!state.guestTeacherMode
         })
       );
       const badge = document.getElementById("cloudStatusBadge");
@@ -229,7 +278,6 @@
   }
 
   const BI = window.BI;
-  const KSSM = window.KIMIA_KSSM;
   const DEFAULT_SCHOOL_CODE = KSSM?.DEFAULT_SCHOOL_CODE || "WEE1015";
   const DEFAULT_SCHOOL_NAME = KSSM?.DEFAULT_SCHOOL_NAME || "SMK Mutiara, W.P. Labuan";
   const DEFAULT_GAS_WEBAPP_URL = KSSM?.DEFAULT_GAS_WEBAPP_URL || "https://script.google.com/macros/s/AKfycbw4DY9PEPlhhbRrnn3kR9KUKTtAithAKZI0cLaJCOR71RIvA5XNbO0xmRAlExYTog3d/exec";
@@ -238,6 +286,59 @@
     t5: ["5 AL-BUKHARI", "5 AL-GHAZALI", "5 AL-KHAWARIZMI", "5 AS-SYAFIE", "5 IBNU SINA"]
   };
   const OFFLINE_QUEUE_LS_KEY = "mutiaraChemLab_pbdOfflineQueue";
+
+  function hashSecretPin(raw) {
+    const s = String(raw || "").trim();
+    if (!s) return "";
+    let h1 = 2166136261 >>> 0;
+    let h2 = 5381 >>> 0;
+    for (let i = 0; i < s.length; i++) {
+      const c = s.charCodeAt(i);
+      h1 = Math.imul(h1 ^ c, 16777619) >>> 0;
+      h2 = (Math.imul(h2, 33) ^ c) >>> 0;
+    }
+    return `${h1.toString(16).padStart(8, "0")}-${h2.toString(16).padStart(8, "0")}`;
+  }
+
+  function normalisasiNamaKelas(kelas) {
+    if (KSSM && typeof KSSM.normalisasiNamaKelas === "function") return KSSM.normalisasiNamaKelas(kelas);
+    return String(kelas ?? "").replace(/\s+/g, " ").trim().toUpperCase();
+  }
+
+  function kelasMatchKey(kelas) {
+    if (KSSM && typeof KSSM.kelasMatchKey === "function") return KSSM.kelasMatchKey(kelas);
+    return String(kelas ?? "").replace(/[^A-Za-z0-9]/g, "").toUpperCase();
+  }
+
+  function getSchoolProfile(kod) {
+    const norm = normalisasiKodSekolah(kod) || DEFAULT_SCHOOL_CODE;
+    if (KSSM && typeof KSSM.getSchoolProfile === "function") {
+      return KSSM.getSchoolProfile(norm, state);
+    }
+    const custom = state.settings?.schoolProfilesByCode?.[norm] || {};
+    return {
+      code: norm,
+      name: custom.name || (norm === DEFAULT_SCHOOL_CODE ? DEFAULT_SCHOOL_NAME : `Sekolah (${norm})`),
+      ppdState: custom.ppdState || (norm === DEFAULT_SCHOOL_CODE ? "Wilayah Persekutuan Labuan" : ""),
+      logoDataUrl: custom.logoDataUrl || "",
+      headPanelName: custom.headPanelName || "",
+      principalName: custom.principalName || "",
+      teacherName: custom.teacherName || "",
+      gasUrl: custom.gasUrl || "",
+      pinHash: custom.pinHash || "",
+      hasCustomName: !!custom.name
+    };
+  }
+
+  function saveSchoolProfile(kod, patch) {
+    const norm = normalisasiKodSekolah(kod) || DEFAULT_SCHOOL_CODE;
+    if (!state.settings.schoolProfilesByCode) state.settings.schoolProfilesByCode = {};
+    const cur = state.settings.schoolProfilesByCode[norm] || { code: norm };
+    const next = Object.assign({}, cur, patch || {}, { code: norm });
+    state.settings.schoolProfilesByCode[norm] = next;
+    persistStore();
+    return next;
+  }
 
   function getClassesForSchool(kod) {
     const norm = normalisasiKodSekolah(kod);
@@ -259,7 +360,7 @@
 
   function saveClassesForSchool(kod, clsObj) {
     const norm = normalisasiKodSekolah(kod) || DEFAULT_SCHOOL_CODE;
-    const cleanArr = (arr) => [...new Set((Array.isArray(arr) ? arr : []).map((x) => String(x || "").trim().toUpperCase()).filter(Boolean))];
+    const cleanArr = (arr) => [...new Set((Array.isArray(arr) ? arr : []).map((x) => normalisasiNamaKelas(x)).filter(Boolean))];
     const next = { t4: cleanArr(clsObj?.t4), t5: cleanArr(clsObj?.t5) };
     if (!state.settings.schoolClassesByCode) state.settings.schoolClassesByCode = {};
     state.settings.schoolClassesByCode[norm] = next;
@@ -275,7 +376,12 @@
     return { t4: res.t4, t5: res.t5 };
   }
 
-  function getActiveGasUrl() {
+  function getActiveGasUrl(kod) {
+    const norm = normalisasiKodSekolah(kod || state.pbdFilterSchool || state.studentProfile?.schoolCode);
+    if (norm) {
+      const sp = state.settings?.schoolProfilesByCode?.[norm];
+      if (sp && String(sp.gasUrl || "").trim()) return String(sp.gasUrl).trim();
+    }
     const u = (state.settings?.pbdSyncUrl || "").trim();
     return u || DEFAULT_GAS_WEBAPP_URL;
   }
@@ -296,26 +402,46 @@
     } catch (_) {}
   }
 
+  function inferChapterIdFromActivity(idAktiviti, tajukBab) {
+    const idStr = String(idAktiviti || "").toUpperCase();
+    const m1 = idStr.match(/(T[45]-B\d+)/);
+    if (m1) return m1[1];
+    const tStr = String(tajukBab || "").toUpperCase();
+    const m2 = tStr.match(/T([45])\s*(?:BAB|B)\s*(\d+)/);
+    if (m2) return `T${m2[1]}-B${m2[2]}`;
+    return "";
+  }
+
   function upsertLocalPbdRecord(payload) {
     if (!payload) return;
     const normCode = normalisasiKodSekolah(payload.kodSekolah || payload.schoolCode || DEFAULT_SCHOOL_CODE);
-    const key = `${normCode}|${String(payload.kelas || "").toUpperCase()}|${String(payload.namaMurid || "").toUpperCase()}`;
+    const normCls = normalisasiNamaKelas(payload.kelas || payload.className || "");
+    const namaUpper = String(payload.namaMurid || payload.studentName || "").trim().toUpperCase();
+    const idAkt = String(payload.idAktiviti || "DIAGNOSTIK_PBD").trim().toUpperCase();
+    // Kunci unik mengikut Murid + Aktiviti supaya rekod setiap bab/kuiz/amali TIDAK menimpa antara satu sama lain
+    const studentKey = `${normCode}|${kelasMatchKey(normCls)}|${namaUpper}`;
+    const key = `${studentKey}|${idAkt}`;
+    const skor = Number(payload.skorPeratus ?? payload.overallPbdPct ?? 0);
+    const bandObj = KSSM ? KSSM.getPbdBand(skor) : { band: "TP1 - TP2", exact: "TP1" };
     const entry = {
       key,
+      studentKey,
       kodSekolah: normCode,
       schoolCode: normCode,
       namaSekolah: payload.namaSekolah || getSchoolLabel(normCode),
-      kelas: String(payload.kelas || "").toUpperCase(),
-      className: String(payload.kelas || "").toUpperCase(),
-      namaMurid: String(payload.namaMurid || "").toUpperCase(),
-      studentName: String(payload.namaMurid || "").toUpperCase(),
-      idAktiviti: payload.idAktiviti || "DIAGNOSTIK_PBD",
+      kelas: normCls,
+      className: normCls,
+      namaMurid: namaUpper,
+      studentName: namaUpper,
+      idAktiviti: idAkt,
+      chapterId: payload.chapterId || inferChapterIdFromActivity(idAkt, payload.tajukBab),
       jenisAktiviti: payload.jenisAktiviti || "Diagnostik PBD",
       tajukBab: payload.tajukBab || "Keseluruhan 13 Bab",
-      skorPeratus: Number(payload.skorPeratus ?? 0),
-      overallPbdPct: Number(payload.skorPeratus ?? 0),
-      tahapPenguasaan: payload.tahapPenguasaan || (KSSM ? KSSM.getPbdBand(payload.skorPeratus ?? 0).band : "TP1 - TP2"),
-      pbdBand: payload.tahapPenguasaan || (KSSM ? KSSM.getPbdBand(payload.skorPeratus ?? 0).band : "TP1 - TP2"),
+      skorPeratus: skor,
+      overallPbdPct: skor,
+      tahapPenguasaan: payload.tahapPenguasaan || bandObj.band,
+      pbdBand: payload.tahapPenguasaan || bandObj.band,
+      tpTunggal: payload.tpTunggal || bandObj.exact,
       bilAmaliSelesai: Number(payload.bilAmaliSelesai ?? 0),
       amaliDone: Number(payload.bilAmaliSelesai ?? 0),
       bilKlinikSelesai: Number(payload.bilKlinikSelesai ?? 0),
@@ -328,6 +454,222 @@
     persistStore();
   }
 
+  /**
+   * Mengagregatkan rekod aktiviti menjadi ringkasan per murid + matriks 13 bab
+   * tanpa kehilangan sejarah aktiviti terdahulu.
+   */
+  function aggregateStudentPbd(records) {
+    const map = new Map();
+    (records || []).forEach((r) => {
+      const normCode = normalisasiKodSekolah(r.kodSekolah || r.schoolCode || DEFAULT_SCHOOL_CODE);
+      const normCls = normalisasiNamaKelas(r.kelas || r.className || "");
+      const nama = String(r.namaMurid || r.studentName || r.nama || "MURID").trim().toUpperCase();
+      const sKey = `${normCode}|${kelasMatchKey(normCls)}|${nama}`;
+      const skor = Number(r.skorPeratus ?? r.overallPbdPct ?? r.skorPbd ?? 0);
+      const amali = Number(r.bilAmaliSelesai ?? r.amaliDone ?? 0);
+      const klinik = Number(r.bilKlinikSelesai ?? r.clinicScore ?? 0);
+      const ts = r.updatedAt || "";
+      const chId = r.chapterId || inferChapterIdFromActivity(r.idAktiviti, r.tajukBab);
+
+      if (!map.has(sKey)) {
+        map.set(sKey, {
+          studentKey: sKey,
+          kodSekolah: normCode,
+          namaSekolah: r.namaSekolah || getSchoolLabel(normCode),
+          kelas: normCls,
+          namaMurid: nama,
+          activities: [],
+          byChapter: {},
+          bilAmaliSelesai: amali,
+          bilKlinikSelesai: klinik,
+          latestAt: ts,
+          latestAct: r
+        });
+      }
+      const agg = map.get(sKey);
+      // Pilih ejaan kelas paling bersih (mengandungi ruang, cth "4 SAINS 1" mengatasi "4SAINS1")
+      if (normCls && (!agg.kelas || (normCls.includes(" ") && !agg.kelas.includes(" ")))) {
+        agg.kelas = normCls;
+      }
+      agg.activities.push({
+        idAktiviti: r.idAktiviti || "DIAGNOSTIK_PBD",
+        chapterId: chId,
+        jenisAktiviti: r.jenisAktiviti || "Diagnostik PBD",
+        tajukBab: r.tajukBab || "Keseluruhan 13 Bab",
+        skorPeratus: skor,
+        tpTunggal: r.tpTunggal || (KSSM ? KSSM.getPbdBand(skor).exact : "TP1"),
+        bilAmaliSelesai: amali,
+        updatedAt: ts
+      });
+      agg.bilAmaliSelesai = Math.max(agg.bilAmaliSelesai, amali);
+      agg.bilKlinikSelesai = Math.max(agg.bilKlinikSelesai, klinik);
+      if (ts >= agg.latestAt) {
+        agg.latestAt = ts;
+        agg.latestAct = r;
+      }
+      if (chId) {
+        const prev = agg.byChapter[chId];
+        if (!prev || skor >= prev.skorPeratus) {
+          agg.byChapter[chId] = {
+            skorPeratus: skor,
+            tpTunggal: r.tpTunggal || (KSSM ? KSSM.getPbdBand(skor).exact : "TP1"),
+            jenisAktiviti: r.jenisAktiviti || "Kuiz"
+          };
+        }
+      }
+    });
+
+    return Array.from(map.values()).map((agg) => {
+      const scores = agg.activities.map((a) => a.skorPeratus);
+      const avgSkor = scores.length ? Math.round(scores.reduce((s, v) => s + v, 0) / scores.length) : 0;
+      const bandObj = KSSM ? KSSM.getPbdBand(avgSkor) : { band: "TP1 - TP2", exact: "TP1" };
+      const latest = agg.latestAct || {};
+      return {
+        studentKey: agg.studentKey,
+        kodSekolah: agg.kodSekolah,
+        namaSekolah: agg.namaSekolah,
+        kelas: agg.kelas,
+        namaMurid: agg.namaMurid,
+        jenisAktiviti: latest.jenisAktiviti || "Diagnostik PBD",
+        tajukBab: latest.tajukBab || "Keseluruhan 13 Bab",
+        skorPeratus: avgSkor,
+        latestSkor: Number(latest.skorPeratus ?? avgSkor),
+        tahapPenguasaan: bandObj.band,
+        tpTunggal: bandObj.exact,
+        bilAmaliSelesai: agg.bilAmaliSelesai,
+        bilKlinikSelesai: agg.bilKlinikSelesai,
+        bilAktiviti: agg.activities.length,
+        activities: agg.activities,
+        byChapter: agg.byChapter,
+        updatedAt: agg.latestAt
+      };
+    });
+  }
+
+  async function fetchSchoolCloudConfig(kod, silent) {
+    const norm = normalisasiKodSekolah(kod);
+    if (!norm) return null;
+    const endpoint = getActiveGasUrl(norm);
+    if (!endpoint || (typeof navigator !== "undefined" && navigator.onLine === false)) return null;
+    try {
+      const sep = endpoint.includes("?") ? "&" : "?";
+      const resp = await fetch(`${endpoint}${sep}action=config&kodSekolah=${encodeURIComponent(norm)}`, { method: "GET" });
+      if (!resp.ok) return null;
+      const data = await resp.json();
+      const cfg = data?.config;
+      if (!cfg) return null;
+
+      const patch = {};
+      if (cfg.namaSekolah) patch.name = cfg.namaSekolah;
+      if (cfg.ppdNegeri) patch.ppdState = cfg.ppdNegeri;
+      if (cfg.headPanelName) patch.headPanelName = cfg.headPanelName;
+      if (cfg.principalName) patch.principalName = cfg.principalName;
+      if (Object.keys(patch).length) saveSchoolProfile(norm, patch);
+
+      const t4 = Array.isArray(cfg.kelasT4) ? cfg.kelasT4 : [];
+      const t5 = Array.isArray(cfg.kelasT5) ? cfg.kelasT5 : [];
+      if (t4.length || t5.length) {
+        saveClassesForSchool(norm, { t4, t5 });
+      }
+      if (cfg.dskpTeacherNotes && typeof cfg.dskpTeacherNotes === "object") {
+        state.dskpTeacherNotes = Object.assign({}, state.dskpTeacherNotes, cfg.dskpTeacherNotes);
+        persistStore();
+      }
+      applyThemeAndSettings();
+      renderSidebar();
+      if (!silent) showToast(`☁️ Konfigurasi rasmi ${norm} dimuat daripada awan!§§☁️ Official config for ${norm} loaded from cloud!`);
+      return cfg;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  async function publishSchoolCloudConfig(kod) {
+    const norm = normalisasiKodSekolah(kod);
+    if (!norm) return { ok: false, error: "Kod sekolah kosong" };
+    const endpoint = getActiveGasUrl(norm);
+    if (!endpoint) return { ok: false, error: "URL Web App tiada" };
+    const prof = getSchoolProfile(norm);
+    const cls = getClassesForSchool(norm);
+    const payload = {
+      action: "saveConfig",
+      kodSekolah: norm,
+      namaSekolah: prof.name,
+      ppdNegeri: prof.ppdState,
+      kelasT4: cls.t4,
+      kelasT5: cls.t5,
+      headPanelName: prof.headPanelName,
+      principalName: prof.principalName,
+      dskpTeacherNotes: state.dskpTeacherNotes || {},
+      newPinHash: prof.pinHash || "",
+      currentPinHash: state.teacherSessionPin ? hashSecretPin(state.teacherSessionPin) : (prof.pinHash || "")
+    };
+    try {
+      const resp = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      });
+      if (resp.type === "opaque") return { ok: true, opaque: true };
+      const json = await resp.json().catch(() => ({ ok: resp.ok }));
+      return json;
+    } catch (err) {
+      return { ok: false, error: String(err) };
+    }
+  }
+
+  async function testGasConnection(url) {
+    const u = String(url || "").trim();
+    if (!u || !/^https:\/\/script\.google\.com\/macros\/s\//i.test(u)) {
+      return { ok: false, message: "Format URL tidak sah. Mesti bermula dengan https://script.google.com/macros/s/.../exec" };
+    }
+    try {
+      const sep = u.includes("?") ? "&" : "?";
+      const resp = await fetch(`${u}${sep}action=ping`, { method: "GET" });
+      if (!resp.ok) {
+        return { ok: false, message: `Pelayan memulangkan HTTP ${resp.status}. Pastikan akses Web App ditetapkan kepada "Anyone".` };
+      }
+      const data = await resp.json().catch(() => null);
+      if (data && data.ok) {
+        return { ok: true, message: `Sambungan berjaya! (${data.service || "Apps Script"} v${data.version || "1.0"})` };
+      }
+      return { ok: true, message: "Sambungan HTTP 200 diterima (Apps Script v1 serasi PBD)." };
+    } catch (err) {
+      return { ok: false, message: "Gagal menyambung (semak internet / CORS / tetapan Web App = Anyone)." };
+    }
+  }
+
+  function buildSmartShareUrl(opts) {
+    const o = opts || {};
+    const base = `${window.location.origin}${window.location.pathname}`;
+    const p = new URLSearchParams();
+    const kod = normalisasiKodSekolah(o.schoolCode);
+    if (kod) p.set("school", kod);
+    if (o.includeName && o.schoolName && kod !== DEFAULT_SCHOOL_CODE) {
+      p.set("name", String(o.schoolName).trim());
+    }
+    const kelas = normalisasiNamaKelas(o.className);
+    if (kelas && kelas !== "ALL") p.set("kelas", kelas);
+    if (o.lang && ["bm", "en", "dlp"].includes(o.lang)) p.set("lang", o.lang);
+    if (o.includeGas && o.gasUrl && o.gasUrl !== DEFAULT_GAS_WEBAPP_URL) {
+      const gasId = KSSM && typeof KSSM.extractGasScriptId === "function" ? KSSM.extractGasScriptId(o.gasUrl) : "";
+      if (gasId) p.set("gasId", gasId);
+      else p.set("gas", o.gasUrl);
+    }
+    if (o.target === "chapter" && o.chapterId) {
+      p.set("bab", o.chapterId);
+      if (o.wsTab && o.wsTab !== "nota") p.set("tab", o.wsTab);
+    } else if (o.target === "amali") {
+      p.set("view", "amali");
+    } else if (o.target === "clinic") {
+      p.set("view", "clinic");
+    } else if (o.target === "diag") {
+      p.set("view", "diag");
+    }
+    const qs = p.toString();
+    return qs ? `${base}?${qs}` : base;
+  }
+
   async function flushPbdOfflineQueue(notify) {
     const queue = readOfflinePbdQueue();
     if (!queue.length) return 0;
@@ -337,7 +679,8 @@
     let sent = 0;
     for (const item of queue) {
       try {
-        const resp = await fetch(endpoint, {
+        const targetEp = getActiveGasUrl(item.kodSekolah) || endpoint;
+        const resp = await fetch(targetEp, {
           method: "POST",
           headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify(item)
@@ -359,7 +702,7 @@
     const o = opts || {};
     const prof = state.studentProfile || {};
     const kodSekolah = normalisasiKodSekolah(prof.schoolCode);
-    const kelas = String(prof.className || "").trim().toUpperCase();
+    const kelas = normalisasiNamaKelas(prof.className || "");
     const namaMurid = String(prof.name || "").trim().toUpperCase();
 
     if (!kodSekolah || !kelas || !namaMurid) {
@@ -376,7 +719,7 @@
     const bilAmaliSelesai = state.amali.filter((a) => state.amaliCompleted[a.id]).length;
     const bilKlinikSelesai = window.KIMIA_CLINIC ? window.KIMIA_CLINIC.getScore(state.clinicQuizAnswers) : 0;
     const skorPeratus = Math.max(0, Math.min(100, Math.round(o.skorPeratus != null ? Number(o.skorPeratus) : (diag.overallPbdPct ?? 0))));
-    const tahapPenguasaan = KSSM ? KSSM.getPbdBand(skorPeratus).band : (skorPeratus >= 70 ? "TP5 - TP6" : skorPeratus >= 40 ? "TP3 - TP4" : "TP1 - TP2");
+    const bandObj = KSSM ? KSSM.getPbdBand(skorPeratus) : { band: skorPeratus >= 70 ? "TP5 - TP6" : skorPeratus >= 40 ? "TP3 - TP4" : "TP1 - TP2", exact: "TP1" };
 
     const payload = {
       kodSekolah,
@@ -387,14 +730,15 @@
       jenisAktiviti: o.jenisAktiviti || "Diagnostik PBD",
       tajukBab: biPlain(o.tajukBab || "Keseluruhan 13 Bab KSSM", "bm"),
       skorPeratus,
-      tahapPenguasaan,
+      tahapPenguasaan: bandObj.band,
+      tpTunggal: bandObj.exact,
       bilAmaliSelesai,
       bilKlinikSelesai
     };
 
     upsertLocalPbdRecord({ ...payload, updatedAt: new Date().toISOString() });
 
-    const endpoint = getActiveGasUrl();
+    const endpoint = getActiveGasUrl(kodSekolah);
     if (!endpoint) return payload;
 
     const isOffline = typeof navigator !== "undefined" && navigator.onLine === false;
@@ -440,20 +784,19 @@
   function getSchoolLabel(kod) {
     const norm = normalisasiKodSekolah(kod);
     if (!norm) return "";
-    if (norm === DEFAULT_SCHOOL_CODE) return DEFAULT_SCHOOL_NAME;
-    return `Sekolah (${norm})`;
+    return getSchoolProfile(norm).name;
   }
 
   function getUrlSchoolInfo() {
-    if (KSSM && typeof KSSM.getUrlSchoolParam === "function") {
-      return KSSM.getUrlSchoolParam();
+    if (KSSM && typeof KSSM.getUrlParams === "function") {
+      return KSSM.getUrlParams();
     }
     try {
       const raw = new URLSearchParams(window.location.search).get("school");
       const normalized = normalisasiKodSekolah(raw);
-      return { raw: raw || "", normalized, hasParam: !!normalized };
+      return { raw: raw || "", normalized, hasParam: !!normalized, kelas: "", name: "", lang: "", gas: "" };
     } catch (_) {
-      return { raw: "", normalized: "", hasParam: false };
+      return { raw: "", normalized: "", hasParam: false, kelas: "", name: "", lang: "", gas: "" };
     }
   }
 
@@ -600,10 +943,30 @@
         : (langMode === "en" ? "Collapse Sidebar (Focus Mode)" : "Kecilkan Bar Sisi (Mod Fokus Penuh)");
     }
 
-    document.getElementById("headerSiteTitle").textContent = biPlain(s.siteTitle);
-    document.getElementById("headerSiteSubtitle").innerHTML = biInline(s.siteSubtitle);
-    document.getElementById("footerSiteTitle").textContent = biPlain(s.siteTitle);
-    document.title = `${biPlain(s.siteTitle)} — ${biPlain(s.siteSubtitle)}`;
+    // Penjenamaan dinamik mengikut sekolah aktif jika guru/murid datang daripada sekolah lain
+    const activeBrandingCode = normalisasiKodSekolah(
+      (state.mode === "teacher" && state.pbdFilterSchool)
+        || state.teacherSchoolCode
+        || state.studentProfile?.schoolCode
+        || BOOT_URL_PARAMS.school
+    );
+    const activeBrandProf = activeBrandingCode && activeBrandingCode !== DEFAULT_SCHOOL_CODE
+      ? getSchoolProfile(activeBrandingCode)
+      : null;
+    const effTitle = (activeBrandProf && s.siteTitle === DEFAULT_SETTINGS.siteTitle)
+      ? `ChemLab • ${activeBrandProf.code}`
+      : biPlain(s.siteTitle);
+    const effSubHtml = (activeBrandProf && s.siteSubtitle === DEFAULT_SETTINGS.siteSubtitle)
+      ? biPair(`Panitia Kimia • ${activeBrandProf.name}`, `Chemistry Panel • ${activeBrandProf.name}`, true)
+      : biInline(s.siteSubtitle);
+    const effSubPlain = (activeBrandProf && s.siteSubtitle === DEFAULT_SETTINGS.siteSubtitle)
+      ? `Panitia Kimia • ${activeBrandProf.name}`
+      : biPlain(s.siteSubtitle);
+
+    document.getElementById("headerSiteTitle").textContent = effTitle;
+    document.getElementById("headerSiteSubtitle").innerHTML = effSubHtml;
+    document.getElementById("footerSiteTitle").textContent = effTitle;
+    document.title = `${effTitle} — ${effSubPlain}`;
 
     // Segerakkan status aktif pada Panel Pemilih Tema Pelajar
     document.querySelectorAll("#themePickerPopover [data-pick-theme]").forEach((b) => {
@@ -2979,6 +3342,412 @@
   }
 
   /* ========================================================================
+     MOD GURU: MODAL PAUTAN PINTAR & KOD QR + TEMPLAT GOOGLE APPS SCRIPT
+     ======================================================================== */
+  const EMBEDDED_GAS_TEMPLATE = `/**
+ * ChemLab Multi-Sekolah — Google Apps Script Web App (v2.0)
+ * Pasang dalam Google Sheets -> Extensions -> Apps Script -> Deploy as Web App (Anyone)
+ */
+var SHEET_REKOD = "Rekod_PBD";
+var SHEET_CONFIG = "Konfigurasi_Sekolah";
+var PIN_SEKOLAH_LALAI = ""; // Pilihan: isi PIN khas sekolah (cth: "123456")
+
+function getOrCreateSheet_(name, headers) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sh = ss.getSheetByName(name);
+  if (!sh) {
+    sh = ss.insertSheet(name);
+    if (headers && headers.length) {
+      sh.getRange(1, 1, 1, headers.length).setValues([headers]);
+      sh.setFrozenRows(1);
+      sh.getRange(1, 1, 1, headers.length).setFontWeight("bold");
+    }
+  }
+  return sh;
+}
+function normSchool_(k) { return String(k || "").replace(/[@\\s]+/g, "").trim().toUpperCase(); }
+function normClass_(k) { return String(k || "").replace(/\\s+/g, " ").trim().toUpperCase(); }
+function hashPinSimple_(raw) {
+  var s = String(raw || "").trim();
+  if (!s) return "";
+  var h1 = 2166136261 >>> 0, h2 = 5381 >>> 0;
+  for (var i = 0; i < s.length; i++) {
+    var c = s.charCodeAt(i);
+    h1 = Math.imul(h1 ^ c, 16777619) >>> 0;
+    h2 = (Math.imul(h2, 33) ^ c) >>> 0;
+  }
+  return ("00000000" + h1.toString(16)).slice(-8) + "-" + ("00000000" + h2.toString(16)).slice(-8);
+}
+function getSingleTp_(pct) {
+  var n = Number(pct || 0);
+  if (n >= 85) return "TP6"; if (n >= 70) return "TP5";
+  if (n >= 55) return "TP4"; if (n >= 40) return "TP3";
+  if (n >= 20) return "TP2"; return "TP1";
+}
+function jsonOut_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
+}
+function findConfigRow_(sh, kod) {
+  var vals = sh.getDataRange().getValues();
+  for (var i = 1; i < vals.length; i++) {
+    if (normSchool_(vals[i][0]) === kod) return { rowIndex: i + 1, row: vals[i] };
+  }
+  return null;
+}
+function doPost(e) {
+  try {
+    var data = JSON.parse((e && e.postData && e.postData.contents) ? e.postData.contents : "{}");
+    if (data && data.action === "saveConfig") {
+      var kodCfg = normSchool_(data.kodSekolah);
+      if (!kodCfg) return jsonOut_({ ok: false, error: "kodSekolah diperlukan" });
+      var shCfg = getOrCreateSheet_(SHEET_CONFIG, ["Kod Sekolah","Nama Sekolah","PPD / Negeri","Kelas T4 (JSON)","Kelas T5 (JSON)","Nama Ketua Panitia","Nama Pengetua / GKMP","Nota SP Guru (JSON)","PIN Hash","Kemaskini Terakhir"]);
+      var existing = findConfigRow_(shCfg, kodCfg);
+      if (existing && existing.row[8]) {
+        var reqH = String(existing.row[8]).trim();
+        var supH = String(data.currentPinHash || hashPinSimple_(data.pinSekolah || "")).trim();
+        if (reqH && supH !== reqH) return jsonOut_({ ok: false, error: "PIN sekolah tidak sah." });
+      }
+      var rowVals = [kodCfg, String(data.namaSekolah||""), String(data.ppdNegeri||""), JSON.stringify(data.kelasT4||[]), JSON.stringify(data.kelasT5||[]), String(data.headPanelName||""), String(data.principalName||""), JSON.stringify(data.dskpTeacherNotes||{}), String(data.newPinHash||(existing?existing.row[8]:"")||""), new Date().toISOString()];
+      if (existing) shCfg.getRange(existing.rowIndex, 1, 1, rowVals.length).setValues([rowVals]);
+      else shCfg.appendRow(rowVals);
+      return jsonOut_({ ok: true, action: "saveConfig", kodSekolah: kodCfg });
+    }
+    var sh = getOrCreateSheet_(SHEET_REKOD, ["Tarikh & Masa","Kod Sekolah","Nama Sekolah","Kelas","Nama Murid","ID Aktiviti","Jenis Aktiviti","Tajuk Bab","Skor (%)","Tahap Penguasaan","Cadangan TP (idMe)","Bil Amali","Bil Klinik"]);
+    var skor = Number(data.skorPeratus != null ? data.skorPeratus : (data.overallPbdPct || 0));
+    sh.appendRow([new Date().toISOString(), normSchool_(data.kodSekolah||data.schoolCode), String(data.namaSekolah||""), normClass_(data.kelas||data.className), String(data.namaMurid||data.studentName||"").toUpperCase(), String(data.idAktiviti||"DIAGNOSTIK_PBD"), String(data.jenisAktiviti||"Diagnostik PBD"), String(data.tajukBab||"KSSM Kimia"), skor, String(data.tahapPenguasaan||""), String(data.tpTunggal||getSingleTp_(skor)), Number(data.bilAmaliSelesai||0), Number(data.bilKlinikSelesai||0)]);
+    return jsonOut_({ ok: true });
+  } catch (err) { return jsonOut_({ ok: false, error: String(err) }); }
+}
+function doGet(e) {
+  try {
+    var p = (e && e.parameter) ? e.parameter : {};
+    var action = String(p.action || "").toLowerCase();
+    if (action === "ping") return jsonOut_({ ok: true, service: "ChemLab Multi-School PBD Sync", version: "2.0", timestamp: new Date().toISOString() });
+    var kod = normSchool_(p.kodSekolah || p.school);
+    if (action === "config") {
+      var shC = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEET_CONFIG);
+      var f = shC ? findConfigRow_(shC, kod) : null;
+      if (!f) return jsonOut_({ ok: true, config: null });
+      var r = f.row, sp = function(s, fb){ try { return JSON.parse(s); } catch(_) { return fb; } };
+      return jsonOut_({ ok: true, config: { kodSekolah: normSchool_(r[0]), namaSekolah: String(r[1]||""), ppdNegeri: String(r[2]||""), kelasT4: sp(r[3],[]), kelasT5: sp(r[4],[]), headPanelName: String(r[5]||""), principalName: String(r[6]||""), dskpTeacherNotes: sp(r[7],{}), hasPin: !!String(r[8]||"").trim(), updatedAt: String(r[9]||"") } });
+    }
+    var supPin = String(p.pinSekolah || "").trim();
+    var supHash = String(p.pinHash || hashPinSimple_(supPin)).trim();
+    if (PIN_SEKOLAH_LALAI && supPin !== PIN_SEKOLAH_LALAI && supHash !== hashPinSimple_(PIN_SEKOLAH_LALAI)) return jsonOut_({ ok: false, authRequired: true, error: "PIN Sekolah diperlukan." });
+    if (kod) {
+      var shA = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEET_CONFIG);
+      var fa = shA ? findConfigRow_(shA, kod) : null;
+      if (fa && String(fa.row[8]||"").trim() && supHash !== String(fa.row[8]).trim()) return jsonOut_({ ok: false, authRequired: true, error: "PIN Sekolah tidak sepadan." });
+    }
+    var sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEET_REKOD);
+    if (!sh) return jsonOut_({ ok: true, records: [] });
+    var vals = sh.getDataRange().getValues(), kF = normClass_(p.kelas || ""), recs = [];
+    for (var i = 1; i < vals.length; i++) {
+      var rw = vals[i], rK = normSchool_(rw[1]), rC = normClass_(rw[3]);
+      if (kod && rK !== kod) continue;
+      if (kF && kF !== "ALL" && rC !== kF) continue;
+      recs.push({ updatedAt: String(rw[0]||""), kodSekolah: rK, namaSekolah: String(rw[2]||""), kelas: rC, namaMurid: String(rw[4]||"").toUpperCase(), idAktiviti: String(rw[5]||"DIAGNOSTIK_PBD"), jenisAktiviti: String(rw[6]||"Rekod PBD"), tajukBab: String(rw[7]||"KSSM Kimia"), skorPeratus: Number(rw[8]||0), tahapPenguasaan: String(rw[9]||""), tpTunggal: String(rw[10]||getSingleTp_(rw[8])), bilAmaliSelesai: Number(rw[11]||0), bilKlinikSelesai: Number(rw[12]||0) });
+    }
+    return jsonOut_({ ok: true, records: recs });
+  } catch (err) { return jsonOut_({ ok: false, error: String(err), records: [] }); }
+}`;
+
+  function openGasTemplateModal() {
+    const modal = document.getElementById("gasTemplateModal");
+    const body = document.getElementById("gasTemplateBody");
+    if (!modal || !body) return;
+
+    body.innerHTML = `
+      <div class="def-box">
+        <strong>${biPair("Panduan 3 Minit Memasang Google Sheets Sekolah Sendiri", "3-Minute Guide to Set Up Your Own School Google Sheet")}:</strong>
+        <ol class="gas-steps-list">
+          <li>${biPair("Klik butang <strong>Buka Google Sheets Baharu</strong> di bawah untuk mencipta fail helaian PBD sekolah anda.", "Click <strong>Open New Google Sheet</strong> below to create your school's PBD spreadsheet.")}</li>
+          <li>${biPair("Dalam Google Sheets, klik menu <strong>Extensions → Apps Script</strong>, padam kod lalai, dan tampal kod <code>Code.gs</code> di bawah.", "In Google Sheets, click <strong>Extensions → Apps Script</strong>, clear the default code, and paste <code>Code.gs</code> below.")}</li>
+          <li>${biPair("Klik <strong>Deploy → New deployment → Web app</strong>. Tetapkan <em>Execute as: Me</em> dan <em>Who has access: Anyone</em>, kemudian klik <strong>Deploy</strong>.", "Click <strong>Deploy → New deployment → Web app</strong>. Set <em>Execute as: Me</em> and <em>Who has access: Anyone</em>, then click <strong>Deploy</strong>.")}</li>
+          <li>${biPair("Salin URL <code>/exec</code> yang dijana, tampal ke dalam <strong>Tab 7</strong>, klik <strong>🔌 Uji Sambungan</strong>, dan klik <strong>☁️ Terbitkan Konfigurasi Sekolah ke Awan</strong>.", "Copy the generated <code>/exec</code> URL, paste into <strong>Tab 7</strong>, click <strong>🔌 Test Connection</strong>, and click <strong>☁️ Publish School Config to Cloud</strong>.")}</li>
+        </ol>
+      </div>
+      <div class="btn-row" style="flex-wrap:wrap;">
+        <a href="https://sheets.new" target="_blank" rel="noopener noreferrer" class="btn btn-brand btn-sm">📄 ${biPair("Buka Google Sheets Baharu", "Open New Google Sheet", true)} ↗</a>
+        <button type="button" id="copyGasCodeBtn" class="btn btn-lime btn-sm">📋 ${biPair("Salin Kod Code.gs", "Copy Code.gs", true)}</button>
+        <button type="button" id="downloadGasCodeBtn" class="btn btn-light btn-sm">⬇ ${biPair("Muat Turun Code.gs", "Download Code.gs", true)}</button>
+      </div>
+      <pre id="gasCodePreviewBox" class="gas-code-pre">${escapeRaw(EMBEDDED_GAS_TEMPLATE)}</pre>
+    `;
+
+    let activeCode = EMBEDDED_GAS_TEMPLATE;
+    fetch("google-apps-script/Code.gs")
+      .then((r) => (r.ok ? r.text() : ""))
+      .then((txt) => {
+        if (txt && txt.includes("doPost")) {
+          activeCode = txt;
+          const pre = body.querySelector("#gasCodePreviewBox");
+          if (pre) pre.textContent = txt;
+        }
+      })
+      .catch(() => {});
+
+    body.querySelector("#copyGasCodeBtn").addEventListener("click", () => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(activeCode).then(
+          () => showToast("📋 Kod Code.gs disalin! Tampal dalam Apps Script Google Sheets anda.§§📋 Code.gs copied! Paste into your Google Sheets Apps Script."),
+          () => showToast("Sila salin kod secara manual daripada kotak di bawah.§§Please copy code manually from the box below.", "error")
+        );
+      }
+    });
+    body.querySelector("#downloadGasCodeBtn").addEventListener("click", () => {
+      const blob = new Blob([activeCode], { type: "text/plain;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "Code.gs";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      showToast("⬇ Fail Code.gs dimuat turun!§§⬇ Code.gs downloaded!");
+    });
+
+    modal.classList.remove("hidden");
+  }
+
+  function openSmartShareModal(initOpts) {
+    const modal = document.getElementById("smartShareModal");
+    const body = document.getElementById("smartShareBody");
+    if (!modal || !body) return;
+
+    const o = initOpts || {};
+    const defaultCode = normalisasiKodSekolah(
+      o.schoolCode || state.teacherSchoolCode || state.pbdFilterSchool || state.studentProfile?.schoolCode || DEFAULT_SCHOOL_CODE
+    ) || DEFAULT_SCHOOL_CODE;
+    const initTarget = o.target || "home";
+    const initChId = o.chapterId || state.selectedChapterId || "T4-B1";
+    const initWsTab = o.wsTab || state.activeWsTab || "nota";
+
+    const chOpts = CHAPTERS.map((c) => `<option value="${c.id}" ${c.id === initChId ? "selected" : ""}>T${c.form} Bab ${c.code} — ${biAttr(c.title)}</option>`).join("");
+
+    body.innerHTML = `
+      <div class="smart-share-grid">
+        <div class="stack-sm">
+          <div>
+            <label for="ssSchoolCode"><small><strong>🏫 ${biPair("Kod Sekolah", "School Code", true)}</strong></small></label>
+            <input id="ssSchoolCode" type="text" class="input-field auto-upper" value="${escapeRaw(defaultCode)}" placeholder="cth: XEE1234" />
+          </div>
+          <div>
+            <label for="ssClassSelect"><small><strong>🏷️ ${biPair("Kunci Kelas (Pilihan — Sifar Ralat Ejaan)", "Lock Class (Optional — Zero Typo)", true)}</strong></small></label>
+            <select id="ssClassSelect" class="select-field"></select>
+            <input id="ssClassManual" type="text" class="input-field auto-upper hidden" style="margin-top:0.35rem;" placeholder="cth: 4 SAINS 1" />
+          </div>
+          <div class="grid-2">
+            <div>
+              <label for="ssLangSel"><small><strong>🌐 ${biPair("Bahasa Lalai", "Default Language", true)}</strong></small></label>
+              <select id="ssLangSel" class="select-field">
+                <option value="">Ikut Pelayar Murid / Auto</option>
+                <option value="bm">BM (Bahasa Melayu)</option>
+                <option value="en">EN (English)</option>
+                <option value="dlp">DLP (Dwibahasa BM+EN)</option>
+              </select>
+            </div>
+            <div>
+              <label for="ssTargetSel"><small><strong>🎯 ${biPair("Sasaran Halaman", "Target View", true)}</strong></small></label>
+              <select id="ssTargetSel" class="select-field">
+                <option value="home" ${initTarget === "home" ? "selected" : ""}>Halaman Utama Portal</option>
+                <option value="chapter" ${initTarget === "chapter" ? "selected" : ""}>Tugasan Bab Khusus</option>
+                <option value="amali" ${initTarget === "amali" ? "selected" : ""}>Senarai 46 Amali Wajib 3D</option>
+                <option value="clinic" ${initTarget === "clinic" ? "selected" : ""}>Klinik Asas &amp; Misi Lulus</option>
+                <option value="diag" ${initTarget === "diag" ? "selected" : ""}>Kad Diagnostik PBD</option>
+              </select>
+            </div>
+          </div>
+          <div id="ssChapterRow" class="grid-2 ${initTarget === "chapter" ? "" : "hidden"}">
+            <div>
+              <label for="ssChapterSel"><small><strong>📘 ${biPair("Pilih Bab", "Select Chapter", true)}</strong></small></label>
+              <select id="ssChapterSel" class="select-field">${chOpts}</select>
+            </div>
+            <div>
+              <label for="ssWsTabSel"><small><strong>📑 ${biPair("Tab Bab", "Chapter Tab", true)}</strong></small></label>
+              <select id="ssWsTabSel" class="select-field">
+                <option value="nota" ${initWsTab === "nota" ? "selected" : ""}>Nota &amp; Peta Minda</option>
+                <option value="amali" ${initWsTab === "amali" ? "selected" : ""}>Amali Wajib 3D</option>
+                <option value="simulasi" ${initWsTab === "simulasi" ? "selected" : ""}>Simulasi</option>
+                <option value="modul" ${initWsTab === "modul" ? "selected" : ""}>Kuiz Latihan</option>
+                <option value="bahan" ${initWsTab === "bahan" ? "selected" : ""}>Bahan &amp; Modul</option>
+                <option value="spm" ${initWsTab === "spm" ? "selected" : ""}>Soalan SPM</option>
+              </select>
+            </div>
+          </div>
+          <div class="ss-checks">
+            <label class="ss-chk-row"><input id="ssIncludeName" type="checkbox" checked /> <span>${biPair("Sertakan Nama Rasmi Sekolah dalam pautan", "Include Official School Name in link", true)}</span></label>
+            <label class="ss-chk-row"><input id="ssIncludeGas" type="checkbox" checked /> <span>${biPair("Sertakan ID Google Sheets sekolah sendiri (gasId)", "Include school's own Google Sheets ID (gasId)", true)}</span></label>
+          </div>
+        </div>
+
+        <div class="ss-qr-panel">
+          <div id="ssQrStage" class="ss-qr-box"></div>
+          <small id="ssQrCaption" class="muted-text" style="text-align:center;font-size:0.76rem;"></small>
+          <div class="btn-row" style="justify-content:center;flex-wrap:wrap;">
+            <button type="button" id="ssDownloadQrBtn" class="btn btn-light btn-sm">⬇ ${biPair("Muat Turun QR (PNG)", "Download QR (PNG)", true)}</button>
+            <button type="button" id="ssProjectQrBtn" class="btn btn-lime btn-sm">📽️ ${biPair("Papar QR Skrin LCD", "LCD Fullscreen QR", true)}</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack-xs">
+        <label for="ssUrlOutput"><small><strong>🔗 ${biPair("Pautan Pintar Dijana", "Generated Smart Link", true)}</strong></small></label>
+        <div class="school-code-input-row">
+          <input id="ssUrlOutput" type="text" class="input-field" readonly />
+          <button type="button" id="ssCopyUrlBtn" class="btn btn-brand btn-sm">📋 ${biPair("Salin", "Copy", true)}</button>
+        </div>
+        <div class="btn-row" style="flex-wrap:wrap;margin-top:0.25rem;">
+          <a id="ssWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-sm">💬 ${biPair("Kongsi WhatsApp", "Share WhatsApp", true)} ↗</a>
+          <a id="ssClassroomBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-sm">🎓 ${biPair("Kongsi Google Classroom / DELIMa", "Share Google Classroom / DELIMa", true)} ↗</a>
+        </div>
+      </div>
+    `;
+
+    const schoolInp = body.querySelector("#ssSchoolCode");
+    const clsSel = body.querySelector("#ssClassSelect");
+    const clsMan = body.querySelector("#ssClassManual");
+    const langSel = body.querySelector("#ssLangSel");
+    const targetSel = body.querySelector("#ssTargetSel");
+    const chRow = body.querySelector("#ssChapterRow");
+    const chSel = body.querySelector("#ssChapterSel");
+    const wsTabSel = body.querySelector("#ssWsTabSel");
+    const incName = body.querySelector("#ssIncludeName");
+    const incGas = body.querySelector("#ssIncludeGas");
+    const qrStage = body.querySelector("#ssQrStage");
+    const qrCap = body.querySelector("#ssQrCaption");
+    const urlOut = body.querySelector("#ssUrlOutput");
+    const waBtn = body.querySelector("#ssWhatsappBtn");
+    const gcBtn = body.querySelector("#ssClassroomBtn");
+
+    function populateClasses(kod, presetClass) {
+      const cls = getClassesForSchool(kod);
+      const opts = [
+        `<option value="">Semua Kelas (Murid pilih sendiri)</option>`,
+        cls.t4.length ? `<optgroup label="Tingkatan 4">${cls.t4.map((c) => `<option value="${escapeRaw(c)}">${escapeRaw(c)}</option>`).join("")}</optgroup>` : "",
+        cls.t5.length ? `<optgroup label="Tingkatan 5">${cls.t5.map((c) => `<option value="${escapeRaw(c)}">${escapeRaw(c)}</option>`).join("")}</optgroup>` : "",
+        `<option value="__MANUAL__">Taip Kelas Secara Manual...</option>`
+      ].join("");
+      clsSel.innerHTML = opts;
+      if (presetClass && presetClass !== "ALL") {
+        const all = [...cls.t4, ...cls.t5];
+        if (all.includes(presetClass)) {
+          clsSel.value = presetClass;
+          clsMan.classList.add("hidden");
+        } else {
+          clsSel.value = "__MANUAL__";
+          clsMan.classList.remove("hidden");
+          clsMan.value = presetClass;
+        }
+      } else {
+        clsSel.value = "";
+        clsMan.classList.add("hidden");
+      }
+    }
+
+    let currentUrl = "";
+    function refreshShareOutput() {
+      const kod = normalisasiKodSekolah(schoolInp.value) || DEFAULT_SCHOOL_CODE;
+      const prof = getSchoolProfile(kod);
+      const clsVal = clsSel.value === "__MANUAL__" ? normalisasiNamaKelas(clsMan.value) : clsSel.value;
+      const gasUrl = getActiveGasUrl(kod);
+      chRow.classList.toggle("hidden", targetSel.value !== "chapter");
+
+      currentUrl = buildSmartShareUrl({
+        schoolCode: kod,
+        schoolName: prof.hasCustomName ? prof.name : "",
+        includeName: incName.checked,
+        className: clsVal,
+        lang: langSel.value,
+        includeGas: incGas.checked,
+        gasUrl,
+        target: targetSel.value,
+        chapterId: chSel.value,
+        wsTab: wsTabSel.value
+      });
+
+      urlOut.value = currentUrl;
+      if (window.CHEMLAB_QR && typeof window.CHEMLAB_QR.renderSvg === "function") {
+        const svg = window.CHEMLAB_QR.renderSvg(currentUrl, { size: 210 });
+        qrStage.innerHTML = svg || `<span class="muted-text" style="font-size:0.78rem;">Pautan terlalu panjang untuk QR — nyahpilih opsyen tambahan.</span>`;
+      }
+      qrCap.textContent = `${prof.name} (${kod})${clsVal ? ` • Kelas ${clsVal}` : ""}${langSel.value ? ` • ${langSel.value.toUpperCase()}` : ""}`;
+
+      const shareTitle = `ChemLab KSSM • ${prof.name}${clsVal ? ` (${clsVal})` : ""}`;
+      const waText = `Assalamualaikum & salam sejahtera murid-murid${clsVal ? ` ${clsVal}` : ""}, sila buka pautan Kimia KSSM berikut:\n${currentUrl}`;
+      waBtn.href = `https://wa.me/?text=${encodeURIComponent(waText)}`;
+      gcBtn.href = `https://classroom.google.com/share?url=${encodeURIComponent(currentUrl)}&title=${encodeURIComponent(shareTitle)}`;
+    }
+
+    populateClasses(defaultCode, o.className || "");
+    refreshShareOutput();
+
+    schoolInp.addEventListener("change", () => {
+      const n = normalisasiKodSekolah(schoolInp.value) || DEFAULT_SCHOOL_CODE;
+      schoolInp.value = n;
+      populateClasses(n, "");
+      refreshShareOutput();
+    });
+    clsSel.addEventListener("change", () => {
+      clsMan.classList.toggle("hidden", clsSel.value !== "__MANUAL__");
+      if (clsSel.value === "__MANUAL__") clsMan.focus();
+      refreshShareOutput();
+    });
+    [clsMan, langSel, targetSel, chSel, wsTabSel, incName, incGas].forEach((el) => {
+      el.addEventListener("input", refreshShareOutput);
+      el.addEventListener("change", refreshShareOutput);
+    });
+
+    body.querySelector("#ssCopyUrlBtn").addEventListener("click", () => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(currentUrl).then(
+          () => showToast("🔗 Pautan pintar disalin!§§🔗 Smart link copied!"),
+          () => showToast(currentUrl)
+        );
+      } else {
+        urlOut.select();
+        document.execCommand("copy");
+        showToast("🔗 Pautan pintar disalin!§§🔗 Smart link copied!");
+      }
+    });
+
+    body.querySelector("#ssDownloadQrBtn").addEventListener("click", () => {
+      const kod = normalisasiKodSekolah(schoolInp.value) || DEFAULT_SCHOOL_CODE;
+      const clsVal = clsSel.value === "__MANUAL__" ? normalisasiNamaKelas(clsMan.value) : clsSel.value;
+      const fname = `chemlab-qr-${kod.toLowerCase()}${clsVal ? `-${clsVal.toLowerCase().replace(/\s+/g, "-")}` : ""}.png`;
+      if (window.CHEMLAB_QR && window.CHEMLAB_QR.downloadPng(currentUrl, fname, 680)) {
+        showToast("⬇ Imej Kod QR (PNG) dimuat turun!§§⬇ QR Code PNG downloaded!");
+      }
+    });
+
+    body.querySelector("#ssProjectQrBtn").addEventListener("click", () => {
+      const kod = normalisasiKodSekolah(schoolInp.value) || DEFAULT_SCHOOL_CODE;
+      const prof = getSchoolProfile(kod);
+      const clsVal = clsSel.value === "__MANUAL__" ? normalisasiNamaKelas(clsMan.value) : clsSel.value;
+      const svg = window.CHEMLAB_QR ? window.CHEMLAB_QR.renderSvg(currentUrl, { size: 420 }) : "";
+      const w = window.open("", "_blank");
+      if (!w) {
+        showToast("Sila benarkan pop-up pelayar untuk paparan QR skrin penuh.§§Please allow pop-ups for fullscreen QR.", "error");
+        return;
+      }
+      w.document.write(`<!DOCTYPE html><html lang="ms"><head><meta charset="UTF-8"/><title>QR ChemLab — ${escapeRaw(prof.name)}</title>
+        <style>body{font-family:'Segoe UI',Arial,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:24px;background:#f8fafc;color:#0f172a;text-align:center;}
+        .card{background:#fff;border:2px solid #cbd5e1;border-radius:20px;padding:28px 36px;max-width:620px;box-shadow:0 16px 40px rgba(15,23,42,.12);}
+        h1{margin:0 0 6px;font-size:24px;}h2{margin:0 0 18px;font-size:17px;color:#0284c7;}
+        .url{word-break:break-all;font-family:monospace;font-size:13px;background:#f1f5f9;padding:8px 12px;border-radius:8px;margin-top:14px;color:#334155;}
+        .bar{margin-top:16px;display:flex;gap:10px;justify-content:center;}button{padding:9px 18px;border:none;border-radius:10px;font-weight:700;cursor:pointer;background:#0284c7;color:#fff;}
+        @media print{.bar{display:none!important;}}</style></head>
+        <body><div class="card"><h1>${escapeRaw(prof.name)} (${escapeRaw(kod)})</h1>
+        <h2>Imbas Kod QR untuk Masuk Portal Kimia KSSM${clsVal ? ` • Kelas ${escapeRaw(clsVal)}` : ""}</h2>
+        <div>${svg}</div><div class="url">${escapeRaw(currentUrl)}</div>
+        <div class="bar"><button onclick="window.print()">🖨️ Cetak Poster QR</button><button style="background:#e2e8f0;color:#0f172a" onclick="window.close()">✕ Tutup</button></div>
+        </div></body></html>`);
+      w.document.close();
+    });
+
+    modal.classList.remove("hidden");
+  }
+
+  /* ========================================================================
      MOD GURU (CMS PENUH + EKSPORT / IMPORT SANDARAN JSON)
      ======================================================================== */
   function renderTeacherCms() {
@@ -2990,72 +3759,268 @@
     const tab = state.activeCmsTab;
 
     if (tab === "pbd") {
-      const normSchool = normalisasiKodSekolah(state.pbdFilterSchool) || DEFAULT_SCHOOL_CODE;
+      // Perlindungan Privasi Multi-Sekolah: Mod PdP Tetamu tidak mendedahkan data PBD murid
+      if (state.teacherRole === "pdp") {
+        area.innerHTML = `
+          <div class="card stack-md" style="max-width:680px;">
+            <div>
+              <span class="hero-pill pill-amber">🔒 ${biPair("PERLINDUNGAN PRIVASI DATA MURID", "STUDENT DATA PRIVACY PROTECTION", true)}</span>
+              <h3 style="margin-top:0.4rem;">📊 ${biPair("Pemantauan PBD Memerlukan Profil & PIN Sekolah", "PBD Monitor Requires School Code & PIN")}</h3>
+              <p class="muted-text" style="font-size:0.86rem;">${biPair(
+                "Anda kini berada dalam <strong>Mod PdP Sahaja</strong> (skema jawapan & projektor telah dibuka). Untuk melindungi privasi rekod PBD murid setiap sekolah, sila daftar masuk menggunakan <strong>Kod Sekolah & PIN Sekolah</strong> anda sendiri.",
+                "You are currently in <strong>PdP-Only Mode</strong> (answer schemes & projector unlocked). To protect student PBD privacy across schools, please sign in with your own <strong>School Code & School PIN</strong>."
+              )}</p>
+            </div>
+            <div class="btn-row">
+              <button type="button" id="pdpUpgradeSchoolBtn" class="btn btn-brand">🏫 ${biPair("Daftar / Masuk Panel Sekolah Saya", "Set Up / Sign In to My School Panel", true)}</button>
+              <button type="button" id="pdpOpenGasGuideBtn" class="btn btn-light">☁️ ${biPair("Panduan Google Sheets Sekolah Sendiri", "Own Google Sheets Setup Guide", true)}</button>
+            </div>
+          </div>
+        `;
+        area.querySelector("#pdpUpgradeSchoolBtn").addEventListener("click", () => openTeacherAuthModal("school"));
+        area.querySelector("#pdpOpenGasGuideBtn").addEventListener("click", openGasTemplateModal);
+        return;
+      }
+
+      const isSchoolLocked = state.teacherRole === "school" && !!state.teacherSchoolCode;
+      const normSchool = isSchoolLocked
+        ? normalisasiKodSekolah(state.teacherSchoolCode)
+        : (normalisasiKodSekolah(state.pbdFilterSchool) || DEFAULT_SCHOOL_CODE);
       state.pbdFilterSchool = normSchool;
       const isSmkm = normSchool === DEFAULT_SCHOOL_CODE;
-      const schoolLabel = getSchoolLabel(normSchool);
+      const schoolProf = getSchoolProfile(normSchool);
+      const schoolLabel = schoolProf.name;
       const schoolCls = getClassesForSchool(normSchool);
       const hasConfiguredCls = schoolCls.hasConfigured;
-      const activeKelasFilter = state.pbdFilterClass === "ALL" ? "" : String(state.pbdFilterClass || "").trim().toUpperCase();
+      const activeKelasFilter = state.pbdFilterClass === "ALL" ? "" : normalisasiNamaKelas(state.pbdFilterClass || "");
+      const activeKelasKey = kelasMatchKey(activeKelasFilter);
       const offlineQueueCount = readOfflinePbdQueue().length;
+      const searchQ = String(state.pbdSearchQuery || "").trim().toUpperCase();
+      const chFilter = state.pbdFilterChapter || "ALL";
+      const sortBy = state.pbdSortBy || "name";
+      const viewMode = state.pbdViewMode || "summary";
 
-      const normalizedAll = (state.pbdRecords || []).map((r) => ({
-        ...r,
-        kodSekolah: normalisasiKodSekolah(r.kodSekolah || r.schoolCode || DEFAULT_SCHOOL_CODE),
-        kelas: String(r.kelas || r.className || "").toUpperCase(),
-        namaMurid: String(r.namaMurid || r.studentName || r.nama || "MURID").toUpperCase(),
-        skorPeratus: Number(r.skorPeratus ?? r.overallPbdPct ?? r.skorPbd ?? 0),
-        bilAmaliSelesai: Number(r.bilAmaliSelesai ?? r.amaliDone ?? 0),
-        bilKlinikSelesai: Number(r.bilKlinikSelesai ?? r.clinicScore ?? 0),
-        jenisAktiviti: r.jenisAktiviti || "Diagnostik PBD",
-        tajukBab: r.tajukBab || "Keseluruhan 13 Bab",
-        tahapPenguasaan: r.tahapPenguasaan || r.pbdBand || (KSSM ? KSSM.getPbdBand(Number(r.skorPeratus ?? r.overallPbdPct ?? 0)).band : "TP1 - TP2")
-      }));
+      const normalizedAll = (state.pbdRecords || []).map((r) => {
+        const skor = Number(r.skorPeratus ?? r.overallPbdPct ?? r.skorPbd ?? 0);
+        const bandObj = KSSM ? KSSM.getPbdBand(skor) : { band: "TP1 - TP2", exact: "TP1" };
+        return {
+          ...r,
+          kodSekolah: normalisasiKodSekolah(r.kodSekolah || r.schoolCode || DEFAULT_SCHOOL_CODE),
+          kelas: normalisasiNamaKelas(r.kelas || r.className || ""),
+          namaMurid: String(r.namaMurid || r.studentName || r.nama || "MURID").trim().toUpperCase(),
+          chapterId: r.chapterId || inferChapterIdFromActivity(r.idAktiviti, r.tajukBab),
+          skorPeratus: skor,
+          bilAmaliSelesai: Number(r.bilAmaliSelesai ?? r.amaliDone ?? 0),
+          bilKlinikSelesai: Number(r.bilKlinikSelesai ?? r.clinicScore ?? 0),
+          jenisAktiviti: r.jenisAktiviti || "Diagnostik PBD",
+          tajukBab: r.tajukBab || "Keseluruhan 13 Bab",
+          tahapPenguasaan: r.tahapPenguasaan || r.pbdBand || bandObj.band,
+          tpTunggal: r.tpTunggal || bandObj.exact
+        };
+      });
 
-      const schoolRecords = normalizedAll.filter((r) => r.kodSekolah === normSchool);
-      const filteredRecords = schoolRecords.filter((r) => {
+      const schoolRawRecords = normalizedAll.filter((r) => r.kodSekolah === normSchool);
+      const chapterFilteredRaw = chFilter === "ALL"
+        ? schoolRawRecords
+        : schoolRawRecords.filter((r) => r.chapterId === chFilter);
+
+      const aggregatedStudents = aggregateStudentPbd(chapterFilteredRaw);
+
+      const filterList = (list) => list.filter((r) => {
         if (activeKelasFilter) {
-          if (hasConfiguredCls && r.kelas !== activeKelasFilter) return false;
-          if (!hasConfiguredCls && !r.kelas.includes(activeKelasFilter)) return false;
+          if (hasConfiguredCls) {
+            if (kelasMatchKey(r.kelas) !== activeKelasKey) return false;
+          } else {
+            if (!kelasMatchKey(r.kelas).includes(activeKelasKey) && !r.kelas.includes(activeKelasFilter)) return false;
+          }
         }
+        if (searchQ && !r.namaMurid.includes(searchQ) && !r.kelas.includes(searchQ)) return false;
         const s = r.skorPeratus;
+        const exact = r.tpTunggal || (KSSM ? KSSM.getPbdBand(s).exact : "TP1");
         if (state.pbdFilterTp === "LOW" && s > 39) return false;
         if (state.pbdFilterTp === "MID" && (s < 40 || s > 69)) return false;
         if (state.pbdFilterTp === "HIGH" && s < 70) return false;
+        if (/^TP[1-6]$/.test(state.pbdFilterTp) && exact !== state.pbdFilterTp) return false;
         return true;
       });
 
-      const totalRec = filteredRecords.length;
-      const lowCnt = filteredRecords.filter((r) => r.skorPeratus <= 39).length;
-      const midCnt = filteredRecords.filter((r) => r.skorPeratus >= 40 && r.skorPeratus <= 69).length;
-      const highCnt = filteredRecords.filter((r) => r.skorPeratus >= 70).length;
+      const sortList = (list) => [...list].sort((a, b) => {
+        if (sortBy === "scoreDesc") return b.skorPeratus - a.skorPeratus || a.namaMurid.localeCompare(b.namaMurid);
+        if (sortBy === "scoreAsc") return a.skorPeratus - b.skorPeratus || a.namaMurid.localeCompare(b.namaMurid);
+        if (sortBy === "amaliDesc") return b.bilAmaliSelesai - a.bilAmaliSelesai || a.namaMurid.localeCompare(b.namaMurid);
+        if (sortBy === "recent") return String(b.updatedAt || "").localeCompare(String(a.updatedAt || ""));
+        return a.namaMurid.localeCompare(b.namaMurid);
+      });
+
+      const filteredStudents = sortList(filterList(aggregatedStudents));
+      const filteredLogs = sortList(filterList(chapterFilteredRaw));
+
+      const totalRec = filteredStudents.length;
+      const lowCnt = filteredStudents.filter((r) => r.skorPeratus <= 39).length;
+      const midCnt = filteredStudents.filter((r) => r.skorPeratus >= 40 && r.skorPeratus <= 69).length;
+      const highCnt = filteredStudents.filter((r) => r.skorPeratus >= 70).length;
+      const tpDistSingle = { TP1: 0, TP2: 0, TP3: 0, TP4: 0, TP5: 0, TP6: 0 };
+      filteredStudents.forEach((r) => {
+        const ex = r.tpTunggal || (KSSM ? KSSM.getPbdBand(r.skorPeratus).exact : "TP1");
+        if (tpDistSingle[ex] != null) tpDistSingle[ex]++;
+      });
       const pctOf = (n) => (totalRec > 0 ? Math.round((n / totalRec) * 100) : 0);
 
-      const baseLink = `${window.location.origin}${window.location.pathname}`;
-      const shareUrl = `${baseLink}?school=${encodeURIComponent(normSchool)}`;
+      const quickShareUrl = buildSmartShareUrl({
+        schoolCode: normSchool,
+        schoolName: schoolProf.hasCustomName ? schoolProf.name : "",
+        includeName: schoolProf.hasCustomName,
+        className: activeKelasFilter || "",
+        includeGas: true,
+        gasUrl: getActiveGasUrl(normSchool)
+      });
 
       const classFilterFieldHtml = hasConfiguredCls
         ? `<select id="cmsPbdClassSel" class="select-field">
-            <option value="" ${!activeKelasFilter ? "selected" : ""}>Semua Kelas (${schoolRecords.length})</option>
+            <option value="" ${!activeKelasFilter ? "selected" : ""}>Semua Kelas (${aggregatedStudents.length} murid)</option>
             ${schoolCls.t4.length ? `<optgroup label="Tingkatan 4 (${escapeRaw(normSchool)})">${schoolCls.t4.map((c) => `<option value="${escapeRaw(c)}" ${activeKelasFilter === c ? "selected" : ""}>${escapeRaw(c)}</option>`).join("")}</optgroup>` : ""}
             ${schoolCls.t5.length ? `<optgroup label="Tingkatan 5 (${escapeRaw(normSchool)})">${schoolCls.t5.map((c) => `<option value="${escapeRaw(c)}" ${activeKelasFilter === c ? "selected" : ""}>${escapeRaw(c)}</option>`).join("")}</optgroup>` : ""}
           </select>`
         : `<input id="cmsPbdClassText" type="text" class="input-field auto-upper" value="${escapeRaw(activeKelasFilter)}" placeholder="Semua Kelas / taip nama kelas..." />`;
+
+      const chapterFilterOpts = `<option value="ALL" ${chFilter === "ALL" ? "selected" : ""}>Semua Bab &amp; Aktiviti</option>` +
+        CHAPTERS.map((c) => `<option value="${c.id}" ${chFilter === c.id ? "selected" : ""}>T${c.form} Bab ${c.code} — ${biAttr(c.title)}</option>`).join("");
+
+      const summaryTableHtml = `
+        <div class="note-table-wrap">
+          <table class="note-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>${biPair("Nama Murid", "Student Name")}</th>
+                <th>${biPair("Kelas", "Class")}</th>
+                <th>${biPair("Aktiviti Terkini", "Latest Activity")}</th>
+                <th>${biPair("Purata (%)", "Avg (%)")}</th>
+                <th>${biPair("Amali", "Labs")}</th>
+                <th>${biPair("Julat PBD", "PBD Band")}</th>
+                <th>${biPair("TP idMe", "idMe TP")}</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${
+                filteredStudents.length
+                  ? filteredStudents
+                      .map((r, i) => {
+                        const pbd = KSSM ? KSSM.getPbdBand(r.skorPeratus) : { band: r.tahapPenguasaan, exact: r.tpTunggal, badgeClass: "tp-badge-low" };
+                        const actTxt = [r.jenisAktiviti, r.tajukBab].filter(Boolean).join(" — ");
+                        const detailsHtml = r.activities.length > 1
+                          ? `<details class="pbd-act-mini"><summary>${r.activities.length} ${biPair("aktiviti direkod", "activities logged", true)}</summary><ul>${r.activities.map((a) => `<li><strong>${escapeRaw(a.jenisAktiviti)}</strong> (${escapeRaw(a.tajukBab)}): <strong>${a.skorPeratus}%</strong> [${escapeRaw(a.tpTunggal)}]</li>`).join("")}</ul></details>`
+                          : "";
+                        return `
+                          <tr>
+                            <td>${i + 1}</td>
+                            <td><strong>${escapeRaw(r.namaMurid)}</strong>${detailsHtml}</td>
+                            <td><span class="sp-chip soft">${escapeRaw(r.kelas || "—")}</span></td>
+                            <td>${escapeRaw(actTxt)}</td>
+                            <td><strong>${r.skorPeratus}%</strong></td>
+                            <td><strong>${r.bilAmaliSelesai}/46</strong></td>
+                            <td><span class="tp-pill ${pbd.badgeClass}">${escapeRaw(r.tahapPenguasaan || pbd.band)}</span></td>
+                            <td><span class="tp-pill ${pbd.badgeClass}" style="font-weight:800;">${escapeRaw(r.tpTunggal || pbd.exact)}</span></td>
+                          </tr>`;
+                      })
+                      .join("")
+                  : `<tr><td colspan="8" style="text-align:center;padding:1.5rem;" class="muted-text">${biPair(
+                      `Tiada rekod murid bagi Kod Sekolah ${normSchool}${activeKelasFilter ? ` • Kelas ${activeKelasFilter}` : ""}. Klik "Muat Data PBD" untuk mengambil rekod daripada Google Sheets.`,
+                      `No student records for School Code ${normSchool}${activeKelasFilter ? ` • Class ${activeKelasFilter}` : ""}. Click "Load PBD Data" to fetch from Google Sheets.`
+                    )}</td></tr>`
+              }
+            </tbody>
+          </table>
+        </div>`;
+
+      const matrixTableHtml = `
+        <div class="note-table-wrap">
+          <table class="note-table pbd-matrix-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>${biPair("Nama Murid", "Student Name")}</th>
+                <th>${biPair("Kelas", "Class")}</th>
+                ${CHAPTERS.map((c) => `<th title="T${c.form} Bab ${c.code} — ${biAttr(c.title)}">T${c.form}B${c.num}</th>`).join("")}
+                <th>TP idMe</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${
+                filteredStudents.length
+                  ? filteredStudents.map((r, i) => {
+                      const ovBand = KSSM ? KSSM.getPbdBand(r.skorPeratus) : { badgeClass: "tp-badge-low", exact: "TP1" };
+                      return `<tr>
+                        <td>${i + 1}</td>
+                        <td><strong>${escapeRaw(r.namaMurid)}</strong></td>
+                        <td><span class="sp-chip soft">${escapeRaw(r.kelas || "—")}</span></td>
+                        ${CHAPTERS.map((c) => {
+                          const cell = r.byChapter[c.id];
+                          if (!cell) return `<td class="mx-empty">—</td>`;
+                          const cb = KSSM ? KSSM.getPbdBand(cell.skorPeratus) : { badgeClass: "tp-badge-low", exact: "TP1" };
+                          return `<td><span class="tp-pill ${cb.badgeClass}" title="${cell.skorPeratus}% (${escapeRaw(cell.jenisAktiviti)})">${escapeRaw(cell.tpTunggal || cb.exact)}</span></td>`;
+                        }).join("")}
+                        <td><span class="tp-pill ${ovBand.badgeClass}"><strong>${escapeRaw(r.tpTunggal || ovBand.exact)}</strong></span></td>
+                      </tr>`;
+                    }).join("")
+                  : `<tr><td colspan="${CHAPTERS.length + 4}" style="text-align:center;padding:1.5rem;" class="muted-text">Tiada rekod untuk dipaparkan pada Matriks 13 Bab.</td></tr>`
+              }
+            </tbody>
+          </table>
+        </div>`;
+
+      const logTableHtml = `
+        <div class="note-table-wrap">
+          <table class="note-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>${biPair("Nama Murid", "Student Name")}</th>
+                <th>${biPair("Kelas", "Class")}</th>
+                <th>${biPair("Jenis & Bab Aktiviti", "Activity & Chapter")}</th>
+                <th>${biPair("Skor (%)", "Score (%)")}</th>
+                <th>${biPair("TP idMe", "idMe TP")}</th>
+                <th>${biPair("Masa", "Timestamp")}</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${
+                filteredLogs.length
+                  ? filteredLogs.map((r, i) => {
+                      const pb = KSSM ? KSSM.getPbdBand(r.skorPeratus) : { badgeClass: "tp-badge-low", exact: "TP1" };
+                      const dt = r.updatedAt ? String(r.updatedAt).slice(0, 16).replace("T", " ") : "—";
+                      return `<tr>
+                        <td>${i + 1}</td>
+                        <td><strong>${escapeRaw(r.namaMurid)}</strong></td>
+                        <td><span class="sp-chip soft">${escapeRaw(r.kelas || "—")}</span></td>
+                        <td>${escapeRaw([r.jenisAktiviti, r.tajukBab].filter(Boolean).join(" — "))}</td>
+                        <td><strong>${r.skorPeratus}%</strong></td>
+                        <td><span class="tp-pill ${pb.badgeClass}">${escapeRaw(r.tpTunggal || pb.exact)}</span></td>
+                        <td><small class="muted-text">${escapeRaw(dt)}</small></td>
+                      </tr>`;
+                    }).join("")
+                  : `<tr><td colspan="7" style="text-align:center;padding:1.5rem;" class="muted-text">Tiada log aktiviti.</td></tr>`
+              }
+            </tbody>
+          </table>
+        </div>`;
 
       area.innerHTML = `
         <div class="card stack-md">
           <div class="card-header" style="margin-bottom:0;">
             <div>
               <span class="hero-pill pill-lime">🏫 ${escapeRaw(schoolLabel)} &bull; ${escapeRaw(normSchool)}</span>
+              ${isSchoolLocked ? `<span class="hero-pill pill-amber">🔒 ${biPair("Mod Privasi Sekolah", "School Privacy Mode", true)}</span>` : ""}
               ${offlineQueueCount > 0 ? `<span class="hero-pill pill-amber">📥 ${offlineQueueCount} ${biPair("Giliran Luar Talian", "Offline Queue", true)}</span>` : ""}
-              <h3 style="margin-top:0.35rem;">📊 ${biPair("8. Pemantauan PBD Murid (TP1 – TP6)", "8. Student PBD Monitor (TP1 – TP6)")}</h3>
+              <h3 style="margin-top:0.35rem;">📊 ${biPair("8. Pemantauan PBD Murid (TP1 – TP6 & Matriks 13 Bab)", "8. Student PBD Monitor (TP1 – TP6 & 13-Chapter Matrix)")}</h3>
               <p class="muted-text" style="font-size:0.84rem;margin:0.2rem 0 0;">${biPair(
-                "Muat data PBD secara langsung daripada Google Sheets Panitia mengikut Kod Sekolah & Kelas, pantau taburan TP1–TP6, serta eksport CSV atau cetak pelaporan kelas untuk sistem idMe.",
-                "Fetch live student PBD records from Panitia Google Sheets by School Code & Class, track TP1–TP6 distribution, and export CSV or print class reports for idMe."
+                "Muat data PBD daripada Google Sheets, pantau TP tunggal (TP1–TP6) untuk idMe, semak matriks 13 bab tanpa timpa rekod, dan jana Kod QR kelas.",
+                "Load PBD records from Google Sheets, track single TP1–TP6 levels for idMe, inspect the 13-chapter matrix without overwriting history, and generate class QR codes."
               )}</p>
             </div>
-            <div class="btn-row">
-              <button type="button" id="cmsCopySchoolUrlBtn" class="btn btn-light btn-sm" title="${escapeRaw(shareUrl)}">🔗 ${biPair(`Salin Pautan (?school=${normSchool})`, `Copy Link (?school=${normSchool})`, true)}</button>
+            <div class="btn-row" style="flex-wrap:wrap;">
+              <button type="button" id="cmsOpenSmartQrBtn" class="btn btn-lime btn-sm">📱 ${biPair("Pautan Pintar & Kod QR", "Smart Link & QR", true)}</button>
+              <button type="button" id="cmsCopySchoolUrlBtn" class="btn btn-light btn-sm" title="${escapeRaw(quickShareUrl)}">🔗 ${biPair(`Salin (?school=${normSchool})`, `Copy (?school=${normSchool})`, true)}</button>
               ${offlineQueueCount > 0 ? `<button type="button" id="cmsFlushQueueBtn" class="btn btn-brand btn-sm">☁️ ${biPair(`Segerak Giliran (${offlineQueueCount})`, `Flush Queue (${offlineQueueCount})`, true)}</button>` : ""}
             </div>
           </div>
@@ -3065,8 +4030,12 @@
               <div>
                 <label for="cmsPbdSchoolInput"><small><strong>🏫 ${biPair("Kod Sekolah", "School Code", true)}</strong></small></label>
                 <div class="school-code-input-row">
-                  <input id="cmsPbdSchoolInput" type="text" class="input-field" value="${escapeRaw(normSchool)}" placeholder="WEE1015" />
-                  <button type="button" id="cmsPbdResetSmkmBtn" class="btn btn-light btn-sm" title="Tetapkan lalai SMK Mutiara (WEE1015)">WEE1015</button>
+                  <input id="cmsPbdSchoolInput" type="text" class="input-field ${isSchoolLocked ? "is-locked" : ""}" value="${escapeRaw(normSchool)}" ${isSchoolLocked ? "readonly" : ""} placeholder="WEE1015" />
+                  ${
+                    isSchoolLocked
+                      ? `<button type="button" id="cmsSwitchSchoolAuthBtn" class="btn btn-light btn-sm">🔄 ${biPair("Tukar", "Switch", true)}</button>`
+                      : `<button type="button" id="cmsPbdResetSmkmBtn" class="btn btn-light btn-sm" title="Tetapkan lalai SMK Mutiara (WEE1015)">WEE1015</button>`
+                  }
                 </div>
                 <small id="cmsPbdSchoolLabel" class="school-hint-text">✓ ${escapeRaw(normSchool)} — ${escapeRaw(schoolLabel)}</small>
               </div>
@@ -3075,12 +4044,36 @@
                 ${classFilterFieldHtml}
               </div>
               <div>
-                <label for="cmsPbdTpSel"><small><strong>🎯 ${biPair("Tapis Kategori TP", "Filter TP Category", true)}</strong></small></label>
+                <label for="cmsPbdTpSel"><small><strong>🎯 ${biPair("Tapis TP / idMe", "Filter TP / idMe", true)}</strong></small></label>
                 <select id="cmsPbdTpSel" class="select-field">
                   <option value="ALL" ${state.pbdFilterTp === "ALL" ? "selected" : ""}>Semua TP / All Levels</option>
                   <option value="LOW" ${state.pbdFilterTp === "LOW" ? "selected" : ""}>TP1 – TP2 (0% – 39% • Pemulihan)</option>
                   <option value="MID" ${state.pbdFilterTp === "MID" ? "selected" : ""}>TP3 – TP4 (40% – 69% • Pengukuhan)</option>
                   <option value="HIGH" ${state.pbdFilterTp === "HIGH" ? "selected" : ""}>TP5 – TP6 (70% – 100% • Pengayaan)</option>
+                  <optgroup label="TP Tunggal (idMe)">
+                    ${["TP1","TP2","TP3","TP4","TP5","TP6"].map((t) => `<option value="${t}" ${state.pbdFilterTp === t ? "selected" : ""}>${t} sahaja</option>`).join("")}
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid-3" style="margin-top:0.55rem;">
+              <div>
+                <label for="cmsPbdSearchInput"><small><strong>🔎 ${biPair("Cari Nama Murid", "Search Student Name", true)}</strong></small></label>
+                <input id="cmsPbdSearchInput" type="text" class="input-field" value="${escapeRaw(state.pbdSearchQuery || "")}" placeholder="Taip nama murid..." />
+              </div>
+              <div>
+                <label for="cmsPbdChapterSel"><small><strong>📘 ${biPair("Tapis Mengikut Bab", "Filter by Chapter", true)}</strong></small></label>
+                <select id="cmsPbdChapterSel" class="select-field">${chapterFilterOpts}</select>
+              </div>
+              <div>
+                <label for="cmsPbdSortSel"><small><strong>⇅ ${biPair("Susun Mengikut", "Sort By", true)}</strong></small></label>
+                <select id="cmsPbdSortSel" class="select-field">
+                  <option value="name" ${sortBy === "name" ? "selected" : ""}>Nama Murid (A – Z)</option>
+                  <option value="scoreDesc" ${sortBy === "scoreDesc" ? "selected" : ""}>Skor Tertinggi dahulu</option>
+                  <option value="scoreAsc" ${sortBy === "scoreAsc" ? "selected" : ""}>Skor Terendah (Pemulihan dahulu)</option>
+                  <option value="amaliDesc" ${sortBy === "amaliDesc" ? "selected" : ""}>Bilangan Amali Terbanyak</option>
+                  <option value="recent" ${sortBy === "recent" ? "selected" : ""}>Aktiviti Paling Terkini</option>
                 </select>
               </div>
             </div>
@@ -3091,7 +4084,7 @@
                 <button type="button" id="cmsRecordCurrentStudentBtn" class="btn btn-light btn-sm">+ ${biPair("Segerak Sesi Semasa", "Sync Current Session", true)}</button>
               </div>
               <div class="btn-row">
-                <button type="button" id="cmsPbdExportCsvBtn" class="btn btn-lime btn-sm">📊 ${biPair("Muat Turun Rekod PBD (CSV)", "Download PBD Records (CSV)", true)}</button>
+                <button type="button" id="cmsPbdExportCsvBtn" class="btn btn-lime btn-sm">📊 ${biPair("Muat Turun CSV (idMe)", "Download CSV (idMe)", true)}</button>
                 <button type="button" id="cmsPbdPrintBtn" class="btn btn-light btn-sm">🖨️ ${biPair("Cetak Pelaporan PBD Kelas", "Print Class PBD Report", true)}</button>
               </div>
             </div>
@@ -3110,6 +4103,7 @@
                   </select>
                   <input id="cmsNewClassInput" type="text" class="input-field auto-upper" placeholder="Taip nama kelas baharu (cth: 4 MUTIARA / 5 SAINS 1)..." />
                   <button type="button" id="cmsAddClassBtn" class="btn btn-lime btn-sm">+ ${biPair("Tambah Kelas", "Add Class", true)}</button>
+                  <button type="button" id="cmsPublishClassesCloudBtn" class="btn btn-brand btn-sm" title="Terbitkan senarai kelas ke Google Sheets supaya murid nampak dropdown kelas secara automatik">☁️ ${biPair("Terbit ke Awan", "Publish to Cloud", true)}</button>
                   ${isSmkm ? `<button type="button" id="cmsResetClassesInlineBtn" class="btn btn-light btn-sm" title="Pulih senarai lalai WEE1015">↺ ${biPair("Lalai", "Reset", true)}</button>` : ""}
                 </div>
                 <div class="tcm-groups">
@@ -3138,72 +4132,39 @@
             </details>
           </div>
 
-          <!-- Kad Statistik Ringkasan TP -->
+          <!-- Kad Statistik Ringkasan TP & Jalur TP1-TP6 idMe -->
           <div class="pbd-summary-cards">
             <div class="pbd-stat-card stat-low">
               <div class="psc-top"><span class="tp-pill tp-badge-low">TP1 – TP2</span><span class="psc-pct">${pctOf(lowCnt)}%</span></div>
               <strong>${lowCnt} ${biPair("Murid", "Students", true)}</strong>
-              <small>${biPair("Pemulihan / Intervensi Klinik Asas (0% – 39%)", "Remedial / Basic Clinic Intervention (0% – 39%)", true)}</small>
+              <small>TP1: ${tpDistSingle.TP1} &bull; TP2: ${tpDistSingle.TP2} &bull; ${biPair("Pemulihan (0%–39%)", "Remedial (0%–39%)", true)}</small>
             </div>
             <div class="pbd-stat-card stat-mid">
               <div class="psc-top"><span class="tp-pill tp-badge-mid">TP3 – TP4</span><span class="psc-pct">${pctOf(midCnt)}%</span></div>
               <strong>${midCnt} ${biPair("Murid", "Students", true)}</strong>
-              <small>${biPair("Pengukuhan & Aplikasi (40% – 69%)", "Reinforcement & Application (40% – 69%)", true)}</small>
+              <small>TP3: ${tpDistSingle.TP3} &bull; TP4: ${tpDistSingle.TP4} &bull; ${biPair("Pengukuhan (40%–69%)", "Reinforcement (40%–69%)", true)}</small>
             </div>
             <div class="pbd-stat-card stat-high">
               <div class="psc-top"><span class="tp-pill tp-badge-high">TP5 – TP6</span><span class="psc-pct">${pctOf(highCnt)}%</span></div>
               <strong>${highCnt} ${biPair("Murid", "Students", true)}</strong>
-              <small>${biPair("Pengayaan & KBAT SPM (70% – 100%)", "Enrichment & SPM HOTS (70% – 100%)", true)}</small>
+              <small>TP5: ${tpDistSingle.TP5} &bull; TP6: ${tpDistSingle.TP6} &bull; ${biPair("Pengayaan (70%–100%)", "Enrichment (70%–100%)", true)}</small>
             </div>
           </div>
 
-          <!-- Jadual Rekod Murid -->
-          <div class="note-table-wrap">
-            <table class="note-table">
-              <thead>
-                <tr>
-                  <th>#</th>
-                  <th>${biPair("Nama Murid", "Student Name")}</th>
-                  <th>${biPair("Kelas", "Class")}</th>
-                  <th>${biPair("Bab / Aktiviti Terkini", "Latest Chapter / Activity")}</th>
-                  <th>${biPair("Skor (%)", "Score (%)")}</th>
-                  <th>${biPair("Bilangan Amali", "Labs Done")}</th>
-                  <th>${biPair("Tahap Penguasaan", "Mastery Level")}</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${
-                  filteredRecords.length
-                    ? filteredRecords
-                        .map((r, i) => {
-                          const pbd = KSSM ? KSSM.getPbdBand(r.skorPeratus) : { band: r.tahapPenguasaan, badgeClass: "tp-badge-low" };
-                          const actTxt = [r.jenisAktiviti, r.tajukBab].filter(Boolean).join(" — ");
-                          return `
-                            <tr>
-                              <td>${i + 1}</td>
-                              <td><strong>${escapeRaw(r.namaMurid)}</strong></td>
-                              <td><span class="sp-chip soft">${escapeRaw(r.kelas || "—")}</span></td>
-                              <td>${escapeRaw(actTxt)}</td>
-                              <td><strong>${r.skorPeratus}%</strong></td>
-                              <td><strong>${r.bilAmaliSelesai}/46</strong></td>
-                              <td><span class="tp-pill ${pbd.badgeClass}">${escapeRaw(r.tahapPenguasaan || pbd.band)}</span></td>
-                            </tr>`;
-                        })
-                        .join("")
-                    : `<tr><td colspan="7" style="text-align:center;padding:1.5rem;" class="muted-text">${biPair(
-                        `Tiada rekod murid bagi Kod Sekolah ${normSchool}${activeKelasFilter ? ` • Kelas ${activeKelasFilter}` : ""}. Klik "Muat Data PBD" untuk mengambil rekod daripada Google Sheets.`,
-                        `No student records for School Code ${normSchool}${activeKelasFilter ? ` • Class ${activeKelasFilter}` : ""}. Click "Load PBD Data" to fetch from Google Sheets.`
-                      )}</td></tr>`
-                }
-              </tbody>
-            </table>
+          <!-- Penukar Mod Paparan PBD -->
+          <div class="subtab-bar" style="flex-wrap:wrap;">
+            <button type="button" class="subtab-btn ${viewMode === "summary" ? "active" : ""}" data-pbd-view="summary">📋 ${biPair(`Ringkasan Murid idMe (${filteredStudents.length})`, `Student Summary idMe (${filteredStudents.length})`, true)}</button>
+            <button type="button" class="subtab-btn ${viewMode === "matrix" ? "active" : ""}" data-pbd-view="matrix">🧩 ${biPair("Matriks Murid × 13 Bab", "Student × 13-Chapter Matrix", true)}</button>
+            <button type="button" class="subtab-btn ${viewMode === "log" ? "active" : ""}" data-pbd-view="log">🕒 ${biPair(`Log Semua Aktiviti (${filteredLogs.length})`, `All Activity Log (${filteredLogs.length})`, true)}</button>
           </div>
+
+          ${viewMode === "matrix" ? matrixTableHtml : viewMode === "log" ? logTableHtml : summaryTableHtml}
         </div>
       `;
 
       const schoolInp = area.querySelector("#cmsPbdSchoolInput");
       const schoolLblEl = area.querySelector("#cmsPbdSchoolLabel");
-      if (schoolInp) {
+      if (schoolInp && !isSchoolLocked) {
         schoolInp.addEventListener("input", () => {
           const n = normalisasiKodSekolah(schoolInp.value) || DEFAULT_SCHOOL_CODE;
           if (schoolLblEl) schoolLblEl.textContent = `✓ ${n} — ${getSchoolLabel(n)}`;
@@ -3218,12 +4179,18 @@
           }
         });
       }
-      area.querySelector("#cmsPbdResetSmkmBtn").addEventListener("click", () => {
-        state.pbdFilterSchool = DEFAULT_SCHOOL_CODE;
-        state.pbdFilterClass = "ALL";
-        persistStore();
-        renderTeacherCms();
-      });
+      const switchSchoolBtn = area.querySelector("#cmsSwitchSchoolAuthBtn");
+      if (switchSchoolBtn) switchSchoolBtn.addEventListener("click", () => openTeacherAuthModal("school"));
+
+      const resetSmkmBtn = area.querySelector("#cmsPbdResetSmkmBtn");
+      if (resetSmkmBtn) {
+        resetSmkmBtn.addEventListener("click", () => {
+          state.pbdFilterSchool = DEFAULT_SCHOOL_CODE;
+          state.pbdFilterClass = "ALL";
+          persistStore();
+          renderTeacherCms();
+        });
+      }
       const classSel = area.querySelector("#cmsPbdClassSel");
       if (classSel) {
         classSel.addEventListener("change", (e) => {
@@ -3234,8 +4201,7 @@
       const classTxt = area.querySelector("#cmsPbdClassText");
       if (classTxt) {
         classTxt.addEventListener("change", (e) => {
-          const v = e.target.value.trim().toUpperCase();
-          state.pbdFilterClass = v || "ALL";
+          state.pbdFilterClass = normalisasiNamaKelas(e.target.value) || "ALL";
           renderTeacherCms();
         });
       }
@@ -3243,14 +4209,38 @@
         state.pbdFilterTp = e.target.value;
         renderTeacherCms();
       });
+      area.querySelector("#cmsPbdSearchInput").addEventListener("input", (e) => {
+        state.pbdSearchQuery = e.target.value;
+        renderTeacherCms();
+        const reInp = area.querySelector("#cmsPbdSearchInput");
+        if (reInp) { reInp.focus(); reInp.setSelectionRange(reInp.value.length, reInp.value.length); }
+      });
+      area.querySelector("#cmsPbdChapterSel").addEventListener("change", (e) => {
+        state.pbdFilterChapter = e.target.value;
+        renderTeacherCms();
+      });
+      area.querySelector("#cmsPbdSortSel").addEventListener("change", (e) => {
+        state.pbdSortBy = e.target.value;
+        renderTeacherCms();
+      });
+      area.querySelectorAll("[data-pbd-view]").forEach((b) => {
+        b.addEventListener("click", () => {
+          state.pbdViewMode = b.dataset.pbdView;
+          renderTeacherCms();
+        });
+      });
+
+      area.querySelector("#cmsOpenSmartQrBtn").addEventListener("click", () => {
+        openSmartShareModal({ schoolCode: normSchool, className: activeKelasFilter || "", target: "home" });
+      });
       area.querySelector("#cmsCopySchoolUrlBtn").addEventListener("click", () => {
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(shareUrl).then(
+          navigator.clipboard.writeText(quickShareUrl).then(
             () => showToast(`Pautan disalin: ?school=${normSchool}§§Link copied: ?school=${normSchool}`),
-            () => showToast(shareUrl)
+            () => showToast(quickShareUrl)
           );
         } else {
-          showToast(shareUrl);
+          showToast(quickShareUrl);
         }
       });
       const flushBtn = area.querySelector("#cmsFlushQueueBtn");
@@ -3263,8 +4253,8 @@
       area.querySelector("#cmsRecordCurrentStudentBtn").addEventListener("click", async () => {
         if (!state.studentProfile?.name) {
           state.studentProfile = {
-            schoolCode: normalisasiKodSekolah(schoolInp.value) || DEFAULT_SCHOOL_CODE,
-            className: activeKelasFilter || schoolCls.t4[0] || schoolCls.t5[0] || "4 AL-BUKHARI",
+            schoolCode: normSchool,
+            className: activeKelasFilter || schoolCls.t4[0] || schoolCls.t5[0] || "4 SAINS 1",
             name: "MURID CONTOH"
           };
         }
@@ -3275,14 +4265,12 @@
       // Kawalan Pengurusan Kelas Oleh Guru di Tab 8
       const clsMgrDet = area.querySelector("#cmsClassManagerDetails");
       if (clsMgrDet) {
-        clsMgrDet.addEventListener("toggle", () => {
-          state.pbdClassMgrOpen = clsMgrDet.open;
-        });
+        clsMgrDet.addEventListener("toggle", () => { state.pbdClassMgrOpen = clsMgrDet.open; });
       }
       const newClsInp = area.querySelector("#cmsNewClassInput");
       const newClsForm = area.querySelector("#cmsNewClassForm");
       const doAddClass = () => {
-        const clsName = String(newClsInp ? newClsInp.value : "").trim().toUpperCase();
+        const clsName = normalisasiNamaKelas(newClsInp ? newClsInp.value : "");
         const fKey = newClsForm && newClsForm.value === "t5" ? "t5" : "t4";
         if (!clsName) {
           showToast("Sila taip nama kelas baharu terlebih dahulu.§§Please type a class name first.", "error");
@@ -3299,6 +4287,14 @@
       };
       const addClsBtn = area.querySelector("#cmsAddClassBtn");
       if (addClsBtn) addClsBtn.addEventListener("click", doAddClass);
+      const pubClsBtn = area.querySelector("#cmsPublishClassesCloudBtn");
+      if (pubClsBtn) {
+        pubClsBtn.addEventListener("click", async () => {
+          const res = await publishSchoolCloudConfig(normSchool);
+          if (res && res.ok) showToast(`☁️ Senarai kelas & profil ${normSchool} diterbitkan ke Google Sheets!§§☁️ Class list & profile published to Google Sheets!`);
+          else showToast(`Gagal menerbitkan konfigurasi: ${res?.error || "Semak URL Apps Script v2.0"}§§Failed to publish config.`, "error");
+        });
+      }
       if (newClsInp) {
         newClsInp.addEventListener("input", () => { newClsInp.value = newClsInp.value.toUpperCase(); });
         newClsInp.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); doAddClass(); } });
@@ -3330,25 +4326,36 @@
       }
 
       area.querySelector("#cmsPbdFetchBtn").addEventListener("click", async () => {
-        const normalized = normalisasiKodSekolah(schoolInp.value) || DEFAULT_SCHOOL_CODE;
+        const normalized = isSchoolLocked
+          ? normalisasiKodSekolah(state.teacherSchoolCode)
+          : (normalisasiKodSekolah(schoolInp.value) || DEFAULT_SCHOOL_CODE);
         state.pbdFilterSchool = normalized;
         schoolInp.value = normalized;
         const curKelas = classSel
-          ? classSel.value.trim().toUpperCase()
+          ? normalisasiNamaKelas(classSel.value)
           : classTxt
-            ? classTxt.value.trim().toUpperCase()
+            ? normalisasiNamaKelas(classTxt.value)
             : "";
         state.pbdFilterClass = curKelas || "ALL";
         persistStore();
 
-        const endpoint = getActiveGasUrl();
+        const endpoint = getActiveGasUrl(normalized);
         const sep = endpoint.includes("?") ? "&" : "?";
-        const getUrl = `${endpoint}${sep}kodSekolah=${encodeURIComponent(normalized)}&kelas=${encodeURIComponent(curKelas)}`;
+        const pinHash = state.teacherSessionPin
+          ? hashSecretPin(state.teacherSessionPin)
+          : (getSchoolProfile(normalized).pinHash || "");
+        let getUrl = `${endpoint}${sep}kodSekolah=${encodeURIComponent(normalized)}&kelas=${encodeURIComponent(curKelas)}`;
+        if (state.teacherSessionPin) getUrl += `&pinSekolah=${encodeURIComponent(state.teacherSessionPin)}`;
+        if (pinHash) getUrl += `&pinHash=${encodeURIComponent(pinHash)}`;
 
         try {
           const resp = await fetch(getUrl, { method: "GET" });
           if (resp.ok) {
             const data = await resp.json();
+            if (data && data.authRequired) {
+              showToast(`🔒 ${data.error || "PIN Sekolah diperlukan untuk melihat data murid ini."}`, "error");
+              return;
+            }
             const incoming = Array.isArray(data)
               ? data
               : Array.isArray(data?.data)
@@ -3362,13 +4369,14 @@
               upsertLocalPbdRecord({
                 kodSekolah: recCode,
                 namaSekolah: rec.namaSekolah || getSchoolLabel(recCode),
-                kelas: String(rec.kelas || rec.className || "").toUpperCase(),
+                kelas: normalisasiNamaKelas(rec.kelas || rec.className || ""),
                 namaMurid: String(rec.namaMurid || rec.studentName || rec.nama || "MURID").toUpperCase(),
                 idAktiviti: rec.idAktiviti || "GOOGLE_SHEETS",
                 jenisAktiviti: rec.jenisAktiviti || "Rekod PBD",
                 tajukBab: rec.tajukBab || rec.aktiviti || "KSSM Kimia",
                 skorPeratus: Number(rec.skorPeratus ?? rec.overallPbdPct ?? rec.skorPbd ?? 0),
                 tahapPenguasaan: rec.tahapPenguasaan || rec.pbdBand || "",
+                tpTunggal: rec.tpTunggal || "",
                 bilAmaliSelesai: Number(rec.bilAmaliSelesai ?? rec.amaliDone ?? 0),
                 bilKlinikSelesai: Number(rec.bilKlinikSelesai ?? rec.clinicScore ?? 0),
                 updatedAt: rec.updatedAt || rec.timestamp || new Date().toISOString()
@@ -3387,38 +4395,45 @@
       area.querySelector("#cmsPbdExportCsvBtn").addEventListener("click", () => {
         const csvLines = [
           `"PELAPORAN PEMANTAUAN PBD MURID (idMe) — ${schoolLabel} (${normSchool})"`,
-          `"Kelas","${activeKelasFilter || "Semua Kelas"}","TP1-TP2","${lowCnt} (${pctOf(lowCnt)}%)","TP3-TP4","${midCnt} (${pctOf(midCnt)}%)","TP5-TP6","${highCnt} (${pctOf(highCnt)}%)"`,
-          `"Bil","Nama Murid","Kelas","Kod Sekolah","Bab / Aktiviti Terkini","Skor (%)","Bilangan Amali","Tahap Penguasaan"`
+          `"Kelas","${activeKelasFilter || "Semua Kelas"}","TP1","${tpDistSingle.TP1}","TP2","${tpDistSingle.TP2}","TP3","${tpDistSingle.TP3}","TP4","${tpDistSingle.TP4}","TP5","${tpDistSingle.TP5}","TP6","${tpDistSingle.TP6}"`,
+          `"Bil","Nama Murid","Kelas","Kod Sekolah","Bil Aktiviti","Aktiviti Terkini","Purata Skor (%)","Bilangan Amali","Julat PBD","Cadangan TP (idMe)"`
         ];
-        filteredRecords.forEach((r, i) => {
-          const pbd = KSSM ? KSSM.getPbdBand(r.skorPeratus) : { band: r.tahapPenguasaan };
+        filteredStudents.forEach((r, i) => {
+          const pbd = KSSM ? KSSM.getPbdBand(r.skorPeratus) : { band: r.tahapPenguasaan, exact: r.tpTunggal };
           const actTxt = [r.jenisAktiviti, r.tajukBab].filter(Boolean).join(" — ");
           csvLines.push([
             i + 1,
             `"${String(r.namaMurid).replace(/"/g, '""')}"`,
             `"${String(r.kelas || "").replace(/"/g, '""')}"`,
             `"${r.kodSekolah}"`,
+            r.bilAktiviti || 1,
             `"${String(actTxt).replace(/"/g, '""')}"`,
             `"${r.skorPeratus}%"`,
             `"${r.bilAmaliSelesai}/46"`,
-            `"${r.tahapPenguasaan || pbd.band}"`
+            `"${r.tahapPenguasaan || pbd.band}"`,
+            `"${r.tpTunggal || pbd.exact}"`
           ].join(","));
         });
         const blob = new Blob(["\uFEFF" + csvLines.join("\r\n")], { type: "text/csv;charset=utf-8;" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = `rekod-pbd-murid-${normSchool.toLowerCase()}-${new Date().toISOString().slice(0, 10)}.csv`;
+        a.download = `rekod-pbd-idme-${normSchool.toLowerCase()}-${new Date().toISOString().slice(0, 10)}.csv`;
         a.click();
-        showToast(`Rekod PBD (CSV) bagi ${normSchool} berjaya dimuat turun!§§PBD CSV for ${normSchool} downloaded!`);
+        showToast(`Rekod PBD idMe (CSV) bagi ${normSchool} berjaya dimuat turun!§§PBD idMe CSV for ${normSchool} downloaded!`);
       });
 
       area.querySelector("#cmsPbdPrintBtn").addEventListener("click", () => {
         if (!KSSM || typeof KSSM.openClassPbdPrintReport !== "function") return;
         const okPrint = KSSM.openClassPbdPrintReport({
           kodSekolah: normSchool,
-          namaSekolah: schoolLabel,
+          namaSekolah: schoolProf.name,
+          ppdState: schoolProf.ppdState,
+          logoDataUrl: schoolProf.logoDataUrl,
+          headPanelName: schoolProf.headPanelName,
+          teacherName: schoolProf.teacherName,
+          portalTitle: biPlain(state.settings?.siteTitle || "ChemLab KSSM"),
           kelasLabel: activeKelasFilter || "Semua Kelas",
-          records: filteredRecords
+          records: filteredStudents
         });
         if (!okPrint) showToast("Sila benarkan pop-up untuk mencetak Pelaporan PBD Kelas.§§Please allow pop-ups to print Class PBD Report.", "error");
       });
@@ -3542,22 +4557,29 @@
 
     if (tab === "settings") {
       const s = state.settings;
+      const isSchoolLocked = state.teacherRole === "school" && !!state.teacherSchoolCode;
+      const activeSchoolCode = isSchoolLocked
+        ? normalisasiKodSekolah(state.teacherSchoolCode)
+        : (normalisasiKodSekolah(state.pbdFilterSchool || state.studentProfile?.schoolCode) || DEFAULT_SCHOOL_CODE);
+      const schoolProf = getSchoolProfile(activeSchoolCode);
+      const schoolCls = getClassesForSchool(activeSchoolCode);
+      const activeGas = getActiveGasUrl(activeSchoolCode);
       const panSummary = KSSM ? KSSM.buildPanitiaSummaryData(state, CHAPTERS, SPM_BANK) : null;
       const evDoneAmali = panSummary ? panSummary.diag.doneAmali : 0;
       const evTotalAmali = panSummary ? panSummary.diag.totalAmali : state.amali.length;
       const evReadyCh = panSummary ? panSummary.chapterEvidence.filter((r) => r.uploadStatus === "Lengkap").length : 0;
-      const evPbdBand = panSummary ? panSummary.pbdOverall.band : "TP1 - TP2";
+      const evPbdBand = panSummary ? `${panSummary.pbdOverall.exact} (${panSummary.pbdOverall.band})` : "TP1 (TP1 - TP2)";
       const evPbdPct = panSummary ? (panSummary.diag.overallPbdPct != null ? panSummary.diag.overallPbdPct : panSummary.diag.overallMastery) : 0;
 
       area.innerHTML = `
         <div class="card stack-md panitia-evidence-card">
           <div class="card-header" style="margin-bottom:0;">
             <div>
-              <span class="hero-pill pill-lime">${biPair("EVIDEN FAIL PANITIA • SMK MUTIARA, LABUAN", "PANEL EVIDENCE FILE • SMK MUTIARA, LABUAN", true)}</span>
-              <h3 style="margin-top:0.35rem;">📂 ${biPair("Laporan Eviden Panitia Kimia", "Chemistry Panel Evidence Report")}</h3>
+              <span class="hero-pill pill-lime">🏫 ${biPair(`EVIDEN FAIL PANITIA • ${schoolProf.name} (${activeSchoolCode})`, `PANEL EVIDENCE FILE • ${schoolProf.name} (${activeSchoolCode})`, true)}</span>
+              <h3 style="margin-top:0.35rem;">📂 ${biPair("Laporan Eviden Panitia Kimia (Dinamik Mengikut Sekolah)", "Chemistry Panel Evidence Report (School-Branded)")}</h3>
               <p class="muted-text" style="margin-top:0.2rem;font-size:0.86rem;">${biPair(
-                "Jana ringkasan liputan 46 Amali Wajib, status muat naik bahan kesemua 13 bab dan pecahan pencapaian diagnostik PBD (TP1–TP6) dalam format CSV (Excel) atau Cetakan PDF rasmi berlogo sekolah.",
-                "Generate coverage summary of all 46 Compulsory Labs, material upload status for all 13 chapters and PBD (TP1–TP6) diagnostic breakdown in CSV or official school-logo PDF/Print view."
+                "Jana ringkasan liputan 46 Amali Wajib, status muat naik bahan 13 bab & pemetaan TP1–TP6 dalam CSV (Excel) atau Cetakan PDF rasmi berlogo & nama sekolah anda.",
+                "Generate coverage summary of all 46 Compulsory Labs, 13-chapter materials & TP1–TP6 breakdown in CSV or official school-branded PDF/Print view."
               )}</p>
             </div>
           </div>
@@ -3577,39 +4599,133 @@
             </div>
           </div>
 
-          <div class="btn-row">
-            <button id="exportPanitiaCsvBtn" class="btn btn-brand" type="button">📊 ${biPair("Muat Turun Laporan Kemajuan (CSV)", "Download Progress Report (CSV)", true)}</button>
-            <button id="printPanitiaReportBtn" class="btn btn-lime" type="button">🖨️ ${biPair("Cetak Ringkasan Fail Panitia (PDF / Print View)", "Print Panel Evidence Summary (PDF / Print View)", true)}</button>
+          <div class="btn-row" style="flex-wrap:wrap;">
+            <button id="exportPanitiaCsvBtn" class="btn btn-brand" type="button">📊 ${biPair(`Muat Turun Laporan (${activeSchoolCode} CSV)`, `Download Report (${activeSchoolCode} CSV)`, true)}</button>
+            <button id="printPanitiaReportBtn" class="btn btn-lime" type="button">🖨️ ${biPair(`Cetak Fail Panitia (${activeSchoolCode} PDF)`, `Print Panel File (${activeSchoolCode} PDF)`, true)}</button>
+            <button id="settingsOpenSmartQrBtn" class="btn btn-light" type="button">📱 ${biPair("Jana Pautan & Kod QR Sekolah", "Generate School Link & QR", true)}</button>
           </div>
         </div>
 
-        <div class="card stack-md" style="max-width:780px;">
-          <div>
-            <span class="sp-chip">${biPair("KONFIGURASI GOOGLE SHEETS & KELAS WEE1015", "GOOGLE SHEETS & WEE1015 CLASSES CONFIG", true)}</span>
-            <h3 style="margin-top:0.35rem;">☁️ ${biPair("Sambungan Web App Google Apps Script & Senarai Kelas SMK Mutiara", "Google Apps Script Web App & SMK Mutiara Class List")}</h3>
+        <div class="card stack-md" style="max-width:860px;">
+          <div class="card-header" style="margin-bottom:0;">
+            <div>
+              <span class="sp-chip">🏫 ${biPair(`PROFIL SEKOLAH, AWAN GOOGLE SHEETS & KELAS (${activeSchoolCode})`, `SCHOOL PROFILE, GOOGLE SHEETS & CLASSES (${activeSchoolCode})`, true)}</span>
+              <h3 style="margin-top:0.35rem;">⚙️ ${biPair("Persediaan Sekolah Lain (Identiti, Lencana, Kelas & Google Sheets)", "Multi-School Setup (Identity, Crest, Classes & Google Sheets)")}</h3>
+            </div>
+            <button id="openGasTemplateBtn" class="btn btn-lime btn-sm" type="button">📋 ${biPair("Templat & Panduan Code.gs (3 Minit)", "Code.gs Template & Guide (3 Min)", true)}</button>
           </div>
+
           <div class="stack-sm">
-            <div>
-              <label for="setPbdSyncUrl"><small><strong>🔗 ${biPair("URL Web App Google Apps Script (POST & GET PBD)", "Google Apps Script Web App URL (POST & GET PBD)", true)}</strong></small></label>
-              <input id="setPbdSyncUrl" type="url" value="${escapeRaw(getActiveGasUrl())}" class="input-field" placeholder="${escapeRaw(DEFAULT_GAS_WEBAPP_URL)}" />
+            <div class="grid-3">
+              <div>
+                <label for="setSchoolCode"><small><strong>🏫 ${biPair("Kod Sekolah Aktif", "Active School Code", true)}</strong></small></label>
+                <input id="setSchoolCode" type="text" value="${escapeRaw(activeSchoolCode)}" class="input-field auto-upper ${isSchoolLocked ? "is-locked" : ""}" ${isSchoolLocked ? "readonly" : ""} placeholder="cth: XEE1234" />
+              </div>
+              <div>
+                <label for="setSchoolName"><small><strong>🏷️ ${biPair("Nama Rasmi Sekolah", "Official School Name", true)}</strong></small></label>
+                <input id="setSchoolName" type="text" value="${escapeRaw(schoolProf.hasCustomName ? schoolProf.name : (activeSchoolCode === DEFAULT_SCHOOL_CODE ? DEFAULT_SCHOOL_NAME : ""))}" class="input-field" placeholder="cth: SMK Bandar Utama" />
+              </div>
+              <div>
+                <label for="setSchoolPpd"><small><strong>📍 ${biPair("PPD / Negeri", "District / State", true)}</strong></small></label>
+                <input id="setSchoolPpd" type="text" value="${escapeRaw(schoolProf.ppdState)}" class="input-field" placeholder="cth: PPD Petaling Utama, Selangor" />
+              </div>
             </div>
-            <div>
-              <label for="setClassesT4"><small><strong>🏫 ${biPair("Senarai Kelas Tingkatan 4 (WEE1015) — dipisahkan dengan koma", "Form 4 Class List (WEE1015) — comma separated", true)}</strong></small></label>
-              <textarea id="setClassesT4" class="textarea-field" rows="2">${escapeRaw(getSmkmClasses().t4.join(", "))}</textarea>
+
+            <div class="grid-3">
+              <div>
+                <label for="setTeacherName"><small><strong>👩‍🏫 ${biPair("Nama Guru Kimia (Cetakan)", "Chemistry Teacher Name", true)}</strong></small></label>
+                <input id="setTeacherName" type="text" value="${escapeRaw(schoolProf.teacherName)}" class="input-field" placeholder="cth: Cikgu Nurul Aina" />
+              </div>
+              <div>
+                <label for="setHeadPanelName"><small><strong>🎖️ ${biPair("Nama Ketua Panitia Kimia", "Head of Chemistry Panel", true)}</strong></small></label>
+                <input id="setHeadPanelName" type="text" value="${escapeRaw(schoolProf.headPanelName)}" class="input-field" placeholder="cth: Pn. Siti Hajar binti Ali" />
+              </div>
+              <div>
+                <label for="setPrincipalName"><small><strong>🏛️ ${biPair("Nama Pengetua / GKMP", "Principal / GKMP Name", true)}</strong></small></label>
+                <input id="setPrincipalName" type="text" value="${escapeRaw(schoolProf.principalName)}" class="input-field" placeholder="cth: En. Ahmad bin Ismail" />
+              </div>
             </div>
+
+            <div class="school-logo-row">
+              <div class="school-logo-preview" id="schoolLogoPreview">
+                ${schoolProf.logoDataUrl ? `<img src="${schoolProf.logoDataUrl}" alt="Lencana Sekolah" />` : `<span>🏫</span>`}
+              </div>
+              <div class="stack-xs" style="flex:1;">
+                <small><strong>🛡️ ${biPair("Lencana / Logo Sekolah (Dipaparkan pada Cetakan PDF Rasmi)", "School Crest / Logo (Shown on Official PDF Reports)", true)}</strong></small>
+                <div class="btn-row" style="flex-wrap:wrap;">
+                  <label class="btn btn-light btn-sm" style="cursor:pointer;">
+                    ⬆ ${biPair("Muat Naik Lencana (PNG/JPG)", "Upload Crest (PNG/JPG)", true)}
+                    <input id="schoolLogoFileInput" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml" class="hidden" />
+                  </label>
+                  ${schoolProf.logoDataUrl ? `<button type="button" id="removeSchoolLogoBtn" class="btn btn-danger btn-sm">✕ ${biPair("Buang Lencana", "Remove", true)}</button>` : ""}
+                </div>
+              </div>
+              <div style="min-width:190px;">
+                <label for="setSchoolPinNew"><small><strong>🔑 ${biPair("PIN Privasi Sekolah (Pilihan)", "School Privacy PIN (Optional)", true)}</strong></small></label>
+                <input id="setSchoolPinNew" type="password" class="input-field" placeholder="${schoolProf.pinHash ? "Biarkan kosong untuk kekal PIN" : "Tetapkan PIN (4–12 aksara)..."}" />
+              </div>
+            </div>
+
             <div>
-              <label for="setClassesT5"><small><strong>🏫 ${biPair("Senarai Kelas Tingkatan 5 (WEE1015) — dipisahkan dengan koma", "Form 5 Class List (WEE1015) — comma separated", true)}</strong></small></label>
-              <textarea id="setClassesT5" class="textarea-field" rows="2">${escapeRaw(getSmkmClasses().t5.join(", "))}</textarea>
+              <label for="setPbdSyncUrl"><small><strong>🔗 ${biPair(`URL Web App Google Apps Script (${activeSchoolCode})`, `Google Apps Script Web App URL (${activeSchoolCode})`, true)}</strong></small></label>
+              <div class="school-code-input-row">
+                <input id="setPbdSyncUrl" type="url" value="${escapeRaw(activeGas)}" class="input-field" placeholder="${escapeRaw(DEFAULT_GAS_WEBAPP_URL)}" />
+                <button id="testGasConnBtn" type="button" class="btn btn-light btn-sm">🔌 ${biPair("Uji Sambungan", "Test Sync", true)}</button>
+              </div>
+              <small id="gasTestResultText" class="school-hint-text"></small>
+            </div>
+
+            <div class="grid-2">
+              <div>
+                <label for="setClassesT4"><small><strong>🏫 ${biPair(`Senarai Kelas Tingkatan 4 (${activeSchoolCode}) — dipisahkan koma`, `Form 4 Classes (${activeSchoolCode}) — comma separated`, true)}</strong></small></label>
+                <textarea id="setClassesT4" class="textarea-field" rows="2" placeholder="4 SAINS 1, 4 SAINS 2, 4 STEM">${escapeRaw(schoolCls.t4.join(", "))}</textarea>
+              </div>
+              <div>
+                <label for="setClassesT5"><small><strong>🏫 ${biPair(`Senarai Kelas Tingkatan 5 (${activeSchoolCode}) — dipisahkan koma`, `Form 5 Classes (${activeSchoolCode}) — comma separated`, true)}</strong></small></label>
+                <textarea id="setClassesT5" class="textarea-field" rows="2" placeholder="5 SAINS 1, 5 SAINS 2, 5 STEM">${escapeRaw(schoolCls.t5.join(", "))}</textarea>
+              </div>
             </div>
           </div>
-          <div class="btn-row">
-            <button id="saveSchoolSyncSettingsBtn" class="btn btn-brand" type="button">💾 ${biPair("Simpan Tetapan Sekolah & Awan", "Save School & Cloud Settings", true)}</button>
-            <button id="resetSmkmClassesBtn" class="btn btn-light btn-sm" type="button">↺ ${biPair("Pulih URL & Kelas Lalai WEE1015", "Restore Default WEE1015 URL & Classes", true)}</button>
+
+          <div class="btn-row" style="flex-wrap:wrap;">
+            <button id="saveSchoolSyncSettingsBtn" class="btn btn-brand" type="button">💾 ${biPair(`Simpan Profil & Kelas (${activeSchoolCode})`, `Save Profile & Classes (${activeSchoolCode})`, true)}</button>
+            <button id="publishSchoolCloudBtn" class="btn btn-lime" type="button">☁️ ${biPair("Terbitkan Konfigurasi Sekolah ke Awan", "Publish School Config to Cloud", true)}</button>
+            <button id="pullSchoolCloudBtn" class="btn btn-light btn-sm" type="button">⬇ ${biPair("Muat Konfigurasi Awan", "Pull Cloud Config", true)}</button>
+            ${activeSchoolCode === DEFAULT_SCHOOL_CODE ? `<button id="resetSmkmClassesBtn" class="btn btn-light btn-sm" type="button">↺ ${biPair("Pulih Lalai WEE1015", "Restore WEE1015", true)}</button>` : ""}
           </div>
         </div>
 
-        <div class="card stack-md" style="max-width:780px;">
-          <h3>Tetapan Tema, Antara Muka &amp; Sandaran Data<span class="bi-en">Theme, Interface &amp; Data Backup Settings</span></h3>
+        <div class="card stack-md" style="max-width:860px;">
+          <h3>${biPair("Perkongsian Bahan Panitia / PLC & Sandaran Data", "Panel / PLC Material Sharing & Data Backups")}</h3>
+          <div class="grid-2">
+            <div class="info-tile stack-xs">
+              <strong class="label">📦 ${biPair("Pakej Bahan Guru Sahaja (PLC / Panitia)", "Teacher Material Package Only (PLC)", true)}</strong>
+              <small class="muted-text">${biPair("Eksport atau import Nota, Catatan DSKP/SP, Amali, Kuiz, Modul, Profil & Senarai Kelas SAHAJA — tanpa membawa atau menimpa rekod murid.", "Export/import Notes, DSKP/SP notes, Labs, Quizzes, Modules, School Profile & Classes ONLY — without touching student progress.")}</small>
+              <div class="btn-row" style="flex-wrap:wrap;margin-top:0.25rem;">
+                <button id="exportTeacherPkgBtn" class="btn btn-brand btn-sm" type="button">📦 ${biPair("Eksport Pakej Guru (.json)", "Export Teacher Pkg (.json)", true)}</button>
+                <label class="btn btn-lime btn-sm" style="cursor:pointer;">
+                  📥 ${biPair("Import Pakej Guru (.json)", "Import Teacher Pkg (.json)", true)}
+                  <input id="importTeacherPkgInput" type="file" accept=".json" class="hidden" />
+                </label>
+              </div>
+            </div>
+            <div class="info-tile stack-xs">
+              <strong class="label">🗄️ ${biPair("Sandaran Penuh Peranti", "Full Device Backup", true)}</strong>
+              <small class="muted-text">${biPair("Menyimpan keseluruhan data pelayar ini termasuk rekod kuiz & PBD setempat.", "Saves the entire local browser state including local quiz & PBD records.")}</small>
+              <div class="btn-row" style="flex-wrap:wrap;margin-top:0.25rem;">
+                <button id="exportJsonBtn" class="btn btn-light btn-sm" type="button">⬇ ${biPair("Eksport Penuh (.json)", "Full Export (.json)", true)}</button>
+                <label class="btn btn-light btn-sm" style="cursor:pointer;">
+                  ⬆ ${biPair("Import Penuh (.json)", "Full Import (.json)", true)}
+                  <input id="importJsonInput" type="file" accept=".json" class="hidden" />
+                </label>
+                <button id="resetAllDataBtn" class="btn btn-danger btn-sm" type="button">🔄 ${biPair("Set Semula", "Reset", true)}</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card stack-md" style="max-width:860px;">
+          <h3>Tetapan Tema &amp; Antara Muka Portal<span class="bi-en">Portal Theme &amp; Interface Settings</span></h3>
           <div class="stack-sm">
             <div><small><strong>Tajuk Portal ${biEn("Portal Title")}</strong></small><input id="setTitle" type="text" value="${escapeRaw(s.siteTitle)}" class="input-field" /></div>
             <div><small><strong>Subtajuk Portal ${biEn("Portal Subtitle")}</strong></small><input id="setSub" type="text" value="${escapeRaw(s.siteSubtitle)}" class="input-field" /></div>
@@ -3636,49 +4752,156 @@
             </div>
           </div>
           <div class="btn-row">
-            <button id="saveSettingsBtn" class="btn btn-brand" type="button">💾 Simpan Tetapan ${biEn("Save Settings")}</button>
-            <button id="exportJsonBtn" class="btn btn-lime" type="button">⬇ Eksport Sandaran (.json) ${biEn("Export Backup")}</button>
-            <label class="btn btn-light" style="cursor:pointer;">
-              ⬆ Import Sandaran (.json) ${biEn("Import Backup")}
-              <input id="importJsonInput" type="file" accept=".json" class="hidden" />
-            </label>
-            <button id="resetAllDataBtn" class="btn btn-danger" type="button">🔄 Set Semula Lalai ${biEn("Reset Defaults")}</button>
+            <button id="saveSettingsBtn" class="btn btn-brand" type="button">💾 Simpan Tetapan Antara Muka ${biEn("Save Interface Settings")}</button>
           </div>
         </div>
       `;
+
+      let pendingLogoDataUrl = schoolProf.logoDataUrl || "";
+
       area.querySelector("#exportPanitiaCsvBtn").addEventListener("click", () => {
         if (!KSSM) return;
-        KSSM.exportPanitiaCsv(state, CHAPTERS, SPM_BANK);
-        showToast("Laporan Kemajuan Panitia (CSV) berjaya dimuat turun!§§Panel Progress Report (CSV) downloaded!");
+        KSSM.exportPanitiaCsv(state, CHAPTERS, SPM_BANK, getSchoolProfile(activeSchoolCode));
+        showToast(`Laporan Kemajuan Panitia (${activeSchoolCode} CSV) berjaya dimuat turun!§§Panel Progress Report (${activeSchoolCode} CSV) downloaded!`);
       });
       area.querySelector("#printPanitiaReportBtn").addEventListener("click", () => {
         if (!KSSM) return;
-        const opened = KSSM.openPanitiaPrintReport(state, CHAPTERS, SPM_BANK);
+        const opened = KSSM.openPanitiaPrintReport(state, CHAPTERS, SPM_BANK, getSchoolProfile(activeSchoolCode));
         if (!opened) showToast("Sila benarkan pop-up pelayar untuk mencetak Ringkasan Fail Panitia.§§Please allow browser pop-ups to print the Panel Summary.", "error");
       });
-      area.querySelector("#saveSchoolSyncSettingsBtn").addEventListener("click", () => {
+      area.querySelector("#settingsOpenSmartQrBtn").addEventListener("click", () => {
+        openSmartShareModal({ schoolCode: activeSchoolCode, target: "home" });
+      });
+      area.querySelector("#openGasTemplateBtn").addEventListener("click", openGasTemplateModal);
+
+      const codeInp = area.querySelector("#setSchoolCode");
+      if (codeInp && !isSchoolLocked) {
+        codeInp.addEventListener("change", () => {
+          const n = normalisasiKodSekolah(codeInp.value) || DEFAULT_SCHOOL_CODE;
+          state.pbdFilterSchool = n;
+          persistStore();
+          renderTeacherCms();
+        });
+      }
+
+      const logoFileInp = area.querySelector("#schoolLogoFileInput");
+      if (logoFileInp) {
+        logoFileInp.addEventListener("change", (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            const img = new Image();
+            img.onload = () => {
+              const maxDim = 180;
+              const ratio = Math.min(maxDim / img.width, maxDim / img.height, 1);
+              const w = Math.max(24, Math.round(img.width * ratio));
+              const h = Math.max(24, Math.round(img.height * ratio));
+              const c = document.createElement("canvas");
+              c.width = w; c.height = h;
+              c.getContext("2d").drawImage(img, 0, 0, w, h);
+              pendingLogoDataUrl = c.toDataURL("image/png");
+              saveSchoolProfile(activeSchoolCode, { logoDataUrl: pendingLogoDataUrl });
+              renderTeacherCms();
+              showToast("🛡️ Lencana sekolah berjaya dimuat naik!§§🛡️ School crest uploaded!");
+            };
+            img.src = reader.result;
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+      const removeLogoBtn = area.querySelector("#removeSchoolLogoBtn");
+      if (removeLogoBtn) {
+        removeLogoBtn.addEventListener("click", () => {
+          pendingLogoDataUrl = "";
+          saveSchoolProfile(activeSchoolCode, { logoDataUrl: "" });
+          renderTeacherCms();
+          showToast("Lencana sekolah dibuang.§§School crest removed.");
+        });
+      }
+
+      area.querySelector("#testGasConnBtn").addEventListener("click", async () => {
+        const resEl = area.querySelector("#gasTestResultText");
+        const urlVal = area.querySelector("#setPbdSyncUrl").value.trim();
+        if (resEl) resEl.textContent = "⏳ Menguji sambungan ke Google Apps Script...";
+        const res = await testGasConnection(urlVal);
+        if (resEl) {
+          resEl.textContent = res.ok ? `✅ ${res.message}` : `❌ ${res.message}`;
+          resEl.style.color = res.ok ? "#10b981" : "#f43f5e";
+        }
+        showToast(res.ok ? `✅ ${res.message}` : `❌ ${res.message}`, res.ok ? "success" : "error");
+      });
+
+      const persistSchoolSettingsFromForm = () => {
+        const targetCode = isSchoolLocked
+          ? normalisasiKodSekolah(state.teacherSchoolCode)
+          : (normalisasiKodSekolah(area.querySelector("#setSchoolCode").value) || DEFAULT_SCHOOL_CODE);
         const newUrl = (area.querySelector("#setPbdSyncUrl").value || "").trim() || DEFAULT_GAS_WEBAPP_URL;
-        const parseFn = KSSM?.parseClassListString || ((str, fb) => {
-          const arr = String(str || "").split(",").map((x) => x.trim().toUpperCase()).filter(Boolean);
-          return arr.length ? [...new Set(arr)] : [...fb];
-        });
+        const newPinRaw = (area.querySelector("#setSchoolPinNew").value || "").trim();
+        const parseArr = (str) => [...new Set(String(str || "").split(",").map((x) => normalisasiNamaKelas(x)).filter(Boolean))];
+        const patch = {
+          name: area.querySelector("#setSchoolName").value.trim(),
+          ppdState: area.querySelector("#setSchoolPpd").value.trim(),
+          teacherName: area.querySelector("#setTeacherName").value.trim(),
+          headPanelName: area.querySelector("#setHeadPanelName").value.trim(),
+          principalName: area.querySelector("#setPrincipalName").value.trim(),
+          logoDataUrl: pendingLogoDataUrl,
+          gasUrl: newUrl
+        };
+        if (newPinRaw) {
+          patch.pinHash = hashSecretPin(newPinRaw);
+          state.teacherSessionPin = newPinRaw;
+        }
         state.settings.pbdSyncUrl = newUrl;
-        saveClassesForSchool(DEFAULT_SCHOOL_CODE, {
-          t4: parseFn(area.querySelector("#setClassesT4").value, DEFAULT_SMKM_CLASSES.t4),
-          t5: parseFn(area.querySelector("#setClassesT5").value, DEFAULT_SMKM_CLASSES.t5)
+        state.pbdFilterSchool = targetCode;
+        saveSchoolProfile(targetCode, patch);
+        saveClassesForSchool(targetCode, {
+          t4: parseArr(area.querySelector("#setClassesT4").value),
+          t5: parseArr(area.querySelector("#setClassesT5").value)
         });
+        applyThemeAndSettings();
+        renderSidebar();
+        return targetCode;
+      };
+
+      area.querySelector("#saveSchoolSyncSettingsBtn").addEventListener("click", () => {
+        const targetCode = persistSchoolSettingsFromForm();
         renderTeacherCms();
-        showToast("Tetapan URL Web App & senarai kelas WEE1015 disimpan!§§Web App URL & WEE1015 class list saved!");
+        showToast(`💾 Profil, URL & kelas bagi ${targetCode} disimpan!§§💾 Profile, URL & classes for ${targetCode} saved!`);
       });
-      area.querySelector("#resetSmkmClassesBtn").addEventListener("click", () => {
-        state.settings.pbdSyncUrl = DEFAULT_GAS_WEBAPP_URL;
-        saveClassesForSchool(DEFAULT_SCHOOL_CODE, {
-          t4: [...DEFAULT_SMKM_CLASSES.t4],
-          t5: [...DEFAULT_SMKM_CLASSES.t5]
+
+      area.querySelector("#publishSchoolCloudBtn").addEventListener("click", async () => {
+        const targetCode = persistSchoolSettingsFromForm();
+        const res = await publishSchoolCloudConfig(targetCode);
+        renderTeacherCms();
+        if (res && res.ok) {
+          showToast(`☁️ Konfigurasi ${targetCode} diterbitkan ke Google Sheets! Murid akan menerima senarai kelas & nama sekolah automatik.§§☁️ Config for ${targetCode} published to Google Sheets!`);
+        } else {
+          showToast(`Gagal menerbitkan konfigurasi: ${res?.error || "Pastikan Google Apps Script v2.0 digunakan."}§§Publish failed.`, "error");
+        }
+      });
+
+      area.querySelector("#pullSchoolCloudBtn").addEventListener("click", async () => {
+        const targetCode = normalisasiKodSekolah(area.querySelector("#setSchoolCode").value) || activeSchoolCode;
+        const cfg = await fetchSchoolCloudConfig(targetCode, false);
+        if (!cfg) showToast(`Tiada konfigurasi awan ditemui bagi ${targetCode}.§§No cloud config found for ${targetCode}.`, "error");
+        renderTeacherCms();
+      });
+
+      const resetSmkmBtn = area.querySelector("#resetSmkmClassesBtn");
+      if (resetSmkmBtn) {
+        resetSmkmBtn.addEventListener("click", () => {
+          state.settings.pbdSyncUrl = DEFAULT_GAS_WEBAPP_URL;
+          saveSchoolProfile(DEFAULT_SCHOOL_CODE, { gasUrl: DEFAULT_GAS_WEBAPP_URL });
+          saveClassesForSchool(DEFAULT_SCHOOL_CODE, {
+            t4: [...DEFAULT_SMKM_CLASSES.t4],
+            t5: [...DEFAULT_SMKM_CLASSES.t5]
+          });
+          renderTeacherCms();
+          showToast("URL rasmi & kelas lalai SMK Mutiara (WEE1015) dipulihkan!§§Default WEE1015 URL & classes restored!");
         });
-        renderTeacherCms();
-        showToast("URL rasmi & kelas lalai SMK Mutiara (WEE1015) dipulihkan!§§Default WEE1015 URL & classes restored!");
-      });
+      }
+
       area.querySelector("#saveSettingsBtn").addEventListener("click", () => {
         state.settings.siteTitle = area.querySelector("#setTitle").value.trim() || DEFAULT_SETTINGS.siteTitle;
         state.settings.siteSubtitle = area.querySelector("#setSub").value.trim() || DEFAULT_SETTINGS.siteSubtitle;
@@ -3686,13 +4909,86 @@
         state.settings.fontSize = area.querySelector("#setFont").value;
         persistStore(); applyThemeAndSettings(); showToast("Tetapan portal berjaya disimpan!§§Portal settings saved successfully!");
       });
+
+      // Eksport & Import Pakej Bahan Guru Sahaja (Tanpa Rekod Murid)
+      area.querySelector("#exportTeacherPkgBtn").addEventListener("click", () => {
+        const pkg = {
+          packageType: "chemlab-teacher-materials-v1",
+          exportedAt: new Date().toISOString(),
+          schoolCode: activeSchoolCode,
+          schoolProfile: Object.assign({}, getSchoolProfile(activeSchoolCode), { pinHash: "" }),
+          schoolClasses: getClassesForSchool(activeSchoolCode),
+          notes: state.notes,
+          amali: state.amali,
+          simulations: state.simulations,
+          customQuestions: state.customQuestions,
+          deletedQuestionIds: state.deletedQuestionIds,
+          modules: state.modules,
+          spmPapers: state.spmPapers,
+          dskpTeacherNotes: state.dskpTeacherNotes,
+          dskpCustomSps: state.dskpCustomSps
+        };
+        const blob = new Blob([JSON.stringify(pkg, null, 2)], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `chemlab-pakej-guru-${activeSchoolCode.toLowerCase()}-${new Date().toISOString().slice(0, 10)}.json`;
+        a.click();
+        showToast("📦 Pakej Bahan Guru (.json) dimuat turun (tanpa rekod murid)!§§📦 Teacher Material Package downloaded!");
+      });
+
+      area.querySelector("#importTeacherPkgInput").addEventListener("change", (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const pkg = JSON.parse(reader.result);
+            if (!pkg || pkg.packageType !== "chemlab-teacher-materials-v1") {
+              showToast("Fail ini bukan Pakej Bahan Guru yang sah.§§Not a valid Teacher Material Package.", "error");
+              return;
+            }
+            if (Array.isArray(pkg.notes) && pkg.notes.length) state.notes = pkg.notes;
+            if (Array.isArray(pkg.amali) && pkg.amali.length) state.amali = pkg.amali;
+            if (Array.isArray(pkg.simulations) && pkg.simulations.length) state.simulations = pkg.simulations;
+            if (Array.isArray(pkg.customQuestions)) {
+              state.customQuestions = pkg.customQuestions;
+              state.deletedQuestionIds = pkg.deletedQuestionIds || state.deletedQuestionIds;
+              state.questions = [
+                ...cloneData(MASTER_DEFAULT_QUESTIONS).filter((q) => !state.deletedQuestionIds[q.id]),
+                ...cloneData(state.customQuestions)
+              ];
+            }
+            if (Array.isArray(pkg.modules)) state.modules = pkg.modules;
+            if (Array.isArray(pkg.spmPapers)) state.spmPapers = pkg.spmPapers;
+            if (pkg.dskpTeacherNotes) state.dskpTeacherNotes = Object.assign({}, state.dskpTeacherNotes, pkg.dskpTeacherNotes);
+            if (pkg.dskpCustomSps) state.dskpCustomSps = Object.assign({}, state.dskpCustomSps, pkg.dskpCustomSps);
+            if (pkg.schoolCode && pkg.schoolProfile) {
+              const pCopy = Object.assign({}, pkg.schoolProfile);
+              delete pCopy.pinHash;
+              saveSchoolProfile(pkg.schoolCode, pCopy);
+            }
+            if (pkg.schoolCode && pkg.schoolClasses) {
+              saveClassesForSchool(pkg.schoolCode, pkg.schoolClasses);
+            }
+            persistStore();
+            applyThemeAndSettings();
+            renderSidebar();
+            renderTeacherCms();
+            showToast("📥 Pakej Bahan Guru berjaya diimport tanpa menimpa rekod murid!§§📥 Teacher Material Package imported safely!");
+          } catch (_) {
+            showToast("Fail JSON tidak sah.§§Invalid JSON file.", "error");
+          }
+        };
+        reader.readAsText(file);
+      });
+
       area.querySelector("#exportJsonBtn").addEventListener("click", () => {
         const blob = new Blob([window.localStorage.getItem(LS_KEY) || JSON.stringify(state)], { type: "application/json" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = `mutiara-chemlab-sandaran-${new Date().toISOString().slice(0, 10)}.json`;
+        a.download = `chemlab-sandaran-penuh-${activeSchoolCode.toLowerCase()}-${new Date().toISOString().slice(0, 10)}.json`;
         a.click();
-        showToast("Fail sandaran JSON berjaya dimuat turun!§§JSON backup file downloaded!");
+        showToast("Fail sandaran penuh JSON berjaya dimuat turun!§§Full JSON backup file downloaded!");
       });
       area.querySelector("#importJsonInput").addEventListener("change", (e) => {
         const file = e.target.files[0];
@@ -4045,6 +5341,36 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
     }
   }
 
+  function openTeacherAuthModal(defaultTab) {
+    const modal = document.getElementById("teacherAuthModal");
+    if (!modal) return;
+    const tab = defaultTab || "school";
+    const schoolPanel = document.getElementById("authPanelSchool");
+    const adminPanel = document.getElementById("authPanelAdmin");
+    document.querySelectorAll("#teacherAuthTabs [data-auth-tab]").forEach((b) => {
+      b.classList.toggle("active", b.dataset.authTab === tab);
+    });
+    if (schoolPanel) schoolPanel.classList.toggle("hidden", tab !== "school");
+    if (adminPanel) adminPanel.classList.toggle("hidden", tab !== "admin");
+    const passInp = document.getElementById("teacherPasscodeInput");
+    if (passInp) passInp.value = "";
+    const err1 = document.getElementById("authErrorMsg");
+    if (err1) err1.classList.add("hidden");
+    const err2 = document.getElementById("schoolAuthErrorMsg");
+    if (err2) err2.classList.add("hidden");
+    const sCodeInp = document.getElementById("teacherSchoolCodeInput");
+    const sNameInp = document.getElementById("teacherSchoolNameInput");
+    const sPinInp = document.getElementById("teacherSchoolPinInput");
+    const preCode = normalisasiKodSekolah(state.teacherSchoolCode || BOOT_URL_PARAMS.school || (state.pbdFilterSchool !== DEFAULT_SCHOOL_CODE ? state.pbdFilterSchool : ""));
+    if (sCodeInp && !sCodeInp.value && preCode) sCodeInp.value = preCode;
+    if (sNameInp && preCode) {
+      const sp = getSchoolProfile(preCode);
+      if (sp.hasCustomName) sNameInp.value = sp.name;
+    }
+    if (sPinInp) sPinInp.value = "";
+    modal.classList.remove("hidden");
+  }
+
   function updateViewMode() {
     const isT = state.mode === "teacher";
     document.getElementById("studentView").classList.toggle("hidden", isT);
@@ -4052,6 +5378,21 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
     document.getElementById("modeSwitchLabel").innerHTML = isT
       ? biPair("Mod Pelajar", "Student", true)
       : biPair("Mod Guru", "Teacher", true);
+    const roleBadge = document.getElementById("teacherRoleBadge");
+    if (roleBadge) {
+      if (state.teacherRole === "admin") {
+        roleBadge.textContent = "🔐 Pentadbir Utama (Semua Sekolah)";
+        roleBadge.classList.remove("hidden");
+      } else if (state.teacherRole === "school" && state.teacherSchoolCode) {
+        roleBadge.textContent = `🏫 Panel Sekolah: ${state.teacherSchoolCode}`;
+        roleBadge.classList.remove("hidden");
+      } else if (state.teacherRole === "pdp") {
+        roleBadge.textContent = "📋 Mod PdP Sahaja (Skema & Projektor)";
+        roleBadge.classList.remove("hidden");
+      } else {
+        roleBadge.classList.add("hidden");
+      }
+    }
     if (isT) renderTeacherCms();
   }
 
@@ -4121,9 +5462,11 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
       if (!profModal) return;
       const urlInfo = getUrlSchoolInfo();
       const savedProf = state.studentProfile || {};
+      const profClassLockedBadge = document.getElementById("classLockedBadge");
       const activeCode = urlInfo.hasParam
         ? urlInfo.normalized
         : normalisasiKodSekolah(savedProf.schoolCode);
+      const urlKelas = normalisasiNamaKelas(urlInfo.kelas || "");
 
       if (profSchoolInp) {
         profSchoolInp.value = activeCode;
@@ -4132,15 +5475,38 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
       }
       if (profLockedBadge) profLockedBadge.classList.toggle("hidden", !urlInfo.hasParam);
       if (profQuickBtn) profQuickBtn.classList.toggle("hidden", urlInfo.hasParam);
+      if (profClassLockedBadge) profClassLockedBadge.classList.toggle("hidden", !urlKelas);
 
       updateProfileSchoolHint(activeCode);
       if (profClassOther) profClassOther.value = "";
-      syncProfileClassField(activeCode, savedProf.className || "");
+      syncProfileClassField(activeCode, urlKelas || savedProf.className || "");
 
       if (profNameInp) profNameInp.value = String(savedProf.name || "").toUpperCase();
       profModal.classList.remove("hidden");
     }
     window.openStudentProfileModalGlobal = openStudentProfileModal;
+
+    const openWizardFromProfBtn = document.getElementById("openSchoolWizardFromProfileBtn");
+    if (openWizardFromProfBtn) {
+      openWizardFromProfBtn.addEventListener("click", () => {
+        if (profModal) profModal.classList.add("hidden");
+        state.guestTeacherMode = true;
+        persistStore();
+        openTeacherAuthModal("school");
+      });
+    }
+    const enterGuestTeacherBtn = document.getElementById("enterGuestTeacherBtn");
+    if (enterGuestTeacherBtn) {
+      enterGuestTeacherBtn.addEventListener("click", () => {
+        if (profModal) profModal.classList.add("hidden");
+        state.guestTeacherMode = true;
+        state.teacherUnlocked = true;
+        if (!state.teacherRole) state.teacherRole = "pdp";
+        persistStore();
+        renderWorkspace();
+        showToast("📽️ Mod PdP Guru aktif! Butang 📋 Lihat Skema & Mod Projektor kini sedia digunakan.§§📽️ Teacher PdP Mode active! Schemes & Projector unlocked.");
+      });
+    }
 
     function saveProfileFromModal() {
       const normCode = normalisasiKodSekolah(profSchoolInp ? profSchoolInp.value : "");
@@ -4534,6 +5900,29 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
       schemeModal.addEventListener("click", (e) => { if (e.target === schemeModal) schemeModal.classList.add("hidden"); });
     }
 
+    const shareChapterBtn = document.getElementById("shareChapterLinkBtn");
+    if (shareChapterBtn) {
+      shareChapterBtn.addEventListener("click", () => {
+        openSmartShareModal({
+          target: "chapter",
+          chapterId: state.selectedChapterId,
+          wsTab: state.activeWsTab
+        });
+      });
+    }
+    const closeSmartShareBtn = document.getElementById("closeSmartShareBtn");
+    const smartShareModal = document.getElementById("smartShareModal");
+    if (closeSmartShareBtn && smartShareModal) {
+      closeSmartShareBtn.addEventListener("click", () => smartShareModal.classList.add("hidden"));
+      smartShareModal.addEventListener("click", (e) => { if (e.target === smartShareModal) smartShareModal.classList.add("hidden"); });
+    }
+    const closeGasTplBtn = document.getElementById("closeGasTemplateBtn");
+    const gasTplModal = document.getElementById("gasTemplateModal");
+    if (closeGasTplBtn && gasTplModal) {
+      closeGasTplBtn.addEventListener("click", () => gasTplModal.classList.add("hidden"));
+      gasTplModal.addEventListener("click", (e) => { if (e.target === gasTplModal) gasTplModal.classList.add("hidden"); });
+    }
+
     document.getElementById("prevChapterBtn").addEventListener("click", () => {
       const idx = CHAPTERS.findIndex((c) => c.id === state.selectedChapterId);
       if (idx > 0) { const p = CHAPTERS[idx - 1]; state.selectedForm = p.form; state.selectedChapterId = p.id; state.activeQuizSlotFilter = "ALL"; state.quizPage = 1; renderSidebar(); renderWorkspace(); }
@@ -4550,31 +5939,105 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
       if (state.mode === "teacher") { state.mode = "student"; updateViewMode(); }
       else if (state.teacherUnlocked) { state.mode = "teacher"; updateViewMode(); }
       else {
-        document.getElementById("teacherPasscodeInput").value = "";
-        document.getElementById("authErrorMsg").classList.add("hidden");
-        document.getElementById("teacherAuthModal").classList.remove("hidden");
+        openTeacherAuthModal("school");
       }
     });
     document.getElementById("backToStudentBtn").addEventListener("click", () => { state.mode = "student"; updateViewMode(); renderWorkspace(); });
     document.getElementById("closeAuthModalBtn").addEventListener("click", () => document.getElementById("teacherAuthModal").classList.add("hidden"));
-    const verifyTeacherPasscode = (raw) => {
-      const s = String(raw || "").trim();
-      let h1 = 2166136261 >>> 0;
-      let h2 = 5381 >>> 0;
-      for (let i = 0; i < s.length; i++) {
-        const c = s.charCodeAt(i);
-        h1 = Math.imul(h1 ^ c, 16777619) >>> 0;
-        h2 = (Math.imul(h2, 33) ^ c) >>> 0;
+
+    // Penukar Tab Modal Akses Mod Guru (Sekolah Lain/PdP vs Pentadbir Utama)
+    document.querySelectorAll("#teacherAuthTabs [data-auth-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const t = btn.dataset.authTab;
+        document.querySelectorAll("#teacherAuthTabs [data-auth-tab]").forEach((x) => x.classList.toggle("active", x.dataset.authTab === t));
+        const sp = document.getElementById("authPanelSchool");
+        const ap = document.getElementById("authPanelAdmin");
+        if (sp) sp.classList.toggle("hidden", t !== "school");
+        if (ap) ap.classList.toggle("hidden", t !== "admin");
+      });
+    });
+
+    const attemptSchoolTeacherLogin = () => {
+      const codeEl = document.getElementById("teacherSchoolCodeInput");
+      const pinEl = document.getElementById("teacherSchoolPinInput");
+      const nameEl = document.getElementById("teacherSchoolNameInput");
+      const errEl = document.getElementById("schoolAuthErrorMsg");
+      const norm = normalisasiKodSekolah(codeEl ? codeEl.value : "");
+      const pin = String(pinEl ? pinEl.value : "").trim();
+      const sName = String(nameEl ? nameEl.value : "").trim();
+      const showErr = (msg) => {
+        if (errEl) { errEl.textContent = msg; errEl.classList.remove("hidden"); }
+      };
+      if (!norm || norm.length < 4) {
+        showErr("Sila masukkan Kod Sekolah yang sah (sekurang-kurangnya 4 aksara, cth: XEE1234).");
+        return;
       }
-      const sig = `${h1.toString(16).padStart(8, "0")}-${h2.toString(16).padStart(8, "0")}`;
-      return sig === "309e47a3-0990d52f";
+      if (norm === DEFAULT_SCHOOL_CODE) {
+        showErr("Kod WEE1015 dikhaskan untuk Pentadbir Utama SMK Mutiara. Sila gunakan tab Pentadbir Utama.");
+        return;
+      }
+      if (!pin || pin.length < 4) {
+        showErr("Sila masukkan PIN Sekolah (sekurang-kurangnya 4 aksara) untuk melindungi data murid sekolah anda.");
+        return;
+      }
+      const existingProf = getSchoolProfile(norm);
+      const pinHash = hashSecretPin(pin);
+      if (existingProf.pinHash && existingProf.pinHash !== pinHash) {
+        showErr(`PIN tidak tepat bagi Kod Sekolah ${norm}. Sila cuba lagi.`);
+        return;
+      }
+      const patch = { pinHash };
+      if (sName) patch.name = sName;
+      saveSchoolProfile(norm, patch);
+      state.teacherUnlocked = true;
+      state.teacherRole = "school";
+      state.teacherSchoolCode = norm;
+      state.teacherSessionPin = pin;
+      state.pbdFilterSchool = norm;
+      state.pbdFilterClass = "ALL";
+      state.guestTeacherMode = true;
+      state.activeCmsTab = "settings";
+      state.mode = "teacher";
+      persistStore();
+      if (pinEl) pinEl.value = "";
+      if (errEl) errEl.classList.add("hidden");
+      document.getElementById("teacherAuthModal").classList.add("hidden");
+      applyThemeAndSettings();
+      renderSidebar();
+      updateViewMode();
+      showToast(`🏫 Selamat datang Panel Sekolah ${norm}! Sila lengkapkan profil, kelas & Google Sheets di Tab 7.§§🏫 Welcome ${norm} School Panel!`);
     };
+
+    const submitSchoolBtn = document.getElementById("submitSchoolTeacherBtn");
+    if (submitSchoolBtn) submitSchoolBtn.addEventListener("click", attemptSchoolTeacherLogin);
+    const schoolPinInp = document.getElementById("teacherSchoolPinInput");
+    if (schoolPinInp) schoolPinInp.addEventListener("keydown", (e) => { if (e.key === "Enter") attemptSchoolTeacherLogin(); });
+
+    const submitPdpGuestBtn = document.getElementById("submitPdpGuestBtn");
+    if (submitPdpGuestBtn) {
+      submitPdpGuestBtn.addEventListener("click", () => {
+        state.teacherUnlocked = true;
+        state.teacherRole = "pdp";
+        state.guestTeacherMode = true;
+        state.mode = "student";
+        persistStore();
+        document.getElementById("teacherAuthModal").classList.add("hidden");
+        updateViewMode();
+        renderWorkspace();
+        showToast("📋 Mod PdP Guru aktif! Butang Lihat Skema & Mod Projektor dibuka (data PBD murid kekal terlindung).§§📋 Teacher PdP Mode active!");
+      });
+    }
+
+    const verifyTeacherPasscode = (raw) => hashSecretPin(raw) === "309e47a3-0990d52f";
     const attemptTeacherLogin = () => {
       if (verifyTeacherPasscode(document.getElementById("teacherPasscodeInput").value)) {
-        state.teacherUnlocked = true; state.mode = "teacher";
+        state.teacherUnlocked = true;
+        state.teacherRole = "admin";
+        state.teacherSchoolCode = "";
+        state.mode = "teacher";
         document.getElementById("teacherPasscodeInput").value = "";
         document.getElementById("teacherAuthModal").classList.add("hidden");
-        updateViewMode(); showToast("Berjaya masuk ke Mod Guru!§§Successfully entered Teacher Mode!");
+        updateViewMode(); showToast("Berjaya masuk ke Mod Guru (Pentadbir Utama)!§§Successfully entered Master Teacher Mode!");
       } else {
         document.getElementById("authErrorMsg").classList.remove("hidden");
       }
@@ -4618,13 +6081,29 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
     applyThemeAndSettings();
     renderSidebar();
     renderWorkspace();
-    // Buka modal Profil Pelajar ChemLab secara automatik pada lawatan pertama jika tiada profil lengkap dalam localStorage
+
+    // Muat konfigurasi sekolah dari awan secara latar belakang jika pautan membawa kod sekolah
+    const bootCode = normalisasiKodSekolah(BOOT_URL_PARAMS.school || state.studentProfile?.schoolCode);
+    if (bootCode && (BOOT_URL_PARAMS.school || BOOT_URL_PARAMS.gas)) {
+      fetchSchoolCloudConfig(bootCode, true).then((cfg) => {
+        if (cfg && document.getElementById("studentProfileModal") && !document.getElementById("studentProfileModal").classList.contains("hidden")) {
+          if (typeof window.openStudentProfileModalGlobal === "function") window.openStudentProfileModalGlobal();
+        }
+      });
+    }
+
+    if (BOOT_URL_PARAMS.mode === "guru") {
+      openTeacherAuthModal("school");
+      return;
+    }
+
+    // Buka modal Profil Pelajar ChemLab secara automatik pada lawatan pertama (kecuali guru memilih Mod PdP)
     const p = state.studentProfile || {};
-    if (!p.name || !p.className || !normalisasiKodSekolah(p.schoolCode)) {
+    if (!state.guestTeacherMode && (!p.name || !p.className || !normalisasiKodSekolah(p.schoolCode))) {
       if (typeof window.openStudentProfileModalGlobal === "function") {
         window.openStudentProfileModalGlobal();
       }
-    } else {
+    } else if (p.name && p.className && normalisasiKodSekolah(p.schoolCode)) {
       flushPbdOfflineQueue(false);
     }
   });

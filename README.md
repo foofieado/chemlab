@@ -236,14 +236,24 @@ Portal menyediakan **dua jenis pelaporan rasmi** untuk memudahkan pengisian **id
 
 ---
 
-### 3.7 Langkah 7 — Tetapan Sekolah Lain, URL Google Sheets & Sandaran Data
+### 3.7 Langkah 7 — Tetapan Sekolah Lain, Profil Sekolah, Kod QR, Templat `Code.gs` & Pakej PLC
 
-- **Menyambung Fail Google Sheets Sekolah Lain (Tab 7):**
-  - Pada kad **`☁️ Sambungan Web App Google Apps Script & Senarai Kelas`**, tukar medan **URL Web App Google Apps Script** kepada URL `/exec` Google Apps Script sekolah anda dan klik **`💾 Simpan Tetapan Sekolah & Awan`**.
-  - Klik **`↺ Pulih URL & Kelas Lalai WEE1015`** pada bila-bila masa untuk kembali ke tetapan rasmi SMK Mutiara.
-- **Sandaran Kandungan Mod Guru (Tab 7):**
-  - Klik **`⬇ Eksport Sandaran (.json)`** sebelum membuat perubahan besar atau untuk memindahkan nota/kuiz/modul guru ke komputer lain.
-  - Klik **`⬆ Import Sandaran (.json)`** untuk memulihkan sandaran pada bila-bila masa.
+Portal kini menyokong kegunaan **multi-sekolah secara *plug-and-play*** untuk mana-mana guru Kimia di seluruh Malaysia:
+
+- **Laluan Pantas Guru Sekolah Lain:**
+  - Pada modal pertama (atau melalui butang **`⚙ Mod Guru`**), pilih **`🏫 Sediakan Sekolah Saya`** untuk mencipta **Kod Sekolah + PIN Sekolah** sendiri, atau pilih **`📋 Mod PdP Sahaja`** untuk membuka **Skema Jawapan (`📋 Lihat Skema`)** dan **Mod Projektor** tanpa menyentuh data murid.
+- **Profil Sekolah Dinamik & Cetakan Berlogo Sekolah Sendiri (Tab 7):**
+  - Tetapkan **Kod Sekolah**, **Nama Rasmi Sekolah**, **PPD/Negeri**, **Nama Guru/Ketua Panitia/Pengetua**, dan **muat naik Lencana Sekolah (PNG/JPG)**. Semua cetakan **Fail Eviden Panitia (CSV & PDF)** dan **Pelaporan PBD Kelas (`idMe`)** akan terus menggunakan identiti dan lencana sekolah anda.
+- **Pemasangan Google Sheets Sekolah Sendiri dalam 3 Minit (Tab 7):**
+  - Klik **`📋 Templat & Panduan Code.gs (3 Minit)`** (fail sumber juga tersedia di [`google-apps-script/Code.gs`](google-apps-script/Code.gs)) untuk menyalin atau memuat turun skrip Web App v2.0.
+  - Tampal URL `/exec` sekolah anda, klik **`🔌 Uji Sambungan`**, dan klik **`☁️ Terbitkan Konfigurasi Sekolah ke Awan`** supaya senarai kelas T4/T5, nama rasmi sekolah dan nota SP guru dimuat secara automatik ke peranti murid.
+- **Penjana Pautan Pintar & Kod QR Murid (Tab 7, Tab 8 & Kad Bab):**
+  - Klik **`📱 Pautan Pintar & Kod QR`** untuk menjana pautan tersuai (`?school=XEE1234&name=...&kelas=4+SAINS+1&lang=dlp&gasId=...&bab=T4-B6&tab=amali`), memuat turun **QR (PNG)**, memaparkan **QR Skrin Penuh LCD**, atau berkongsi terus ke **WhatsApp** dan **Google Classroom / DELIMa**.
+- **Pemantauan PBD Tanpa Timpa Rekod & Keserasian `idMe` (Tab 8):**
+  - Rekod murid disimpan mengikut aktiviti/bab (tidak menimpa skor terdahulu) dengan 3 paparan: **Ringkasan Murid `idMe` (TP1–TP6 tunggal)**, **Matriks Murid × 13 Bab**, dan **Log Semua Aktiviti** lengkap dengan carian nama, tapisan bab dan isihan.
+- **Perkongsian Bahan Panitia / PLC vs Sandaran Penuh (Tab 7):**
+  - Gunakan **`📦 Eksport / Import Pakej Guru (.json)`** untuk berkongsi Nota, Catatan DSKP, Kuiz, Modul dan Senarai Kelas sesama guru panitia/daerah **tanpa membawa atau menimpa rekod murid**.
+  - Gunakan **`⬇ Eksport / Import Penuh (.json)`** untuk sandaran keseluruhan peranti.
 
 ---
 
@@ -305,7 +315,10 @@ kimia-spm-web/
 ├── index.html                  # Halaman utama portal (sedia dimuat naik)
 ├── styles.css                  # Sistem reka bentuk HUD, Mod Projektor, Bahasa, DSKP, PBD & Responsif
 ├── bilingual.js                # Enjin togol bahasa pintar (BM | EN | DLP)
-├── curriculum-kssm.js          # DSKP 13 Bab, Keselamatan 46 Amali KPM, PBD TP1–TP6, Kod Sekolah & Laporan Panitia/idMe
+├── qr-svg.js                   # Penjana Kod QR SVG/PNG luar talian (ISO/IEC 18004)
+├── curriculum-kssm.js          # DSKP 13 Bab, Keselamatan 46 Amali KPM, PBD TP1–TP6, Profil Multi-Sekolah & Laporan Panitia/idMe
+├── google-apps-script/
+│   └── Code.gs                 # Templat Web App Google Apps Script v2.0 (Rekod PBD + Konfigurasi Awan + PIN Sekolah)
 ├── app.js                      # Pengawal aplikasi utama (Profil, Auto-Sync GAS, Offline Queue, Carian & Mod Guru)
 ├── data.js                     # Data silibus 13 Bab, 46 Amali Wajib & senarai simulasi
 ├── simulations.js              # Peta integrasi 46/46 Amali ke 42 modul 3D & simulasi terbina
