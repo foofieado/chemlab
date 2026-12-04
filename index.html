@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=73" />
+  <link rel="stylesheet" href="styles.css?v=74" />
 </head>
 <body>
   <!-- Latar Molekul Heksagon Futuristik (Sifar Gangguan Bacaan) -->
@@ -266,6 +266,7 @@
             <p id="wsChapterDesc" class="chapter-desc"></p>
           </div>
           <div class="chapter-nav-btns">
+            <button id="shareChapterLinkBtn" class="btn btn-light btn-sm" type="button" title="Kongsi Pautan Tugasan &amp; Kod QR Bab Ini / Share Deep Link &amp; QR for This Chapter">📱 <span class="bi-bm-inline">Kongsi / QR</span><span class="bi-sep"> </span><em class="bi-en-inline">Share / QR</em></button>
             <button id="prevChapterBtn" class="btn btn-light btn-sm" type="button">&larr; <span class="bi-bm-inline">Sebelum</span><span class="bi-sep"> </span><em class="bi-en-inline">Prev</em></button>
             <button id="nextChapterBtn" class="btn btn-lime btn-sm" type="button"><span class="bi-bm-inline">Seterusnya</span><span class="bi-sep"> </span><em class="bi-en-inline">Next</em> &rarr;</button>
           </div>
@@ -321,7 +322,10 @@
         <h2><span class="bi-bm">Sistem Pengurusan Kandungan &amp; Antara Muka</span><span class="bi-en">Content &amp; Interface Management System</span></h2>
         <p><span class="bi-bm">Tambah, padam, atau eksport sandaran nota, amali, simulasi, bank soalan kuiz, modul dan set percubaan SPM tanpa menyunting kod.</span><span class="bi-en">Add, delete, or export backups of notes, experiments, simulations, quiz bank, modules, and SPM trial sets without editing code.</span></p>
       </div>
-      <button id="backToStudentBtn" class="btn btn-light" type="button">&larr; <span class="bi-bm-inline">Paparan Pelajar</span><span class="bi-sep"> </span><em class="bi-en-inline">Student View</em></button>
+      <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+        <span id="teacherRoleBadge" class="hero-pill pill-amber hidden"></span>
+        <button id="backToStudentBtn" class="btn btn-light" type="button">&larr; <span class="bi-bm-inline">Paparan Pelajar</span><span class="bi-sep"> </span><em class="bi-en-inline">Student View</em></button>
+      </div>
     </div>
 
     <div class="ws-tabs" role="tablist">
@@ -365,7 +369,10 @@
         </div>
 
         <div>
-          <label for="studentClassSelect"><small><strong>🏷️ <span class="bi-bm-inline">Kelas</span><span class="bi-sep"> </span><em class="bi-en-inline">Class</em></strong></small></label>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.4rem;">
+            <label for="studentClassSelect"><small><strong>🏷️ <span class="bi-bm-inline">Kelas</span><span class="bi-sep"> </span><em class="bi-en-inline">Class</em></strong></small></label>
+            <span id="classLockedBadge" class="sp-chip soft hidden">🔒 <span class="bi-bm-inline">Kelas ditetapkan pautan</span><span class="bi-sep"> </span><em class="bi-en-inline">Class set by link</em></span>
+          </div>
           <select id="studentClassSelect" class="select-field hidden"></select>
           <input id="studentClassCustom" type="text" class="input-field auto-upper hidden" style="margin-top:0.4rem;" placeholder="Taip nama kelas (cth: 4 MUTIARA)..." />
           <input id="studentClassOtherInput" type="text" class="input-field auto-upper" placeholder="Contoh: 4 SAINS 1" />
@@ -381,22 +388,101 @@
         <button id="saveStudentProfileBtn" class="btn btn-brand flex-1" type="button">💾 <span class="bi-bm-inline">Simpan &amp; Mula Belajar</span><span class="bi-sep"> </span><em class="bi-en-inline">Save &amp; Start</em></button>
         <button id="submitProfilePbdBtn" class="btn btn-lime" type="button">☁️ <span class="bi-bm-inline">Segerak PBD</span><span class="bi-sep"> </span><em class="bi-en-inline">Sync PBD</em></button>
       </div>
+
+      <!-- Laluan Pantas Untuk Guru Sekolah Lain / Mod PdP Tanpa Profil Murid -->
+      <div class="teacher-onboard-box">
+        <div class="tob-head">
+          <strong>👩‍🏫 <span class="bi-bm-inline">Anda Guru / Daripada Sekolah Lain?</span><span class="bi-sep"> </span><em class="bi-en-inline">Teacher / From Another School?</em></strong>
+          <small class="muted-text"><span class="bi-bm">Masuk terus untuk mengajar (Mod PdP &amp; Skema) atau sediakan portal bagi sekolah anda dalam 1 minit.</span><span class="bi-en">Enter classroom teaching mode directly or set up the portal for your own school in 1 minute.</span></small>
+        </div>
+        <div class="btn-row">
+          <button id="openSchoolWizardFromProfileBtn" class="btn btn-light btn-sm flex-1" type="button">🏫 <span class="bi-bm-inline">Sediakan Sekolah Saya</span><span class="bi-sep"> </span><em class="bi-en-inline">Set Up My School</em></button>
+          <button id="enterGuestTeacherBtn" class="btn btn-light btn-sm flex-1" type="button">📽️ <span class="bi-bm-inline">Terus Mengajar (Mod PdP)</span><span class="bi-sep"> </span><em class="bi-en-inline">Teach Now (PdP Mode)</em></button>
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- ==================== MODAL AKSES MOD GURU ==================== -->
-  <div id="teacherAuthModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
-    <div class="modal-card">
-      <div class="modal-head">
-        <h3><span class="bi-bm">Akses Mod Guru</span><span class="bi-en">Teacher Mode Access</span></h3>
+  <!-- ==================== MODAL AKSES MOD GURU (MULTI-SEKOLAH & PENTADBIR) ==================== -->
+  <div id="teacherAuthModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Akses Mod Guru / Teacher Mode Access">
+    <div class="modal-card stack-sm" style="max-width:540px;width:94vw;">
+      <div class="modal-head" style="margin-bottom:0;">
+        <div>
+          <span class="hero-pill pill-lime">👩‍🏫 <span class="bi-bm-inline">MOD GURU MULTI-SEKOLAH</span><span class="bi-sep"> </span><em class="bi-en-inline">MULTI-SCHOOL TEACHER MODE</em></span>
+          <h3 style="margin-top:0.35rem;"><span class="bi-bm">Akses Mod Guru</span><span class="bi-en">Teacher Mode Access</span></h3>
+        </div>
         <button id="closeAuthModalBtn" class="icon-btn sm" type="button" aria-label="Tutup / Close">✕</button>
       </div>
-      <p class="muted-text"><span class="bi-bm">Masukkan kata laluan guru untuk mengurus kandungan dan tema portal.</span><span class="bi-en">Enter the teacher passcode to manage portal content and theme.</span></p>
-      <input id="teacherPasscodeInput" type="password" class="input-field" autocomplete="off" placeholder="Masukkan kata laluan..." />
-      <p id="authErrorMsg" class="error-text hidden"><span class="bi-bm">Kata laluan tidak tepat. Sila cuba lagi.</span><span class="bi-en">Incorrect passcode. Please try again.</span></p>
-      <div class="btn-row">
-        <button id="submitAuthBtn" class="btn btn-brand flex-1" type="button"><span class="bi-bm-inline">Masuk Mod Guru</span><span class="bi-sep"> </span><em class="bi-en-inline">Enter Teacher Mode</em></button>
+
+      <div id="teacherAuthTabs" class="subtab-bar">
+        <button type="button" class="subtab-btn active" data-auth-tab="school">🏫 <span class="bi-bm-inline">Guru Sekolah Lain / PdP</span><span class="bi-sep"> </span><em class="bi-en-inline">School / PdP</em></button>
+        <button type="button" class="subtab-btn" data-auth-tab="admin">🔐 <span class="bi-bm-inline">Pentadbir Utama</span><span class="bi-sep"> </span><em class="bi-en-inline">Master Admin</em></button>
       </div>
+
+      <!-- Panel A: Guru Sekolah Lain / Mod PdP -->
+      <div id="authPanelSchool" class="stack-sm">
+        <p class="muted-text" style="font-size:0.83rem;margin:0;"><span class="bi-bm">Masukkan <strong>Kod Sekolah</strong> dan <strong>PIN Sekolah</strong> anda (cipta PIN baharu pada kali pertama) untuk mengurus kelas, mencetak laporan berlogo sekolah sendiri, menjana Kod QR murid serta memantau PBD sekolah anda secara tertutup.</span><span class="bi-en">Enter your <strong>School Code</strong> and <strong>School PIN</strong> (create a new PIN on first setup) to manage classes, print school-branded reports, generate student QR codes, and privately monitor your school's PBD.</span></p>
+        <div class="grid-2">
+          <div>
+            <label for="teacherSchoolCodeInput"><small><strong>🏫 <span class="bi-bm-inline">Kod Sekolah</span><span class="bi-sep"> </span><em class="bi-en-inline">School Code</em></strong></small></label>
+            <input id="teacherSchoolCodeInput" type="text" class="input-field auto-upper" autocomplete="off" placeholder="cth: XEE1234 / BEA4612" />
+          </div>
+          <div>
+            <label for="teacherSchoolPinInput"><small><strong>🔑 <span class="bi-bm-inline">PIN Sekolah (4–12 aksara)</span><span class="bi-sep"> </span><em class="bi-en-inline">School PIN</em></strong></small></label>
+            <input id="teacherSchoolPinInput" type="password" class="input-field" autocomplete="off" placeholder="Cipta / masukkan PIN..." />
+          </div>
+        </div>
+        <div>
+          <label for="teacherSchoolNameInput"><small><strong>🏷️ <span class="bi-bm-inline">Nama Rasmi Sekolah (pilihan / kemaskini)</span><span class="bi-sep"> </span><em class="bi-en-inline">Official School Name (optional)</em></strong></small></label>
+          <input id="teacherSchoolNameInput" type="text" class="input-field" autocomplete="off" placeholder="cth: SMK Bandar Utama Damansara (4)" />
+        </div>
+        <p id="schoolAuthErrorMsg" class="error-text hidden"></p>
+        <div class="btn-row">
+          <button id="submitSchoolTeacherBtn" class="btn btn-brand flex-1" type="button">🚀 <span class="bi-bm-inline">Masuk Panel Sekolah Saya</span><span class="bi-sep"> </span><em class="bi-en-inline">Enter My School Panel</em></button>
+        </div>
+        <div class="auth-pdp-divider">
+          <span><span class="bi-bm-inline">atau untuk PdP segera tanpa data PBD</span><span class="bi-sep"> </span><em class="bi-en-inline">or instant classroom teaching without PBD data</em></span>
+        </div>
+        <button id="submitPdpGuestBtn" class="btn btn-lime" type="button" style="width:100%;">📋 <span class="bi-bm-inline">Masuk Mod PdP Sahaja (Buka Skema Jawapan &amp; Projektor)</span><span class="bi-sep"> </span><em class="bi-en-inline">Enter PdP Mode Only (Unlock Schemes &amp; Projector)</em></button>
+      </div>
+
+      <!-- Panel B: Pentadbir Utama (SMK Mutiara WEE1015) -->
+      <div id="authPanelAdmin" class="stack-sm hidden">
+        <p class="muted-text" style="font-size:0.83rem;margin:0;"><span class="bi-bm">Masukkan kata laluan pentadbir utama Panitia Kimia SMK Mutiara (WEE1015) untuk akses penuh semua sekolah dan CMS.</span><span class="bi-en">Enter the master administrator passcode for Panitia Kimia SMK Mutiara (WEE1015) for full access.</span></p>
+        <input id="teacherPasscodeInput" type="password" class="input-field" autocomplete="off" placeholder="Masukkan kata laluan..." />
+        <p id="authErrorMsg" class="error-text hidden"><span class="bi-bm">Kata laluan tidak tepat. Sila cuba lagi.</span><span class="bi-en">Incorrect passcode. Please try again.</span></p>
+        <div class="btn-row">
+          <button id="submitAuthBtn" class="btn btn-brand flex-1" type="button">🔐 <span class="bi-bm-inline">Masuk Pentadbir Utama</span><span class="bi-sep"> </span><em class="bi-en-inline">Enter Master Admin</em></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL PENJANA PAUTAN PINTAR & KOD QR ==================== -->
+  <div id="smartShareModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Penjana Pautan Pintar &amp; Kod QR / Smart Link &amp; QR Generator">
+    <div class="modal-card stack-sm" style="max-width:680px;width:95vw;max-height:90vh;overflow-y:auto;">
+      <div class="modal-head" style="margin-bottom:0;">
+        <div>
+          <span class="hero-pill pill-lime">📱 <span class="bi-bm-inline">PAUTAN PINTAR &amp; KOD QR MURID</span><span class="bi-sep"> </span><em class="bi-en-inline">SMART LINK &amp; STUDENT QR</em></span>
+          <h3 style="margin-top:0.3rem;"><span class="bi-bm">Kongsi Pautan Sekolah, Kelas &amp; Tugasan Bab</span><span class="bi-en">Share School, Class &amp; Chapter Assignment Link</span></h3>
+        </div>
+        <button id="closeSmartShareBtn" class="icon-btn sm" type="button" aria-label="Tutup / Close">✕</button>
+      </div>
+      <div id="smartShareBody" class="stack-sm"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL TEMPLAT & PANDUAN GOOGLE SHEETS (Code.gs) ==================== -->
+  <div id="gasTemplateModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Panduan &amp; Templat Google Sheets Sekolah Lain">
+    <div class="modal-card stack-sm" style="max-width:760px;width:95vw;max-height:90vh;overflow-y:auto;">
+      <div class="modal-head" style="margin-bottom:0;">
+        <div>
+          <span class="hero-pill pill-lime">☁️ <span class="bi-bm-inline">PEMASANGAN 3 MINIT SEKOLAH LAIN</span><span class="bi-sep"> </span><em class="bi-en-inline">3-MINUTE SCHOOL CLOUD SETUP</em></span>
+          <h3 style="margin-top:0.3rem;"><span class="bi-bm">Templat Google Sheets &amp; Kod Apps Script (Code.gs)</span><span class="bi-en">Google Sheets Template &amp; Apps Script (Code.gs)</span></h3>
+        </div>
+        <button id="closeGasTemplateBtn" class="icon-btn sm" type="button" aria-label="Tutup / Close">✕</button>
+      </div>
+      <div id="gasTemplateBody" class="stack-sm"></div>
     </div>
   </div>
 
@@ -533,9 +619,10 @@
   <script src="src/components/3d-lab/LatexDippingLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/SaponificationLab3D.js?v=69"></script>
   <script src="simulations.js?v=69"></script>
+  <script src="qr-svg.js?v=74"></script>
   <script src="clinic-basic.js?v=73"></script>
-  <script src="curriculum-kssm.js?v=73"></script>
+  <script src="curriculum-kssm.js?v=74"></script>
   <script src="spm-pro.js?v=71"></script>
-  <script src="app.js?v=73"></script>
+  <script src="app.js?v=74"></script>
 </body>
 </html>
