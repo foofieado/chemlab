@@ -355,7 +355,24 @@
     });
   }
 
-  /* ==================== 3. KAD LAPORAN PRESTASI & DIAGNOSTIK 13 BAB ==================== */
+  /* ==================== 3. KAD LAPORAN PRESTASI & DIAGNOSTIK 13 BAB (PBD TP1–TP6) ==================== */
+  function getPbdFallback(pct) {
+    if (window.KIMIA_KSSM && typeof window.KIMIA_KSSM.getPbdBand === "function") {
+      return window.KIMIA_KSSM.getPbdBand(pct);
+    }
+    const s = Math.max(0, Math.min(100, Math.round(Number(pct) || 0)));
+    if (s <= 39) return { band: "TP1 - TP2", exact: s < 20 ? "TP1" : "TP2", shortLabel: "Pemulihan / Klinik Asas§§Remedial / Basic Clinic", actionText: "", tier: "low", pillClass: "pill-pink", badgeClass: "tp-badge-low" };
+    if (s <= 69) return { band: "TP3 - TP4", exact: s < 55 ? "TP3" : "TP4", shortLabel: "Pengukuhan & Aplikasi§§Reinforcement & Application", actionText: "", tier: "mid", pillClass: "pill-amber", badgeClass: "tp-badge-mid" };
+    return { band: "TP5 - TP6", exact: s < 85 ? "TP5" : "TP6", shortLabel: "Pengayaan & KBAT§§Enrichment & HOTS", actionText: "", tier: "high", pillClass: "pill-lime", badgeClass: "tp-badge-high" };
+  }
+
+  function getInterventionFallback(chId) {
+    if (window.KIMIA_KSSM && typeof window.KIMIA_KSSM.getChapterClinicIntervention === "function") {
+      return window.KIMIA_KSSM.getChapterClinicIntervention(chId);
+    }
+    return { tab: "asas", topic: "Klinik Asas & Misi Lulus§§Basic Clinic & Pass Mission" };
+  }
+
   function computeDiagnostics(state, chapters, spmBank) {
     const rows = chapters.map((ch) => {
       const chNotes = state.notes.filter((n) => n.chapterId === ch.id);
@@ -371,13 +388,17 @@
       const quizPct = chQuests.length ? (corQuests / chQuests.length) * 100 : 100;
       // Weighted: 50% quiz mastery, 25% notes read, 25% amali completed
       const mastery = Math.round(quizPct * 0.5 + notePct * 0.25 + amaliPct * 0.25);
+      const tp = getPbdFallback(mastery);
+      const intervention = getInterventionFallback(ch.id);
 
       return {
         ch,
         readNotes, totalNotes: chNotes.length,
         doneAmali, totalAmali: chAmali.length,
         ansQuests, corQuests, totalQuests: chQuests.length,
-        mastery
+        mastery,
+        tp,
+        intervention
       };
     });
 
@@ -398,33 +419,44 @@
 
     const clinicScore = window.KIMIA_CLINIC ? window.KIMIA_CLINIC.getScore(state.clinicQuizAnswers) : 0;
     const clinicTotal = window.KIMIA_CLINIC ? window.KIMIA_CLINIC.TOTAL_DRILLS : 15;
+    const clinicCardsKnown = Object.keys(state.clinicCardsKnown || {}).length;
+    const clinicPlanDone = Object.keys(state.clinicPlanChecks || {}).length;
+    const clinicCompletionPct = Math.min(
+      100,
+      Math.round(((clinicScore / Math.max(1, clinicTotal)) * 0.6 + (clinicCardsKnown / 15) * 0.25 + (clinicPlanDone / 7) * 0.15) * 100)
+    );
 
+    // Gabungan skor PBD berdasarkan pencapaian kuiz/bab & penyelesaian Klinik Asas
+    const overallPbdPct = Math.round(overallMastery * 0.75 + clinicCompletionPct * 0.25);
+    const pbd = getPbdFallback(overallPbdPct);
     const weakest = [...rows].sort((a, b) => a.mastery - b.mastery).slice(0, 3);
 
     return {
-      rows, overallMastery, totalNotes, readNotes, totalAmali, doneAmali,
+      rows, overallMastery, overallPbdPct, pbd,
+      totalNotes, readNotes, totalAmali, doneAmali,
       totalQuiz, corQuiz, k1Total, k1Cor, k2Total, k2Earned, k3Total, k3Earned,
-      clinicScore, clinicTotal, weakest
+      clinicScore, clinicTotal, clinicCompletionPct, weakest
     };
   }
 
   function openPrintableDiagnostic(diag) {
-    const grade = getSpmGrade(diag.overallMastery);
+    const grade = getSpmGrade(diag.overallPbdPct);
+    const pbd = diag.pbd || getPbdFallback(diag.overallPbdPct);
     const w = window.open("", "_blank");
     if (!w) return;
-    w.document.write(`<!DOCTYPE html><html lang="ms"><head><meta charset="UTF-8"><title>Kad Laporan Prestasi Kimia SPM / SPM Chemistry Performance Report Card</title>
+    w.document.write(`<!DOCTYPE html><html lang="ms"><head><meta charset="UTF-8"><title>Kad Laporan Prestasi &amp; PBD Kimia SPM</title>
       <style>
-        body{font-family:'Segoe UI',Arial,sans-serif;max-width:820px;margin:20px auto;padding:0 18px;color:#0f172a;line-height:1.5;}
+        body{font-family:'Segoe UI',Arial,sans-serif;max-width:840px;margin:20px auto;padding:0 18px;color:#0f172a;line-height:1.5;}
         h1{color:#1e3a8a;margin:0 0 4px;font-size:1.35rem;}
-        .bi-bm{display:inline;}
+        .bi-bm,.bi-bm-inline{display:inline;}
         .bi-en{display:block;font-style:italic;font-weight:400;font-size:0.86em;color:#475569;margin-top:0.1rem;}
         .bi-en-inline{font-style:italic;font-weight:400;font-size:0.9em;color:#475569;}
         .bi-sep{opacity:0.45;font-style:normal;margin:0 0.12em;}
         .meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#f8fafc;border:1px solid #cbd5e1;padding:10px 14px;border-radius:8px;margin:12px 0;font-size:0.9rem;}
         .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0;}
         .kpi{border:1px solid #cbd5e1;border-radius:8px;padding:10px;text-align:center;}
-        .kpi strong{display:block;font-size:1.2rem;color:#1d4ed8;}
-        table{width:100%;border-collapse:collapse;font-size:0.86rem;margin-top:10px;}
+        .kpi strong{display:block;font-size:1.15rem;color:#1d4ed8;}
+        table{width:100%;border-collapse:collapse;font-size:0.84rem;margin-top:10px;}
         th,td{border:1px solid #cbd5e1;padding:6px 8px;text-align:left;vertical-align:top;}
         th{background:#eff6ff;color:#1e3a8a;}
         .sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:26px;font-size:0.86rem;}
@@ -432,25 +464,25 @@
         @media print{.btn{display:none;}}
       </style></head><body>
       <button class="btn" onclick="window.print()">🖨 ${biPair("Cetak / Simpan PDF", "Print / Save PDF", true, true)}</button>
-      <h1>${biPair("Kad Laporan Prestasi & Diagnostik Kimia SPM (4541)", "SPM Chemistry (4541) Performance & Diagnostic Report Card")}</h1>
-      <p style="margin:0;color:#475569;">${biPair("Mutiara ChemLab • Panitia Kimia SMK Mutiara, Labuan — Analisis Penguasaan 13 Bab & Kesediaan Peperiksaan", "Mutiara ChemLab • Chemistry Panel SMK Mutiara, Labuan — 13-Chapter Mastery & Exam Readiness Analysis")}</p>
+      <h1>${biPair("Kad Laporan Prestasi, Diagnostik & PBD Kimia SPM (4541)", "SPM Chemistry (4541) Performance, Diagnostic & PBD Report Card")}</h1>
+      <p style="margin:0;color:#475569;">${biPair("Mutiara ChemLab • Panitia Kimia SMK Mutiara, Labuan — Analisis Penguasaan 13 Bab & Tahap Penguasaan PBD (TP1–TP6)", "Mutiara ChemLab • Chemistry Panel SMK Mutiara, Labuan — 13-Chapter Mastery & PBD Band Analysis (TP1–TP6)")}</p>
       <div class="meta">
         <div><strong>${biPair("Nama Pelajar", "Student Name", true, true)}:</strong> ___________________________</div>
         <div><strong>${biPair("Tingkatan / Kelas", "Form / Class", true, true)}:</strong> __________________</div>
         <div><strong>${biPair("Tarikh Cetakan", "Print Date", true, true)}:</strong> ${new Date().toLocaleDateString("ms-MY")}</div>
-        <div><strong>${biPair("Gred Anggaran Semasa", "Estimated Grade", true, true)}:</strong> <strong>${grade.g} (${diag.overallMastery}% — ${biInline(grade.label, true)})</strong></div>
+        <div><strong>${biPair("Anggaran PBD & Gred", "Estimated PBD & Grade", true, true)}:</strong> <strong>${pbd.band} (${diag.overallPbdPct}%) &bull; Gred ${grade.g}</strong></div>
       </div>
       <div class="kpis">
-        <div class="kpi"><small>${biPair("Nota Dibaca", "Notes Read")}</small><strong>${diag.readNotes} / ${diag.totalNotes}</strong></div>
-        <div class="kpi"><small>${biPair("Amali Wajib", "Compulsory Practicals")}</small><strong>${diag.doneAmali} / ${diag.totalAmali}</strong></div>
+        <div class="kpi"><small>${biPair("Anggaran PBD", "Estimated PBD")}</small><strong>${pbd.band}</strong><small>${biInline(pbd.shortLabel, true)}</small></div>
+        <div class="kpi"><small>${biPair("Nota & Amali", "Notes & Labs")}</small><strong>${diag.readNotes}/${diag.totalNotes} &bull; ${diag.doneAmali}/${diag.totalAmali}</strong></div>
         <div class="kpi"><small>${biPair("Kuiz Topikal Betul", "Topical Quiz Correct")}</small><strong>${diag.corQuiz} / ${diag.totalQuiz}</strong></div>
-        <div class="kpi"><small>${biPair("Klinik Asas & K1 SPM", "Basic Clinic & SPM P1")}</small><strong>${diag.clinicScore}/${diag.clinicTotal} &bull; ${diag.k1Cor}/${diag.k1Total}</strong></div>
+        <div class="kpi"><small>${biPair("Klinik Asas & K1 SPM", "Basic Clinic & SPM P1")}</small><strong>${diag.clinicScore}/${diag.clinicTotal} (${diag.clinicCompletionPct}%) &bull; ${diag.k1Cor}/${diag.k1Total}</strong></div>
       </div>
-      <p><strong>${biPair("Keutamaan Ulang Kaji (3 Bab Paling Lemah)", "Revision Priority (3 Weakest Chapters)", true, true)}:</strong> ${diag.weakest.map((r) => `T${r.ch.form} Bab ${r.ch.code} ${biInline(r.ch.title, true)} (${r.mastery}%)`).join(" | ")}</p>
+      <p><strong>${biPair("Keutamaan Ulang Kaji (3 Bab Paling Lemah)", "Revision Priority (3 Weakest Chapters)", true, true)}:</strong> ${diag.weakest.map((r) => `T${r.ch.form} Bab ${r.ch.code} ${biInline(r.ch.title, true)} (${r.mastery}% • ${r.tp.band})`).join(" | ")}</p>
       <table>
-        <thead><tr><th>${biPair("Bab", "Ch")}</th><th>${biPair("Tajuk", "Title")}</th><th>${biPair("Nota", "Notes")}</th><th>${biPair("Amali", "Practicals")}</th><th>${biPair("Kuiz Betul", "Quiz Correct")}</th><th>${biPair("Penguasaan", "Mastery")}</th></tr></thead>
+        <thead><tr><th>${biPair("Bab", "Ch")}</th><th>${biPair("Tajuk", "Title")}</th><th>${biPair("Nota", "Notes")}</th><th>${biPair("Amali", "Practicals")}</th><th>${biPair("Kuiz Betul", "Quiz Correct")}</th><th>${biPair("Penguasaan & PBD", "Mastery & PBD")}</th></tr></thead>
         <tbody>
-          ${diag.rows.map((r) => `<tr><td><strong>T${r.ch.form} B${r.ch.code}</strong></td><td>${biHtml(r.ch.title)}</td><td>${r.readNotes}/${r.totalNotes}</td><td>${r.doneAmali}/${r.totalAmali}</td><td>${r.corQuests}/${r.totalQuests}</td><td><strong>${r.mastery}%</strong></td></tr>`).join("")}
+          ${diag.rows.map((r) => `<tr><td><strong>T${r.ch.form} B${r.ch.code}</strong></td><td>${biHtml(r.ch.title)}</td><td>${r.readNotes}/${r.totalNotes}</td><td>${r.doneAmali}/${r.totalAmali}</td><td>${r.corQuests}/${r.totalQuests}</td><td><strong>${r.mastery}% (${r.tp.band})</strong></td></tr>`).join("")}
         </tbody>
       </table>
       <div class="sig">
@@ -463,19 +495,23 @@
 
   function renderDiagnosticView(container, state, chapters, spmBank, onJumpChapter, onOpenTraps, onOpenClinic) {
     const diag = computeDiagnostics(state, chapters, spmBank);
-    const grade = getSpmGrade(diag.overallMastery);
+    const pbd = diag.pbd;
+    const grade = getSpmGrade(diag.overallPbdPct);
+    const primaryWeak = diag.weakest[0];
+    const primaryInt = primaryWeak ? primaryWeak.intervention : getInterventionFallback("T4-B2");
 
     container.innerHTML = `
       <section class="chapter-hero" style="background:linear-gradient(135deg,#0f172a 0%,#312e81 55%,#1d4ed8 100%);">
         <div class="chapter-hero-main">
           <div class="badge-row">
-            <span class="hero-pill pill-lime">${biPair("DIAGNOSTIK 13 BAB KSSM", "13-CHAPTER KSSM DIAGNOSTICS", true, true)}</span>
-            <span class="hero-pill ${grade.pill}">${biPair("GRED ANGGARAN", "ESTIMATED GRADE", true, true)}: ${grade.g} (${biInline(grade.label, true)})</span>
+            <span class="hero-pill pill-lime">${biPair("DIAGNOSTIK & PBD 13 BAB KSSM", "13-CHAPTER KSSM DIAGNOSTICS & PBD", true, true)}</span>
+            <span class="hero-pill ${pbd.pillClass}">${biPair("ANGGARAN PBD", "ESTIMATED PBD", true, true)}: ${pbd.band} (${biInline(pbd.shortLabel, true)})</span>
+            <span class="hero-pill pill-white">${biPair("GRED SPM", "SPM GRADE", true, true)}: ${grade.g}</span>
           </div>
-          <h1 class="chapter-title" style="margin-top:0.4rem;">${biPair("📊 Kad Laporan Prestasi & Diagnostik Pelajar", "Student Performance & Diagnostic Report Card")}</h1>
+          <h1 class="chapter-title" style="margin-top:0.4rem;">${biPair("📊 Kad Laporan Prestasi & Tahap Penguasaan PBD (TP1–TP6)", "Student Performance & PBD Mastery Report Card (TP1–TP6)")}</h1>
           <p class="chapter-desc">${biPair(
-            "Pantau penguasaan setiap bab Tingkatan 4 & Tingkatan 5 secara masa nyata, kenal pasti bab paling lemah untuk diulang kaji dahulu, dan cetak laporan untuk semakan guru atau ibu bapa.",
-            "Track mastery of every Form 4 & Form 5 chapter in real time, identify your weakest chapters to revise first, and print the report for teacher or parent review."
+            "Pantau anggaran Tahap Penguasaan PBD (TP1 hingga TP6) berdasarkan pencapaian skor kuiz dan penyelesaian Klinik Asas, lengkap dengan cadangan intervensi automatik bagi setiap bab.",
+            "Track estimated PBD Mastery Level (TP1 to TP6) based on quiz scores and Basic Clinic completion, with automatic intervention recommendations for every chapter."
           )}</p>
         </div>
         <div class="btn-row">
@@ -486,9 +522,9 @@
 
       <div class="grid-4">
         <div class="card" style="text-align:center;padding:1rem;">
-          <small class="muted-text">${biPair("PENGUASAAN KESELURUHAN", "OVERALL MASTERY")}</small>
-          <strong style="display:block;font-size:1.7rem;color:var(--brand-600);margin:0.2rem 0;">${diag.overallMastery}%</strong>
-          <span class="hero-pill ${grade.pill}">${biPair(`Gred ${grade.g}`, `Grade ${grade.g}`, true, true)}</span>
+          <small class="muted-text">${biPair("ANGGARAN TAHAP PENGUASAAN PBD", "ESTIMATED PBD MASTERY LEVEL")}</small>
+          <strong style="display:block;font-size:1.55rem;color:var(--brand-600);margin:0.2rem 0;">${pbd.band} <span style="font-size:0.95rem;opacity:0.85;">(${diag.overallPbdPct}%)</span></strong>
+          <span class="tp-pill ${pbd.badgeClass}">${biInline(pbd.shortLabel, true)}</span>
         </div>
         <div class="card" style="text-align:center;padding:1rem;">
           <small class="muted-text">${biPair("NOTA & AMALI WAJIB", "NOTES & COMPULSORY PRACTICALS")}</small>
@@ -498,12 +534,56 @@
         <div class="card" style="text-align:center;padding:1rem;">
           <small class="muted-text">${biPair("KUIZ TOPIKAL & KLINIK ASAS", "TOPICAL QUIZ & BASIC CLINIC")}</small>
           <strong style="display:block;font-size:1.35rem;margin:0.25rem 0;">${diag.corQuiz}/${diag.totalQuiz} ${biPair("Betul", "Correct", true, true)}</strong>
-          <span class="sp-chip soft">${biPair("Klinik Asas", "Basic Clinic", true, true)}: ${diag.clinicScore}/${diag.clinicTotal}</span>
+          <span class="sp-chip soft">${biPair("Klinik Asas", "Basic Clinic", true, true)}: ${diag.clinicScore}/${diag.clinicTotal} (${diag.clinicCompletionPct}%)</span>
         </div>
         <div class="card" style="text-align:center;padding:1rem;">
           <small class="muted-text">${biPair("BANK SPM (K1 / K2 / K3)", "SPM BANK (P1 / P2 / P3)")}</small>
           <strong style="display:block;font-size:1.25rem;margin:0.25rem 0;">K1/P1: ${diag.k1Cor}/${diag.k1Total}</strong>
           <span class="sp-chip soft">K2/P2: ${diag.k2Earned}/${diag.k2Total}m &bull; K3/P3: ${diag.k3Earned}/${diag.k3Total}m</span>
+        </div>
+      </div>
+
+      <!-- Kad Pemetaan PBD TP1-TP6 & Intervensi Automatik -->
+      <div class="card stack-sm pbd-mapping-card">
+        <div class="card-header" style="margin-bottom:0;">
+          <div>
+            <span class="sp-chip">${biPair("PEMETAAN PBD KSSM KIMIA", "KSSM CHEMISTRY PBD MAPPING", true, true)}</span>
+            <h3 style="margin-top:0.35rem;">${biPair("Skala Tahap Penguasaan (TP1 – TP6) & Cadangan Intervensi Automatik", "Mastery Level Scale (TP1 – TP6) & Automatic Intervention Plan")}</h3>
+          </div>
+          <span class="tp-pill ${pbd.badgeClass}">${biPair("Tahap Semasa", "Current Level", true, true)}: ${pbd.band}</span>
+        </div>
+        <div class="pbd-tier-grid">
+          <div class="pbd-tier-tile tier-low ${pbd.tier === "low" ? "is-active" : ""}">
+            <div class="pbd-tier-head"><strong>TP1 – TP2</strong><span>0% – 39%</span></div>
+            <div class="pbd-tier-name">${biInline("Pemulihan / Klinik Asas§§Remedial / Basic Clinic", true)}</div>
+            <small>${biHtml("Fokus pada 5 batu asas, kad imbas formula/ion dan latihan berpandu Misi Lulus.§§Focus on 5 core pillars, formula/ion flashcards and guided Pass Mission drills.")}</small>
+          </div>
+          <div class="pbd-tier-tile tier-mid ${pbd.tier === "mid" ? "is-active" : ""}">
+            <div class="pbd-tier-head"><strong>TP3 – TP4</strong><span>40% – 69%</span></div>
+            <div class="pbd-tier-name">${biInline("Pengukuhan & Aplikasi§§Reinforcement & Application", true)}</div>
+            <small>${biHtml("Kukuhkan persamaan kimia, pengiraan mol/pH/ΔH dan lengkapkan simulasi 46 Amali Wajib.§§Strengthen chemical equations, mole/pH/ΔH calculations and 46 3D Compulsory Labs.")}</small>
+          </div>
+          <div class="pbd-tier-tile tier-high ${pbd.tier === "high" ? "is-active" : ""}">
+            <div class="pbd-tier-head"><strong>TP5 – TP6</strong><span>70% – 100%</span></div>
+            <div class="pbd-tier-name">${biInline("Pengayaan & KBAT§§Enrichment & HOTS", true)}</div>
+            <small>${biHtml("Kuasai soalan KBAT Kertas 2/3, reka bentuk eksperimen dan 24 perangkap kata kunci SPM.§§Master Paper 2/3 HOTS questions, experimental design and 24 SPM keyword traps.")}</small>
+          </div>
+        </div>
+        <div class="pbd-intervention-banner tier-${pbd.tier}">
+          <div class="pbd-int-body">
+            <strong>${pbd.tier === "low" ? "🆘 " : pbd.tier === "mid" ? "🧭 " : "🏆 "}${biPair("Cadangan Intervensi Automatik", "Automatic Intervention Recommendation", true, true)} (${pbd.band})</strong>
+            <p>${biHtml(pbd.actionText)}</p>
+            ${pbd.tier === "low" && primaryWeak ? `<p class="muted-text" style="font-size:0.82rem;margin-top:0.2rem;">${biPair("Topik Klinik Asas Disyorkan", "Recommended Basic Clinic Topic", true, true)}: <strong>${biInline(primaryInt.topic, true)}</strong></p>` : ""}
+          </div>
+          <div class="btn-row">
+            ${
+              pbd.tier === "low"
+                ? `<button type="button" id="diagAutoClinicBtn" data-clinic-tab="${primaryInt.tab}" class="btn btn-brand btn-sm">🆘 ${biPair("Buka Topik Klinik Asas Berkaitan", "Open Related Basic Clinic Topic", true, true)} &rarr;</button>`
+                : pbd.tier === "mid"
+                  ? `<button type="button" data-diag-ch="${primaryWeak ? primaryWeak.ch.id : "T4-B2"}" class="btn btn-brand btn-sm diag-jump-btn">🧪 ${biPair("Kukuhkan Bab Keutamaan", "Reinforce Priority Chapter", true, true)} &rarr;</button>`
+                  : `<button type="button" id="diagAutoTrapsBtn" class="btn btn-lime btn-sm">⚠️ ${biPair("Cabaran KBAT & 24 Perangkap Skema", "HOTS & 24 Examiner Traps", true, true)} &rarr;</button>`
+            }
+          </div>
         </div>
       </div>
 
@@ -513,7 +593,7 @@
             <span class="hero-pill pill-pink">${biPair("KEUTAMAAN ULANG KAJI SEGERA", "URGENT REVISION PRIORITY", true, true)}</span>
             <h3 style="margin-top:0.35rem;">${biPair("3 Bab Paling Lemah Anda Sekarang", "Your 3 Weakest Chapters Right Now")}</h3>
           </div>
-          ${diag.overallMastery < 45 ? `<button id="diagClinicJump" class="btn btn-brand btn-sm" type="button">🆘 ${biPair("Masuk Klinik Asas Dahulu", "Enter Basic Clinic First", true, true)} &rarr;</button>` : ""}
+          ${diag.overallPbdPct < 40 ? `<button id="diagClinicJump" class="btn btn-brand btn-sm" type="button">🆘 ${biPair("Masuk Klinik Asas Dahulu", "Enter Basic Clinic First", true, true)} &rarr;</button>` : ""}
         </div>
         <div class="grid-3">
           ${diag.weakest
@@ -523,12 +603,16 @@
               <div>
                 <div class="btn-row" style="margin-bottom:0.3rem;">
                   <span class="sp-chip">${biPair(`T${r.ch.form} Bab ${r.ch.code}`, `F${r.ch.form} Ch ${r.ch.code}`, true, true)}</span>
-                  <span class="hero-pill pill-pink">${r.mastery}%</span>
+                  <span class="tp-pill ${r.tp.badgeClass}">${r.tp.band} &bull; ${r.mastery}%</span>
                 </div>
                 <strong>${biHtml(r.ch.title)}</strong>
                 <p class="muted-text" style="font-size:0.8rem;margin-top:0.2rem;">${biPair("Nota", "Notes", true, true)}: ${r.readNotes}/${r.totalNotes} &bull; ${biPair("Kuiz", "Quiz", true, true)}: ${r.corQuests}/${r.totalQuests} &bull; ${biPair("Amali", "Practicals", true, true)}: ${r.doneAmali}/${r.totalAmali}</p>
+                ${r.tp.tier === "low" ? `<p style="font-size:0.78rem;margin-top:0.35rem;color:var(--brand-600);"><strong>🆘 ${biPair("Intervensi", "Intervention", true, true)}:</strong> ${biInline(r.intervention.topic, true)}</p>` : ""}
               </div>
-              <button type="button" data-diag-ch="${r.ch.id}" class="btn btn-lime btn-sm diag-jump-btn">${biPair("Ulang Kaji Bab Ini", "Revise This Chapter", true, true)} &rarr;</button>
+              <div class="btn-row">
+                <button type="button" data-diag-ch="${r.ch.id}" class="btn btn-lime btn-sm diag-jump-btn">${biPair("Ulang Kaji Bab", "Revise Chapter", true, true)} &rarr;</button>
+                ${r.tp.tier === "low" ? `<button type="button" data-diag-clinic-tab="${r.intervention.tab}" class="btn btn-light btn-sm diag-clinic-link">🆘 ${biPair("Klinik Asas", "Basic Clinic", true, true)}</button>` : ""}
+              </div>
             </div>`
             )
             .join("")}
@@ -546,15 +630,13 @@
                 <th>${biPair("Nota Dibaca", "Notes Read")}</th>
                 <th>${biPair("Amali Wajib", "Practicals")}</th>
                 <th>${biPair("Kuiz Betul", "Quiz Correct")}</th>
-                <th>${biPair("Tahap Penguasaan", "Mastery Level")}</th>
-                <th>${biPair("Tindakan", "Action")}</th>
+                <th>${biPair("Penguasaan & PBD (TP1–TP6)", "Mastery & PBD (TP1–TP6)")}</th>
+                <th>${biPair("Tindakan / Intervensi", "Action / Intervention")}</th>
               </tr>
             </thead>
             <tbody>
               ${diag.rows
-                .map((r) => {
-                  const pill = r.mastery >= 70 ? "pill-lime" : r.mastery >= 40 ? "pill-amber" : "pill-pink";
-                  return `
+                .map((r) => `
                   <tr>
                     <td><strong>T${r.ch.form} B${r.ch.code}</strong></td>
                     <td>${biHtml(r.ch.title)}</td>
@@ -562,14 +644,18 @@
                     <td>${r.doneAmali} / ${r.totalAmali}</td>
                     <td>${r.corQuests} / ${r.totalQuests}</td>
                     <td>
-                      <div style="display:flex;align-items:center;gap:0.5rem;min-width:130px;">
-                        <div class="progress-track" style="flex:1;height:8px;"><div class="progress-fill" style="width:${Math.max(4, r.mastery)}%;"></div></div>
-                        <span class="hero-pill ${pill}" style="padding:0.15rem 0.5rem;">${r.mastery}%</span>
+                      <div style="display:flex;align-items:center;gap:0.45rem;min-width:170px;flex-wrap:wrap;">
+                        <div class="progress-track" style="flex:1;min-width:60px;height:8px;"><div class="progress-fill" style="width:${Math.max(4, r.mastery)}%;"></div></div>
+                        <span class="tp-pill ${r.tp.badgeClass}">${r.tp.band} (${r.mastery}%)</span>
                       </div>
                     </td>
-                    <td><button type="button" data-diag-ch="${r.ch.id}" class="btn btn-light btn-sm diag-jump-btn">${biPair("Buka", "Open", true, true)} &rarr;</button></td>
-                  </tr>`;
-                })
+                    <td>
+                      <div class="btn-row">
+                        <button type="button" data-diag-ch="${r.ch.id}" class="btn btn-light btn-sm diag-jump-btn">${biPair("Buka", "Open", true, true)} &rarr;</button>
+                        ${r.tp.tier === "low" ? `<button type="button" data-diag-clinic-tab="${r.intervention.tab}" class="btn btn-brand btn-sm diag-clinic-link" title="${biAttr(r.intervention.topic)}">🆘 ${biPair("Klinik", "Clinic", true, true)}</button>` : ""}
+                      </div>
+                    </td>
+                  </tr>`)
                 .join("")}
             </tbody>
           </table>
@@ -579,8 +665,15 @@
 
     container.querySelector("#diagPrintBtn").addEventListener("click", () => openPrintableDiagnostic(diag));
     container.querySelector("#diagTrapsBtn").addEventListener("click", () => onOpenTraps());
+    const autoTraps = container.querySelector("#diagAutoTrapsBtn");
+    if (autoTraps) autoTraps.addEventListener("click", () => onOpenTraps());
     const clBtn = container.querySelector("#diagClinicJump");
-    if (clBtn) clBtn.addEventListener("click", () => onOpenClinic());
+    if (clBtn) clBtn.addEventListener("click", () => onOpenClinic("asas"));
+    const autoClBtn = container.querySelector("#diagAutoClinicBtn");
+    if (autoClBtn) autoClBtn.addEventListener("click", () => onOpenClinic(autoClBtn.dataset.clinicTab || "asas"));
+    container.querySelectorAll(".diag-clinic-link").forEach((b) => {
+      b.addEventListener("click", () => onOpenClinic(b.dataset.diagClinicTab || "asas"));
+    });
     container.querySelectorAll(".diag-jump-btn").forEach((b) => {
       b.addEventListener("click", () => onJumpChapter(b.dataset.diagCh));
     });

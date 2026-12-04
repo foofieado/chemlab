@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ms" class="font-scale-md dark">
+<html lang="ms" data-lang="bm" class="font-scale-md dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=69" />
+  <link rel="stylesheet" href="styles.css?v=73" />
 </head>
 <body>
   <!-- Latar Molekul Heksagon Futuristik (Sifar Gangguan Bacaan) -->
@@ -48,7 +48,7 @@
           </span>
           <span class="brand-meta">
             <strong id="headerSiteTitle">Mutiara ChemLab</strong>
-            <small id="headerSiteSubtitle">Panitia Kimia <em class="bi-en-inline">Chemistry Panel</em> &bull; SMK Mutiara, Labuan</small>
+            <small id="headerSiteSubtitle"><span class="bi-bm-inline">Panitia Kimia &bull; SMK Mutiara, Labuan</span><span class="bi-sep"> </span><em class="bi-en-inline">Chemistry Panel &bull; SMK Mutiara, Labuan</em></small>
           </span>
         </button>
       </div>
@@ -57,7 +57,7 @@
       <div class="search-wrap desktop-only">
         <div class="search-field">
           <span class="search-ico" aria-hidden="true">⌕</span>
-          <input id="globalSearchInput" type="text" placeholder="Cari nota, amali 3D, formula, kuiz, SPM... / Search notes, 3D labs, quiz..." aria-label="Carian pantas / Quick search" />
+          <input id="globalSearchInput" type="text" placeholder="Cari nota, amali 3D, formula, kuiz, SPM..." aria-label="Carian pantas" />
           <kbd class="search-kbd" aria-hidden="true">Ctrl K</kbd>
           <button id="clearSearchBtn" class="clear-btn hidden" type="button" aria-label="Kosongkan carian / Clear search">✕</button>
         </div>
@@ -69,15 +69,28 @@
         <button id="mobileSearchToggle" class="icon-btn md-hidden" type="button" aria-label="Cari / Search" title="Carian Pantas / Quick Search">⌕</button>
 
         <div class="cmd-cluster" role="toolbar" aria-label="Utiliti Portal ChemLab / ChemLab Portal Utilities">
-          <!-- Penukar Paparan Antara Muka Laptop / Telefon Pintar -->
-          <div class="device-toggle-group desktop-device-switch" role="group" aria-label="Pilih Paparan Peranti / Choose Device View">
-            <button type="button" class="dev-pill active" data-device-mode="laptop" title="Antara Muka Laptop / Desktop">💻 <span>Laptop</span></button>
-            <button type="button" class="dev-pill" data-device-mode="mobile" title="Antara Muka Telefon Pintar / Mobile View">📱 <span>Telefon <em class="bi-en-inline">Phone</em></span></button>
+          <!-- Sistem Togol Bahasa Pintar (BM | EN | DLP) -->
+          <div id="langToggleGroup" class="lang-toggle-group" role="group" aria-label="Pilih Bahasa Paparan / Choose Display Language">
+            <button type="button" class="lang-pill active" data-lang-mode="bm" aria-pressed="true" title="Bahasa Melayu sahaja">BM</button>
+            <button type="button" class="lang-pill" data-lang-mode="en" aria-pressed="false" title="English only">EN</button>
+            <button type="button" class="lang-pill" data-lang-mode="dlp" aria-pressed="false" title="Dwibahasa DLP (BM + EN)">DLP</button>
           </div>
 
-          <span class="cmd-sep desktop-device-switch" aria-hidden="true"></span>
+          <span class="cmd-sep hide-xs" aria-hidden="true"></span>
 
-          <button id="openSpmRefBtn" class="btn btn-lime btn-sm cmd-ref-btn" type="button" title="Buka Lampiran Rasmi SPM (Jadual E°, Ion, Garam &amp; Organik) / Open Official SPM Reference">📋 <span class="hide-xs">Lampiran SPM <em class="bi-en-inline">SPM Ref</em></span></button>
+          <!-- Butang Togol Pantas Mod Projektor LCD Kelas -->
+          <button id="projectorModeBtn" class="btn btn-projector btn-sm cmd-projector-btn" type="button" aria-pressed="false" title="Mod Projektor LCD Kelas (Kertas Makmal, A+, Skrin Penuh) / Classroom LCD Projector Mode">
+            <span aria-hidden="true">📽️</span>
+            <span class="hide-xs"><span class="bi-bm-inline">Mod Projektor</span><span class="bi-sep"> </span><em class="bi-en-inline">Projector</em></span>
+          </button>
+
+          <button id="openSpmRefBtn" class="btn btn-lime btn-sm cmd-ref-btn" type="button" title="Buka Lampiran Rasmi SPM (Jadual E°, Ion, Garam &amp; Organik) / Open Official SPM Reference">📋 <span class="hide-xs"><span class="bi-bm-inline">Lampiran SPM</span><span class="bi-sep"> </span><em class="bi-en-inline">SPM Ref</em></span></button>
+
+          <button id="openStudentProfileBtn" class="btn btn-profile-chip btn-sm" type="button" title="Profil Pelajar Aktif — Klik untuk tukar profil (komputer makmal) / Active Student Profile — Click to switch" aria-label="Profil Pelajar / Student Profile">
+            <span aria-hidden="true">👤</span>
+            <span id="topbarProfileText" class="profile-chip-text"><span class="bi-bm-inline">Profil Pelajar</span><span class="bi-sep"> </span><em class="bi-en-inline">Profile</em></span>
+            <span class="profile-swap-ico hide-xs" aria-hidden="true">⇄</span>
+          </button>
 
           <button id="themePickerBtn" class="icon-btn sm theme-picker-btn" type="button" title="Pilih Tema Warna &amp; Paparan / Choose Colour Theme &amp; Display" aria-label="Pilih Tema Website / Choose Theme" aria-expanded="false">🎨</button>
 
@@ -92,7 +105,7 @@
 
           <button id="modeSwitchBtn" class="btn btn-brand btn-sm cmd-guru-btn" type="button" title="Tukar ke Mod Guru (CMS) / Switch to Teacher Mode (CMS)">
             <span aria-hidden="true">⚙</span>
-            <span id="modeSwitchLabel" class="hide-xs">Mod Guru <em class="bi-en-inline">Teacher</em></span>
+            <span id="modeSwitchLabel" class="hide-xs"><span class="bi-bm-inline">Mod Guru</span><span class="bi-sep"> </span><em class="bi-en-inline">Teacher</em></span>
           </button>
         </div>
       </div>
@@ -101,34 +114,26 @@
     <!-- Panel Pemilih Tema Pelajar -->
     <div id="themePickerPopover" class="theme-popover hidden" role="dialog" aria-label="Pilih Tema Website / Choose Theme">
       <div class="theme-pop-head">
-        <strong>⚛️ Tema &amp; Paparan ChemLab <em class="bi-en-inline">Theme &amp; Display</em></strong>
+        <strong>⚛️ <span class="bi-bm-inline">Tema &amp; Paparan ChemLab</span><span class="bi-sep"> </span><em class="bi-en-inline">Theme &amp; Display</em></strong>
         <button id="closeThemePopBtn" class="icon-btn sm" type="button" aria-label="Tutup / Close">✕</button>
       </div>
       <div class="theme-swatch-grid">
-        <button type="button" class="theme-swatch" data-pick-theme="blue"><span class="sw-dot" style="background:linear-gradient(135deg,#0284c7,#10b981);"></span><span class="bi-lbl"><span>Sian Kuantum</span><em class="bi-en-sub">Quantum Cyan</em></span></button>
-        <button type="button" class="theme-swatch" data-pick-theme="emerald"><span class="sw-dot" style="background:linear-gradient(135deg,#059669,#14b8a6);"></span><span class="bi-lbl"><span>Zamrud Bio</span><em class="bi-en-sub">Bio Emerald</em></span></button>
-        <button type="button" class="theme-swatch" data-pick-theme="purple"><span class="sw-dot" style="background:linear-gradient(135deg,#7c3aed,#06b6d4);"></span><span class="bi-lbl"><span>Plasma Ungu</span><em class="bi-en-sub">Purple Plasma</em></span></button>
-        <button type="button" class="theme-swatch" data-pick-theme="rose"><span class="sw-dot" style="background:linear-gradient(135deg,#e11d48,#fb7185);"></span><span class="bi-lbl"><span>Indikator Ros</span><em class="bi-en-sub">Rose Indicator</em></span></button>
-        <button type="button" class="theme-swatch" data-pick-theme="amber"><span class="sw-dot" style="background:linear-gradient(135deg,#d97706,#f59e0b);"></span><span class="bi-lbl"><span>Foton Ambar</span><em class="bi-en-sub">Amber Photon</em></span></button>
-        <button type="button" class="theme-swatch" data-pick-theme="sepia"><span class="sw-dot" style="background:linear-gradient(135deg,#b45309,#f5e6c8);"></span><span class="bi-lbl"><span>Kertas Makmal</span><em class="bi-en-sub">Lab Paper</em></span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="blue"><span class="sw-dot" style="background:linear-gradient(135deg,#0284c7,#10b981);"></span><span class="bi-lbl"><span class="bi-bm">Sian Kuantum</span><em class="bi-en-sub">Quantum Cyan</em></span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="emerald"><span class="sw-dot" style="background:linear-gradient(135deg,#059669,#14b8a6);"></span><span class="bi-lbl"><span class="bi-bm">Zamrud Bio</span><em class="bi-en-sub">Bio Emerald</em></span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="purple"><span class="sw-dot" style="background:linear-gradient(135deg,#7c3aed,#06b6d4);"></span><span class="bi-lbl"><span class="bi-bm">Plasma Ungu</span><em class="bi-en-sub">Purple Plasma</em></span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="rose"><span class="sw-dot" style="background:linear-gradient(135deg,#e11d48,#fb7185);"></span><span class="bi-lbl"><span class="bi-bm">Indikator Ros</span><em class="bi-en-sub">Rose Indicator</em></span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="amber"><span class="sw-dot" style="background:linear-gradient(135deg,#d97706,#f59e0b);"></span><span class="bi-lbl"><span class="bi-bm">Foton Ambar</span><em class="bi-en-sub">Amber Photon</em></span></button>
+        <button type="button" class="theme-swatch" data-pick-theme="sepia"><span class="sw-dot" style="background:linear-gradient(135deg,#b45309,#f5e6c8);"></span><span class="bi-lbl"><span class="bi-bm">Kertas Makmal</span><em class="bi-en-sub">Lab Paper</em></span></button>
       </div>
       <div class="theme-pop-row">
-        <span class="micro-label">PAPARAN PERANTI <em class="bi-en-inline">DEVICE VIEW</em></span>
+        <span class="micro-label"><span class="bi-bm-inline">MOD CAHAYA</span><span class="bi-sep"> </span><em class="bi-en-inline">LIGHT MODE</em></span>
         <div class="btn-row">
-          <button type="button" class="btn btn-light btn-sm" data-pick-device="auto">⚡ Auto</button>
-          <button type="button" class="btn btn-light btn-sm" data-pick-device="laptop">💻 Laptop</button>
-          <button type="button" class="btn btn-light btn-sm" data-pick-device="mobile">📱 Telefon <em class="bi-en-inline">Phone</em></button>
+          <button type="button" class="btn btn-light btn-sm" data-pick-dark="false">☀ <span class="bi-bm-inline">Terang</span><span class="bi-sep"> </span><em class="bi-en-inline">Light</em></button>
+          <button type="button" class="btn btn-dark btn-sm" data-pick-dark="true">☾ <span class="bi-bm-inline">Gelap</span><span class="bi-sep"> </span><em class="bi-en-inline">Dark</em></button>
         </div>
       </div>
       <div class="theme-pop-row">
-        <span class="micro-label">MOD CAHAYA <em class="bi-en-inline">LIGHT MODE</em></span>
-        <div class="btn-row">
-          <button type="button" class="btn btn-light btn-sm" data-pick-dark="false">☀ Terang <em class="bi-en-inline">Light</em></button>
-          <button type="button" class="btn btn-dark btn-sm" data-pick-dark="true">☾ Gelap <em class="bi-en-inline">Dark</em></button>
-        </div>
-      </div>
-      <div class="theme-pop-row">
-        <span class="micro-label">SAIZ TEKS <em class="bi-en-inline">TEXT SIZE</em></span>
+        <span class="micro-label"><span class="bi-bm-inline">SAIZ TEKS</span><span class="bi-sep"> </span><em class="bi-en-inline">TEXT SIZE</em></span>
         <div class="btn-row">
           <button type="button" class="btn btn-light btn-sm" data-pick-font="sm">A-</button>
           <button type="button" class="btn btn-light btn-sm" data-pick-font="md">A</button>
@@ -139,7 +144,7 @@
 
     <!-- Bar Carian Mudah Alih -->
     <div id="mobileSearchBar" class="mobile-search hidden">
-      <input id="mobileSearchInput" type="text" placeholder="Cari topik, amali 3D, simulasi, kuiz, SPM... / Search topics, 3D labs..." />
+      <input id="mobileSearchInput" type="text" placeholder="Cari topik, amali 3D, simulasi, kuiz, SPM..." />
       <div id="mobileSearchResults" class="search-dropdown static hidden"></div>
     </div>
   </header>
@@ -151,7 +156,7 @@
     <aside id="chapterSidebar" class="sidebar">
       <div class="sidebar-head">
         <div class="sidebar-head-top">
-          <span class="micro-label" id="sidebarFormLabel">⚛️ SENARAI BAB KSSM <em class="bi-en-inline">KSSM CHAPTERS</em></span>
+          <span class="micro-label" id="sidebarFormLabel">⚛️ <span class="bi-bm-inline">SENARAI BAB KSSM</span><span class="bi-sep"> </span><em class="bi-en-inline">KSSM CHAPTERS</em></span>
           <button id="closeSidebarBtn" class="icon-btn sm lg-hidden" type="button" aria-label="Tutup Menu Bab / Close Chapter Menu">✕</button>
         </div>
       </div>
@@ -160,12 +165,26 @@
 
       <div class="sidebar-foot">
         <div class="progress-row">
-          <span>Kemajuan Amali Wajib <em class="bi-en-inline">Lab Progress</em></span>
-          <strong id="sidebarStatsText">0/46 Amali</strong>
+          <span><span class="bi-bm-inline">Kemajuan Amali Wajib</span><span class="bi-sep"> </span><em class="bi-en-inline">Lab Progress</em></span>
+          <strong id="sidebarStatsText">0/46 <span class="bi-bm-inline">Amali</span><span class="bi-sep"> </span><em class="bi-en-inline">Labs</em></strong>
         </div>
         <div class="progress-track">
           <div id="quizProgressBar" class="progress-fill" style="width: 4%"></div>
         </div>
+        <button id="sidebarProfileWidget" class="sidebar-pbd-widget sidebar-profile-widget" type="button" title="Kemaskini Profil Pelajar &amp; Kod Sekolah / Update Student Profile &amp; School Code">
+          <span class="spw-left">
+            <span aria-hidden="true">👤</span>
+            <span id="sidebarProfileName"><span class="bi-bm-inline">Profil Pelajar</span><span class="bi-sep"> </span><em class="bi-en-inline">Student Profile</em></span>
+          </span>
+          <span id="sidebarSchoolCodeBadge" class="sp-chip soft">WEE1015</span>
+        </button>
+        <button id="sidebarDiagWidget" class="sidebar-pbd-widget" type="button" title="Buka Kad Laporan Diagnostik & Tahap Penguasaan PBD / Open Diagnostic Report & PBD Mastery">
+          <span class="spw-left">
+            <span aria-hidden="true">📊</span>
+            <span><span class="bi-bm-inline">Diagnostik PBD</span><span class="bi-sep"> </span><em class="bi-en-inline">PBD Mastery</em></span>
+          </span>
+          <span id="sidebarPbdBadge" class="tp-pill tp-badge-low">TP1 - TP2</span>
+        </button>
       </div>
     </aside>
 
@@ -176,37 +195,37 @@
           <div class="hub-module-pills" role="navigation" aria-label="Modul Utama ChemLab / ChemLab Main Modules">
             <button id="btnMasterAmali" class="hub-mod-pill mod-emerald" type="button" title="Senarai Induk 46 Amali Wajib / Master List of 46 Compulsory Experiments">
               <span class="hm-ico">🧪</span>
-              <span class="hm-text"><span>Amali Wajib</span><em class="bi-en-sub">Compulsory Labs</em></span>
+              <span class="hm-text"><span class="bi-bm">Amali Wajib</span><em class="bi-en-sub">Compulsory Labs</em></span>
               <span id="masterAmaliDoneBadge" class="mini-counter">0/46</span>
               <span class="hm-bar"><span id="amaliQuickBar" class="qt-fill emerald" style="width:4%"></span></span>
             </button>
 
             <button id="btnBasicClinic" class="hub-mod-pill mod-amber" type="button" title="Klinik Asas &amp; Misi Lulus / Basic Clinic &amp; Pass Mission">
               <span class="hm-ico">🆘</span>
-              <span class="hm-text"><span>Klinik Asas</span><em class="bi-en-sub">Basic Clinic</em></span>
+              <span class="hm-text"><span class="bi-bm">Klinik Asas</span><em class="bi-en-sub">Basic Clinic</em></span>
               <span id="clinicProgressBadge" class="mini-counter">0/15</span>
               <span class="hm-bar"><span id="clinicQuickBar" class="qt-fill amber" style="width:4%"></span></span>
             </button>
 
             <button id="btnSpmQuick" class="hub-mod-pill mod-cyan" type="button" title="Soalan &amp; Percubaan SPM / SPM Questions &amp; Trials">
               <span class="hm-ico">📄</span>
-              <span class="hm-text"><span>Soalan SPM</span><em class="bi-en-sub">SPM Papers</em></span>
+              <span class="hm-text"><span class="bi-bm">Soalan SPM</span><em class="bi-en-sub">SPM Papers</em></span>
               <span id="sidebarSpmCountBadge" class="mini-counter">0</span>
               <span class="hm-bar"><span id="spmQuickBar" class="qt-fill cyan" style="width:100%"></span></span>
             </button>
 
-            <button id="btnDiagReport" class="hub-mod-pill mod-indigo" type="button" title="Kad Laporan &amp; Diagnostik / Performance Report &amp; Diagnostics">
+            <button id="btnDiagReport" class="hub-mod-pill mod-indigo" type="button" title="Kad Laporan &amp; Diagnostik PBD (TP1–TP6) / Performance Report &amp; PBD Diagnostics">
               <span class="hm-ico">📊</span>
-              <span class="hm-text"><span>Diagnostik</span><em class="bi-en-sub">Diagnostics</em></span>
-              <span id="diagOverallBadge" class="mini-counter">0%</span>
+              <span class="hm-text"><span class="bi-bm">Diagnostik</span><em class="bi-en-sub">Diagnostics</em></span>
+              <span id="diagOverallBadge" class="mini-counter">0% &bull; TP1-TP2</span>
               <span class="hm-bar"><span id="diagQuickBar" class="qt-fill indigo" style="width:4%"></span></span>
             </button>
           </div>
 
           <div class="hub-form-segment form-switch" role="group" aria-label="Pilih Tingkatan KSSM / Select KSSM Form">
-            <button id="btnForm4" class="form-btn active" type="button"><span class="bi-lbl"><span>Tingkatan 4</span><em class="bi-en-sub">Form 4</em></span></button>
-            <button id="btnForm5" class="form-btn" type="button"><span class="bi-lbl"><span>Tingkatan 5</span><em class="bi-en-sub">Form 5</em></span></button>
-            <button id="btnFormAll" class="form-btn" type="button"><span class="bi-lbl"><span>Semua</span><em class="bi-en-sub">All</em></span></button>
+            <button id="btnForm4" class="form-btn active" type="button"><span class="bi-lbl"><span class="bi-bm">Tingkatan 4</span><em class="bi-en-sub">Form 4</em></span></button>
+            <button id="btnForm5" class="form-btn" type="button"><span class="bi-lbl"><span class="bi-bm">Tingkatan 5</span><em class="bi-en-sub">Form 5</em></span></button>
+            <button id="btnFormAll" class="form-btn" type="button"><span class="bi-lbl"><span class="bi-bm">Semua</span><em class="bi-en-sub">All</em></span></button>
           </div>
         </div>
 
@@ -239,44 +258,53 @@
           </svg>
           <div class="chapter-hero-main">
             <div class="badge-row">
-              <span id="wsFormBadge" class="hero-pill pill-lime">Tingkatan 4 <em class="bi-en-inline">Form 4</em></span>
-              <span id="wsChapterCode" class="hero-pill pill-ink">Bab 1.0 <em class="bi-en-inline">Chapter 1.0</em></span>
-              <span id="wsThemeBadge" class="hero-pill pill-white">Tema: Kepentingan Kimia <em class="bi-en-inline">The Importance of Chemistry</em></span>
+              <span id="wsFormBadge" class="hero-pill pill-lime"><span class="bi-bm-inline">Tingkatan 4</span><span class="bi-sep"> </span><em class="bi-en-inline">Form 4</em></span>
+              <span id="wsChapterCode" class="hero-pill pill-ink"><span class="bi-bm-inline">Bab 1.0</span><span class="bi-sep"> </span><em class="bi-en-inline">Chapter 1.0</em></span>
+              <span id="wsThemeBadge" class="hero-pill pill-white"><span class="bi-bm-inline">Tema</span><span class="bi-sep"> </span><em class="bi-en-inline">Theme</em>: <span class="bi-bm-inline">Kepentingan Kimia</span><span class="bi-sep"> </span><em class="bi-en-inline">The Importance of Chemistry</em></span>
             </div>
-            <h1 id="wsChapterTitle" class="chapter-title">Pengenalan kepada Kimia<span class="bi-en">Introduction to Chemistry</span></h1>
+            <h1 id="wsChapterTitle" class="chapter-title"><span class="bi-bm">Pengenalan kepada Kimia</span><span class="bi-en">Introduction to Chemistry</span></h1>
             <p id="wsChapterDesc" class="chapter-desc"></p>
           </div>
           <div class="chapter-nav-btns">
-            <button id="prevChapterBtn" class="btn btn-light btn-sm" type="button">&larr; Sebelum <em class="bi-en-inline">Prev</em></button>
-            <button id="nextChapterBtn" class="btn btn-lime btn-sm" type="button">Seterusnya <em class="bi-en-inline">Next</em> &rarr;</button>
+            <button id="prevChapterBtn" class="btn btn-light btn-sm" type="button">&larr; <span class="bi-bm-inline">Sebelum</span><span class="bi-sep"> </span><em class="bi-en-inline">Prev</em></button>
+            <button id="nextChapterBtn" class="btn btn-lime btn-sm" type="button"><span class="bi-bm-inline">Seterusnya</span><span class="bi-sep"> </span><em class="bi-en-inline">Next</em> &rarr;</button>
           </div>
         </section>
+
+        <!-- Bar Penjajaran DSKP (SK & SP) Boleh Kembang / Runtuh -->
+        <div id="chapterDskpBar" class="dskp-bar-wrap"></div>
 
         <!-- 6 Tab Ruang Kerja Bab -->
         <nav class="ws-tabs" role="tablist" aria-label="Tab ruang kerja bab / Chapter workspace tabs">
           <button data-tab="nota" class="ws-tab-btn" role="tab" type="button">
-            <span class="bi-lbl"><span>📖 Nota &amp; Peta Minda</span><em class="bi-en-sub">Notes &amp; Mind Maps</em></span>
-            <span id="countNota" class="tab-count">0</span>
+            <span class="tab-ico" aria-hidden="true">📖</span>
+            <span class="bi-lbl"><span class="bi-bm">Nota &amp; Peta Minda</span><em class="bi-en-sub">Notes &amp; Mind Maps</em></span>
+            <span id="countNota" class="tab-count hidden" aria-hidden="true">0</span>
           </button>
           <button data-tab="amali" class="ws-tab-btn" role="tab" type="button">
-            <span class="bi-lbl"><span>🧪 Amali Wajib</span><em class="bi-en-sub">Compulsory Labs</em></span>
-            <span id="countAmali" class="tab-count">0</span>
+            <span class="tab-ico" aria-hidden="true">🧪</span>
+            <span class="bi-lbl"><span class="bi-bm">Amali Wajib</span><em class="bi-en-sub">Compulsory Labs</em></span>
+            <span id="countAmali" class="tab-count hidden" aria-hidden="true">0</span>
           </button>
           <button data-tab="simulasi" class="ws-tab-btn" role="tab" type="button">
-            <span class="bi-lbl"><span>🔬 Simulasi</span><em class="bi-en-sub">Simulations</em></span>
-            <span id="countSimulasi" class="tab-count">0</span>
+            <span class="tab-ico" aria-hidden="true">🔬</span>
+            <span class="bi-lbl"><span class="bi-bm">Simulasi</span><em class="bi-en-sub">Simulations</em></span>
+            <span id="countSimulasi" class="tab-count hidden" aria-hidden="true">0</span>
           </button>
           <button data-tab="modul" class="ws-tab-btn" role="tab" type="button">
-            <span class="bi-lbl"><span>✅ Kuiz Latihan</span><em class="bi-en-sub">Practice Quizzes</em></span>
-            <span id="countModul" class="tab-count">0</span>
+            <span class="tab-ico" aria-hidden="true">✅</span>
+            <span class="bi-lbl"><span class="bi-bm">Kuiz Latihan</span><em class="bi-en-sub">Practice Quizzes</em></span>
+            <span id="countModul" class="tab-count hidden" aria-hidden="true">0</span>
           </button>
           <button data-tab="bahan" class="ws-tab-btn" role="tab" type="button">
-            <span class="bi-lbl"><span>⬇ Bahan &amp; Modul</span><em class="bi-en-sub">Materials &amp; Modules</em></span>
-            <span id="countBahan" class="tab-count">0</span>
+            <span class="tab-ico" aria-hidden="true">⬇</span>
+            <span class="bi-lbl"><span class="bi-bm">Bahan &amp; Modul</span><em class="bi-en-sub">Materials &amp; Modules</em></span>
+            <span id="countBahan" class="tab-count hidden" aria-hidden="true">0</span>
           </button>
           <button data-tab="spm" class="ws-tab-btn" role="tab" type="button">
-            <span class="bi-lbl"><span>📄 Soalan &amp; Percubaan SPM</span><em class="bi-en-sub">SPM Questions &amp; Trials</em></span>
-            <span id="countSpm" class="tab-count">0</span>
+            <span class="tab-ico" aria-hidden="true">📄</span>
+            <span class="bi-lbl"><span class="bi-bm">Soalan &amp; Percubaan SPM</span><em class="bi-en-sub">SPM Questions &amp; Trials</em></span>
+            <span id="countSpm" class="tab-count hidden" aria-hidden="true">0</span>
           </button>
         </nav>
 
@@ -289,38 +317,85 @@
   <div id="teacherView" class="teacher-shell hidden">
     <div class="cms-banner">
       <div>
-        <span class="hero-pill pill-lime">PANEL PENGURUSAN GURU <em class="bi-en-inline">TEACHER MANAGEMENT PANEL</em></span>
-        <h2>Sistem Pengurusan Kandungan &amp; Antara Muka<span class="bi-en">Content &amp; Interface Management System</span></h2>
-        <p>Tambah, padam, atau eksport sandaran nota, amali, simulasi, bank soalan kuiz, modul dan set percubaan SPM tanpa menyunting kod.<span class="bi-en">Add, delete, or export backups of notes, experiments, simulations, quiz bank, modules, and SPM trial sets without editing code.</span></p>
+        <span class="hero-pill pill-lime"><span class="bi-bm-inline">PANEL PENGURUSAN GURU</span><span class="bi-sep"> </span><em class="bi-en-inline">TEACHER MANAGEMENT PANEL</em></span>
+        <h2><span class="bi-bm">Sistem Pengurusan Kandungan &amp; Antara Muka</span><span class="bi-en">Content &amp; Interface Management System</span></h2>
+        <p><span class="bi-bm">Tambah, padam, atau eksport sandaran nota, amali, simulasi, bank soalan kuiz, modul dan set percubaan SPM tanpa menyunting kod.</span><span class="bi-en">Add, delete, or export backups of notes, experiments, simulations, quiz bank, modules, and SPM trial sets without editing code.</span></p>
       </div>
-      <button id="backToStudentBtn" class="btn btn-light" type="button">&larr; Paparan Pelajar <em class="bi-en-inline">Student View</em></button>
+      <button id="backToStudentBtn" class="btn btn-light" type="button">&larr; <span class="bi-bm-inline">Paparan Pelajar</span><span class="bi-sep"> </span><em class="bi-en-inline">Student View</em></button>
     </div>
 
     <div class="ws-tabs" role="tablist">
-      <button data-cms-tab="notes" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>1. Nota Bab</span><em class="bi-en-sub">Chapter Notes</em></span></button>
-      <button data-cms-tab="amali" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>2. Amali Wajib</span><em class="bi-en-sub">Compulsory Labs</em></span></button>
-      <button data-cms-tab="simulations" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>3. Simulasi &amp; Embed</span><em class="bi-en-sub">Simulations &amp; Embed</em></span></button>
-      <button data-cms-tab="questions" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>4. Bank Soalan Kuiz</span><em class="bi-en-sub">Quiz Question Bank</em></span></button>
-      <button data-cms-tab="modules" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>5. Modul Muat Turun</span><em class="bi-en-sub">Download Modules</em></span></button>
-      <button data-cms-tab="spm" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>6. Percubaan SPM</span><em class="bi-en-sub">SPM Trial Papers</em></span></button>
-      <button data-cms-tab="settings" class="cms-tab-btn" type="button"><span class="bi-lbl"><span>7. Tema, Antara Muka &amp; Sandaran</span><em class="bi-en-sub">Theme, UI &amp; Backup</em></span></button>
+      <button data-cms-tab="notes" class="cms-tab-btn" type="button"><span class="bi-lbl"><span class="bi-bm">1. Nota Bab</span><em class="bi-en-sub">1. Chapter Notes</em></span></button>
+      <button data-cms-tab="dskp" class="cms-tab-btn" type="button"><span class="bi-lbl"><span class="bi-bm">📘 DSKP &amp; Nota SP</span><em class="bi-en-sub">DSKP &amp; SP Notes</em></span></button>
+      <button data-cms-tab="amali" class="cms-tab-btn" type="button"><span class="bi-lbl"><span class="bi-bm">2. Amali Wajib</span><em class="bi-en-sub">2. Compulsory Labs</em></span></button>
+      <button data-cms-tab="simulations" class="cms-tab-btn" type="button"><span class="bi-lbl"><span class="bi-bm">3. Simulasi &amp; Embed</span><em class="bi-en-sub">3. Simulations &amp; Embed</em></span></button>
+      <button data-cms-tab="questions" class="cms-tab-btn" type="button"><span class="bi-lbl"><span class="bi-bm">4. Bank Soalan Kuiz</span><em class="bi-en-sub">4. Quiz Question Bank</em></span></button>
+      <button data-cms-tab="modules" class="cms-tab-btn" type="button"><span class="bi-lbl"><span class="bi-bm">5. Modul Muat Turun</span><em class="bi-en-sub">5. Download Modules</em></span></button>
+      <button data-cms-tab="spm" class="cms-tab-btn" type="button"><span class="bi-lbl"><span class="bi-bm">6. Percubaan SPM</span><em class="bi-en-sub">6. SPM Trial Papers</em></span></button>
+      <button data-cms-tab="settings" class="cms-tab-btn" type="button"><span class="bi-lbl"><span class="bi-bm">7. Tema, Antara Muka &amp; Sandaran</span><em class="bi-en-sub">7. Theme, UI &amp; Backup</em></span></button>
+      <button data-cms-tab="pbd" class="cms-tab-btn" type="button"><span class="bi-lbl"><span class="bi-bm">8. Pemantauan PBD Murid</span><em class="bi-en-sub">8. Student PBD Monitor</em></span></button>
     </div>
 
     <div id="cmsContentArea" class="stack-lg"></div>
+  </div>
+
+  <!-- ==================== MODAL PROFIL PELAJAR CHEMLAB & KOD SEKOLAH ==================== -->
+  <div id="studentProfileModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Profil Pelajar ChemLab / ChemLab Student Profile">
+    <div class="modal-card stack-sm" style="max-width:530px;width:94vw;">
+      <div class="modal-head" style="margin-bottom:0;">
+        <div>
+          <span class="hero-pill pill-lime"><span class="bi-bm-inline">REKOD PBD &amp; PENYEGERAKAN AWAN</span><span class="bi-sep"> </span><em class="bi-en-inline">PBD RECORD &amp; CLOUD SYNC</em></span>
+          <h3 style="margin-top:0.35rem;">👤 <span class="bi-bm">Profil Pelajar ChemLab</span><span class="bi-en">ChemLab Student Profile</span></h3>
+        </div>
+        <button id="closeStudentProfileBtn" class="icon-btn sm" type="button" aria-label="Tutup / Close">✕</button>
+      </div>
+      <p class="muted-text" style="font-size:0.84rem;margin:0;"><span class="bi-bm">Isi Kod Sekolah, Kelas dan Nama Penuh untuk merekodkan pencapaian Kuiz, Klinik Asas &amp; 46 Amali Wajib secara automatik ke Google Sheets Panitia.</span><span class="bi-en">Enter School Code, Class and Full Name to automatically sync Quiz, Basic Clinic &amp; 46 Lab progress to the Panitia Google Sheet.</span></p>
+
+      <div class="stack-sm">
+        <div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.4rem;">
+            <label for="studentSchoolCodeInput"><small><strong>🏫 <span class="bi-bm-inline">Kod Sekolah</span><span class="bi-sep"> </span><em class="bi-en-inline">School Code</em></strong></small></label>
+            <span id="schoolLockedBadge" class="sp-chip soft hidden">🔒 <span class="bi-bm-inline">Dikunci daripada pautan</span><span class="bi-sep"> </span><em class="bi-en-inline">Locked via URL</em></span>
+          </div>
+          <div class="school-code-input-row">
+            <input id="studentSchoolCodeInput" type="text" class="input-field" autocomplete="off" placeholder="cth: WEE1015 atau WEE@1015" />
+            <button id="quickPickSmkmBtn" type="button" class="btn btn-lime btn-sm quick-school-btn" title="Pilih pantas kod rasmi SMK Mutiara, W.P. Labuan">SMK Mutiara (WEE1015)</button>
+          </div>
+          <small id="studentSchoolLabelHint" class="school-hint-text"></small>
+        </div>
+
+        <div>
+          <label for="studentClassSelect"><small><strong>🏷️ <span class="bi-bm-inline">Kelas</span><span class="bi-sep"> </span><em class="bi-en-inline">Class</em></strong></small></label>
+          <select id="studentClassSelect" class="select-field hidden"></select>
+          <input id="studentClassCustom" type="text" class="input-field auto-upper hidden" style="margin-top:0.4rem;" placeholder="Taip nama kelas (cth: 4 MUTIARA)..." />
+          <input id="studentClassOtherInput" type="text" class="input-field auto-upper" placeholder="Contoh: 4 SAINS 1" />
+        </div>
+
+        <div>
+          <label for="studentNameInput"><small><strong>🪪 <span class="bi-bm-inline">Nama Penuh Murid</span><span class="bi-sep"> </span><em class="bi-en-inline">Student Full Name</em></strong></small></label>
+          <input id="studentNameInput" type="text" class="input-field auto-upper" placeholder="CONTOH: ALI BIN ABU" />
+        </div>
+      </div>
+
+      <div class="btn-row" style="margin-top:0.35rem;">
+        <button id="saveStudentProfileBtn" class="btn btn-brand flex-1" type="button">💾 <span class="bi-bm-inline">Simpan &amp; Mula Belajar</span><span class="bi-sep"> </span><em class="bi-en-inline">Save &amp; Start</em></button>
+        <button id="submitProfilePbdBtn" class="btn btn-lime" type="button">☁️ <span class="bi-bm-inline">Segerak PBD</span><span class="bi-sep"> </span><em class="bi-en-inline">Sync PBD</em></button>
+      </div>
+    </div>
   </div>
 
   <!-- ==================== MODAL AKSES MOD GURU ==================== -->
   <div id="teacherAuthModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
     <div class="modal-card">
       <div class="modal-head">
-        <h3>Akses Mod Guru<span class="bi-en">Teacher Mode Access</span></h3>
+        <h3><span class="bi-bm">Akses Mod Guru</span><span class="bi-en">Teacher Mode Access</span></h3>
         <button id="closeAuthModalBtn" class="icon-btn sm" type="button" aria-label="Tutup / Close">✕</button>
       </div>
-      <p class="muted-text">Masukkan kata laluan guru untuk mengurus kandungan dan tema portal.<span class="bi-en">Enter the teacher passcode to manage portal content and theme.</span></p>
-      <input id="teacherPasscodeInput" type="password" class="input-field" autocomplete="off" placeholder="Masukkan kata laluan... / Enter passcode..." />
-      <p id="authErrorMsg" class="error-text hidden">Kata laluan tidak tepat. Sila cuba lagi.<span class="bi-en">Incorrect passcode. Please try again.</span></p>
+      <p class="muted-text"><span class="bi-bm">Masukkan kata laluan guru untuk mengurus kandungan dan tema portal.</span><span class="bi-en">Enter the teacher passcode to manage portal content and theme.</span></p>
+      <input id="teacherPasscodeInput" type="password" class="input-field" autocomplete="off" placeholder="Masukkan kata laluan..." />
+      <p id="authErrorMsg" class="error-text hidden"><span class="bi-bm">Kata laluan tidak tepat. Sila cuba lagi.</span><span class="bi-en">Incorrect passcode. Please try again.</span></p>
       <div class="btn-row">
-        <button id="submitAuthBtn" class="btn btn-brand flex-1" type="button">Masuk Mod Guru <em class="bi-en-inline">Enter Teacher Mode</em></button>
+        <button id="submitAuthBtn" class="btn btn-brand flex-1" type="button"><span class="bi-bm-inline">Masuk Mod Guru</span><span class="bi-sep"> </span><em class="bi-en-inline">Enter Teacher Mode</em></button>
       </div>
     </div>
   </div>
@@ -330,18 +405,18 @@
     <div class="modal-card" style="max-width:860px;width:94vw;max-height:86vh;display:flex;flex-direction:column;gap:0.85rem;">
       <div class="modal-head" style="margin-bottom:0;">
         <div>
-          <span class="hero-pill pill-lime">RUJUKAN PANTAS PEPERIKSAAN 4541 <em class="bi-en-inline">4541 EXAM QUICK REFERENCE</em></span>
-          <h3 style="margin-top:0.35rem;">📋 Lampiran Rasmi &amp; Helaian Rumus Kimia SPM<span class="bi-en">Official Appendix &amp; SPM Chemistry Formula Sheet</span></h3>
+          <span class="hero-pill pill-lime"><span class="bi-bm-inline">RUJUKAN PANTAS PEPERIKSAAN 4541</span><span class="bi-sep"> </span><em class="bi-en-inline">4541 EXAM QUICK REFERENCE</em></span>
+          <h3 style="margin-top:0.35rem;">📋 <span class="bi-bm">Lampiran Rasmi &amp; Helaian Rumus Kimia SPM</span><span class="bi-en">Official Appendix &amp; SPM Chemistry Formula Sheet</span></h3>
         </div>
         <button id="closeSpmRefBtn" class="icon-btn sm" type="button" aria-label="Tutup / Close">✕</button>
       </div>
       <div id="spmRefTabs" class="subtab-bar" style="flex-wrap:wrap;">
-        <button data-ref-tab="pt" class="subtab-btn active" type="button"><span class="bi-lbl"><span>⚛️ Jadual Berkala &amp; JAR</span><em class="bi-en-sub">Periodic Table &amp; RAM</em></span></button>
-        <button data-ref-tab="e0" class="subtab-btn" type="button"><span class="bi-lbl"><span>⚡ Jadual E° Piawai</span><em class="bi-en-sub">Standard E° Table</em></span></button>
-        <button data-ref-tab="ion" class="subtab-btn" type="button"><span class="bi-lbl"><span>🧪 Formula Ion &amp; Garam</span><em class="bi-en-sub">Ion &amp; Salt Formulae</em></span></button>
-        <button data-ref-tab="qa" class="subtab-btn" type="button"><span class="bi-lbl"><span>🔬 Analisis Kualitatif &amp; Gas</span><em class="bi-en-sub">Qualitative Analysis &amp; Gas Tests</em></span></button>
-        <button data-ref-tab="org" class="subtab-btn" type="button"><span class="bi-lbl"><span>🔗 Organik &amp; Rumus SPM</span><em class="bi-en-sub">Organic &amp; SPM Formulae</em></span></button>
-        <button data-ref-tab="traps" class="subtab-btn" type="button"><span class="bi-lbl"><span>⚠️ 24 Perangkap Skema</span><em class="bi-en-sub">24 Marking Scheme Traps</em></span></button>
+        <button data-ref-tab="pt" class="subtab-btn active" type="button"><span class="tab-ico" aria-hidden="true">⚛️</span><span class="bi-lbl"><span class="bi-bm">Jadual Berkala &amp; JAR</span><em class="bi-en-sub">Periodic Table &amp; RAM</em></span></button>
+        <button data-ref-tab="e0" class="subtab-btn" type="button"><span class="tab-ico" aria-hidden="true">⚡</span><span class="bi-lbl"><span class="bi-bm">Jadual E° Piawai</span><em class="bi-en-sub">Standard E° Table</em></span></button>
+        <button data-ref-tab="ion" class="subtab-btn" type="button"><span class="tab-ico" aria-hidden="true">🧪</span><span class="bi-lbl"><span class="bi-bm">Formula Ion &amp; Garam</span><em class="bi-en-sub">Ion &amp; Salt Formulae</em></span></button>
+        <button data-ref-tab="qa" class="subtab-btn" type="button"><span class="tab-ico" aria-hidden="true">🔬</span><span class="bi-lbl"><span class="bi-bm">Analisis Kualitatif &amp; Gas</span><em class="bi-en-sub">Qualitative Analysis &amp; Gas Tests</em></span></button>
+        <button data-ref-tab="org" class="subtab-btn" type="button"><span class="tab-ico" aria-hidden="true">🔗</span><span class="bi-lbl"><span class="bi-bm">Organik &amp; Rumus SPM</span><em class="bi-en-sub">Organic &amp; SPM Formulae</em></span></button>
+        <button data-ref-tab="traps" class="subtab-btn" type="button"><span class="tab-ico" aria-hidden="true">⚠️</span><span class="bi-lbl"><span class="bi-bm">24 Perangkap Skema</span><em class="bi-en-sub">24 Marking Scheme Traps</em></span></button>
       </div>
       <div id="spmRefBody" style="overflow-y:auto;padding-right:0.25rem;" class="stack-sm"></div>
     </div>
@@ -352,8 +427,8 @@
     <div class="modal-card scheme-modal-card">
       <div class="modal-head" style="margin-bottom:0.35rem;">
         <div>
-          <span class="hero-pill pill-amber">🔓 MOD GURU • SKEMA PEMARKAHAN <em class="bi-en-inline">TEACHER MODE • MARKING SCHEME</em></span>
-          <h3 id="schemeModalTitle" style="margin-top:0.3rem;">Skema Jawapan<span class="bi-en">Answer Scheme</span></h3>
+          <span class="hero-pill pill-amber">🔓 <span class="bi-bm-inline">MOD GURU • SKEMA PEMARKAHAN</span><span class="bi-sep"> </span><em class="bi-en-inline">TEACHER MODE • MARKING SCHEME</em></span>
+          <h3 id="schemeModalTitle" style="margin-top:0.3rem;"><span class="bi-bm">Skema Jawapan</span><span class="bi-en">Answer Scheme</span></h3>
         </div>
         <button id="closeSchemeModalBtn" class="icon-btn sm" type="button" aria-label="Tutup Skema / Close Scheme">✕</button>
       </div>
@@ -364,34 +439,34 @@
   <!-- ==================== MODAL PENGESAHAN ==================== -->
   <div id="confirmModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
     <div class="modal-card">
-      <h3 id="confirmTitle">Sahkan Tindakan<span class="bi-en">Confirm Action</span></h3>
-      <p id="confirmMessage" class="muted-text">Adakah anda pasti mahu meneruskan?<span class="bi-en">Are you sure you want to proceed?</span></p>
+      <h3 id="confirmTitle"><span class="bi-bm">Sahkan Tindakan</span><span class="bi-en">Confirm Action</span></h3>
+      <p id="confirmMessage" class="muted-text"><span class="bi-bm">Adakah anda pasti mahu meneruskan?</span><span class="bi-en">Are you sure you want to proceed?</span></p>
       <div class="btn-row end">
-        <button id="confirmCancelBtn" class="btn btn-light" type="button">Batal <em class="bi-en-inline">Cancel</em></button>
-        <button id="confirmOkBtn" class="btn btn-danger" type="button">Ya, Teruskan <em class="bi-en-inline">Yes, Proceed</em></button>
+        <button id="confirmCancelBtn" class="btn btn-light" type="button"><span class="bi-bm-inline">Batal</span><span class="bi-sep"> </span><em class="bi-en-inline">Cancel</em></button>
+        <button id="confirmOkBtn" class="btn btn-danger" type="button"><span class="bi-bm-inline">Ya, Teruskan</span><span class="bi-sep"> </span><em class="bi-en-inline">Yes, Proceed</em></button>
       </div>
     </div>
   </div>
 
   <!-- ==================== TOAST & KEMBALI KE ATAS ==================== -->
   <div id="toastContainer" class="toast-container"></div>
-  <button id="backToTopBtn" class="back-to-top hidden no-print" type="button" aria-label="Kembali ke atas / Back to top" title="Kembali ke atas / Back to top">↑ Ke Atas <em class="bi-en-inline">Top</em></button>
+  <button id="backToTopBtn" class="back-to-top hidden no-print" type="button" aria-label="Kembali ke atas / Back to top" title="Kembali ke atas / Back to top">↑ <span class="bi-bm-inline">Ke Atas</span><span class="bi-sep"> </span><em class="bi-en-inline">Top</em></button>
 
   <!-- ==================== BAR NAVIGASI DOK BAWAH TELEFON PINTAR ==================== -->
   <nav id="mobileBottomNav" class="mobile-bottom-nav no-print" aria-label="Navigasi Pantas Telefon Pintar / Mobile Quick Navigation">
-    <button type="button" class="mbn-btn" data-mbn="menu"><span class="mbn-ico">📚</span><small><span>Bab</span><em class="bi-en-sub">Chapters</em></small></button>
-    <button type="button" class="mbn-btn" data-mbn="nota"><span class="mbn-ico">📖</span><small><span>Nota</span><em class="bi-en-sub">Notes</em></small></button>
-    <button type="button" class="mbn-btn" data-mbn="amali"><span class="mbn-ico">🧪</span><small><span>Amali</span><em class="bi-en-sub">Labs</em></small></button>
-    <button type="button" class="mbn-btn" data-mbn="simulasi"><span class="mbn-ico">🔬</span><small><span>3D Lab</span><em class="bi-en-sub">3D Lab</em></small></button>
-    <button type="button" class="mbn-btn" data-mbn="modul"><span class="mbn-ico">✅</span><small><span>Kuiz</span><em class="bi-en-sub">Quiz</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="menu"><span class="mbn-ico">📚</span><small><span class="bi-bm">Bab</span><em class="bi-en-sub">Chapters</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="nota"><span class="mbn-ico">📖</span><small><span class="bi-bm">Nota</span><em class="bi-en-sub">Notes</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="amali"><span class="mbn-ico">🧪</span><small><span class="bi-bm">Amali</span><em class="bi-en-sub">Labs</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="simulasi"><span class="mbn-ico">🔬</span><small><span class="bi-bm">3D Lab</span><em class="bi-en-sub">3D Lab</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="modul"><span class="mbn-ico">✅</span><small><span class="bi-bm">Kuiz</span><em class="bi-en-sub">Quiz</em></small></button>
   </nav>
 
   <!-- ==================== FOOTER ==================== -->
   <footer class="footer">
-    <p><strong id="footerSiteTitle">Mutiara ChemLab</strong> &bull; Panitia Kimia SMK Mutiara, Labuan &bull; Nota Visual &amp; Peta Minda Kimia KSSM, 46 Amali Wajib (100% Simulasi Makmal 3D), Klinik Asas, Kad Laporan Diagnostik &amp; Bank Soalan SPM<span class="bi-en">Chemistry Panel SMK Mutiara, Labuan &bull; KSSM Chemistry Visual Notes &amp; Mind Maps, 46 Compulsory Experiments (100% 3D Virtual Labs), Basic Clinic, Diagnostic Report Card &amp; SPM Question Bank</span></p>
+    <p><strong id="footerSiteTitle">Mutiara ChemLab</strong> &bull; <span class="bi-bm">Panitia Kimia SMK Mutiara, Labuan &bull; Nota Visual &amp; Peta Minda Kimia KSSM, 46 Amali Wajib (100% Simulasi Makmal 3D), Klinik Asas, Kad Laporan Diagnostik &amp; Bank Soalan SPM</span><span class="bi-en">Chemistry Panel SMK Mutiara, Labuan &bull; KSSM Chemistry Visual Notes &amp; Mind Maps, 46 Compulsory Experiments (100% 3D Virtual Labs), Basic Clinic, Diagnostic Report Card &amp; SPM Question Bank</span></p>
   </footer>
 
-  <script src="bilingual.js?v=69"></script>
+  <script src="bilingual.js?v=70"></script>
   <script src="data.js?v=69"></script>
   <script src="notes-t4.js?v=69"></script>
   <script src="notes-t5.js?v=69"></script>
@@ -458,8 +533,9 @@
   <script src="src/components/3d-lab/LatexDippingLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/SaponificationLab3D.js?v=69"></script>
   <script src="simulations.js?v=69"></script>
-  <script src="clinic-basic.js?v=69"></script>
-  <script src="spm-pro.js?v=69"></script>
-  <script src="app.js?v=69"></script>
+  <script src="clinic-basic.js?v=73"></script>
+  <script src="curriculum-kssm.js?v=73"></script>
+  <script src="spm-pro.js?v=71"></script>
+  <script src="app.js?v=73"></script>
 </body>
 </html>

@@ -664,7 +664,10 @@
               <strong>${biPair("Kemajuan Misi Lulus Asas (TP1–TP2):", "Basic Pass Mission Progress (TP1–TP2):", true, true)}</strong>
               <span class="hero-pill pill-lime" style="margin-left:0.4rem;">${correctCount} / ${BASIC_DRILLS.length} ${biPair("Betul", "Correct", true, true)} (${pct}%)</span>
             </div>
-            <button id="clResetDrill" class="btn btn-danger btn-sm" type="button">🔄 ${biPair("Cuba Semula Misi", "Retry Mission", true, true)}</button>
+            <div class="btn-row">
+              <button id="clSyncBtn" class="btn btn-brand btn-sm" type="button">☁️ ${biPair("Hantar Skor Klinik Asas", "Submit Clinic Score", true, true)}</button>
+              <button id="clResetDrill" class="btn btn-danger btn-sm" type="button">🔄 ${biPair("Cuba Semula Misi", "Retry Mission", true, true)}</button>
+            </div>
           </div>
           <div class="progress-track"><div class="progress-fill" style="width:${Math.max(4, pct)}%"></div></div>
         </div>
@@ -773,10 +776,38 @@
       container.querySelectorAll(".cl-hint-btn").forEach((b) => {
         b.addEventListener("click", () => { shownHints[b.dataset.hintId] = !shownHints[b.dataset.hintId]; rerender(); });
       });
+      const clSyncBtn = container.querySelector("#clSyncBtn");
+      if (clSyncBtn) {
+        clSyncBtn.addEventListener("click", () => {
+          const curCor = BASIC_DRILLS.filter((q) => state.clinicQuizAnswers[q.id] === q.ans).length;
+          const curPct = Math.round((curCor / BASIC_DRILLS.length) * 100);
+          if (typeof window.KIMIA_AUTO_SYNC_PBD === "function") {
+            window.KIMIA_AUTO_SYNC_PBD({
+              idAktiviti: "KLINIK_ASAS_15",
+              jenisAktiviti: "Klinik Asas",
+              tajukBab: "Klinik Asas & Misi Lulus (15 Soalan)",
+              skorPeratus: curPct,
+              promptIfMissing: true
+            });
+          }
+        });
+      }
       container.querySelectorAll(".cl-drill-opt").forEach((b) => {
         b.addEventListener("click", () => {
           state.clinicQuizAnswers[b.dataset.dqid] = +b.dataset.doi;
-          persistStore(); onUpdateBadge(); rerender();
+          persistStore(); onUpdateBadge();
+          const ansCnt = BASIC_DRILLS.filter((q) => state.clinicQuizAnswers[q.id] !== undefined).length;
+          if (ansCnt === BASIC_DRILLS.length && typeof window.KIMIA_AUTO_SYNC_PBD === "function") {
+            const curCor = BASIC_DRILLS.filter((q) => state.clinicQuizAnswers[q.id] === q.ans).length;
+            const curPct = Math.round((curCor / BASIC_DRILLS.length) * 100);
+            window.KIMIA_AUTO_SYNC_PBD({
+              idAktiviti: "KLINIK_ASAS_15",
+              jenisAktiviti: "Klinik Asas",
+              tajukBab: "Klinik Asas & Misi Lulus (15 Soalan)",
+              skorPeratus: curPct
+            });
+          }
+          rerender();
         });
       });
     } else {
@@ -793,9 +824,16 @@
     }
   }
 
+  function setTab(tabId) {
+    if (["asas", "bengkel", "misi", "pelan"].includes(tabId)) {
+      activeTab = tabId;
+    }
+  }
+
   window.KIMIA_CLINIC = {
     TOTAL_DRILLS: BASIC_DRILLS.length,
     getScore: (answers) => BASIC_DRILLS.filter((q) => answers && answers[q.id] === q.ans).length,
+    setTab,
     render
   };
 })();
