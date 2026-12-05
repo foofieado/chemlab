@@ -5051,10 +5051,22 @@ function createAutoLabHand(scene, options = {}) {
       scale: typeof cfg.scale === "number" ? cfg.scale : 1.0,
       priority: cfg.priority || 1,
       activeFn: typeof cfg.activeFn === "function" ? cfg.activeFn : null,
+      trackMotion: cfg.trackMotion !== false,
+      lingerSec: typeof cfg.lingerSec === "number" ? Math.max(0, cfg.lingerSec) : 0.42,
       lastPos: p,
       lastQuat: q,
       initialized: false
     });
+  }
+
+  function clear() {
+    pulseObj = null;
+    pulseTimer = 0;
+    pulseCustom = null;
+    activeItem = null;
+    lingerTimer = 0;
+    alpha = 0;
+    hand.group.visible = false;
   }
 
   function pulse(obj, durationSec = 1.25, customCfg = null) {
@@ -5105,7 +5117,8 @@ function createAutoLabHand(scene, options = {}) {
       it.lastQuat.copy(tmpQuat);
 
       const forcedActive = it.activeFn ? !!it.activeFn() : false;
-      if (forcedActive || moving) {
+      const motionActive = it.trackMotion !== false ? moving : false;
+      if (forcedActive || motionActive) {
         const sc = it.priority + (forcedActive ? 10 : 0);
         if (sc > bestScore) {
           bestScore = sc;
@@ -5116,7 +5129,7 @@ function createAutoLabHand(scene, options = {}) {
 
     if (best) {
       activeItem = best;
-      lingerTimer = 0.42;
+      lingerTimer = typeof best.lingerSec === "number" ? best.lingerSec : 0.42;
       alpha = Math.min(1, alpha + stepDt * 6.5);
     } else if (lingerTimer > 0 && activeItem && isObjVisibleInTree(activeItem.obj)) {
       lingerTimer = Math.max(0, lingerTimer - stepDt);
@@ -5149,7 +5162,7 @@ function createAutoLabHand(scene, options = {}) {
     hand.group.visible = true;
   }
 
-  return { hand, register, pulse, update };
+  return { hand, register, pulse, clear, update };
 }
 
 /**

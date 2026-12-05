@@ -819,8 +819,8 @@
     return BI ? BI.inline(str, withSlash) : escapeRaw(str);
   }
 
-  function biPlain(str) {
-    return BI ? BI.plain(str) : String(str ?? "");
+  function biPlain(str, forceMode) {
+    return BI ? BI.plain(str, forceMode) : String(str ?? "");
   }
 
   function biAttr(str) {
@@ -1139,6 +1139,7 @@
       return { ch, isSel, aCount, sCount, qCount, chPct };
     });
 
+    const prevListScroll = list.scrollTop;
     list.innerHTML = chapterRows
       .map(({ ch, isSel, aCount, sCount, qCount, chPct }) => `
         <button data-ch="${ch.id}" class="ch-nav-btn ${isSel ? "active" : ""}" type="button">
@@ -1184,11 +1185,15 @@
       });
     };
 
+    list.scrollTop = prevListScroll;
     list.querySelectorAll(".ch-nav-btn").forEach(bindChClick);
     if (mobileStrip) {
       mobileStrip.querySelectorAll(".mob-ch-pill").forEach(bindChClick);
       const actMob = mobileStrip.querySelector(".mob-ch-pill.active");
-      if (actMob) actMob.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      if (actMob && mobileStrip.offsetWidth > 0) {
+        const targetLeft = actMob.offsetLeft - Math.max(0, (mobileStrip.clientWidth - actMob.offsetWidth) / 2);
+        mobileStrip.scrollLeft = Math.max(0, targetLeft);
+      }
     }
   }
 
@@ -2396,6 +2401,24 @@
   /* ========================================================================
      TAB 4: KUIZ LATIHAN BAB (PENILAIAN KENDIRI + CHEMQUEST 2025 + RAJAH SVG)
      ======================================================================== */
+  function prepareQuizSvg(svgMarkup, isOption) {
+    if (!svgMarkup || typeof svgMarkup !== "string") return "";
+    return svgMarkup.replace(/<svg\b([^>]*)>/i, (full, attrs) => {
+      const vbMatch = attrs.match(/\bviewBox\s*=\s*["']\s*[\d.\-]+\s+[\d.\-]+\s+([\d.]+)\s+([\d.]+)\s*["']/i);
+      if (!vbMatch) return full;
+      const vbW = Math.max(1, parseFloat(vbMatch[1]) || 320);
+      const vbH = Math.max(1, parseFloat(vbMatch[2]) || 160);
+      let nextAttrs = attrs;
+      if (!/\bwidth\s*=/i.test(nextAttrs)) nextAttrs += ` width="${vbW}"`;
+      if (!/\bheight\s*=/i.test(nextAttrs)) nextAttrs += ` height="${vbH}"`;
+      const capW = isOption ? Math.min(Math.max(vbW, 130), 280) : Math.min(Math.max(vbW, 240), 560);
+      if (!/\bstyle\s*=/i.test(nextAttrs)) {
+        nextAttrs += ` style="max-width:min(100%, ${Math.round(capW)}px);"`;
+      }
+      return `<svg${nextAttrs}>`;
+    });
+  }
+
   function renderQuizTableHtml(tbl) {
     if (!tbl || !Array.isArray(tbl.rows)) return "";
     const headers = Array.isArray(tbl.headers) ? tbl.headers : [];
@@ -2433,7 +2456,7 @@
                     <span class="opt-key">${String.fromCharCode(65 + oi)}</span>
                     ${showCap ? `<span>${escapeHtml(cap)}</span>` : `<span class="muted-text" style="font-size:0.78rem;">Pilihan ${String.fromCharCode(65 + oi)} ${biEn(`Option ${String.fromCharCode(65 + oi)}`)}</span>`}
                   </div>
-                  <div class="cq-opt-svg-frame">${svgMarkup}</div>
+                  <div class="cq-opt-svg-frame">${prepareQuizSvg(svgMarkup, true)}</div>
                 </button>
               `;
             })
@@ -2611,19 +2634,19 @@
     const chClinicInt = KSSM ? KSSM.getChapterClinicIntervention(state.selectedChapterId) : { tab: "asas", topic: "Klinik Asas§§Basic Clinic" };
 
     const barHtml = `
-      <div class="card stack-sm">
+      <div class="card stack-sm" id="quizSummaryCard">
         <div class="quiz-toolbar" style="border:none;padding:0;box-shadow:none;background:transparent;">
           <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.45rem;">
             <strong>${biPair("Skor Penilaian Kendiri Bab Ini", "Chapter Self-Assessment Score", true)}:</strong>
-            <span class="hero-pill pill-lime">${correct} / ${answered} ${biPair("Betul", "Correct", true)} (${answered > 0 ? chQuizPct + "%" : quests.length + " soalan"})</span>
-            <span class="tp-pill ${chPbd.badgeClass}" title="${biAttr(chPbd.shortLabel)}">${biPair("Anggaran PBD", "Est. PBD", true)}: ${chPbd.band} &bull; ${biInline(chPbd.shortLabel)}</span>
+            <span id="quizScorePill" class="hero-pill pill-lime">${correct} / ${answered} ${biPair("Betul", "Correct", true)} (${answered > 0 ? chQuizPct + "%" : quests.length + " soalan"})</span>
+            <span id="quizPbdPill" class="tp-pill ${chPbd.badgeClass}" title="${biAttr(chPbd.shortLabel)}">${biPair("Anggaran PBD", "Est. PBD", true)}: ${chPbd.band} &bull; ${biInline(chPbd.shortLabel)}</span>
           </div>
           <div class="btn-row">
             <button id="quizFinishSyncBtn" class="btn btn-brand btn-sm" type="button">☁️ ${biPair("Tamat & Hantar Skor Kuiz", "Finish & Sync Quiz Score", true)}</button>
             <button id="resetChQuizBtn" class="btn btn-danger btn-sm" type="button">🔄 ${biPair("Ulang Kuiz Bab Ini", "Reset Quiz", true)}</button>
           </div>
         </div>
-        ${
+        <div id="quizPbdInterventionSlot">${
           chPbd.tier === "low"
             ? `<div class="quiz-pbd-intervention">
                 <div>
@@ -2633,7 +2656,7 @@
                 <button type="button" id="quizClinicIntBtn" data-clinic-tab="${chClinicInt.tab}" class="btn btn-brand btn-sm">🆘 ${biPair("Buka Klinik Asas", "Open Basic Clinic", true)} &rarr;</button>
               </div>`
             : ""
-        }
+        }</div>
         ${sourceBarHtml}
         ${slotFilterHtml}
       </div>
@@ -2650,7 +2673,7 @@
             const isCq = q.source === "ChemQuest 2025";
             const slotLabel = q.slot ? q.slot.replace(/^ChemQuest 2025 •\s*/i, "") : "";
             return `
-              <article class="card stack-sm">
+              <article class="card stack-sm" data-qcard-id="${q.id}">
                 <div class="card-header" style="margin-bottom:0">
                   <div class="btn-row">
                     <span class="sp-chip">SOALAN ${qNum} ${biEn(`Q${qNum}`)}</span>
@@ -2660,21 +2683,21 @@
                   </div>
                   <div class="btn-row">
                     ${state.teacherUnlocked ? `<button type="button" class="btn btn-scheme btn-sm quiz-scheme-btn" data-scheme-qid="${q.id}" data-scheme-qnum="${qNum}" title="Buka Skema Jawapan (Mod Guru) / Open Answer Scheme">📋 Skema ${biEn("Scheme")}</button>` : ""}
-                    ${
+                    <span data-qcard-status>${
                       isAns
                         ? picked === q.correctIndex
                           ? `<span class="hero-pill pill-lime">✓ Tepat ${biEn("Correct")}</span>`
                           : `<span class="hero-pill pill-pink">✕ Cuba Fahami Penjelasan ${biEn("Review Explanation")}</span>`
                         : ""
-                    }
+                    }</span>
                   </div>
                 </div>
                 <p class="cq-q-text">${escapeHtml(q.question)}</p>
-                ${q.svg ? `<div class="cq-diagram-box">${q.svg}</div>` : ""}
+                ${q.svg ? `<div class="cq-diagram-box">${prepareQuizSvg(q.svg, false)}</div>` : ""}
                 ${q.table ? renderQuizTableHtml(q.table) : ""}
                 ${q.questionAfter ? `<p class="cq-q-after">${escapeHtml(q.questionAfter)}</p>` : ""}
                 ${renderQuizOptionsHtml(q, picked, isAns)}
-                ${isAns ? `<div class="def-box"><strong>Penjelasan ${biEn("Explanation")}:</strong> ${escapeHtml(q.explanation)}</div>` : ""}
+                ${isAns ? `<div class="def-box" data-qcard-exp><strong>Penjelasan ${biEn("Explanation")}:</strong> ${escapeHtml(q.explanation)}</div>` : ""}
               </article>
             `;
           })
@@ -2683,18 +2706,21 @@
 
     container.innerHTML = barHtml + pagerHtml + cardsHtml + (totalPages > 1 ? pagerHtml : "");
 
-    const qIntBtn = container.querySelector("#quizClinicIntBtn");
-    if (qIntBtn) {
-      qIntBtn.addEventListener("click", () => {
-        if (window.KIMIA_CLINIC && typeof window.KIMIA_CLINIC.setTab === "function") {
-          window.KIMIA_CLINIC.setTab(qIntBtn.dataset.clinicTab || "asas");
-        }
-        state.studentSubView = "basicClinic";
-        renderSidebar();
-        renderWorkspace();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      });
-    }
+    const bindClinicIntBtn = () => {
+      const qIntBtn = container.querySelector("#quizClinicIntBtn");
+      if (qIntBtn) {
+        qIntBtn.addEventListener("click", () => {
+          if (window.KIMIA_CLINIC && typeof window.KIMIA_CLINIC.setTab === "function") {
+            window.KIMIA_CLINIC.setTab(qIntBtn.dataset.clinicTab || "asas");
+          }
+          state.studentSubView = "basicClinic";
+          renderSidebar();
+          renderWorkspace();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+    };
+    bindClinicIntBtn();
 
     container.querySelectorAll("[data-q-src]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -2777,8 +2803,13 @@
     });
     container.querySelectorAll(".quiz-opt-btn").forEach((btn) => {
       const pick = () => {
+        const qid = btn.dataset.qid;
+        const oi = +btn.dataset.oi;
+        const cardEl = btn.closest("[data-qcard-id]");
+        const cardBeforeTop = cardEl ? cardEl.getBoundingClientRect().top : null;
+        const prevScrollY = window.scrollY;
         const prevSlotAns = slotFiltered.filter((q) => state.quizAnswers[q.id] !== undefined).length;
-        state.quizAnswers[btn.dataset.qid] = +btn.dataset.oi;
+        state.quizAnswers[qid] = oi;
         persistStore();
         renderSidebar();
         const nowSlotAns = slotFiltered.filter((q) => state.quizAnswers[q.id] !== undefined).length;
@@ -2794,7 +2825,77 @@
             skorPeratus: pct
           });
         }
-        renderWorkspace();
+        const qObj = quests.find((x) => String(x.id) === String(qid));
+        if (state.activeQuizStatusFilter === "ALL" && cardEl && qObj) {
+          // Kemas kini kad soalan & bar skor secara in-place supaya posisi tatal pelajar tidak melompat ke atas
+          cardEl.querySelectorAll(".quiz-opt-btn").forEach((optEl) => {
+            const idxOpt = +optEl.dataset.oi;
+            optEl.classList.remove("correct", "wrong");
+            if (idxOpt === qObj.correctIndex) optEl.classList.add("correct");
+            else if (idxOpt === oi) optEl.classList.add("wrong");
+          });
+          const statusHost = cardEl.querySelector("[data-qcard-status]");
+          if (statusHost) {
+            statusHost.innerHTML =
+              oi === qObj.correctIndex
+                ? `<span class="hero-pill pill-lime">✓ Tepat ${biEn("Correct")}</span>`
+                : `<span class="hero-pill pill-pink">✕ Cuba Fahami Penjelasan ${biEn("Review Explanation")}</span>`;
+          }
+          let expEl = cardEl.querySelector("[data-qcard-exp]");
+          if (!expEl) {
+            expEl = document.createElement("div");
+            expEl.className = "def-box";
+            expEl.setAttribute("data-qcard-exp", "");
+            expEl.innerHTML = `<strong>Penjelasan ${biEn("Explanation")}:</strong> ${escapeHtml(qObj.explanation)}`;
+            cardEl.appendChild(expEl);
+          }
+          // Kemas kini bar skor, PBD & kiraan penapis status di atas
+          const newAns = quests.filter((q) => state.quizAnswers[q.id] !== undefined).length;
+          const newCor = quests.filter((q) => state.quizAnswers[q.id] === q.correctIndex).length;
+          const newPct = newAns > 0 ? Math.round((newCor / newAns) * 100) : 0;
+          const newPbd = KSSM ? KSSM.getPbdBand(newPct) : chPbd;
+          const scorePill = container.querySelector("#quizScorePill");
+          if (scorePill) {
+            scorePill.innerHTML = `${newCor} / ${newAns} ${biPair("Betul", "Correct", true)} (${newAns > 0 ? newPct + "%" : quests.length + " soalan"})`;
+          }
+          const pbdPill = container.querySelector("#quizPbdPill");
+          if (pbdPill) {
+            pbdPill.className = `tp-pill ${newPbd.badgeClass}`;
+            pbdPill.title = biAttr(newPbd.shortLabel);
+            pbdPill.innerHTML = `${biPair("Anggaran PBD", "Est. PBD", true)}: ${newPbd.band} &bull; ${biInline(newPbd.shortLabel)}`;
+          }
+          const intSlot = container.querySelector("#quizPbdInterventionSlot");
+          if (intSlot) {
+            const wantInt = newPbd.tier === "low";
+            const hasInt = !!intSlot.querySelector(".quiz-pbd-intervention");
+            if (wantInt && !hasInt) {
+              intSlot.innerHTML = `<div class="quiz-pbd-intervention">
+                <div>
+                  <strong>🆘 ${biPair("Cadangan Intervensi Automatik (TP1–TP2)", "Automatic Intervention (TP1–TP2)", true)}:</strong>
+                  <span>${biPair("Kukuhkan asas bab ini dahulu melalui Klinik Asas:", "Build your foundation first via Basic Clinic:", true)} <strong>${biInline(chClinicInt.topic)}</strong></span>
+                </div>
+                <button type="button" id="quizClinicIntBtn" data-clinic-tab="${chClinicInt.tab}" class="btn btn-brand btn-sm">🆘 ${biPair("Buka Klinik Asas", "Open Basic Clinic", true)} &rarr;</button>
+              </div>`;
+              bindClinicIntBtn();
+            } else if (!wantInt && hasInt) {
+              intSlot.innerHTML = "";
+            }
+          }
+          const stSel = container.querySelector("#quizStatusFilterSel");
+          if (stSel) {
+            const newWrong = slotFiltered.filter((q) => state.quizAnswers[q.id] !== undefined && state.quizAnswers[q.id] !== q.correctIndex).length;
+            const newUnans = slotFiltered.filter((q) => state.quizAnswers[q.id] === undefined).length;
+            if (stSel.options[1]) stSel.options[1].textContent = `Belum Dijawab / Unanswered (${newUnans})`;
+            if (stSel.options[2]) stSel.options[2].textContent = `Semak Yang Salah / Review Wrong (${newWrong})`;
+          }
+          if (cardBeforeTop !== null) {
+            const deltaY = cardEl.getBoundingClientRect().top - cardBeforeTop;
+            if (Math.abs(deltaY) > 1) window.scrollBy(0, deltaY);
+          }
+        } else {
+          renderQuizTab(container, quests);
+          window.scrollTo({ top: prevScrollY, behavior: "auto" });
+        }
       };
       btn.addEventListener("click", pick);
       if (btn.tagName === "TR") {
@@ -2941,7 +3042,7 @@
           <div class="btn-row">
             ${
               isExam
-                ? `<span class="hero-pill pill-pink">MOD DEWAN PEPERIKSAAN 4541/1 ${biEn("EXAM HALL MODE")}</span><span class="sp-chip soft">Dijawab ${biEn("Answered")}: ${ans} / ${filtered.length}</span>`
+                ? `<span class="hero-pill pill-pink">MOD DEWAN PEPERIKSAAN 4541/1 ${biEn("EXAM HALL MODE")}</span><span id="spmK1ExamCount" class="sp-chip soft">Dijawab ${biEn("Answered")}: ${ans} / ${filtered.length}</span>`
                 : `
                   <select id="spmK1Year" class="select-field" style="width:auto;">
                     <option value="all">Semua Tahun / All Years</option>
@@ -2959,7 +3060,7 @@
             }
           </div>
           <div class="btn-row">
-            ${!isExam || state.spmK1ExamSubmitted ? `<span class="hero-pill pill-lime">Skor ${biEn("Score")}: ${cor} / ${isExam ? filtered.length : ans} (${filtered.length})</span>` : `<span class="hero-pill pill-amber">Jawapan Disorok Hingga Dihantar ${biEn("Hidden Until Submitted")}</span>`}
+            ${!isExam || state.spmK1ExamSubmitted ? `<span id="spmK1ScorePill" class="hero-pill pill-lime">Skor ${biEn("Score")}: ${cor} / ${isExam ? filtered.length : ans} (${filtered.length})</span>` : `<span class="hero-pill pill-amber">Jawapan Disorok Hingga Dihantar ${biEn("Hidden Until Submitted")}</span>`}
             <span class="hero-pill pill-ink" id="spmTimerTxt">⏱ ${fmt}</span>
             <button id="spmTimerBtn" class="btn btn-light btn-sm" type="button">${spmTimerHandle ? `Jeda ${biEn("Pause")}` : isExam ? `Sambung Masa ${biEn("Resume")}` : `Mula Pemasa ${biEn("Start Timer")}`}</button>
             <button id="spmResetK1" class="btn btn-danger btn-sm" type="button">Ulang ${biEn("Reset")}</button>
@@ -2971,7 +3072,7 @@
             const isAns = picked !== undefined;
             const reveal = !isExam ? isAns : state.spmK1ExamSubmitted;
             return `
-              <article class="card stack-sm">
+              <article class="card stack-sm" data-spm-k1-card="${q.id}">
                 <div class="btn-row">
                   <span class="sp-chip">SOALAN ${i + 1} ${biEn(`Q${i + 1}`)}</span>
                   <span class="hero-pill pill-amber">SPM ${q.year}</span>
@@ -3279,15 +3380,58 @@
       });
       container.querySelectorAll(".spm-k1-opt").forEach((btn) => {
         btn.addEventListener("click", () => {
-          if (state.spmK1ExamMode) {
+          const sk1Id = btn.dataset.sk1;
+          const oi = +btn.dataset.oi;
+          const cardEl = btn.closest("[data-spm-k1-card]");
+          const isExamMode = !!state.spmK1ExamMode;
+          const filteredList = isExamMode
+            ? SPM_BANK.kertas1
+            : SPM_BANK.kertas1.filter((q) => {
+                const okY = state.spmK1FilterYear === "all" || q.year === state.spmK1FilterYear;
+                const okF = state.spmK1FilterForm === "all" || String(q.form) === state.spmK1FilterForm;
+                return okY && okF;
+              });
+          const qObj = filteredList.find((x) => String(x.id) === String(sk1Id));
+          if (isExamMode) {
             if (state.spmK1ExamSubmitted) return;
-            state.spmK1ExamPicks[btn.dataset.sk1] = +btn.dataset.oi;
-            renderWorkspace();
+            state.spmK1ExamPicks[sk1Id] = oi;
+            if (cardEl) {
+              cardEl.querySelectorAll(".spm-k1-opt").forEach((optEl) => {
+                optEl.classList.toggle("exam-picked", +optEl.dataset.oi === oi);
+              });
+            }
+            const nowAns = filteredList.filter((q) => state.spmK1ExamPicks[q.id] !== undefined).length;
+            const cntEl = container.querySelector("#spmK1ExamCount");
+            if (cntEl) cntEl.innerHTML = `Dijawab ${biEn("Answered")}: ${nowAns} / ${filteredList.length}`;
+            const subBtn = container.querySelector("#spmExamSubmitBtn");
+            if (subBtn) subBtn.innerHTML = `✅ Hantar &amp; Semak Kertas 1 ${biEn("Submit Paper 1")} (${nowAns}/${filteredList.length})`;
           } else {
-            state.spmK1Answers[btn.dataset.sk1] = +btn.dataset.oi;
+            state.spmK1Answers[sk1Id] = oi;
             persistStore();
             renderSidebar();
-            renderWorkspace();
+            if (cardEl && qObj) {
+              cardEl.querySelectorAll(".spm-k1-opt").forEach((optEl) => {
+                const idxOpt = +optEl.dataset.oi;
+                optEl.classList.remove("correct", "wrong");
+                if (idxOpt === qObj.answer) optEl.classList.add("correct");
+                else if (idxOpt === oi) optEl.classList.add("wrong");
+                optEl.disabled = true;
+              });
+              if (!cardEl.querySelector(".def-box")) {
+                const expEl = document.createElement("div");
+                expEl.className = "def-box";
+                expEl.innerHTML = `<strong>Langkah Kerja &amp; Penjelasan ${biEn("Working & Explanation")}:</strong> ${escapeHtml(qObj.explanation)}`;
+                cardEl.appendChild(expEl);
+              }
+              const nowAns = filteredList.filter((q) => state.spmK1Answers[q.id] !== undefined).length;
+              const nowCor = filteredList.filter((q) => state.spmK1Answers[q.id] === q.answer).length;
+              const scEl = container.querySelector("#spmK1ScorePill");
+              if (scEl) scEl.innerHTML = `Skor ${biEn("Score")}: ${nowCor} / ${nowAns} (${filteredList.length})`;
+            } else {
+              const prevY = window.scrollY;
+              renderSpmHubTab(container);
+              window.scrollTo({ top: prevY, behavior: "auto" });
+            }
           }
         });
       });

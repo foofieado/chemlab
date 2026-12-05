@@ -676,7 +676,7 @@
           const isAns = picked !== undefined;
           const hintOpen = !!shownHints[q.id];
           return `
-            <article class="card stack-sm">
+            <article class="card stack-sm" data-cl-card="${q.id}">
               <div class="card-header" style="margin-bottom:0">
                 <div class="btn-row">
                   <span class="sp-chip">${biPair(`MISI ${idx + 1}`, `MISSION ${idx + 1}`, true, true)}</span>
@@ -774,7 +774,21 @@
         persistStore(); onUpdateBadge(); rerender();
       });
       container.querySelectorAll(".cl-hint-btn").forEach((b) => {
-        b.addEventListener("click", () => { shownHints[b.dataset.hintId] = !shownHints[b.dataset.hintId]; rerender(); });
+        b.addEventListener("click", () => {
+          const qid = b.dataset.hintId;
+          const cardEl = b.closest("[data-cl-card]");
+          const beforeTop = cardEl ? cardEl.getBoundingClientRect().top : null;
+          const prevY = window.scrollY;
+          shownHints[qid] = !shownHints[qid];
+          rerender();
+          const newCard = container.querySelector(`[data-cl-card="${qid}"]`);
+          if (newCard && beforeTop !== null) {
+            const deltaY = newCard.getBoundingClientRect().top - beforeTop;
+            if (Math.abs(deltaY) > 1) window.scrollBy(0, deltaY);
+          } else {
+            window.scrollTo({ top: prevY, behavior: "auto" });
+          }
+        });
       });
       const clSyncBtn = container.querySelector("#clSyncBtn");
       if (clSyncBtn) {
@@ -794,7 +808,11 @@
       }
       container.querySelectorAll(".cl-drill-opt").forEach((b) => {
         b.addEventListener("click", () => {
-          state.clinicQuizAnswers[b.dataset.dqid] = +b.dataset.doi;
+          const qid = b.dataset.dqid;
+          const cardEl = b.closest("[data-cl-card]");
+          const beforeTop = cardEl ? cardEl.getBoundingClientRect().top : null;
+          const prevY = window.scrollY;
+          state.clinicQuizAnswers[qid] = +b.dataset.doi;
           persistStore(); onUpdateBadge();
           const ansCnt = BASIC_DRILLS.filter((q) => state.clinicQuizAnswers[q.id] !== undefined).length;
           if (ansCnt === BASIC_DRILLS.length && typeof window.KIMIA_AUTO_SYNC_PBD === "function") {
@@ -808,6 +826,13 @@
             });
           }
           rerender();
+          const newCard = container.querySelector(`[data-cl-card="${qid}"]`);
+          if (newCard && beforeTop !== null) {
+            const deltaY = newCard.getBoundingClientRect().top - beforeTop;
+            if (Math.abs(deltaY) > 1) window.scrollBy(0, deltaY);
+          } else {
+            window.scrollTo({ top: prevY, behavior: "auto" });
+          }
         });
       });
     } else {
