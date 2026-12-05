@@ -277,16 +277,23 @@
     scene.add(g17ProdSign.mesh);
 
     // Tangan Makmal Bersarung Tangan Biru 3D (AutoLabHand)
-    // Nota: APP.createLitmusPaper sudah mempunyai tangan bersarung tangan terbina dalam.
+    // Nota: Gunakan sauh khas (metalDropAnchor) dengan trackMotion:false supaya tangan 3D
+    // hanya muncul ketika meletakkan logam alkali dan terus berundur hilang sebaik logam menyentuh air.
     let dropMetalT = 0;
+    const metalDropAnchor = new THREE.Object3D();
+    metalDropAnchor.position.set(-1.45, trough.waterSurfaceY + 0.85, 0.10);
+    scene.add(metalDropAnchor);
+
     const autoHand = APP.createAutoLabHand(scene, { scale: 0.74, side: "right" });
-    autoHand.register(metalPiece, {
+    autoHand.register(metalDropAnchor, {
       offset: [0.04, 0.22, 0.04],
       rot: [0.22, -0.24, 0.06],
       pose: "pinch",
       scale: 0.84,
       priority: 3,
-      activeFn: () => dropMetalT > 0 && dropMetalT < 0.75
+      trackMotion: false,
+      lingerSec: 0,
+      activeFn: () => state.g1Reacting && dropMetalT > 0 && dropMetalT < 0.82
     });
 
     let camLerp = null;
@@ -326,6 +333,8 @@
           state.metal = b.getAttribute("data-m");
           state.g1Reacting = false; state.g1LitmusDone = false;
           dropMetalT = 0;
+          if (typeof autoHand.clear === "function") autoHand.clear();
+          metalDropAnchor.position.set(-1.45, trough.waterSurfaceY + 0.85, 0.10);
           metalPiece.visible = false; mFlameMesh.visible = false; litmusMesh.visible = false;
           litmusAnimT = 0;
           litmusMesh.position.y = LITMUS_HIGH_Y;
@@ -338,11 +347,11 @@
           state.g1Reacting = true;
           state.testedG1[state.metal] = true;
           dropMetalT = 0.001;
+          metalDropAnchor.position.set(-1.45, trough.waterSurfaceY + 0.85, 0.10);
           metalPiece.visible = true;
           metalPiece.position.set(-1.45, trough.waterSurfaceY + 0.85, 0.10);
           mFlameMesh.visible = !!m.flame;
           if (m.flame) mFlameMat.color.setHex(m.flame);
-          autoHand.pulse(metalPiece, 0.85);
           setCameraPreset("g1");
           setFeedback("warn", `🔥 <strong>${m.name} + Air <em class="bi-en-inline">${m.nameEn} + Water</em> (${m.eq}):</strong> ${m.obs}`);
           renderUI();
@@ -461,12 +470,10 @@
 
       if (state.g1Reacting) {
         if (dropMetalT > 0 && dropMetalT < 1) {
-          dropMetalT = Math.min(1, dropMetalT + dt * 2.2);
-          metalPiece.position.set(
-            -1.45,
-            trough.waterSurfaceY + 0.05 + (1 - dropMetalT) * 0.80,
-            0.10
-          );
+          dropMetalT = Math.min(1, dropMetalT + dt * 1.85);
+          const dropY = trough.waterSurfaceY + 0.05 + (1 - dropMetalT) * 0.80;
+          metalPiece.position.set(-1.45, dropY, 0.10);
+          metalDropAnchor.position.set(-1.45, dropY, 0.10);
         } else {
           const sp = G1_DATA[state.metal].speed;
           const r = 0.48 + Math.sin(elapsed * sp * 0.7) * 0.22;

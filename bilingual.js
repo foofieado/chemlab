@@ -25,6 +25,8 @@
     const htmlEl = global.document && global.document.documentElement;
     if (!htmlEl) return;
     htmlEl.setAttribute("data-lang", mode);
+    htmlEl.setAttribute("translate", "no");
+    htmlEl.classList.add("notranslate");
     htmlEl.lang = mode === "en" ? "en" : "ms";
   }
 
