@@ -6640,3 +6640,122 @@ html.dark .btn-profile-chip.has-profile {
 @media (max-width: 768px) {
   .smart-share-grid { grid-template-columns: 1fr; }
 }
+
+/* ==================== MIP 2025 JPNT — BADGES, RAJAH SKEMA & ANALISIS ==================== */
+.mip-badge {
+  background: linear-gradient(135deg, #0284c7, #0d9488) !important;
+  color: #ffffff !important;
+  border-color: rgba(14, 165, 233, 0.55) !important;
+}
+
+.k2-scheme-svg-box {
+  margin: 0.65rem 0;
+  padding: 0.7rem 0.85rem;
+  border-radius: 12px;
+  border: 1.5px dashed var(--brand-500);
+  background: var(--bg-alt);
+}
+.k2-scheme-svg-box > strong {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-size: 0.84rem;
+  color: var(--brand-600);
+}
+html.dark .k2-scheme-svg-box > strong {
+  color: #67e8f9;
+}
+
+.mip-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.mip-kpi-card {
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-alt);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.mip-kpi-num {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--brand-600);
+}
+html.dark .mip-kpi-num { color: #38bdf8; }
+.mip-kpi-lbl {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.mip-kpi-sub {
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+.mip-insight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.mip-insight-card {
+  padding: 0.8rem 0.95rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-alt);
+}
+.mip-insight-card p {
+  margin: 0.35rem 0 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.mip-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+.mip-analysis-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.81rem;
+  min-width: 720px;
+}
+.mip-analysis-table th,
+.mip-analysis-table td {
+  padding: 0.58rem 0.65rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+.mip-analysis-table th {
+  background: var(--bg-alt);
+  font-weight: 800;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+html:not(.dark)[data-theme="sepia"] .mip-kpi-card,
+html:not(.dark)[data-theme="sepia"] .mip-insight-card,
+html:not(.dark)[data-theme="sepia"] .k2-scheme-svg-box {
+  background: #fffbeb;
+  border-color: #d97706;
+  color: #1c140d;
+}
+html:not(.dark)[data-theme="sepia"] .mip-kpi-num {
+  color: #9a3412;
+}
+
+@media (max-width: 900px) {
+  .mip-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mip-insight-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .mip-kpi-grid { grid-template-columns: 1fr; }
+}

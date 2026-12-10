@@ -24,6 +24,8 @@
 
   const QUIZ_BANK = window.KIMIA_QUIZ_BANK || [];
   const CHEMQUEST_BANK = window.CHEMQUEST_2025 || [];
+  const MIP_OBJ_BANK = window.MIP2025_OBJ || [];
+  const MIP_SUBJ_BANK = window.MIP2025_SUBJ || [];
   const BASE_QUESTIONS = QUIZ_BANK.length
     ? [
         ...DEFAULT_QUESTIONS.filter((q) => q.chapterId === "T4-B1"),
@@ -32,12 +34,36 @@
     : DEFAULT_QUESTIONS;
   const MASTER_DEFAULT_QUESTIONS = [
     ...CHEMQUEST_BANK,
+    ...MIP_OBJ_BANK,
     ...BASE_QUESTIONS
   ];
 
+  const MIP_K1_ITEMS = MIP_OBJ_BANK.map((q) => {
+    const chObj = CHAPTERS.find((c) => c.id === q.chapterId);
+    return {
+      id: `k1-${q.id}`,
+      source: "MIP 2025 JPNT",
+      year: "MIP 2025",
+      form: chObj ? chObj.form : (String(q.chapterId).startsWith("T5") ? 5 : 4),
+      chapterId: q.chapterId,
+      topic: q.slot ? q.slot.replace(/^MIP 2025 •\s*/i, "") : (chObj ? chObj.title : q.chapterId),
+      prompt: q.question,
+      svg: q.svg || "",
+      table: q.table || null,
+      questionAfter: q.questionAfter || "",
+      options: q.options,
+      optionSvgs: q.optionSvgs || null,
+      optionTableHeaders: q.optionTableHeaders || null,
+      optionTableRows: q.optionTableRows || null,
+      answer: q.correctIndex,
+      explanation: q.explanation
+    };
+  });
+
   const SPM_BANK = {
-    kertas1: [...(window.KIMIA_SPM_BANK?.kertas1 || [])],
+    kertas1: [...(window.KIMIA_SPM_BANK?.kertas1 || []), ...MIP_K1_ITEMS],
     kertas2: [
+      ...MIP_SUBJ_BANK,
       ...(window.KIMIA_KERTAS2_EXTRA || []),
       ...(window.KIMIA_SPM_BANK?.kertas2 || [])
     ],
@@ -173,9 +199,19 @@
         ? "diagReport"
         : "chapter";
 
+  const initialNotes = (() => {
+    const defaults = cloneData(MASTER_DEFAULT_NOTES);
+    if (!Array.isArray(saved?.notes) || !saved.notes.length) return defaults;
+    const savedById = new Map(saved.notes.map((n) => [n.id, n]));
+    const defaultIds = new Set(defaults.map((n) => n.id));
+    const merged = defaults.map((defNote) => savedById.get(defNote.id) || defNote);
+    const customExtras = saved.notes.filter((n) => !defaultIds.has(n.id));
+    return [...merged, ...customExtras];
+  })();
+
   let state = {
     settings: initialSettings,
-    notes: Array.isArray(saved?.notes) && saved.notes.length ? saved.notes : cloneData(MASTER_DEFAULT_NOTES),
+    notes: initialNotes,
     amali: Array.isArray(saved?.amali) && saved.amali.length ? saved.amali : cloneData(DEFAULT_AMALI),
     simulations: Array.isArray(saved?.simulations) && saved.simulations.length ? saved.simulations : cloneData(DEFAULT_SIMULATIONS),
     questions: initialQuestions,
@@ -230,6 +266,9 @@
     spmK1ExamSubmitted: false,
     spmK1ExamPicks: {},
     spmK2FilterSection: "all",
+    spmK2FilterSource: "all",
+    spmK2FilterForm: "all",
+    spmK2FilterChapter: "all",
     spmPapersFilterYear: "all",
     spmPapersQuery: "",
     masterViewMode: "grid",
@@ -2520,14 +2559,17 @@
     }
 
     const cqCount = quests.filter((q) => q.source === "ChemQuest 2025").length;
-    const baseCount = quests.length - cqCount;
+    const mipCount = quests.filter((q) => q.source === "MIP 2025 JPNT").length;
+    const baseCount = quests.length - cqCount - mipCount;
 
     if (state.activeQuizSourceFilter === "CQ25" && !cqCount) state.activeQuizSourceFilter = "ALL";
+    if (state.activeQuizSourceFilter === "MIP25" && !mipCount) state.activeQuizSourceFilter = "ALL";
     if (state.activeQuizSourceFilter === "BASE" && !baseCount) state.activeQuizSourceFilter = "ALL";
 
     const sourceFiltered = quests.filter((q) => {
       if (state.activeQuizSourceFilter === "CQ25") return q.source === "ChemQuest 2025";
-      if (state.activeQuizSourceFilter === "BASE") return q.source !== "ChemQuest 2025";
+      if (state.activeQuizSourceFilter === "MIP25") return q.source === "MIP 2025 JPNT";
+      if (state.activeQuizSourceFilter === "BASE") return q.source !== "ChemQuest 2025" && q.source !== "MIP 2025 JPNT";
       return true;
     });
 
@@ -2560,14 +2602,16 @@
     const startIdx = pageSize === 9999 ? 0 : (state.quizPage - 1) * pageSize;
     const pagedQuests = pageSize === 9999 ? visibleQuests : visibleQuests.slice(startIdx, startIdx + pageSize);
 
+    const activeSourceKinds = [cqCount, mipCount, baseCount].filter((c) => c > 0).length;
     const sourceBarHtml =
-      cqCount > 0 && baseCount > 0
+      activeSourceKinds >= 2
         ? `
           <div class="cq-filter-controls">
             <div class="subtab-bar">
               <button type="button" data-q-src="ALL" class="subtab-btn ${state.activeQuizSourceFilter === "ALL" ? "active" : ""}">Semua Soalan ${biEn("All")} (${quests.length})</button>
-              <button type="button" data-q-src="CQ25" class="subtab-btn ${state.activeQuizSourceFilter === "CQ25" ? "active" : ""}">🧪 ChemQuest 2025 (${cqCount})</button>
-              <button type="button" data-q-src="BASE" class="subtab-btn ${state.activeQuizSourceFilter === "BASE" ? "active" : ""}">📘 Kuiz Asas KSSM ${biEn("Core Quiz")} (${baseCount})</button>
+              ${cqCount > 0 ? `<button type="button" data-q-src="CQ25" class="subtab-btn ${state.activeQuizSourceFilter === "CQ25" ? "active" : ""}">🧪 ChemQuest 2025 (${cqCount})</button>` : ""}
+              ${mipCount > 0 ? `<button type="button" data-q-src="MIP25" class="subtab-btn ${state.activeQuizSourceFilter === "MIP25" ? "active" : ""}">📗 MIP 2025 JPNT (${mipCount})</button>` : ""}
+              ${baseCount > 0 ? `<button type="button" data-q-src="BASE" class="subtab-btn ${state.activeQuizSourceFilter === "BASE" ? "active" : ""}">📘 Kuiz Asas KSSM ${biEn("Core Quiz")} (${baseCount})</button>` : ""}
             </div>
             <div class="btn-row">
               <select id="quizStatusFilterSel" class="select-field" style="width:auto;padding:0.38rem 0.7rem;font-size:0.8rem;">
@@ -2593,7 +2637,7 @@
             ${slots
               .map((sl) => {
                 const cnt = sourceFiltered.filter((q) => q.slot === sl).length;
-                const shortLabel = sl.replace(/^ChemQuest 2025 •\s*/i, "");
+                const shortLabel = sl.replace(/^(ChemQuest 2025|MIP 2025) •\s*/i, "");
                 return `<button type="button" data-slot-filter="${escapeRaw(sl)}" class="slot-filter-btn ${state.activeQuizSlotFilter === sl ? "active" : ""}">${biInline(shortLabel)} (${cnt})</button>`;
               })
               .join("")}
@@ -2671,13 +2715,15 @@
             const picked = state.quizAnswers[q.id];
             const isAns = picked !== undefined;
             const isCq = q.source === "ChemQuest 2025";
-            const slotLabel = q.slot ? q.slot.replace(/^ChemQuest 2025 •\s*/i, "") : "";
+            const isMip = q.source === "MIP 2025 JPNT";
+            const slotLabel = q.slot ? q.slot.replace(/^(ChemQuest 2025|MIP 2025) •\s*/i, "") : "";
             return `
               <article class="card stack-sm" data-qcard-id="${q.id}">
                 <div class="card-header" style="margin-bottom:0">
                   <div class="btn-row">
                     <span class="sp-chip">SOALAN ${qNum} ${biEn(`Q${qNum}`)}</span>
                     ${isCq ? `<span class="cq-source-badge">ChemQuest 2025</span>` : ""}
+                    ${isMip ? `<span class="cq-source-badge mip-badge">MIP 2025 JPNT</span>` : ""}
                     ${q.paperRef ? `<span class="cq-ref-badge">${escapeRaw(q.paperRef)}</span>` : ""}
                     ${slotLabel ? `<span class="hero-pill pill-amber">${biInline(slotLabel)}</span>` : ""}
                   </div>
@@ -2974,19 +3020,103 @@
   /* ========================================================================
      TAB 6: HUB SOALAN TAHUN LEPAS & PERCUBAAN SPM (K1 + K2 + MUAT TURUN)
      ======================================================================== */
+  function renderSpmK1OptionsHtml(q, picked, reveal, isExam, locked) {
+    if (Array.isArray(q.optionSvgs) && q.optionSvgs.length) {
+      return `
+        <div class="cq-opt-visual-grid">
+          ${q.optionSvgs
+            .map((svgMarkup, oi) => {
+              let cls = "opt-btn cq-opt-visual";
+              if (reveal) {
+                if (oi === q.answer) cls += " correct";
+                else if (oi === picked) cls += " wrong";
+              } else if (isExam && oi === picked) {
+                cls += " exam-picked";
+              }
+              const cap = Array.isArray(q.options) && q.options[oi] ? q.options[oi] : "";
+              const showCap = cap && !/^Rajah\s+[A-D](\s*§§.*)?$/i.test(cap.trim());
+              return `
+                <button data-sk1="${q.id}" data-oi="${oi}" class="${cls} spm-k1-opt" type="button" ${locked ? "disabled" : ""}>
+                  <div class="cq-opt-visual-head">
+                    <span class="opt-key">${String.fromCharCode(65 + oi)}</span>
+                    ${showCap ? `<span>${escapeHtml(cap)}</span>` : `<span class="muted-text" style="font-size:0.78rem;">Pilihan ${String.fromCharCode(65 + oi)} ${biEn(`Option ${String.fromCharCode(65 + oi)}`)}</span>`}
+                  </div>
+                  <div class="cq-opt-svg-frame">${prepareQuizSvg(svgMarkup, true)}</div>
+                </button>
+              `;
+            })
+            .join("")}
+        </div>
+      `;
+    }
+
+    if (Array.isArray(q.optionTableHeaders) && Array.isArray(q.optionTableRows) && q.optionTableRows.length) {
+      return `
+        <div class="cq-opt-table-wrap">
+          <table class="cq-opt-table">
+            <thead>
+              <tr>
+                <th style="width:44px;">Pilihan<span class="bi-en">Option</span></th>
+                ${q.optionTableHeaders.map((h) => `<th>${escapeHtml(h)}</th>`).join("")}
+              </tr>
+            </thead>
+            <tbody>
+              ${q.optionTableRows
+                .map((row, oi) => {
+                  let cls = "cq-opt-row";
+                  if (reveal) {
+                    if (oi === q.answer) cls += " correct";
+                    else if (oi === picked) cls += " wrong";
+                  } else if (isExam && oi === picked) {
+                    cls += " exam-picked";
+                  }
+                  return `
+                    <tr data-sk1="${q.id}" data-oi="${oi}" data-locked="${locked ? "1" : "0"}" class="${cls} spm-k1-opt" role="button" tabindex="0">
+                      <td class="cq-key-cell"><span class="opt-key">${String.fromCharCode(65 + oi)}</span></td>
+                      ${row.map((cell) => `<td>${escapeHtml(cell)}</td>`).join("")}
+                    </tr>
+                  `;
+                })
+                .join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    return `
+      <div class="option-grid">
+        ${q.options
+          .map((opt, oi) => {
+            let cls = "opt-btn";
+            if (reveal) {
+              if (oi === q.answer) cls += " correct";
+              else if (oi === picked) cls += " wrong";
+            } else if (isExam && oi === picked) {
+              cls += " exam-picked";
+            }
+            return `<button data-sk1="${q.id}" data-oi="${oi}" class="${cls} spm-k1-opt" type="button" ${locked ? "disabled" : ""}><span class="opt-key">${String.fromCharCode(65 + oi)}</span><span>${escapeHtml(opt)}</span></button>`;
+          })
+          .join("")}
+      </div>
+    `;
+  }
+
   function renderSpmHubTab(container) {
     const sub = state.activeSpmSubTab;
+    const mipAnalysis = window.MIP2025_ANALYSIS || null;
     const headerHtml = `
       <div class="card stack-sm">
         <div class="card-header" style="margin-bottom:0">
           <div>
-            <span class="hero-pill pill-pink">BANK SOALAN PEPERIKSAAN SEBENAR &amp; KLON ${biEn("PAST & CLONE EXAM BANK")}</span>
-            <h3 style="margin-top:0.4rem;">Soalan Tahun Lepas &amp; Percubaan SPM Kimia<span class="bi-en">SPM Chemistry Past-Year &amp; Trial Questions</span></h3>
+            <span class="hero-pill pill-pink">BANK SOALAN PEPERIKSAAN SEBENAR, KLON &amp; MIP 2025 ${biEn("PAST, CLONE & MIP 2025 EXAM BANK")}</span>
+            <h3 style="margin-top:0.4rem;">Soalan Tahun Lepas, MIP 2025 &amp; Percubaan SPM Kimia<span class="bi-en">SPM Chemistry Past-Year, MIP 2025 &amp; Trial Questions</span></h3>
           </div>
           <div class="subtab-bar">
             <button data-spm-sub="kertas1" class="subtab-btn ${sub === "kertas1" ? "active" : ""}" type="button">${biSub(`Kertas 1: Objektif (${SPM_BANK.kertas1.length})`, "Paper 1: Objective")}</button>
             <button data-spm-sub="kertas2" class="subtab-btn ${sub === "kertas2" ? "active" : ""}" type="button">${biSub(`Kertas 2: Struktur & Esei (${SPM_BANK.kertas2.length})`, "Paper 2: Structured & Essay")}</button>
             <button data-spm-sub="kertas3" class="subtab-btn ${sub === "kertas3" ? "active" : ""}" type="button">${biSub(`Kertas 3: Amali 4541/3 (${SPM_BANK.kertas3.length})`, "Paper 3: Practical")}</button>
+            ${mipAnalysis ? `<button data-spm-sub="mipAnalysis" class="subtab-btn ${sub === "mipAnalysis" ? "active" : ""}" type="button">${biSub(`📊 Analisis MIP 2025 (${MIP_OBJ_BANK.length + MIP_SUBJ_BANK.length})`, "📊 MIP 2025 Analysis")}</button>` : ""}
             <button data-spm-sub="papers" class="subtab-btn ${sub === "papers" ? "active" : ""}" type="button">${biSub(`Set Percubaan Negeri (${state.spmPapers.length})`, "State Trial Papers")}</button>
           </div>
         </div>
@@ -2998,7 +3128,7 @@
     if (sub === "kertas1") {
       const isExam = !!state.spmK1ExamMode;
       const filtered = isExam
-        ? SPM_BANK.kertas1
+        ? SPM_BANK.kertas1.filter((q) => q.source !== "MIP 2025 JPNT").slice(0, 40)
         : SPM_BANK.kertas1.filter((q) => {
             const okY = state.spmK1FilterYear === "all" || q.year === state.spmK1FilterYear;
             const okF = state.spmK1FilterForm === "all" || String(q.form) === state.spmK1FilterForm;
@@ -3045,7 +3175,8 @@
                 ? `<span class="hero-pill pill-pink">MOD DEWAN PEPERIKSAAN 4541/1 ${biEn("EXAM HALL MODE")}</span><span id="spmK1ExamCount" class="sp-chip soft">Dijawab ${biEn("Answered")}: ${ans} / ${filtered.length}</span>`
                 : `
                   <select id="spmK1Year" class="select-field" style="width:auto;">
-                    <option value="all">Semua Tahun / All Years</option>
+                    <option value="all">Semua Tahun &amp; MIP / All Years (${SPM_BANK.kertas1.length})</option>
+                    <option value="MIP 2025" ${state.spmK1FilterYear === "MIP 2025" ? "selected" : ""}>📗 MIP 2025 JPNT (${MIP_K1_ITEMS.length} Soalan + Grafik)</option>
                     <option value="2024" ${state.spmK1FilterYear === "2024" ? "selected" : ""}>SPM 2024 (Klon / Clone)</option>
                     <option value="2023" ${state.spmK1FilterYear === "2023" ? "selected" : ""}>SPM 2023</option>
                     <option value="2022" ${state.spmK1FilterYear === "2022" ? "selected" : ""}>SPM 2022</option>
@@ -3071,30 +3202,21 @@
             const picked = activePicks[q.id];
             const isAns = picked !== undefined;
             const reveal = !isExam ? isAns : state.spmK1ExamSubmitted;
+            const locked = (!isExam && isAns) || (isExam && state.spmK1ExamSubmitted);
+            const isMip = q.source === "MIP 2025 JPNT";
             return `
               <article class="card stack-sm" data-spm-k1-card="${q.id}">
                 <div class="btn-row">
                   <span class="sp-chip">SOALAN ${i + 1} ${biEn(`Q${i + 1}`)}</span>
-                  <span class="hero-pill pill-amber">SPM ${q.year}</span>
+                  ${isMip ? `<span class="cq-source-badge mip-badge">MIP 2025 JPNT</span>` : `<span class="hero-pill pill-amber">SPM ${escapeRaw(q.year)}</span>`}
                   <span class="sp-chip soft">T${q.form} &bull; ${biInline(q.topic)}</span>
                 </div>
-                <p style="font-weight:700;">${escapeHtml(q.prompt)}</p>
+                <p class="cq-q-text" style="font-weight:700;">${escapeHtml(q.prompt)}</p>
                 ${q.stem ? `<div class="eq-box" style="white-space:pre-line;font-size:0.82rem;">${escapeHtml(q.stem)}</div>` : ""}
-                <div class="option-grid">
-                  ${q.options
-                    .map((opt, oi) => {
-                      let cls = "opt-btn";
-                      if (reveal) {
-                        if (oi === q.answer) cls += " correct";
-                        else if (oi === picked) cls += " wrong";
-                      } else if (isExam && oi === picked) {
-                        cls += " exam-picked";
-                      }
-                      const disabledAttr = (!isExam && isAns) || (isExam && state.spmK1ExamSubmitted) ? "disabled" : "";
-                      return `<button data-sk1="${q.id}" data-oi="${oi}" class="${cls} spm-k1-opt" type="button" ${disabledAttr}><span class="opt-key">${String.fromCharCode(65 + oi)}</span><span>${escapeHtml(opt)}</span></button>`;
-                    })
-                    .join("")}
-                </div>
+                ${q.svg ? `<div class="cq-diagram-box">${prepareQuizSvg(q.svg, false)}</div>` : ""}
+                ${q.table ? renderQuizTableHtml(q.table) : ""}
+                ${q.questionAfter ? `<p class="cq-q-after">${escapeHtml(q.questionAfter)}</p>` : ""}
+                ${renderSpmK1OptionsHtml(q, picked, reveal, isExam, locked)}
                 ${reveal ? `<div class="def-box"><strong>Langkah Kerja &amp; Penjelasan ${biEn("Working & Explanation")}:</strong> ${escapeHtml(q.explanation)}</div>` : ""}
               </article>
             `;
@@ -3102,7 +3224,16 @@
           .join("")}
       `;
     } else if (sub === "kertas2") {
-      const filtered = SPM_BANK.kertas2.filter((q) => state.spmK2FilterSection === "all" || q.section === state.spmK2FilterSection);
+      const k2Chapters = [...new Set(SPM_BANK.kertas2.map((q) => q.chapterId).filter(Boolean))];
+      const filtered = SPM_BANK.kertas2.filter((q) => {
+        const okS = state.spmK2FilterSection === "all" || q.section === state.spmK2FilterSection;
+        const okSrc =
+          state.spmK2FilterSource === "all" ||
+          (state.spmK2FilterSource === "MIP" ? q.source === "MIP 2025 JPNT" : q.source !== "MIP 2025 JPNT");
+        const okF = state.spmK2FilterForm === "all" || String(q.form) === state.spmK2FilterForm;
+        const okCh = state.spmK2FilterChapter === "all" || q.chapterId === state.spmK2FilterChapter;
+        return okS && okSrc && okF && okCh;
+      });
       let totalM = 0, earnedM = 0;
       SPM_BANK.kertas2.forEach((q) =>
         q.parts.forEach((p) => {
@@ -3113,28 +3244,56 @@
 
       bodyHtml = `
         <div class="quiz-toolbar">
-          <select id="spmK2Sec" class="select-field" style="width:auto;">
-            <option value="all">Semua Bahagian / All Sections (A, B &amp; C)</option>
-            <option value="A" ${state.spmK2FilterSection === "A" ? "selected" : ""}>Bahagian A (Struktur / Structured)</option>
-            <option value="B" ${state.spmK2FilterSection === "B" ? "selected" : ""}>Bahagian B (Esei Respons Terhad / Limited Response Essay)</option>
-            <option value="C" ${state.spmK2FilterSection === "C" ? "selected" : ""}>Bahagian C (Esei Eksperimen / Experimental Essay)</option>
-          </select>
-          <span class="hero-pill pill-lime">Markah Semak Kendiri ${biEn("Self-Check Marks")}: ${earnedM} / ${totalM}</span>
+          <div class="btn-row">
+            <select id="spmK2Src" class="select-field" style="width:auto;">
+              <option value="all" ${state.spmK2FilterSource === "all" ? "selected" : ""}>Semua Sumber / All (${SPM_BANK.kertas2.length})</option>
+              <option value="MIP" ${state.spmK2FilterSource === "MIP" ? "selected" : ""}>📗 MIP 2025 JPNT (${MIP_SUBJ_BANK.length})</option>
+              <option value="SPM" ${state.spmK2FilterSource === "SPM" ? "selected" : ""}>📄 Kertas 2 SPM Asal (${SPM_BANK.kertas2.length - MIP_SUBJ_BANK.length})</option>
+            </select>
+            <select id="spmK2Form" class="select-field" style="width:auto;">
+              <option value="all" ${state.spmK2FilterForm === "all" ? "selected" : ""}>T4 &amp; T5</option>
+              <option value="4" ${state.spmK2FilterForm === "4" ? "selected" : ""}>Tingkatan 4</option>
+              <option value="5" ${state.spmK2FilterForm === "5" ? "selected" : ""}>Tingkatan 5</option>
+            </select>
+            <select id="spmK2Sec" class="select-field" style="width:auto;">
+              <option value="all">Semua Bahagian / All Sections</option>
+              <option value="A" ${state.spmK2FilterSection === "A" ? "selected" : ""}>Bahagian A (Struktur)</option>
+              <option value="B" ${state.spmK2FilterSection === "B" ? "selected" : ""}>Bahagian B (Esei Terhad)</option>
+              <option value="C" ${state.spmK2FilterSection === "C" ? "selected" : ""}>Bahagian C (Esei Eksperimen)</option>
+            </select>
+            <select id="spmK2Ch" class="select-field" style="width:auto;">
+              <option value="all" ${state.spmK2FilterChapter === "all" ? "selected" : ""}>Semua Bab / All Chapters</option>
+              ${k2Chapters
+                .map((cid) => {
+                  const chObj = CHAPTERS.find((c) => c.id === cid);
+                  const lbl = chObj ? `${cid} • ${biPlain(chObj.title)}` : cid;
+                  return `<option value="${escapeRaw(cid)}" ${state.spmK2FilterChapter === cid ? "selected" : ""}>${escapeRaw(lbl)}</option>`;
+                })
+                .join("")}
+            </select>
+          </div>
+          <div class="btn-row">
+            <span class="sp-chip soft">Dipapar ${biEn("Shown")}: ${filtered.length}</span>
+            <span class="hero-pill pill-lime">Markah Semak Kendiri ${biEn("Self-Check Marks")}: ${earnedM} / ${totalM}</span>
+          </div>
         </div>
         ${filtered
           .map((q, idx) => {
             const sumM = q.parts.reduce((a, p) => a + p.marks, 0);
+            const isMip = q.source === "MIP 2025 JPNT";
             return `
               <article class="card stack-sm">
                 <div class="card-header" style="margin-bottom:0">
                   <div class="btn-row">
                     <span class="sp-chip">BAHAGIAN ${q.section} ${biEn(`SECTION ${q.section}`)}</span>
-                    <span class="hero-pill pill-pink">${escapeRaw(q.year)}</span>
+                    ${isMip ? `<span class="cq-source-badge mip-badge">${escapeRaw(q.year)}</span>` : `<span class="hero-pill pill-pink">${escapeRaw(q.year)}</span>`}
                     <span class="sp-chip soft">T${q.form} &bull; ${biInline(q.topic)}</span>
                   </div>
                   <span class="hero-pill pill-amber">${sumM} markah ${biEn("marks")}</span>
                 </div>
                 <p style="font-weight:700;">${idx + 1}. ${escapeHtml(q.intro)}</p>
+                ${q.svg ? `<div class="cq-diagram-box">${prepareQuizSvg(q.svg, false)}</div>` : ""}
+                ${q.table ? renderQuizTableHtml(q.table) : ""}
                 ${q.parts
                   .map(
                     (part) => `
@@ -3143,12 +3302,15 @@
                         <strong>${escapeHtml(part.label)}</strong>
                         <span class="sp-chip soft">[${part.marks}m]</span>
                       </div>
+                      ${part.svg ? `<div class="cq-diagram-box">${prepareQuizSvg(part.svg, false)}</div>` : ""}
+                      ${part.table ? renderQuizTableHtml(part.table) : ""}
                       <textarea class="textarea-field" placeholder="Taip draf jawapan, persamaan kimia atau pengiraan anda di sini... / Type your draft answer, chemical equation or calculation here..."></textarea>
                       <div>
                         <button type="button" class="btn btn-brand btn-sm toggle-k2-btn" data-target="sch-${part.id}">Tunjuk Skema Jawapan Rasmi ${biEn("Show Official Marking Scheme")}</button>
                       </div>
                       <div id="sch-${part.id}" class="k2-scheme hidden">
                         <strong>Skema Pemarkahan (Tandakan poin yang betul) ${biEn("Marking Scheme (Tick correct points)")}:</strong>
+                        ${part.schemeSvg ? `<div class="k2-scheme-svg-box"><strong>📐 Rajah / Graf Skema Rasmi ${biEn("Official Scheme Diagram / Graph")}</strong><div class="cq-diagram-box">${prepareQuizSvg(part.schemeSvg, false)}</div></div>` : ""}
                         ${part.points
                           .map((pt, pi) => {
                             const key = `${part.id}-${pi}`;
@@ -3164,7 +3326,7 @@
               </article>
             `;
           })
-          .join("")}
+          .join("") || renderEmpty("Tiada soalan Kertas 2 sepadan§§No matching Paper 2 questions", "Cuba ubah penapis sumber, tingkatan, bahagian atau bab di atas.§§Try changing the source, form, section or chapter filter above.")}
       `;
     } else if (sub === "kertas3") {
       let totalK3 = 0, earnedK3 = 0;
@@ -3227,6 +3389,135 @@
             `;
           })
           .join("")}
+      `;
+    } else if (sub === "mipAnalysis" && mipAnalysis) {
+      const totalSubjMarks = MIP_SUBJ_BANK.reduce((acc, q) => acc + q.parts.reduce((a, p) => a + p.marks, 0), 0);
+      const totalSvgs =
+        MIP_OBJ_BANK.reduce((acc, q) => acc + (q.svg ? 1 : 0) + (Array.isArray(q.optionSvgs) ? q.optionSvgs.length : 0), 0) +
+        MIP_SUBJ_BANK.reduce((acc, q) => acc + (q.svg ? 1 : 0) + q.parts.reduce((a, p) => a + (p.svg ? 1 : 0) + (p.schemeSvg ? 1 : 0), 0), 0);
+
+      bodyHtml = `
+        <div class="card stack-sm">
+          <div class="card-header" style="margin-bottom:0">
+            <div>
+              <span class="cq-source-badge mip-badge">ANALISIS MODUL INTERVENSI PEMBELAJARAN (MIP) SPM 2025</span>
+              <h3 style="margin-top:0.35rem;">${escapeHtml(mipAnalysis.meta.title)}</h3>
+              <p class="muted-text" style="font-size:0.84rem;margin-top:0.2rem;">${escapeHtml(mipAnalysis.meta.publisher)} &bull; ${mipAnalysis.meta.totalPages} halaman (Soalan: m/s ${mipAnalysis.meta.questionPages}; Skema: m/s ${mipAnalysis.meta.schemePages})</p>
+            </div>
+            <div class="btn-row">
+              <button type="button" id="mipJumpK1All" class="btn btn-brand btn-sm">📝 Latih 140 Objektif MIP</button>
+              <button type="button" id="mipJumpK2All" class="btn btn-lime btn-sm">✍️ Latih 62 Subjektif MIP</button>
+            </div>
+          </div>
+
+          <div class="mip-kpi-grid">
+            <div class="mip-kpi-card">
+              <span class="mip-kpi-num">${MIP_OBJ_BANK.length}</span>
+              <span class="mip-kpi-lbl">Soalan Objektif ${biEn("Objective Items")}</span>
+              <span class="mip-kpi-sub">80 T4 + 60 T5 (Kertas 1 &amp; Tab Kuiz)</span>
+            </div>
+            <div class="mip-kpi-card">
+              <span class="mip-kpi-num">${MIP_SUBJ_BANK.length}</span>
+              <span class="mip-kpi-lbl">Soalan Subjektif ${biEn("Subjective Items")}</span>
+              <span class="mip-kpi-sub">35 T4 + 27 T5 (${totalSubjMarks} markah penuh)</span>
+            </div>
+            <div class="mip-kpi-card">
+              <span class="mip-kpi-num">${totalSvgs}</span>
+              <span class="mip-kpi-lbl">Grafik Vektor SVG ${biEn("Vector SVG Graphics")}</span>
+              <span class="mip-kpi-sub">Rajah soalan, pilihan visual &amp; rajah skema</span>
+            </div>
+            <div class="mip-kpi-card">
+              <span class="mip-kpi-num">${mipAnalysis.auditFixes.length}</span>
+              <span class="mip-kpi-lbl">Kelompok Ralat Diaudit ${biEn("Audited Error Groups")}</span>
+              <span class="mip-kpi-sub">100% disemak mengikut KSSM &amp; DLP</span>
+            </div>
+          </div>
+
+          <div class="mip-insight-grid">
+            ${mipAnalysis.spmInsights
+              .map(
+                (ins) => `
+              <div class="mip-insight-card">
+                <span class="hero-pill pill-amber">${escapeRaw(ins.tag)}</span>
+                <p>${escapeHtml(ins.text)}</p>
+              </div>
+            `
+              )
+              .join("")}
+          </div>
+        </div>
+
+        <div class="card stack-sm">
+          <h3>Taburan 13 Modul Mengikut Bab KSSM ${biEn("13-Module Distribution by KSSM Chapter")}</h3>
+          <div class="mip-table-scroll">
+            <table class="mip-analysis-table">
+              <thead>
+                <tr>
+                  <th>Modul</th>
+                  <th>Bab &amp; Tajuk / Chapter</th>
+                  <th>Objektif</th>
+                  <th>Subjektif</th>
+                  <th>Fokus Kemahiran &amp; Grafik / Focus &amp; Graphics</th>
+                  <th>Latihan Pantas / Practice</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${mipAnalysis.modules
+                  .map((m) => {
+                    const chMarks = MIP_SUBJ_BANK.filter((q) => q.chapterId === m.chapterId).reduce(
+                      (acc, q) => acc + q.parts.reduce((a, p) => a + p.marks, 0),
+                      0
+                    );
+                    return `
+                      <tr>
+                        <td><strong>M${m.moduleNo}</strong><br/><span class="sp-chip soft">T${m.form}</span></td>
+                        <td><strong>${escapeRaw(m.chapterId)}</strong><br/>${escapeHtml(m.title)}</td>
+                        <td><strong>${m.objCount}</strong></td>
+                        <td><strong>${m.subjCount}</strong><br/><span class="muted-text" style="font-size:0.74rem;">(${m.chapterId === "T4-B6" ? "Bab 6: " + chMarks + "m" : chMarks + "m"})</span></td>
+                        <td><div>${escapeHtml(m.focusSkills)}</div><div class="muted-text" style="font-size:0.74rem;margin-top:0.2rem;">📐 ${escapeHtml(m.graphicsNote)}</div></td>
+                        <td>
+                          <div class="btn-row" style="gap:0.35rem;">
+                            <button type="button" class="btn btn-brand btn-sm mip-go-obj" data-ch="${escapeRaw(m.chapterId)}">Kuiz Obj</button>
+                            <button type="button" class="btn btn-light btn-sm mip-go-subj" data-ch="${escapeRaw(m.chapterId)}">Kertas 2</button>
+                          </div>
+                        </td>
+                      </tr>
+                    `;
+                  })
+                  .join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card stack-sm">
+          <h3>Log Audit &amp; Pembetulan Ralat Kimia KSSM ${biEn("KSSM Chemistry Audit & Correction Log")}</h3>
+          <p class="muted-text" style="font-size:0.84rem;">Semua ralat kunci jawapan teranjak, pengiraan bahan pengehad, persamaan tidak seimbang dan istilah BI dalam PDF asal telah dibetulkan secara automatik dalam bank soalan portal ini.<span class="bi-en">All shifted keys, limiting-reactant calculations, unbalanced equations and EN terms in the original PDF have been corrected across this portal.</span></p>
+          <div class="mip-table-scroll">
+            <table class="mip-analysis-table">
+              <thead>
+                <tr>
+                  <th style="width:20%;">Lokasi / Location</th>
+                  <th style="width:40%;">Ralat Dalam PDF Asal / Original PDF Issue</th>
+                  <th style="width:40%;">Pembetulan KSSM / KSSM Correction</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${mipAnalysis.auditFixes
+                  .map(
+                    (f) => `
+                  <tr>
+                    <td><strong>${escapeRaw(f.loc)}</strong></td>
+                    <td>${escapeHtml(f.issue)}</td>
+                    <td><strong>✓</strong> ${escapeHtml(f.fix)}</td>
+                  </tr>
+                `
+                  )
+                  .join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>
       `;
     } else {
       const years = [...new Set(state.spmPapers.map((p) => String(p.year)))].sort((a, b) => b.localeCompare(a));
@@ -3379,13 +3670,14 @@
         renderWorkspace();
       });
       container.querySelectorAll(".spm-k1-opt").forEach((btn) => {
-        btn.addEventListener("click", () => {
+        const handleSelect = () => {
+          if (btn.disabled || btn.dataset.locked === "1") return;
           const sk1Id = btn.dataset.sk1;
           const oi = +btn.dataset.oi;
           const cardEl = btn.closest("[data-spm-k1-card]");
           const isExamMode = !!state.spmK1ExamMode;
           const filteredList = isExamMode
-            ? SPM_BANK.kertas1
+            ? SPM_BANK.kertas1.filter((q) => q.source !== "MIP 2025 JPNT").slice(0, 40)
             : SPM_BANK.kertas1.filter((q) => {
                 const okY = state.spmK1FilterYear === "all" || q.year === state.spmK1FilterYear;
                 const okF = state.spmK1FilterForm === "all" || String(q.form) === state.spmK1FilterForm;
@@ -3415,7 +3707,8 @@
                 optEl.classList.remove("correct", "wrong");
                 if (idxOpt === qObj.answer) optEl.classList.add("correct");
                 else if (idxOpt === oi) optEl.classList.add("wrong");
-                optEl.disabled = true;
+                if ("disabled" in optEl) optEl.disabled = true;
+                optEl.dataset.locked = "1";
               });
               if (!cardEl.querySelector(".def-box")) {
                 const expEl = document.createElement("div");
@@ -3433,10 +3726,26 @@
               window.scrollTo({ top: prevY, behavior: "auto" });
             }
           }
-        });
+        };
+        btn.addEventListener("click", handleSelect);
+        if (btn.tagName === "TR") {
+          btn.addEventListener("keydown", (ev) => {
+            if (ev.key === "Enter" || ev.key === " ") {
+              ev.preventDefault();
+              handleSelect();
+            }
+          });
+        }
       });
     } else if (sub === "kertas2") {
-      container.querySelector("#spmK2Sec").addEventListener("change", (e) => { state.spmK2FilterSection = e.target.value; renderWorkspace(); });
+      const srcSel = container.querySelector("#spmK2Src");
+      const formSel = container.querySelector("#spmK2Form");
+      const secSel = container.querySelector("#spmK2Sec");
+      const chSel = container.querySelector("#spmK2Ch");
+      if (srcSel) srcSel.addEventListener("change", (e) => { state.spmK2FilterSource = e.target.value; renderWorkspace(); });
+      if (formSel) formSel.addEventListener("change", (e) => { state.spmK2FilterForm = e.target.value; renderWorkspace(); });
+      if (secSel) secSel.addEventListener("change", (e) => { state.spmK2FilterSection = e.target.value; renderWorkspace(); });
+      if (chSel) chSel.addEventListener("change", (e) => { state.spmK2FilterChapter = e.target.value; renderWorkspace(); });
       container.querySelectorAll(".toggle-k2-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
           const box = document.getElementById(btn.dataset.target);
@@ -3470,6 +3779,50 @@
           else delete state.spmK3Checks[cb.dataset.k3Chk];
           persistStore();
           renderWorkspace();
+        });
+      });
+    } else if (sub === "mipAnalysis") {
+      const jK1 = container.querySelector("#mipJumpK1All");
+      const jK2 = container.querySelector("#mipJumpK2All");
+      if (jK1) jK1.addEventListener("click", () => {
+        state.spmK1ExamMode = false;
+        state.spmK1FilterYear = "MIP 2025";
+        state.spmK1FilterForm = "all";
+        state.activeSpmSubTab = "kertas1";
+        renderWorkspace();
+      });
+      if (jK2) jK2.addEventListener("click", () => {
+        state.spmK2FilterSource = "MIP";
+        state.spmK2FilterForm = "all";
+        state.spmK2FilterSection = "all";
+        state.spmK2FilterChapter = "all";
+        state.activeSpmSubTab = "kertas2";
+        renderWorkspace();
+      });
+      container.querySelectorAll(".mip-go-obj").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const cid = btn.dataset.ch;
+          const chObj = CHAPTERS.find((c) => c.id === cid);
+          if (chObj) state.selectedForm = chObj.form;
+          state.selectedChapterId = cid;
+          state.activeWsTab = "modul";
+          state.activeQuizSourceFilter = "MIP25";
+          state.activeQuizSlotFilter = "ALL";
+          state.quizPage = 1;
+          renderSidebar();
+          renderWorkspace();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+      container.querySelectorAll(".mip-go-subj").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.spmK2FilterSource = "MIP";
+          state.spmK2FilterForm = "all";
+          state.spmK2FilterSection = "all";
+          state.spmK2FilterChapter = btn.dataset.ch;
+          state.activeSpmSubTab = "kertas2";
+          renderWorkspace();
+          window.scrollTo({ top: 0, behavior: "smooth" });
         });
       });
     } else {

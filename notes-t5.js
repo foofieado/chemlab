@@ -376,6 +376,69 @@ window.KIMIA_NOTES_T5 = [
     spmTip: "Elektrod KARBON dan PLATINUM ialah elektrod lengai (tidak menipis di anod). Elektrod logam lain seperti Cu, Ag, Zn, Mg menipis jika dijadikan anod!§§CARBON and PLATINUM electrodes are inert electrodes (do not become thinner at the anode). Other metal electrodes such as Cu, Ag, Zn, Mg become thinner when made the anode!"
   },
   {
+    id: "kssm-t5-s7b",
+    chapterId: "T5-B1",
+    spCode: "9.4.5",
+    subtopic: "Aplikasi Elektrolisis dalam Industri: Penyaduran & Penulenan Logam§§Industrial Applications of Electrolysis: Electroplating & Purification of Metals",
+    objectives: [
+      "Menerangkan proses penyaduran logam (cth: kunci besi disadur kuprum atau sudu besi disadur argentum).§§Explain the process of electroplating metals (e.g. iron key plated with copper or iron spoon plated with silver).",
+      "Menerangkan proses penulenan logam kuprum tidak tulen secara elektrolisis.§§Explain the electrolytic purification of impure copper metal."
+    ],
+    definition: "Penyaduran logam ialah proses menyalut suatu objek logam dengan lapisan nipis logam lain secara elektrolisis untuk mencegah kakisan dan menjadikan permukaannya lebih menarik. Penulenan logam menyingkirkan bendasing daripada logam tidak tulen melalui elektrolisis.§§Electroplating is the electrolytic process of coating a metal object with a thin layer of another metal to prevent corrosion and improve appearance. Purification of metals removes impurities from impure metals via electrolysis.",
+    equation: "Penyaduran / Penulenan Kuprum:  Anod (+): Cu → Cu²⁺ + 2e⁻   |   Katod (−): Cu²⁺ + 2e⁻ → Cu§§Electroplating / Purification of Copper:  Anode (+): Cu → Cu²⁺ + 2e⁻   |   Cathode (−): Cu²⁺ + 2e⁻ → Cu",
+    tables: [
+      {
+        title: "Jadual: Perbandingan Susunan Radas Penyaduran vs Penulenan Logam§§Table: Comparison of Electroplating vs Metal Purification Set-up",
+        headers: ["Komponen / Aspek§§Component / Aspect", "Penyaduran Logam (cth: Kunci Besi dengan Kuprum)§§Electroplating (e.g. Iron Key with Copper)", "Penulenan Logam (Kuprum Tidak Tulen)§§Purification of Metal (Impure Copper)"],
+        rows: [
+          ["Anod (+)", "Kepingan logam penyadur (kuprum / argentum) — menipis§§Plating metal plate (copper / silver) — becomes thinner", "Kepingan kuprum TIDAK TULEN — menipis; bendasing mendap di bawah anod sebagai enap cemar anod§§IMPURE copper plate — thins; impurities settle below anode as anode mud"],
+          ["Katod (−)", "Objek yang hendak disadur (kunci besi / sudu besi) — disalut lapisan perang/berkilat§§Object to be plated (iron key / iron spoon) — coated with brown/shiny layer", "Kepingan kuprum TULEN yang nipis — menjadi semakin tebal (logam kuprum tulen terenap)§§Thin PURE copper plate — becomes thicker (pure copper deposited)"],
+          ["Elektrolit§§Electrolyte", "Larutan garam yang mengandungi ion logam penyadur (cth: CuSO₄ / AgNO₃)§§Salt solution containing ions of the plating metal (e.g. CuSO₄ / AgNO₃)", "Larutan kuprum(II) sulfat, CuSO₄ (keamatan warna biru kekal tidak berubah)§§Copper(II) sulphate solution, CuSO₄ (blue intensity remains unchanged)"]
+        ]
+      }
+    ],
+    workedExample: "Soalan Klon SPM: Cadangkan 3 cara untuk menghasilkan lapisan saduran kuprum yang sekata, licin dan tahan lama pada kunci besi.§§SPM Clone Question: Suggest 3 ways to obtain an even, smooth and durable copper plating on an iron key.\n1. Bersihkan permukaan kunci besi dengan kertas pasir sebelum penyaduran.\n2. Gunakan arus elektrik yang kecil/rendah (voltan rendah) dalam tempoh lebih lama.\n3. Putarkan kunci besi secara perlahan-lahan semasa proses elektrolisis dijalankan.§§1. Clean the iron key surface with sandpaper before plating.\n2. Use a small/low electric current over a longer duration.\n3. Rotate the iron key slowly during electrolysis.",
+    spmTip: "Peraturan emas KSSM: Objek yang hendak disadur / logam TULEN sentiasa diletakkan di KATOD (−); logam penyadur / logam TIDAK TULEN sentiasa diletakkan di ANOD (+)!§§Golden KSSM rule: Object to be plated / PURE metal is always at the CATHODE (−); plating metal / IMPURE metal is always at the ANODE (+)!"
+  },
+  {
+    id: "kssm-t5-s7c",
+    chapterId: "T5-B1",
+    spCode: "9.5.1 – 9.5.2",
+    subtopic: "Pengekstrakan Logam daripada Bijihnya: Elektrolisis, Relau Bagas & Termit§§Extraction of Metals from Ores: Electrolysis, Blast Furnace & Thermite",
+    objectives: [
+      "Menghubungkaitkan kedudukan logam dalam Siri Kereaktifan Logam dengan kaedah pengekstrakannya.§§Relate the position of a metal in the Reactivity Series to its extraction method.",
+      "Menerangkan pengekstrakan aluminium daripada bauksit secara elektrolisis dan pengekstrakan besi daripada hematit dalam relau bagas.§§Explain extraction of aluminium from bauxite via electrolysis and iron from haematite in a blast furnace.",
+      "Menulis persamaan tindak balas termit (penggunaan logam lebih reaktif sebagai agen penurunan).§§Write the equation for the thermite reaction (using a more reactive metal as reducing agent)."
+    ],
+    definition: "Kaedah pengekstrakan logam daripada bijihnya bergantung pada kedudukan logam dalam Siri Kereaktifan Logam: logam lebih reaktif daripada karbon (K, Na, Ca, Mg, Al) diekstrak melalui ELEKTROLISIS leburan bijih; logam kurang reaktif daripada karbon (Zn, Fe, Sn, Pb) diekstrak melalui PENURUNAN oleh karbon (kok) dalam relau bagas.§§The method of extracting a metal from its ore depends on its position in the Reactivity Series: metals more reactive than carbon (K–Al) are extracted by ELECTROLYSIS of molten ore; metals less reactive than carbon (Zn–Pb) are extracted by REDUCTION with carbon (coke) in a blast furnace.",
+    equation: "Elektrolisis Bauksit: Al³⁺ + 3e⁻ → Al (katod) | 2O²⁻ → O₂ + 4e⁻ (anod)   |   Termit: Fe₂O₃ + 2Al → 2Fe + Al₂O₃§§Bauxite Electrolysis: Al³⁺ + 3e⁻ → Al (cathode) | 2O²⁻ → O₂ + 4e⁻ (anode)   |   Thermite: Fe₂O₃ + 2Al → 2Fe + Al₂O₃",
+    tables: [
+      {
+        title: "Jadual: 3 Proses Pengekstrakan Logam Wajib KSSM (DSKP 9.5)§§Table: 3 Mandatory KSSM Metal Extraction Processes (DSKP 9.5)",
+        headers: ["Proses & Bijih Utama§§Process & Main Ore", "Bahan & Peranan Khas§§Materials & Special Roles", "Persamaan Kimia Utama§§Key Chemical Equations"],
+        rows: [
+          [
+            "1. Elektrolisis Aluminium (Bijih: Bauksit, Al₂O₃)§§1. Aluminium Electrolysis (Ore: Bauxite, Al₂O₃)",
+            "• Kriolit (Na₃AlF₆) ditambah untuk MERENDAHKAN takat lebur Al₂O₃ (daripada ~2000 °C kepada ~980 °C).\n• Anod karbon perlu diganti berkala kerana O₂ panas bertindak balas dengan anod karbon membentuk gas CO₂.§§• Cryolite (Na₃AlF₆) is added to LOWER the melting point of Al₂O₃ (~2000 °C → ~980 °C).\n• Carbon anodes must be replaced periodically as hot O₂ reacts with carbon anodes forming CO₂ gas.",
+            "Katod (−): Al³⁺ + 3e⁻ → Al\nAnod (+): 2O²⁻ → O₂ + 4e⁻\nHakisan anod: C + O₂ → CO₂"
+          ],
+          [
+            "2. Relau Bagas — Besi (Bijih: Hematit, Fe₂O₃)§§2. Blast Furnace — Iron (Ore: Haematite, Fe₂O₃)",
+            "• Kok (Karbon, C): Membakar hasilkan haba & agen penurunan (CO).\n• Batu kapur (CaCO₃): Terurai kepada CaO untuk menyingkirkan bendasing pasir (SiO₂) sebagai SANGA (CaSiO₃).§§• Coke (Carbon, C): Burns for heat & forms reducing agent (CO).\n• Limestone (CaCO₃): Decomposes to CaO to remove sand impurity (SiO₂) as SLAG (CaSiO₃).",
+            "Zon 1: C + O₂ → CO₂\nZon 2: CO₂ + C → 2CO\nZon 3: Fe₂O₃ + 3CO → 2Fe + 3CO₂ (atau 2Fe₂O₃ + 3C → 4Fe + 3CO₂)\nSanga: CaCO₃ → CaO + CO₂; CaO + SiO₂ → CaSiO₃"
+          ],
+          [
+            "3. Tindak Balas Termit (Kimpalan Rel Kereta Api)§§3. Thermite Reaction (Railway Welding)",
+            "Aluminium lebih reaktif daripada besi, maka serbuk Al menurunkan ferum(III) oksida secara sangat eksotermik menghasilkan besi lebur.§§Aluminium is more reactive than iron, so Al powder reduces iron(III) oxide very exothermically producing molten iron.",
+            "Fe₂O₃(p) + 2Al(p) → 2Fe(ce) + Al₂O₃(p)"
+          ]
+        ]
+      }
+    ],
+    workedExample: "Soalan Klon SPM: Mengapakah aluminium tidak boleh diekstrak daripada bauksit dengan memanaskannya bersama karbon (kok)?§§SPM Clone Question: Why cannot aluminium be extracted from bauxite by heating it with carbon (coke)?\n• Kerana aluminium terletak LEBIH ATAS daripada karbon dalam Siri Kereaktifan Logam (lebih reaktif daripada karbon). Karbon tidak dapat menyingkirkan oksigen daripada aluminium oksida, maka kaedah elektrolisis leburan wajib digunakan.§§• Because aluminium is ABOVE carbon in the Reactivity Series (more reactive than carbon). Carbon cannot remove oxygen from aluminium oxide, so electrolysis of molten ore must be used.",
+    spmTip: "Hafal 2 soalan klasik KSSM 9.5: (1) Fungsi KRIOLIT = merendahkan takat lebur Al₂O₃ (jimat tenaga); (2) Fungsi BATU KAPUR (CaCO₃) = menghasilkan CaO untuk bertindak balas dengan bendasing SiO₂ membentuk sanga (CaSiO₃)!§§Memorise 2 classic KSSM 9.5 questions: (1) CRYOLITE lowers the melting point of Al₂O₃; (2) LIMESTONE (CaCO₃) forms CaO to remove SiO₂ impurity as slag (CaSiO₃)!"
+  },
+  {
     id: "kssm-t5-s8",
     chapterId: "T5-B1",
     spCode: "T5 • Topik 8§§F5 • Topic 8",
@@ -438,6 +501,35 @@ window.KIMIA_NOTES_T5 = [
   },
 
   /* ===================== BAB 2 (10.0): SEBATIAN KARBON (Topik 9–13) ===================== */
+  {
+    id: "kssm-t5-s8b",
+    chapterId: "T5-B2",
+    spCode: "10.1.1 – 10.1.2",
+    subtopic: "Jenis Sebatian Karbon, Penyulingan Berperingkat Petroleum & Peretakan§§Types of Carbon Compounds, Fractional Distillation of Petroleum & Cracking",
+    objectives: [
+      "Membezakan sebatian organik dengan sebatian tak organik serta hidrokarbon dengan bukan hidrokarbon.§§Distinguish organic vs inorganic compounds and hydrocarbons vs non-hydrocarbons.",
+      "Menerangkan pengasingan petroleum melalui penyulingan berperingkat mengikut perbezaan takat didih.§§Explain separation of petroleum by fractional distillation based on boiling point differences.",
+      "Menerangkan proses peretakan (cracking) hidrokarbon rantai panjang dan menulis persamaannya.§§Explain cracking of long-chain hydrocarbons and write balanced cracking equations."
+    ],
+    definition: "Petroleum ialah campuran pelbagai hidrokarbon dengan saiz molekul dan takat didih berbeza yang diasingkan melalui PENYULINGAN BERPERINGKAT. PERETAKAN ialah proses pemecahan hidrokarbon berantai panjang kepada molekul hidrokarbon lebih kecil (alkana + alkena) menggunakan haba tinggi dan mangkin.§§Petroleum is a mixture of hydrocarbons with different molecular sizes and boiling points separated via FRACTIONAL DISTILLATION. CRACKING breaks long-chain hydrocarbons into smaller hydrocarbon molecules (alkane + alkene) using high heat and a catalyst.",
+    equation: "Peretakan (600 °C, Al₂O₃ / SiO₂):  C₁₀H₂₂ → C₈H₁₈ + C₂H₄   |   C₇H₁₆ → C₅H₁₂ + C₂H₄§§Cracking (600 °C, Al₂O₃ / SiO₂):  C₁₀H₂₂ → C₈H₁₈ + C₂H₄   |   C₇H₁₆ → C₅H₁₂ + C₂H₄",
+    tables: [
+      {
+        title: "Jadual: Pecahan Petroleum daripada Bahagian Atas ke Bawah Menara Penyulingan§§Table: Petroleum Fractions from Top to Bottom of the Fractionating Column",
+        headers: ["Pecahan (Atas → Bawah)§§Fraction (Top → Bottom)", "Julat Takat Didih & Saiz Rantai§§Boiling Point & Chain Size", "Kegunaan Utama§§Main Uses"],
+        rows: [
+          ["Gas petroleum (C₁–C₄)§§Petroleum gas", "< 40 °C (Rantai paling pendek, mudah meruap & terbakar)§§< 40 °C (Shortest chain, most volatile & flammable)", "Gas memasak (LPG)§§Cooking gas (LPG)"],
+          ["Petrol / Gasolin (C₅–C₉)", "40 – 75 °C", "Bahan api kereta & motosikal§§Fuel for cars & motorcycles"],
+          ["Nafta (C₆–C₁₀)§§Naphtha", "75 – 150 °C", "Bahan mentah industri petrokimia (plastik, pelarut)§§Feedstock for petrochemical industry (plastics, solvents)"],
+          ["Kerosin (C₁₀–C₁₆)§§Kerosene", "150 – 230 °C", "Bahan api pesawat jet & lampu minyak tanah§§Jet aircraft fuel & lamps"],
+          ["Minyak diesel (C₁₄–C₂₀)§§Diesel oil", "230 – 250 °C", "Bahan api lori, bas & enjin diesel§§Fuel for lorries, buses & diesel engines"],
+          ["Minyak pelincir, Minyak bahan api & Bitumen (>C₂₀)§§Lubricating oil, Fuel oil & Bitumen", "> 300 °C (Rantai paling panjang, sangat likat, sukar terbakar)§§> 300 °C (Longest chain, very viscous, hard to ignite)", "Pelincir enjin, bahan api kapal & menurap jalan raya (bitumen)§§Engine lubricants, ship fuel & road surfacing (bitumen)"]
+        ]
+      }
+    ],
+    workedExample: "Soalan Klon SPM: Mengapakah proses peretakan penting dalam industri petroleum?§§SPM Clone Question: Why is cracking important in the petroleum industry?\n1. Memenuhi permintaan tinggi bagi bahan api rantai pendek seperti petrol (gasolin).\n2. Menghasilkan alkena rantai pendek seperti etena (C₂H₄) dan propena (C₃H₆) sebagai bahan mentah membuat plastik/polimer.\n3. Menghasilkan gas hidrogen (H₂) bagi Proses Haber.§§1. Meets high demand for short-chain fuels like petrol.\n2. Produces short-chain alkenes like ethene and propene as raw materials for plastics/polymers.\n3. Produces hydrogen gas for the Haber Process.",
+    spmTip: "Ingat arah kondenser Liebig di makmal: AIR MASUK di bawah dan AIR KELUAR di atas! Untuk peretakan, semak jumlah atom C dan H sebelah kiri = sebelah kanan!§§Remember the lab Liebig condenser: WATER IN at the bottom, WATER OUT at the top! In cracking equations, verify total C and H atoms balance on both sides!"
+  },
   {
     id: "kssm-t5-s9",
     chapterId: "T5-B2",
@@ -908,6 +1000,33 @@ window.KIMIA_NOTES_T5 = [
     workedExample: "Contoh KSSM: 1.38 g etanol (Jisim molar = 46 g mol⁻¹) terbakar lengkap menaikkan suhu 200 cm³ air sebanyak 40 °C.§§KSSM Example: 1.38 g of ethanol (Molar mass = 46 g mol⁻¹) burns completely raising the temperature of 200 cm³ of water by 40 °C.\n• Langkah 1: n(C₂H₅OH) = 1.38 / 46 = 0.03 mol.§§• Step 1: n(C₂H₅OH) = 1.38 / 46 = 0.03 mol.\n• Langkah 2: Q = 200 × 4.2 × 40 = 33 600 J = 33.6 kJ.§§• Step 2: Q = 200 × 4.2 × 40 = 33 600 J = 33.6 kJ.\n• Langkah 3: ΔH = −33.6 / 0.03 = −1120 kJ mol⁻¹.§§• Step 3: ΔH = −33.6 / 0.03 = −1120 kJ mol⁻¹.",
     spmTip: "Dalam Q = mcθ bagi haba pembakaran, m ialah jisim AIR di dalam bekas kuprum (bukan jisim alkohol!). Jisim alkohol yang terbakar hanya digunakan untuk mencari bilangan mol, n.§§In Q = mcθ for heat of combustion, m is the mass of WATER in the copper can (not the mass of alcohol!). The mass of alcohol burnt is only used to find the number of moles, n."
   },
+  {
+    id: "kssm-t5-s19b",
+    chapterId: "T5-B3",
+    spCode: "11.3.1 – 11.3.2",
+    subtopic: "Aplikasi Tindak Balas Eksotermik/Endotermik (Pek Panas & Sejuk) serta Nilai Bahan Api§§Applications of Exo/Endothermic Reactions (Hot/Cold Packs) & Fuel Value",
+    objectives: [
+      "Menyatakan contoh aplikasi tindak balas eksotermik (pek panas) dan endotermik (pek sejuk) dalam kehidupan harian.§§State daily life applications of exothermic (hot packs) and endothermic (cold packs) reactions.",
+      "Menyatakan maksud nilai bahan api (kJ g⁻¹), menghitung nilai bahan api dan memilih bahan api terbaik.§§State the meaning of fuel value (kJ g⁻¹), calculate fuel values and justify the best fuel choice."
+    ],
+    definition: "Nilai bahan api ialah kuantiti tenaga haba yang dibebaskan apabila 1 GRAM bahan api dibakar dengan lengkap dalam oksigen berlebihan (unit: kJ g⁻¹). Pek panas menggunakan tindak balas eksotermik untuk melegakan kekejangan otot, manakala pek sejuk menggunakan tindak balas endotermik untuk meredakan bengkak/demam.§§Fuel value is the amount of heat energy released when 1 GRAM of fuel is completely burnt in excess oxygen (unit: kJ g⁻¹). Hot packs use exothermic reactions to soothe muscle cramps, while cold packs use endothermic reactions to reduce swelling/fever.",
+    equation: "Nilai Bahan Api (kJ g⁻¹) = Haba Pembakaran (kJ mol⁻¹) ÷ Jisim Molar Bahan Api (g mol⁻¹)§§Fuel Value (kJ g⁻¹) = Heat of Combustion (kJ mol⁻¹) ÷ Molar Mass of Fuel (g mol⁻¹)",
+    tables: [
+      {
+        title: "Jadual: Pek Panas vs Pek Sejuk & Perbandingan Nilai Bahan Api (DSKP 11.3)§§Table: Hot Packs vs Cold Packs & Fuel Value Comparison (DSKP 11.3)",
+        headers: ["Aplikasi / Bahan Api§§Application / Fuel", "Bahan Kimia & Prinsip Sains§§Chemicals & Scientific Principle", "Kelebihan / Nilai Bahan Api§§Advantage / Fuel Value"],
+        rows: [
+          ["Pek Panas (Eksotermik)§§Hot Pack (Exothermic)", "Pelarutan CaCl₂ kontang / MgSO₄ kontang dalam air, atau pengoksidaan serbuk besi di udara§§Dissolving anhydrous CaCl₂ / MgSO₄ in water, or iron powder oxidation", "Membebaskan haba → suhu meningkat (melegakan lenguh otot & memanaskan makanan segera)§§Releases heat → temperature rises (relieves muscle pain & heats ready-to-eat meals)"],
+          ["Pek Sejuk (Endotermik)§§Cold Pack (Endothermic)", "Pelarutan ammonium nitrat (NH₄NO₃) atau ammonium klorida (NH₄Cl) dalam air§§Dissolving ammonium nitrate (NH₄NO₃) or ammonium chloride (NH₄Cl) in water", "Menyerap haba daripada persekitaran → suhu menurun (merawat kecederaan sukan & demam panas)§§Absorbs heat from surroundings → temperature drops (treats sports injuries & high fever)"],
+          ["Gas Hidrogen (H₂, JMR = 2)§§Hydrogen Gas (H₂, RMM = 2)", "ΔH = −286 kJ mol⁻¹ → 286 ÷ 2 = 143 kJ g⁻¹", "Nilai bahan api TERTINGGI & mesra alam (hasil pembakaran hanya air, H₂O), namun kos penyimpanan tinggi§§HIGHEST fuel value & eco-friendly (burns to water only), though storage cost is high"],
+          ["Etanol (C₂H₅OH, JMR = 46)§§Ethanol (C₂H₅OH, RMM = 46)", "ΔH = −1376 kJ mol⁻¹ → 1376 ÷ 46 = 29.9 kJ g⁻¹", "Boleh diperbaharui (penapaian biojisim), pembakaran bersih tanpa jelaga§§Renewable (biomass fermentation), clean soot-free combustion"],
+          ["Petrol / Oktana (C₈H₁₈, JMR = 114)", "ΔH ≈ −5470 kJ mol⁻¹ → ≈ 48 kJ g⁻¹", "Nilai bahan api tinggi dan mudah didapati, tetapi sumber tidak boleh diperbaharui & membebaskan CO₂§§High fuel value and readily available, but non-renewable & emits CO₂"]
+        ]
+      }
+    ],
+    workedExample: "Soalan Klon SPM: Haba pembakaran metanol (CH₃OH, JMR=32) ialah −728 kJ mol⁻¹ dan butanol (C₄H₉OH, JMR=74) ialah −2670 kJ mol⁻¹. Hitung nilai bahan api kedua-duanya dan pilih bahan api lebih baik.§§SPM Clone Question: Heats of combustion of methanol (RMM=32) = −728 kJ mol⁻¹ and butanol (RMM=74) = −2670 kJ mol⁻¹. Calculate fuel values and choose the better fuel.\n• Metanol = 728 / 32 = 22.8 kJ g⁻¹; Butanol = 2670 / 74 = 36.1 kJ g⁻¹.\n• Butanol lebih baik kerana mempunyai nilai bahan api lebih tinggi (membebaskan lebih banyak tenaga haba per gram bahan api yang dibakar).§§• Methanol = 22.8 kJ g⁻¹; Butanol = 36.1 kJ g⁻¹. Butanol is better as it releases more heat energy per gram burnt.",
+    spmTip: "Hati-hati dengan UNIT! Haba pembakaran = kJ mol⁻¹ (bertanda negatif '−'); Nilai bahan api = kJ g⁻¹ (nilai positif tanpa tanda negatif)! 4 kriteria pemilihan bahan api: nilai bahan api, kos, kesediaan sumber dan kesan alam sekitar!§§Watch the UNITS! Heat of combustion = kJ mol⁻¹ (with '−' sign); Fuel value = kJ g⁻¹ (positive value)! 4 fuel selection criteria: fuel value, cost, availability & environmental impact!"
+  },
 
   /* ===================== BAB 4 (12.0): POLIMER (Topik 20–22) ===================== */
   {
@@ -1072,8 +1191,63 @@ window.KIMIA_NOTES_T5 = [
     workedExample: "Soalan KSSM: Mengapa getah tervulkan sesuai membuat tayar kereta, tapak kasut sukan dan hos getah?§§KSSM Question: Why is vulcanised rubber suitable for making car tyres, sports shoe soles and rubber hoses?\n• Lebih kenyal (kembali ke bentuk asal), lebih keras & kuat, tahan haba tinggi akibat geseran, serta tahan pengoksidaan di udara kerana kehadiran rangkai silang sulfur mengurangkan bilangan ikatan ganda dua C=C.§§• More elastic (returns to original shape), harder & stronger, resists high heat from friction, and resists oxidation in air because the presence of sulphur cross-links reduces the number of C=C double bonds.",
     spmTip: "Eksperimen jalur getah A & B dengan pemberat: Jalur yang LEBIH PENDEK (kembali hampir panjang asal) selepas pemberat dilepaskan ialah GETAH TERVULKAN!§§Rubber strips A & B with weights experiment: The SHORTER strip (returning close to original length) after removing the weight is VULCANISED RUBBER!"
   },
+  {
+    id: "kssm-t5-s22b",
+    chapterId: "T5-B4",
+    spCode: "12.3.1 – 12.3.2",
+    subtopic: "Getah Sintetik (5 Jenis, Ciri & Kegunaan) serta Kelestarian Pengurusan Polimer§§Synthetic Rubber (5 Types, Properties & Uses) & Sustainable Polymer Management",
+    objectives: [
+      "Menerangkan maksud getah sintetik dan ciri-cirinya berbanding getah asli.§§Explain the meaning of synthetic rubber and its properties compared to natural rubber.",
+      "Menyatakan ciri khas dan kegunaan 5 jenis getah sintetik utama (Neoprena, SBR, Silikon, Tiokol, Getah Nitril).§§State special properties and uses of 5 main synthetic rubbers (Neoprene, SBR, Silicone, Thiokol, Nitrile).",
+      "Mewajarkan langkah pengurusan sisa getah dan plastik secara lestari.§§Justify sustainable waste management practices for rubber and plastics."
+    ],
+    definition: "Getah sintetik ialah bahan elastik atau polimer elastomer buatan manusia yang dihasilkan daripada produk sampingan petroleum. Secara umumnya getah sintetik lebih tahan haba, tahan pengoksidaan, tahan pelarut organik serta bahan kimia, keras dan penebat haba yang baik.§§Synthetic rubber is a man-made elastic elastomer polymer produced from petroleum by-products. Generally, synthetic rubbers are harder, more resistant to heat, oxidation, organic solvents and chemicals, and good heat insulators.",
+    equation: "5 Getah Sintetik Wajib KSSM: Neoprena (CR) | SBR | Getah Silikon | Tiokol | Getah Nitril (NBR)§§5 Mandatory KSSM Synthetic Rubbers: Neoprene (CR) | SBR | Silicone Rubber | Thiokol | Nitrile Rubber (NBR)",
+    tables: [
+      {
+        title: "Jadual: 5 Jenis Getah Sintetik, Ciri Istimewa & Kegunaan (DSKP 12.3)§§Table: 5 Types of Synthetic Rubber, Special Properties & Uses (DSKP 12.3)",
+        headers: ["Jenis Getah Sintetik§§Type of Synthetic Rubber", "Ciri-ciri Istimewa§§Special Characteristics", "Kegunaan Utama§§Main Uses"],
+        rows: [
+          ["Neoprena (Polikloroprena)§§Neoprene (Polychloroprene)", "Tahan haba yang tinggi, tahan pengoksidaan, tidak mudah terbakar§§High heat resistance, oxidation-resistant, flame-resistant", "Tali sawat penghantar, hos petrol, sarung tangan industri, pakaian selam§§Conveyor belts, petrol hoses, industrial gloves, wetsuits"],
+          ["SBR (Getah Stirena-Butadiena)§§SBR (Styrene-Butadiene Rubber)", "Tahan lelasan (geseran), tahan haba yang tinggi§§Abrasion-resistant, high heat resistance", "Tayar kenderaan, tapak kasut§§Vehicle tyres, shoe soles"],
+          ["Getah Silikon§§Silicone Rubber", "Tahan suhu sangat tinggi & sangat rendah, lengai secara kimia§§Resists very high & very low temperatures, chemically inert", "Implan perubatan, peralatan memasak, komponen automotif, bahan kedap (sealant)§§Medical implants, cookware, automotive components, sealants"],
+          ["Tiokol§§Thiokol", "Sangat tahan terhadap minyak dan pelarut organik§§Highly resistant to oils and organic solvents", "Bahan kedap (sealant) & pelapik tangki bahan api§§Sealants & fuel tank linings"],
+          ["Getah Nitril (NBR)§§Nitrile Rubber (NBR)", "Tahan terhadap minyak dan pelarut organik, tidak menyebabkan alahan lateks§§Resistant to oils and organic solvents, non-allergenic", "Sarung tangan perubatan & makmal, hos minyak§§Medical & lab gloves, oil hoses"]
+        ]
+      }
+    ],
+    workedExample: "Soalan Klon SPM: Mengapakah getah nitril dan neoprena lebih sesuai daripada getah asli untuk membuat sarung tangan makmal dan hos petrol?§§SPM Clone Question: Why are nitrile rubber and neoprene more suitable than natural rubber for lab gloves and petrol hoses?\n• Getah asli mudah membengkak/rosak apabila bersentuhan dengan minyak dan pelarut organik serta mudah teroksida. Getah nitril dan neoprena tahan terhadap minyak, pelarut organik, bahan kimia dan haba tinggi.§§• Natural rubber swells/degrades in oils and organic solvents and oxidises easily. Nitrile rubber and neoprene resist oils, organic solvents, chemicals and high heat.",
+    spmTip: "Hafal pasangan kata kunci: SBR = Tayar (tahan lelasan); Silikon = Implan perubatan & suhu melampau; Nitril = Sarung tangan tahan minyak/pelarut; Neoprena = Tali sawat/hos petrol tahan api; Tiokol = Bahan kedap tahan minyak!§§Memorise the matches: SBR = Tyres (abrasion); Silicone = Medical implants/extreme temp; Nitrile = Oil-resistant gloves; Neoprene = Belts/flame-resistant; Thiokol = Oil-resistant sealants!"
+  },
 
   /* ===================== BAB 5 (13.0): KIMIA KONSUMER & INDUSTRI (Topik 23–24) ===================== */
+  {
+    id: "kssm-t5-s22c",
+    chapterId: "T5-B5",
+    spCode: "13.1.1 – 13.1.3",
+    subtopic: "Minyak dan Lemak: Lemak Tepu vs Tak Tepu & Penghidrogenan kepada Marjerin§§Oils and Fats: Saturated vs Unsaturated Fats & Hydrogenation to Margarine",
+    objectives: [
+      "Membanding dan membezakan minyak dan lemak dari segi sumber, keadaan fizik, takat lebur dan kandungan asid lemak.§§Compare and contrast oils and fats by source, physical state, melting point and fatty acid content.",
+      "Menerangkan proses penukaran lemak tak tepu kepada lemak tepu melalui penghidrogenan (pembuatan marjerin).§§Explain conversion of unsaturated fats to saturated fats via hydrogenation (margarine production).",
+      "Mewajarkan penggunaan minyak dan lemak dalam kehidupan harian dan industri.§§Justify the uses of oils and fats in daily life and industry."
+    ],
+    definition: "Minyak dan lemak ialah ester semula jadi (trigliserida) yang terbentuk daripada tindak balas pengesteran antara asid lemak (asid karboksilik berantai panjang) dengan gliserol (alkohol dengan 3 kumpulan −OH).§§Oils and fats are natural esters (triglycerides) formed from esterification between fatty acids (long-chain carboxylic acids) and glycerol (an alcohol with 3 −OH groups).",
+    equation: "Penghidrogenan Minyak:  Lemak tak tepu (C=C, cecair) + H₂  ──(Mangkin Ni, 180 °C)──▶  Lemak tepu (C−C, marjerin pepejal)§§Hydrogenation of Oil:  Unsaturated fat (C=C, liquid) + H₂  ──(Ni catalyst, 180 °C)──▶  Saturated fat (C−C, solid margarine)",
+    tables: [
+      {
+        title: "Jadual: Perbandingan Minyak vs Lemak (DSKP 13.1.1)§§Table: Comparison of Oils vs Fats (DSKP 13.1.1)",
+        headers: ["Aspek§§Aspect", "Minyak (cth: Minyak Sawit, Minyak Zaitun)§§Oil (e.g. Palm Oil, Olive Oil)", "Lemak (cth: Mentega, Lemak Haiwan)§§Fat (e.g. Butter, Animal Fat)"],
+        rows: [
+          ["Sumber§§Source", "Tumbuhan§§Plants", "Haiwan§§Animals"],
+          ["Keadaan Fizik pada Suhu Bilik§§Physical State at Room Temp", "Cecair§§Liquid", "Pepejal§§Solid"],
+          ["Takat Lebur§§Melting Point", "Rendah§§Low", "Tinggi§§High"],
+          ["Kandungan Asid Lemak§§Fatty Acid Content", "Peratus asid lemak TAK TEPU lebih tinggi (ada ikatan ganda dua C=C)§§Higher % of UNSATURATED fatty acids (contains C=C double bonds)", "Peratus asid lemak TEPU lebih tinggi (ikatan tunggal C−C sahaja)§§Higher % of SATURATED fatty acids (C−C single bonds only)"]
+        ]
+      }
+    ],
+    workedExample: "Soalan Klon SPM: Terangkan bagaimana minyak kelapa sawit cecair ditukarkan kepada marjerin pepejal di kilang makanan.§§SPM Clone Question: Explain how liquid palm oil is converted into solid margarine in a food factory.\n• Gas hidrogen (H₂) dialirkan melalui minyak sawit panas pada suhu 180 °C dengan kehadiran mangkin nikel (Ni) melalui proses PENGHIDROGENAN.\n• Ikatan ganda dua C=C terbuka dan atom hidrogen ditambah merentasi rantai karbon membentuk lemak tepu (ikatan tunggal C−C), meningkatkan jisim molekul dan takat lebur sehingga menjadi marjerin pepejal.§§• Hydrogen gas is passed through hot palm oil at 180 °C with a nickel (Ni) catalyst via HYDROGENATION.\n• C=C double bonds open and hydrogen atoms add across the carbon chain forming saturated fat (C−C single bonds), raising molecular mass and melting point to form solid margarine.",
+    spmTip: "Selain makanan, minyak dan lemak juga digunakan untuk membuat SABUN (saponifikasi), BIODIESEL (bahan api hijau) dan makanan haiwan ternakan!§§Besides food, oils and fats are also used to make SOAP (saponification), BIODIESEL (green fuel) and animal feed!"
+  },
   {
     id: "kssm-t5-s23",
     chapterId: "T5-B5",
@@ -1238,5 +1412,88 @@ window.KIMIA_NOTES_T5 = [
     ],
     workedExample: "Soalan KSSM: Mengapakah pesakit radang paru-paru wajib menghabiskan kesemua antibiotik walaupun telah berasa sihat?§§KSSM Question: Why must a pneumonia patient finish the entire course of antibiotics even after feeling better?\n• Untuk memastikan SEMUA bakteria dibunuh sepenuhnya.§§• To ensure ALL bacteria are completely killed.\n• Jika tidak dihabiskan, bakteria yang masih hidup akan menjadi IMUN (rintang) terhadap antibiotik tersebut dan penyakit akan berulang semula (memerlukan dos lebih kuat).§§• If not completed, the surviving bacteria will become IMMUNE (resistant) to the antibiotic and the illness will recur (requiring a stronger dose).",
     spmTip: "Hafal perbezaan 3 Antimikrob: Antibiotik (makan/suntik lawan bakteria), Antiseptik (sapu pada KULIT luka — jangan dimakan), Disinfektan (objek BUKAN HIDUP seperti lantai/longkang)!§§Memorise the difference between the 3 Antimicrobials: Antibiotics (taken orally/injected to fight bacteria), Antiseptics (applied on SKIN wounds — do not ingest), Disinfectants (NON-LIVING objects such as floors/drains)!"
+  },
+  {
+    id: "kssm-t5-s24b",
+    chapterId: "T5-B5",
+    spCode: "13.4.3",
+    subtopic: "Bahan Kosmetik: 3 Jenis Kosmetik, Bahan Asas & Bahan Kimia Terlarang§§Cosmetics: 3 Types of Cosmetics, Basic Ingredients & Banned Chemicals",
+    objectives: [
+      "Menyatakan maksud kosmetik serta mengelaskan 3 jenis kosmetik (rias, perawatan, pewangi).§§State the meaning of cosmetics and classify the 3 types (make-up, treatment, fragrance).",
+      "Menerangkan fungsi bahan asas dalam kosmetik serta kesan sampingan bahan kimia terlarang.§§Explain the functions of basic cosmetic ingredients and side effects of banned chemicals."
+    ],
+    definition: "Kosmetik ialah bahan atau produk yang digunakan secara luaran pada bahagian tubuh badan manusia untuk membersih, melindungi atau meningkatkan penampilan seseorang.§§Cosmetics are materials or products used externally on the human body to cleanse, protect or enhance personal appearance.",
+    equation: "3 Jenis Kosmetik: Kosmetik Rias (Make-up) | Kosmetik Perawatan (Treatment) | Pewangi (Fragrance)§§3 Types of Cosmetics: Make-up Cosmetics | Treatment Cosmetics | Fragrances",
+    tables: [
+      {
+        title: "Jadual 1: 7 Bahan Asas Kosmetik & Fungsinya§§Table 1: 7 Basic Cosmetic Ingredients & Their Functions",
+        headers: ["Bahan Asas§§Basic Ingredient", "Fungsi Utama§§Main Function", "Contoh§§Examples"],
+        rows: [
+          ["Air§§Water", "Pelarut dalam proses penghasilan kosmetik§§Solvent in cosmetic manufacturing", "Air suling / Air ternyahion§§Distilled / Deionised water"],
+          ["Pengemulsi§§Emulsifier", "Membentuk campuran homogen (sekata) antara air dengan minyak§§Forms homogeneous mixture between water and oil", "Lesitin, asid stearik§§Lecithin, stearic acid"],
+          ["Pemekat§§Thickener", "Memekatkan produk kosmetik supaya mudah disapu§§Thickens cosmetic product for smooth application", "Gliserin, gam xantan§§Glycerin, xanthan gum"],
+          ["Pelembap§§Moisturiser", "Mengekalkan kelembapan kulit§§Retains skin moisture", "Gliserin, natrium laktat§§Glycerin, sodium lactate"],
+          ["Pewarna, Pewangi & Pengawet§§Dye, Fragrance & Preservative", "Memberi warna menarik, bau harum serta menghalang pertumbuhan bakteria/kulat§§Adds colour, pleasant scent and prevents microbial spoilage", "Ferum(III) oksida (pewarna), minyak pati (pewangi), paraben (pengawet)§§Iron(III) oxide, essential oils, parabens"]
+        ]
+      },
+      {
+        title: "Jadual 2: 4 Bahan Kimia Terlarang dalam Kosmetik Haram & Kesan Sampingan§§Table 2: 4 Banned Chemicals in Illegal Cosmetics & Side Effects",
+        headers: ["Bahan Kimia Terlarang§§Banned Chemical", "Kesan Sampingan Berbahaya§§Harmful Side Effects"],
+        rows: [
+          ["Merkuri (Raksa)§§Mercury", "Merengsa kulit; merosakkan buah pinggang dan sistem saraf jika diserap ke dalam aliran darah.§§Skin irritation; damages kidneys and nervous system if absorbed into bloodstream."],
+          ["Hidrokuinon§§Hydroquinone", "Kulit menjadi hipersensitif, pengurangan pigmentasi (hilang perlindungan UV) & meningkatkan risiko kanser kulit.§§Hypersensitive skin, loss of UV-protective pigmentation & higher risk of skin cancer."],
+          ["Betametason valerat§§Betamethasone valerate", "Kerengsaan kulit dan perubahan pigmentasi kulit.§§Skin irritation and changes in skin pigmentation."],
+          ["Tretinoin", "Kulit menjadi kemerahan, pedih dan mengelupas.§§Skin redness, stinging and peeling."]
+        ]
+      }
+    ],
+    workedExample: "Soalan Klon SPM: Nyatakan dua kelebihan kosmetik buatan sendiri (cth: skrub beras/madu) berbanding kosmetik komersial yang tidak berdaftar.§§SPM Clone Question: State two advantages of homemade cosmetics over unregistered commercial cosmetics.\n• Mudah dihasilkan menggunakan bahan semula jadi, kos lebih murah dan bebas daripada bahan kimia terlarang/toksik seperti merkuri dan hidrokuinon.§§• Easily made from natural ingredients, lower cost and free from banned toxic chemicals like mercury and hydroquinone.",
+    spmTip: "Sentiasa semak nombor notifikasi 'NOT' daripada NPRA (Kementerian Kesihatan Malaysia) sebelum membeli produk kosmetik! Hafal kesan MERKURI = rosak buah pinggang & sistem saraf!§§Always check NPRA 'NOT' registration numbers! Memorise MERCURY = kidney & nervous system damage!"
+  },
+  {
+    id: "kssm-t5-s24c",
+    chapterId: "T5-B5",
+    spCode: "13.5.1 – 13.6.2",
+    subtopic: "Aplikasi Nanoteknologi (Grafen) & Teknologi Hijau dalam Pengurusan Sisa Industri§§Applications of Nanotechnology (Graphene) & Green Technology in Waste Management",
+    objectives: [
+      "Menerangkan maksud nanosains, nanoteknologi (1–100 nm) serta sifat dan kegunaan grafen.§§Explain nanoscience, nanotechnology (1–100 nm) and the properties and uses of graphene.",
+      "Menerangkan maksud teknologi hijau serta peranan elektro-penggumpalan dalam rawatan air sisa dan air larut resap.§§Explain green technology and the role of electrocoagulation in treating wastewater and landfill leachate."
+    ],
+    definition: "Nanosains ialah kajian pengolahan bahan pada skala nano (1 nm hingga 100 nm; 1 nm = 10⁻⁹ m). Nanoteknologi ialah pembangunan bahan atau peranti dengan memanfaatkan ciri-ciri zarah nano. Teknologi hijau ialah pembangunan dan aplikasi produk, peralatan serta sistem untuk memelihara alam sekitar dan meminimumkan kesan negatif aktiviti manusia.§§Nanoscience is the study of processing substances at the nanoscale (1–100 nm; 1 nm = 10⁻⁹ m). Nanotechnology develops materials/devices utilising nanoparticle properties. Green technology develops products, equipment and systems to conserve the environment and minimise negative human impact.",
+    equation: "1 nanometer (nm) = 10⁻⁹ m   |   Elektro-penggumpalan (Katod): Cu²⁺ + 2e⁻ → Cu / Pengumpulan flok (enap cemar)§§1 nanometre (nm) = 10⁻⁹ m   |   Electrocoagulation (Cathode): Cu²⁺ + 2e⁻ → Cu / Floc (sludge) separation",
+    mindMap: {
+      type: "tree",
+      title: "Peta Minda: Grafen (Nanoteknologi) & Teknologi Hijau KSSM§§Mind Map: Graphene (Nanotechnology) & KSSM Green Technology",
+      root: "Kimia Masa Depan (DSKP 13.5 & 13.6)§§Future Chemistry (DSKP 13.5 & 13.6)",
+      branches: [
+        {
+          label: "1. Grafen (Alotrop Karbon 2D Heksagon)§§1. Graphene (2D Hexagonal Carbon Allotrope)",
+          color: "blue",
+          items: [
+            "Sifat fizik: Sangat kuat & keras (lebih kuat daripada keluli), lut sinar, konduktor haba & elektrik yang sangat baik, kenyal, tidak telap, rintangan elektrik sangat rendah§§Physical properties: Extremely strong & hard, transparent, superb heat & electrical conductor, elastic, impermeable, very low electrical resistance",
+            "Kegunaan: Skrin sentuh fleksibel, sensor, bateri berkapasiti tinggi & pengecasan pantas, sel suria, membran penulenan air laut (nyahgaram), bahan komposit ringan§§Uses: Flexible touchscreens, sensors, high-capacity fast-charging batteries, solar cells, seawater desalination membranes, lightweight composites"
+          ]
+        },
+        {
+          label: "2. Aplikasi Nanopartikel Lain§§2. Other Nanoparticle Applications",
+          color: "lime",
+          items: [
+            "Nanopartikel TiO₂ & ZnO: Krim pelindung matahari (menyerap sinar UV tanpa meninggalkan kesan putih)§§TiO₂ & ZnO nanoparticles: Sunscreen (absorbs UV rays without white residue)",
+            "Nanopartikel argentum (Ag): Fabrik antibakteria & penapis air (membunuh bakteria)§§Silver (Ag) nanoparticles: Antibacterial fabrics & water filters",
+            "Semikonduktor nano & nanokapsul: Penghantaran ubat bersasar dalam bidang perubatan§§Nano-semiconductors & nanocapsules: Targeted drug delivery in medicine"
+          ]
+        },
+        {
+          label: "3. Teknologi Hijau: Sisa Pepejal & Air Sisa§§3. Green Technology: Solid Waste & Wastewater",
+          color: "emerald",
+          items: [
+            "Pengurusan sisa pepejal: Amalan 5R, pengkomposan sisa organik (baja kompos), penunuan terma/pirolisis, penangkapan gas metana tapak pelupusan untuk jana elektrik§§Solid waste: 5R practices, composting organic waste, pyrolysis, landfill methane capture for electricity",
+            "Rawatan air sisa & air larut resap tapak pelupusan: Kaedah ELEKTRO-PENGGUMPALAN (electrocoagulation) menggunakan elektrod karbon/logam — bahan cemar menggumpal membentuk flok/enap cemar yang dituras; enap cemar dijadikan baja & air terawat diguna untuk pengairan§§Wastewater & landfill leachate treatment: ELECTROCOAGULATION using carbon/metal electrodes — pollutants coagulate into removable floc/sludge; sludge becomes fertiliser & treated water is reused for irrigation"
+          ]
+        }
+      ]
+    },
+    workedExample: "Soalan Klon SPM: Mengapakah grafen sesuai digunakan dalam bateri kenderaan elektrik dan skrin sentuh telefon pintar?§§SPM Clone Question: Why is graphene suitable for electric vehicle batteries and smartphone touchscreens?\n• Grafen mempunyai kekonduksian elektrik sangat tinggi dan rintangan elektrik sangat rendah (pengecasan pantas & tahan lama), selain bersifat lut sinar, sangat nipis, kuat dan fleksibel untuk skrin sentuh.§§• Graphene has very high electrical conductivity and ultra-low resistance (fast charging), while being transparent, ultra-thin, strong and flexible for touchscreens.",
+    spmTip: "Hafal istilah DLP rasmi: 'Elektro-penggumpalan' = 'Electrocoagulation' (bukan electro-welding!). Sifat grafen terhasil daripada ikatan kovalen kuat dalam helaian heksagon setebal 1 atom karbon!§§Memorise official DLP term: 'Electrocoagulation' (never electro-welding!). Graphene's properties arise from strong covalent bonds in a 1-atom-thick hexagonal sheet!"
   }
 ];

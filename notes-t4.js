@@ -170,6 +170,42 @@ window.KIMIA_NOTES_T4 = [
     spmTip: "Pemanasan naftalena wajib menggunakan KUKUS AIR kerana takat lebur naftalena (80 °C) lebih rendah daripada takat didih air (100 °C), mengelakkan pemanasan terus yang mudah terbakar dan memastikan pemanasan sekata.§§Heating of naphthalene must use a WATER BATH because the melting point of naphthalene (80 °C) is lower than the boiling point of water (100 °C), avoiding direct heating of flammable vapour and ensuring uniform heating."
   },
   {
+    id: "kssm-t4-s1b",
+    chapterId: "T4-B2",
+    spCode: "2.2.1 – 2.2.3",
+    subtopic: "Perkembangan Model Atom & Zarah Subatom§§Development of the Atomic Model & Subatomic Particles",
+    objectives: [
+      "Menyatakan 3 zarah subatom (proton, neutron, elektron) berserta jisim relatif dan cas relatifnya.§§State the 3 subatomic particles (proton, neutron, electron) along with their relative masses and relative charges.",
+      "Membuat urutan perkembangan model atom daripada Dalton, Thomson, Rutherford, Bohr hingga Chadwick.§§Sequence the development of atomic models from Dalton, Thomson, Rutherford, Bohr to Chadwick."
+    ],
+    definition: "Atom terdiri daripada tiga jenis zarah subatom: proton dan neutron berada di dalam nukleus di pusat atom, manakala elektron bergerak mengelilingi nukleus dalam petala-petala elektron. Model atom berkembang secara berperingkat melalui penemuan lima orang saintis utama.§§An atom consists of three subatomic particles: protons and neutrons reside in the nucleus at the centre of the atom, while electrons move around the nucleus in electron shells. The atomic model developed progressively through discoveries by five key scientists.",
+    equation: "Urutan Model Atom: Dalton (1808) → Thomson (1897) → Rutherford (1911) → Bohr (1913) → Chadwick (1932)§§Atomic Model Sequence: Dalton (1808) → Thomson (1897) → Rutherford (1911) → Bohr (1913) → Chadwick (1932)",
+    tables: [
+      {
+        title: "Jadual 1: Perbandingan 3 Zarah Subatom§§Table 1: Comparison of 3 Subatomic Particles",
+        headers: ["Zarah Subatom§§Subatomic Particle", "Simbol§§Symbol", "Cas Relatif§§Relative Charge", "Jisim Relatif§§Relative Mass", "Kedudukan dalam Atom§§Position in Atom"],
+        rows: [
+          ["Proton", "p", "+1", "1", "Di dalam nukleus§§Inside the nucleus"],
+          ["Neutron", "n", "0 (Neutral)", "1", "Di dalam nukleus§§Inside the nucleus"],
+          ["Elektron§§Electron", "e", "−1", "1 / 1840 (≈ 0)", "Mengelilingi nukleus dalam petala§§Orbiting nucleus in shells"]
+        ]
+      },
+      {
+        title: "Jadual 2: Urutan 5 Model Struktur Atom (DSKP 2.2.3)§§Table 2: Sequence of 5 Atomic Structure Models (DSKP 2.2.3)",
+        headers: ["Saintis & Tahun§§Scientist & Year", "Penemuan Utama & Ciri Model Atom§§Key Discovery & Atomic Model Features"],
+        rows: [
+          ["John Dalton (1808)", "Atom ialah sfera kecil yang keras dan tidak boleh dibahagi lagi; atom bagi unsur yang sama adalah serupa.§§Atoms are tiny, indivisible solid spheres; atoms of the same element are identical."],
+          ["J. J. Thomson (1897)", "Menemui elektron (bercas negatif). Model 'Puding Plum': sfera bercas positif dengan elektron tertanam di dalamnya.§§Discovered electrons (negatively charged). 'Plum Pudding' model: positively charged sphere with electrons embedded inside."],
+          ["Ernest Rutherford (1911)", "Menemui nukleus (pusat kecil bercas positif mengandungi proton) melalui eksperimen kerajang emas; elektron bergerak di luar nukleus.§§Discovered the nucleus (tiny positively charged centre containing protons) via gold foil experiment; electrons move outside the nucleus."],
+          ["Niels Bohr (1913)", "Mencadangkan elektron bergerak mengelilingi nukleus dalam petala-petala tertentu (orbit) yang tetap.§§Proposed that electrons orbit the nucleus in specific fixed electron shells."],
+          ["James Chadwick (1932)", "Menemui neutron (zarah neutral tanpa cas) di dalam nukleus yang menyumbang hampir separuh jisim atom.§§Discovered neutrons (neutral particles with no charge) inside the nucleus contributing roughly half the atomic mass."]
+        ]
+      }
+    ],
+    workedExample: "Soalan Klon SPM: Mengapakah kebanyakan jisim atom tertumpu di dalam nukleus?§§SPM Clone Question: Why is most of the mass of an atom concentrated in the nucleus?\n• Kerana nukleus mengandungi proton (jisim relatif 1) dan neutron (jisim relatif 1), manakala elektron di luar nukleus mempunyai jisim relatif yang sangat kecil (1/1840) dan boleh diabaikan.§§• Because the nucleus contains protons (relative mass 1) and neutrons (relative mass 1), whereas electrons outside the nucleus have a negligible relative mass (1/1840).",
+    spmTip: "Hafal akronim urutan 5 saintis: D-T-R-B-C ('Dapat Terus Skor Bintang Cemerlang' → Dalton, Thomson, Rutherford, Bohr, Chadwick) dan penemuan masing-masing: Elektron (Thomson) → Nukleus/Proton (Rutherford) → Petala (Bohr) → Neutron (Chadwick)!§§Memorise the 5-scientist order D-T-R-B-C: Dalton → Thomson (electron) → Rutherford (nucleus/proton) → Bohr (shells) → Chadwick (neutron)!"
+  },
+  {
     id: "kssm-t4-s2",
     chapterId: "T4-B2",
     spCode: "T4 • Topik 2§§F4 • Topic 2",
@@ -706,6 +742,107 @@ window.KIMIA_NOTES_T4 = [
     spmTip: "Elakkan kesilapan maut! Untuk ikatan kovalen, JANGAN lukis kurungan `[ ]` atau cas ion, dan JANGAN guna perkataan 'menderma/menerima' — guna perkataan 'menyumbang dan berkongsi elektron'!§§Avoid fatal mistakes! For covalent bonds, DO NOT draw brackets `[ ]` or ion charges, and DO NOT use 'donate/accept' — use 'contribute and share electrons'!"
   },
   {
+    id: "kssm-t4-s12b",
+    chapterId: "T4-B5",
+    spCode: "5.4.1 – 5.4.2",
+    subtopic: "Ikatan Hidrogen & Kesannya terhadap Sifat Fizik Bahan§§Hydrogen Bond & Its Effects on Physical Properties",
+    objectives: [
+      "Menerangkan pembentukan ikatan hidrogen antara atom hidrogen dengan atom N, O atau F.§§Explain the formation of hydrogen bonds between hydrogen atoms and N, O or F atoms.",
+      "Menerangkan kesan ikatan hidrogen terhadap takat didih, keterlarutan dalam air dan fenomena kehidupan harian.§§Explain the effects of hydrogen bonds on boiling point, solubility in water and daily life phenomena."
+    ],
+    definition: "Ikatan hidrogen ialah daya tarikan antara atom hidrogen (H) yang terikat secara kovalen dengan atom yang sangat elektronegatif iaitu nitrogen (N), oksigen (O) atau fluorin (F) dengan atom N, O atau F daripada molekul lain.§§A hydrogen bond is an attraction force between a hydrogen atom (H) that is covalently bonded to a highly electronegative atom — nitrogen (N), oxygen (O) or fluorine (F) — and an N, O or F atom in another molecule.",
+    equation: "Syarat Ikatan Hidrogen: H—N  |  H—O  |  H—F   (garis putus-putus ··· mewakili ikatan hidrogen)§§Hydrogen Bond Condition: H—N  |  H—O  |  H—F   (dotted line ··· represents hydrogen bond)",
+    mindMap: {
+      type: "tree",
+      title: "Peta Minda: Kesan Ikatan Hidrogen dalam Kimia & Kehidupan Harian§§Mind Map: Effects of Hydrogen Bonds in Chemistry & Daily Life",
+      root: "Ikatan Hidrogen (H···N / O / F)§§Hydrogen Bond (H···N / O / F)",
+      branches: [
+        {
+          label: "1. Takat Didih Lebih Tinggi§§1. Higher Boiling Point",
+          color: "pink",
+          items: [
+            "Etanol (C₂H₅OH, 78 °C) dan air (H₂O, 100 °C) mempunyai takat didih lebih tinggi berbanding molekul bersaiz sama tanpa ikatan hidrogen (cth: etana, −89 °C)§§Ethanol (78 °C) and water (100 °C) have higher boiling points than similar-sized molecules without hydrogen bonds (e.g. ethane, −89 °C)",
+            "Lebih banyak tenaga haba diperlukan untuk mengatasi daya van der Waals lemah DAN ikatan hidrogen antara molekul§§More heat energy is required to overcome both weak van der Waals forces AND hydrogen bonds between molecules"
+          ]
+        },
+        {
+          label: "2. Keterlarutan dalam Air§§2. Solubility in Water",
+          color: "blue",
+          items: [
+            "Etanol (C₂H₅OH), ammonia (NH₃) dan glukosa larut baik dalam air kerana kumpulan −OH / −NH dapat membentuk ikatan hidrogen dengan molekul air§§Ethanol, ammonia and glucose dissolve well in water because their −OH / −NH groups form hydrogen bonds with water molecules"
+          ]
+        },
+        {
+          label: "3. Fenomena Harian KSSM§§3. KSSM Daily Phenomena",
+          color: "emerald",
+          items: [
+            "Rambut basah melekat antara satu sama lain: molekul air membentuk ikatan hidrogen dengan molekul protein rambut§§Wet hair sticks together: water molecules form hydrogen bonds with hair protein molecules",
+            "Membasahkan jari untuk menyelak halaman kertas: molekul air pada jari membentuk ikatan hidrogen dengan selulosa kertas§§Wetting fingers to flip paper pages: water on fingers forms hydrogen bonds with paper cellulose"
+          ]
+        }
+      ]
+    },
+    workedExample: "Soalan Klon SPM: Terangkan mengapa takat didih air (H₂O, 100 °C) jauh lebih tinggi daripada hidrogen sulfida (H₂S, −60 °C).§§SPM Clone Question: Explain why the boiling point of water (100 °C) is much higher than hydrogen sulphide (−60 °C).\n1. Molekul air (H₂O) mempunyai ikatan hidrogen antara molekul selain daya tarikan van der Waals yang lemah, manakala H₂S hanya mempunyai daya tarikan van der Waals yang lemah.§§1. Water molecules (H₂O) have hydrogen bonds between molecules in addition to weak van der Waals forces, whereas H₂S only has weak van der Waals forces.\n2. Lebih banyak tenaga haba diperlukan untuk mengatasi ikatan hidrogen antara molekul H₂O, maka takat didih air jauh lebih tinggi.§§2. More heat energy is required to overcome the hydrogen bonds between H₂O molecules, hence water has a much higher boiling point.",
+    spmTip: "Hafal 3 unsur elektronegatif pembentuk ikatan hidrogen dengan akronim 'FON' (Fluorin, Oksigen, Nitrogen)! Ikatan hidrogen MESTI dilukis sebagai garis putus-putus (···), BUKAN garis padu (—)!§§Memorise the 3 electronegative elements with 'FON' (Fluorine, Oxygen, Nitrogen)! Hydrogen bonds MUST be drawn as dotted lines (···), NOT solid lines (—)!"
+  },
+  {
+    id: "kssm-t4-s12c",
+    chapterId: "T4-B5",
+    spCode: "5.5.1",
+    subtopic: "Ikatan Datif (Ikatan Koordinat)§§Dative Bond (Coordinate Bond)",
+    objectives: [
+      "Menerangkan maksud ikatan datif (ikatan koordinat) dan syarat pembentukannya.§§Explain the meaning of dative bond (coordinate bond) and the conditions for its formation.",
+      "Menerangkan dan melukis pembentukan ikatan datif dalam ion ammonium (NH₄⁺) dan ion hidroksonium (H₃O⁺).§§Explain and draw the formation of dative bonds in ammonium ion (NH₄⁺) and hydroxonium ion (H₃O⁺)."
+    ],
+    definition: "Ikatan datif (atau ikatan koordinat) ialah sejenis ikatan kovalen di mana pasangan elektron yang dikongsi berasal daripada SATU atom sahaja (atom penderma pasangan elektron tunggal) kepada atom atau ion lain yang mempunyai petala valens kosong.§§A dative bond (or coordinate bond) is a type of covalent bond in which the shared pair of electrons comes from ONE atom only (donor atom with a lone pair) to another atom or ion with an empty valence shell.",
+    equation: "Ion Ammonium: NH₃ + H⁺ → NH₄⁺   |   Ion Hidroksonium: H₂O + H⁺ → H₃O⁺   (Simbol anak panah: →)§§Ammonium Ion: NH₃ + H⁺ → NH₄⁺   |   Hydroxonium Ion: H₂O + H⁺ → H₃O⁺   (Arrow symbol: →)",
+    tables: [
+      {
+        title: "Jadual: Dua Contoh Wajib Ikatan Datif dalam Kimia KSSM§§Table: Two Mandatory Examples of Dative Bonds in KSSM Chemistry",
+        headers: ["Ion Terbentuk§§Ion Formed", "Penderma Pasangan Elektron Tunggal§§Lone Pair Donor", "Penerima (Petala Kosong)§§Acceptor (Empty Shell)", "Penerangan Pembentukan (4 Poin Esei)§§Formation Explanation (4 Essay Points)"],
+        rows: [
+          [
+            "Ion ammonium, NH₄⁺§§Ammonium ion, NH₄⁺",
+            "Atom nitrogen (N) dalam molekul ammonia, NH₃ (mempunyai 1 pasangan elektron tunggal)§§Nitrogen atom (N) in ammonia, NH₃ (has 1 lone pair)",
+            "Ion hidrogen, H⁺ (tiada elektron di petala pertama)§§Hydrogen ion, H⁺ (no electrons in first shell)",
+            "1. Atom N dalam NH₃ telah mencapai susunan oktet (2.8) dan masih mempunyai 1 pasangan elektron tunggal.\n2. Ion H⁺ tidak mempunyai sebarang elektron dalam petalanya.\n3. Pasangan elektron tunggal daripada atom N dikongsi bersama ion H⁺ membentuk ikatan datif (N → H).\n4. Ion ammonium (NH₄⁺) terbentuk dengan semua atom mencapai susunan stabil (N: oktet, H: duplet).§§1. N atom in NH₃ has achieved an octet (2.8) and still has 1 lone pair of electrons.\n2. H⁺ ion has no electrons in its shell.\n3. The lone pair from the N atom is shared with the H⁺ ion to form a dative bond (N → H).\n4. Ammonium ion (NH₄⁺) is formed with all atoms achieving stable arrangements (N: octet, H: duplet)."
+          ],
+          [
+            "Ion hidroksonium, H₃O⁺§§Hydroxonium ion, H₃O⁺",
+            "Atom oksigen (O) dalam molekul air, H₂O (mempunyai 2 pasangan elektron tunggal)§§Oxygen atom (O) in water, H₂O (has 2 lone pairs)",
+            "Ion hidrogen, H⁺ (daripada asid akueus)§§Hydrogen ion, H⁺ (from aqueous acid)",
+            "1. Atom O dalam H₂O telah mencapai susunan oktet dan mempunyai pasangan elektron tunggal.\n2. Ion H⁺ tidak mempunyai elektron dalam petalanya.\n3. Satu pasangan elektron tunggal daripada atom O dikongsi bersama ion H⁺ membentuk ikatan datif (O → H).\n4. Ion hidroksonium (H₃O⁺) terbentuk; atom O kekal oktet dan semua atom H mencapai susunan duplet.§§1. O atom in H₂O has achieved an octet and has lone pairs of electrons.\n2. H⁺ ion has no electrons in its shell.\n3. One lone pair from the O atom is shared with the H⁺ ion to form a dative bond (O → H).\n4. Hydroxonium ion (H₃O⁺) is formed; O remains octet and all H atoms achieve duplet."
+          ]
+        ]
+      }
+    ],
+    workedExample: "Soalan Klon SPM: Apakah perbezaan utama antara ikatan kovalen biasa dengan ikatan datif dalam ion NH₄⁺?§§SPM Clone Question: What is the main difference between a normal covalent bond and a dative bond in NH₄⁺?\n• Dalam 3 ikatan kovalen tunggal (N—H), kedua-dua atom N dan H masing-masing menyumbang 1 elektron untuk dikongsi.\n• Dalam 1 ikatan datif (N→H), KEDUA-DUA elektron dalam pasangan yang dikongsi disumbangkan oleh atom nitrogen (N) sahaja kepada ion H⁺.§§• In the 3 single covalent bonds (N—H), both N and H each contribute 1 electron for sharing.\n• In the 1 dative bond (N→H), BOTH electrons in the shared pair are contributed solely by the nitrogen atom (N) to the H⁺ ion.",
+    spmTip: "Semasa melukis struktur Lewis ion NH₄⁺ atau H₃O⁺: tunjukkan pasangan elektron datif dengan simbol sama (cth: •• milik N atau O) atau anak panah (→) dari N/O ke H, dan JANGAN lupa kurungan petak [ ] dengan cas '+' di penjuru atas kanan!§§When drawing the Lewis structure of NH₄⁺ or H₃O⁺: show the dative electron pair with the same symbol (e.g. •• from N/O) or an arrow (→) from N/O to H, and NEVER forget the square brackets [ ] with a '+' charge at the top right!"
+  },
+  {
+    id: "kssm-t4-s12d",
+    chapterId: "T4-B5",
+    spCode: "5.6.1",
+    subtopic: "Ikatan Logam & Kekonduksian Elektrik Logam§§Metallic Bond & Electrical Conductivity of Metals",
+    objectives: [
+      "Menerangkan pembentukan ikatan logam melalui lautan elektron ternyahsetempat.§§Explain the formation of metallic bonds via a sea of delocalised electrons.",
+      "Menghubungkaitkan struktur ikatan logam dengan sifat kekonduksian elektrik, takat lebur tinggi, mulur dan boleh ditempa.§§Relate metallic bond structure to electrical conductivity, high melting point, ductility and malleability."
+    ],
+    definition: "Ikatan logam ialah daya tarikan elektrostatik yang kuat antara lautan elektron ternyahsetempat (bercas negatif) dengan ion-ion logam bercas positif. Elektron ternyahsetempat ialah elektron valens yang bebas bergerak dan tidak terikat kepada mana-mana atom atau ion tertentu.§§A metallic bond is the strong electrostatic force of attraction between a sea of delocalised electrons (negatively charged) and positively charged metal ions. Delocalised electrons are valence electrons that move freely and are not bound to any specific atom or ion.",
+    equation: "Ikatan Logam = Daya tarikan elektrostatik antara [Ion logam positif, Mⁿ⁺] ↔ [Lautan elektron ternyahsetempat, e⁻]§§Metallic Bond = Electrostatic attraction between [Positive metal ions, Mⁿ⁺] ↔ [Sea of delocalised electrons, e⁻]",
+    mindMap: {
+      type: "flow",
+      title: "Aliran Mekanisme: Mengapakah Logam Mengkonduksikan Elektrik?§§Mechanism Flow: Why Do Metals Conduct Electricity?",
+      steps: [
+        { title: "1. Elektron Valens Bebas§§1. Free Valence Electrons", desc: "Atom logam tersusun rapat dalam keadaan pepejal; elektron valens mudah didermakan dan menjadi ternyahsetempat§§Metal atoms are closely packed in solid state; valence electrons are easily donated and become delocalised" },
+        { title: "2. Lautan Elektron§§2. Sea of Electrons", desc: "Elektron ternyahsetempat bebas bergerak membentuk 'lautan elektron' mengelilingi ion logam positif§§Delocalised electrons move freely forming a 'sea of electrons' surrounding positive metal ions" },
+        { title: "3. Pembawa Cas Elektrik§§3. Charge Carriers", desc: "Apabila arus elektrik dibekalkan, elektron ternyahsetempat mengalir dari terminal negatif (−) ke terminal positif (+) membawa cas elektrik§§When electricity is applied, delocalised electrons flow from the negative (−) to the positive (+) terminal carrying electric charge" }
+      ]
+    },
+    workedExample: "Soalan Klon SPM: Bezakan pembawa cas elektrik bagi pepejal kuprum berbanding leburan plumbum(II) bromida.§§SPM Clone Question: Contrast the electric charge carriers in solid copper versus molten lead(II) bromide.\n• Pepejal kuprum (ikatan logam): Mengkonduksikan elektrik disebabkan kehadiran ELEKTRON TERNYAHSETEMPAT yang bebas bergerak.\n• Leburan PbBr₂ (sebatian ion): Mengkonduksikan elektrik disebabkan kehadiran ION Pb²⁺ dan ION Br⁻ yang bebas bergerak.§§• Solid copper (metallic bond): Conducts electricity due to freely moving DELOCALISED ELECTRONS.\n• Molten PbBr₂ (ionic compound): Conducts electricity due to freely moving Pb²⁺ and Br⁻ IONS.",
+    spmTip: "Elakkan kesilapan popular: Logam mengkonduksikan elektrik kerana ELEKTRON ternyahsetempat bebas bergerak (BUKAN ion bebas bergerak!). Ion logam positif kekal bergetar pada kedudukan tetap dalam kekisi pepejal.§§Avoid the classic mistake: Metals conduct electricity via freely moving DELOCALISED ELECTRONS (NOT freely moving ions!). Positive metal ions vibrate at fixed positions in the solid lattice."
+  },
+  {
     id: "kssm-t4-s13",
     chapterId: "T4-B5",
     spCode: "T4 • Topik 13§§F4 • Topic 13",
@@ -835,6 +972,32 @@ window.KIMIA_NOTES_T4 = [
     ],
     workedExample: "Contoh 4 KSSM: Serbuk zink berlebihan + 200 cm³ HNO₃ 0.2 mol dm⁻³ pada keadaan bilik.§§KSSM Example 4: Excess zinc powder + 200 cm³ of 0.2 mol dm⁻³ HNO₃ at room conditions.\n1. 2HNO₃ + Zn → Zn(NO₃)₂ + H₂\n2. n(HNO₃) = (0.2 × 200) / 1000 = 0.04 mol\n3. Nisbah HNO₃ : H₂ = 2 : 1 → 0.02 mol H₂§§3. Ratio HNO₃ : H₂ = 2 : 1 → 0.02 mol H₂\n4. Isi padu gas H₂ = 0.02 × 24 = 0.48 dm³§§4. Volume of H₂ gas = 0.02 × 24 = 0.48 dm³\n\nNota Khas Contoh 3: Bil. mol ion OH⁻ dalam 250 cm³ Ba(OH)₂ 0.1 M = 2 × (0.1 × 250 / 1000) = 0.05 mol (darab 2 kerana 1 Ba(OH)₂ hasilkan 2 OH⁻!).§§Special Note Example 3: No. of moles of OH⁻ ions in 250 cm³ of 0.1 M Ba(OH)₂ = 2 × (0.1 × 250 / 1000) = 0.05 mol (multiply by 2 because 1 Ba(OH)₂ produces 2 OH⁻!).",
     spmTip: "Logam KURANG reaktif seperti Kuprum (Cu) dan Argentum (Ag) TIDAK bertindak balas dengan asid cair untuk membebaskan gas hidrogen!§§LESS reactive metals such as Copper (Cu) and Silver (Ag) DO NOT react with dilute acids to release hydrogen gas!"
+  },
+  {
+    id: "kssm-t4-s16b",
+    chapterId: "T4-B6",
+    spCode: "6.6.1 – 6.6.3",
+    subtopic: "Penyediaan Larutan Piawai (Pepejal & Kaedah Pencairan M₁V₁ = M₂V₂)§§Preparation of Standard Solutions (Solid & Dilution Method M₁V₁ = M₂V₂)",
+    objectives: [
+      "Menyatakan maksud larutan piawai.§§State the meaning of standard solution.",
+      "Menghuraikan langkah penyediaan larutan piawai daripada bahan pepejal dan melalui kaedah pencairan.§§Describe the steps to prepare a standard solution from a solid substance and via dilution.",
+      "Menyelesaikan masalah penghitungan melibatkan rumus pencairan M₁V₁ = M₂V₂.§§Solve numerical problems using the dilution formula M₁V₁ = M₂V₂."
+    ],
+    definition: "Larutan piawai ialah larutan yang kepekatannya diketahui dengan tepat. Semasa pencairan larutan akueus dengan penambahan air suling, bilangan mol zat terlarut kekal SAMA walaupun isi padu bertambah dan kemolaran berkurang.§§A standard solution is a solution whose concentration is accurately known. During dilution by adding distilled water, the number of moles of solute remains CONSTANT while volume increases and molarity decreases.",
+    equation: "Dari Pepejal: n = (M × V) / 1000, Jisim m = n × JMR   |   Kaedah Pencairan: M₁V₁ = M₂V₂§§From Solid: n = (M × V) / 1000, Mass m = n × RMM   |   Dilution Method: M₁V₁ = M₂V₂",
+    mindMap: {
+      type: "flow",
+      title: "6 Langkah Wajib Penyediaan Larutan Piawai (Kelalang Volumetrik)§§6 Mandatory Steps to Prepare a Standard Solution (Volumetric Flask)",
+      steps: [
+        { title: "1. Kira & Timbang / Pipet§§1. Calculate & Weigh / Pipette", desc: "Hitung jisim pepejal (atau V₁ larutan stok menggunakan M₁V₁=M₂V₂); timbang tepat / sukat dengan pipet§§Calculate mass of solid (or V₁ stock using M₁V₁=M₂V₂); weigh accurately / measure with pipette" },
+        { title: "2. Larutkan dalam Bikar§§2. Dissolve in Beaker", desc: "(Jika pepejal) Larutkan pepejal dalam sedikit air suling di dalam bikar dan kacau dengan rod kaca§§(If solid) Dissolve solid in a little distilled water in a beaker and stir with a glass rod" },
+        { title: "3. Pindah & Bilas§§3. Transfer & Rinse", desc: "Tuang larutan ke dalam kelalang volumetrik melalui corong turas; bilas bikar & rod kaca dan tuang bilasan ke kelalang§§Pour solution into volumetric flask via filter funnel; rinse beaker & rod and pour rinsings into flask" },
+        { title: "4. Tambah Air ke Tanda Senggatan§§4. Top Up to Calibration Mark", desc: "Tambah air suling sehingga menghampiri tanda senggatan; guna penitis (dropper) hingga meniskus tepat pada tanda§§Add distilled water near the calibration mark; use a dropper until meniscus rests exactly on the mark" },
+        { title: "5. Tutup & Telangkupkan§§5. Stopper & Invert", desc: "Tutup dengan penyumbat dan telangkupkan kelalang beberapa kali supaya larutan menjadi homogen (sekata)§§Close with stopper and invert the flask several times so the solution becomes homogeneous" }
+      ]
+    },
+    workedExample: "Contoh Klon SPM (Pencairan): Hitung isi padu larutan H₂SO₄ 2.0 mol dm⁻³ yang diperlukan untuk menyediakan 250 cm³ larutan H₂SO₄ 0.5 mol dm⁻³.§§SPM Clone Example (Dilution): Calculate volume of 2.0 mol dm⁻³ H₂SO₄ needed to prepare 250 cm³ of 0.5 mol dm⁻³ H₂SO₄.\n• M₁V₁ = M₂V₂ → (2.0)(V₁) = (0.5)(250) → V₁ = 125 / 2.0 = 62.5 cm³.\n• Radas menyukat V₁ tepat: Pipet / Buret; Radas menyediakan 250 cm³: Kelalang volumetrik 250 cm³.§§• Exact apparatus for V₁: Pipette / Burette; Apparatus for 250 cm³: 250 cm³ volumetric flask.",
+    spmTip: "Soalan Kertas 2/3 kerap tanya: Mengapakah bikar dan corong turas perlu dibilas dan air bilasan dituang ke dalam kelalang volumetrik? Jawapan: Untuk memastikan SEMUA pepejal/zat terlarut yang ditimbang dipindahkan sepenuhnya supaya kepekatan larutan tepat!§§Frequent Paper 2/3 question: Why must the beaker and funnel be rinsed into the volumetric flask? Answer: To ensure ALL weighed solute is completely transferred so the concentration is accurate!"
   },
   {
     id: "kssm-t4-s17",
@@ -1018,6 +1181,47 @@ window.KIMIA_NOTES_T4 = [
     workedExample: "Persamaan Seimbang Penguraian Haba:§§Balanced Thermal Decomposition Equations:\n• 2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂\n• 2Zn(NO₃)₂ → 2ZnO + 4NO₂ + O₂\n• 4Al(NO₃)₃ → 2Al₂O₃ + 12NO₂ + 3O₂\n• 2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂\n• 2NaNO₃ → 2NaNO₂ + O₂\nNota: Na₂CO₃ dan K₂CO₃ TIDAK terurai apabila dipanaskan (air kapur tidak keruh).§§Note: Na₂CO₃ and K₂CO₃ DO NOT decompose when heated (limewater does not turn cloudy).",
     spmTip: "Hafal kunci warna baki: ZnO = KuPu (Kuning panas, Putih sejuk); PbO = PeKu (Perang panas, Kuning sejuk); CuO = HiHi (Hitam panas, Hitam sejuk)!§§Memorise the residue colour key: ZnO = Yellow hot, White cold; PbO = Brown hot, Yellow cold; CuO = Black hot, Black cold!"
   },
+  {
+    id: "kssm-t4-s20b",
+    chapterId: "T4-B6",
+    spCode: "6.11.1 – 6.11.2",
+    subtopic: "Analisis Kualitatif Garam: Ujian Anion, Kation (NaOH & NH₃) & Ujian Pengesahan§§Qualitative Analysis of Salts: Anion, Cation (NaOH & NH₃) & Confirmatory Tests",
+    objectives: [
+      "Menjalankan dan menyatakan pemerhatian ujian anion (CO₃²⁻, Cl⁻, SO₄²⁻, NO₃⁻).§§Conduct and state observations for anion tests (CO₃²⁻, Cl⁻, SO₄²⁻, NO₃⁻).",
+      "Mengenal pasti 9 kation menggunakan larutan NaOH dan larutan ammonia (NH₃) sehingga berlebihan.§§Identify 9 cations using NaOH solution and ammonia (NH₃) solution until in excess.",
+      "Menjalankan ujian pengesahan bagi ion Fe²⁺, Fe³⁺, Pb²⁺ dan NH₄⁺.§§Conduct confirmatory tests for Fe²⁺, Fe³⁺, Pb²⁺ and NH₄⁺ ions."
+    ],
+    definition: "Analisis kualitatif ialah teknik kimia untuk mengenal pasti identiti kation dan anion yang hadir dalam suatu sampel garam yang tidak diketahui melalui ujian reagen piawai.§§Qualitative analysis is a chemical technique to identify the cations and anions present in an unknown salt sample using standard reagent tests.",
+    equation: "Cl⁻: Ag⁺ + Cl⁻ → AgCl(p, putih)  |  SO₄²⁻: Ba²⁺ + SO₄²⁻ → BaSO₄(p, putih)  |  Pb²⁺: Pb²⁺ + 2I⁻ → PbI₂(p, kuning)§§Cl⁻: Ag⁺ + Cl⁻ → AgCl(s, white)  |  SO₄²⁻: Ba²⁺ + SO₄²⁻ → BaSO₄(s, white)  |  Pb²⁺: Pb²⁺ + 2I⁻ → PbI₂(s, yellow)",
+    tables: [
+      {
+        title: "Jadual 1: 4 Ujian Anion Wajib KSSM§§Table 1: 4 Mandatory KSSM Anion Tests",
+        headers: ["Anion", "Reagen Ditambahkan§§Reagents Added", "Pemerhatian Positif§§Positive Observation"],
+        rows: [
+          ["Karbonat, CO₃²⁻§§Carbonate, CO₃²⁻", "+ Asid cair (HCl / HNO₃ / H₂SO₄) dan alirkan gas ke air kapur§§+ Dilute acid and pass gas into limewater", "Pembuakan gas tidak berwarna; air kapur menjadi keruh§§Effervescence of colourless gas; limewater turns chalky"],
+          ["Klorida, Cl⁻§§Chloride, Cl⁻", "+ Asid nitrik cair (HNO₃) + larutan argentum nitrat (AgNO₃)§§+ Dilute HNO₃ + AgNO₃ solution", "Mendakan putih (AgCl) terbentuk§§White precipitate (AgCl) formed"],
+          ["Sulfat, SO₄²⁻§§Sulphate, SO₄²⁻", "+ Asid hidroklorik/nitrik cair + larutan barium klorida/nitrat (BaCl₂ / Ba(NO₃)₂)§§+ Dilute HCl/HNO₃ + BaCl₂/Ba(NO₃)₂ solution", "Mendakan putih (BaSO₄) terbentuk§§White precipitate (BaSO₄) formed"],
+          ["Nitrat, NO₃⁻§§Nitrate, NO₃⁻", "+ H₂SO₄ cair + larutan FeSO₄ + titiskan H₂SO₄ pekat perlahan melalui dinding tabung uji (Ujian Gelang Perang)§§+ Dilute H₂SO₄ + FeSO₄ solution + conc. H₂SO₄ carefully down the side (Brown Ring Test)", "Gelang perang terbentuk pada sempadan dua lapisan cecair§§A brown ring forms at the junction of the two liquid layers"]
+        ]
+      },
+      {
+        title: "Jadual 2: Ujian Kation dengan NaOH(ak) & NH₃(ak) + 4 Ujian Pengesahan§§Table 2: Cation Tests with NaOH(aq) & NH₃(aq) + 4 Confirmatory Tests",
+        headers: ["Kation§§Cation", "+ Larutan NaOH (sedikit → berlebihan)§§+ NaOH Solution (little → excess)", "+ Larutan NH₃ (sedikit → berlebihan)§§+ NH₃ Solution (little → excess)", "Ujian Pengesahan Khas§§Special Confirmatory Test"],
+        rows: [
+          ["Ca²⁺", "Mendakan putih, TIDAK larut berlebihan§§White ppt, INSOLUBLE in excess", "Tiada mendakan / tiada perubahan§§No precipitate / no change", "—"],
+          ["Mg²⁺", "Mendakan putih, TIDAK larut berlebihan§§White ppt, INSOLUBLE in excess", "Mendakan putih, TIDAK larut berlebihan§§White ppt, INSOLUBLE in excess", "—"],
+          ["Zn²⁺", "Mendakan putih, LARUT dalam berlebihan (tidak berwarna)§§White ppt, SOLUBLE in excess (colourless)", "Mendakan putih, LARUT dalam berlebihan (tidak berwarna)§§White ppt, SOLUBLE in excess (colourless)", "Unik: larut dalam KEDUA-DUA NaOH & NH₃ berlebihan!§§Unique: soluble in BOTH excess NaOH & NH₃!"],
+          ["Al³⁺ & Pb²⁺", "Mendakan putih, LARUT dalam berlebihan§§White ppt, SOLUBLE in excess", "Mendakan putih, TIDAK larut dalam berlebihan§§White ppt, INSOLUBLE in excess", "Pb²⁺ + KI → mendakan KUNING (PbI₂) larut bila dipanaskan & memendak semula bila sejuk; Al³⁺ → tiada perubahan!§§Pb²⁺ + KI → YELLOW ppt (PbI₂) soluble on heating & reappears on cooling; Al³⁺ → no change!"],
+          ["Cu²⁺", "Mendakan biru, TIDAK larut berlebihan§§Blue ppt, INSOLUBLE in excess", "Mendakan biru, LARUT membentuk larutan BIRU TUA§§Blue ppt, SOLUBLE forming DARK BLUE solution", "—"],
+          ["Fe²⁺", "Mendakan hijau, TIDAK larut berlebihan§§Green ppt, INSOLUBLE in excess", "Mendakan hijau, TIDAK larut berlebihan§§Green ppt, INSOLUBLE in excess", "+ Kalium heksasianoferat(III), K₃[Fe(CN)₆] → mendakan BIRU TUA§§+ Potassium hexacyanoferrate(III) → DARK BLUE ppt"],
+          ["Fe³⁺", "Mendakan perang, TIDAK larut berlebihan§§Brown ppt, INSOLUBLE in excess", "Mendakan perang, TIDAK larut berlebihan§§Brown ppt, INSOLUBLE in excess", "+ Kalium tiosianat (KSCN) → larutan MERAH DARAH (atau K₄[Fe(CN)₆] → biru tua)§§+ Potassium thiocyanate (KSCN) → BLOOD RED solution"],
+          ["NH₄⁺", "Tiada mendakan; dipanaskan → gas NH₃ (litmus merah → biru)§§No ppt; heated → NH₃ gas (red litmus → blue)", "Tiada perubahan§§No change", "+ Reagen Nessler → mendakan PERANG§§+ Nessler reagent → BROWN precipitate"]
+        ]
+      }
+    ],
+    workedExample: "Soalan Klon SPM: Bagaimanakah anda membezakan larutan Al(NO₃)₃ dan larutan Pb(NO₃)₂ secara kimia?§§SPM Clone Question: How do you chemically distinguish Al(NO₃)₃ solution from Pb(NO₃)₂ solution?\n• JANGAN guna NaOH atau NH₃ (kedua-duanya beri pemerhatian sama!).\n• Tambahkan 2 cm³ larutan kalium iodida (KI) ke dalam kedua-dua tabung uji berasingan: Pb(NO₃)₂ menghasilkan mendakan KUNING (PbI₂), manakala Al(NO₃)₃ tiada perubahan.§§• DO NOT use NaOH or NH₃ (identical results!).\n• Add 2 cm³ of potassium iodide (KI) solution separately: Pb(NO₃)₂ gives a YELLOW precipitate (PbI₂), while Al(NO₃)₃ shows no change.",
+    spmTip: "Hafal akronim kation larut dalam NaOH berlebihan = 'ZAP' (Zn²⁺, Al³⁺, Pb²⁺); larut dalam NH₃ berlebihan = 'ZinC' (Zn²⁺ tidak berwarna, Cu²⁺ biru tua)!§§Memorise cations soluble in excess NaOH = 'ZAP' (Zn²⁺, Al³⁺, Pb²⁺); soluble in excess NH₃ = 'ZinC' (Zn²⁺ colourless, Cu²⁺ dark blue)!"
+  },
 
   /* ===================== BAB 7: KADAR TINDAK BALAS (Topik 21–22) ===================== */
   {
@@ -1128,6 +1332,33 @@ window.KIMIA_NOTES_T4 = [
     ],
     workedExample: "Aplikasi Harian KSSM:§§KSSM Daily Applications:\n1. Peti sejuk vs kabinet dapur: Suhu peti sejuk lebih rendah → aktiviti bakteria lebih perlahan → kurang toksin terhasil → kadar kerosakan makanan lebih rendah (tahan lebih lama).§§1. Refrigerator vs kitchen cabinet: Lower temperature in refrigerator → slower bacterial activity → less toxin produced → lower rate of food spoilage (keeps longer).\n2. Memanggang 500 g daging (sate ketulan kecil vs ketulan besar): Sate (saiz lebih kecil) mempunyai jumlah luas permukaan terdedah kepada haba lebih besar → menyerap haba lebih cepat → masak lebih cepat.§§2. Grilling 500 g meat (small satay cubes vs large chunks): Satay (smaller size) has a larger total surface area exposed to heat → absorbs heat faster → cooks faster.",
     spmTip: "Jangan pernah lupa menamakan ZARAH SPESIFIK yang berlanggar (cth: 'antara atom zink, Zn dan ion hidrogen, H⁺'). Menulis 'antara zarah-zarah' sahaja hilang markah!§§Never forget to name the SPECIFIC colliding particles (e.g. 'between zinc atoms, Zn and hydrogen ions, H⁺'). Writing 'between particles' alone loses marks!"
+  },
+  {
+    id: "kssm-t4-s22b",
+    chapterId: "T4-B7",
+    spCode: "7.3.1",
+    subtopic: "Aplikasi Faktor Kadar Tindak Balas dalam Kehidupan Harian & Industri§§Applications of Rate of Reaction Factors in Daily Life & Industry",
+    objectives: [
+      "Menerangkan aplikasi faktor saiz, suhu dan tekanan dalam kehidupan harian.§§Explain applications of size, temperature and pressure factors in daily life.",
+      "Menyatakan syarat optimum (suhu, tekanan, mangkin) bagi Proses Haber, Proses Sentuh dan Proses Ostwald.§§State the optimum conditions (temperature, pressure, catalyst) for the Haber, Contact and Ostwald Processes."
+    ],
+    definition: "Pengetahuan tentang faktor kadar tindak balas digunakan untuk mempercepat tindak balas bermanfaat (memasak, pembuatan bahan kimia industri) dan memperlahankan tindak balas tidak diingini (kerosakan makanan).§§Knowledge of rate of reaction factors is applied to speed up useful reactions (cooking, industrial chemical manufacturing) and slow down unwanted reactions (food spoilage).",
+    equation: "Haber: N₂ + 3H₂ ⇌ 2NH₃ (Fe)  |  Sentuh: 2SO₂ + O₂ ⇌ 2SO₃ (V₂O₅)  |  Ostwald: 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt)§§Haber: N₂ + 3H₂ ⇌ 2NH₃ (Fe)  |  Contact: 2SO₂ + O₂ ⇌ 2SO₃ (V₂O₅)  |  Ostwald: 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt)",
+    tables: [
+      {
+        title: "Jadual: 3 Proses Industri Utama & Aplikasi Harian (DSKP 7.3.1)§§Table: 3 Major Industrial Processes & Daily Applications (DSKP 7.3.1)",
+        headers: ["Proses / Aplikasi§§Process / Application", "Faktor Digunakan§§Factor Applied", "Syarat Optimum / Penerangan Sains§§Optimum Conditions / Scientific Explanation"],
+        rows: [
+          ["Proses Haber (Ammonia, NH₃)§§Haber Process (Ammonia, NH₃)", "Suhu, Tekanan & Mangkin§§Temp, Pressure & Catalyst", "Suhu 450 °C, tekanan 200 atm, mangkin SERBUK FERUM (Fe) — mempercepat penghasilan NH₃ dengan kos optimum.§§450 °C, 200 atm, IRON POWDER (Fe) catalyst — speeds up NH₃ production economically."],
+          ["Proses Sentuh (Asid sulfurik, H₂SO₄)§§Contact Process (Sulphuric acid)", "Suhu, Tekanan & Mangkin§§Temp, Pressure & Catalyst", "Suhu 450 °C, tekanan 1 atm, mangkin VANADIUM(V) OKSIDA (V₂O₅) untuk mengoksidakan SO₂ kepada SO₃.§§450 °C, 1 atm, VANADIUM(V) OXIDE (V₂O₅) catalyst to oxidise SO₂ to SO₃."],
+          ["Proses Ostwald (Asid nitrik, HNO₃)§§Ostwald Process (Nitric acid)", "Suhu & Mangkin§§Temp & Catalyst", "Suhu 850 °C, tekanan 5 atm, mangkin PLATINUM (Pt) untuk mengoksidakan ammonia kepada nitrogen monoksida.§§850 °C, 5 atm, PLATINUM (Pt) catalyst to oxidise ammonia to nitrogen monoxide."],
+          ["Periuk Tekanan & Memasak§§Pressure Cooker & Cooking", "Suhu & Saiz§§Temperature & Size", "Tekanan tinggi dalam periuk tekanan meningkatkan takat didih air (>100 °C) supaya daging cepat empuk; memotong kentang/daging kecil meningkatkan jumlah luas permukaan.§§High pressure raises water's boiling point (>100 °C) to tenderise meat faster; cutting food smaller increases total surface area."],
+          ["Penyimpanan dalam Peti Sejuk§§Refrigerator Storage", "Suhu Rendah§§Low Temperature", "Suhu rendah memperlahankan aktiviti bakteria dan kadar penguraian makanan → makanan tahan lebih lama.§§Low temperature slows bacterial activity and food decomposition rate → food stays fresh longer."]
+        ]
+      }
+    ],
+    workedExample: "Soalan Klon SPM: Mengapakah mangkin ferum dalam Proses Haber digunakan dalam bentuk SERBUK, bukan ketulan?§§SPM Clone Question: Why is the iron catalyst in the Haber Process used as POWDER rather than lumps?\n• Serbuk ferum mempunyai saiz zarah lebih kecil dan jumlah luas permukaan terdedah lebih besar, meningkatkan kecekapan mangkin merendahkan tenaga pengaktifan serta meningkatkan frekuensi perlanggaran berkesan.§§• Iron powder has smaller particle size and larger exposed surface area, maximising catalytic efficiency to lower activation energy and increase effective collision frequency.",
+    spmTip: "Hafal 3 pasangan Proses Industri + Mangkin + Suhu: Haber = Fe (450 °C, 200 atm); Sentuh = V₂O₅ (450 °C, 1 atm); Ostwald = Pt (850 °C)!§§Memorise the 3 Industrial Processes: Haber = Fe (450 °C, 200 atm); Contact = V₂O₅ (450 °C, 1 atm); Ostwald = Pt (850 °C)!"
   },
 
   /* ===================== BAB 8: BAHAN BUATAN DALAM INDUSTRI (Topik 23–24) ===================== */
