@@ -172,7 +172,7 @@
     scene.background = new THREE.Color(0x0c1629);
     scene.fog = new THREE.FogExp2(0x0c1629, 0.028);
 
-    const w0 = Math.max(300, stageWrap.clientWidth || 560), h0 = Math.max(320, stageWrap.clientHeight || 465);
+    const w0 = Math.max(260, stageWrap.clientWidth || 560), h0 = Math.max(240, stageWrap.clientHeight || 465);
     const camera = new THREE.PerspectiveCamera(42, w0 / h0, 0.1, 60);
     camera.position.set(...CAM_PRESETS.overview.pos);
 
@@ -600,7 +600,7 @@
 
     const onResize = () => {
       if (disposed) return;
-      const w = Math.max(260, stageWrap.clientWidth || 520), h = Math.max(300, stageWrap.clientHeight || 465);
+      const w = Math.max(240, stageWrap.clientWidth || 520), h = Math.max(240, stageWrap.clientHeight || 465);
       camera.aspect = w / h; camera.updateProjectionMatrix(); renderer.setSize(w, h);
     };
     const ro = typeof ResizeObserver === "function" ? new ResizeObserver(onResize) : null;
