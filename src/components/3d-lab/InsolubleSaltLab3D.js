@@ -856,7 +856,7 @@
             state.feedback = {
               kind: "success",
               title: `Penurasan Selesai: Baki Turasan ${salt.formula} Terperangkap!<span class="bi-en">Filtration Complete: ${salt.formula} Residue Trapped!</span>`,
-              text: `${salt.precipColorName} ${salt.formula} kekal pada kertas turas manakala larutan jernih ${salt.filtrateFormula} menitis ke dalam kelalang kon. Seterusnya, bilas baki turasan dengan air suling (Langkah 4).<span class="bi-en">${salt.precipColorNameEn} ${salt.formula} remains on the filter paper while clear ${salt.filtrateFormulaEn} solution drips into the conical flask. Next, rinse the residue with distilled water (Step 4).</span>`
+              text: `${salt.precipColorName} ${salt.formula} kekal pada kertas turas manakala larutan tidak berwarna ${salt.filtrateFormula} menitis ke dalam kelalang kon. Seterusnya, bilas baki turasan dengan air suling (Langkah 4).<span class="bi-en">${salt.precipColorNameEn} ${salt.formula} remains on the filter paper while colourless ${salt.filtrateFormulaEn} solution drips into the conical flask. Next, rinse the residue with distilled water (Step 4).</span>`
             };
             renderUI();
           }

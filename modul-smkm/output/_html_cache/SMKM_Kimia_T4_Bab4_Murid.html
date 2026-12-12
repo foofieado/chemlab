@@ -1,0 +1,1050 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T4 BAB 4 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 4 &bull; BAB 4: JADUAL BERKALA UNSUR</div>
+      <div class="ch-en">Form 4 &bull; Chapter 4: The Periodic Table of Elements</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 4.1 Perkembangan Jadual Berkala Unsur &bull; 4.2 Susunan Unsur dalam Jadual Berkala Unsur Moden &bull; 4.3 Unsur dalam Kumpulan 18 &bull; 4.4 Unsur dalam Kumpulan 1 &bull; 4.5 Unsur dalam Kumpulan 17 &bull; 4.6 Unsur dalam Kala 3 &bull; 4.7 Unsur Peralihan</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b4_periodic_excerpt.png" alt="t4_b4_periodic_excerpt"/><div class="diagram-cap">Rajah 0.1: Keratan Jadual Berkala Unsur Moden (Kala 1–4, Kumpulan 1–18)<br/><em>Diagram 0.1: Excerpt of the Modern Periodic Table of Elements (Periods 1–4, Groups 1–18)</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>Prinsip Penyusunan &amp; Kedudukan Unsur</strong><span class='en-sub'>Arrangement Principle &amp; Position</span></td><td>Unsur disusun mengikut <strong>tertib menaik nombor proton</strong>. <strong>Kala</strong> = bilangan petala berisi elektron. <strong>Kumpulan</strong>: 1–2 e⁻ valens → Kumpulan 1–2; 3–8 e⁻ valens → Kumpulan <strong>(bil. e⁻ valens + 10)</strong> (kecuali He: 2 e⁻ valens tetapi Kumpulan 18).<span class='en-sub'>Elements are arranged in <strong>increasing order of proton number</strong>. <strong>Period</strong> = number of occupied electron shells. <strong>Group</strong>: 1–2 valence e⁻ → Groups 1–2; 3–8 valence e⁻ → Group <strong>(valence e⁻ + 10)</strong> (except He: Group 18).</span></td></tr>
+<tr><td><strong>Kumpulan 18 (Gas Adi / Noble Gases)</strong><span class='en-sub'>Group 18 (Noble Gases)</span></td><td>Wujud sebagai <strong>gas monoatom</strong> dan <strong>lengai secara kimia</strong> kerana telah mencapai <strong>susunan elektron duplet (He: 2) atau oktet (Ne: 2.8, Ar: 2.8.8) yang stabil</strong>. Tidak menderma, menerima atau berkongsi elektron. Menuruni kumpulan: saiz atom &amp; takat didih <strong>meningkat</strong> (daya tarikan antara atom semakin kuat).<span class='en-sub'>Exist as <strong>monoatomic gases</strong> and are <strong>chemically inert</strong> due to <strong>stable duplet (He) or octet (Ne, Ar) electron arrangement</strong>. Going down: atomic size &amp; boiling point <strong>increase</strong> (stronger interatomic attraction).</span></td></tr>
+<tr><td><strong>Kumpulan 1 (Logam Alkali)</strong><span class='en-sub'>Group 1 (Alkali Metals)</span></td><td>Li, Na, K (1 e⁻ valens). Menuruni kumpulan: saiz atom <strong>bertambah</strong> → jarak nukleus ke elektron valens <strong>bertambah</strong> → daya tarikan nukleus terhadap elektron valens <strong>semakin lemah</strong> → <strong>lebih mudah menderma 1 elektron valens</strong> → <strong>kereaktifan MENINGKAT</strong> (Li &lt; Na &lt; K). Takat lebur <strong>menurun</strong>.<span class='en-sub'>Li, Na, K (1 valence e⁻). Going down: atomic size <strong>increases</strong> → distance from nucleus to valence e⁻ <strong>increases</strong> → nuclear attraction <strong>weakens</strong> → <strong>easier to donate 1 valence e⁻</strong> → <strong>reactivity INCREASES</strong> (Li &lt; Na &lt; K). Melting point <strong>decreases</strong>.</span></td></tr>
+<tr><td><strong>Kumpulan 17 (Halogen)</strong><span class='en-sub'>Group 17 (Halogens)</span></td><td>Wujud sebagai <strong>molekul dwiatom</strong> (Cl₂ gas kuning-kehijauan, Br₂ cecair perang-kemerahan, I₂ pepejal hitam-keunguan). Menuruni kumpulan: saiz atom <strong>bertambah</strong> → daya tarikan nukleus terhadap elektron masuk <strong>semakin lemah</strong> → <strong>lebih sukar menarik 1 elektron</strong> → <strong>kereaktifan MENURUN</strong> (Cl₂ &gt; Br₂ &gt; I₂). Takat lebur/didih <strong>meningkat</strong>.<span class='en-sub'>Exist as <strong>diatomic molecules</strong> (Cl₂ greenish-yellow gas, Br₂ reddish-brown liquid, I₂ purplish-black solid). Going down: atomic size <strong>increases</strong> → nuclear attraction for incoming electron <strong>weakens</strong> → <strong>harder to attract 1 electron</strong> → <strong>reactivity DECREASES</strong> (Cl₂ &gt; Br₂ &gt; I₂). MP/BP <strong>increase</strong>.</span></td></tr>
+<tr><td><strong>Merentasi Kala 3 (Na → Ar)</strong><span class='en-sub'>Across Period 3 (Na → Ar)</span></td><td>Nombor proton &amp; cas positif nukleus <strong>bertambah</strong> (bil. petala kekal 3) → daya tarikan nukleus terhadap elektron <strong>semakin kuat</strong> → <strong>saiz atom BERKURANG</strong> dan <strong>keelektronegatifan MENINGKAT</strong>. Sifat oksida berubah: <strong>Oksida bes</strong> (Na₂O, MgO) → <strong>Oksida amfoterik</strong> (<strong>Al₂O₃</strong>) → <strong>Oksida asid</strong> (SiO₂, P₄O₁₀, SO₂, Cl₂O₇).<span class='en-sub'>Proton number &amp; positive nuclear charge <strong>increase</strong> (3 shells constant) → stronger nuclear attraction → <strong>atomic size DECREASES</strong> and <strong>electronegativity INCREASES</strong>. Oxides change: <strong>Basic</strong> (Na₂O, MgO) → <strong>Amphoteric</strong> (<strong>Al₂O₃</strong>) → <strong>Acidic</strong> (SiO₂, P₄O₁₀, SO₂, Cl₂O₇).</span></td></tr>
+<tr><td><strong>Unsur Peralihan (Kumpulan 3–12)</strong><span class='en-sub'>Transition Elements (Groups 3–12)</span></td><td>4 ciri istimewa wajib SPM: (1) Membentuk <strong>ion/sebatian berwarna</strong> (cth. Cu²⁺ biru, Fe²⁺ hijau, Fe³⁺ perang, Cr₂O₇²⁻ jingga, MnO₄⁻ ungu), (2) Mempunyai <strong>lebih daripada satu nombor pengoksidaan</strong> (Fe²⁺/Fe³⁺), (3) Membentuk <strong>ion kompleks</strong>, (4) Bertindak sebagai <strong>mangkin</strong> (Fe: Proses Haber; V₂O₅: Proses Sentuh; Pt: Proses Ostwald; Ni: penghidrogenan).<span class='en-sub'>4 SPM special characteristics: (1) Form <strong>coloured ions/compounds</strong>, (2) Have <strong>more than one oxidation number</strong>, (3) Form <strong>complex ions</strong>, (4) Act as <strong>catalysts</strong> (Fe: Haber; V₂O₅: Contact; Pt: Ostwald; Ni: hydrogenation).</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; Kumpulan 1 + Air:  2X + 2H₂O → 2XOH + H₂   |   + Oksigen: 4X + O₂ → 2X₂O   |   + Klorin: 2X + Cl₂ → 2XCl <span class='en-inline'>/ Group 1 reactions with water, oxygen and chlorine</span></div>
+<div style='margin-top:3px;'>&bull; Kumpulan 17 + Air: X₂ + H₂O ⇌ HX + HOX   |   + Wul besi panas: 2Fe + 3X₂ → 2FeX₃   |   + NaOH: X₂ + 2NaOH → NaX + NaOX + H₂O <span class='en-inline'>/ Group 17 reactions with water, hot iron wool and NaOH</span></div>
+<div style='margin-top:3px;'>&bull; Oksida Amfoterik (Al₂O₃): Bertindak balas dengan KEDUA-DUA asid (HNO₃/HCl) dan alkali (NaOH) membentuk garam dan air. <span class='en-inline'>/ Amphoteric oxide (Al₂O₃): Reacts with BOTH acids and alkalis to form salt and water.</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Aliran Kumpulan 1, 17 &amp; Kala 3 — Gaya PCSK)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (Group 1, 17 &amp; Period 3 Trends — PCSK Style)</span>
+<div style='margin:3px 0 5px;'>Gariskan jawapan yang betul di dalam kurungan bagi melengkapkan ayat skema SPM.<span class='en-sub'>Underline the correct word in brackets to complete each SPM-standard sentence.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Kalium (2.8.8.1) adalah ( LEBIH / KURANG ) reaktif daripada natrium (2.8.1) kerana saiz atom kalium ( LEBIH BESAR / LEBIH KECIL ) dan ( LEBIH MUDAH / LEBIH SUKAR ) melepaskan elektron valens.<span class='en-sub'>Potassium (2.8.8.1) is ( MORE / LESS ) reactive than sodium (2.8.1) because potassium&#x27;s atomic size is ( LARGER / SMALLER ) and it is ( EASIER / HARDER ) to lose its valence electron.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Klorin (2.8.7) adalah ( LEBIH / KURANG ) reaktif daripada bromin (2.8.18.7) kerana saiz atom klorin ( LEBIH BESAR / LEBIH KECIL ), maka daya tarikan nukleus terhadap elektron adalah ( LEBIH KUAT / LEBIH LEMAH ).<span class='en-sub'>Chlorine is ( MORE / LESS ) reactive than bromine because chlorine&#x27;s atomic size is ( LARGER / SMALLER ), so nuclear attraction for electrons is ( STRONGER / WEAKER ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Apabila merentasi Kala 3 dari natrium ke klorin, saiz atom ( BERTAMBAH / BERKURANG ) manakala keelektronegatifan ( MENINGKAT / MENURUN ).<span class='en-sub'>Going across Period 3 from sodium to chlorine, atomic size ( INCREASES / DECREASES ) while electronegativity ( INCREASES / DECREASES ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Aluminium oksida (Al₂O₃) ialah oksida ( BES / AMFOTERIK / ASID ) kerana boleh bertindak balas dengan kedua-dua asid dan alkali.<span class='en-sub'>Aluminium oxide (Al₂O₃) is a(n) ( BASIC / AMPHOTERIC / ACIDIC ) oxide because it reacts with both acids and alkalis.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Gas argon tidak bertindak balas secara kimia kerana ia telah mencapai susunan elektron ( DUPLET / OKTET ) yang stabil.<span class='en-sub'>Argon gas is chemically unreactive because it has achieved a stable ( DUPLET / OCTET ) electron arrangement.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Penentuan Kedudukan Unsur &amp; Sifat Oksida</strong><span class='en-sub'>Drill 2: Determining Element Position &amp; Oxide Nature Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual di bawah berdasarkan nombor proton yang diberikan.<span class='en-sub'>Complete the table below based on the given proton numbers.</span></div>
+<table class="std"><thead><tr><th>Unsur</th><th>Nombor Proton</th><th>Susunan Elektron</th><th>Kumpulan</th><th>Kala</th><th>Sifat Oksida (Jika Kala 3)</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Na</td><td style='height:26px;'>11</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Al</td><td style='height:26px;'>13</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>S</td><td style='height:26px;'>16</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Cl</td><td style='height:26px;'>17</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Ar</td><td style='height:26px;'>18</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'>Tiada (Lengai)</td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Padanan Mangkin Unsur Peralihan &amp; Warna Ion</strong><span class='en-sub'>Drill 3: Transition Element Catalysts &amp; Ion Colours Drill</span>
+<div style='margin:3px 0 5px;'>Nyatakan mangkin atau warna ion yang tepat bagi setiap pernyataan berikut:<span class='en-sub'>State the exact catalyst or ion colour for each statement:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Mangkin bagi: (i) Proses Haber (NH₃)   (ii) Proses Sentuh (H₂SO₄)   (iii) Proses Ostwald (HNO₃)<span class='en-sub'>Catalyst for: (i) Haber Process   (ii) Contact Process   (iii) Ostwald Process</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Warna larutan akueus bagi: (i) Ion Cu²⁺   (ii) Ion Fe²⁺   (iii) Ion Fe³⁺   (iv) Ion MnO₄⁻<span class='en-sub'>Aqueous colour of: (i) Cu²⁺   (ii) Fe²⁺   (iii) Fe³⁺   (iv) MnO₄⁻</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Lukisan Susunan Zarah Halogen pada Suhu Bilik</strong><span class='en-sub'>Drill 4: Drawing Particle Arrangement of Halogens at Room Temperature</span>
+<div style='margin:3px 0 5px;'>Lukiskan susunan molekul dwiatom bagi Klorin (Cl₂ — gas), Bromin (Br₂ — cecair) dan Iodin (I₂ — pepejal) pada suhu bilik.<span class='en-sub'>Draw the arrangement of diatomic molecules for Chlorine (gas), Bromine (liquid) and Iodine (solid) at room temperature.</span></div>
+<div class='draw-box'><strong>Kotak A: Klorin, Cl₂ (Gas — molekul dwiatom berjauhan &amp; rawak)</strong> / <em>Box A: Chlorine, Cl₂ (Gas — diatomic molecules far apart)</em></div>
+<div class='draw-box'><strong>Kotak B: Iodin, I₂ (Pepejal — molekul dwiatom rapat &amp; teratur)</strong> / <em>Box B: Iodine, I₂ (Solid — diatomic molecules closely packed &amp; orderly)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Sejarah &amp; Penyusunan Jadual Berkala Moden)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (History &amp; Arrangement of the Modern Periodic Table)</span>
+<div style='margin:3px 0 5px;'>Gariskan jawapan yang betul di dalam kurungan berdasarkan perkembangan Jadual Berkala Unsur.<span class='en-sub'>Underline the correct word in brackets based on the development of the Periodic Table.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Antoine Lavoisier mengelaskan unsur kepada ( EMPAT / LAPAN ) kumpulan iaitu gas, bukan logam, logam dan oksida logam.<span class='en-sub'>Antoine Lavoisier classified elements into ( FOUR / EIGHT ) groups: gases, non-metals, metals and metal oxides.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Johann Dobereiner mengelaskan unsur kepada kumpulan tiga unsur yang dikenali sebagai ( OKTAF / TRIAD ).<span class='en-sub'>Johann Dobereiner grouped elements into sets of three known as ( OCTAVES / TRIADS ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Henry Moseley menyusun unsur dalam Jadual Berkala Moden mengikut tertib menaik ( NOMBOR PROTON / JISIM ATOM RELATIF ).<span class='en-sub'>Henry Moseley arranged elements in the Modern Periodic Table in increasing order of ( PROTON NUMBER / RELATIVE ATOMIC MASS ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Helium mempunyai 2 elektron valens tetapi diletakkan dalam ( KUMPULAN 2 / KUMPULAN 18 ) kerana telah mencapai susunan elektron duplet yang stabil.<span class='en-sub'>Helium has 2 valence electrons yet is placed in ( GROUP 2 / GROUP 18 ) because it has achieved a stable duplet electron arrangement.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Unsur dengan susunan elektron 2.8.6 terletak di ( KUMPULAN 6 / KUMPULAN 16 ) dan ( KALA 3 / KALA 6 ).<span class='en-sub'>An element with electron arrangement 2.8.6 is located in ( GROUP 6 / GROUP 16 ) and ( PERIOD 3 / PERIOD 6 ).</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Gas Adi (Kumpulan 18) &amp; Kegunaan Harian</strong><span class='en-sub'>Drill 6: Group 18 Noble Gases &amp; Daily Applications Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual di bawah dengan susunan elektron, kestabilan dan kegunaan utama setiap gas adi.<span class='en-sub'>Complete the table below with electron arrangement, stability type and main use of each noble gas.</span></div>
+<table class="std"><thead><tr><th>Gas Adi</th><th>Nombor Proton</th><th>Susunan Elektron</th><th>Jenis Kestabilan</th><th>Kegunaan Utama</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Helium (He)</td><td style='height:26px;'>2</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Neon (Ne)</td><td style='height:26px;'>10</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Argon (Ar)</td><td style='height:26px;'>18</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kripton (Kr)</td><td style='height:26px;'>36</td><td style='height:26px;'>2.8.18.8</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Radon (Rn)</td><td style='height:26px;'>86</td><td style='height:26px;'>2.8.18.32.18.8</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Latihan Menulis Persamaan Kimia Seimbang (Kumpulan 1 &amp; Kumpulan 17)</strong><span class='en-sub'>Drill 7: Writing Balanced Chemical Equations Drill (Group 1 &amp; Group 17)</span>
+<div style='margin:3px 0 5px;'>Tuliskan persamaan kimia seimbang bagi setiap tindak balas berikut:<span class='en-sub'>Write the balanced chemical equation for each of the following reactions:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Litium terbakar dalam gas oksigen membentuk litium oksida.<span class='en-sub'>Lithium burns in oxygen gas to form lithium oxide.</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Natrium bertindak balas dengan gas klorin membentuk natrium klorida.<span class='en-sub'>Sodium reacts with chlorine gas to form sodium chloride.</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Kalium bertindak balas dengan air membentuk kalium hidroksida dan gas hidrogen.<span class='en-sub'>Potassium reacts with water to form potassium hydroxide and hydrogen gas.</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(4) Gas klorin dialirkan ke dalam larutan natrium hidroksida membentuk natrium klorida, natrium klorat(I) dan air.<span class='en-sub'>Chlorine gas is bubbled into sodium hydroxide solution to form sodium chloride, sodium chlorate(I) and water.</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(5) Wap bromin bertindak balas dengan wul besi panas membentuk ferum(III) bromida.<span class='en-sub'>Bromine vapour reacts with hot iron wool to form iron(III) bromide.</span></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lukisan Susunan Elektron Atom Kumpulan 1 (Li vs Na)</strong><span class='en-sub'>Drill 8: Drawing Electron Arrangements of Group 1 Atoms (Li vs Na)</span>
+<div style='margin:3px 0 5px;'>Lukiskan rajah susunan elektron bagi atom litium (Z = 3) dan atom natrium (Z = 11) bagi membandingkan bilangan petala dan saiz atom.<span class='en-sub'>Draw the electron arrangement diagrams of lithium atom (Z = 3) and sodium atom (Z = 11) to compare the number of shells and atomic size.</span></div>
+<div class='draw-box'><strong>Kotak A: Atom Litium, Li (2.1 — 2 petala berisi elektron)</strong> / <em>Box A: Lithium Atom, Li (2.1 — 2 occupied shells)</em></div>
+<div class='draw-box'><strong>Kotak B: Atom Natrium, Na (2.8.1 — 3 petala berisi elektron, saiz lebih besar)</strong> / <em>Box B: Sodium Atom, Na (2.8.1 — 3 occupied shells, larger atomic size)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (Kala 3 &amp; Unsur Peralihan)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (Period 3 &amp; Transition Elements)</span>
+<div style='margin:3px 0 5px;'>Gariskan jawapan yang tepat di dalam kurungan bagi setiap pernyataan berikut.<span class='en-sub'>Underline the accurate word in brackets for each statement below.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Apabila merentasi Kala 3 dari kiri ke kanan, sifat unsur berubah daripada ( LOGAM → SEPARA LOGAM → BUKAN LOGAM / BUKAN LOGAM → SEPARA LOGAM → LOGAM ).<span class='en-sub'>Going across Period 3 from left to right, elements change from ( METAL → METALLOID → NON-METAL / NON-METAL → METALLOID → METAL ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Silikon(IV) oksida (SiO₂) dan fosforus(V) oksida (P₄O₁₀) ialah oksida ( BES / ASID ) yang bertindak balas dengan alkali.<span class='en-sub'>Silicon(IV) oxide (SiO₂) and phosphorus(V) oxide (P₄O₁₀) are ( BASIC / ACIDIC ) oxides that react with alkalis.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Unsur peralihan terletak di antara Kumpulan ( 1 hingga 2 / 3 hingga 12 ) dan mempunyai takat lebur yang ( TINGGI / RENDAH ).<span class='en-sub'>Transition elements are located in Groups ( 1 to 2 / 3 to 12 ) and have ( HIGH / LOW ) melting points.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Ferum boleh membentuk ion Fe²⁺ berwarna ( HIJAU / PERANG ) dan ion Fe³⁺ berwarna ( HIJAU / PERANG ) dalam larutan akueus.<span class='en-sub'>Iron can form ( GREEN / BROWN ) Fe²⁺ ions and ( GREEN / BROWN ) Fe³⁺ ions in aqueous solution.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Dalam penghidrogenan minyak sayuran untuk membuat marjerin, ( NIKEL / PLATINUM ) digunakan sebagai mangkin.<span class='en-sub'>In the hydrogenation of vegetable oil to make margarine, ( NICKEL / PLATINUM ) is used as the catalyst.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual Aliran Sifat Fizik &amp; Kereaktifan Halogen (Kumpulan 17)</strong><span class='en-sub'>Drill 10: Group 17 Halogens Physical Properties &amp; Reactivity Trend Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual perbandingan unsur Kumpulan 17 pada suhu bilik di bawah.<span class='en-sub'>Complete the comparison table of Group 17 elements at room temperature below.</span></div>
+<table class="std"><thead><tr><th>Halogen</th><th>Formula Molekul</th><th>Keadaan Fizik (Suhu Bilik)</th><th>Warna</th><th>Aliran Kereaktifan</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Fluorin</td><td style='height:26px;'></td><td style='height:26px;'>Gas</td><td style='height:26px;'>Kuning pucat</td><td style='height:26px;'>Paling reaktif</td></tr>
+<tr><td style='height:26px;'>Klorin</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Bromin</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Iodin</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Astatin</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'>Hitam / sangat gelap</td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Latihan Kata Kunci LPM: Penerangan Aliran Berkala</strong><span class='en-sub'>Drill 11: LPM Keyword Drill: Explaining Periodic Trends</span>
+<div style='margin:3px 0 5px;'>Tulis penerangan ringkas mengikut kata kunci skema SPM bagi setiap soalan berikut:<span class='en-sub'>Write a concise explanation using SPM marking keywords for each question below:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Mengapakah takat lebur logam Kumpulan 1 menurun dari litium kepada kalium?<span class='en-sub'>Why does the melting point of Group 1 metals decrease from lithium to potassium?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Mengapakah takat didih gas adi meningkat dari helium kepada argon?<span class='en-sub'>Why does the boiling point of noble gases increase from helium to argon?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Mengapakah logam alkali disimpan di dalam minyak parafin?<span class='en-sub'>Why are alkali metals stored in paraffin oil?</span></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lukisan Susunan Elektron Merentasi Kala 3 (Na vs Cl)</strong><span class='en-sub'>Drill 12: Drawing Electron Arrangements Across Period 3 (Na vs Cl)</span>
+<div style='margin:3px 0 5px;'>Lukiskan susunan elektron bagi atom natrium (Z = 11) dan atom klorin (Z = 17) bagi menunjukkan bilangan petala yang sama tetapi jejari atom klorin lebih kecil.<span class='en-sub'>Draw the electron arrangements of sodium atom (Z = 11) and chlorine atom (Z = 17) to show the same number of shells but smaller atomic radius for chlorine.</span></div>
+<div class='draw-box'><strong>Kotak A: Atom Natrium, Na (2.8.1 — 3 petala, cas nukleus +11, saiz lebih besar)</strong> / <em>Box A: Sodium Atom, Na (2.8.1 — 3 shells, nuclear charge +11, larger size)</em></div>
+<div class='draw-box'><strong>Kotak B: Atom Klorin, Cl (2.8.7 — 3 petala, cas nukleus +17, saiz lebih kecil)</strong> / <em>Box B: Chlorine Atom, Cl (2.8.7 — 3 shells, nuclear charge +17, smaller size)</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Unsur-unsur di dalam Jadual Berkala Unsur Moden disusun mengikut tertib menaik...<span class='en-sub'>Elements in the Modern Periodic Table are arranged in increasing order of...</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>nombor nukleon<span class='en-sub'>nucleon number</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>nombor proton<span class='en-sub'>proton number</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>jisim atom relatif<span class='en-sub'>relative atomic mass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>bilangan neutron<span class='en-sub'>number of neutrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Gas adi manakah yang digunakan untuk mengisi mentol elektrik bagi mengelakkan filamen tungsten daripada terbakar?<span class='en-sub'>Which noble gas is used to fill electric light bulbs to prevent the tungsten filament from burning?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Argon</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Helium</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Neon</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Radon</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Apakah keadaan fizik dan warna bagi unsur bromin, Br₂ pada suhu bilik?<span class='en-sub'>What is the physical state and colour of bromine, Br₂ at room temperature?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gas kuning kehijauan<span class='en-sub'>Greenish-yellow gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pepejal hitam keunguan<span class='en-sub'>Purplish-black solid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Cecair perang kemerahan<span class='en-sub'>Reddish-brown liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Cecair tidak berwarna<span class='en-sub'>Colourless liquid</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Oksida unsur Kala 3 manakah yang bersifat amfoterik?<span class='en-sub'>Which Period 3 oxide is amphoteric?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Natrium oksida, Na₂O<span class='en-sub'>Sodium oxide, Na₂O</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Magnesium oksida, MgO<span class='en-sub'>Magnesium oxide, MgO</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Sulfur dioksida, SO₂<span class='en-sub'>Sulphur dioxide, SO₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Aluminium oksida, Al₂O₃<span class='en-sub'>Aluminium oxide, Al₂O₃</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Unsur peralihan manakah atau sebatiannya yang bertindak sebagai mangkin dalam Proses Sentuh untuk menghasilkan asid sulfurik?<span class='en-sub'>Which transition element or compound acts as a catalyst in the Contact Process to manufacture sulphuric acid?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Serbuk ferum, Fe<span class='en-sub'>Iron powder, Fe</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Vanadium(V) oksida, V₂O₅<span class='en-sub'>Vanadium(V) oxide, V₂O₅</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Platinum, Pt</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Nikel, Ni<span class='en-sub'>Nickel, Ni</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Siapakah ahli sains yang meninggalkan ruang kosong dalam Jadual Berkala bagi unsur-unsur yang belum ditemui dan meramalkan sifatnya?<span class='en-sub'>Which scientist left empty spaces in the Periodic Table for undiscovered elements and predicted their properties?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Dmitri Mendeleev</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Johann Dobereiner</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>John Newlands</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Antoine Lavoisier</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Antara yang berikut, yang manakah merupakan ciri-ciri istimewa bagi unsur peralihan?<span class='en-sub'>Which of the following are special characteristics of transition elements?</span></div>
+<div class="k1-stmts">
+<div>I   Membentuk ion dan sebatian berwarna<span class='en-sub' style='margin-left:18px;'>I   Form coloured ions and compounds</span></div>
+<div>II  Mempunyai lebih daripada satu nombor pengoksidaan<span class='en-sub' style='margin-left:18px;'>II  Have more than one oxidation number</span></div>
+<div>III Bertindak sebagai mangkin dalam industri<span class='en-sub' style='margin-left:18px;'>III Act as catalysts in industry</span></div>
+<div>IV  Mempunyai takat lebur yang sangat rendah<span class='en-sub' style='margin-left:18px;'>IV  Have very low melting points</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Unsur separa logam Kala 3 manakah yang digunakan secara meluas sebagai semikonduktor dalam pembuatan mikrocip komputer?<span class='en-sub'>Which Period 3 metalloid is widely used as a semiconductor in manufacturing computer microchips?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Aluminium</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Fosforus<span class='en-sub'>Phosphorus</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Sulfur<span class='en-sub'>Sulphur</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Silikon<span class='en-sub'>Silicon</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Mengapakah unsur Kumpulan 18 seperti neon (2.8) dan argon (2.8.8) bersifat lengai secara kimia?<span class='en-sub'>Why are Group 18 elements such as neon (2.8) and argon (2.8.8) chemically inert?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Atomnya telah mencapai susunan elektron oktet yang stabil<span class='en-sub'>Their atoms have achieved a stable octet electron arrangement</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atomnya mempunyai saiz yang terlalu besar untuk bertindak balas<span class='en-sub'>Their atoms are too large to react</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Unsur tersebut wujud dalam keadaan gas pada suhu bilik<span class='en-sub'>They exist as gases at room temperature</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Atomnya tidak mempunyai elektron valens<span class='en-sub'>Their atoms have no valence electrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Atom unsur Z mempunyai nombor proton 15. Di manakah kedudukan unsur Z di dalam Jadual Berkala Unsur?<span class='en-sub'>An atom of element Z has proton number 15. Where is element Z located in the Periodic Table?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kumpulan 5, Kala 3<span class='en-sub'>Group 5, Period 3</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kumpulan 15, Kala 3<span class='en-sub'>Group 15, Period 3</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kumpulan 3, Kala 5<span class='en-sub'>Group 3, Period 5</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kumpulan 13, Kala 5<span class='en-sub'>Group 13, Period 5</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Mengapakah kereaktifan logam Kumpulan 1 meningkat apabila menuruni kumpulan daripada litium kepada kalium?<span class='en-sub'>Why does the reactivity of Group 1 metals increase going down the group from lithium to potassium?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bilangan elektron valens bertambah menuruni kumpulan<span class='en-sub'>Number of valence electrons increases down the group</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Daya tarikan nukleus terhadap elektron valens semakin kuat<span class='en-sub'>Nuclear attraction towards the valence electron becomes stronger</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Saiz atom bertambah, daya tarikan nukleus semakin lemah dan atom lebih mudah melepaskan 1 elektron valens<span class='en-sub'>Atomic size increases, nuclear attraction weakens and the atom more easily donates 1 valence electron</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Takat lebur logam meningkat menuruni kumpulan<span class='en-sub'>Melting point of the metals increases down the group</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Mengapakah takat lebur dan takat didih unsur Kumpulan 17 meningkat apabila menuruni kumpulan daripada klorin kepada iodin?<span class='en-sub'>Why do the melting and boiling points of Group 17 elements increase down the group from chlorine to iodine?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Saiz molekul bertambah, daya tarikan antara molekul semakin kuat dan lebih banyak tenaga haba diperlukan untuk mengatasinya<span class='en-sub'>Molecular size increases, intermolecular forces become stronger and more heat energy is needed to overcome them</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ikatan kovalen di dalam molekul dwiatom menjadi semakin kuat<span class='en-sub'>Covalent bonds inside the diatomic molecules become stronger</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Keelektronegatifan halogen meningkat menuruni kumpulan<span class='en-sub'>Electronegativity of halogens increases down the group</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kereaktifan halogen meningkat menuruni kumpulan<span class='en-sub'>Reactivity of halogens increases down the group</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Mengapakah jejari atom berkurang apabila merentasi Kala 3 dari natrium (Z = 11) ke klorin (Z = 17)?<span class='en-sub'>Why does atomic radius decrease across Period 3 from sodium (Z = 11) to chlorine (Z = 17)?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bilangan petala berisi elektron berkurang dari kiri ke kanan<span class='en-sub'>Number of occupied shells decreases from left to right</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bilangan neutron berkurang merentasi Kala 3<span class='en-sub'>Number of neutrons decreases across Period 3</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Daya tolakan antara elektron berkurang dari kiri ke kanan<span class='en-sub'>Repulsion between electrons decreases from left to right</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Nombor proton dan cas positif nukleus bertambah, menarik elektron pada petala lebih rapat ke nukleus<span class='en-sub'>Proton number and positive nuclear charge increase, pulling shell electrons closer to the nucleus</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>Apabila seketul kecil kalium dimasukkan ke dalam besen berisi air, apakah pemerhatian yang betul dan kesan larutan terhasil ke atas kertas litmus merah?<span class='en-sub'>When a small piece of potassium is placed into a basin of water, what is the correct observation and effect of the resulting solution on red litmus paper?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bergerak perlahan; kertas litmus merah kekal merah<span class='en-sub'>Moves slowly; red litmus paper stays red</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bergerak sangat cergas dengan nyalaan ungu/lilac; kertas litmus merah bertukar biru<span class='en-sub'>Moves very vigorously with a lilac flame; red litmus paper turns blue</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tenggelam ke dasar tanpa gelembung gas; kertas litmus merah bertukar putih<span class='en-sub'>Sinks without gas bubbles; red litmus paper turns white</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Terbakar dengan nyalaan biru; kertas litmus biru bertukar merah<span class='en-sub'>Burns with blue flame; blue litmus turns red</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Gas klorin dialirkan ke dalam air suling. Apakah kesan larutan yang terhasil ke atas kertas litmus biru lembap?<span class='en-sub'>Chlorine gas is bubbled into distilled water. What is the effect of the resulting solution on moist blue litmus paper?</span></div>
+<div class="k1-stmts">
+<div>I   Kertas litmus biru bertukar menjadi merah terlebih dahulu (kehadiran asid HCl &amp; HOCl)<span class='en-sub' style='margin-left:18px;'>I   Blue litmus turns red first (due to HCl &amp; HOCl acids)</span></div>
+<div>II  Kertas litmus kemudiannya dilunturkan menjadi putih (sifat peluntur HOCl)<span class='en-sub' style='margin-left:18px;'>II  Litmus paper is then bleached white (bleaching property of HOCl)</span></div>
+<div>III Kertas litmus kekal biru kerana larutan bersifat alkali<span class='en-sub' style='margin-left:18px;'>III Litmus stays blue because the solution is alkaline</span></div>
+<div>IV  Mendakan putih terbentuk di atas kertas litmus<span class='en-sub' style='margin-left:18px;'>IV  White precipitate forms on the litmus paper</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>Rajah 16 menunjukkan sebahagian daripada Jadual Berkala Unsur. Antara pasangan unsur berikut, yang manakah mempunyai sifat kimia yang SAMA?<span class='en-sub'>Diagram 16 shows part of the Periodic Table. Which pair of elements has SIMILAR chemical properties?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b4_periodic_excerpt.png" alt="t4_b4_periodic_excerpt"/><div class="diagram-cap">Rajah 16: Sebahagian Jadual Berkala Unsur<br/><em>Diagram 16: Part of the Periodic Table</em></div></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Q dan Y<span class='en-sub'>Q and Y</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>S dan T<span class='en-sub'>S and T</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>T dan U<span class='en-sub'>T and U</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>P dan Q<span class='en-sub'>P and Q</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>Rubidium (Rb) terletak di bawah kalium dalam Kumpulan 1. Ramalkan sifat rubidium berbanding kalium.<span class='en-sub'>Rubidium (Rb) is located below potassium in Group 1. Predict the properties of rubidium compared to potassium.</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Takat lebur lebih tinggi dan kurang reaktif dengan air<span class='en-sub'>Higher melting point and less reactive with water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Takat lebur lebih rendah dan bertindak balas lebih cergas dengan air<span class='en-sub'>Lower melting point and reacts more vigorously with water</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Takat lebur lebih tinggi dan bertindak balas lebih cergas dengan air<span class='en-sub'>Higher melting point and reacts more vigorously with water</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tidak bertindak balas dengan air dan sangat keras<span class='en-sub'>Does not react with water and is very hard</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>Astatin (At) berada di bawah iodin dalam Kumpulan 17. Pernyataan manakah yang paling tepat mengenai astatin?<span class='en-sub'>Astatine (At) is below iodine in Group 17. Which statement is most accurate about astatine?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gas berwarna terang dan lebih reaktif daripada klorin<span class='en-sub'>Light-coloured gas and more reactive than chlorine</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Cecair perang yang bertindak balas cergas dengan wul besi<span class='en-sub'>Brown liquid reacting vigorously with iron wool</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pepejal berwarna gelap, takat lebur lebih tinggi daripada iodin dan kurang reaktif daripada iodin<span class='en-sub'>Dark-coloured solid, higher melting point than iodine and less reactive than iodine</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Wujud sebagai gas monoatom yang lengai secara kimia<span class='en-sub'>Exists as a chemically inert monoatomic gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>4.6 g logam natrium dibakar lengkap dalam gas oksigen membentuk natrium oksida:<br/>4Na(p) + O₂(g) → 2Na₂O(p)<br/>Hitungkan isi padu gas oksigen yang diperlukan pada keadaan bilik. [JAR: Na = 23; Vₘ = 24 dm³ mol⁻¹]<span class='en-sub'>4.6 g of sodium burns completely in oxygen: 4Na(s) + O₂(g) → 2Na₂O(s). Calculate the volume of O₂ needed at room conditions.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>4.8 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2.4 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>0.6 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>1.2 dm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Tiga oksida unsur Kala 3 (X, Y dan Z) diuji dengan asid nitrik dan larutan natrium hidroksida:<br/>• Oksida X: bertindak balas dengan kedua-dua HNO₃ dan NaOH<br/>• Oksida Y: hanya bertindak balas dengan HNO₃<br/>• Oksida Z: hanya bertindak balas dengan NaOH<br/>Susunkan unsur X, Y dan Z mengikut tertib MENAIK nombor proton.<span class='en-sub'>Three Period 3 oxides (X, Y, Z) tested: X reacts with both HNO₃ and NaOH; Y reacts only with HNO₃; Z reacts only with NaOH. Arrange X, Y and Z in INCREASING order of proton number.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Y, X, Z</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Z, X, Y</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>X, Y, Z</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Y, Z, X</span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Ahli sains manakah yang mengelaskan unsur-unsur kepada kumpulan tiga unsur yang mempunyai sifat kimia serupa, dikenali sebagai Hukum Triad?<span class='en-sub'>Which scientist classified elements into groups of three with similar chemical properties, known as the Law of Triads?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>John Newlands</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Lothar Meyer</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Johann Dobereiner</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Henry Moseley</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Apakah sumbangan utama John Newlands dalam sejarah perkembangan Jadual Berkala Unsur?<span class='en-sub'>What was John Newlands&#x27; main contribution to the historical development of the Periodic Table?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Menyusun unsur mengikut tertib menaik jisim atom dan mendapati sifat unsur berulang pada setiap unsur kelapan<span class='en-sub'>Arranged elements in increasing atomic mass and noticed properties repeated every eighth element</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mengelaskan unsur kepada gas, logam, bukan logam dan oksida logam<span class='en-sub'>Classified elements into gases, metals, non-metals and metal oxides</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Menentukan nombor proton menggunakan spektrum sinar-X<span class='en-sub'>Determined proton numbers using X-ray spectra</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Memplot graf isi padu atom melawan jisim atom unsur<span class='en-sub'>Plotted a graph of atomic volume against atomic mass</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Mengapakah gas helium digunakan untuk mengisi belon kaji cuaca berbanding gas hidrogen?<span class='en-sub'>Why is helium gas used to fill weather balloons instead of hydrogen gas?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Helium lebih tumpat daripada udara dan mudah terbakar<span class='en-sub'>Helium is denser than air and flammable</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Helium mempunyai warna cerah yang mudah dilihat di langit<span class='en-sub'>Helium has a bright colour easily seen in the sky</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Helium bertindak balas dengan oksigen menghasilkan tenaga angkat<span class='en-sub'>Helium reacts with oxygen to generate lift</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Helium berketumpatan rendah dan bersifat lengai serta tidak mudah terbakar<span class='en-sub'>Helium has low density and is chemically inert and non-flammable</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Logam alkali seperti natrium dan kalium wajib disimpan di dalam botol berisi minyak parafin. Mengapakah langkah keselamatan ini diambil?<span class='en-sub'>Alkali metals such as sodium and potassium must be stored in bottles containing paraffin oil. Why is this safety precaution taken?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk melarutkan lapisan oksida pada permukaan logam<span class='en-sub'>To dissolve the oxide layer on the metal surface</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk mengelakkan logam daripada bertindak balas dengan oksigen dan wap air di udara<span class='en-sub'>To prevent the metals from reacting with oxygen and water vapour in the air</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk meningkatkan takat lebur logam alkali<span class='en-sub'>To increase the melting point of alkali metals</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk menjadikan logam lebih keras sebelum dipotong<span class='en-sub'>To make the metals harder before cutting</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Apakah keadaan fizik dan warna bagi unsur iodin, I₂ pada suhu dan tekanan bilik?<span class='en-sub'>What is the physical state and colour of iodine, I₂ at room temperature and pressure?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gas kuning kehijauan<span class='en-sub'>Greenish-yellow gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pepejal hitam keunguan<span class='en-sub'>Purplish-black solid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Cecair perang kemerahan<span class='en-sub'>Reddish-brown liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pepejal putih berkilau<span class='en-sub'>Shiny white solid</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Antara oksida unsur Kala 3 berikut, yang manakah merupakan suatu oksida bes?<span class='en-sub'>Which of the following Period 3 oxides is a basic oxide?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Silikon(IV) oksida, SiO₂<span class='en-sub'>Silicon(IV) oxide, SiO₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Fosforus(V) oksida, P₄O₁₀<span class='en-sub'>Phosphorus(V) oxide, P₄O₁₀</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Aluminium oksida, Al₂O₃<span class='en-sub'>Aluminium oxide, Al₂O₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Magnesium oksida, MgO<span class='en-sub'>Magnesium oxide, MgO</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Unsur peralihan manakah yang bertindak sebagai mangkin dalam Proses Haber bagi pembuatan gas ammonia secara besar-besaran?<span class='en-sub'>Which transition element acts as a catalyst in the Haber Process for large-scale manufacture of ammonia gas?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Serbuk ferum, Fe<span class='en-sub'>Iron powder, Fe</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Vanadium(V) oksida, V₂O₅<span class='en-sub'>Vanadium(V) oxide, V₂O₅</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Platinum, Pt</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kuprum, Cu<span class='en-sub'>Copper, Cu</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Antara padanan ion unsur peralihan dan warna larutan akueusnya berikut, yang manakah BETUL?<span class='en-sub'>Which of the following pairs of transition metal ions and their aqueous solution colours are CORRECT?</span></div>
+<div class="k1-stmts">
+<div>I   Ion kuprum(II), Cu²⁺ — Biru<span class='en-sub' style='margin-left:18px;'>I   Copper(II) ion, Cu²⁺ — Blue</span></div>
+<div>II  Ion ferum(II), Fe²⁺ — Hijau<span class='en-sub' style='margin-left:18px;'>II  Iron(II) ion, Fe²⁺ — Green</span></div>
+<div>III Ion manganat(VII), MnO₄⁻ — Ungu<span class='en-sub' style='margin-left:18px;'>III Manganate(VII) ion, MnO₄⁻ — Purple</span></div>
+<div>IV  Ion dikromat(VI), Cr₂O₇²⁻ — Tidak berwarna<span class='en-sub' style='margin-left:18px;'>IV  Dichromate(VI) ion, Cr₂O₇²⁻ — Colourless</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Atom unsur K mempunyai susunan elektron 2.8.8.2. Di manakah kedudukan unsur K di dalam Jadual Berkala Unsur?<span class='en-sub'>An atom of element K has electron arrangement 2.8.8.2. Where is element K located in the Periodic Table?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kumpulan 12, Kala 4<span class='en-sub'>Group 12, Period 4</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kumpulan 4, Kala 2<span class='en-sub'>Group 4, Period 2</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kumpulan 18, Kala 4<span class='en-sub'>Group 18, Period 4</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kumpulan 2, Kala 4<span class='en-sub'>Group 2, Period 4</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Walaupun atom helium (Z = 2) hanya mempunyai 2 elektron valens, ia diletakkan dalam Kumpulan 18 dan bukan Kumpulan 2. Mengapa?<span class='en-sub'>Although a helium atom (Z = 2) has only 2 valence electrons, it is placed in Group 18 instead of Group 2. Why?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Helium ialah logam yang sangat lembut dan reaktif<span class='en-sub'>Helium is a very soft and reactive metal</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Petala pertamanya telah penuh dan mencapai susunan elektron duplet yang stabil serta lengai<span class='en-sub'>Its first shell is completely filled, achieving a stable duplet electron arrangement and inertness</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Helium wujud sebagai molekul dwiatom seperti halogen<span class='en-sub'>Helium exists as diatomic molecules like halogens</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Helium mempunyai nombor nukleon yang paling tinggi dalam Kala 1<span class='en-sub'>Helium has the highest nucleon number in Period 1</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Mengapakah takat didih unsur Kumpulan 18 meningkat apabila menuruni kumpulan daripada helium kepada kripton?<span class='en-sub'>Why does the boiling point of Group 18 elements increase going down the group from helium to krypton?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Saiz atom bertambah, daya tarikan antara atom semakin kuat dan lebih banyak tenaga haba diperlukan untuk mengatasinya<span class='en-sub'>Atomic size increases, interatomic forces become stronger and more heat energy is needed to overcome them</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kereaktifan gas adi meningkat dengan ketara menuruni kumpulan<span class='en-sub'>Reactivity of noble gases increases significantly down the group</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bilangan elektron valens bertambah daripada 2 kepada 18<span class='en-sub'>Number of valence electrons increases from 2 to 18</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ikatan ion antara atom gas adi menjadi semakin kuat<span class='en-sub'>Ionic bonds between noble gas atoms become stronger</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Mengapakah takat lebur logam Kumpulan 1 menurun apabila menuruni kumpulan daripada litium (181 °C) kepada kalium (64 °C)?<span class='en-sub'>Why does the melting point of Group 1 metals decrease going down the group from lithium (181 °C) to potassium (64 °C)?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Daya tarikan antara molekul dwiatom semakin lemah<span class='en-sub'>Intermolecular forces between diatomic molecules weaken</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bilangan elektron valens berkurang menuruni kumpulan<span class='en-sub'>Number of valence electrons decreases down the group</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Saiz atom bertambah, ikatan logam antara atom semakin lemah dan kurang tenaga haba diperlukan untuk mengatasinya<span class='en-sub'>Atomic size increases, metallic bonding between atoms weakens and less heat energy is needed to overcome it</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ketumpatan logam menurun secara mendadak menuruni kumpulan<span class='en-sub'>Density of the metals decreases sharply down the group</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Mengapakah kereaktifan unsur Kumpulan 17 berkurang apabila menuruni kumpulan daripada klorin kepada iodin?<span class='en-sub'>Why does the reactivity of Group 17 elements decrease going down the group from chlorine to iodine?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bilangan elektron valens berkurang daripada 7 kepada 5<span class='en-sub'>Number of valence electrons decreases from 7 to 5</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Saiz atom berkurang dan atom lebih mudah menderma elektron<span class='en-sub'>Atomic size decreases and atoms donate electrons more easily</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Saiz atom bertambah, daya tarikan nukleus terhadap elektron masuk melemah dan atom lebih sukar menarik 1 elektron<span class='en-sub'>Atomic size increases, nuclear attraction for an incoming electron weakens and it is harder to attract 1 electron</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Takat didih menurun dan molekul menjadi tidak stabil<span class='en-sub'>Boiling point decreases and molecules become unstable</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Apakah perubahan yang berlaku apabila merentasi Kala 3 dari natrium (Z = 11) ke klorin (Z = 17)?<span class='en-sub'>What changes occur going across Period 3 from sodium (Z = 11) to chlorine (Z = 17)?</span></div>
+<div class="k1-stmts">
+<div>I   Jejari atom semakin berkurang<span class='en-sub' style='margin-left:18px;'>I   Atomic radius decreases</span></div>
+<div>II  Keelektronegatifan semakin meningkat<span class='en-sub' style='margin-left:18px;'>II  Electronegativity increases</span></div>
+<div>III Sifat unsur berubah daripada logam kepada separa logam dan bukan logam<span class='en-sub' style='margin-left:18px;'>III Nature changes from metal to metalloid and non-metal</span></div>
+<div>IV  Bilangan petala berisi elektron bertambah daripada 1 kepada 7<span class='en-sub' style='margin-left:18px;'>IV  Number of occupied electron shells increases from 1 to 7</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Gas klorin dialirkan ke dalam larutan natrium hidroksida pada suhu bilik. Apakah hasil tindak balas yang terbentuk?<span class='en-sub'>Chlorine gas is bubbled into sodium hydroxide solution at room temperature. What products are formed?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Natrium klorida dan gas hidrogen sahaja<span class='en-sub'>Sodium chloride and hydrogen gas only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Natrium oksida dan asid hidroklorik<span class='en-sub'>Sodium oxide and hydrochloric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mendakan perang ferum(III) klorida dan air<span class='en-sub'>Brown precipitate of iron(III) chloride and water</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Larutan tidak berwarna mengandungi natrium klorida, natrium klorat(I) dan air<span class='en-sub'>Colourless solution containing sodium chloride, sodium chlorate(I) and water</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Rajah 36 menunjukkan sebahagian daripada Jadual Berkala Unsur. Unsur manakah yang membentuk oksida yang bertindak balas dengan kedua-dua asid nitrik dan larutan natrium hidroksida?<span class='en-sub'>Diagram 36 shows part of the Periodic Table. Which element forms an oxide that reacts with both nitric acid and sodium hydroxide solution?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b4_periodic_excerpt.png" alt="t4_b4_periodic_excerpt"/><div class="diagram-cap">Rajah 36: Sebahagian Jadual Berkala Unsur<br/><em>Diagram 36: Part of the Periodic Table</em></div></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>S</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>T</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>U</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>W</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>7.8 g logam kalium bertindak balas lengkap dengan air berlebihan mengikut persamaan:<br/>2K(p) + 2H₂O(ce) → 2KOH(ak) + H₂(g)<br/>Hitungkan isi padu gas hidrogen yang dibebaskan pada keadaan bilik. [JAR: K = 39; Vₘ = 24 dm³ mol⁻¹]<span class='en-sub'>7.8 g of potassium reacts completely with excess water: 2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g). Calculate the volume of hydrogen gas released at room conditions. [RAM: K = 39; Vₘ = 24 dm³ mol⁻¹]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>1.2 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2.4 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>4.8 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>9.6 dm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>Unsur J terletak di atas klorin dalam Kumpulan 17 dengan nombor proton 9. Ramalkan sifat unsur J berbanding klorin.<span class='en-sub'>Element J is located above chlorine in Group 17 with proton number 9. Predict the properties of element J compared to chlorine.</span></div>
+<div class="k1-stmts">
+<div>I   Saiz atom J lebih kecil daripada klorin<span class='en-sub' style='margin-left:18px;'>I   Atomic size of J is smaller than chlorine</span></div>
+<div>II  J lebih reaktif daripada klorin terhadap wul besi panas<span class='en-sub' style='margin-left:18px;'>II  J is more reactive than chlorine towards hot iron wool</span></div>
+<div>III Takat didih J lebih rendah daripada klorin<span class='en-sub' style='margin-left:18px;'>III Boiling point of J is lower than chlorine</span></div>
+<div>IV  J wujud sebagai pepejal hitam pada suhu bilik<span class='en-sub' style='margin-left:18px;'>IV  J exists as a black solid at room temperature</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>Unsur M bertindak balas dengan klorin membentuk dua sebatian berbeza, iaitu MCl₂ (berwarna hijau dalam air) dan MCl₃ (berwarna perang dalam air). Di manakah kedudukan unsur M dalam Jadual Berkala?<span class='en-sub'>Element M reacts with chlorine to form two different compounds, MCl₂ (green in water) and MCl₃ (brown in water). Where is element M located in the Periodic Table?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Di antara Kumpulan 3 hingga Kumpulan 12 (Unsur Peralihan)<span class='en-sub'>Between Groups 3 and 12 (Transition Elements)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kumpulan 2 (Logam Alkali Bumi)<span class='en-sub'>Group 2 (Alkaline Earth Metals)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kumpulan 13 (Kumpulan Boron)<span class='en-sub'>Group 13 (Boron Group)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kumpulan 17 (Halogen)<span class='en-sub'>Group 17 (Halogens)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Nombor proton bagi empat unsur ialah E = 11, F = 13, G = 17 dan H = 19. Antara pernyataan berikut, yang manakah BENAR tentang unsur-unsur tersebut?<span class='en-sub'>The proton numbers of four elements are E = 11, F = 13, G = 17 and H = 19. Which of the following statements are TRUE about these elements?</span></div>
+<div class="k1-stmts">
+<div>I   Unsur E dan H terletak dalam kumpulan yang sama dan mempunyai sifat kimia serupa<span class='en-sub' style='margin-left:18px;'>I   Elements E and H are in the same group and have similar chemical properties</span></div>
+<div>II  Unsur H bertindak balas lebih cergas dengan air berbanding unsur E<span class='en-sub' style='margin-left:18px;'>II  Element H reacts more vigorously with water than element E</span></div>
+<div>III Jejari atom G lebih kecil daripada jejari atom E<span class='en-sub' style='margin-left:18px;'>III Atomic radius of G is smaller than that of E</span></div>
+<div>IV  Oksida bagi unsur F ialah oksida bes tulen<span class='en-sub' style='margin-left:18px;'>IV  The oxide of element F is a purely basic oxide</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Siapakah ahli sains pertama yang mengelaskan unsur-unsur kepada empat kumpulan iaitu gas, bukan logam, logam dan oksida logam?<span class='en-sub'>Who was the first scientist to classify elements into four groups: gases, non-metals, metals and metal oxides?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Dmitri Mendeleev</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Antoine Lavoisier</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Johann Dobereiner</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Henry Moseley</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Bagaimanakah Lothar Meyer menunjukkan bahawa sifat unsur berulang secara berkala dengan jisim atomnya?<span class='en-sub'>How did Lothar Meyer demonstrate that the properties of elements recur periodically with their atomic masses?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Dengan mengelaskan unsur mengikut bilangan elektron valens<span class='en-sub'>By classifying elements according to number of valence electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Dengan menembak logam menggunakan sinar-X<span class='en-sub'>By bombarding metals with X-rays</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Dengan menyusun unsur dalam kumpulan tiga unsur<span class='en-sub'>By arranging elements in groups of three</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Dengan memplot graf isi padu atom melawan jisim atom unsur<span class='en-sub'>By plotting a graph of atomic volume against atomic mass of elements</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Gas adi manakah yang digunakan secara meluas untuk mengisi tiub lampu papan iklan yang memancarkan cahaya merah-jingga terang?<span class='en-sub'>Which noble gas is widely used to fill advertising signboard tubes that emit bright reddish-orange light?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Neon</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Helium</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Argon</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Radon</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Apakah keadaan fizik dan warna bagi unsur klorin, Cl₂ pada suhu bilik?<span class='en-sub'>What is the physical state and colour of chlorine, Cl₂ at room temperature?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Cecair perang kemerahan<span class='en-sub'>Reddish-brown liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pepejal hitam keunguan<span class='en-sub'>Purplish-black solid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gas kuning kehijauan<span class='en-sub'>Greenish-yellow gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gas tidak berwarna<span class='en-sub'>Colourless gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Unsur peralihan manakah yang digunakan sebagai mangkin dalam Proses Ostwald untuk menghasilkan asid nitrik?<span class='en-sub'>Which transition element is used as a catalyst in the Ostwald Process to manufacture nitric acid?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Platinum, Pt</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Nikel, Ni<span class='en-sub'>Nickel, Ni</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ferum, Fe<span class='en-sub'>Iron, Fe</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Zink, Zn<span class='en-sub'>Zinc, Zn</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Antara yang berikut, oksida unsur Kala 3 manakah yang bersifat oksida asid dan wujud sebagai pepejal pada suhu bilik?<span class='en-sub'>Which of the following Period 3 oxides is an acidic oxide that exists as a solid at room temperature?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Natrium oksida, Na₂O<span class='en-sub'>Sodium oxide, Na₂O</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Aluminium oksida, Al₂O₃<span class='en-sub'>Aluminium oxide, Al₂O₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Silikon(IV) oksida, SiO₂<span class='en-sub'>Silicon(IV) oxide, SiO₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Magnesium oksida, MgO<span class='en-sub'>Magnesium oxide, MgO</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Antara ion berikut, yang manakah merupakan contoh ion kompleks yang dibentuk oleh unsur peralihan?<span class='en-sub'>Which of the following ions is an example of a complex ion formed by a transition element?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ion natrium, Na⁺<span class='en-sub'>Sodium ion, Na⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ion klorida, Cl⁻<span class='en-sub'>Chloride ion, Cl⁻</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ion magnesium, Mg²⁺<span class='en-sub'>Magnesium ion, Mg²⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ion tetraaminakuprum(II), [Cu(NH₃)₄]²⁺<span class='en-sub'>Tetraamminecopper(II) ion, [Cu(NH₃)₄]²⁺</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Antara yang berikut, yang manakah merupakan sifat fizik bagi logam alkali Kumpulan 1 seperti litium, natrium dan kalium?<span class='en-sub'>Which of the following are physical properties of Group 1 alkali metals such as lithium, sodium and potassium?</span></div>
+<div class="k1-stmts">
+<div>I   Pepejal lembut yang mudah dipotong menggunakan pisau<span class='en-sub' style='margin-left:18px;'>I   Soft solids easily cut with a knife</span></div>
+<div>II  Permukaan berkilat keperakan apabila baru dipotong<span class='en-sub' style='margin-left:18px;'>II  Shiny silvery surface when freshly cut</span></div>
+<div>III Berketumpatan rendah dan terapung di atas permukaan air<span class='en-sub' style='margin-left:18px;'>III Low density and float on the surface of water</span></div>
+<div>IV  Mempunyai takat lebur yang sangat tinggi melebihi 1000 °C<span class='en-sub' style='margin-left:18px;'>IV  Have very high melting points above 1000 °C</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Atom bagi unsur L mempunyai 3 petala berisi elektron dan 6 elektron valens. Apakah nombor proton dan kedudukan kumpulan bagi unsur L?<span class='en-sub'>An atom of element L has 3 occupied electron shells and 6 valence electrons. What is the proton number and group of element L?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Nombor proton = 14, Kumpulan 14<span class='en-sub'>Proton number = 14, Group 14</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Nombor proton = 16, Kumpulan 6<span class='en-sub'>Proton number = 16, Group 6</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Nombor proton = 16, Kumpulan 16<span class='en-sub'>Proton number = 16, Group 16</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Nombor proton = 8, Kumpulan 16<span class='en-sub'>Proton number = 8, Group 16</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Logam natrium dibakar dalam gas oksigen membentuk pepejal putih X. Pepejal X kemudiannya dilarutkan ke dalam air suling membentuk larutan Y. Apakah kesan larutan Y ke atas penunjuk fenolftalein?<span class='en-sub'>Sodium metal is burned in oxygen gas to form white solid X. Solid X is then dissolved in distilled water to form solution Y. What is the effect of solution Y on phenolphthalein indicator?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Fenolftalein tidak berwarna bertukar menjadi merah jambu kerana larutan Y bersifat alkali<span class='en-sub'>Colourless phenolphthalein turns pink because solution Y is alkaline</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Fenolftalein kekal tidak berwarna kerana larutan Y bersifat asid<span class='en-sub'>Phenolphthalein remains colourless because solution Y is acidic</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Fenolftalein bertukar menjadi kuning kerana larutan Y bersifat neutral<span class='en-sub'>Phenolphthalein turns yellow because solution Y is neutral</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Mendakan putih terbentuk kerana X tidak larut dalam air<span class='en-sub'>White precipitate forms because X is insoluble in water</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Mengapakah unsur-unsur Kumpulan 18 wujud sebagai gas monoatom dan bukan molekul dwiatom seperti gas klorin atau oksigen?<span class='en-sub'>Why do Group 18 elements exist as monoatomic gases rather than diatomic molecules like chlorine or oxygen?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Atomnya mempunyai jejari yang terlalu kecil untuk membentuk ikatan<span class='en-sub'>Their atoms have radii too small to form bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atomnya tidak mempunyai proton di dalam nukleus<span class='en-sub'>Their atoms have no protons in the nucleus</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Atomnya sentiasa menderma semua elektron valens kepada udara<span class='en-sub'>Their atoms always donate all valence electrons to air</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Atomnya telah mencapai susunan elektron duplet atau oktet yang stabil dan tidak perlu berkongsi elektron<span class='en-sub'>Their atoms have achieved stable duplet or octet arrangements and do not need to share electrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>Gas klorin, wap bromin dan wap iodin dialirkan secara berasingan ke atas wul besi panas. Pernyataan manakah yang betul tentang pemerhatian eksperimen ini?<span class='en-sub'>Chlorine gas, bromine vapour and iodine vapour are passed separately over hot iron wool. Which statement is correct about the observations?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Iodin menyala paling terang manakala klorin membara paling malap<span class='en-sub'>Iodine burns brightest while chlorine glows dimmest</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kecergasan baraan wul besi berkurang dari klorin → bromin → iodin dan kesemuanya membentuk pepejal perang<span class='en-sub'>Vigour of glowing iron wool decreases from chlorine → bromine → iodine and all form a brown solid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Hanya klorin yang bertindak balas dengan wul besi panas<span class='en-sub'>Only chlorine reacts with hot iron wool</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pepejal putih terbentuk bagi ketiga-tiga tindak balas<span class='en-sub'>A white solid is formed in all three reactions</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Antara pernyataan berikut, yang manakah BENAR mengenai aluminium oksida, Al₂O₃?<span class='en-sub'>Which of the following statements are TRUE about aluminium oxide, Al₂O₃?</span></div>
+<div class="k1-stmts">
+<div>I   Bertindak balas dengan asid nitrik membentuk aluminium nitrat dan air<span class='en-sub' style='margin-left:18px;'>I   Reacts with nitric acid to form aluminium nitrate and water</span></div>
+<div>II  Bertindak balas dengan larutan natrium hidroksida membentuk natrium aluminat dan air<span class='en-sub' style='margin-left:18px;'>II  Reacts with sodium hydroxide solution to form sodium aluminate and water</span></div>
+<div>III Tidak larut di dalam air suling<span class='en-sub' style='margin-left:18px;'>III Insoluble in distilled water</span></div>
+<div>IV  Menukarkan kertas litmus biru lembap kepada merah dengan cepat<span class='en-sub' style='margin-left:18px;'>IV  Rapidly turns moist blue litmus paper red</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Ferum boleh membentuk dua jenis oksida iaitu FeO dan Fe₂O₃, manakala magnesium hanya membentuk satu jenis oksida iaitu MgO. Mengapa?<span class='en-sub'>Iron can form two types of oxides, FeO and Fe₂O₃, whereas magnesium only forms one oxide, MgO. Why?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Magnesium lebih reaktif daripada ferum terhadap oksigen<span class='en-sub'>Magnesium is more reactive than iron towards oxygen</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ferum ialah bukan logam yang berkongsi elektron dengan oksigen<span class='en-sub'>Iron is a non-metal that shares electrons with oxygen</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Magnesium mempunyai lebih banyak petala elektron daripada ferum<span class='en-sub'>Magnesium has more electron shells than iron</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ferum ialah unsur peralihan yang mempunyai lebih daripada satu nombor pengoksidaan (+2 dan +3)<span class='en-sub'>Iron is a transition element with more than one oxidation number (+2 and +3)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Sesium (Cs) terletak jauh di bawah litium (Li) dalam Kumpulan 1 dan mempunyai takat lebur hanya 28.5 °C. Mengapakah takat lebur sesium jauh lebih rendah daripada litium?<span class='en-sub'>Caesium (Cs) is far below lithium (Li) in Group 1 and has a melting point of only 28.5 °C. Why is caesium&#x27;s melting point much lower than lithium&#x27;s?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Saiz atom sesium jauh lebih besar, maka ikatan logam antara atomnya jauh lebih lemah<span class='en-sub'>Caesium&#x27;s atomic size is much larger, so metallic bonding between its atoms is much weaker</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Sesium tidak mempunyai elektron valens untuk membentuk ikatan<span class='en-sub'>Caesium has no valence electrons to form bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Sesium wujud sebagai molekul dwiatom pada suhu bilik<span class='en-sub'>Caesium exists as diatomic molecules at room temperature</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Sesium mempunyai cas positif nukleus yang lebih kecil daripada litium<span class='en-sub'>Caesium has a smaller positive nuclear charge than lithium</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Berdasarkan Rajah 56, susunkan unsur Kala 3 iaitu S, T, U dan W mengikut tertib MENURUN saiz atom.<span class='en-sub'>Based on Diagram 56, arrange Period 3 elements S, T, U and W in DECREASING order of atomic size.</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b4_periodic_excerpt.png" alt="t4_b4_periodic_excerpt"/><div class="diagram-cap">Rajah 56: Sebahagian Jadual Berkala Unsur<br/><em>Diagram 56: Part of the Periodic Table</em></div></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>W, U, T, S</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>T, S, W, U</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>S, T, U, W</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>U, W, S, T</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>5.6 g wul besi panas bertindak balas lengkap dengan gas klorin berlebihan mengikut persamaan:<br/>2Fe(p) + 3Cl₂(g) → 2FeCl₃(p)<br/>Hitungkan jisim pepejal ferum(III) klorida yang terhasil. [JAR: Fe = 56, Cl = 35.5]<span class='en-sub'>5.6 g of hot iron wool reacts completely with excess chlorine gas: 2Fe(s) + 3Cl₂(g) → 2FeCl₃(s). Calculate the mass of iron(III) chloride formed. [RAM: Fe = 56, Cl = 35.5]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>9.15 g</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>12.70 g</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>32.50 g</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>16.25 g</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>Unsur X (nombor proton 19) bertindak balas dengan unsur Y (nombor proton 17) membentuk sebatian XY. Pernyataan manakah yang BETUL mengenai tindak balas ini?<span class='en-sub'>Element X (proton number 19) reacts with element Y (proton number 17) to form compound XY. Which statements are CORRECT about this reaction?</span></div>
+<div class="k1-stmts">
+<div>I   Atom X menderma 1 elektron valens untuk membentuk ion X⁺<span class='en-sub' style='margin-left:18px;'>I   Atom X donates 1 valence electron to form X⁺ ion</span></div>
+<div>II  Atom Y menerima 1 elektron untuk membentuk ion Y⁻<span class='en-sub' style='margin-left:18px;'>II  Atom Y accepts 1 electron to form Y⁻ ion</span></div>
+<div>III Sebatian XY yang terbentuk ialah pepejal putih<span class='en-sub' style='margin-left:18px;'>III Compound XY formed is a white solid</span></div>
+<div>IV  Tindak balas ini kurang cergas berbanding tindak balas natrium (Z = 11) dengan unsur Y<span class='en-sub' style='margin-left:18px;'>IV  This reaction is less vigorous than that of sodium (Z = 11) with element Y</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>Mengapakah unsur separa logam seperti silikon (Si) dan germanium (Ge) sangat sesuai digunakan dalam pembuatan mikrocip elektronik dan panel suria berbanding natrium atau sulfur?<span class='en-sub'>Why are metalloids such as silicon (Si) and germanium (Ge) highly suitable for manufacturing electronic microchips and solar panels compared to sodium or sulphur?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bersifat lembut dan mudah bertindak balas dengan air<span class='en-sub'>Soft and readily react with water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Wujud sebagai gas lengai yang tidak mengkonduksi elektrik<span class='en-sub'>Exist as inert gases that do not conduct electricity</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bersifat semikonduktor yang kekonduksian elektriknya boleh dikawal melalui suhu atau penambahan bendasing<span class='en-sub'>Act as semiconductors whose electrical conductivity can be controlled by temperature or doping</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Membentuk ion berwarna yang menyerap cahaya inframerah<span class='en-sub'>Form coloured ions that absorb infrared light</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>Susunan elektron bagi empat unsur ialah P (2.8.1), Q (2.8.7), R (2.8.8.1) dan S (2.8.18.7). Antara pasangan unsur berikut, yang manakah akan bertindak balas PALING CERGAS antara satu sama lain?<span class='en-sub'>The electron arrangements of four elements are P (2.8.1), Q (2.8.7), R (2.8.8.1) and S (2.8.18.7). Which pair of elements will react MOST VIGOROUSLY with each other?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>P dan S<span class='en-sub'>P and S</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>R dan Q<span class='en-sub'>R and Q</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>P dan Q<span class='en-sub'>P and Q</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>R dan S<span class='en-sub'>R and S</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Rajah 1 menunjukkan sebahagian daripada Jadual Berkala Unsur dengan unsur-unsur P, Q, R, S, T, U, V, W, X dan Y (huruf bukan simbol sebenar).<span class='en-sub' style='margin-left:18px;'>Diagram 1 shows part of the Periodic Table with elements P, Q, R, S, T, U, V, W, X and Y (letters are not actual symbols).</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b4_periodic_excerpt.png" alt="t4_b4_periodic_excerpt"/><div class="diagram-cap">Rajah 1: Sebahagian Jadual Berkala Unsur<br/><em>Diagram 1: Part of the Periodic Table</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan satu unsur dalam Rajah 1 yang wujud sebagai gas monoatom.<span class='en-sub'>State one element in Diagram 1 that exists as a monoatomic gas.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Kenal pasti huruf yang mewakili unsur peralihan dan nyatakan satu ciri istimewanya.<span class='en-sub'>Identify the letter representing a transition element and state one of its special characteristics.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa unsur X tidak bertindak balas dengan unsur lain.<span class='en-sub'>Explain why element X does not react with other elements.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Jadual 2 menunjukkan susunan elektron bagi dua unsur Kumpulan 1, iaitu unsur Q (2.1) dan unsur S (2.8.1).<span class='en-sub' style='margin-left:18px;'>Table 2 shows the electron arrangements of two Group 1 elements, Q (2.1) and S (2.8.1).</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan nama biasa bagi unsur dalam Kumpulan 1.<span class='en-sub'>State the common name for Group 1 elements.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan kedudukan unsur S dalam Jadual Berkala Unsur berserta sebabnya.<span class='en-sub'>State the position of element S in the Periodic Table with reasons.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan kimia seimbang apabila unsur S bertindak balas dengan air dan nyatakan satu pemerhatian.<span class='en-sub'>Write the balanced chemical equation when element S reacts with water and state one observation.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Unsur manakah yang lebih reaktif apabila bertindak balas dengan air, Q atau S? Terangkan berdasarkan saiz atom.<span class='en-sub'>Which element is more reactive with water, Q or S? Explain based on atomic size.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; Gas klorin (Cl₂) dan wap bromin (Br₂) masing-masing dialirkan ke atas wul besi panas di dalam makmal kimia.<span class='en-sub' style='margin-left:18px;'>Chlorine gas (Cl₂) and bromine vapour (Br₂) are each passed over hot iron wool in the chemistry laboratory.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan warna hasil pepejal yang terbentuk apabila gas klorin bertindak balas dengan wul besi panas.<span class='en-sub'>State the colour of the solid product formed when chlorine gas reacts with hot iron wool.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan fungsi soda kapur (atau larutan NaOH) di hujung salur kaca dalam eksperimen ini.<span class='en-sub'>State the function of soda lime (or NaOH solution) at the end of the glass tube.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan kimia seimbang bagi tindak balas antara gas klorin dengan wul besi panas.<span class='en-sub'>Write the balanced chemical equation for the reaction between chlorine gas and hot iron wool.</span></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Bandingkan kecergasan baraan wul besi apabila bertindak balas dengan gas klorin berbanding wap bromin.<span class='en-sub'>Compare the brightness/vigour of glowing iron wool reacting with chlorine gas versus bromine vapour.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Terangkan mengapa gas klorin (Z = 17) lebih reaktif daripada bromin (Z = 35).<span class='en-sub'>Explain why chlorine (Z = 17) is more reactive than bromine (Z = 35).</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Unsur-unsur dalam Kala 3 bermula daripada Natrium (Z = 11) hingga Argon (Z = 18) menunjukkan perubahan sifat fizik dan sifat kimia oksida yang sekata.<span class='en-sub' style='margin-left:18px;'>Elements in Period 3 from Sodium (Z = 11) to Argon (Z = 18) show regular trends in physical properties and chemical nature of their oxides.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan sifat oksida bagi natrium oksida (Na₂O) dan sulfur dioksida (SO₂).<span class='en-sub'>State the nature of oxide for sodium oxide (Na₂O) and sulphur dioxide (SO₂).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan perubahan warna kertas litmus apabila Na₂O dilarutkan dalam air.<span class='en-sub'>State the litmus paper colour change when Na₂O dissolves in water.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa keelektronegatifan meningkat apabila merentasi Kala 3 dari natrium ke klorin.<span class='en-sub'>Explain why electronegativity increases across Period 3 from sodium to chlorine.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Tuliskan persamaan kimia bagi tindak balas aluminium oksida, Al₂O₃ dengan asid hidroklorik, HCl [1m] dan nyatakan bagaimana Al₂O₃ bertindak balas dengan larutan NaOH [1m].<span class='en-sub'>Write the equation for Al₂O₃ with HCl [1m] and state how Al₂O₃ reacts with NaOH solution [1m].</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah kilang kaca dan bahan binaan menerima aduan pelepasan gas sulfur dioksida (SO₂) yang menyebabkan hujan asid. Jurutera mencadangkan penapis diisi dengan pepejal kalsium oksida (oksida bes) atau silikon(IV) oksida (SiO₂) untuk meneutralkan gas SO₂ tersebut. Nilaikan bahan manakah yang paling wajar dipilih dan berikan dua justifikasi kimia.<span class='en-sub'>A factory releases SO₂ gas causing acid rain. Engineers propose a scrubber filled with calcium oxide (basic oxide) or silicon(IV) oxide (SiO₂) to neutralise SO₂. Evaluate which material is best and give two chemical justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Jadual 5 menunjukkan takat didih bagi tiga unsur pertama dalam Kumpulan 18.<span class='en-sub' style='margin-left:18px;'>Table 5 shows the boiling points of the first three elements in Group 18.</span></div><table class="std"><thead><tr><th>Unsur / Element</th><th>Nombor Proton / Proton Number</th><th>Takat Didih (°C) / Boiling Point (°C)</th></tr></thead><tbody><tr><td>Helium, He</td><td>2</td><td>-269</td></tr><tr><td>Neon, Ne</td><td>10</td><td>-246</td></tr><tr><td>Argon, Ar</td><td>18</td><td>-186</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan prinsip penyusunan unsur dalam Jadual Berkala Unsur Moden yang diperkenalkan oleh Henry Moseley.<span class='en-sub'>State the principle of arrangement of elements in the Modern Periodic Table introduced by Henry Moseley.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu kegunaan gas helium dalam kehidupan harian.<span class='en-sub'>State one use of helium gas in daily life.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Jadual 5, terangkan mengapa takat didih meningkat apabila menuruni Kumpulan 18 daripada helium kepada argon.<span class='en-sub'>Based on Table 5, explain why the boiling point increases going down Group 18 from helium to argon.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Rajah 6 menunjukkan sebahagian daripada Jadual Berkala Unsur (huruf bukan simbol sebenar). Fokus pada unsur Q, S dan Y.<span class='en-sub' style='margin-left:18px;'>Diagram 6 shows part of the Periodic Table (letters are not actual symbols). Focus on elements Q, S and Y.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b4_periodic_excerpt.png" alt="t4_b4_periodic_excerpt"/><div class="diagram-cap">Rajah 6: Sebahagian Jadual Berkala Unsur<br/><em>Diagram 6: Part of the Periodic Table</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan nombor kumpulan bagi unsur Q, S dan Y dalam Rajah 6.<span class='en-sub'>State the group number for elements Q, S and Y in Diagram 6.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa unsur Q, S dan Y menunjukkan sifat kimia yang sama.<span class='en-sub'>Explain why elements Q, S and Y exhibit similar chemical properties.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Seketul kecil unsur Y dipanaskan dan dimasukkan ke dalam balang gas berisi gas oksigen, menghasilkan pepejal putih. Tuliskan persamaan kimia seimbang bagi tindak balas ini.<span class='en-sub'>A small piece of element Y is heated and lowered into a gas jar of oxygen gas, producing a white solid. Write the balanced chemical equation for this reaction.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Pepejal putih yang terhasil di (c) dilarutkan dalam air suling. Tuliskan persamaan kimia seimbang bagi tindak balas tersebut dan nyatakan sifat (asid/alkali) larutan yang terbentuk.<span class='en-sub'>The white solid formed in (c) is dissolved in distilled water. Write the balanced chemical equation for this reaction and state the nature (acidic/alkaline) of the resulting solution.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; Jadual 7 menunjukkan keadaan fizik dan warna bagi tiga unsur Kumpulan 17 pada suhu bilik.<span class='en-sub' style='margin-left:18px;'>Table 7 shows the physical state and colour of three Group 17 elements at room temperature.</span></div><table class="std"><thead><tr><th>Unsur / Element</th><th>Nombor Proton</th><th>Keadaan Fizik (Suhu Bilik)</th><th>Warna / Colour</th></tr></thead><tbody><tr><td>Klorin, Cl₂</td><td>17</td><td>Gas</td><td>Kuning kehijauan</td></tr><tr><td>Bromin, Br₂</td><td>35</td><td>Cecair</td><td>Perang kemerahan</td></tr><tr><td>Iodin, I₂</td><td>53</td><td>Pepejal</td><td>Hitam keunguan</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan jenis zarah yang membina unsur-unsur Kumpulan 17 pada suhu bilik.<span class='en-sub'>State the type of particles that make up Group 17 elements at room temperature.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa iodin wujud sebagai pepejal manakala klorin wujud sebagai gas pada suhu bilik.<span class='en-sub'>Explain why iodine exists as a solid while chlorine exists as a gas at room temperature.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Gas klorin dialirkan ke dalam larutan natrium hidroksida (NaOH). Nyatakan satu pemerhatian [1m] dan tuliskan persamaan kimia seimbang bagi tindak balas ini [2m].<span class='en-sub'>Chlorine gas is bubbled into sodium hydroxide (NaOH) solution. State one observation [1m] and write the balanced chemical equation [2m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Astatin (At₂) terletak di bawah iodin dalam Kumpulan 17. Ramalkan kereaktifan astatin dengan larutan NaOH berbanding iodin dan berikan satu sebab berdasarkan struktur atom.<span class='en-sub'>Astatine (At₂) is below iodine in Group 17. Predict the reactivity of astatine with NaOH solution compared to iodine and give one reason based on atomic structure.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Jadual 8 menunjukkan sifat beberapa unsur logam W, X dan Y (huruf bukan simbol sebenar).<span class='en-sub' style='margin-left:18px;'>Table 8 shows the properties of metallic elements W, X and Y (letters are not actual symbols).</span></div><table class="std"><thead><tr><th>Unsur</th><th>Takat Lebur (°C)</th><th>Nombor Pengoksidaan dalam Sebatian</th><th>Warna Ion dalam Larutan Akueus</th></tr></thead><tbody><tr><td>W (Mg, Z=12)</td><td>650</td><td>+2 sahaja</td><td>Tidak berwarna</td></tr><tr><td>X (Fe, Z=26)</td><td>1538</td><td>+2 dan +3</td><td>Hijau (X²⁺) dan Perang (X³⁺)</td></tr><tr><td>Y (Cu, Z=29)</td><td>1085</td><td>+1 dan +2</td><td>Biru (Y²⁺)</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Kenal pasti unsur-unsur dalam Jadual 8 yang tergolong dalam kumpulan unsur peralihan.<span class='en-sub'>Identify the elements in Table 8 that belong to the transition elements.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan DUA ciri istimewa unsur peralihan yang ditunjukkan dalam Jadual 8.<span class='en-sub'>State TWO special characteristics of transition elements shown in Table 8.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Unsur X digunakan secara meluas sebagai mangkin dalam industri. Namakan proses industri tersebut dan hasil kimia utamanya.<span class='en-sub'>Element X is widely used as a catalyst in industry. Name the industrial process and its main chemical product.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Unsur X dapat membentuk dua klorida iaitu XCl₂ dan XCl₃, tetapi unsur W hanya dapat membentuk WCl₂. Analisis mengapa unsur W tidak membentuk WCl₃.<span class='en-sub'>Element X can form two chlorides, XCl₂ and XCl₃, whereas element W only forms WCl₂. Analyse why element W does not form WCl₃.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah kilang kimia ingin menghasilkan marjerin melalui penghidrogenan minyak sayuran serta menghasilkan asid sulfurik dalam unit lain. Seorang jurutera mencadangkan penggunaan serbuk magnesium (W) sebagai mangkin bagi kedua-dua proses kerana harganya lebih murah. Nilaikan cadangan tersebut dan cadangkan mangkin yang tepat bagi setiap proses.<span class='en-sub'>A chemical plant wants to produce margarine via hydrogenation of vegetable oil and sulphuric acid in another unit. An engineer proposes magnesium powder (W) as a catalyst for both processes because it is cheaper. Evaluate this proposal and recommend the exact catalyst for each process.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Jadual 9 menunjukkan jejari atom bagi unsur-unsur merentasi Kala 3 daripada Natrium hingga Klorin.<span class='en-sub' style='margin-left:18px;'>Table 9 shows the atomic radii of elements across Period 3 from Sodium to Chlorine.</span></div><table class="std"><thead><tr><th>Unsur</th><th>Na</th><th>Mg</th><th>Al</th><th>Si</th><th>P</th><th>S</th><th>Cl</th></tr></thead><tbody><tr><td>Nombor Proton</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr><tr><td>Jejari Atom (pm)</td><td>186</td><td>160</td><td>143</td><td>118</td><td>110</td><td>103</td><td>99</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Kenal pasti unsur separa logam (metaloid) dalam Jadual 9.<span class='en-sub'>Identify the metalloid in Table 9.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu kegunaan unsur separa logam di (a) dalam industri mikroelektronik.<span class='en-sub'>State one use of the metalloid in (a) in the microelectronics industry.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan aliran perubahan jejari atom daripada Na ke Cl [1m] dan terangkan aliran tersebut [2m].<span class='en-sub'>State the trend in atomic radius from Na to Cl [1m] and explain this trend [2m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; Seketul kecil litium, natrium dan kalium dipanaskan secara berasingan di dalam sudu pembakaran lalu dimasukkan ke dalam balang gas berisi gas klorin.<span class='en-sub' style='margin-left:18px;'>Small pieces of lithium, sodium and potassium are heated separately in combustion spoons and lowered into gas jars containing chlorine gas.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan warna hasil pepejal yang terbentuk pada dinding balang gas dalam ketiga-tiga eksperimen.<span class='en-sub'>State the colour of the solid product formed on the gas jar walls in all three experiments.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Bandingkan kecergasan pembakaran antara natrium dan kalium di dalam gas klorin.<span class='en-sub'>Compare the vigour of burning of sodium and potassium in chlorine gas.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan kimia seimbang bagi tindak balas antara litium dengan gas klorin.<span class='en-sub'>Write the balanced chemical equation for the reaction between lithium and chlorine gas.</span></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> 1.4 g litium terbakar lengkap dalam gas klorin berlebihan. Hitungkan jisim litium klorida yang terbentuk. [JAR: Li = 7, Cl = 35.5]<span class='en-sub'>1.4 g of lithium burns completely in excess chlorine gas. Calculate the mass of lithium chloride formed. [RAM: Li = 7, Cl = 35.5]</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; Rajah 11 menunjukkan sebahagian daripada Jadual Berkala Unsur (huruf bukan simbol sebenar). Rujuk unsur R, S, U dan W.<span class='en-sub' style='margin-left:18px;'>Diagram 11 shows part of the Periodic Table (letters are not actual symbols). Refer to elements R, S, U and W.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b4_periodic_excerpt.png" alt="t4_b4_periodic_excerpt"/><div class="diagram-cap">Rajah 11: Sebahagian Jadual Berkala Unsur<br/><em>Diagram 11: Part of the Periodic Table</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Tuliskan susunan elektron bagi atom unsur W.<span class='en-sub'>Write the electron arrangement of an atom of element W.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan sifat oksida (bes/amfoterik/asid) bagi oksida unsur S dan oksida unsur U.<span class='en-sub'>State the nature of oxide (basic/amphoteric/acidic) for the oxide of element S and the oxide of element U.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Gas W₂ dialirkan ke dalam air suling. Tuliskan persamaan kimia seimbang bagi tindak balas ini [2m] dan nyatakan perubahan warna kertas litmus biru lembap yang dicelupkan ke dalam larutan terhasil [1m].<span class='en-sub'>Gas W₂ is bubbled into distilled water. Write the balanced chemical equation [2m] and state the colour change of moist blue litmus paper dipped into the resulting solution [1m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Antara unsur R dengan unsur W, yang manakah lebih reaktif terhadap wul besi panas? Terangkan berdasarkan saiz atom dan daya tarikan nukleus.<span class='en-sub'>Between element R and element W, which is more reactive towards hot iron wool? Explain based on atomic size and nuclear attraction.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Sebuah kilang lampu menguji tiga jenis gas — Gas A (susunan elektron 2.8.8), Gas B (2.8.7) dan Gas C (2.6) — untuk mengisi mentol elektrik berfilamen tungsten bersuhu tinggi.<span class='en-sub' style='margin-left:18px;'>A lighting factory tests three gases — Gas A (electron arrangement 2.8.8), Gas B (2.8.7) and Gas C (2.6) — to fill high-temperature tungsten-filament electric bulbs.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan kumpulan bagi Gas A di dalam Jadual Berkala Unsur.<span class='en-sub'>State the group of Gas A in the Periodic Table of Elements.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan formula molekul bagi Gas B dan nyatakan warnanya pada suhu bilik.<span class='en-sub'>Write the molecular formula of Gas B and state its colour at room temperature.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Gas A dipilih untuk mengisi mentol elektrik. Terangkan mengapa Gas A tidak bertindak balas dengan filamen tungsten panas.<span class='en-sub'>Gas A is chosen to fill electric bulbs. Explain why Gas A does not react with the hot tungsten filament.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Ramalkan apa yang akan berlaku kepada filamen tungsten jika Gas C (oksigen) secara tidak sengaja digunakan untuk mengisi mentol tersebut, dan terangkan sebabnya.<span class='en-sub'>Predict what will happen to the tungsten filament if Gas C (oxygen) is accidentally used to fill the bulb, and explain why.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah stesen meteorologi ingin melancarkan belon kaji cuaca ke altitud tinggi. Juruteknik membandingkan dua gas daripada Kumpulan 18: Helium (Z = 2) dan Argon (Z = 18). Nilaikan gas manakah yang paling sesuai dipilih dan berikan dua justifikasi saintifik.<span class='en-sub'>A meteorological station plans to launch a high-altitude weather balloon. A technician compares two Group 18 gases: Helium (Z = 2) and Argon (Z = 18). Evaluate which gas is better and provide two scientific justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Jadual 5 menunjukkan nombor proton bagi lima unsur: Li (3), Na (11), Al (13), Cl (17) dan Br (35).<span class='en-sub' style='margin-left:18px;'>Table 5 shows proton numbers of five elements: Li (3), Na (11), Al (13), Cl (17) and Br (35).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud &#x27;Kumpulan&#x27; dan &#x27;Kala&#x27; dalam Jadual Berkala Unsur [PK01: 2m], serta kenal pasti unsur yang terletak dalam Kala 3 daripada senarai di atas [KK01: 2m].<span class='en-sub'>State the meanings of &#x27;Group&#x27; and &#x27;Period&#x27; [2m], and identify which elements above are in Period 3 [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Bandingkan dan terangkan perubahan saiz atom serta keelektronegatifan daripada Na → Al → Cl merentasi Kala 3.<span class='en-sub'>Compare and explain the changes in atomic size and electronegativity from Na → Al → Cl across Period 3.</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Apabila menuruni kumpulan, kereaktifan Kumpulan 1 (Li → Na) MENINGKAT, tetapi kereaktifan Kumpulan 17 (Cl → Br) MENURUN. Analisis dan terangkan perbezaan arah kereaktifan ini secara terperinci dari segi struktur atom, saiz atom, daya tarikan nukleus dan pemindahan elektron [10m].<span class='en-sub'>Going down a group, Group 1 reactivity (Li → Na) INCREASES, whereas Group 17 reactivity (Cl → Br) DECREASES. Analyse and explain this opposite trend in detail in terms of atomic structure, atomic size, nuclear attraction and electron transfer [10m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Tiga oksida unsur Kala 3 — magnesium oksida (MgO), aluminium oksida (Al₂O₃) dan silikon(IV) oksida (SiO₂) — kelihatan serupa sebagai serbuk putih. Rancang satu eksperimen makmal untuk mengkaji sifat kimia (bes, amfoterik atau asid) ketiga-tiga oksida tersebut.<span class='en-sub' style='margin-left:18px;'>Three Period 3 oxides — magnesium oxide (MgO), aluminium oxide (Al₂O₃) and silicon(IV) oxide (SiO₂) — all appear as white powders. Plan a laboratory experiment to investigate the chemical properties (basic, amphoteric or acidic) of these three oxides.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan nama sifat kimia bagi ketiga-tiga oksida tersebut [PK01: 1m] dan berikan satu hipotesis yang sesuai [KK01: 2m].<span class='en-sub'>State the chemical nature of all three oxides [1m] and give one suitable hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan pemboleh ubah dimanipulasikan, pemboleh ubah bergerak balas, pemboleh ubah dimalarkan serta senarai bahan &amp; radas yang diperlukan.<span class='en-sub'>State the manipulated, responding and constant variables, plus the list of materials and apparatus needed.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah [6m] berserta jadual pemerhatian yang dijangkakan [2m].<span class='en-sub'>Describe the step-by-step experimental procedure [6m] along with the expected observation table [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Berdasarkan keputusan eksperimen di (c), tuliskan persamaan kimia bagi tindak balas MgO dengan asid nitrik [2m] dan rumuskan hubung kait antara sifat kelogaman unsur Kala 3 dengan sifat oksidanya [3m].<span class='en-sub'>Based on (c), write the chemical equation for MgO with nitric acid [2m] and conclude the relationship between metallic properties of Period 3 elements and their oxide nature [3m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Maklumat berikut menunjukkan nombor proton bagi lima unsur: Helium (2), Neon (10), Natrium (11), Kalium (19) dan Ferum (26).<span class='en-sub' style='margin-left:18px;'>The following information gives the proton numbers of five elements: Helium (2), Neon (10), Sodium (11), Potassium (19) and Iron (26).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan prinsip penyusunan unsur dalam Jadual Berkala Moden dan nama ahli sains yang mencadangkannya [PK01: 2m], serta terangkan mengapa helium dan neon bersifat lengai secara kimia walaupun bilangan elektron valensnya berbeza [KK01: 2m].<span class='en-sub'>State the arrangement principle of the Modern Periodic Table and the scientist who proposed it [2m], and explain why helium and neon are chemically inert despite having different numbers of valence electrons [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Natrium (Kumpulan 1) dan ferum (Unsur Peralihan) kedua-duanya ialah logam, tetapi mempunyai perbezaan ketara. Bandingkan natrium dan ferum daripada tiga aspek sifat fizik atau ciri istimewa berserta contoh yang sesuai [6m].<span class='en-sub'>Both sodium (Group 1) and iron (Transition Element) are metals, yet show major differences. Compare sodium and iron across three aspects of physical properties or special characteristics with suitable examples [6m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Natrium dan kalium ditindakbalaskan secara berasingan dengan air dan dengan gas klorin. Tuliskan persamaan kimia seimbang bagi kedua-dua tindak balas kalium [4m], bandingkan pemerhatian tindak balas natrium dan kalium dengan air [2m], dan analisis mengapa kalium lebih reaktif daripada natrium [4m].<span class='en-sub'>Sodium and potassium are reacted separately with water and with chlorine gas. Write balanced chemical equations for both reactions of potassium [4m], compare observations of sodium and potassium with water [2m], and analyse why potassium is more reactive than sodium [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Litium (Li), natrium (Na) dan kalium (K) merupakan tiga logam pertama dalam Kumpulan 1 yang bertindak balas cergas dengan air menghasilkan larutan alkali dan gas hidrogen. Rancang satu eksperimen makmal untuk membandingkan kereaktifan litium, natrium dan kalium terhadap air.<span class='en-sub' style='margin-left:18px;'>Lithium (Li), sodium (Na) and potassium (K) are the first three metals in Group 1 that react vigorously with water to form alkaline solutions and hydrogen gas. Plan a laboratory experiment to compare the reactivity of lithium, sodium and potassium with water.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan nama biasa bagi unsur Kumpulan 1 [PK01: 1m], serta tuliskan pernyataan masalah dan hipotesis bagi eksperimen ini [KK01: 2m].<span class='en-sub'>State the common name of Group 1 elements [1m], and write the problem statement and hypothesis for this experiment [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan pemboleh ubah dimanipulasikan, bergerak balas dan dimalarkan [2m] serta senaraikan bahan dan radas yang diperlukan [2m].<span class='en-sub'>State the manipulated, responding and constant variables [2m] and list the materials and apparatus required [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah termasuk langkah keselamatan [6m] dan bina jadual pemerhatian yang dijangkakan bagi ketiga-tiga logam [2m].<span class='en-sub'>Describe the step-by-step experimental procedure including safety precautions [6m] and construct a table of expected observations for all three metals [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Tuliskan persamaan kimia seimbang bagi tindak balas natrium dengan air [2m] dan terangkan aliran kereaktifan yang diperhatikan dari litium hingga kalium [3m].<span class='en-sub'>Write the balanced chemical equation for the reaction of sodium with water [2m] and explain the observed reactivity trend from lithium to potassium [3m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Unsur-unsur dalam Kumpulan 17, Kala 3 dan Unsur Peralihan menunjukkan corak sifat fizik dan kimia yang sistematik dalam Jadual Berkala Unsur.<span class='en-sub' style='margin-left:18px;'>Elements in Group 17, Period 3 and Transition Elements show systematic physical and chemical patterns in the Periodic Table.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan DUA ciri istimewa bagi unsur peralihan [PK01: 2m] dan terangkan mengapa takat lebur serta takat didih halogen meningkat dari klorin ke iodin [KK01: 2m].<span class='en-sub'>State TWO special characteristics of transition elements [2m] and explain why melting and boiling points of halogens increase from chlorine to iodine [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Gas klorin ditindakbalaskan secara berasingan dengan: (i) air suling, (ii) wul besi panas, dan (iii) larutan natrium hidroksida. Bagi setiap tindak balas, tuliskan persamaan kimia seimbang [3m] dan nyatakan satu pemerhatian [3m].<span class='en-sub'>Chlorine gas is reacted separately with: (i) distilled water, (ii) hot iron wool, and (iii) sodium hydroxide solution. For each reaction, write the balanced chemical equation [3m] and state one observation [3m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Empat oksida unsur Kala 3 diberikan: Na₂O, Al₂O₃, SiO₂ dan SO₂. Kelaskan setiap oksida kepada oksida bes, oksida amfoterik atau oksida asid [2m]; tuliskan persamaan kimia seimbang bagi tindak balas Na₂O dengan air [2m], Al₂O₃ dengan asid nitrik [2m] serta Al₂O₃ dengan larutan NaOH [2m]; dan jelaskan perubahan sifat kelogaman serta keelektronegatifan merentasi Kala 3 [2m].<span class='en-sub'>Four Period 3 oxides are given: Na₂O, Al₂O₃, SiO₂ and SO₂. Classify each oxide as basic, amphoteric or acidic [2m]; write balanced chemical equations for Na₂O with water [2m], Al₂O₃ with nitric acid [2m], and Al₂O₃ with NaOH solution [2m]; and explain the change in metallic character and electronegativity across Period 3 [2m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Klorin, bromin dan iodin ialah unsur Kumpulan 17 yang bertindak balas dengan wul besi panas membentuk pepejal perang ferum(III) halida, tetapi pada kecergasan yang berbeza. Rancang satu eksperimen makmal di dalam kebuk wasap untuk membandingkan kereaktifan klorin, bromin dan iodin terhadap wul besi panas.<span class='en-sub' style='margin-left:18px;'>Chlorine, bromine and iodine are Group 17 elements that react with hot iron wool to form brown solid iron(III) halides, but with different vigour. Plan a laboratory experiment inside a fume chamber to compare the reactivity of chlorine, bromine and iodine with hot iron wool.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan formula molekul dan keadaan fizik bagi klorin, bromin dan iodin pada suhu bilik [PK01: 1m], serta tuliskan satu hipotesis yang sesuai [KK01: 2m].<span class='en-sub'>State the molecular formula and physical state of chlorine, bromine and iodine at room temperature [1m], and write a suitable hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan pemboleh ubah dimanipulasikan, bergerak balas dan dimalarkan [2m] serta senaraikan bahan dan radas yang diperlukan [2m].<span class='en-sub'>State the manipulated, responding and constant variables [2m] and list the materials and apparatus required [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah termasuk langkah menyerap gas beracun berlebihan [6m] serta jadual pemerhatian yang dijangkakan [2m].<span class='en-sub'>Describe the step-by-step experimental procedure including absorbing excess toxic gas [6m] along with the expected observation table [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Tuliskan persamaan kimia seimbang bagi tindak balas wap bromin dengan wul besi panas [2m] dan terangkan mengapa kereaktifan berkurang menuruni Kumpulan 17 daripada klorin kepada iodin [3m].<span class='en-sub'>Write the balanced chemical equation for bromine vapour reacting with hot iron wool [2m] and explain why reactivity decreases going down Group 17 from chlorine to iodine [3m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>

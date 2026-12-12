@@ -870,7 +870,8 @@ window.KIMIA_SPM_BANK = {
           marks: 6,
           points: [
             "Hipotesis: Detergen lebih berkesan daripada sabun dalam menanggalkan kotoran minyak pada kain dalam air liat (1m)§§Hypothesis: Detergent is more effective than soap in removing oily stains on cloth in hard water (1m)",
-            "PM: Jenis agen pencuci (sabun dan detergen) | PB: Kesan kotoran minyak pada kain / pembentukan kekat | PD: 50 cm³ air liat (MgSO₄ 1.0 M) dan saiz kain berminyak (2m)§§MV: Type of cleansing agent (soap and detergent) | RV: Oily stain remaining on cloth / formation of scum | CV: 50 cm³ of hard water (1.0 M MgSO₄) and size of oily cloth (2m)",
+            "PM: Jenis agen pencuci (sabun dan detergen) | PB: Kesan kotoran minyak pada kain / pembentukan kekat (1m)§§MV: Type of cleansing agent (soap and detergent) | RV: Oily stain remaining on cloth / formation of scum (1m)",
+            "PD: Isi padu & kepekatan air liat (50 cm³ MgSO₄ 1.0 M), isi padu larutan pencuci (50 cm³) dan saiz kain berminyak (1m)§§CV: Volume & concentration of hard water (50 cm³ of 1.0 M MgSO₄), volume of cleansing solution (50 cm³) and size of oily cloth (1m)",
             "Masukkan 50 cm³ larutan MgSO₄ 1.0 M (air liat) ke dalam Bikar A dan Bikar B (1m)§§Pour 50 cm³ of 1.0 M MgSO₄ solution (hard water) into Beaker A and Beaker B (1m)",
             "Tambahkan 50 cm³ larutan sabun ke Bikar A dan 50 cm³ larutan detergen ke Bikar B, lalu celupkan sehelai kain berminyak sama saiz ke setiap bikar (1m)§§Add 50 cm³ of soap solution into Beaker A and 50 cm³ of detergent solution into Beaker B, then immerse a piece of oily cloth of the same size into each beaker (1m)",
             "Kacau / gosok kedua-dua kain dengan rod kaca selama masa sama, bilas dan bandingkan kebersihan kain serta kehadiran kekat (1m)§§Stir / scrub both cloths with a glass rod for the same duration, rinse and compare the cleanliness of the cloths and the presence of scum (1m)"
@@ -1009,7 +1010,7 @@ window.KIMIA_SPM_BANK = {
       year: "Format 4541/3",
       form: 5,
       topic: "Amali K3 #4: Pengaratan Besi & Analisis Kualitatif Garam§§P3 Practical #4: Rusting of Iron & Qualitative Analysis of Salts",
-      intro: "Dalam ujian amali, murid merendam paku besi berlilit magnesium (Tabung P) dan paku besi berlilit kuprum (Tabung Q) dalam agar-agar panas berpenunjuk (K₃Fe(CN)₆ + fenolftalein), serta menguji larutan garam tidak diketahui L2 dengan NaOH(ak), NH₃(ak) dan AgNO₃(ak).§§In a practical test, a student immersed an iron nail coiled with magnesium (Tube P) and an iron nail coiled with copper (Tube Q) in hot agar with indicators (K₃Fe(CN)₆ + phenolphthalein), and tested an unknown salt solution L2 with NaOH(aq), NH₃(aq) and AgNO₃(aq).",
+      intro: "Dalam ujian amali, murid merendam paku besi berlilit magnesium (Tabung P) dan paku besi berlilit kuprum (Tabung Q) dalam agar-agar panas berpenunjuk (K₃Fe(CN)₆ + fenolftalein), serta menguji larutan garam tidak diketahui L2 dengan NaOH(ak), NH₃(ak), KI(ak) dan ujian cincin perang (H₂SO₄ cair + FeSO₄ + H₂SO₄ pekat).§§In a practical test, a student immersed an iron nail coiled with magnesium (Tube P) and an iron nail coiled with copper (Tube Q) in hot agar with indicators (K₃Fe(CN)₆ + phenolphthalein), and tested an unknown salt solution L2 with NaOH(aq), NH₃(aq), KI(aq) and the brown ring test (dilute H₂SO₄ + FeSO₄ + concentrated H₂SO₄).",
       parts: [
         {
           id: "sk3-4a",
@@ -1023,14 +1024,14 @@ window.KIMIA_SPM_BANK = {
         },
         {
           id: "sk3-4b",
-          label: "(b) Larutan L2 membentuk mendakan putih larut dalam NaOH berlebihan, tidak larut dalam NH₃ berlebihan, membentuk mendakan kuning dengan KI, dan mendakan putih dengan HNO₃ + AgNO₃. Kenal pasti garam L2.§§(b) Solution L2 forms a white precipitate soluble in excess NaOH, insoluble in excess NH₃, forms a yellow precipitate with KI, and a white precipitate with HNO₃ + AgNO₃. Identify salt L2.",
+          label: "(b) Larutan L2 membentuk mendakan putih larut dalam NaOH berlebihan, tidak larut dalam NH₃ berlebihan, membentuk mendakan kuning dengan KI, dan membentuk cincin perang apabila diuji dengan H₂SO₄ cair, larutan FeSO₄ dan H₂SO₄ pekat. Kenal pasti garam L2.§§(b) Solution L2 forms a white precipitate soluble in excess NaOH, insoluble in excess NH₃, forms a yellow precipitate with KI, and forms a brown ring when tested with dilute H₂SO₄, FeSO₄ solution and concentrated H₂SO₄. Identify salt L2.",
           marks: 3,
           points: [
             "Kation: Ion plumbum(II), Pb²⁺ (disahkan oleh mendakan kuning PbI₂ dengan KI) (1m)§§Cation: Lead(II) ion, Pb²⁺ (confirmed by yellow precipitate PbI₂ with KI) (1m)",
-            "Anion: Ion klorida, Cl⁻ (mendakan putih AgCl dengan HNO₃ + AgNO₃) (1m)§§Anion: Chloride ion, Cl⁻ (white precipitate AgCl with HNO₃ + AgNO₃) (1m)",
-            "Nama garam L2: Plumbum(II) klorida, PbCl₂ (1m)§§Name of salt L2: Lead(II) chloride, PbCl₂ (1m)"
+            "Anion: Ion nitrat, NO₃⁻ (disahkan oleh pembentukan cincin perang) (1m)§§Anion: Nitrate ion, NO₃⁻ (confirmed by formation of a brown ring) (1m)",
+            "Nama garam L2: Plumbum(II) nitrat, Pb(NO₃)₂ (1m)§§Name of salt L2: Lead(II) nitrate, Pb(NO₃)₂ (1m)"
           ],
-          examinerNote: "Sentiasa tambah asid nitrik cair sebelum AgNO₃ untuk menyingkirkan ion CO₃²⁻ yang boleh membentuk mendakan putih palsu!§§Always add dilute nitric acid before AgNO₃ to remove CO₃²⁻ ions which could form a false white precipitate!"
+          examinerNote: "Condongkan tabung uji dan titiskan H₂SO₄ pekat secara perlahan melalui dinding dalam tabung uji supaya cincin perang terbentuk pada sempadan dua lapisan cecair! (Pb(NO₃)₂ ialah garam terlarutkan, berbeza dengan PbCl₂ yang tak terlarutkan pada suhu bilik.)§§Tilt the test tube and add concentrated H₂SO₄ slowly down the inner wall so the brown ring forms at the junction of the two liquid layers! (Pb(NO₃)₂ is a soluble salt, unlike PbCl₂ which is insoluble at room temperature.)"
         }
       ]
     }

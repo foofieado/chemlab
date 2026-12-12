@@ -680,7 +680,7 @@
       if (state.mode === "acid") {
         btnLabel = state.step === 0 ? '💧 Langkah 1: Tambah Larutan NaOH 1.0 mol dm⁻³ ke Asid Benzoik <em class="bi-en-inline">Step 1: Add 1.0 mol dm⁻³ NaOH Solution to Benzoic Acid</em>'
           : state.step === 1 ? '🌀 Langkah 2: Goncang Campuran sehingga Melarut <em class="bi-en-inline">Step 2: Shake Mixture Until Dissolved</em>'
-          : '✅ Tindak Balas 1 Selesai (Larutan Jernih)! <em class="bi-en-inline">Reaction 1 Complete (Clear Solution)!</em>';
+          : '✅ Tindak Balas 1 Selesai (Larutan Tidak Berwarna)! <em class="bi-en-inline">Reaction 1 Complete (Colourless Solution)!</em>';
         btnCls = state.step === 0 ? "alk3-btn-blue" : "alk3-btn-primary";
       } else if (state.mode === "ammonium") {
         btnLabel = state.step === 0 ? '🔥 Langkah 1: Panaskan Perlahan 5.0 cm³ NaOH 1.0 M + NH₄Cl <em class="bi-en-inline">Step 1: Gently Heat 5.0 cm³ 1.0 M NaOH + NH₄Cl</em>'
@@ -817,7 +817,7 @@
             state.animActive = false;
             state.step = 2;
             state.completed.acid = true;
-            state.feedback = { kind: "success", title: `Peneutralan Lengkap! Larutan Jernih Natrium Benzoat Terbentuk.<span class="bi-en">Neutralisation Complete! Clear Sodium Benzoate Solution Formed.</span>`, text: `${REACTIONS.acid.obs}<span class="bi-en">${REACTIONS.acid.obsEn}</span>` };
+            state.feedback = { kind: "success", title: `Peneutralan Lengkap! Larutan Tidak Berwarna Natrium Benzoat Terbentuk.<span class="bi-en">Neutralisation Complete! Colourless Sodium Benzoate Solution Formed.</span>`, text: `${REACTIONS.acid.obs}<span class="bi-en">${REACTIONS.acid.obsEn}</span>` };
             renderUI();
           }
         }

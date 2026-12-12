@@ -1,0 +1,1036 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T4 BAB 6 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 4 &bull; BAB 6: ASID, BES DAN GARAM</div>
+      <div class="ch-en">Form 4 &bull; Chapter 6: Acid, Base and Salt</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 6.1 Peranan Air dalam Menunjukkan Keasidan dan Kealkalian &bull; 6.2 Nilai pH &bull; 6.3 Kekuatan Asid dan Alkali &bull; 6.4 Sifat-sifat Kimia Asid dan Alkali &bull; 6.5 Kepekatan Larutan Akueus &bull; 6.6 Larutan Piawai &bull; 6.7 Peneutralan &bull; 6.8 Garam, Hablur dan Kegunaan &bull; 6.9 Penyediaan Garam &bull; 6.10 Tindakan Haba ke atas Garam &bull; 6.11 Analisis Kualitatif</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b6_titration_setup.png" alt="t4_b6_titration_setup"/><div class="diagram-cap">Rajah 0.1: Susunan radas pentitratan asid-bes bagi peneutralan &amp; penyediaan garam Na⁺/K⁺/NH₄⁺<br/><em>Diagram 0.1: Acid-base titration apparatus for neutralisation &amp; preparing Na⁺/K⁺/NH₄⁺ salts</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>Asid, Alkali &amp; Peranan Air</strong><span class='en-sub'>Acid, Alkali &amp; Role of Water</span></td><td><strong>Asid:</strong> Bahan kimia yang mengion dalam air menghasilkan <strong>ion hidrogen, H⁺</strong>. <strong>Alkali:</strong> Bes larut air yang mengion menghasilkan <strong>ion hidroksida, OH⁻</strong>. Tanpa air (cth. dalam propanon/pelarut organik), asid/alkali wujud sebagai <strong>molekul neutral</strong> (tiada ion H⁺/OH⁻ bebas) dan tidak menunjukkan sifat asid/alkali.<span class='en-sub'><strong>Acid:</strong> Ionises in water to produce <strong>H⁺ ions</strong>. <strong>Alkali:</strong> Soluble base producing <strong>OH⁻ ions</strong> in water. Without water (e.g. in organic solvent), exists as <strong>neutral molecules</strong> — no acidic/alkaline properties.</span></td></tr>
+<tr><td><strong>Asid/Alkali Kuat vs Lemah</strong><span class='en-sub'>Strong vs Weak Acid/Alkali</span></td><td><strong>Asid kuat</strong> (HCl, HNO₃, H₂SO₄): <strong>Mengion lengkap</strong> dalam air → kepekatan ion H⁺ tinggi → pH lebih rendah. <strong>Asid lemah</strong> (CH₃COOH): <strong>Mengion separa</strong> dalam air → kepekatan ion H⁺ rendah → pH lebih tinggi (pada kemolaran sama). <strong>Alkali kuat:</strong> NaOH, KOH; <strong>Alkali lemah:</strong> NH₃(ak).<span class='en-sub'><strong>Strong acid</strong> (HCl, HNO₃, H₂SO₄): <strong>Ionises completely</strong> → high [H⁺] → lower pH. <strong>Weak acid</strong> (CH₃COOH): <strong>Ionises partially</strong> → lower [H⁺] → higher pH.</span></td></tr>
+<tr><td><strong>Pencairan &amp; Pentitratan</strong><span class='en-sub'>Dilution &amp; Titration</span></td><td><strong>Larutan piawai:</strong> Larutan yang kepekatannya diketahui dengan tepat (disediakan dalam <strong>kelalang volumetrik</strong>). <strong>Peneutralan:</strong> Asid + Bes → Garam + Air (Persamaan ion: <strong>H⁺ + OH⁻ → H₂O</strong>). Penunjuk fenolftalein: <strong>merah jambu (alkali) → tidak berwarna (takat akhir)</strong>.<span class='en-sub'><strong>Standard solution:</strong> Solution of accurately known concentration (prepared in <strong>volumetric flask</strong>). <strong>Neutralisation:</strong> H⁺ + OH⁻ → H₂O. Phenolphthalein: <strong>pink → colourless</strong> at end point.</span></td></tr>
+<tr><td><strong>Keterlarutan &amp; 3 Kaedah Penyediaan Garam</strong><span class='en-sub'>Salt Solubility &amp; 3 Preparation Methods</span></td><td><strong>Semua larut:</strong> Na⁺, K⁺, NH₄⁺, NO₃⁻. <strong>Klorida tak larut (PAH):</strong> PbCl₂, AgCl, Hg₂Cl₂. <strong>Sulfat tak larut (PBC):</strong> PbSO₄, BaSO₄, CaSO₄. <strong>Karbonat:</strong> Semua tak larut kecuali Na⁺, K⁺, NH₄⁺.<br/>1. Garam Na⁺/K⁺/NH₄⁺ → <strong>Pentitratan</strong>. 2. Garam larut lain → <strong>Asid + logam/oksida/karbonat berlebihan</strong>. 3. Garam tak larut → <strong>Pemendakan (penguraian ganda dua)</strong>.<span class='en-sub'><strong>Always soluble:</strong> Na⁺, K⁺, NH₄⁺, NO₃⁻. <strong>Insoluble Cl⁻:</strong> PbCl₂, AgCl. <strong>Insoluble SO₄²⁻:</strong> PbSO₄, BaSO₄, CaSO₄. <strong>Insoluble CO₃²⁻:</strong> all except Na⁺/K⁺/NH₄⁺.<br/>Prep: 1. Titration; 2. Acid + excess solid; 3. Double decomposition precipitation.</span></td></tr>
+<tr><td><strong>Analisis Kualitatif Anion (4 Ujian Wajib)</strong><span class='en-sub'>Qualitative Analysis of Anions (4 Core Tests)</span></td><td><strong>CO₃²⁻:</strong> + asid cair → gas CO₂ mengeruhkan air kapur. <strong>Cl⁻:</strong> + HNO₃ cair + AgNO₃ → <strong>mendakan putih (AgCl)</strong>. <strong>SO₄²⁻:</strong> + HCl cair + BaCl₂ → <strong>mendakan putih (BaSO₄)</strong>. <strong>NO₃⁻:</strong> + H₂SO₄ cair + FeSO₄ + H₂SO₄ pekat perlahan → <strong>gelang perang</strong>.<span class='en-sub'><strong>CO₃²⁻:</strong> + dil. acid → CO₂ turns limewater chalky. <strong>Cl⁻:</strong> + HNO₃ + AgNO₃ → <strong>white ppt AgCl</strong>. <strong>SO₄²⁻:</strong> + HCl + BaCl₂ → <strong>white ppt BaSO₄</strong>. <strong>NO₃⁻:</strong> + dil. H₂SO₄ + FeSO₄ + conc. H₂SO₄ → <strong>brown ring</strong>.</span></td></tr>
+<tr><td><strong>Analisis Kualitatif Kation &amp; Ujian Pengesahan</strong><span class='en-sub'>Qualitative Analysis of Cations &amp; Confirmatory Tests</span></td><td><strong>NaOH:</strong> Cu²⁺ (biru), Fe²⁺ (hijau), Fe³⁺ (perang); mendakan putih <strong>larut dalam NaOH berlebihan: ZPA (Zn²⁺, Pb²⁺, Al³⁺)</strong>; <strong>larut dalam NH₃ berlebihan: Zn²⁺ (putih) &amp; Cu²⁺ (biru tua)</strong>. <strong>Beza Pb²⁺ vs Al³⁺:</strong> tambah <strong>larutan KI</strong> → <strong>Pb²⁺ beri mendakan kuning (PbI₂)</strong>, Al³⁺ tiada perubahan. <strong>NH₄⁺:</strong> Reagen Nessler → mendakan perang.<span class='en-sub'><strong>NaOH:</strong> Cu²⁺ (blue), Fe²⁺ (green), Fe³⁺ (brown); white ppt <strong>soluble in excess NaOH: Zn²⁺, Pb²⁺, Al³⁺</strong>; <strong>soluble in excess NH₃: Zn²⁺ &amp; Cu²⁺ (dark blue)</strong>. <strong>Pb²⁺ vs Al³⁺:</strong> add <strong>KI</strong> → <strong>Pb²⁺ gives yellow ppt PbI₂</strong>. <strong>NH₄⁺:</strong> Nessler&#x27;s → brown ppt.</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; pH = −log₁₀[H⁺]   |   pOH = −log₁₀[OH⁻]   |   pH + pOH = 14 <span class='en-inline'>/ pH, pOH and pH + pOH = 14</span></div>
+<div style='margin-top:3px;'>&bull; Bilangan mol (n) = MV / 1000   |   Pencairan: M₁V₁ = M₂V₂   |   Pentitratan: (MₐVₐ) / (M_bV_b) = a / b <span class='en-inline'>/ n = MV/1000 (V in cm³) | Dilution M₁V₁ = M₂V₂ | Titration MₐVₐ / M_bV_b = a / b</span></div>
+<div style='margin-top:3px;'>&bull; Kesan Haba Oksida: ZnO (kuning panas, putih sejuk) | PbO (perang panas, kuning sejuk) | CuO (hitam) <span class='en-inline'>/ Thermal oxides: ZnO (yellow hot, white cold) | PbO (brown hot, yellow cold) | CuO (black)</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Asid, Alkali, Garam &amp; Ujian Ion)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (Acids, Alkalis, Salts &amp; Ion Tests)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan jawapan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct answer in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Asid hidroklorik ialah asid ( kuat / lemah ) yang mengion secara ( lengkap / separa ) di dalam air menghasilkan kepekatan ion H⁺ yang tinggi.<span class='en-sub'>Hydrochloric acid is a ( strong / weak ) acid that ionises ( completely / partially ) in water.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Asid glasial etanoik (tanpa air) ( menukarkan / tidak menukarkan ) kertas litmus biru kering kepada merah kerana tiada ion ( H⁺ / OH⁻ ) bebas.<span class='en-sub'>Glacial ethanoic acid (anhydrous) ( turns / does not turn ) dry blue litmus red because there are no free ( H⁺ / OH⁻ ) ions.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Barium sulfat (BaSO₄) dan plumbum(II) iodida (PbI₂) ialah garam ( larut / tak larut ) yang disediakan melalui tindak balas ( pentitratan / penguraian ganda dua ).<span class='en-sub'>BaSO₄ and PbI₂ are ( soluble / insoluble ) salts prepared via ( titration / double decomposition ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Untuk membezakan ion Pb²⁺ daripada ion Al³⁺, tambahkan larutan ( kalium iodida, KI / natrium hidroksida ); ion Pb²⁺ akan membentuk mendakan ( putih / kuning ).<span class='en-sub'>To distinguish Pb²⁺ from Al³⁺, add ( KI / NaOH ); Pb²⁺ forms a ( white / yellow ) precipitate.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Apabila plumbum(II) karbonat dipanaskan kuat, baki oksida (PbO) berwarna ( perang / kuning ) semasa panas dan ( kuning / putih ) apabila sejuk.<span class='en-sub'>When PbCO₃ is heated strongly, residue PbO is ( brown / yellow ) when hot and ( yellow / white ) when cold.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Keterlarutan &amp; Kaedah Penyediaan Garam</strong><span class='en-sub'>Drill 2: Salt Solubility &amp; Preparation Method Table</span>
+<div style='margin:3px 0 5px;'>Kelaskan setiap garam sebagai Larut / Tak Larut dan nyatakan kaedah penyediaannya.<span class='en-sub'>Classify each salt as Soluble / Insoluble and state its preparation method.</span></div>
+<table class="std"><thead><tr><th>Garam / Salt</th><th>Keterlarutan (Larut/Tak Larut)</th><th>Kaedah Penyediaan / Method</th><th>Bahan Tindak Balas Sesuai / Reactants</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Natrium nitrat, NaNO₃</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kuprum(II) sulfat, CuSO₄</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Plumbum(II) iodida, PbI₂</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kalsium sulfat, CaSO₄</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Latih Tubi Pengiraan pH, Pencairan &amp; Pentitratan</strong><span class='en-sub'>Drill 3: pH, Dilution &amp; Titration Calculations Drill</span>
+<div style='margin:3px 0 5px;'>Tunjukkan jalan kira ringkas bagi setiap pengiraan berikut:<span class='en-sub'>Show concise working for each calculation:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Hitungkan nilai pH bagi asid hidroklorik, HCl 0.01 mol dm⁻³:<span class='en-sub'>Calculate the pH of 0.01 mol dm⁻³ HCl:</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Hitungkan nilai pH bagi larutan natrium hidroksida, NaOH 0.001 mol dm⁻³:<span class='en-sub'>Calculate the pH of 0.001 mol dm⁻³ NaOH:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Hitungkan isi padu larutan stok NaOH 2.0 mol dm⁻³ yang diperlukan untuk menyediakan 250 cm³ larutan NaOH 0.20 mol dm⁻³ (guna M₁V₁ = M₂V₂):<span class='en-sub'>Calculate the volume of 2.0 mol dm⁻³ NaOH stock needed to prepare 250 cm³ of 0.20 mol dm⁻³ NaOH:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Carta Alir Pengesahan Ion (Lakaran)</strong><span class='en-sub'>Drill 4: Ion Confirmatory Flowchart (Sketching)</span>
+<div style='margin:3px 0 5px;'>Lakarkan carta alir ringkas membezakan 3 larutan tak berwarna: Zn(NO₃)₂, Pb(NO₃)₂ dan Al(NO₃)₃ menggunakan NH₃(ak) berlebihan dan larutan KI.<span class='en-sub'>Sketch a brief flowchart distinguishing Zn(NO₃)₂, Pb(NO₃)₂ and Al(NO₃)₃ using excess NH₃(aq) and KI solution.</span></div>
+<div class='draw-box'><strong>Kotak Carta Alir: Ujian 1 (NH₃ berlebihan → kenal Zn²⁺) + Ujian 2 (Larutan KI → bezakan Pb²⁺ &amp; Al³⁺)</strong> / <em>Flowchart Box: Test 1 (Excess NH₃ → Zn²⁺) + Test 2 (KI → Pb²⁺ vs Al³⁺)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Sifat Kimia Asid, Alkali &amp; Larutan Piawai)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (Chemical Properties of Acids, Alkalis &amp; Standard Solutions)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan jawapan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct answer in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Larutan ammonia, NH₃(ak) ialah alkali ( kuat / lemah ) yang mengion secara ( lengkap / separa ) di dalam air menghasilkan kepekatan ion OH⁻ yang rendah.<span class='en-sub'>Aqueous ammonia, NH₃(aq) is a ( strong / weak ) alkali that ionises ( completely / partially ) in water producing a low [OH⁻].</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Apabila asid cair bertindak balas dengan logam karbonat, gas ( hidrogen / karbon dioksida ) dibebaskan yang ( mengeruhkan air kapur / menghasilkan bunyi &#x27;pop&#x27; ).<span class='en-sub'>When dilute acid reacts with a metal carbonate, ( hydrogen / carbon dioxide ) gas is released which ( turns limewater chalky / produces a &#x27;pop&#x27; sound ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Memanaskan larutan alkali dengan garam ammonium membebaskan gas ( ammonia / klorin ) yang menukarkan kertas litmus merah lembap kepada ( biru / kuning ).<span class='en-sub'>Heating an alkali with an ammonium salt releases ( ammonia / chlorine ) gas which turns damp red litmus paper ( blue / yellow ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Semasa pencairan larutan piawai, bilangan mol zat terlarut ( bertambah / kekal sama ) manakala kemolaran larutan ( berkurang / meningkat ).<span class='en-sub'>During dilution of a standard solution, the number of moles of solute ( increases / remains constant ) while the molarity ( decreases / increases ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Semasa pentitratan alkali dengan asid menggunakan penunjuk metil jingga, warna larutan bertukar daripada ( kuning / merah ) kepada ( jingga / tidak berwarna ) pada takat akhir.<span class='en-sub'>During acid-alkali titration using methyl orange, the colour changes from ( yellow / red ) to ( orange / colourless ) at the end point.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Tindakan Haba ke atas Garam Karbonat &amp; Nitrat</strong><span class='en-sub'>Drill 6: Action of Heat on Carbonate &amp; Nitrate Salts Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan baki oksida, warna baki (panas &amp; sejuk) serta gas yang dibebaskan apabila setiap garam berikut dipanaskan kuat.<span class='en-sub'>Complete the oxide residue, residue colour (hot &amp; cold) and gases released when each salt is heated strongly.</span></div>
+<table class="std"><thead><tr><th>Garam Dipanaskan / Salt Heated</th><th>Baki Pepejal / Residue</th><th>Warna Baki (Panas → Sejuk)</th><th>Gas Dibebaskan / Gases Released</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Zink karbonat, ZnCO₃</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Plumbum(II) karbonat, PbCO₃</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kuprum(II) nitrat, Cu(NO₃)₂</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Natrium nitrat, NaNO₃</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Latih Tubi Pengiraan pH Alkali, Kepekatan &amp; Pentitratan</strong><span class='en-sub'>Drill 7: Alkali pH, Concentration &amp; Titration Calculations Drill</span>
+<div style='margin:3px 0 5px;'>Tunjukkan jalan kira lengkap beserta unit bagi setiap soalan berikut:<span class='en-sub'>Show complete working with units for each calculation below:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Hitungkan nilai pH bagi larutan kalium hidroksida, KOH berkepekatan 0.01 mol dm⁻³:<span class='en-sub'>Calculate the pH of 0.01 mol dm⁻³ potassium hydroxide, KOH solution:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Tukarkan kepekatan 19.6 g dm⁻³ asid sulfurik, H₂SO₄ kepada kemolaran (mol dm⁻³). [JFR H₂SO₄ = 98]:<span class='en-sub'>Convert 19.6 g dm⁻³ sulphuric acid, H₂SO₄ to molarity (mol dm⁻³). [RFM H₂SO₄ = 98]:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) 25.0 cm³ larutan NaOH 0.10 mol dm⁻³ dineutralkan tepat oleh 20.0 cm³ asid hidroklorik, HCl. Hitungkan kemolaran HCl:<span class='en-sub'>25.0 cm³ of 0.10 mol dm⁻³ NaOH is neutralised by 20.0 cm³ HCl. Calculate the molarity of HCl:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lakaran Radas Penyediaan Larutan Piawai &amp; Penghabluran</strong><span class='en-sub'>Drill 8: Apparatus Sketch: Standard Solution &amp; Recrystallisation</span>
+<div style='margin:3px 0 5px;'>Lakarkan dan labelkan (a) kelalang volumetrik 250 cm³ dengan tanda senggatan dan meniskus yang betul, dan (b) susunan penurasan bagi memisahkan pepejal oksida berlebihan.<span class='en-sub'>Sketch and label (a) a 250 cm³ volumetric flask with the calibration mark and meniscus, and (b) filtration apparatus to remove excess oxide solid.</span></div>
+<div class='draw-box'><strong>Kotak (a): Kelalang Volumetrik 250 cm³ (tanda senggatan, aras bawah meniskus, penutup)</strong> / <em>Box (a): 250 cm³ Volumetric Flask (calibration mark, bottom of meniscus, stopper)</em></div>
+<div class='draw-box'><strong>Kotak (b): Susunan Penurasan (corong turas, kertas turas, baki pepejal, kelalang kon, hasil turasan)</strong> / <em>Box (b): Filtration Setup (filter funnel, filter paper, residue, conical flask, filtrate)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (Analisis Kualitatif Anion, Kation &amp; Gas)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (Qualitative Analysis of Anions, Cations &amp; Gases)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan jawapan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct answer in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Bagi mengesahkan ion klorida, Cl⁻, tambahkan ( asid nitrik cair / asid hidroklorik cair ) diikuti larutan ( argentum nitrat / barium klorida ) untuk menghasilkan mendakan putih.<span class='en-sub'>To confirm Cl⁻ ions, add ( dilute nitric acid / dilute hydrochloric acid ) followed by ( silver nitrate / barium chloride ) solution to form a white precipitate.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Bagi mengesahkan ion sulfat, SO₄²⁻, tambahkan asid hidroklorik cair diikuti larutan ( barium klorida / kalium iodida ) menghasilkan mendakan ( putih / kuning ).<span class='en-sub'>To confirm SO₄²⁻ ions, add dilute HCl followed by ( barium chloride / potassium iodide ) solution producing a ( white / yellow ) precipitate.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Antara kation Zn²⁺, Pb²⁺ dan Al³⁺, hanya ion ( Zn²⁺ / Pb²⁺ ) yang membentuk mendakan putih larut di dalam larutan ( ammonia berlebihan / asid cair ).<span class='en-sub'>Among Zn²⁺, Pb²⁺ and Al³⁺, only ( Zn²⁺ / Pb²⁺ ) forms a white precipitate soluble in ( excess ammonia / dilute acid ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Penambahan larutan kalium heksasianoferat(III), K₃Fe(CN)₆ kepada ion ( Fe²⁺ / Fe³⁺ ) membentuk mendakan ( biru tua / merah darah ).<span class='en-sub'>Adding potassium hexacyanoferrate(III), K₃Fe(CN)₆ to ( Fe²⁺ / Fe³⁺ ) ions forms a ( dark blue precipitate / blood-red solution ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Apabila gas ( oksigen / nitrogen dioksida ) diuji dengan kayu uji berbara, kayu uji akan ( menyala semula / terpadam dengan bunyi &#x27;pop&#x27; ).<span class='en-sub'>When ( oxygen / nitrogen dioxide ) gas is tested with a glowing wooden splinter, the splinter ( relights / extinguishes with a &#x27;pop&#x27; ).</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual Ujian Pengesahan Kation (NaOH, NH₃ &amp; Reagen Khusus)</strong><span class='en-sub'>Drill 10: Cation Confirmatory Tests Table (NaOH, NH₃ &amp; Specific Reagents)</span>
+<div style='margin:3px 0 5px;'>Lengkapkan pemerhatian bagi setiap kation apabila diuji dengan larutan NaOH berlebihan, NH₃ berlebihan dan reagen pengesahan khusus.<span class='en-sub'>Complete the observations for each cation with excess NaOH, excess NH₃ and its specific confirmatory reagent.</span></div>
+<table class="std"><thead><tr><th>Kation / Cation</th><th>+ NaOH Berlebihan / Excess NaOH</th><th>+ NH₃ Berlebihan / Excess NH₃</th><th>Ujian Pengesahan Khusus / Confirmatory Test</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Ion kuprum(II), Cu²⁺</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'>—</td></tr>
+<tr><td style='height:26px;'>Ion ferum(II), Fe²⁺</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'>+ K₃Fe(CN)₆ :</td></tr>
+<tr><td style='height:26px;'>Ion ferum(III), Fe³⁺</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'>+ KSCN :</td></tr>
+<tr><td style='height:26px;'>Ion ammonium, NH₄⁺</td><td style='height:26px;'></td><td style='height:26px;'>Tiada mendakan</td><td style='height:26px;'>+ Reagen Nessler :</td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Latih Tubi Pengiraan Stoikiometri Gas, Mendakan &amp; Pencairan</strong><span class='en-sub'>Drill 11: Gas, Precipitate Stoichiometry &amp; Dilution Calculations Drill</span>
+<div style='margin:3px 0 5px;'>Tunjukkan langkah pengiraan yang jelas bagi setiap masalah berikut:<span class='en-sub'>Show clear calculation steps for each problem below:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) 50.0 cm³ HCl 0.20 mol dm⁻³ bertindak balas dengan pita magnesium berlebihan: Mg + 2HCl → MgCl₂ + H₂. Hitungkan isi padu gas H₂ dibebaskan pada keadaan bilik [1 mol gas = 24 dm³]:<span class='en-sub'>50.0 cm³ of 0.20 mol dm⁻³ HCl reacts with excess Mg: Mg + 2HCl → MgCl₂ + H₂. Calculate the volume of H₂ released at room conditions [molar volume = 24 dm³ mol⁻¹]:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) 20.0 cm³ larutan BaCl₂ 0.50 mol dm⁻³ dicampurkan dengan larutan Na₂SO₄ berlebihan. Hitungkan jisim mendakan BaSO₄ terbentuk [JFR BaSO₄ = 233]:<span class='en-sub'>20.0 cm³ of 0.50 mol dm⁻³ BaCl₂ is mixed with excess Na₂SO₄. Calculate the mass of BaSO₄ precipitate formed [RFM BaSO₄ = 233]:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Berapakah isi padu air suling yang perlu ditambahkan kepada 50.0 cm³ larutan HNO₃ 2.0 mol dm⁻³ untuk menghasilkan larutan 0.25 mol dm⁻³?<span class='en-sub'>What volume of distilled water must be added to 50.0 cm³ of 2.0 mol dm⁻³ HNO₃ to obtain 0.25 mol dm⁻³ HNO₃?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lakaran Graf Kaedah Perubahan Berterusan &amp; Ringkasan 4 Ujian Anion</strong><span class='en-sub'>Drill 12: Continuous Variation Graph Sketch &amp; 4 Anion Tests Summary</span>
+<div style='margin:3px 0 5px;'>Lakarkan graf ketinggian mendakan (cm) melawan isi padu larutan KI (cm³) bagi Kaedah Perubahan Berterusan, dan tandakan titik nisbah stoikiometri tepat.<span class='en-sub'>Sketch the graph of precipitate height (cm) against volume of KI solution (cm³) for the Continuous Variation Method, marking the exact stoichiometric point.</span></div>
+<div class='draw-box'><strong>Kotak Graf: Paksi-y = Ketinggian mendakan PbI₂ (cm) | Paksi-x = Isi padu larutan KI (cm³) | Tandakan titik mendatar (10.0 cm³)</strong> / <em>Graph Box: y-axis = Height of PbI₂ ppt (cm) | x-axis = Volume of KI (cm³) | Mark constant-height break point</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Apakah ion yang terhasil apabila suatu asid mengion di dalam air?<span class='en-sub'>Which ion is produced when an acid ionises in water?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ion hidrogen, H⁺<span class='en-sub'>Hydrogen ion, H⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ion hidroksida, OH⁻<span class='en-sub'>Hydroxide ion, OH⁻</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ion oksida, O²⁻<span class='en-sub'>Oxide ion, O²⁻</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ion natrium, Na⁺<span class='en-sub'>Sodium ion, Na⁺</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Antara asid berikut, yang manakah merupakan asid kuat dan asid dwibes (diprotik)?<span class='en-sub'>Which of the following is both a strong acid and a diprotic acid?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid hidroklorik, HCl<span class='en-sub'>Hydrochloric acid, HCl</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid sulfurik, H₂SO₄<span class='en-sub'>Sulphuric acid, H₂SO₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asid etanoik, CH₃COOH<span class='en-sub'>Ethanoic acid, CH₃COOH</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid nitrik, HNO₃<span class='en-sub'>Nitric acid, HNO₃</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Antara garam sulfat berikut, yang manakah TIDAK LARUT di dalam air?<span class='en-sub'>Which of the following sulphate salts are INSOLUBLE in water?</span></div>
+<div class="k1-stmts">
+<div>I   Plumbum(II) sulfat, PbSO₄<span class='en-sub' style='margin-left:18px;'>I   Lead(II) sulphate, PbSO₄</span></div>
+<div>II  Barium sulfat, BaSO₄<span class='en-sub' style='margin-left:18px;'>II  Barium sulphate, BaSO₄</span></div>
+<div>III Kalsium sulfat, CaSO₄<span class='en-sub' style='margin-left:18px;'>III Calcium sulphate, CaSO₄</span></div>
+<div>IV  Kuprum(II) sulfat, CuSO₄<span class='en-sub' style='margin-left:18px;'>IV  Copper(II) sulphate, CuSO₄</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Apakah pemerhatian positif bagi ujian pengesahan ion nitrat, NO₃⁻ menggunakan asid sulfurik cair, larutan ferum(II) sulfat dan asid sulfurik pekat?<span class='en-sub'>What is the positive observation for the nitrate ion (NO₃⁻) test using dil. H₂SO₄, FeSO₄ and conc. H₂SO₄?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Mendakan putih terbentuk<span class='en-sub'>White precipitate forms</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mendakan kuning terbentuk<span class='en-sub'>Yellow precipitate forms</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Larutan merah darah terbentuk<span class='en-sub'>Blood-red solution forms</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gelang perang terbentuk di antara dua lapisan cecair<span class='en-sub'>Brown ring forms between the two liquid layers</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Reagen manakah yang menghasilkan warna merah darah apabila dititiskan ke dalam larutan yang mengandungi ion ferum(III), Fe³⁺?<span class='en-sub'>Which reagent produces a blood-red colouration when added to a solution containing iron(III) ions, Fe³⁺?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Reagen Nessler<span class='en-sub'>Nessler&#x27;s reagent</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Larutan kalium tiosianat, KSCN<span class='en-sub'>Potassium thiocyanate solution, KSCN</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Larutan kalium iodida, KI<span class='en-sub'>Potassium iodide solution, KI</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Larutan barium klorida, BaCl₂<span class='en-sub'>Barium chloride solution, BaCl₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Radas kaca manakah yang digunakan untuk menyediakan tepat 250 cm³ larutan piawai natrium karbonat?<span class='en-sub'>Which glass apparatus is used to prepare accurately 250 cm³ of standard sodium carbonate solution?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kelalang volumetrik 250 cm³<span class='en-sub'>250 cm³ volumetric flask</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kelalang kon 250 cm³<span class='en-sub'>250 cm³ conical flask</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bikar 250 cm³<span class='en-sub'>250 cm³ beaker</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Silinder penyukat 250 cm³<span class='en-sub'>250 cm³ measuring cylinder</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Pepejal putih zink karbonat, ZnCO₃ dipanaskan kuat. Apakah warna baki pepejal ZnO semasa panas dan apabila sejuk?<span class='en-sub'>White solid zinc carbonate, ZnCO₃ is heated strongly. What is the colour of the solid ZnO residue when hot and when cold?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Perang semasa panas, kuning apabila sejuk<span class='en-sub'>Brown when hot, yellow when cold</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Hitam semasa panas, hitam apabila sejuk<span class='en-sub'>Black when hot, black when cold</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kuning semasa panas, putih apabila sejuk<span class='en-sub'>Yellow when hot, white when cold</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Putih semasa panas, kuning apabila sejuk<span class='en-sub'>White when hot, yellow when cold</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Apakah persamaan ion bagi tindak balas peneutralan antara asid nitrik dengan larutan kalium hidroksida?<span class='en-sub'>What is the ionic equation for the neutralisation between nitric acid and potassium hydroxide solution?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>K⁺ + NO₃⁻ → KNO₃</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2H⁺ + O²⁻ → H₂O</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>HNO₃ + OH⁻ → NO₃⁻ + H₂O</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>H⁺ + OH⁻ → H₂O</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Mengapakah larutan gas hidrogen klorida di dalam metilbenzena (pelarut organik) TIDAK menukarkan kertas litmus biru kering kepada merah?<span class='en-sub'>Why does hydrogen chloride dissolved in methylbenzene (organic solvent) NOT turn dry blue litmus red?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>HCl tidak mengion dalam metilbenzena dan wujud sebagai molekul neutral tanpa ion H⁺ bebas<span class='en-sub'>HCl does not ionise in methylbenzene and exists as neutral molecules without free H⁺ ions</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Metilbenzena meneutralkan asid hidroklorik menjadi garam<span class='en-sub'>Methylbenzene neutralises hydrochloric acid into a salt</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kertas litmus biru tidak bertindak balas dengan gas klorin<span class='en-sub'>Blue litmus does not react with chlorine gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>HCl menghasilkan ion OH⁻ di dalam metilbenzena<span class='en-sub'>HCl produces OH⁻ ions in methylbenzene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Larutan asid hidroklorik 0.1 mol dm⁻³ mempunyai pH 1.0, manakala asid etanoik 0.1 mol dm⁻³ mempunyai pH 2.9. Mengapakah nilai pH kedua-dua asid berbeza?<span class='en-sub'>0.1 mol dm⁻³ HCl has pH 1.0, while 0.1 mol dm⁻³ CH₃COOH has pH 2.9. Why do their pH values differ?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid etanoik ialah asid dwibes manakala HCl ialah asid monobes<span class='en-sub'>Ethanoic acid is diprotic while HCl is monoprotic</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>HCl mengion lengkap menghasilkan kepekatan ion H⁺ lebih tinggi berbanding asid etanoik yang mengion separa<span class='en-sub'>HCl ionises completely producing higher [H⁺] compared to ethanoic acid which ionises partially</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asid etanoik mempunyai jisim molar lebih besar daripada HCl<span class='en-sub'>Ethanoic acid has a larger molar mass than HCl</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>HCl mempunyai lebih banyak atom hidrogen dalam formulanya<span class='en-sub'>HCl has more hydrogen atoms in its formula</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Antara pasangan bahan berikut, yang manakah paling sesuai untuk menyediakan hablur garam kuprum(II) sulfat, CuSO₄ di dalam makmal?<span class='en-sub'>Which pair of reactants is most suitable to prepare copper(II) sulphate crystals, CuSO₄ in the lab?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Logam kuprum + asid sulfurik cair<span class='en-sub'>Copper metal + dilute sulphuric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Larutan kuprum(II) nitrat + larutan natrium sulfat<span class='en-sub'>Copper(II) nitrate solution + sodium sulphate solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Serbuk kuprum(II) oksida berlebihan + asid sulfurik cair<span class='en-sub'>Excess copper(II) oxide powder + dilute sulphuric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kuprum(II) klorida + air suling<span class='en-sub'>Copper(II) chloride + distilled water</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Pasangan larutan akueus manakah yang boleh dicampurkan untuk menyediakan mendakan garam tak larut plumbum(II) sulfat, PbSO₄?<span class='en-sub'>Which pair of aqueous solutions can be mixed to prepare insoluble lead(II) sulphate, PbSO₄?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Larutan plumbum(II) nitrat + larutan natrium sulfat<span class='en-sub'>Lead(II) nitrate solution + sodium sulphate solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pepejal plumbum(II) karbonat + asid sulfurik cair<span class='en-sub'>Solid lead(II) carbonate + dilute sulphuric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Plumbum(II) klorida + barium sulfat<span class='en-sub'>Lead(II) chloride + barium sulphate</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Logam plumbum + asid sulfurik cair<span class='en-sub'>Lead metal + dilute sulphuric acid</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Larutan ammonia akueus ditambahkan sedikit demi sedikit sehingga berlebihan ke dalam larutan kuprum(II) sulfat. Apakah pemerhatian yang tepat?<span class='en-sub'>Aqueous ammonia is added dropwise until excess into copper(II) sulphate solution. What is the accurate observation?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Mendakan biru terbentuk dan tidak larut dalam larutan ammonia berlebihan<span class='en-sub'>Blue precipitate forms and does not dissolve in excess ammonia</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mendakan hijau kotor terbentuk dan tidak larut dalam berlebihan<span class='en-sub'>Dirty green precipitate forms, insoluble in excess</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mendakan putih terbentuk dan larut membentuk larutan tak berwarna<span class='en-sub'>White precipitate forms and dissolves to give a colourless solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Mendakan biru terbentuk dan larut dalam larutan ammonia berlebihan membentuk larutan biru tua<span class='en-sub'>Blue precipitate forms and dissolves in excess ammonia to form a dark blue solution</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>Apabila garam X dipanaskan kuat, gas perang yang menukarkan litmus biru lembap kepada merah dan gas tidak berwarna yang menyalakan kayu uji berbara dibebaskan. Apakah anion di dalam garam X?<span class='en-sub'>When salt X is heated strongly, a brown acidic gas and a colourless gas that relights a glowing splinter are released. What is the anion in salt X?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ion karbonat, CO₃²⁻<span class='en-sub'>Carbonate ion, CO₃²⁻</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ion nitrat, NO₃⁻<span class='en-sub'>Nitrate ion, NO₃⁻</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ion sulfat, SO₄²⁻<span class='en-sub'>Sulphate ion, SO₄²⁻</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ion klorida, Cl⁻<span class='en-sub'>Chloride ion, Cl⁻</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Antara kation berikut, yang manakah membentuk mendakan putih yang LARUT dalam larutan natrium hidroksida berlebihan?<span class='en-sub'>Which of the following cations form a white precipitate that DISSOLVES in excess sodium hydroxide solution?</span></div>
+<div class="k1-stmts">
+<div>I   Ion zink, Zn²⁺<span class='en-sub' style='margin-left:18px;'>I   Zinc ion, Zn²⁺</span></div>
+<div>II  Ion plumbum(II), Pb²⁺<span class='en-sub' style='margin-left:18px;'>II  Lead(II) ion, Pb²⁺</span></div>
+<div>III Ion aluminium, Al³⁺<span class='en-sub' style='margin-left:18px;'>III Aluminium ion, Al³⁺</span></div>
+<div>IV  Ion magnesium, Mg²⁺<span class='en-sub' style='margin-left:18px;'>IV  Magnesium ion, Mg²⁺</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>Hitungkan nilai pH bagi larutan asid sulfurik, H₂SO₄ berkepekatan 0.005 mol dm⁻³.<span class='en-sub'>Calculate the pH of a 0.005 mol dm⁻³ sulphuric acid, H₂SO₄ solution.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>2.0</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2.3</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>3.0</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>1.7</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>Berapakah jisim pepejal natrium karbonat, Na₂CO₃ yang diperlukan untuk menyediakan 250 cm³ larutan piawai Na₂CO₃ berkepekatan 0.20 mol dm⁻³? [JFR Na₂CO₃ = 106]<span class='en-sub'>What mass of solid sodium carbonate, Na₂CO₃ is needed to prepare 250 cm³ of 0.20 mol dm⁻³ standard Na₂CO₃ solution? [RFM Na₂CO₃ = 106]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>2.65 g</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>5.30 g</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>10.60 g</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>21.20 g</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>25.0 cm³ larutan NaOH 0.20 mol dm⁻³ dineutralkan lengkap oleh 20.0 cm³ asid sulfurik, H₂SO₄:<br/>H₂SO₄(ak) + 2NaOH(ak) → Na₂SO₄(ak) + 2H₂O(ce)<br/>Hitungkan kemolaran asid sulfurik tersebut.<span class='en-sub'>25.0 cm³ of 0.20 mol dm⁻³ NaOH is completely neutralised by 20.0 cm³ of H₂SO₄. Calculate the molarity of the sulphuric acid.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.250 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>0.500 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>0.125 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>0.0625 mol dm⁻³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>Berapakah isi padu air suling yang perlu DITAMBAHKAN kepada 50 cm³ larutan HCl 2.0 mol dm⁻³ untuk menghasilkan larutan HCl 0.40 mol dm⁻³?<span class='en-sub'>What volume of distilled water must be ADDED to 50 cm³ of 2.0 mol dm⁻³ HCl to produce 0.40 mol dm⁻³ HCl?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>250 cm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>150 cm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>100 cm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>200 cm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Garam S diuji dengan 3 ujian:<br/>(1) Dipanaskan kuat → gas perang NO₂ &amp; baki pepejal perang semasa panas, kuning apabila sejuk.<br/>(2) + Larutan NaOH → mendakan putih larut dalam NaOH berlebihan.<br/>(3) + Larutan KI → mendakan kuning terbentuk.<br/>Apakah identiti garam S?<span class='en-sub'>Salt S: (1) Heated → brown gas NO₂ &amp; residue brown hot, yellow cold; (2) + NaOH → white ppt soluble in excess; (3) + KI → yellow ppt. Identify salt S.</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Plumbum(II) nitrat, Pb(NO₃)₂<span class='en-sub'>Lead(II) nitrate, Pb(NO₃)₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Zink nitrat, Zn(NO₃)₂<span class='en-sub'>Zinc nitrate, Zn(NO₃)₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Aluminium nitrat, Al(NO₃)₃<span class='en-sub'>Aluminium nitrate, Al(NO₃)₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Plumbum(II) karbonat, PbCO₃<span class='en-sub'>Lead(II) carbonate, PbCO₃</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan alkali?<span class='en-sub'>What is meant by an alkali?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Sebatian logam yang bertindak balas dengan asid menghasilkan gas hidrogen<span class='en-sub'>A metal compound that reacts with acid to produce hydrogen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bes yang larut dalam air dan mengion menghasilkan ion hidroksida, OH⁻<span class='en-sub'>A base that dissolves in water and ionises to produce hydroxide ions, OH⁻</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bahan kimia yang mengion dalam air menghasilkan ion hidrogen, H⁺<span class='en-sub'>A chemical substance that ionises in water to produce hydrogen ions, H⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Sebatian ion yang sentiasa mempunyai nilai pH kurang daripada 7<span class='en-sub'>An ionic compound that always has a pH value less than 7</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah merupakan suatu alkali lemah?<span class='en-sub'>Which of the following substances is a weak alkali?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Larutan natrium hidroksida, NaOH<span class='en-sub'>Sodium hydroxide solution, NaOH</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Larutan kalium hidroksida, KOH<span class='en-sub'>Potassium hydroxide solution, KOH</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Larutan ammonia, NH₃(ak)<span class='en-sub'>Aqueous ammonia, NH₃(aq)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Larutan barium hidroksida, Ba(OH)₂<span class='en-sub'>Barium hydroxide solution, Ba(OH)₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Antara garam klorida berikut, yang manakah TIDAK LARUT di dalam air?<span class='en-sub'>Which of the following chloride salts are INSOLUBLE in water?</span></div>
+<div class="k1-stmts">
+<div>I   Plumbum(II) klorida, PbCl₂<span class='en-sub' style='margin-left:18px;'>I   Lead(II) chloride, PbCl₂</span></div>
+<div>II  Argentum klorida, AgCl<span class='en-sub' style='margin-left:18px;'>II  Silver chloride, AgCl</span></div>
+<div>III Merkuri(I) klorida, Hg₂Cl₂<span class='en-sub' style='margin-left:18px;'>III Mercury(I) chloride, Hg₂Cl₂</span></div>
+<div>IV  Barium klorida, BaCl₂<span class='en-sub' style='margin-left:18px;'>IV  Barium chloride, BaCl₂</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Apakah pemerhatian apabila beberapa titik reagen Nessler ditambahkan ke dalam larutan ammonium klorida, NH₄Cl?<span class='en-sub'>What is observed when a few drops of Nessler&#x27;s reagent are added to ammonium chloride solution, NH₄Cl?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Mendakan kuning terbentuk<span class='en-sub'>Yellow precipitate forms</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mendakan biru tua terbentuk<span class='en-sub'>Dark blue precipitate forms</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Larutan merah darah terbentuk<span class='en-sub'>Blood-red solution forms</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Mendakan perang terbentuk<span class='en-sub'>Brown precipitate forms</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Antara pasangan garam dan kegunaannya berikut, yang manakah dipadankan dengan BETUL?<span class='en-sub'>Which pair of salt and its use is CORRECTLY matched?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ammonium nitrat, NH₄NO₃ — Baja nitrogen dalam pertanian<span class='en-sub'>Ammonium nitrate, NH₄NO₃ — Nitrogenous fertiliser in agriculture</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Barium sulfat, BaSO₄ — Bahan penaik kek dan roti<span class='en-sub'>Barium sulphate, BaSO₄ — Raising agent in cakes and bread</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Natrium hidrogen karbonat, NaHCO₃ — Plaster untuk tulang patah<span class='en-sub'>Sodium hydrogen carbonate, NaHCO₃ — Plaster cast for broken bones</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kalsium sulfat, CaSO₄ — Bahan pengawet sos cili<span class='en-sub'>Calcium sulphate, CaSO₄ — Preservative in chilli sauce</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Apakah hasil tindak balas apabila serbuk zink bertindak balas dengan asid hidroklorik cair?<span class='en-sub'>What are the products when zinc powder reacts with dilute hydrochloric acid?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Zink klorida dan air<span class='en-sub'>Zinc chloride and water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Zink klorida dan gas hidrogen<span class='en-sub'>Zinc chloride and hydrogen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Zink oksida dan gas klorin<span class='en-sub'>Zinc oxide and chlorine gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Zink hidroksida dan gas karbon dioksida<span class='en-sub'>Zinc hydroxide and carbon dioxide gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Pepejal putih plumbum(II) karbonat, PbCO₃ dipanaskan dengan kuat. Apakah warna baki pepejal PbO semasa panas dan apabila sejuk?<span class='en-sub'>White solid lead(II) carbonate, PbCO₃ is heated strongly. What is the colour of the solid PbO residue when hot and when cold?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kuning semasa panas, putih apabila sejuk<span class='en-sub'>Yellow when hot, white when cold</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Hitam semasa panas, hitam apabila sejuk<span class='en-sub'>Black when hot, black when cold</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Perang semasa panas, putih apabila sejuk<span class='en-sub'>Brown when hot, white when cold</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Perang semasa panas, kuning apabila sejuk<span class='en-sub'>Brown when hot, yellow when cold</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Apakah warna penunjuk metil jingga masing-masing di dalam larutan berasid, neutral dan beralkali?<span class='en-sub'>What are the colours of methyl orange indicator in acidic, neutral and alkaline solutions respectively?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tidak berwarna, tidak berwarna, merah jambu<span class='en-sub'>Colourless, colourless, pink</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kuning, jingga, merah<span class='en-sub'>Yellow, orange, red</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Merah, jingga, kuning<span class='en-sub'>Red, orange, yellow</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Merah, ungu, biru<span class='en-sub'>Red, purple, blue</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Gas ammonia, NH₃ yang dilarutkan dalam pelarut organik propanon tidak menukarkan kertas litmus merah kering kepada biru. Mengapakah hal ini berlaku?<span class='en-sub'>Ammonia gas, NH₃ dissolved in organic solvent propanone does not turn dry red litmus paper blue. Why does this happen?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Propanon bertindak balas dengan ammonia membentuk garam neutral<span class='en-sub'>Propanone reacts with ammonia to form a neutral salt</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ammonia menghasilkan ion H⁺ di dalam propanon<span class='en-sub'>Ammonia produces H⁺ ions in propanone</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kertas litmus merah tidak sensitif terhadap gas ammonia<span class='en-sub'>Red litmus paper is not sensitive to ammonia gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tanpa air, ammonia kekal sebagai molekul neutral tanpa ion OH⁻ bebas<span class='en-sub'>Without water, ammonia remains as neutral molecules with no free OH⁻ ions</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Larutan natrium hidroksida 0.1 mol dm⁻³ mempunyai pH 13.0 manakala larutan ammonia 0.1 mol dm⁻³ mempunyai pH 11.1. Apakah sebab perbezaan nilai pH ini?<span class='en-sub'>0.1 mol dm⁻³ NaOH has pH 13.0 while 0.1 mol dm⁻³ NH₃ has pH 11.1. What causes this difference in pH?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>NaOH mengion lengkap menghasilkan kepekatan ion OH⁻ lebih tinggi berbanding NH₃ yang mengion separa<span class='en-sub'>NaOH ionises completely producing higher [OH⁻] compared to NH₃ which ionises partially</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>NH₃ mempunyai jisim molar lebih kecil daripada NaOH<span class='en-sub'>NH₃ has a smaller molar mass than NaOH</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>NaOH menghasilkan ion H⁺ yang lebih banyak daripada NH₃<span class='en-sub'>NaOH produces more H⁺ ions than NH₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>NH₃ merupakan pelarut organik yang tidak mengion langsung<span class='en-sub'>NH₃ is an organic solvent that does not ionise at all</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Campuran larutan natrium hidroksida dan pepejal ammonium sulfat dipanaskan di dalam tabung uji. Apakah pemerhatian pada kertas litmus yang diletakkan di mulut tabung uji?<span class='en-sub'>A mixture of NaOH solution and solid ammonium sulphate is heated in a test tube. What is observed on litmus paper placed at the mouth of the test tube?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kertas litmus biru lembap bertukar merah<span class='en-sub'>Damp blue litmus paper turns red</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kertas litmus merah lembap bertukar biru<span class='en-sub'>Damp red litmus paper turns blue</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kertas litmus biru lembap dilunturkan menjadi putih<span class='en-sub'>Damp blue litmus paper is bleached white</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tiada perubahan warna pada kedua-dua kertas litmus<span class='en-sub'>No colour change on both litmus papers</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Kaedah dan pasangan bahan manakah yang paling sesuai untuk menyediakan hablur garam kalium sulfat, K₂SO₄?<span class='en-sub'>Which method and pair of reactants are most suitable to prepare potassium sulphate crystals, K₂SO₄?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Penguraian ganda dua: larutan KNO₃ + larutan Na₂SO₄<span class='en-sub'>Double decomposition: KNO₃(aq) + Na₂SO₄(aq)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid + logam berlebihan: logam kalium + asid sulfurik cair<span class='en-sub'>Acid + excess metal: potassium metal + dilute sulphuric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pentitratan asid-alkali: larutan KOH + asid sulfurik cair<span class='en-sub'>Acid-alkali titration: KOH solution + dilute sulphuric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid + oksida berlebihan: serbuk K₂O + asid sulfurik cair<span class='en-sub'>Acid + excess oxide: K₂O powder + dilute sulphuric acid</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Dalam ujian pengesahan ion klorida, Cl⁻, mengapakah asid nitrik cair perlu ditambahkan sebelum larutan argentum nitrat, AgNO₃?<span class='en-sub'>In the confirmatory test for chloride ions, Cl⁻, why must dilute nitric acid be added before silver nitrate solution, AgNO₃?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk menyingkirkan ion karbonat, CO₃²⁻ yang juga membentuk mendakan putih dengan Ag⁺<span class='en-sub'>To remove carbonate ions, CO₃²⁻ which also form a white precipitate with Ag⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk memangkinkan pembentukan mendakan kuning AgCl<span class='en-sub'>To catalyse the formation of yellow precipitate AgCl</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk membekalkan ion klorida tambahan kepada larutan<span class='en-sub'>To supply additional chloride ions to the solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk melarutkan mendakan putih AgCl yang terbentuk<span class='en-sub'>To dissolve the white precipitate AgCl formed</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Apakah hasil yang terbentuk apabila pepejal kalium nitrat, KNO₃ dipanaskan dengan kuat?<span class='en-sub'>What products are formed when solid potassium nitrate, KNO₃ is heated strongly?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kalium oksida, gas nitrogen dioksida dan gas oksigen<span class='en-sub'>Potassium oxide, nitrogen dioxide gas and oxygen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kalium oksida dan gas karbon dioksida<span class='en-sub'>Potassium oxide and carbon dioxide gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Logam kalium, gas nitrogen dan gas oksigen<span class='en-sub'>Potassium metal, nitrogen gas and oxygen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kalium nitrit dan gas oksigen<span class='en-sub'>Potassium nitrite and oxygen gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Antara kation berikut, yang manakah membentuk mendakan putih yang TIDAK LARUT dalam larutan natrium hidroksida berlebihan?<span class='en-sub'>Which of the following cations form a white precipitate that is INSOLUBLE in excess sodium hydroxide solution?</span></div>
+<div class="k1-stmts">
+<div>I   Ion magnesium, Mg²⁺<span class='en-sub' style='margin-left:18px;'>I   Magnesium ion, Mg²⁺</span></div>
+<div>II  Ion kalsium, Ca²⁺<span class='en-sub' style='margin-left:18px;'>II  Calcium ion, Ca²⁺</span></div>
+<div>III Ion zink, Zn²⁺<span class='en-sub' style='margin-left:18px;'>III Zinc ion, Zn²⁺</span></div>
+<div>IV  Ion aluminium, Al³⁺<span class='en-sub' style='margin-left:18px;'>IV  Aluminium ion, Al³⁺</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>III dan IV sahaja<span class='en-sub'>III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Hitungkan nilai pH bagi larutan barium hidroksida, Ba(OH)₂ berkepekatan 0.005 mol dm⁻³.<span class='en-sub'>Calculate the pH of a 0.005 mol dm⁻³ barium hydroxide, Ba(OH)₂ solution.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>11.7</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>11.0</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>12.0</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>12.3</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>4.0 g pepejal natrium hidroksida, NaOH dilarutkan dalam air suling untuk menyediakan 250 cm³ larutan. Hitungkan kemolaran larutan itu. [JFR NaOH = 40]<span class='en-sub'>4.0 g of solid sodium hydroxide, NaOH is dissolved in distilled water to make 250 cm³ of solution. Calculate its molarity. [RFM NaOH = 40]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.40 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>0.10 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>0.25 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>1.60 mol dm⁻³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>25.0 cm³ larutan natrium karbonat, Na₂CO₃ 0.10 mol dm⁻³ bertindak balas lengkap dengan 20.0 cm³ asid nitrik, HNO₃:<br/>2HNO₃(ak) + Na₂CO₃(ak) → 2NaNO₃(ak) + H₂O(ce) + CO₂(g)<br/>Hitungkan kemolaran asid nitrik tersebut.<span class='en-sub'>25.0 cm³ of 0.10 mol dm⁻³ Na₂CO₃ reacts completely with 20.0 cm³ of HNO₃. Calculate the molarity of HNO₃.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.125 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>0.250 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>0.0625 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>0.500 mol dm⁻³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>25.0 cm³ larutan asid sulfurik, H₂SO₄ 2.0 mol dm⁻³ dicairkan dengan air suling sehingga isi padu akhir mencapai 500 cm³. Apakah kemolaran larutan yang terhasil?<span class='en-sub'>25.0 cm³ of 2.0 mol dm⁻³ H₂SO₄ is diluted with distilled water to a final volume of 500 cm³. What is the resulting molarity?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.40 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>0.20 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>0.05 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>0.10 mol dm⁻³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Pepejal putih garam T menjalani tiga ujian:<br/>(1) Dipanaskan kuat → gas tidak berwarna mengeruhkan air kapur &amp; baki kuning semasa panas, putih apabila sejuk.<br/>(2) Baki dilarutkan dalam asid nitrik cair membentuk larutan tidak berwarna.<br/>(3) Larutan + larutan NH₃ berlebihan → mendakan putih larut menghasilkan larutan tidak berwarna.<br/>Apakah identiti garam T?<span class='en-sub'>White solid salt T: (1) Heated → gas turns limewater chalky &amp; residue yellow hot, white cold; (2) Residue dissolves in dil. HNO₃; (3) Solution + excess NH₃ → white ppt dissolves. Identify salt T.</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Plumbum(II) karbonat, PbCO₃<span class='en-sub'>Lead(II) carbonate, PbCO₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Zink nitrat, Zn(NO₃)₂<span class='en-sub'>Zinc nitrate, Zn(NO₃)₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Zink karbonat, ZnCO₃<span class='en-sub'>Zinc carbonate, ZnCO₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Magnesium karbonat, MgCO₃<span class='en-sub'>Magnesium carbonate, MgCO₃</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Apakah kebesan bagi asid fosforik, H₃PO₄?<span class='en-sub'>What is the basicity of phosphoric acid, H₃PO₄?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid monobes (kebesan 1)<span class='en-sub'>Monoprotic acid (basicity 1)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid dwibes (kebesan 2)<span class='en-sub'>Diprotic acid (basicity 2)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asid tribes (kebesan 3)<span class='en-sub'>Triprotic acid (basicity 3)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid tetrabes (kebesan 4)<span class='en-sub'>Tetraprotic acid (basicity 4)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Pernyataan manakah yang BETUL mengenai hubungan antara kepekatan ion hidrogen, [H⁺] dengan nilai pH suatu larutan akueus?<span class='en-sub'>Which statement is CORRECT regarding the relationship between hydrogen ion concentration, [H⁺] and the pH of an aqueous solution?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Semakin tinggi kepekatan ion H⁺, semakin rendah nilai pH<span class='en-sub'>The higher the [H⁺], the lower the pH value</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Semakin tinggi kepekatan ion H⁺, semakin tinggi nilai pH<span class='en-sub'>The higher the [H⁺], the higher the pH value</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Semakin rendah kepekatan ion H⁺, semakin rendah nilai pH<span class='en-sub'>The lower the [H⁺], the lower the pH value</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Nilai pH tidak bergantung pada kepekatan ion H⁺<span class='en-sub'>The pH value does not depend on [H⁺]</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Antara garam karbonat berikut, yang manakah LARUT di dalam air?<span class='en-sub'>Which of the following carbonate salts are SOLUBLE in water?</span></div>
+<div class="k1-stmts">
+<div>I   Natrium karbonat, Na₂CO₃<span class='en-sub' style='margin-left:18px;'>I   Sodium carbonate, Na₂CO₃</span></div>
+<div>II  Kalium karbonat, K₂CO₃<span class='en-sub' style='margin-left:18px;'>II  Potassium carbonate, K₂CO₃</span></div>
+<div>III Ammonium karbonat, (NH₄)₂CO₃<span class='en-sub' style='margin-left:18px;'>III Ammonium carbonate, (NH₄)₂CO₃</span></div>
+<div>IV  Kalsium karbonat, CaCO₃<span class='en-sub' style='margin-left:18px;'>IV  Calcium carbonate, CaCO₃</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Reagen manakah yang membentuk mendakan biru tua apabila ditambahkan ke dalam larutan yang mengandungi ion ferum(II), Fe²⁺?<span class='en-sub'>Which reagent forms a dark blue precipitate when added to a solution containing iron(II) ions, Fe²⁺?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Larutan kalium tiosianat, KSCN<span class='en-sub'>Potassium thiocyanate solution, KSCN</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Larutan kalium iodida, KI<span class='en-sub'>Potassium iodide solution, KI</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Reagen Nessler<span class='en-sub'>Nessler&#x27;s reagent</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Larutan kalium heksasianoferat(III), K₃Fe(CN)₆<span class='en-sub'>Potassium hexacyanoferrate(III) solution, K₃Fe(CN)₆</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Antara berikut, yang manakah BUKAN ciri fizikal bagi suatu hablur garam?<span class='en-sub'>Which of the following is NOT a physical characteristic of a salt crystal?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Hablur garam yang sama sentiasa mempunyai saiz yang sama<span class='en-sub'>Crystals of the same salt always have the exact same size</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mempunyai bentuk geometri yang tetap<span class='en-sub'>Has a fixed geometrical shape</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mempunyai permukaan rata, sisi lurus dan tepi tajam<span class='en-sub'>Has flat surfaces, straight edges and sharp angles</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Mempunyai sudut tetap antara dua permukaan bersebelahan<span class='en-sub'>Has fixed angles between two adjacent surfaces</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan larutan piawai?<span class='en-sub'>What is meant by a standard solution?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Larutan yang mempunyai nilai pH tepat 7.0<span class='en-sub'>A solution with a pH value of exactly 7.0</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Larutan tepu yang tidak boleh melarutkan zat terlarut lagi<span class='en-sub'>A saturated solution that cannot dissolve more solute</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Larutan yang kepekatannya diketahui dengan tepat<span class='en-sub'>A solution whose concentration is accurately known</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Larutan yang sentiasa berkepekatan 1.0 mol dm⁻³<span class='en-sub'>A solution that always has a concentration of 1.0 mol dm⁻³</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Suatu gas tak berwarna berbau sengit menukarkan kertas litmus merah lembap kepada biru dan menghasilkan wasap putih tebal apabila didekatkan dengan rod kaca yang dicelup dalam asid hidroklorik pekat. Apakah gas itu?<span class='en-sub'>A pungent colourless gas turns damp red litmus blue and forms dense white fumes with a glass rod dipped in concentrated HCl. What is this gas?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gas hidrogen klorida, HCl<span class='en-sub'>Hydrogen chloride gas, HCl</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Gas ammonia, NH₃<span class='en-sub'>Ammonia gas, NH₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gas karbon dioksida, CO₂<span class='en-sub'>Carbon dioxide gas, CO₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gas klorin, Cl₂<span class='en-sub'>Chlorine gas, Cl₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah digunakan oleh petani untuk meneutralkan tanah berasid?<span class='en-sub'>Which substance is used by farmers to neutralise acidic soil?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid etanoik, CH₃COOH<span class='en-sub'>Ethanoic acid, CH₃COOH</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Natrium klorida, NaCl<span class='en-sub'>Sodium chloride, NaCl</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ammonium sulfat, (NH₄)₂SO₄<span class='en-sub'>Ammonium sulphate, (NH₄)₂SO₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kalsium hidroksida (kapur mati), Ca(OH)₂<span class='en-sub'>Calcium hydroxide (slaked lime), Ca(OH)₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Apakah pemerhatian apabila ketulan marmar (kalsium karbonat, CaCO₃) dimasukkan ke dalam asid nitrik cair?<span class='en-sub'>What is observed when marble chips (calcium carbonate, CaCO₃) are added to dilute nitric acid?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pembuakan berlaku dan gas tidak berwarna yang mengeruhkan air kapur dibebaskan<span class='en-sub'>Effervescence occurs and a colourless gas that turns limewater chalky is released</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mendakan putih terbentuk tanpa pembebasan gas<span class='en-sub'>A white precipitate forms with no gas released</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gas perang dibebaskan dan larutan bertukar biru<span class='en-sub'>A brown gas is released and the solution turns blue</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gas yang menghasilkan bunyi &#x27;pop&#x27; dengan kayu uji menyala dibebaskan<span class='en-sub'>A gas producing a &#x27;pop&#x27; sound with a lighted splinter is released</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Mengapakah larutan garam tepu yang panas perlu disejukkan secara perlahan pada suhu bilik dan bukannya disejukkan serta-merta di dalam ais?<span class='en-sub'>Why should a hot saturated salt solution be cooled slowly at room temperature instead of rapidly in ice?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Supaya garam tidak terurai menjadi gas beracun<span class='en-sub'>So that the salt does not decompose into toxic gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Supaya air suling tidak membeku bersama garam<span class='en-sub'>So that distilled water does not freeze with the salt</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Supaya hablur yang terbentuk bersaiz lebih besar dan sekata<span class='en-sub'>So that larger and well-formed crystals are produced</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Supaya garam berubah menjadi garam tak larut<span class='en-sub'>So that the salt converts into an insoluble salt</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Mengapakah tindak balas terus antara pepejal plumbum(II) karbonat dengan asid sulfurik cair TIDAK sesuai untuk menyediakan garam plumbum(II) sulfat tulen?<span class='en-sub'>Why is the direct reaction between solid lead(II) carbonate and dilute sulphuric acid NOT suitable for preparing pure lead(II) sulphate?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Plumbum(II) karbonat tidak bertindak balas langsung dengan asid sulfurik<span class='en-sub'>Lead(II) carbonate does not react at all with sulphuric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Lapisan PbSO₄ tak larut menyaluti permukaan PbCO₃ dan menghentikan tindak balas<span class='en-sub'>An insoluble layer of PbSO₄ coats the PbCO₃ surface and stops further reaction</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tindak balas itu terlalu cergas dan mudah meletup<span class='en-sub'>The reaction is too vigorous and explosive</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Garam PbSO₄ yang terhasil akan terurai serta-merta dalam air<span class='en-sub'>The PbSO₄ formed decomposes immediately in water</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>Dalam eksperimen Kaedah Perubahan Berterusan bagi penyediaan mendakan PbCrO₄ (isi padu Pb(NO₃)₂ tetap, isi padu K₂CrO₄ ditambah secara berterusan), mengapakah ketinggian mendakan menjadi malar selepas isi padu tertentu K₂CrO₄?<span class='en-sub'>In a Continuous Variation experiment for PbCrO₄ (fixed volume of Pb(NO₃)₂, increasing volumes of K₂CrO₄), why does the precipitate height become constant after a certain volume of K₂CrO₄?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Semua ion CrO₄²⁻ telah habis bertindak balas<span class='en-sub'>All CrO₄²⁻ ions have reacted completely</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mendakan PbCrO₄ mula larut semula dalam K₂CrO₄ berlebihan<span class='en-sub'>PbCrO₄ precipitate starts redissolving in excess K₂CrO₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tabung uji telah mencapai had isipadunya<span class='en-sub'>The test tube has reached its maximum volume</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Semua ion Pb²⁺ yang tetap isipadunya telah habis bertindak balas<span class='en-sub'>All Pb²⁺ ions of fixed volume have completely reacted</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Tiga larutan tak berwarna mengandungi ion Zn²⁺, Pb²⁺ dan Al³⁺ diuji dengan larutan ammonia akueus berlebihan. Kation manakah yang membentuk mendakan putih yang LARUT dalam larutan ammonia berlebihan?<span class='en-sub'>Three colourless solutions containing Zn²⁺, Pb²⁺ and Al³⁺ are tested with excess aqueous ammonia. Which cation forms a white precipitate that DISSOLVES in excess ammonia?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ion zink, Zn²⁺ sahaja<span class='en-sub'>Zinc ion, Zn²⁺ only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ion plumbum(II), Pb²⁺ sahaja<span class='en-sub'>Lead(II) ion, Pb²⁺ only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ion aluminium, Al³⁺ sahaja<span class='en-sub'>Aluminium ion, Al³⁺ only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ion Zn²⁺ dan ion Pb²⁺<span class='en-sub'>Zn²⁺ and Pb²⁺ ions</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Pepejal biru kuprum(II) nitrat, Cu(NO₃)₂ dipanaskan dengan kuat di dalam tabung didih. Apakah pemerhatian yang tepat?<span class='en-sub'>Blue solid copper(II) nitrate, Cu(NO₃)₂ is heated strongly in a boiling tube. What is the accurate observation?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Baki putih terbentuk dan gas tidak berwarna mengeruhkan air kapur<span class='en-sub'>White residue forms and colourless gas turns limewater chalky</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Baki kuning terbentuk dan gas perang dibebaskan<span class='en-sub'>Yellow residue forms and brown gas is released</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Baki hitam terbentuk, gas perang dibebaskan dan kayu uji berbara menyala semula<span class='en-sub'>Black residue forms, brown gas is released and a glowing splinter relights</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pepejal bertukar hijau tanpa pembebasan gas<span class='en-sub'>Solid turns green without gas evolution</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Antara logam berikut, yang manakah bertindak balas dengan asid hidroklorik cair untuk membebaskan gas hidrogen?<span class='en-sub'>Which of the following metals react with dilute hydrochloric acid to liberate hydrogen gas?</span></div>
+<div class="k1-stmts">
+<div>I   Magnesium, Mg<span class='en-sub' style='margin-left:18px;'>I   Magnesium, Mg</span></div>
+<div>II  Zink, Zn<span class='en-sub' style='margin-left:18px;'>II  Zinc, Zn</span></div>
+<div>III Ferum, Fe<span class='en-sub' style='margin-left:18px;'>III Iron, Fe</span></div>
+<div>IV  Kuprum, Cu<span class='en-sub' style='margin-left:18px;'>IV  Copper, Cu</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Hitungkan nilai pH bagi larutan natrium hidroksida, NaOH berkepekatan 0.05 mol dm⁻³. [log₁₀ 0.05 = −1.30]<span class='en-sub'>Calculate the pH of a 0.05 mol dm⁻³ sodium hydroxide, NaOH solution. [log₁₀ 0.05 = −1.30]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>1.30</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>13.30</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>12.00</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>12.70</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>50.0 cm³ asid hidroklorik, HCl 0.40 mol dm⁻³ bertindak balas lengkap dengan serbuk kalsium karbonat, CaCO₃ berlebihan:<br/>CaCO₃(p) + 2HCl(ak) → CaCl₂(ak) + H₂O(ce) + CO₂(g)<br/>Hitungkan isi padu gas CO₂ yang dibebaskan pada keadaan bilik. [Isi padu molar = 24 dm³ mol⁻¹]<span class='en-sub'>50.0 cm³ of 0.40 mol dm⁻³ HCl reacts completely with excess CaCO₃. Calculate the volume of CO₂ gas released at room conditions. [Molar volume = 24 dm³ mol⁻¹]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>240 cm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>480 cm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>120 cm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>960 cm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>25.0 cm³ larutan kalium hidroksida, KOH 0.16 mol dm⁻³ dineutralkan tepat oleh 20.0 cm³ larutan asid X berkepekatan 0.10 mol dm⁻³. Apakah formula yang paling mungkin bagi asid X?<span class='en-sub'>25.0 cm³ of 0.16 mol dm⁻³ KOH is completely neutralised by 20.0 cm³ of 0.10 mol dm⁻³ acid X. What is the most likely formula of acid X?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>HX (asid monobes)<span class='en-sub'>HX (monoprotic acid)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>H₂X (asid dwibes)<span class='en-sub'>H₂X (diprotic acid)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>H₃X (asid tribes)<span class='en-sub'>H₃X (triprotic acid)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>H₄X (asid tetrabes)<span class='en-sub'>H₄X (tetraprotic acid)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>50.0 cm³ larutan barium nitrat, Ba(NO₃)₂ 0.20 mol dm⁻³ dicampurkan dengan larutan natrium sulfat, Na₂SO₄ berlebihan. Hitungkan jisim mendakan putih BaSO₄ yang terbentuk. [JFR BaSO₄ = 233]<span class='en-sub'>50.0 cm³ of 0.20 mol dm⁻³ Ba(NO₃)₂ is mixed with excess Na₂SO₄ solution. Calculate the mass of white BaSO₄ precipitate formed. [RFM BaSO₄ = 233]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>1.17 g</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>4.66 g</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2.33 g</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>23.30 g</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>Larutan garam U yang berwarna hijau pucat diuji seperti berikut:<br/>(1) + Larutan NaOH → mendakan hijau kotor tak larut dalam berlebihan.<br/>(2) + Asid nitrik cair + larutan AgNO₃ → mendakan putih terbentuk.<br/>(3) + Larutan K₃Fe(CN)₆ → mendakan biru tua terbentuk.<br/>Apakah identiti garam U?<span class='en-sub'>Pale green salt solution U: (1) + NaOH → dirty green ppt insoluble in excess; (2) + dil. HNO₃ + AgNO₃ → white ppt; (3) + K₃Fe(CN)₆ → dark blue ppt. Identify salt U.</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ferum(II) sulfat, FeSO₄<span class='en-sub'>Iron(II) sulphate, FeSO₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ferum(III) klorida, FeCl₃<span class='en-sub'>Iron(III) chloride, FeCl₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kuprum(II) klorida, CuCl₂<span class='en-sub'>Copper(II) chloride, CuCl₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ferum(II) klorida, FeCl₂<span class='en-sub'>Iron(II) chloride, FeCl₂</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Dua larutan asid berkepekatan sama (0.10 mol dm⁻³) diuji dengan meter pH: Asid P (asid nitrik, HNO₃) mencatat pH 1.0, manakala Asid Q (asid etanoik, CH₃COOH) mencatat pH 2.9.<span class='en-sub' style='margin-left:18px;'>Two acids of equal concentration (0.10 mol dm⁻³) are tested with a pH meter: Acid P (HNO₃) gives pH 1.0, while Acid Q (CH₃COOH) gives pH 2.9.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud asid kuat.<span class='en-sub'>State the meaning of a strong acid.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan persamaan pengionan di dalam air bagi:<br/>(i) Asid nitrik, HNO₃   (ii) Asid etanoik, CH₃COOH<span class='en-sub'>Write the ionisation equation in water for: (i) HNO₃   (ii) CH₃COOH</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa nilai pH Asid P (1.0) lebih rendah daripada Asid Q (2.9) walaupun kepekatannya sama.<span class='en-sub'>Explain why the pH of Acid P (1.0) is lower than Acid Q (2.9) at the same concentration.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Rajah 2 menunjukkan susunan radas pentitratan bagi meneutralkan 25.0 cm³ larutan NaOH 0.20 mol dm⁻³ menggunakan asid hidroklorik, HCl. Purata isi padu HCl yang diperlukan pada takat akhir ialah 20.0 cm³.<span class='en-sub' style='margin-left:18px;'>Diagram 2 shows titration apparatus neutralising 25.0 cm³ of 0.20 mol dm⁻³ NaOH using HCl. Average volume of HCl needed at end point is 20.0 cm³.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b6_titration_setup.png" alt="t4_b6_titration_setup"/><div class="diagram-cap">Rajah 2: Susunan radas pentitratan asid-bes<br/><em>Diagram 2: Acid-base titration setup</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan perubahan warna penunjuk fenolftalein pada takat akhir pentitratan.<span class='en-sub'>State the colour change of phenolphthalein at the end point.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan persamaan kimia seimbang bagi tindak balas peneutralan ini dan nyatakan fungsi jubin putih di bawah kelalang kon.<span class='en-sub'>Write the balanced chemical equation and state the function of the white tile.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan kemolaran asid hidroklorik, HCl yang digunakan dalam pentitratan ini.<span class='en-sub'>Calculate the molarity of HCl used in this titration.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Ramalkan isi padu asid sulfurik, H₂SO₄ 0.25 mol dm⁻³ yang diperlukan jika HCl digantikan dengan H₂SO₄ berkepekatan sama.<span class='en-sub'>Predict the volume of 0.25 mol dm⁻³ H₂SO₄ required if HCl is replaced with H₂SO₄ of the same molarity.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; 50.0 cm³ larutan plumbum(II) nitrat, Pb(NO₃)₂ 0.50 mol dm⁻³ dicampurkan dengan 50.0 cm³ larutan kalium iodida, KI berlebihan untuk menyediakan mendakan kuning plumbum(II) iodida, PbI₂. [JAR: I = 127, Pb = 207]<span class='en-sub' style='margin-left:18px;'>50.0 cm³ of 0.50 mol dm⁻³ Pb(NO₃)₂ solution is mixed with excess KI solution to prepare yellow precipitate PbI₂. [RAM: I = 127, Pb = 207]</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan jenis tindak balas yang digunakan untuk menyediakan garam tak larut PbI₂.<span class='en-sub'>Name the type of reaction used to prepare insoluble salt PbI₂.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan persamaan ion bagi pembentukan mendakan kuning PbI₂.<span class='en-sub'>Write the ionic equation for the formation of yellow precipitate PbI₂.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan jisim maksimum mendakan kuning PbI₂ yang terbentuk.<span class='en-sub'>Calculate the maximum mass of yellow precipitate PbI₂ formed.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Mengapakah mendakan PbI₂ yang dituras perlu dibilas dengan air suling sebelum dikeringkan di antara dua helai kertas turas?<span class='en-sub'>Why must the filtered PbI₂ precipitate be rinsed with distilled water before drying between filter papers?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Garam pepejal hijau X dipanaskan kuat membentuk baki pepejal hitam Y dan gas tidak berwarna Z yang mengeruhkan air kapur. Baki Y dilarutkan dalam asid sulfurik cair menghasilkan larutan biru W.<span class='en-sub' style='margin-left:18px;'>Green solid salt X is heated strongly to form black solid residue Y and colourless gas Z that turns limewater chalky. Residue Y dissolves in dilute H₂SO₄ to form blue solution W.</span></div><div class='k2a-part'><div><strong>(a)</strong> Kenal pasti gas tidak berwarna Z.<span class='en-sub'>Identify colourless gas Z.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Kenal pasti garam hijau X dan baki hitam Y.<span class='en-sub'>Identify green salt X and black residue Y.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan kimia seimbang bagi:<br/>(i) Pemanasan garam X [1m]<br/>(ii) Tindak balas Y dengan asid sulfurik cair [2m]<span class='en-sub'>Write balanced equations for: (i) Heating of X [1m]   (ii) Y with dilute H₂SO₄ [2m]</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Huraikan satu ujian kimia untuk mengesahkan kehadiran anion (SO₄²⁻) di dalam larutan biru W.<span class='en-sub'>Describe a chemical test to confirm the presence of sulphate ion (SO₄²⁻) in blue solution W.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang murid mencadangkan supaya menggunakan larutan NaOH sahaja untuk membezakan antara larutan aluminium nitrat, Al(NO₃)₃ dengan larutan plumbum(II) nitrat, Pb(NO₃)₂. Nilaikan cadangan murid itu dan cadangkan reagen yang tepat beserta pemerhatiannya.<span class='en-sub'>A student suggests using NaOH solution alone to distinguish Al(NO₃)₃ from Pb(NO₃)₂. Evaluate this suggestion and propose the correct reagent with observations.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Dua tabung uji disediakan: Tabung uji P mengandungi gas ammonia yang dilarutkan dalam air suling, manakala Tabung uji Q mengandungi gas ammonia yang dilarutkan dalam propanon (pelarut organik). Sehelai kertas litmus merah kering dimasukkan ke dalam setiap tabung uji.<span class='en-sub' style='margin-left:18px;'>Two test tubes are prepared: Test tube P contains ammonia gas dissolved in distilled water, while Test tube Q contains ammonia gas dissolved in propanone (organic solvent). A dry red litmus paper is placed into each test tube.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud alkali.<span class='en-sub'>State the meaning of an alkali.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan pemerhatian terhadap kertas litmus merah kering di dalam Tabung uji P dan Tabung uji Q.<span class='en-sub'>State the observation on the dry red litmus paper in Test tube P and Test tube Q.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan perbezaan pemerhatian antara Tabung uji P dan Tabung uji Q.<span class='en-sub'>Explain the difference in observation between Test tube P and Test tube Q.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan nilai pH bagi larutan kalium hidroksida, KOH berkepekatan 0.01 mol dm⁻³.<span class='en-sub'>Calculate the pH of a 0.01 mol dm⁻³ potassium hydroxide, KOH solution.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Seorang murid dikehendaki menyediakan 250 cm³ larutan piawai natrium hidroksida, NaOH berkepekatan 0.20 mol dm⁻³ daripada pepejal NaOH di dalam makmal, kemudian mencairkannya untuk memperoleh larutan 0.05 mol dm⁻³. [JFR NaOH = 40]<span class='en-sub' style='margin-left:18px;'>A student is asked to prepare 250 cm³ of 0.20 mol dm⁻³ standard NaOH solution from solid NaOH, then dilute part of it to obtain a 0.05 mol dm⁻³ solution. [RFM NaOH = 40]</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud larutan piawai.<span class='en-sub'>State the meaning of a standard solution.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Hitungkan jisim pepejal natrium hidroksida, NaOH yang perlu ditimbang untuk menyediakan 250 cm³ larutan 0.20 mol dm⁻³ tersebut.<span class='en-sub'>Calculate the mass of solid NaOH that must be weighed to prepare 250 cm³ of 0.20 mol dm⁻³ solution.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Semasa menyediakan larutan piawai itu di dalam kelalang volumetrik 250 cm³, nyatakan sebab bagi dua langkah berikut:<br/>(i) Bikar dan rod kaca dibilas dengan air suling dan air bilasan dituang ke dalam kelalang volumetrik.<br/>(ii) Penitis digunakan untuk menambah air suling apabila paras cecair menghampiri tanda senggatan.<span class='en-sub'>State the reason for these two steps when preparing the standard solution:<br/>(i) Rinsing the beaker and glass rod with distilled water and transferring washings into the volumetric flask.<br/>(ii) Using a dropper to add distilled water near the calibration mark.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan isi padu larutan stok NaOH 0.20 mol dm⁻³ yang perlu dipipetkan untuk menyediakan 100 cm³ larutan NaOH 0.05 mol dm⁻³ melalui kaedah pencairan.<span class='en-sub'>Calculate the volume of 0.20 mol dm⁻³ NaOH stock solution to be pipetted to prepare 100 cm³ of 0.05 mol dm⁻³ NaOH by dilution.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; 50.0 cm³ asid sulfurik, H₂SO₄ 0.40 mol dm⁻³ dipanaskan perlahan di dalam bikar dan serbuk magnesium karbonat, MgCO₃ ditambahkan sedikit demi sedikit sehingga berlebihan untuk menyediakan garam magnesium sulfat, MgSO₄. [JFR MgSO₄ = 120; Isi padu molar gas pada keadaan bilik = 24 dm³ mol⁻¹]<span class='en-sub' style='margin-left:18px;'>50.0 cm³ of 0.40 mol dm⁻³ H₂SO₄ is warmed gently in a beaker and magnesium carbonate powder, MgCO₃ is added gradually until excess to prepare magnesium sulphate, MgSO₄. [RFM MgSO₄ = 120; Molar volume = 24 dm³ mol⁻¹]</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan pemerhatian semasa serbuk MgCO₃ ditambahkan ke dalam asid sulfurik cair dan namakan gas yang terbebas.<span class='en-sub'>State the observation when MgCO₃ powder is added to dilute H₂SO₄ and name the gas released.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan persamaan kimia seimbang bagi tindak balas antara magnesium karbonat dengan asid sulfurik.<span class='en-sub'>Write a balanced chemical equation for the reaction between magnesium carbonate and sulphuric acid.</span></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan:<br/>(i) Isi padu gas karbon dioksida yang dibebaskan pada keadaan bilik.<br/>(ii) Jisim maksimum garam magnesium sulfat, MgSO₄ yang terbentuk.<span class='en-sub'>Calculate:<br/>(i) The volume of carbon dioxide gas released at room conditions.<br/>(ii) The maximum mass of magnesium sulphate, MgSO₄ formed.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa:<br/>(i) Serbuk MgCO₃ perlu ditambah secara berlebihan.<br/>(ii) Hasil turasan MgSO₄ hanya disejat sehingga tepu dan tidak dipanaskan sehingga kering.<span class='en-sub'>Explain why:<br/>(i) MgCO₃ powder must be added in excess.<br/>(ii) The MgSO₄ filtrate is evaporated until saturated instead of heated to dryness.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Pepejal putih garam P dipanaskan kuat menghasilkan baki pepejal Q yang berwarna kuning semasa panas dan putih apabila sejuk, bersama gas perang berasid R dan gas tidak berwarna S yang menyalakan kayu uji berbara. Baki Q larut dalam asid nitrik cair menghasilkan semula larutan garam P.<span class='en-sub' style='margin-left:18px;'>White solid salt P is heated strongly to produce solid residue Q (yellow when hot, white when cold), acidic brown gas R, and colourless gas S that relights a glowing splinter. Residue Q dissolves in dilute HNO₃ to reform solution P.</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan gas perang R dan gas tidak berwarna S.<span class='en-sub'>Name brown gas R and colourless gas S.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Kenal pasti pepejal garam P dan baki pepejal Q.<span class='en-sub'>Identify solid salt P and solid residue Q.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan kimia seimbang bagi penguraian terma garam P.<span class='en-sub'>Write the balanced chemical equation for the thermal decomposition of salt P.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Huraikan ujian kimia menggunakan larutan ammonia akueus untuk mengesahkan kation di dalam larutan garam P.<span class='en-sub'>Describe a chemical test using aqueous ammonia to confirm the cation in solution P.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang murid mencadangkan untuk menyediakan garam tak larut barium sulfat, BaSO₄ dengan bertindak balaskan serbuk barium karbonat, BaCO₃ bersama asid sulfurik cair. Nilaikan cadangan murid tersebut serta cadangkan pasangan bahan yang tepat dan persamaan ionnya.<span class='en-sub'>A student proposes preparing insoluble barium sulphate, BaSO₄ by reacting solid barium carbonate, BaCO₃ with dilute sulphuric acid. Evaluate this proposal and suggest the correct pair of reactants with its ionic equation.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Dua larutan alkali berkepekatan sama (0.10 mol dm⁻³) diuji dengan meter pH: Larutan natrium hidroksida, NaOH menunjukkan pH 13.0, manakala larutan ammonia, NH₃ menunjukkan pH 11.1.<span class='en-sub' style='margin-left:18px;'>Two alkali solutions of equal molarity (0.10 mol dm⁻³) are tested with a pH meter: NaOH gives pH 13.0, while aqueous NH₃ gives pH 11.1.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud alkali lemah.<span class='en-sub'>State the meaning of a weak alkali.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan persamaan pengionan bagi larutan ammonia, NH₃ di dalam air.<span class='en-sub'>Write the ionisation equation for ammonia, NH₃ in water.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa nilai pH larutan NaOH (13.0) lebih tinggi daripada larutan NH₃ (11.1) walaupun kemolarannya sama.<span class='en-sub'>Explain why the pH of NaOH (13.0) is higher than that of NH₃ (11.1) at the same molarity.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan nilai pH bagi larutan natrium hidroksida, NaOH berkepekatan 0.0001 mol dm⁻³.<span class='en-sub'>Calculate the pH of a 0.0001 mol dm⁻³ NaOH solution.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; Rajah 10 menunjukkan susunan radas pentitratan bagi meneutralkan 25.0 cm³ larutan kalium hidroksida, KOH 0.40 mol dm⁻³ menggunakan asid sulfurik, H₂SO₄ dengan penunjuk metil jingga. Isi padu purata H₂SO₄ yang diperlukan pada takat akhir ialah 20.0 cm³. [JFR H₂SO₄ = 98]<span class='en-sub' style='margin-left:18px;'>Diagram 10 shows titration apparatus neutralising 25.0 cm³ of 0.40 mol dm⁻³ KOH using H₂SO₄ with methyl orange indicator. Average volume of H₂SO₄ at the end point is 20.0 cm³. [RFM H₂SO₄ = 98]</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b6_titration_setup.png" alt="t4_b6_titration_setup"/><div class="diagram-cap">Rajah 10: Susunan radas pentitratan asid sulfurik dengan larutan KOH<br/><em>Diagram 10: Titration apparatus for sulphuric acid with KOH solution</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan perubahan warna penunjuk metil jingga di dalam kelalang kon pada takat akhir pentitratan.<span class='en-sub'>State the colour change of methyl orange in the conical flask at the end point.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan persamaan kimia seimbang bagi tindak balas peneutralan antara asid sulfurik dengan larutan kalium hidroksida.<span class='en-sub'>Write the balanced chemical equation for the neutralisation between sulphuric acid and potassium hydroxide.</span></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan kemolaran asid sulfurik, H₂SO₄ yang digunakan dalam eksperimen ini.<span class='en-sub'>Calculate the molarity of H₂SO₄ used in this experiment.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan kepekatan asid sulfurik tersebut dalam unit g dm⁻³.<span class='en-sub'>Calculate the concentration of this sulphuric acid in g dm⁻³.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; 50.0 cm³ larutan argentum nitrat, AgNO₃ 0.20 mol dm⁻³ dicampurkan dengan 50.0 cm³ larutan natrium klorida, NaCl berlebihan di dalam bikar untuk menyediakan suatu garam tak larut. [JAR: Cl = 35.5, Ag = 108]<span class='en-sub' style='margin-left:18px;'>50.0 cm³ of 0.20 mol dm⁻³ silver nitrate, AgNO₃ solution is mixed with 50.0 cm³ of excess NaCl solution in a beaker to prepare an insoluble salt. [RAM: Cl = 35.5, Ag = 108]</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan mendakan garam tak larut yang terbentuk dan nyatakan warnanya.<span class='en-sub'>Name the insoluble salt precipitate formed and state its colour.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan persamaan ion bagi pembentukan mendakan tersebut.<span class='en-sub'>Write the ionic equation for the formation of this precipitate.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan jisim maksimum mendakan argentum klorida, AgCl yang terbentuk.<span class='en-sub'>Calculate the maximum mass of silver chloride, AgCl precipitate formed.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Huraikan cara mengasingkan dan mendapatkan sampel kering mendakan AgCl yang tulen daripada campuran tersebut.<span class='en-sub'>Describe how to separate and obtain a pure dry sample of AgCl precipitate from the mixture.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Jadual 12 menunjukkan keputusan ujian kimia ke atas dua larutan garam akueus, Larutan J (berwarna hijau pucat) dan Larutan K (berwarna perang kekuningan).<span class='en-sub' style='margin-left:18px;'>Table 12 shows chemical test results on two aqueous salt solutions, Solution J (pale green) and Solution K (yellowish-brown).</span></div><table class="std"><thead><tr><th>Ujian Kimia / Chemical Test</th><th>Larutan J (Hijau pucat)</th><th>Larutan K (Perang kekuningan)</th></tr></thead><tbody><tr><td>+ Larutan K₃Fe(CN)₆</td><td>Mendakan biru tua</td><td>Tiada mendakan biru tua</td></tr><tr><td>+ Larutan KSCN</td><td>Tiada perubahan</td><td>Larutan merah darah</td></tr><tr><td>+ HCl cair + larutan BaCl₂</td><td>Mendakan putih</td><td>Tiada perubahan</td></tr><tr><td>+ HNO₃ cair + larutan AgNO₃</td><td>Tiada perubahan</td><td>Mendakan putih</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Kenal pasti kation yang hadir dalam Larutan J dan Larutan K.<span class='en-sub'>Identify the cations present in Solution J and Solution K.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan pemerhatian apabila larutan NaOH berlebihan ditambahkan ke dalam Larutan J dan Larutan K.<span class='en-sub'>State the observations when excess NaOH solution is added to Solution J and Solution K.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Namakan garam J dan garam K [1m], serta tuliskan persamaan ion bagi pembentukan mendakan putih dalam ujian anion bagi Larutan J dan Larutan K [2m].<span class='en-sub'>Name salt J and salt K [1m], and write the ionic equations for the white precipitates formed in the anion tests of J and K [2m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan bagaimana anda boleh mengesahkan kehadiran ion sulfat, SO₄²⁻ tanpa diganggu oleh ion karbonat, CO₃²⁻.<span class='en-sub'>Explain how you confirm the presence of sulphate ions, SO₄²⁻ without interference from carbonate ions, CO₃²⁻.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang pembantu makmal kehabisan asid nitrik cair lalu mencadangkan penggunaan asid hidroklorik cair untuk mengasidkan sampel sebelum menambah larutan AgNO₃ bagi menguji ion klorida, Cl⁻. Nilaikan cadangan ini dan nyatakan kesan serta tindakan yang betul.<span class='en-sub'>A lab assistant ran out of dilute nitric acid and suggests using dilute hydrochloric acid to acidify a sample before adding AgNO₃ to test for Cl⁻ ions. Evaluate this suggestion and state its effect and the correct action.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Dalam makmal kimia, seorang murid ingin menyediakan hablur biru tulen kuprum(II) sulfat, CuSO₄ dan juga menyiasat peranan air terhadap sifat asid oksalik pepejal.<span class='en-sub' style='margin-left:18px;'>In a chemistry lab, a student wants to prepare pure blue crystals of copper(II) sulphate, CuSO₄ and investigate the role of water on solid oxalic acid.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud garam dan hablur [PK01: 2m], serta terangkan mengapa pepejal asid oksalik kering tidak menukarkan litmus biru kering kepada merah kecuali apabila air ditambahkan [KK01: 2m].<span class='en-sub'>State the meaning of salt and crystal [2m], and explain why dry solid oxalic acid only turns blue litmus red when water is added [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Huraikan secara ringkas langkah-langkah menyediakan hablur tulen kuprum(II) sulfat daripada asid sulfurik cair dan serbuk kuprum(II) oksida (termasuk penghabluran semula).<span class='en-sub'>Briefly describe the steps to prepare pure CuSO₄ crystals from dilute H₂SO₄ and CuO powder (including recrystallisation).</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Anda dibekalkan dengan tiga larutan garam tidak berlabel: <strong>FeSO₄, FeCl₃ dan NH₄NO₃</strong>. Reka satu pelan ujian kimia sistematik (reagen + pemerhatian tepat) untuk mengesahkan kedua-dua <strong>kation dan anion</strong> bagi ketiga-tiga garam tersebut [10m].<span class='en-sub'>Given three unlabelled solutions: <strong>FeSO₄, FeCl₃ and NH₄NO₃</strong>. Design a systematic chemical test plan (reagents + exact observations) to confirm both <strong>cations and anions</strong> in all three salts [10m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Persamaan ion bagi pembentukan garam tak larut plumbum(II) iodida, PbI₂ boleh ditentukan secara eksperimen menggunakan <strong>Kaedah Perubahan Berterusan (Continuous Variation Method)</strong> dengan mencampurkan larutan plumbum(II) nitrat 0.5 mol dm⁻³ dan larutan kalium iodida 0.5 mol dm⁻³.<span class='en-sub' style='margin-left:18px;'>The ionic equation for insoluble lead(II) iodide, PbI₂ can be determined experimentally using the <strong>Continuous Variation Method</strong> with 0.5 mol dm⁻³ Pb(NO₃)₂ and 0.5 mol dm⁻³ KI.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan warna mendakan PbI₂ [PK01: 1m] dan terangkan prinsip asas Kaedah Perubahan Berterusan [KK01: 2m].<span class='en-sub'>State the colour of PbI₂ precipitate [1m] and explain the basic principle of the Continuous Variation Method [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senarai bahan serta radas eksperimen [1m].<span class='en-sub'>State all three variables [3m] and list materials &amp; apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen lengkap langkah demi langkah [6m] beserta jadual isi padu bahan bagi 7 tabung uji [2m].<span class='en-sub'>Describe the complete step-by-step procedure [6m] with a table of volumes for 7 test tubes [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Lakarkan graf jangkaan dan tunjukkan bagaimana nisbah mol Pb²⁺ : I⁻ serta persamaan ion PbI₂ ditentukan daripada graf tersebut [5m].<span class='en-sub'>Sketch the expected graph and show how the Pb²⁺ : I⁻ mole ratio and ionic equation are deduced from the graph [5m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Kalium nitrat, KNO₃ ialah garam larut yang banyak digunakan sebagai baja pertanian. Garam ini boleh disediakan melalui tindak balas peneutralan antara 25.0 cm³ larutan kalium hidroksida, KOH 0.20 mol dm⁻³ dengan 20.0 cm³ asid nitrik, HNO₃ menggunakan kaedah pentitratan. [JFR KNO₃ = 101]<span class='en-sub' style='margin-left:18px;'>Potassium nitrate, KNO₃ is a soluble salt widely used as a fertiliser. It can be prepared by neutralising 25.0 cm³ of 0.20 mol dm⁻³ KOH with 20.0 cm³ of HNO₃ using titration. [RFM KNO₃ = 101]</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud tindak balas peneutralan dan berikan satu aplikasi peneutralan dalam bidang perubatan atau pertanian.<span class='en-sub'>State the meaning of neutralisation and give one application of neutralisation in medicine or agriculture.</span><span class='essay-marks'>[2 markah / <em>2 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Terangkan mengapa garam KNO₃ mesti disediakan melalui kaedah pentitratan dan bukannya kaedah asid + logam/oksida berlebihan.<span class='en-sub'>Explain why KNO₃ must be prepared via titration rather than the acid + excess metal/oxide method.</span><span class='essay-marks'>[2 markah / <em>2 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Berdasarkan data pentitratan dalam rangsangan (25.0 cm³ KOH 0.20 mol dm⁻³ + 20.0 cm³ HNO₃):<br/>(i) Tuliskan persamaan kimia seimbang dan hitungkan kemolaran asid nitrik serta jisim maksimum KNO₃ yang terbentuk [3m].<br/>(ii) Huraikan secara ringkas langkah memperoleh hablur tulen KNO₃ tanpa pencemaran penunjuk fenolftalein [3m].<span class='en-sub'>From the titration data (25.0 cm³ of 0.20 M KOH + 20.0 cm³ HNO₃):<br/>(i) Write the balanced equation and calculate the molarity of HNO₃ and maximum mass of KNO₃ formed [3m].<br/>(ii) Briefly describe how to obtain pure KNO₃ crystals free from phenolphthalein indicator [3m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Anda dibekalkan tiga larutan garam tidak berwarna tanpa label: <strong>MgSO₄, ZnCl₂ dan Ca(NO₃)₂</strong>. Rancangkan satu siri ujian kimia sistematik (reagen + pemerhatian tepat) untuk mengesahkan <strong>kedua-dua kation dan anion</strong> bagi ketiga-tiga garam tersebut.<span class='en-sub'>You are given three unlabelled colourless salt solutions: <strong>MgSO₄, ZnCl₂ and Ca(NO₃)₂</strong>. Plan a systematic series of chemical tests (reagents + exact observations) to confirm <strong>both cations and anions</strong> in all three salts.</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Seorang murid hanya dibekalkan dengan <strong>pepejal plumbum(II) karbonat, PbCO₃</strong>, asid cair dan larutan garam larut yang sesuai di makmal untuk menyediakan sampel kering garam tak larut <strong>plumbum(II) sulfat, PbSO₄</strong>.<span class='en-sub' style='margin-left:18px;'>A student is provided with <strong>solid lead(II) carbonate, PbCO₃</strong>, dilute acids and suitable soluble salt solutions to prepare a dry sample of insoluble <strong>lead(II) sulphate, PbSO₄</strong>.</span></div>
+<div class='essay-part'><strong>(a)</strong> Namakan jenis tindak balas yang digunakan untuk menyediakan garam tak larut PbSO₄.<span class='en-sub'>Name the type of reaction used to prepare insoluble salt PbSO₄.</span><span class='essay-marks'>[1 markah / <em>1 mark</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Terangkan mengapa pepejal PbCO₃ tidak boleh ditindakbalaskan secara terus dengan asid sulfurik cair untuk menghasilkan PbSO₄ tulen.<span class='en-sub'>Explain why solid PbCO₃ cannot be reacted directly with dilute sulphuric acid to produce pure PbSO₄.</span><span class='essay-marks'>[2 markah / <em>2 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Cadangkan asid cair dan larutan garam larut yang sesuai untuk penyediaan dua peringkat PbSO₄ [1m], serta tuliskan dua persamaan kimia seimbang dan satu persamaan ion yang terlibat [3m].<span class='en-sub'>Suggest a suitable dilute acid and soluble salt solution for the two-stage preparation of PbSO₄ [1m], and write the two balanced chemical equations and one ionic equation involved [3m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Reka bentuk dan huraikan prosedur eksperimen makmal lengkap dua peringkat (termasuk radas dan penulenan) untuk menyediakan sampel kering garam PbSO₄ tulen bermula daripada pepejal PbCO₃.<span class='en-sub'>Design and describe the complete two-stage laboratory procedure (including apparatus and purification) to prepare a pure dry sample of PbSO₄ starting from solid PbCO₃.</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(e)</strong> Sebelum melangkah ke Peringkat 2, huraikan bagaimana anda mengesahkan kehadiran <strong>ion Pb²⁺</strong> di dalam larutan perantaraan Pb(NO₃)₂ (membezakannya daripada Al³⁺ dan Zn²⁺) [3m] serta <strong>ion SO₄²⁻</strong> di dalam larutan Na₂SO₄ [2m].<span class='en-sub'>Before Stage 2, describe how you confirm <strong>Pb²⁺ ions</strong> in the intermediate Pb(NO₃)₂ solution (distinguishing from Al³⁺ and Zn²⁺) [3m] and <strong>SO₄²⁻ ions</strong> in the Na₂SO₄ solution [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Dalam dua eksperimen berasingan, pita magnesium yang sama saiz dimasukkan ke dalam 50 cm³ asid hidroklorik, HCl 1.0 mol dm⁻³ (Bikar I) dan 50 cm³ asid etanoik, CH₃COOH 1.0 mol dm⁻³ (Bikar II). Di samping itu, seorang juruteknik makmal menyediakan larutan piawai NaOH dan mengenal pasti dua pepejal garam M (putih) dan N (biru).<span class='en-sub' style='margin-left:18px;'>In two separate experiments, identical magnesium ribbons are added to 50 cm³ of 1.0 mol dm⁻³ HCl (Beaker I) and 50 cm³ of 1.0 mol dm⁻³ CH₃COOH (Beaker II). Meanwhile, a lab technician prepares standard NaOH and identifies two solid salts M (white) and N (blue).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud asid kuat dan asid lemah beserta satu contoh bagi setiap satunya.<span class='en-sub'>State the meaning of a strong acid and a weak acid with one example each.</span><span class='essay-marks'>[2 markah / <em>2 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Banding dan terangkan kadar pembebasan gas hidrogen di dalam Bikar I (HCl) berbanding Bikar II (CH₃COOH).<span class='en-sub'>Compare and explain the rate of hydrogen gas evolution in Beaker I (HCl) compared to Beaker II (CH₃COOH).</span><span class='essay-marks'>[2 markah / <em>2 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Selesaikan tiga pengiraan larutan berikut [JFR NaOH = 40]:<br/>(i) Hitungkan jisim pepejal NaOH untuk menyediakan 500 cm³ larutan piawai NaOH 0.40 mol dm⁻³ [2m].<br/>(ii) Hitungkan isi padu air suling yang perlu DITAMBAHKAN kepada 50.0 cm³ larutan piawai itu untuk menyediakan larutan NaOH 0.10 mol dm⁻³ [2m].<br/>(iii) Hitungkan isi padu asid sulfurik, H₂SO₄ 0.05 mol dm⁻³ yang diperlukan untuk meneutralkan tepat 25.0 cm³ larutan NaOH 0.10 mol dm⁻³ tersebut [2m].<span class='en-sub'>Solve these three solution calculations [RFM NaOH = 40]:<br/>(i) Mass of solid NaOH needed to prepare 500 cm³ of 0.40 mol dm⁻³ NaOH [2m].<br/>(ii) Volume of distilled water to be ADDED to 50.0 cm³ of this stock to obtain 0.10 mol dm⁻³ NaOH [2m].<br/>(iii) Volume of 0.05 mol dm⁻³ H₂SO₄ needed to neutralise 25.0 cm³ of 0.10 mol dm⁻³ NaOH [2m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Pepejal putih <strong>M</strong> dipanaskan kuat menghasilkan baki pepejal <strong>P</strong> (kuning semasa panas, putih apabila sejuk) dan gas tak berwarna <strong>G₁</strong> yang mengeruhkan air kapur. Pepejal biru <strong>N</strong> dipanaskan kuat menghasilkan baki pepejal hitam <strong>Q</strong>, gas perang <strong>G₂</strong> dan gas <strong>G₃</strong> yang menyalakan kayu uji berbara.<br/>(i) Kenal pasti M, N, P, Q, G₁, G₂ dan G₃ [4m].<br/>(ii) Tuliskan persamaan kimia seimbang bagi pemanasan garam M dan garam N [3m].<br/>(iii) Huraikan ujian kimia menggunakan larutan NH₃ berlebihan bagi mengesahkan kation dalam larutan garam yang diperoleh apabila P dan Q dilarutkan dalam asid nitrik cair [3m].<span class='en-sub'>White solid <strong>M</strong> is heated strongly to give residue <strong>P</strong> (yellow hot, white cold) and colourless gas <strong>G₁</strong> turning limewater chalky. Blue solid <strong>N</strong> is heated strongly to give black residue <strong>Q</strong>, brown gas <strong>G₂</strong> and gas <strong>G₃</strong> relighting a glowing splinter.<br/>(i) Identify M, N, P, Q, G₁, G₂ and G₃ [4m].<br/>(ii) Write balanced chemical equations for heating M and N [3m].<br/>(iii) Describe chemical tests using excess NH₃(aq) to confirm the cations when P and Q dissolve in dilute HNO₃ [3m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Anda diminta menyediakan <strong>250 cm³ larutan piawai natrium karbonat, Na₂CO₃ 0.10 mol dm⁻³</strong> daripada pepejal Na₂CO₃ kontang, kemudian menggunakannya dalam eksperimen <strong>pentitratan</strong> bagi menentukan kemolaran sampel <strong>asid hidroklorik X</strong> yang tidak diketahui kepekatannya. [JFR Na₂CO₃ = 106]<span class='en-sub' style='margin-left:18px;'>You are asked to prepare <strong>250 cm³ of 0.10 mol dm⁻³ standard sodium carbonate, Na₂CO₃ solution</strong> from anhydrous solid Na₂CO₃, then use it in a <strong>titration</strong> experiment to determine the unknown molarity of <strong>hydrochloric acid X</strong>. [RFM Na₂CO₃ = 106]</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b6_titration_setup.png" alt="t4_b6_titration_setup"/><div class="diagram-cap">Rajah 18: Susunan radas pentitratan asid hidroklorik X dengan larutan piawai Na₂CO₃<br/><em>Diagram 18: Titration setup of hydrochloric acid X with standard Na₂CO₃ solution</em></div></div>
+<table class="std"><thead><tr><th>Pentitratan / Titration</th><th>1</th><th>2</th><th>3</th></tr></thead><tbody>
+<tr><td>Bacaan akhir buret / Final reading (cm³)</td><td>20.10</td><td>39.90</td><td>20.50</td></tr>
+<tr><td>Bacaan awal buret / Initial reading (cm³)</td><td>0.00</td><td>20.00</td><td>0.50</td></tr>
+<tr><td>Isi padu asid X / Volume of acid X (cm³)</td><td>20.10</td><td>19.90</td><td>20.00</td></tr>
+</tbody></table>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud larutan piawai.<span class='en-sub'>State the meaning of a standard solution.</span><span class='essay-marks'>[1 markah / <em>1 mark</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Terangkan mengapa kelalang volumetrik digunakan (bukan bikar) untuk menyediakan larutan piawai, dan nyatakan perubahan warna penunjuk metil jingga pada takat akhir pentitratan ini.<span class='en-sub'>Explain why a volumetric flask is used (not a beaker) to prepare a standard solution, and state the colour change of methyl orange at the end point.</span><span class='essay-marks'>[2 markah / <em>2 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Hitungkan jisim pepejal Na₂CO₃ kontang yang diperlukan [2m] dan senaraikan bahan serta radas bagi kedua-dua bahagian eksperimen [2m].<span class='en-sub'>Calculate the mass of anhydrous solid Na₂CO₃ required [2m] and list the materials and apparatus for both parts of the experiment [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Reka bentuk prosedur eksperimen lengkap bagi:<br/>(i) Menyediakan 250 cm³ larutan piawai Na₂CO₃ 0.10 mol dm⁻³ [4m].<br/>(ii) Menjalankan pentitratan untuk menentukan isi padu asid hidroklorik X yang bertindak balas dengan 25.0 cm³ larutan piawai Na₂CO₃ tersebut [4m].<span class='en-sub'>Design the complete experimental procedure for:<br/>(i) Preparing 250 cm³ of 0.10 mol dm⁻³ standard Na₂CO₃ solution [4m].<br/>(ii) Performing the titration to determine the volume of HCl X reacting with 25.0 cm³ of the standard Na₂CO₃ solution [4m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(e)</strong> Berdasarkan Jadual 18 bagi 25.0 cm³ larutan piawai Na₂CO₃ 0.10 mol dm⁻³:<br/>(i) Tuliskan persamaan kimia seimbang [1m] dan hitungkan kemolaran asid hidroklorik X [2m].<br/>(ii) Ramal dan terangkan kesan ke atas isi padu asid X yang direkodkan jika seorang murid membilas kelalang kon dengan larutan Na₂CO₃ (dan bukannya air suling) sebelum memipetkan 25.0 cm³ larutan Na₂CO₃ ke dalamnya [2m].<span class='en-sub'>Based on Table 18 for 25.0 cm³ of 0.10 mol dm⁻³ standard Na₂CO₃:<br/>(i) Write the balanced equation [1m] and calculate the molarity of HCl X [2m].<br/>(ii) Predict and explain the effect on the recorded volume of HCl X if a student rinsed the conical flask with Na₂CO₃ solution (instead of distilled water) before pipetting 25.0 cm³ of Na₂CO₃ into it [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>

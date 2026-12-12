@@ -1,0 +1,1053 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T5 BAB 5 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 5 &bull; BAB 5: KIMIA KONSUMER DAN INDUSTRI</div>
+      <div class="ch-en">Form 5 &bull; Chapter 5: Consumer and Industrial Chemistry</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 5.1 Minyak dan Lemak &bull; 5.2 Bahan Pencuci &bull; 5.3 Bahan Tambah Makanan &bull; 5.4 Ubat-ubatan dan Bahan Kosmetik &bull; 5.5 Aplikasi Nanoteknologi dalam Industri &bull; 5.6 Aplikasi Teknologi Hijau dalam Pengurusan Sisa Industri</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b5_soap_action.png" alt="t5_b5_soap_action"/><div class="diagram-cap">Rajah 0.1: Struktur Anion Sabun (ekor hidrofobik &amp; kepala hidrofilik) serta tindakan mengangkat gris membentuk emulsi<br/><em>Diagram 0.1: Soap Anion Structure (hydrophobic tail &amp; hydrophilic head) &amp; emulsifying grease</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>Minyak vs Lemak &amp; Penghidrogenan</strong><span class='en-sub'>Oils vs Fats &amp; Hydrogenation</span></td><td><strong>Minyak</strong> (tumbuhan, <strong>tak tepu</strong> ada ikatan C=C, <strong>cecair</strong> pada suhu bilik) vs <strong>Lemak</strong> (haiwan, <strong>tepu</strong> ikatan C–C sahaja, <strong>pepejal</strong> pada suhu bilik). <strong>Penghidrogenan:</strong> Minyak + <strong>H₂ (mangkin Nikel, 180 °C)</strong> → <strong>marjerin</strong> (pepejal tepu, takat lebur meningkat).<span class='en-sub'><strong>Oil</strong> (plant, <strong>unsaturated</strong> C=C, liquid) vs <strong>Fat</strong> (animal, <strong>saturated</strong> C–C, solid). <strong>Hydrogenation:</strong> Oil + <strong>H₂ (Ni, 180 °C)</strong> → <strong>margarine</strong> (solid saturated fat).</span></td></tr>
+<tr><td><strong>Sabun (Saponifikasi) vs Detergen</strong><span class='en-sub'>Soap (Saponification) vs Detergent</span></td><td><strong>Saponifikasi:</strong> Minyak/lemak + NaOH/KOH pekat panas → <strong>Sabun (RCOO⁻Na⁺) + Gliserol</strong> (+ <strong>NaCl</strong> untuk memendakkan sabun).<br/><strong>Air Liat (Ca²⁺ &amp; Mg²⁺):</strong> Sabun membentuk <strong>kekat tak larut</strong> ((RCOO)₂Ca/Mg) → tidak berkesan! Detergen membentuk garam kalsium/magnesium yang <strong>larut air</strong> → <strong>tiada kekat, berkesan dalam air liat</strong>.<span class='en-sub'><strong>Saponification:</strong> Oil/fat + NaOH → <strong>Soap + Glycerol</strong> (+ <strong>NaCl</strong> to precipitate soap).<br/><strong>Hard water (Ca²⁺/Mg²⁺):</strong> Soap forms <strong>insoluble scum</strong>; detergent forms <strong>soluble Ca/Mg salts</strong> (no scum!).</span></td></tr>
+<tr><td><strong>Tindakan Pencucian Sabun &amp; Detergen</strong><span class='en-sub'>Cleansing Action of Soap &amp; Detergent</span></td><td>1. Merendahkan <strong>tegangan permukaan air</strong> agar membasahi kain.<br/>2. <strong>Ekor hidrofobik</strong> larut dalam <strong>gris/minyak</strong>; <strong>kepala hidrofilik</strong> larut dalam <strong>air</strong>.<br/>3. Kocakan menanggalkan gris membentuk <strong>titisan emulsi</strong> dikelilingi cas negatif yang <strong>saling menolak</strong> (tidak melekat semula pada kain) lalu dibilas air.<span class='en-sub'>1. Lowers <strong>surface tension</strong>. 2. <strong>Hydrophobic tail</strong> dissolves in <strong>grease</strong>; <strong>hydrophilic head</strong> dissolves in <strong>water</strong>. 3. Agitation lifts grease into <strong>negatively charged emulsion droplets</strong> that repel and rinse away.</span></td></tr>
+<tr><td><strong>7 Jenis Bahan Tambah Makanan</strong><span class='en-sub'>7 Types of Food Additives</span></td><td><strong>Pengawet</strong> (asid benzoik, natrium nitrit — halang bakteria) | <strong>Pengantioksida</strong> (asid askorbik/Vit C — elak pengoksidaan/tengik) | <strong>Perisa</strong> (MSG, aspartam, ester) | <strong>Penstabil</strong> (pektin, gelatin — kekalkan tekstur) | <strong>Pengemulsi</strong> (lesitin — sebatikan minyak &amp; air) | <strong>Pemekat</strong> (kanji, gam akasia) | <strong>Pewarna</strong> (tartrazina, beta-karotena).<span class='en-sub'><strong>Preservatives</strong> (benzoic acid, NaNO₂) | <strong>Antioxidants</strong> (ascorbic acid) | <strong>Flavourings</strong> (MSG, esters) | <strong>Stabilisers</strong> (pectin, gelatin) | <strong>Emulsifiers</strong> (lecithin) | <strong>Thickeners</strong> (starch) | <strong>Dyes</strong>.</span></td></tr>
+<tr><td><strong>Ubat Moden &amp; Bahan Kosmetik Terlarang</strong><span class='en-sub'>Modern Medicines &amp; Banned Cosmetic Chemicals</span></td><td><strong>Analgesik:</strong> Aspirin (berasid — elak ulser/kanak-kanak), parasetamol, kodeina. <strong>Antimikrob:</strong> Antibiotik (penisilin — <strong>habiskan dos</strong> elak rintangan bakteria), antiseptik (luka luar), disinfektan (permukaan). <strong>Ubat psikotik</strong> (haloperidol, klozapin). <strong>Antialergi</strong> (antihistamin). <strong>Kosmetik terlarang:</strong> <strong>Merkuri</strong> (rosak ginjal/saraf), <strong>hidrokuinon</strong> (iritasi/kanser kulit).<span class='en-sub'><strong>Analgesics:</strong> Aspirin, paracetamol, codeine. <strong>Antimicrobials:</strong> Antibiotics (complete full course!), antiseptics, disinfectants. <strong>Psychotic meds:</strong> Haloperidol. <strong>Banned in cosmetics:</strong> <strong>Mercury</strong>, <strong>hydroquinone</strong>.</span></td></tr>
+<tr><td><strong>Nanoteknologi (Grafen) &amp; Teknologi Hijau</strong><span class='en-sub'>Nanotechnology (Graphene) &amp; Green Technology</span></td><td><strong>Skala nano:</strong> <strong>1–100 nm</strong> (1 nm = 10⁻⁹ m). <strong>Grafen:</strong> Lapisan tunggal atom karbon heksagon 2D — sangat kuat, ringan, konduktor haba/elektrik terbaik. <strong>Nanozarah TiO₂/ZnO:</strong> Pelindung suria UV lutsinar.<br/><strong>Elektro-penggumpalan (Electrocoagulation):</strong> Menggunakan arus elektrik &amp; elektrod logam (Al/Fe) untuk menggumpalkan ion logam berat (cth. Cu²⁺) dan pewarna dalam <strong>rawatan air sisa industri</strong>.<span class='en-sub'><strong>Nanoscale:</strong> <strong>1–100 nm</strong>. <strong>Graphene:</strong> 2D hexagonal carbon monolayer (strong, conductive). <strong>Electrocoagulation:</strong> Uses electric current &amp; metal electrodes to coagulate heavy metals/dyes in <strong>wastewater treatment</strong>.</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; Saponifikasi:  Minyak / Lemak (Trigliserida)  +  3NaOH(ak)  —(panas)→  3RCOONa (Sabun)  +  Gliserol <span class='en-inline'>/ Saponification: Oil/Fat + 3NaOH —(heat)→ 3 Soap + Glycerol</span></div>
+<div style='margin-top:3px;'>&bull; Pembentukan Kekat (Air Liat):  2RCOO⁻(ak) + Mg²⁺(ak) → (RCOO)₂Mg(p)   |   2RCOO⁻(ak) + Ca²⁺(ak) → (RCOO)₂Ca(p) <span class='en-inline'>/ Scum formation in hard water with Mg²⁺ / Ca²⁺</span></div>
+<div style='margin-top:3px;'>&bull; 1 nanometer (nm) = 1 × 10⁻⁹ meter (m)   |   Julat Nanoteknologi = 1 nm hingga 100 nm <span class='en-inline'>/ 1 nm = 10⁻⁹ m | Nanotechnology range: 1–100 nm</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Minyak, Sabun, Ubat &amp; Nano)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (Oils, Soap, Medicines &amp; Nano)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang tepat di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Minyak sawit (tak tepu) ditukarkan kepada marjerin (tepu) melalui proses ( penghidrogenan / saponifikasi ) menggunakan gas H₂ dan mangkin ( nikel / ferum ).<span class='en-sub'>Palm oil is converted into margarine via ( hydrogenation / saponification ) using H₂ and ( nickel / iron ) catalyst.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Semasa penyediaan sabun, serbuk natrium klorida (NaCl) ditambahkan untuk ( memendakkan / melarutkan ) sabun daripada campuran.<span class='en-sub'>During soap preparation, NaCl is added to ( precipitate / dissolve ) the soap.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Dalam air liat yang mengandungi ion Ca²⁺ dan Mg²⁺, ( sabun / detergen ) membentuk kekat tak larut manakala ( sabun / detergen ) kekal berkesan.<span class='en-sub'>In hard water containing Ca²⁺ and Mg²⁺, ( soap / detergent ) forms insoluble scum while ( soap / detergent ) stays effective.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) ( Lesitin / Asid askorbik ) digunakan sebagai pengemulsi dalam mayonis dan aiskrim untuk menyebatikan minyak dan air.<span class='en-sub'>( Lecithin / Ascorbic acid ) is used as an emulsifier in mayonnaise and ice cream to blend oil and water.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Pesakit mesti menghabiskan semua dos ( antibiotik / analgesik ) yang dipreskripsikan doktor bagi mengelakkan bakteria menjadi rintang terhadap ubat.<span class='en-sub'>Patients must complete the full course of ( antibiotics / analgesics ) to prevent antibiotic resistance.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Padanan Bahan Tambah Makanan &amp; Ubat Moden</strong><span class='en-sub'>Drill 2: Food Additives &amp; Modern Medicines Matching Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual jenis, fungsi dan contoh bahan berikut.<span class='en-sub'>Complete the type, function and example in the table below.</span></div>
+<table class="std"><thead><tr><th>Bahan / Substance</th><th>Kategori / Category</th><th>Fungsi Utama / Main Function</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Asid askorbik (Vitamin C)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Natrium nitrit (NaNO₂)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Parasetamol</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Haloperidol / Klozapin</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Nanozarah TiO₂ / ZnO</td><td style='height:26px;'>Nanoteknologi (Kosmetik)</td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Latih Tubi Sabun vs Detergen &amp; Grafen</strong><span class='en-sub'>Drill 3: Soap vs Detergent &amp; Graphene Drill</span>
+<div style='margin:3px 0 5px;'>Jawab dengan ringkas dan tepat:<span class='en-sub'>Answer concisely and accurately:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Nyatakan dua perbezaan antara sabun dengan detergen daripada segi sumber bahan mentah dan keberkesanan dalam air liat:<span class='en-sub'>State two differences between soap and detergent (source &amp; hard water effectiveness):</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Nyatakan dua sifat istimewa grafen dan satu kegunaannya dalam industri moden:<span class='en-sub'>State two special properties of graphene and one industrial use:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Lakaran Struktur Anion Sabun &amp; Titisan Gris</strong><span class='en-sub'>Drill 4: Sketching Soap Anion &amp; Grease Emulsion Droplet</span>
+<div style='margin:3px 0 5px;'>Lakarkan dan labelkan bahagian hidrofilik dan hidrofobik bagi anion sabun serta susunannya mengelilingi titisan gris.<span class='en-sub'>Sketch and label hydrophilic and hydrophobic parts of a soap anion and how they surround a grease droplet.</span></div>
+<div class='draw-box'><strong>Kotak Lukisan: Anion sabun (ekor zig-zag hidrofobik + kepala bulat bercas negatif hidrofilik) mengelilingi bulatan &#x27;Gris&#x27;</strong> / <em>Drawing Box: Soap anions (hydrophobic tail inside grease + negative hydrophilic head facing water)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Detergen, Bahan Tambah &amp; Teknologi Hijau)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (Detergents, Food Additives &amp; Green Tech)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang tepat di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Detergen natrium alkil sulfat dihasilkan daripada alkohol rantai panjang petroleum melalui tindak balas ( pengsulfonan / saponifikasi ) dengan asid sulfurik pekat diikuti peneutralan dengan ( NaOH / HCl ).<span class='en-sub'>Sodium alkyl sulphate detergent is made from long-chain petroleum alcohol via ( sulphonation / saponification ) with concentrated H₂SO₄ followed by neutralisation with ( NaOH / HCl ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) ( Pektin / Natrium benzoat ) digunakan sebagai penstabil dalam jem dan jeli untuk mengekalkan tekstur yang sekata.<span class='en-sub'>( Pectin / Sodium benzoate ) is used as a stabiliser in jam and jelly to maintain a uniform texture.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) ( Antiseptik / Disinfektan ) selamat disapu pada luka luaran kulit manusia, manakala ( antiseptik / disinfektan ) digunakan untuk membunuh kuman pada lantai dan tandas.<span class='en-sub'>( Antiseptics / Disinfectants ) are safe for external human skin wounds, whereas ( antiseptics / disinfectants ) are used to kill germs on floors and toilets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Nanozarah ( perak / besi ) sering diterapkan pada fabrik sukan dan pembalut luka kerana sifat antibakterianya.<span class='en-sub'>( Silver / Iron ) nanoparticles are often embedded in sports fabrics and bandages for their antibacterial property.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Pencernaan anaerobik enap cemar kumbahan menghasilkan baja organik dan gas biogas yang kaya dengan ( metana / oksigen ).<span class='en-sub'>Anaerobic digestion of sewage sludge produces organic fertiliser and biogas rich in ( methane / oxygen ).</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Perbandingan Bahan Pencuci &amp; Bahan Tambah Detergen</strong><span class='en-sub'>Drill 6: Cleansing Agents Comparison &amp; Detergent Additives Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual perbandingan sabun, detergen dan fungsi bahan tambah detergen berikut.<span class='en-sub'>Complete the comparison of soap, detergent and functions of detergent additives below.</span></div>
+<table class="std"><thead><tr><th>Aspek / Bahan Tambah</th><th>Sabun / Fungsi</th><th>Detergen / Contoh</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Sumber bahan mentah / Raw material</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kumpulan kepala ionik / Ionic head group</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Tindakan dalam air berasid (H⁺) / In acidic water</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Enzim biologi (protease, lipase)</td><td style='height:26px;'></td><td style='height:26px;'>Kotoran darah, telur, minyak</td></tr>
+<tr><td style='height:26px;'>Natrium tripolifosfat (pelembut air)</td><td style='height:26px;'></td><td style='height:26px;'>Menyingkirkan ion Ca²⁺ dan Mg²⁺</td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Latih Tubi Ubat Tradisional, Kosmetik Terlarang &amp; Teknologi Hijau</strong><span class='en-sub'>Drill 7: Traditional Medicines, Banned Cosmetics &amp; Green Technology Drill</span>
+<div style='margin:3px 0 5px;'>Jawab soalan berikut dengan ringkas dan tepat:<span class='en-sub'>Answer the following questions concisely and accurately:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Nyatakan kegunaan ubat tradisional berikut: (i) Halia, (ii) Bawang putih, dan (iii) Asam jawa:<span class='en-sub'>State the uses of these traditional medicines: (i) Ginger, (ii) Garlic, and (iii) Tamarind:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Nyatakan dua kesan sampingan bahan kimia terlarang berikut dalam kosmetik: (i) Betametason valerat, (ii) Tretinoin:<span class='en-sub'>State two side effects of these banned cosmetic chemicals: (i) Betamethasone valerate, (ii) Tretinoin:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Apakah maksud larut lesap tapak pelupusan sampah (landfill leachate) dan apakah kaedah Teknologi Hijau untuk merawatnya?<span class='en-sub'>What is landfill leachate and what Green Technology method is used to treat it?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lakaran Struktur Grafen 2D &amp; Sel Elektro-penggumpalan</strong><span class='en-sub'>Drill 8: Sketching 2D Graphene Lattice &amp; Electrocoagulation Cell</span>
+<div style='margin:3px 0 5px;'>Lakarkan susunan atom karbon dalam grafen dan susunan radas elektro-penggumpalan untuk merawat air sisa.<span class='en-sub'>Sketch the carbon atom arrangement in graphene and an electrocoagulation apparatus for wastewater treatment.</span></div>
+<div class='draw-box'><strong>Kotak 1: Kepingan Grafen (kekisi heksagon / sarang lebah 2D atom karbon terikat kovalen)</strong> / <em>Box 1: Graphene Sheet (2D hexagonal honeycomb lattice of covalently bonded C atoms)</em></div>
+<div class='draw-box'><strong>Kotak 2: Sel Elektro-penggumpalan (bekalan kuasa AT, anod Al/Fe, katod, bikar air sisa &amp; flok/enap cemar)</strong> / <em>Box 2: Electrocoagulation Cell (DC supply, Al/Fe anode, cathode, wastewater beaker &amp; flocs)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (Lemak, Ubat Moden, Kosmetik &amp; Nano)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (Fats, Modern Medicines, Cosmetics &amp; Nano)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang tepat di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Lemak tepu mempunyai takat lebur yang lebih ( tinggi / rendah ) daripada minyak tak tepu kerana molekulnya hanya mempunyai ikatan ( tunggal C–C / ganda dua C=C ).<span class='en-sub'>Saturated fats have a ( higher / lower ) melting point than unsaturated oils because their molecules have only ( C–C single / C=C double ) bonds.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Penggunaan ( KOH / NaOH ) dalam proses saponifikasi menghasilkan sabun lembut atau sabun cecair.<span class='en-sub'>Using ( KOH / NaOH ) in saponification produces soft or liquid soap.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Ubat ( antihistamin / antibiotik ) digunakan untuk melegakan gejala alahan seperti bersin dan gatal kulit.<span class='en-sub'>( Antihistamine / Antibiotic ) medicine is used to relieve allergic symptoms like sneezing and itching.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Pelembap kulit dan serum antipenuaan tergolong dalam kategori kosmetik ( perawatan / rias ).<span class='en-sub'>Skin moisturisers and anti-ageing serums belong to ( treatment / makeup ) cosmetics.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Saiz zarah nano yang sangat kecil (1–100 nm) memberikan nisbah jumlah luas permukaan per isi padu yang amat ( besar / kecil ).<span class='en-sub'>The tiny size of nanoparticles (1–100 nm) provides an extremely ( large / small ) total surface area to volume ratio.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual 7 Jenis Bahan Tambah Makanan &amp; Contoh Rasmi KSSM</strong><span class='en-sub'>Drill 10: 7 Types of Food Additives &amp; Official KSSM Examples Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan kategori dan fungsi utama bagi setiap bahan tambah makanan berikut.<span class='en-sub'>Complete the category and main function for each food additive below.</span></div>
+<table class="std"><thead><tr><th>Contoh Bahan / Example</th><th>Jenis Bahan Tambah / Type</th><th>Fungsi Utama / Main Function</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Natrium benzoat / Asid benzoik</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Mononatrium glutamat (MSG) / Aspartam</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kanji / Gam xantan (Xanthan gum)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Lesitin / Monogliserida</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Sebatian azo / Karamel / Daun pandan</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Latih Tubi Penghidrogenan, Antibiotik &amp; Pengurusan Sisa 5R</strong><span class='en-sub'>Drill 11: Hydrogenation, Antibiotics &amp; 5R Waste Management Drill</span>
+<div style='margin:3px 0 5px;'>Jawab soalan berikut dengan ringkas dan tepat:<span class='en-sub'>Answer the following questions concisely and accurately:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Nyatakan jenis tindak balas dan keadaan tindak balas untuk menukarkan minyak jagung (tak tepu) kepada marjerin (tepu):<span class='en-sub'>State the reaction type and reaction conditions to convert corn oil (unsaturated) into margarine (saturated):</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Mengapakah antibiotik (seperti penisilin) TIDAK berkesan merawat demam selesema biasa yang disebabkan oleh virus?<span class='en-sub'>Why are antibiotics (such as penicillin) NOT effective in treating common flu caused by viruses?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Senaraikan tiga prinsip amalan Teknologi Hijau (5R/3R) yang boleh mengurangkan janaan sisa pepejal di tapak pelupusan:<span class='en-sub'>List three Green Technology (5R/3R) principles that reduce solid waste sent to landfills:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lakaran Ujian Air Liat (Sabun vs Detergen) &amp; Carta Alir Saponifikasi</strong><span class='en-sub'>Drill 12: Sketching Hard Water Test (Soap vs Detergent) &amp; Saponification Flowchart</span>
+<div style='margin:3px 0 5px;'>Lakarkan pemerhatian dalam dua bikar air liat (MgSO₄) bagi sabun dan detergen serta carta alir penyediaan sabun.<span class='en-sub'>Sketch observations in two hard-water (MgSO₄) beakers for soap vs detergent and the soap preparation flowchart.</span></div>
+<div class='draw-box'><strong>Kotak 1: Bikar A (Sabun + MgSO₄ → mendakan putih/kekat &amp; sedikit buih) vs Bikar B (Detergen + MgSO₄ → banyak buih, tiada kekat)</strong> / <em>Box 1: Beaker A (Soap + MgSO₄ → white scum &amp; little lather) vs Beaker B (Detergent + MgSO₄ → rich lather, no scum)</em></div>
+<div class='draw-box'><strong>Kotak 2: Carta Alir Saponifikasi (Minyak + NaOH pekat + Panas → + Air &amp; NaCl → Turas → Bilas &amp; Keringkan Sabun)</strong> / <em>Box 2: Saponification Flowchart (Oil + conc. NaOH + Heat → + Water &amp; NaCl → Filter → Rinse &amp; Dry Soap)</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Antara pernyataan berikut, yang manakah membezakan MINYAK daripada LEMAK pada suhu bilik?<span class='en-sub'>Which statement distinguishes OILS from FATS at room temperature?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Minyak wujud sebagai cecair dan mempunyai peratusan asid lemak tak tepu yang tinggi<span class='en-sub'>Oils exist as liquids and have a high percentage of unsaturated fatty acids</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Minyak berasal daripada haiwan dan mempunyai takat lebur tinggi<span class='en-sub'>Oils come from animals and have high melting points</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Minyak hanya mengandungi ikatan tunggal C–C sahaja<span class='en-sub'>Oils contain only C–C single bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Minyak wujud sebagai pepejal pada suhu bilik<span class='en-sub'>Oils exist as solids at room temperature</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Apakah nama proses tindak balas antara minyak sawit dengan larutan natrium hidroksida pekat panas untuk menghasilkan sabun dan gliserol?<span class='en-sub'>What is the name of the reaction between palm oil and hot concentrated NaOH to produce soap and glycerol?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pengesteran<span class='en-sub'>Esterification</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Saponifikasi<span class='en-sub'>Saponification</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Penghidrogenan<span class='en-sub'>Hydrogenation</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pempolimeran<span class='en-sub'>Polymerisation</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Apakah fungsi utama penambahan asid askorbik (Vitamin C) sebagai bahan tambah makanan di dalam biskut dan minyak masak?<span class='en-sub'>What is the main function of adding ascorbic acid (Vitamin C) to biscuits and cooking oil?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Meningkatkan rasa masin makanan<span class='en-sub'>Enhancing salty taste</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menyatukan lapisan minyak dan air<span class='en-sub'>Blending oil and water layers</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Melambatkan pengoksidaan lemak dan minyak supaya makanan tidak menjadi tengik<span class='en-sub'>Slowing oxidation of fats and oils to prevent rancidity</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Memberi warna kuning keemasan kepada biskut<span class='en-sub'>Giving golden yellow colour</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Kategori ubat moden manakah yang merangkumi parasetamol, aspirin dan kodeina?<span class='en-sub'>Which category of modern medicine includes paracetamol, aspirin and codeine?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Antibiotik<span class='en-sub'>Antibiotics</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ubat psikotik<span class='en-sub'>Psychotic medicines</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Antialergi<span class='en-sub'>Antiallergics</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Analgesik<span class='en-sub'>Analgesics</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Antara bahan kimia berikut, yang manakah DILARANG dalam produk kosmetik pemutih kulit kerana berisiko merosakkan ginjal, sistem saraf atau menyebabkan kanser kulit?<span class='en-sub'>Which chemicals are BANNED in skin-whitening cosmetics due to kidney/nervous system damage or skin cancer risks?</span></div>
+<div class="k1-stmts">
+<div>I   Merkuri<span class='en-sub' style='margin-left:18px;'>I   Mercury</span></div>
+<div>II  Hidrokuinon<span class='en-sub' style='margin-left:18px;'>II  Hydroquinone</span></div>
+<div>III Air suling<span class='en-sub' style='margin-left:18px;'>III Distilled water</span></div>
+<div>IV  Gliserin (pelembap)<span class='en-sub' style='margin-left:18px;'>IV  Glycerin (moisturiser)</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>III dan IV sahaja<span class='en-sub'>III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Nanoteknologi melibatkan pembangunan bahan dan peranti pada julat saiz...<span class='en-sub'>Nanotechnology involves developing materials and devices within the size range of...</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>1 nm hingga 100 nm<span class='en-sub'>1 nm to 100 nm</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>100 nm hingga 1000 nm<span class='en-sub'>100 nm to 1000 nm</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>1 mm hingga 100 mm<span class='en-sub'>1 mm to 100 mm</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>0.01 m hingga 1.0 m<span class='en-sub'>0.01 m to 1.0 m</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Apakah susunan atom karbon di dalam satu kepingan bahan nano GRAFEN?<span class='en-sub'>What is the arrangement of carbon atoms in a single sheet of GRAPHENE?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Rangkaian tetrahedron 3D seperti berlian<span class='en-sub'>3D tetrahedral network like diamond</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Rantai lurus tunggal seperti polietena<span class='en-sub'>Single linear chain like polyethene</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Lapisan tunggal 2D berbentuk kekisi heksagon (sarang lebah)<span class='en-sub'>Single 2D hexagonal (honeycomb) lattice layer</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Sfera berongga mengandungi 60 atom karbon<span class='en-sub'>Hollow sphere of 60 carbon atoms</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Apakah nama kaedah Teknologi Hijau yang menggunakan arus elektrik dan elektrod logam untuk menyingkirkan ion logam berat serta bahan cemar terampai daripada air sisa industri?<span class='en-sub'>What is the Green Technology method using electric current and metal electrodes to remove heavy metal ions and suspended pollutants from wastewater?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Penyulingan berperingkat<span class='en-sub'>Fractional distillation</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Penghidrogenan<span class='en-sub'>Hydrogenation</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Penapaian<span class='en-sub'>Fermentation</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Elektro-penggumpalan (Electrocoagulation)<span class='en-sub'>Electrocoagulation</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Rajah 9 menunjukkan struktur anion sabun dan tindakannya ke atas gris. Pernyataan manakah yang BETUL?<span class='en-sub'>Diagram 9 shows soap anion structure and cleansing action. Which statement is CORRECT?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b5_soap_action.png" alt="t5_b5_soap_action"/><div class="diagram-cap">Rajah 9: Struktur anion sabun dan pembentukan emulsi gris<br/><em>Diagram 9: Soap anion and grease emulsion formation</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ekor hidrofobik larut dalam gris manakala kepala hidrofilik larut dalam air<span class='en-sub'>Hydrophobic tail dissolves in grease while hydrophilic head dissolves in water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ekor hidrofobik larut dalam air manakala kepala hidrofilik larut dalam gris<span class='en-sub'>Hydrophobic tail dissolves in water while hydrophilic head dissolves in grease</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kedua-dua kepala dan ekor larut dalam gris sahaja<span class='en-sub'>Both head and tail dissolve in grease only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Anion sabun bertindak balas secara kimia membentuk garam dengan gris<span class='en-sub'>Soap anion reacts chemically to form a salt with grease</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Mengapakah detergen lebih berkesan daripada sabun apabila digunakan untuk membasuh pakaian dengan air liat (air perigi/laut)?<span class='en-sub'>Why is detergent more effective than soap when washing clothes in hard water?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Detergen tidak bertindak balas dengan air<span class='en-sub'>Detergent does not react with water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Garam kalsium dan magnesium bagi detergen larut di dalam air, maka tiada kekat terbentuk<span class='en-sub'>Calcium and magnesium salts of detergent are soluble in water, so no scum forms</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Detergen menyingkirkan semua ion Ca²⁺ dan Mg²⁺ sebagai gas<span class='en-sub'>Detergent removes Ca²⁺ and Mg²⁺ as gases</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Sabun mempunyai takat didih terlalu rendah<span class='en-sub'>Soap has too low a boiling point</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Mengapakah parasetamol lebih disarankan berbanding aspirin bagi melegakan demam kanak-kanak dan pesakit ulser perut?<span class='en-sub'>Why is paracetamol preferred over aspirin for children&#x27;s fever and stomach ulcer patients?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Aspirin ialah ubat psikotik yang menyebabkan ketagihan<span class='en-sub'>Aspirin is a psychotic drug</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Parasetamol ialah antibiotik yang membunuh virus<span class='en-sub'>Paracetamol is an antibiotic</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Aspirin bersifat berasid (boleh menyebabkan pendarahan ulser perut) dan berisiko mencetuskan Sindrom Reye pada kanak-kanak<span class='en-sub'>Aspirin is acidic (can cause stomach ulcer bleeding) and risks Reye&#x27;s syndrome in children</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Aspirin tidak berkesan melegakan kesakitan<span class='en-sub'>Aspirin cannot relieve pain</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Apakah perbezaan penggunaan antara ANTISEPTIK dengan DISINFEKTAN?<span class='en-sub'>What is the usage difference between an ANTISEPTIC and a DISINFECTANT?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Antiseptik disapu pada kulit/luka luar manusia, manakala disinfektan digunakan pada permukaan benda bukan hidup (lantai/tandas)<span class='en-sub'>Antiseptics are applied to living skin/wounds, whereas disinfectants are used on non-living surfaces (floors/toilets)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Antiseptik ditelan seperti pil, manakala disinfektan disuntik<span class='en-sub'>Antiseptics are swallowed while disinfectants are injected</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Disinfektan digunakan pada luka kulit, manakala antiseptik mencuci lantai<span class='en-sub'>Disinfectants are for skin wounds while antiseptics clean floors</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kedua-duanya ialah ubat analgesik<span class='en-sub'>Both are analgesics</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Apakah perubahan yang berlaku apabila minyak kelapa sawit menjalani proses penghidrogenan menjadi marjerin?<span class='en-sub'>What changes occur when palm oil undergoes hydrogenation into margarine?</span></div>
+<div class="k1-stmts">
+<div>I   Atom hidrogen ditambah pada ikatan ganda dua C=C menjadi ikatan tunggal C–C<span class='en-sub' style='margin-left:18px;'>I   Hydrogen atoms add across C=C double bonds to form C–C single bonds</span></div>
+<div>II  Jisim molekul relatif bertambah<span class='en-sub' style='margin-left:18px;'>II  Relative molecular mass increases</span></div>
+<div>III Takat lebur meningkat (cecair bertukar kepada pepejal)<span class='en-sub' style='margin-left:18px;'>III Melting point increases (liquid becomes solid)</span></div>
+<div>IV  Minyak terurai menjadi sabun dan gliserol<span class='en-sub' style='margin-left:18px;'>IV  Oil decomposes into soap and glycerol</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>Dalam eksperimen penyediaan sabun di makmal, mengapakah pepejal natrium klorida (garam biasa) ditambahkan selepas mendidihkan campuran minyak sawit dan NaOH?<span class='en-sub'>In lab soap preparation, why is solid NaCl added after boiling palm oil with NaOH?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bertindak sebagai mangkin saponifikasi<span class='en-sub'>Acts as a saponification catalyst</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Merendahkan keterlarutan sabun di dalam air supaya sabun termendak keluar<span class='en-sub'>Reduces the solubility of soap in water so soap precipitates out</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Memberikan bau wangi kepada sabun<span class='en-sub'>Gives fragrance to soap</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Meneutralkan gliserol<span class='en-sub'>Neutralises glycerol</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Mengapakah krim pelindung suria moden menggunakan nanozarah titanium dioksida (TiO₂) dan bukannya zarah TiO₂ bersaiz mikro?<span class='en-sub'>Why do modern sunscreens use TiO₂ nanoparticles instead of micro-sized TiO₂ particles?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Nanozarah TiO₂ bertindak sebagai pengawet makanan<span class='en-sub'>TiO₂ nanoparticles act as preservatives</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Nanozarah TiO₂ mencairkan lemak di bawah kulit<span class='en-sub'>TiO₂ melts fat under skin</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Nanozarah TiO₂ menyekat sinaran UV dengan sangat berkesan sambil kelihatan lutsinar (tidak meninggalkan kesan putih) di atas kulit<span class='en-sub'>TiO₂ nanoparticles block UV rays effectively while appearing transparent (no white residue) on skin</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Nanozarah TiO₂ menggantikan keperluan air dalam krim<span class='en-sub'>Replaces water in cream</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>Seorang usahawan menghasilkan aiskrim durian komersial yang perlu: (1) kekal sebati tanpa pemisahan lemak-air, dan (2) tahan lama daripada rosak oleh kulat. Apakah pasangan bahan tambah yang paling tepat?<span class='en-sub'>Commercial durian ice cream needs: (1) blended oil-water texture without separating, and (2) protection from mould spoilage. Best additive pair:</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pengemulsi (lesitin) dan Pengawet (natrium benzoat)<span class='en-sub'>Emulsifier (lecithin) and Preservative (sodium benzoate)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pewarna (tartrazina) dan Perisa (MSG)<span class='en-sub'>Dye (tartrazine) and Flavouring (MSG)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pengantioksida (Vit E) dan Antibiotik (penisilin)<span class='en-sub'>Antioxidant and Antibiotic</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pemekat (kanji) dan Analgesik (aspirin)<span class='en-sub'>Thickener and Analgesic</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>Pakaian sukan seorang murid terkena kotoran darah (protein) dan minyak masak (lemak). Apakah bahan tambah di dalam serbuk detergen biologi yang paling berkesan menanggalkan kotoran darah pada suhu suam?<span class='en-sub'>Sports clothes have blood (protein) and cooking oil stains. Which additive in biological detergent removes blood stains effectively at warm temperatures?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Agen pemutih optik<span class='en-sub'>Optical brightener</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Enzim biologi (protease dan lipase)<span class='en-sub'>Biological enzymes (protease and lipase)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Natrium sulfat kontang<span class='en-sub'>Anhydrous sodium sulphate</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Natrium silikat<span class='en-sub'>Sodium silicate</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>Dalam rawatan air sisa kilang menggunakan kaedah elektro-penggumpalan dengan elektrod kuprum/aluminium, apakah yang berlaku di ANOD (+) untuk membentuk bahan penggumpal (flok)?<span class='en-sub'>In electrocoagulation wastewater treatment using Al electrodes, what occurs at the ANODE (+) to generate the coagulant?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ion logam berat dioksidakan menjadi gas<span class='en-sub'>Heavy metal ions oxidised to gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Gas hidrogen dibebaskan di anod<span class='en-sub'>Hydrogen gas evolved at anode</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Elektrod logam anod mengion (Al → Al³⁺ + 3e⁻) lalu bertindak balas dengan ion OH⁻ membentuk flok hidroksida yang memerangkap bahan cemar<span class='en-sub'>Anode metal ionises (Al → Al³⁺ + 3e⁻) and reacts with OH⁻ forming hydroxide flocs that trap pollutants</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Air sisa disuling keluar pada 100 °C<span class='en-sub'>Wastewater is distilled at 100 °C</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>Mengapakah detergen moden dihasilkan menggunakan rantai hidrokarbon LURUS menggantikan rantai hidrokarbon BERCABANG?<span class='en-sub'>Why are modern detergents made with STRAIGHT hydrocarbon chains instead of BRANCHED chains?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Detergen rantai lurus menghasilkan lebih banyak kekat<span class='en-sub'>Straight-chain detergent forms more scum</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Detergen rantai bercabang tidak dapat menanggalkan gris<span class='en-sub'>Branched chains cannot remove grease</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Detergen rantai lurus lebih mahal untuk dijual<span class='en-sub'>Straight-chain is more expensive</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Detergen rantai lurus mudah terbiodegradasi oleh bakteria, mengurangkan pencemaran buih di sungai<span class='en-sub'>Straight-chain detergents are biodegradable by bacteria, reducing foam pollution in rivers</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Dua agen pencuci P dan Q diuji dengan air suling (lembut) dan larutan MgSO₄ (air liat):<br/>• Agen P: Banyak buih dalam air suling; mendakan putih (kekat) dan sedikit buih dalam MgSO₄<br/>• Agen Q: Banyak buih dalam kedua-dua air suling dan MgSO₄; tiada mendakan<br/>Analisis manakah yang TEPAT?<span class='en-sub'>Agent P forms white scum &amp; little lather in MgSO₄; Agent Q forms abundant lather &amp; no scum in both. Which analysis is ACCURATE?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>P ialah sabun (membentuk kekat (RCOO)₂Mg tak larut) manakala Q ialah detergen (garam magnesiumnya larut air)<span class='en-sub'>P is soap (forms insoluble (RCOO)₂Mg scum) while Q is detergent (its Mg salt is water-soluble)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>P ialah detergen manakala Q ialah sabun<span class='en-sub'>P is detergent while Q is soap</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kedua-dua P dan Q ialah sabun semula jadi<span class='en-sub'>Both P and Q are natural soaps</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>P lebih berkesan dalam air laut berbanding Q<span class='en-sub'>P is more effective in seawater than Q</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Antara berikut, yang manakah merupakan ciri-ciri LEMAK TEPU seperti mentega dan lemak haiwan?<span class='en-sub'>Which of the following are characteristics of SATURATED FATS such as butter and animal tallow?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Berwujud cecair pada suhu bilik dan mempunyai ikatan ganda dua C=C<span class='en-sub'>Exists as liquid at room temperature with C=C double bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Berwujud pepejal pada suhu bilik dan hanya mempunyai ikatan tunggal C–C sahaja<span class='en-sub'>Exists as solid at room temperature and has only C–C single bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mempunyai takat lebur lebih rendah daripada minyak jagung<span class='en-sub'>Has a lower melting point than corn oil</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Diperoleh semata-mata daripada proses penyulingan petroleum<span class='en-sub'>Obtained solely from fractional distillation of petroleum</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Apakah bahan mentah utama yang digunakan untuk mensintesis detergen natrium alkil sulfat secara industri?<span class='en-sub'>What is the main raw material used to synthesise sodium alkyl sulphate detergent industrially?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Minyak kelapa sawit dan gliserol<span class='en-sub'>Palm oil and glycerol</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid sitrik dan natrium klorida<span class='en-sub'>Citric acid and sodium chloride</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Lemak haiwan dan larutan ammonia<span class='en-sub'>Animal fat and ammonia solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Alkohol rantai panjang daripada pecahan petroleum dan asid sulfurik pekat<span class='en-sub'>Long-chain alcohol from petroleum fractions and concentrated sulphuric acid</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Antara bahan tambah makanan berikut, yang manakah berfungsi sebagai PEMEKAT (thickener) dalam sos cili dan sup berkrim?<span class='en-sub'>Which of the following food additives functions as a THICKENER in chilli sauce and cream soup?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kanji dan gam xantan (xanthan gum)<span class='en-sub'>Starch and xanthan gum</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Natrium nitrit dan asid benzoik<span class='en-sub'>Sodium nitrite and benzoic acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mononatrium glutamat (MSG) dan aspartam<span class='en-sub'>Monosodium glutamate (MSG) and aspartame</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid askorbik dan tokoferol<span class='en-sub'>Ascorbic acid and tocopherol</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Antara bahan kimia berikut, yang manakah tergolong dalam kategori PERISA (flavouring) makanan?<span class='en-sub'>Which of the following chemicals belong to the FLAVOURING category of food additives?</span></div>
+<div class="k1-stmts">
+<div>I   Mononatrium glutamat (MSG)<span class='en-sub' style='margin-left:18px;'>I   Monosodium glutamate (MSG)</span></div>
+<div>II  Aspartam<span class='en-sub' style='margin-left:18px;'>II  Aspartame</span></div>
+<div>III Ester (cth. pentil etanoat)<span class='en-sub' style='margin-left:18px;'>III Esters (e.g. pentyl ethanoate)</span></div>
+<div>IV  Natrium nitrit<span class='en-sub' style='margin-left:18px;'>IV  Sodium nitrite</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Pasangan ubat tradisional dan kegunaannya yang manakah adalah BETUL?<span class='en-sub'>Which pair of traditional medicine and its use is CORRECT?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Lidah buaya — Menurunkan tekanan darah tinggi<span class='en-sub'>Aloe vera — Lowers high blood pressure</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Halia — Membuang angin dalam badan dan melegakan sakit perut<span class='en-sub'>Ginger — Expels wind from the body and relieves stomachache</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ginseng — Merawat kulit melecur akibat terbakar<span class='en-sub'>Ginseng — Treats burnt skin</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Bawang putih — Membunuh sel kanser kulit secara langsung<span class='en-sub'>Garlic — Directly kills skin cancer cells</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Betametason dan prednisolon tergolong dalam kumpulan ubat moden KORTIKOSTEROID. Apakah fungsi utama ubat ini?<span class='en-sub'>Betamethasone and prednisolone belong to CORTICOSTEROIDS. What is the main function of these medicines?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Membunuh bakteria penyebab batuk kering<span class='en-sub'>Kill tuberculosis bacteria</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menurunkan suhu badan semasa demam ringan<span class='en-sub'>Reduce body temperature during mild fever</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Merawat gejala halusinasi dan delusi<span class='en-sub'>Treat hallucinations and delusions</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Melegakan keradangan (anti-radang) bagi penyakit seperti asma, ekzema dan artritis<span class='en-sub'>Relieve inflammation (anti-inflammatory) in conditions such as asthma, eczema and arthritis</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Mengapakah nanozarah perak (Ag) kerap digabungkan ke dalam stoking sukan, pakaian perubatan dan penapis air?<span class='en-sub'>Why are silver (Ag) nanoparticles frequently incorporated into sports socks, medical garments and water filters?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Mempunyai sifat antibakteria yang kuat untuk membunuh mikroorganisma dan mencegah bau busuk<span class='en-sub'>Possess strong antibacterial properties to kill microorganisms and prevent odour</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Meningkatkan kekonduksian elektrik pakaian sukan<span class='en-sub'>Increase electrical conductivity of sportswear</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bertindak sebagai bahan pemanis dalam penapis air<span class='en-sub'>Act as a sweetener in water filters</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menyerap minyak gris pada permukaan kulit<span class='en-sub'>Absorb grease from skin surfaces</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Dalam pengurusan air sisa kumbahan berteraskan Teknologi Hijau, apakah dua produk berguna yang terhasil daripada pencernaan anaerobik enap cemar kumbahan?<span class='en-sub'>In Green Technology sewage management, what two useful products are produced from anaerobic digestion of sewage sludge?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gas klorin dan plastik kitar semula<span class='en-sub'>Chlorine gas and recycled plastic</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Gas oksigen dan asid sulfurik<span class='en-sub'>Oxygen gas and sulphuric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Biogas (gas metana, CH₄) dan baja organik<span class='en-sub'>Biogas (methane gas, CH₄) and organic fertiliser</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Sabun cecair dan gliserol<span class='en-sub'>Liquid soap and glycerol</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Selepas proses penghidrogenan, minyak sawit cecair bertukar menjadi marjerin pepejal. Mengapakah takat lebur meningkat selepas penghidrogenan?<span class='en-sub'>After hydrogenation, liquid palm oil turns into solid margarine. Why does the melting point increase?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ikatan kovalen C–C terputus menjadi ion bebas<span class='en-sub'>C–C covalent bonds break into free ions</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Jisim molekul relatif bertambah dan daya tarikan antara molekul (Van der Waals) menjadi lebih kuat<span class='en-sub'>Relative molecular mass increases and intermolecular forces (Van der Waals) become stronger</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mangkin nikel larut ke dalam marjerin membentuk aloi keras<span class='en-sub'>Nickel catalyst dissolves into margarine to form a hard alloy</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ikatan hidrogen terbentuk antara molekul gas H₂ dan air<span class='en-sub'>Hydrogen bonds form between H₂ gas and water</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Apakah urutan dua peringkat tindak balas kimia bagi menyediakan detergen natrium alkil sulfat daripada alkohol rantai panjang?<span class='en-sub'>What is the correct sequence of two chemical reactions to prepare sodium alkyl sulphate detergent from a long-chain alcohol?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pengsulfonan (dengan H₂SO₄ pekat) diikuti Peneutralan (dengan larutan NaOH)<span class='en-sub'>Sulphonation (with conc. H₂SO₄) followed by Neutralisation (with NaOH solution)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Penghidrogenan diikuti Penyulingan berperingkat<span class='en-sub'>Hydrogenation followed by Fractional distillation</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Peneutralan diikuti Saponifikasi<span class='en-sub'>Neutralisation followed by Saponification</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pengoksidaan diikuti Penapaian<span class='en-sub'>Oxidation followed by Fermentation</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Semasa mencuci pakaian dengan sabun dalam air lembut, mengapakah titisan gris yang sudah ditanggalkan TIDAK melekat semula pada kain?<span class='en-sub'>When washing clothes with soap in soft water, why do lifted grease droplets NOT redeposit onto the fabric?</span></div>
+<div class="k1-stmts">
+<div>I   Permukaan setiap titisan gris dikelilingi oleh kepala hidrofilik anion sabun yang bercas negatif<span class='en-sub' style='margin-left:18px;'>I   Each grease droplet surface is surrounded by negatively charged hydrophilic heads of soap anions</span></div>
+<div>II  Titisan-titisan gris bercas negatif saling menolak antara satu sama lain<span class='en-sub' style='margin-left:18px;'>II  Negatively charged grease droplets repel one another</span></div>
+<div>III Titisan gris kekal terampai sebagai emulsi di dalam air dan mudah dibilas keluar<span class='en-sub' style='margin-left:18px;'>III Grease droplets remain suspended as an emulsion in water and rinse away easily</span></div>
+<div>IV  Gris terurai sepenuhnya menjadi gas karbon dioksida dan wap air<span class='en-sub' style='margin-left:18px;'>IV  Grease decomposes completely into CO₂ gas and water vapour</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Bagaimanakah fungsi PENGEMULSI (seperti lesitin) berbeza daripada PENSTABIL (seperti gelatin) dalam penghasilan makanan?<span class='en-sub'>How does the function of an EMULSIFIER (like lecithin) differ from a STABILISER (like gelatin) in food production?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pengemulsi membunuh bakteria manakala penstabil memberi rasa manis<span class='en-sub'>Emulsifiers kill bacteria while stabilisers give sweetness</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pengemulsi mencegah makanan tengik manakala penstabil mewarnakan makanan<span class='en-sub'>Emulsifiers prevent rancidity while stabilisers colour food</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pengemulsi menyebatikan dua cecair tak terlarut campur (minyak dan air), manakala penstabil mengekalkan tekstur sekata dan mencegah bahan daripada mendap<span class='en-sub'>Emulsifiers blend two immiscible liquids (oil and water), while stabilisers maintain uniform texture and prevent settling</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pengemulsi hanya digunakan dalam daging manakala penstabil hanya dalam minuman bergas<span class='en-sub'>Emulsifiers are only for meat while stabilisers are only for fizzy drinks</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Mengapakah kodeina (ubat analgesik dan ubat batuk kuat) hanya dibenarkan diambil mengikut preskripsi ketat doktor?<span class='en-sub'>Why is codeine (a strong analgesic and cough suppressant) strictly restricted to doctor&#x27;s prescription?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Boleh menyebabkan rasa mengantuk dan ketagihan (kebergantungan) jika disalahgunakan<span class='en-sub'>Can cause drowsiness and addiction (dependence) if misused</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menyebabkan bakteria menjadi rintang terhadap ubat<span class='en-sub'>Causes bacteria to become drug-resistant</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bersifat sangat beralkali dan menghakis gigi<span class='en-sub'>Strongly alkaline and corrodes teeth</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Mengandungi logam berat merkuri<span class='en-sub'>Contains heavy metal mercury</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Padanan kategori bahan kosmetik dan contohnya yang manakah adalah BETUL?<span class='en-sub'>Which pairings of cosmetic categories and their examples are CORRECT?</span></div>
+<div class="k1-stmts">
+<div>I   Kosmetik rias — Gincu, pembayang mata, bedak asas<span class='en-sub' style='margin-left:18px;'>I   Makeup cosmetics — Lipstick, eyeshadow, foundation</span></div>
+<div>II  Kosmetik perawatan — Pelembap, krim pelindung suria, pupur muka<span class='en-sub' style='margin-left:18px;'>II  Treatment cosmetics — Moisturiser, sunscreen, facial mask</span></div>
+<div>III Pewangi — Deodoran dan minyak wangi<span class='en-sub' style='margin-left:18px;'>III Fragrances — Deodorant and perfume</span></div>
+<div>IV  Kosmetik perubatan — Penisilin dan parasetamol<span class='en-sub' style='margin-left:18px;'>IV  Medical cosmetics — Penicillin and paracetamol</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Mengapakah kepingan grafen merupakan konduktor elektrik yang sangat cemerlang walaupun terdiri daripada unsur bukan logam karbon?<span class='en-sub'>Why is a graphene sheet an exceptional electrical conductor despite being made of non-metallic carbon?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Setiap atom karbon berkongsi keempat-empat elektron valensnya dalam ikatan tunggal<span class='en-sub'>Each carbon atom shares all four valence electrons in single bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Grafen mengandungi ion kuprum bebas di antara gelang heksagon<span class='en-sub'>Graphene contains free copper ions between hexagonal rings</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Grafen mencair menjadi logam cecair pada suhu bilik<span class='en-sub'>Graphene melts into liquid metal at room temperature</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Setiap atom karbon hanya terikat kepada tiga atom karbon lain, meninggalkan satu elektron valens terdelokal (bebas bergerak) untuk membawa cas<span class='en-sub'>Each carbon atom bonds to three other carbons, leaving one delocalised (free-moving) valence electron to carry charge</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Sebuah kilang ingin menghasilkan minuman jus limau rendah kalori yang selamat untuk pesakit diabetes serta tidak mudah rosak oleh kulat. Apakah kombinasi bahan tambah yang paling sesuai?<span class='en-sub'>A factory wants to produce a low-calorie lime drink safe for diabetics and resistant to fungal spoilage. Which combination of additives is best?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gula tebu (sukrosa) dan lesitin<span class='en-sub'>Cane sugar (sucrose) and lecithin</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mononatrium glutamat dan kanji<span class='en-sub'>MSG and starch</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Aspartam (pemanis tiruan) dan natrium benzoat (pengawet)<span class='en-sub'>Aspartame (artificial sweetener) and sodium benzoate (preservative)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Natrium nitrit dan tartrazina<span class='en-sub'>Sodium nitrite and tartrazine</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>Mengapakah sabun menjadi TIDAK BERKESAN apabila digunakan untuk mencuci kain yang direndam dalam air berasid (mengandungi ion H⁺ tinggi)?<span class='en-sub'>Why does soap become INEFFECTIVE when washing clothes soaked in acidic water (high H⁺ concentration)?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Anion sabun (RCOO⁻) bertindak balas dengan ion H⁺ membentuk molekul asid lemak (RCOOH) yang tidak larut dalam air<span class='en-sub'>Soap anions (RCOO⁻) react with H⁺ ions to form insoluble fatty acid molecules (RCOOH)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Sabun menukarkan air berasid menjadi air suling neutral<span class='en-sub'>Soap turns acidic water into neutral distilled water</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ion H⁺ melarutkan gentian kain kapas sepenuhnya<span class='en-sub'>H⁺ ions completely dissolve cotton fibres</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ekor hidrofobik sabun bertindak balas dengan H⁺ menghasilkan gas hidrogen<span class='en-sub'>Hydrophobic tail reacts with H⁺ to form hydrogen gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>Selepas menggunakan krim rawatan jerawat tidak berdaftar selama sebulan, kulit wajah seorang pengguna mengalami kemerahan teruk, pengelupasan melampau dan sangat pedih apabila terdedah kepada cahaya matahari. Bahan kimia terlarang manakah yang paling mungkin terkandung dalam krim itu?<span class='en-sub'>After using an unregistered acne cream for a month, a user suffers severe redness, extreme skin peeling and burning under sunlight. Which banned chemical is most likely present?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gliserin<span class='en-sub'>Glycerin</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tretinoin</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Vitamin E (tokoferol)<span class='en-sub'>Vitamin E (tocopherol)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Nanozarah zink oksida<span class='en-sub'>Zinc oxide nanoparticles</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>Sebuah majlis perbandaran ingin menaik taraf sistem pengurusan sisa bandar mengikut prinsip Teknologi Hijau. Langkah manakah yang TEPAT?<span class='en-sub'>A municipal council wants to upgrade urban waste management using Green Technology principles. Which measures are ACCURATE?</span></div>
+<div class="k1-stmts">
+<div>I   Mengamalkan pengasingan sisa di punca (5R: kurangkan, guna semula, kitar semula)<span class='en-sub' style='margin-left:18px;'>I   Practising waste separation at source (5R: reduce, reuse, recycle)</span></div>
+<div>II  Merawat larut lesap tapak pelupusan menggunakan kaedah elektro-penggumpalan sebelum dilepaskan ke sungai<span class='en-sub' style='margin-left:18px;'>II  Treating landfill leachate via electrocoagulation before river discharge</span></div>
+<div>III Menukarkan enap cemar kumbahan kepada biogas metana melalui pencernaan anaerobik<span class='en-sub' style='margin-left:18px;'>III Converting sewage sludge into methane biogas via anaerobic digestion</span></div>
+<div>IV  Membakar semua sisa plastik secara terbuka untuk mengurangkan isi padu sampah<span class='en-sub' style='margin-left:18px;'>IV  Openly burning all plastic waste to reduce waste volume</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Jadual berikut menunjukkan keputusan ujian makmal ke atas tiga sampel lipid X, Y dan Z:<br/>• Sampel X: Cecair pada 25 °C (takat lebur −5 °C); menyahwarnakan air bromin perang dengan pantas<br/>• Sampel Y: Pepejal pada 25 °C (takat lebur 45 °C); tidak menyahwarnakan air bromin<br/>• Sampel Z: Pepejal lembut (takat lebur 35 °C); dihasilkan dengan mengalirkan gas H₂ ke dalam X bersama mangkin Ni pada 180 °C<br/>Kesimpulan analisis manakah yang PALING TEPAT?<span class='en-sub'>Lab test results on three lipids X, Y, Z: X is liquid (−5 °C) and rapidly decolourises bromine water; Y is solid (45 °C) and does not decolourise bromine water; Z is soft solid (35 °C) made by reacting X with H₂/Ni at 180 °C. Which conclusion is MOST ACCURATE?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>X ialah lemak haiwan tepu manakala Y ialah minyak zaitun tak tepu<span class='en-sub'>X is saturated animal fat while Y is unsaturated olive oil</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Y mempunyai lebih banyak ikatan ganda dua C=C berbanding X<span class='en-sub'>Y has more C=C double bonds than X</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>X ialah minyak tumbuhan tak tepu (ada C=C), Y ialah lemak tepu (ikatan C–C sahaja), dan Z ialah marjerin hasil penghidrogenan X<span class='en-sub'>X is unsaturated plant oil (has C=C), Y is saturated fat (C–C only), and Z is margarine from hydrogenation of X</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Z dihasilkan melalui proses saponifikasi minyak X<span class='en-sub'>Z is produced by saponification of oil X</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Apakah jenis ikatan kimia antara atom karbon yang wujud dalam molekul lemak tak tepu tetapi TIADA dalam lemak tepu?<span class='en-sub'>What type of carbon-carbon chemical bond exists in unsaturated fat molecules but is ABSENT in saturated fats?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ikatan ion<span class='en-sub'>Ionic bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ikatan logam<span class='en-sub'>Metallic bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ikatan kovalen ganda dua antara karbon (C=C)<span class='en-sub'>Carbon-carbon double covalent bond (C=C)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ikatan hidrogen antara karbon<span class='en-sub'>Hydrogen bond between carbons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Apakah formula am bagi garam sabun natrium dan hasil sampingan alkohol yang terhasil semasa tindak balas saponifikasi?<span class='en-sub'>What is the general formula of sodium soap and the alcohol by-product formed during saponification?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>RCOONa dan gliserol<span class='en-sub'>RCOONa and glycerol</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>ROSO₃Na dan etanol<span class='en-sub'>ROSO₃Na and ethanol</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>RCOOH dan metanol<span class='en-sub'>RCOOH and methanol</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>RCOOR&#x27; dan air<span class='en-sub'>RCOOR&#x27; and water</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Apakah fungsi bahan tambah natrium tripolifosfat (pembina / builder) di dalam serbuk detergen?<span class='en-sub'>What is the function of sodium tripolyphosphate (builder) added to detergent powder?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Memberi haruman bunga kepada pakaian<span class='en-sub'>Gives floral fragrance to clothes</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menguraikan kotoran darah dan telur<span class='en-sub'>Breaks down blood and egg stains</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mencegah serbuk detergen daripada berketul<span class='en-sub'>Prevents detergent powder from clumping</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Melembutkan air liat dengan menyingkirkan ion Ca²⁺ dan Mg²⁺ serta meningkatkan kecekapan cucian<span class='en-sub'>Softens hard water by removing Ca²⁺ and Mg²⁺ ions and boosts washing efficiency</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Sebatian azo (seperti tartrazina), sebatian trifenil, karamel dan ekstrak daun pandan digunakan dalam industri makanan sebagai...<span class='en-sub'>Azo compounds (such as tartrazine), triphenyl compounds, caramel and pandan leaf extract are used in food as...</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pengawet<span class='en-sub'>Preservatives</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pewarna<span class='en-sub'>Dyes / Colourings</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pengantioksida<span class='en-sub'>Antioxidants</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pengemulsi<span class='en-sub'>Emulsifiers</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Penisilin dan streptomisin ialah contoh antibiotik. Apakah jenis mikroorganisma yang disasarkan oleh antibiotik?<span class='en-sub'>Penicillin and streptomycin are examples of antibiotics. Which type of microorganism is targeted by antibiotics?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bakteria<span class='en-sub'>Bacteria</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Virus influenza sahaja<span class='en-sub'>Influenza viruses only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Cacing parasit<span class='en-sub'>Parasitic worms</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Sel darah putih<span class='en-sub'>White blood cells</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Seorang murid mengalami bersin berterusan, mata berair dan ruam gatal selepas makan makanan laut. Jenis ubat moden manakah yang sesuai untuk melegakan gejalanya?<span class='en-sub'>A student suffers persistent sneezing, watery eyes and itchy hives after eating seafood. Which modern medicine relieves these symptoms?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ubat psikotik (klozapin)<span class='en-sub'>Psychotic medicine (clozapine)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Antibiotik (streptomisin)<span class='en-sub'>Antibiotic (streptomycin)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Antialergi (antihistamin)<span class='en-sub'>Anti-allergy (antihistamine)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Disinfektan (peluntur)<span class='en-sub'>Disinfectant (bleach)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Antara berikut, yang manakah merupakan aplikasi nanoteknologi dalam bidang semikonduktor, elektronik dan pengesanan?<span class='en-sub'>Which of the following are applications of nanotechnology in semiconductors, electronics and sensing?</span></div>
+<div class="k1-stmts">
+<div>I   Mikrocip semikonduktor bersaiz lebih kecil, pantas dan jimat tenaga<span class='en-sub' style='margin-left:18px;'>I   Smaller, faster and more energy-efficient semiconductor microchips</span></div>
+<div>II  Nanosensor yang amat peka untuk mengesan gas toksik atau penanda penyakit<span class='en-sub' style='margin-left:18px;'>II  Highly sensitive nanosensors for detecting toxic gases or disease markers</span></div>
+<div>III Skrin paparan fleksibel berasaskan grafen<span class='en-sub' style='margin-left:18px;'>III Flexible display screens based on graphene</span></div>
+<div>IV  Penghasilan sabun buku melalui pendidihan minyak sawit dengan NaOH<span class='en-sub' style='margin-left:18px;'>IV  Production of bar soap by boiling palm oil with NaOH</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan LARUT LESAP (leachate) di kawasan tapak pelupusan sampah?<span class='en-sub'>What is meant by LEACHATE at a landfill site?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air hujan bersih yang ditadah untuk minuman<span class='en-sub'>Clean rainwater collected for drinking</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Gas metana yang dibebaskan ke atmosfera<span class='en-sub'>Methane gas released to the atmosphere</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Baja kompos kering daripada sisa daun<span class='en-sub'>Dry compost fertiliser from leaf waste</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Cecair tercemar yang terbentuk apabila air meresap melalui sisa pepejal dan melarutkan bahan toksik serta logam berat<span class='en-sub'>Contaminated liquid formed when water percolates through solid waste, dissolving toxic substances and heavy metals</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Apakah perbezaan sifat fizikal sabun yang dihasilkan apabila larutan kalium hidroksida (KOH) digunakan menggantikan natrium hidroksida (NaOH) dalam saponifikasi?<span class='en-sub'>What is the physical difference in soap produced when potassium hydroxide (KOH) replaces sodium hydroxide (NaOH) in saponification?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>KOH menghasilkan sabun yang tidak larut dalam air suling<span class='en-sub'>KOH produces soap insoluble in distilled water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>KOH menghasilkan sabun yang lebih lembut/cecair (sesuai untuk krim pencukur dan sabun mandi cecair), manakala NaOH menghasilkan sabun buku keras<span class='en-sub'>KOH produces softer/liquid soap (for shaving cream &amp; liquid handwash), whereas NaOH produces hard bar soap</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>KOH menghasilkan detergen petroleum tanpa gliserol<span class='en-sub'>KOH produces petroleum detergent without glycerol</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>KOH menjadikan sabun berkesan dalam air laut berbanding NaOH<span class='en-sub'>KOH makes soap effective in seawater unlike NaOH</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Bagaimanakah penambahan sulfur dioksida (SO₂) dalam buah-buahan kering atau asid benzoik dalam sos memanjangkan jangka hayat makanan?<span class='en-sub'>How does adding sulphur dioxide (SO₂) to dried fruits or benzoic acid to sauces extend food shelf life?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Menyatukan lapisan lemak dan air dalam makanan<span class='en-sub'>Blends fat and water layers in food</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menukar warna buah kering menjadi lebih terang<span class='en-sub'>Brightens dried fruit colour</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Meningkatkan kandungan protein dalam makanan<span class='en-sub'>Increases protein content of food</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menghalang atau melambatkan pertumbuhan mikroorganisma (bakteria dan kulat) yang merosakkan makanan<span class='en-sub'>Inhibits or slows growth of spoilage microorganisms (bacteria and fungi)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Mengapakah pakar pemakanan menasihatkan masyarakat menggantikan sebahagian lemak haiwan tepu dengan minyak tumbuhan tak tepu dalam diet harian?<span class='en-sub'>Why do nutritionists advise replacing part of saturated animal fats with unsaturated plant oils in daily diets?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pengambilan lemak tepu berlebihan meningkatkan paras kolesterol LDL dalam darah dan risiko penyumbatan arteri (penyakit jantung)<span class='en-sub'>Excessive saturated fat raises blood LDL cholesterol levels and increases the risk of clogged arteries (heart disease)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Lemak tepu tidak membekalkan sebarang tenaga kepada badan<span class='en-sub'>Saturated fats provide zero energy to the body</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Minyak tumbuhan tak tepu tidak mengandungi unsur karbon<span class='en-sub'>Unsaturated plant oils contain no carbon</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Lemak tepu tidak dapat dicernakan langsung oleh usus manusia<span class='en-sub'>Saturated fats cannot be digested at all</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>Bagaimanakah bahan tambah AGEN PEMUTIH OPTIK (optical brightener) dalam detergen menjadikan baju sekolah putih kelihatan lebih berseri?<span class='en-sub'>How do OPTICAL BRIGHTENERS in detergents make white school uniforms look brighter?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Mengoksida dan melunturkan gentian kain menggunakan gas klorin<span class='en-sub'>Oxidise and bleach fabric fibres using chlorine gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menghuraikan molekul lemak secara enzimatik<span class='en-sub'>Enzymatically hydrolyse fat molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Menyerap sinaran ultraungu (UV) dan memancarkannya semula sebagai cahaya biru, meneutralkan kekuningan kain<span class='en-sub'>Absorb ultraviolet (UV) light and re-emit it as blue light, masking yellowing on white fabric</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Memendakkan ion Mg²⁺ sebagai lapisan putih di atas baju<span class='en-sub'>Precipitate Mg²⁺ ions as a white layer on the shirt</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Antara amalan berikut, yang manakah merupakan cara penggunaan ubat moden yang SELAMAT dan BETUL?<span class='en-sub'>Which of the following are SAFE and CORRECT practices when using modern medicines?</span></div>
+<div class="k1-stmts">
+<div>I   Menghabiskan semua dos antibiotik yang dipreskripsikan doktor mengikut jadual<span class='en-sub' style='margin-left:18px;'>I   Completing the full prescribed course of antibiotics on schedule</span></div>
+<div>II  Mengambil aspirin selepas makan dan tidak memberikannya kepada kanak-kanak<span class='en-sub' style='margin-left:18px;'>II  Taking aspirin after meals and avoiding giving it to children</span></div>
+<div>III Tidak berkongsi ubat psikotik atau antibiotik dengan individu lain<span class='en-sub' style='margin-left:18px;'>III Not sharing psychotic medicines or antibiotics with other people</span></div>
+<div>IV  Menggandakan dos parasetamol sekiranya demam tidak kebah dalam 1 jam<span class='en-sub' style='margin-left:18px;'>IV  Doubling paracetamol dosage if fever does not drop within 1 hour</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Mengapakah zarah bahan pada skala nano (1–100 nm) menunjukkan kereaktifan kimia dan sifat optik yang jauh berbeza berbanding bahan yang sama bersaiz pukal (makro)?<span class='en-sub'>Why do nanoparticles (1–100 nm) exhibit vastly different chemical reactivity and optical properties compared to bulk materials?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Nombor proton atom berubah apabila saiz zarah dikecilkan<span class='en-sub'>Proton number changes when particle size decreases</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Zarah nano mempunyai nisbah jumlah luas permukaan per isi padu yang amat besar<span class='en-sub'>Nanoparticles have an extremely large total surface area to volume ratio</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Zarah nano tidak mempunyai elektron valens<span class='en-sub'>Nanoparticles have no valence electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Zarah nano hanya wujud pada suhu di bawah 0 °C<span class='en-sub'>Nanoparticles only exist below 0 °C</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Mengapakah rawatan enap cemar kumbahan melalui pencernaan anaerobik dikelaskan sebagai amalan Teknologi Hijau yang mampan?<span class='en-sub'>Why is treating sewage sludge via anaerobic digestion classified as sustainable Green Technology?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Mengurangkan isi padu sisa enap cemar, memerangkap gas metana sebagai sumber tenaga boleh baharu dan menghasilkan baja organik<span class='en-sub'>Reduces sludge volume, captures methane as renewable energy and yields organic fertiliser</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menghapuskan keperluan air dalam sistem kumbahan bandar<span class='en-sub'>Eliminates the need for water in urban sewage systems</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Membebaskan gas metana terus ke udara untuk memanaskan atmosfera<span class='en-sub'>Releases methane directly into the air to warm the atmosphere</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menggunakan sejumlah besar klorin pekat untuk melarutkan enap cemar<span class='en-sub'>Uses large amounts of concentrated chlorine to dissolve sludge</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Seorang pesakit kanak-kanak mengalami jangkitan bakteria pada tekak, demam panas (39 °C) dan luka melecet kecil di lutut. Apakah kombinasi ubat moden yang PALING SESUAI?<span class='en-sub'>A child has a bacterial throat infection, high fever (39 °C) and a minor scraped knee. Which combination of modern medicines is MOST SUITABLE?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Aspirin + Disinfektan klorin + Haloperidol<span class='en-sub'>Aspirin + Chlorine disinfectant + Haloperidol</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kodeina + Antihistamin + Peluntur<span class='en-sub'>Codeine + Antihistamine + Bleach</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Penisilin (antibiotik) + Parasetamol (analgesik) + Larutan iodin (antiseptik)<span class='en-sub'>Penicillin (antibiotic) + Paracetamol (analgesic) + Iodine solution (antiseptic)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Aspirin + Streptomisin + Betametason<span class='en-sub'>Aspirin + Streptomycin + Betamethasone</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>Seorang suri rumah merendam baju yang terkena kotoran telur dan darah di dalam air mendidih (95 °C) bersama serbuk detergen berenzim biologi, tetapi mendapati kotoran tersebut gagal tanggal dengan baik. Mengapakah hal ini berlaku?<span class='en-sub'>A homemaker soaks egg- and blood-stained clothes in boiling water (95 °C) with biological enzyme detergent, yet the stains fail to come off well. Why?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air mendidih menukarkan detergen menjadi kekat tidak larut<span class='en-sub'>Boiling water turns detergent into insoluble scum</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tegangan permukaan air meningkat mendadak pada 95 °C<span class='en-sub'>Water surface tension rises sharply at 95 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kotoran darah hanya larut dalam air bersuhu 0 °C<span class='en-sub'>Blood stains only dissolve at 0 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Suhu terlalu tinggi menyahaslikan (denature) enzim biologi protease sehingga kehilangan keupayaan menguraikan protein<span class='en-sub'>Excessively high temperature denatures biological protease enzymes, destroying their ability to break down proteins</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>Label satu produk sapuan daging-mayonis tin menyenaraikan bahan tambah: Natrium nitrit, Lesitin, Tokoferol dan Tartrazina. Padanan fungsi yang manakah adalah TEPAT?<span class='en-sub'>A canned meat-mayo spread lists: Sodium nitrite, Lecithin, Tocopherol and Tartrazine. Which function pairings are ACCURATE?</span></div>
+<div class="k1-stmts">
+<div>I   Natrium nitrit — Pengawet (mencegah pertumbuhan bakteria dalam daging)<span class='en-sub' style='margin-left:18px;'>I   Sodium nitrite — Preservative (inhibits bacteria in meat)</span></div>
+<div>II  Lesitin — Pengemulsi (menyebatikan minyak dan air dalam mayonis)<span class='en-sub' style='margin-left:18px;'>II  Lecithin — Emulsifier (blends oil and water in mayo)</span></div>
+<div>III Tokoferol (Vitamin E) — Pengantioksida (mengelakkan lemak menjadi tengik)<span class='en-sub' style='margin-left:18px;'>III Tocopherol (Vitamin E) — Antioxidant (prevents fat rancidity)</span></div>
+<div>IV  Tartrazina — Pemekat (memekatkan kuah daging)<span class='en-sub' style='margin-left:18px;'>IV  Tartrazine — Thickener (thickens meat gravy)</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>Semasa rawatan larut lesap tapak pelupusan secara elektro-penggumpalan menggunakan elektrod aluminium, gelembung gas hidrogen terbebas di katod (2H⁺ + 2e⁻ → H₂). Apakah peranan penting gelembung gas H₂ ini?<span class='en-sub'>During electrocoagulation of landfill leachate using aluminium electrodes, hydrogen gas bubbles evolve at the cathode (2H⁺ + 2e⁻ → H₂). What is an important role of these H₂ bubbles?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Mengoksidakan elektrod anod menjadi gas oksigen<span class='en-sub'>Oxidise the anode electrode into oxygen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Membantu mengapungkan gumpalan flok bahan cemar ke permukaan air supaya mudah disingkirkan (elektro-pengapungan)<span class='en-sub'>Help float coagulated pollutant flocs to the water surface for easy skimming (electroflotation)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Menukarkan logam berat menjadi baja organik<span class='en-sub'>Convert heavy metals into organic fertiliser</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menurunkan takat didih air sisa<span class='en-sub'>Lower the boiling point of wastewater</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>Keputusan analisis makmal bagi empat krim muka adalah seperti berikut:<br/>• Krim P: Ada no. NOT KKM; mengandungi nano-TiO₂, gliserin dan Vitamin E<br/>• Krim Q: Tiada no. NOT; mengandungi merkuri (1200 ppm)<br/>• Krim R: Tiada no. NOT; mengandungi hidrokuinon (4%) dan betametason valerat<br/>• Krim S: Ada no. NOT KKM; mengandungi ekstrak lidah buaya dan air suling<br/>Pernyataan analisis manakah yang TEPAT?<span class='en-sub'>Lab analysis of four creams: P (MOH NOT; nano-TiO₂, glycerin, Vit E); Q (no NOT; 1200 ppm mercury); R (no NOT; 4% hydroquinone &amp; betamethasone valerate); S (MOH NOT; aloe vera, distilled water). Which analysis statements are ACCURATE?</span></div>
+<div class="k1-stmts">
+<div>I   Krim P dan Krim S selamat digunakan serta berdaftar sah dengan KKM<span class='en-sub' style='margin-left:18px;'>I   Creams P and S are safe for use and validly notified with MOH</span></div>
+<div>II  Krim Q berisiko menyebabkan kerosakan buah pinggang dan sistem saraf<span class='en-sub' style='margin-left:18px;'>II  Cream Q risks causing kidney and nervous system damage</span></div>
+<div>III Krim R boleh menipiskan kulit, menyebabkan iritasi teruk dan meningkatkan risiko kanser kulit<span class='en-sub' style='margin-left:18px;'>III Cream R can cause skin thinning, severe irritation and higher skin cancer risk</span></div>
+<div>IV  Krim P berbahaya kerana nano-TiO₂ diharamkan oleh KKM<span class='en-sub' style='margin-left:18px;'>IV  Cream P is dangerous because nano-TiO₂ is banned by MOH</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Minyak kelapa sawit mengandungi asid lemak tak tepu dan boleh diproses secara industri menjadi marjerin.<span class='en-sub' style='margin-left:18px;'>Palm oil contains unsaturated fatty acids and can be processed industrially into margarine.</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan proses penukaran minyak kelapa sawit kepada marjerin.<span class='en-sub'>Name the process converting palm oil to margarine.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan gas tindak balas, mangkin dan suhu yang digunakan dalam proses di (a).<span class='en-sub'>State the reactant gas, catalyst and temperature used in (a).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan dua perbezaan antara lemak tepu dengan lemak tak tepu.<span class='en-sub'>State two differences between saturated fats and unsaturated fats.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Rajah 2 menunjukkan struktur anion sabun dan mekanismenya mengangkat kotoran gris daripada permukaan kain.<span class='en-sub' style='margin-left:18px;'>Diagram 2 shows the soap anion structure and how it lifts grease from fabric.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b5_soap_action.png" alt="t5_b5_soap_action"/><div class="diagram-cap">Rajah 2: Struktur anion sabun dan pembentukan emulsi gris<br/><em>Diagram 2: Soap anion structure and grease emulsion</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Namakan dua ion yang menyebabkan sifat air liat.<span class='en-sub'>Name the two ions that cause hardness in water.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa sabun tidak berkesan dalam air liat berserta satu persamaan ion pembentukan kekat.<span class='en-sub'>Explain why soap is ineffective in hard water with one ionic equation for scum formation.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Rajah 2, huraikan empat langkah tindakan pencucian sabun untuk menanggalkan kotoran gris daripada kain.<span class='en-sub'>Based on Diagram 2, describe four steps of soap cleansing action to remove grease from cloth.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[4 markah / <em>4 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; Pengguna moden setiap hari berinteraksi dengan bahan tambah makanan, ubat-ubatan dan produk berasaskan nanoteknologi seperti grafen.<span class='en-sub' style='margin-left:18px;'>Modern consumers interact daily with food additives, medicines and nanotechnology products like graphene.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan satu contoh ubat tradisional dan kegunaannya.<span class='en-sub'>State one traditional medicine and its use.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan fungsi bahan tambah makanan jenis PENSTABIL (cth. pektin/gelatin).<span class='en-sub'>State the function of a STABILISER food additive (e.g. pectin/gelatin).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> (i) Terangkan mengapa pesakit wajib menghabiskan kesemua dos antibiotik (penisilin) walaupun sudah berasa sihat [2m].<br/>(ii) Nyatakan dua sifat unggul grafen dan satu kegunaannya [2m].<span class='en-sub'>(i) Explain why patients must finish full antibiotic courses even after feeling better [2m].<br/>(ii) State two superior properties of graphene and one use [2m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Pengambilan makanan proses yang mengandungi bahan tambah seperti natrium nitrit dan tartrazina secara berlebihan boleh memudaratkan kesihatan. Nyatakan dua kesan sampingan pengambilan berlebihan bahan tambah makanan.<span class='en-sub'>Excessive intake of processed food additives (e.g. sodium nitrite, tartrazine) can harm health. State two side effects.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Sebuah kilang batik menghasilkan air sisa berwarna yang mengandungi ion kuprum(II) dan pewarna sintetik. Pada masa sama, Kementerian Kesihatan Malaysia (KKM) merampas krim pemutih X yang didapati mengandungi merkuri dan hidrokuinon.<span class='en-sub' style='margin-left:18px;'>A batik factory discharges coloured wastewater containing Cu²⁺ and dyes. Meanwhile, MOH seizes whitening cream X containing mercury and hydroquinone.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud Teknologi Hijau.<span class='en-sub'>State the meaning of Green Technology.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan kaedah Teknologi Hijau yang sesuai untuk merawat air sisa kilang batik tersebut.<span class='en-sub'>State the Green Technology method suitable for treating the batik wastewater.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Huraikan secara ringkas bagaimana kaedah elektro-penggumpalan (menggunakan 2 kepingan kuprum/aluminium sebagai elektrod) menyingkirkan bahan cemar dan ion Cu²⁺ daripada air sisa tersebut.<span class='en-sub'>Briefly describe how electrocoagulation removes pollutants and Cu²⁺ ions from wastewater.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Nyatakan dua kelebihan penggunaan teknologi elektro-penggumpalan berbanding rawatan kimia konvensional.<span class='en-sub'>State two advantages of electrocoagulation over conventional chemical treatment.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang remaja tertarik membeli Krim Pemutih X di media sosial kerana menjanjikan kulit putih dalam 3 hari walaupun tiada nombor notifikasi KKM (NOT). Nilaikan tindakan membeli produk tersebut dan berikan dua justifikasi saintifik.<span class='en-sub'>A teenager wants to buy Cream X promising instant whitening in 3 days despite having no MOH (NOT) registration. Evaluate this decision with two scientific justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Rajah aliran berikut menunjukkan dua peringkat tindak balas kimia untuk menghasilkan detergen natrium alkil sulfat daripada alkohol rantai panjang petroleum:<br/>Alkohol rantai panjang —(Peringkat I: Bahan X pekat)→ Asid alkil hidrogen sulfat —(Peringkat II: Larutan Y)→ Natrium alkil sulfat (Detergen) + Air<span class='en-sub' style='margin-left:18px;'>The flow scheme shows two reaction stages to produce sodium alkyl sulphate detergent from a long-chain petroleum alcohol:<br/>Long-chain alcohol —(Stage I: Conc. Substance X)→ Alkyl hydrogen sulphate —(Stage II: Solution Y)→ Sodium alkyl sulphate (Detergent) + Water</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan Bahan X dan Larutan Y.<span class='en-sub'>Name Substance X and Solution Y.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Namakan jenis tindak balas kimia yang berlaku pada Peringkat I dan Peringkat II.<span class='en-sub'>Name the type of chemical reaction occurring in Stage I and Stage II.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan dua perbezaan antara penyediaan sabun (saponifikasi) dengan penyediaan detergen di atas.<span class='en-sub'>State two differences between soap preparation (saponification) and the detergent preparation above.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Sebuah syarikat ingin menghasilkan sabun mandi cecair melalui saponifikasi. Cadangkan alkali yang paling sesuai menggantikan NaOH.<span class='en-sub'>A company wants to make liquid body soap via saponification. Suggest the most suitable alkali to replace NaOH.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Jadual 6 menunjukkan bahan tambah makanan yang terdapat pada label sebotol sos salad komersial.<span class='en-sub' style='margin-left:18px;'>Table 6 shows the food additives listed on the label of a bottle of commercial salad dressing.</span></div><table class="std"><thead><tr><th>Bahan Tambah / Additive</th><th>Kategori / Category</th><th>Peranan dalam Sos / Role in Dressing</th></tr></thead><tbody><tr><td>Natrium benzoat</td><td>P</td><td>Menghalang pertumbuhan bakteria dan kulat</td></tr><tr><td>Lesitin</td><td>Pengemulsi</td><td>Q</td></tr><tr><td>Gam xantan (Xanthan gum)</td><td>Pemekat</td><td>Memekatkan sos supaya tidak terlalu cair</td></tr><tr><td>Tokoferol (Vitamin E)</td><td>Pengantioksida</td><td>R</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Namakan kategori bahan tambah P.<span class='en-sub'>Name food additive category P.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan peranan Q (bagi lesitin) dan peranan R (bagi tokoferol) dalam sos salad tersebut.<span class='en-sub'>State role Q (for lecithin) and role R (for tocopherol) in the salad dressing.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Pengusaha ingin menambah rasa manis rendah kalori dan warna kuning menarik tanpa menggunakan gula tebu. Cadangkan satu contoh bahan <strong>perisa (pemanis)</strong> dan satu contoh <strong>pewarna semula jadi</strong> yang sesuai.<span class='en-sub'>The manufacturer wants low-calorie sweetness and an attractive yellow colour without cane sugar. Suggest one suitable <strong>flavouring (sweetener)</strong> and one <strong>natural dye</strong>.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Nyatakan dua kewajaran penggunaan bahan tambah makanan secara terkawal dalam industri makanan moden.<span class='en-sub'>State two justifications for the controlled use of food additives in the modern food industry.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; Jadual 7 menyenaraikan empat jenis ubat moden yang disimpan di sebuah klinik kesihatan: Parasetamol, Kodeina, Antihistamin dan Betametason.<span class='en-sub' style='margin-left:18px;'>Table 7 lists four modern medicines stored at a health clinic: Paracetamol, Codeine, Antihistamine and Betamethasone.</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan kategori ubat moden bagi Betametason.<span class='en-sub'>Name the modern medicine category for Betamethasone.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu kegunaan bagi (i) Antihistamin dan (ii) Betametason.<span class='en-sub'>State one use for (i) Antihistamine and (ii) Betamethasone.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Parasetamol dan kodeina kedua-duanya ialah analgesik. Bandingkan kedua-dua ubat ini daripada segi <strong>kekuatan melegakan sakit</strong>, <strong>kesan sampingan</strong> dan <strong>kawalan preskripsi</strong>.<span class='en-sub'>Paracetamol and codeine are both analgesics. Compare them in terms of <strong>pain-relief strength</strong>, <strong>side effects</strong> and <strong>prescription control</strong>.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Seorang pengguna mendapati krim kosmetik pemutih buatan sendiri yang dibeli secara dalam talian tidak menyenaraikan bahan kandungan. Huraikan dua risiko kesihatan jika krim tersebut mengandungi <strong>betametason valerat</strong> tanpa pengawasan doktor.<span class='en-sub'>A consumer buys a homemade online whitening cream with no ingredient list. Explain two health risks if it illegally contains <strong>betamethasone valerate</strong>.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Nanoteknologi dan Teknologi Hijau semakin meluas digunakan dalam industri moden, termasuk penggunaan nanozarah dalam produk harian serta pengolahan enap cemar kumbahan di loji rawatan air sisa bandar.<span class='en-sub' style='margin-left:18px;'>Nanotechnology and Green Technology are widely applied in modern industries, including nanoparticles in daily products and sewage sludge processing in municipal wastewater plants.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan hubungan unit 1 nanometer (nm) dalam meter (m).<span class='en-sub'>State the unit conversion of 1 nanometre (nm) in metres (m).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa nanozarah menunjukkan kereaktifan dan keberkesanan yang lebih tinggi berbanding zarah bersaiz makro daripada bahan yang sama.<span class='en-sub'>Explain why nanoparticles show higher reactivity and effectiveness than macro-sized particles of the same substance.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan dua aplikasi nanoteknologi dalam bidang (i) semikonduktor/elektronik dan (ii) tekstil.<span class='en-sub'>State two applications of nanotechnology in (i) semiconductors/electronics and (ii) textiles.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Dalam loji rawatan air sisa moden, enap cemar kumbahan dirawat melalui <strong>pencernaan anaerobik</strong>. Nyatakan dua produk yang terhasil dan kegunaan setiap satu.<span class='en-sub'>In modern wastewater plants, sewage sludge undergoes <strong>anaerobic digestion</strong>. State two products formed and one use of each.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah majlis bandar raya sedang mempertimbangkan dua pilihan bagi menguruskan 50 tan enap cemar kumbahan harian:<br/>• Pilihan A: Membuang terus enap cemar ke tapak pelupusan terbuka (kos awal rendah)<br/>• Pilihan B: Membina tangki pencernaan anaerobik untuk menghasilkan biogas dan baja organik (kos awal tinggi)<br/>Nilaikan kedua-dua pilihan dan wajarkan pilihan terbaik daripada aspek kimia dan kelestarian alam sekitar.<span class='en-sub'>A city council considers two options for 50 tonnes/day of sewage sludge: Option A (dumping in open landfill, low initial cost) vs Option B (anaerobic digester producing biogas &amp; fertiliser, high initial cost). Evaluate both and justify the best choice.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Jadual 9 menunjukkan maklumat bagi dua sampel bahan makanan berasaskan lipid, J dan K.<span class='en-sub' style='margin-left:18px;'>Table 9 shows information for two lipid-based food samples, J and K.</span></div><table class="std"><thead><tr><th>Sampel / Sample</th><th>Sumber / Source</th><th>Keadaan pada 25 °C / State at 25 °C</th><th>Peratus Asid Lemak Tak Tepu / % Unsaturated</th></tr></thead><tbody><tr><td>J (Minyak zaitun / Olive oil)</td><td>Tumbuhan / Plant</td><td>Cecair / Liquid</td><td>85%</td></tr><tr><td>K (Lemak lembu / Beef tallow)</td><td>Haiwan / Animal</td><td>Pepejal / Solid</td><td>45%</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan (i) maksud lemak tak tepu dan (ii) jenis ikatan yang dominan dalam rantai hidrokarbon sampel K.<span class='en-sub'>State (i) the meaning of unsaturated fat and (ii) the dominant bond type in sample K&#x27;s hydrocarbon chains.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa sampel J berwujud cecair manakala sampel K berwujud pepejal pada suhu 25 °C.<span class='en-sub'>Explain why sample J is liquid whereas sample K is solid at 25 °C.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan satu ujian kimia ringkas di makmal untuk mengesahkan kehadiran ikatan C=C dalam sampel J.<span class='en-sub'>State one simple laboratory chemical test to confirm the presence of C=C bonds in sample J.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; Rajah 10 menunjukkan anion sabun bertindak ke atas kotoran gris. Seorang murid menguji larutan sabun dan larutan detergen di dalam air yang dicampur sedikit cuka (air berasid).<span class='en-sub' style='margin-left:18px;'>Diagram 10 shows soap anions acting on grease. A student tests soap solution and detergent solution in water mixed with a little vinegar (acidic water).</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b5_soap_action.png" alt="t5_b5_soap_action"/><div class="diagram-cap">Rajah 10: Tindakan pencucian anion bahan pencuci ke atas kotoran gris<br/><em>Diagram 10: Cleansing action of cleansing agent anions on grease</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Namakan bahagian X (ekor hidrokarbon) dan bahagian Y (kepala ionik) bagi anion dalam Rajah 10.<span class='en-sub'>Name part X (hydrocarbon tail) and part Y (ionic head) of the anion in Diagram 10.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan perbezaan keberkesanan sabun dan detergen di dalam air berasid (mengandungi ion H⁺).<span class='en-sub'>Explain the difference in effectiveness between soap and detergent in acidic water (containing H⁺ ions).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan fungsi dua bahan tambah detergen berikut: (i) <strong>Natrium tripolifosfat</strong> dan (ii) <strong>Agen pemutih optik</strong>.<span class='en-sub'>State the function of these two detergent additives: (i) <strong>Sodium tripolyphosphate</strong> and (ii) <strong>Optical brightener</strong>.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa detergen berenzim biologi tidak wajar digunakan dengan air mendidih (100 °C) untuk mencuci kotoran darah.<span class='en-sub'>Explain why biological enzyme detergent should not be used with boiling water (100 °C) to wash blood stains.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; Kesedaran kimia konsumer membantu pengguna memilih makanan yang selamat, menggunakan ubat secara rasional dan mengelakkan produk kosmetik beracun.<span class='en-sub' style='margin-left:18px;'>Consumer chemistry literacy helps consumers choose safe foods, use medicines rationally and avoid toxic cosmetic products.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan tiga kategori utama bahan kosmetik.<span class='en-sub'>State the three main categories of cosmetics.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Bezakan fungsi <strong>pengawet</strong> (cth. sulfur dioksida) daripada <strong>pengantioksida</strong> (cth. asid askorbik) dalam pemprosesan buah-buahan.<span class='en-sub'>Distinguish the function of a <strong>preservative</strong> (e.g. SO₂) from an <strong>antioxidant</strong> (e.g. ascorbic acid) in fruit processing.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tiga jenis bahan antimikrob ialah <strong>antibiotik</strong>, <strong>antiseptik</strong> dan <strong>disinfektan</strong>. Berikan satu contoh dan lokasi penggunaan tepat bagi setiap satu.<span class='en-sub'>Three antimicrobial types are <strong>antibiotics</strong>, <strong>antiseptics</strong> and <strong>disinfectants</strong>. Give one example and exact usage site for each.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Mengapakah pengguna perlu menyemak nombor notifikasi <strong>NOT KKM</strong> sebelum membeli krim pemutih kulit, berbanding terpengaruh dengan iklan hasil segera?<span class='en-sub'>Why should consumers verify the <strong>MOH NOT</strong> notification number before buying whitening creams instead of trusting instant-result ads?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Sebuah tapak pelupusan sampah lama menghasilkan air larut lesap (leachate) berwarna gelap yang mengandungi ion logam berat (Pb²⁺, Cu²⁺), bahan organik terampai dan bakteria berbahaya berhampiran sungai utama.<span class='en-sub' style='margin-left:18px;'>An old landfill generates dark leachate containing heavy metal ions (Pb²⁺, Cu²⁺), suspended organics and harmful bacteria near a main river.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan bagaimana air larut lesap (leachate) terbentuk di tapak pelupusan sampah.<span class='en-sub'>State how landfill leachate is formed at a landfill site.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan tindak balas yang berlaku di <strong>anod</strong> dan <strong>katod</strong> apabila larut lesap tersebut dirawat menggunakan kaedah elektro-penggumpalan dengan elektrod aluminium.<span class='en-sub'>Explain the reactions at the <strong>anode</strong> and <strong>cathode</strong> when the leachate is treated by electrocoagulation using aluminium electrodes.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan dua sifat istimewa <strong>grafen</strong> yang membolehkannya digunakan sebagai membran penapisan air termaju.<span class='en-sub'>State two special properties of <strong>graphene</strong> that enable its use as an advanced water filtration membrane.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Nyatakan dua amalan pengurusan sisa berkonsepkan <strong>5R</strong> yang dapat mengurangkan penghasilan larut lesap dari punca.<span class='en-sub'>State two <strong>5R</strong> waste management practices that reduce leachate generation at the source.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Reka bentuk satu sistem rawatan larut lesap hijau tiga peringkat (Peringkat 1 → Peringkat 2 → Peringkat 3) dengan menggabungkan <strong>elektro-penggumpalan</strong>, <strong>membran grafen</strong> dan <strong>nanozarah perak (Ag)</strong> untuk menghasilkan air bersih yang boleh diguna semula bagi menyiram tanaman taman.<span class='en-sub'>Design a three-stage Green Technology leachate treatment system (Stage 1 → Stage 2 → Stage 3) combining <strong>electrocoagulation</strong>, <strong>graphene membrane</strong> and <strong>silver nanoparticles (Ag)</strong> to produce clean reusable water for park irrigation.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Kimia konsumer merangkumi produk pembersihan (sabun dan detergen), ubat-ubatan serta bahan nanoteknologi yang meningkatkan kualiti hidup manusia.<span class='en-sub' style='margin-left:18px;'>Consumer chemistry covers cleansing agents (soaps &amp; detergents), medicines and nanotechnology products enhancing quality of life.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan dua contoh bahan tambah dalam detergen [PK01: 2m] dan terangkan fungsi setiap satu [KK01: 2m].<span class='en-sub'>State two additives in detergents [2m] and explain each function [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Huraikan langkah-langkah penyediaan sabun di dalam makmal daripada minyak kelapa sawit dan larutan natrium hidroksida pekat (5.0 mol dm⁻³) [6m].<span class='en-sub'>Describe the laboratory preparation of soap from palm oil and concentrated NaOH (5.0 mol dm⁻³) [6m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Bandingkan <strong>sabun</strong> dan <strong>detergen</strong> daripada 5 aspek: bahan mentah, struktur ionik kepala, keberkesanan dalam air liat, keberkesanan dalam air berasid dan sifat keterbiodegradasian [5m].<br/>(ii) Jelaskan penggunaan nanoteknologi dalam 3 bidang: perubatan, pertanian dan tekstil/kosmetik [5m].<span class='en-sub'>(i) Compare <strong>soap</strong> and <strong>detergent</strong> across 5 aspects [5m].<br/>(ii) Explain nanotechnology applications in medicine, agriculture and textiles/cosmetics [5m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Penduduk di sebuah kampung pesisir pantai mendapati pakaian bergris yang dibasuh menggunakan air perigi (air liat mengandungi ion Mg²⁺) kekal kotor apabila menggunakan sabun, tetapi bersih apabila menggunakan detergen. Rancang satu eksperimen makmal untuk membandingkan keberkesanan tindakan pencucian <strong>sabun</strong> dan <strong>detergen</strong> dalam <strong>air liat</strong>.<span class='en-sub' style='margin-left:18px;'>Villagers using hard well water (containing Mg²⁺) find greasy clothes stay dirty with soap but clean well with detergent. Plan a lab experiment to compare the cleansing effectiveness of <strong>soap</strong> and <strong>detergent</strong> in <strong>hard water</strong>.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis eksperimen [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senarai bahan serta radas eksperimen [1m].<span class='en-sub'>State all three variables [3m] and list materials &amp; apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah [6m] beserta jadual pemerhatian jangkaan [2m].<span class='en-sub'>Describe the step-by-step procedure [6m] and expected observation table [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Terangkan secara kimia keputusan dalam Bikar A dan Bikar B berserta persamaan ion pembentukan kekat [4m], dan nyatakan satu langkah berjaga-jaga eksperimen [1m].<span class='en-sub'>Explain chemically the results in A and B with the scum ionic equation [4m], and state one precaution [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Minyak kelapa sawit merupakan komoditi utama Malaysia yang diproses kepada marjerin. Selain itu, pengetahuan tentang bahan tambah makanan dan ubat-ubatan moden amat penting bagi kesejahteraan pengguna.<span class='en-sub' style='margin-left:18px;'>Palm oil is a key Malaysian commodity processed into margarine. Knowledge of food additives and modern medicines is equally vital for consumer wellbeing.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan satu contoh minyak tumbuhan dan satu contoh lemak haiwan [PK01: 2m], kemudian terangkan dua perbezaan sifat antara minyak dengan lemak [KK01: 2m].<span class='en-sub'>State one plant oil and one animal fat [2m], then explain two differences between oils and fats [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Huraikan proses penukaran minyak kelapa sawit kepada marjerin di industri, merangkumi nama proses, keadaan tindak balas, perubahan ikatan kimia, sebab takat lebur meningkat dan satu kesan pengambilan lemak tepu berlebihan terhadap kesihatan [6m].<span class='en-sub'>Describe the industrial conversion of palm oil into margarine, covering process name, conditions, chemical bond change, why melting point rises and one health effect of excessive saturated fat intake [6m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Sebungkus mi segera berserta sos mayonis mengandungi lima jenis bahan tambah makanan: <strong>Pengawet, Pengantioksida, Perisa, Pengemulsi dan Pemekat</strong>. Berikan satu contoh kimia yang tepat serta fungsi bagi setiap jenis [5m].<br/>(ii) Bandingkan fungsi dan langkah berjaga-jaga penting bagi tiga jenis ubat moden: <strong>Analgesik (aspirin vs parasetamol)</strong>, <strong>Antibiotik (penisilin)</strong> dan <strong>Ubat psikotik (haloperidol/klozapin)</strong> [5m].<span class='en-sub'>(i) An instant noodle &amp; mayo pack contains five food additive types: <strong>Preservative, Antioxidant, Flavouring, Emulsifier and Thickener</strong>. Give one accurate example and function for each [5m].<br/>(ii) Compare the functions and key precautions of three modern medicines: <strong>Analgesics (aspirin vs paracetamol)</strong>, <strong>Antibiotics (penicillin)</strong> and <strong>Psychotic medicines (haloperidol/clozapine)</strong> [5m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Kelab Kimia sekolah anda ingin menghasilkan sabun mesra alam daripada minyak kelapa sawit terpakai yang telah ditapis melalui tindak balas saponifikasi, serta mengesahkan sifat pencucian sabun yang terhasil di dalam air suling berbanding air liat (larutan kalsium klorida, CaCl₂). Rancang eksperimen makmal tersebut dengan lengkap.<span class='en-sub' style='margin-left:18px;'>Your school Chemistry Club plans to prepare eco-friendly soap from filtered palm oil via saponification and verify its cleansing properties in distilled water versus hard water (calcium chloride, CaCl₂ solution). Plan the complete laboratory experiment.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud saponifikasi [PK01: 1m], tulis persamaan perkataan bagi penyediaan sabun ini dan terangkan fungsi penambahan serbuk natrium klorida (NaCl) [KK01: 2m].<span class='en-sub'>State the meaning of saponification [1m], write the word equation for this soap preparation and explain the role of adding solid NaCl [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Senaraikan bahan dan radas yang diperlukan bagi penyediaan dan pengujian sabun [2m], serta nyatakan dua langkah keselamatan makmal semasa menjalankan tindak balas ini [2m].<span class='en-sub'>List the materials and apparatus needed for preparing and testing the soap [2m], and state two lab safety precautions [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Reka bentuk prosedur eksperimen langkah demi langkah untuk: (i) menyediakan pepejal sabun bersih daripada minyak sawit [6m], dan (ii) menguji sifat sabun dalam air suling dan larutan CaCl₂ berserta pemerhatian jangkaan [2m].<span class='en-sub'>Design the step-by-step lab procedure to: (i) prepare pure solid soap from palm oil [6m], and (ii) test the soap in distilled water and CaCl₂ solution with expected observations [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Terangkan tindakan pencucian sabun yang terhasil pada kain berminyak dalam air suling [4m], dan tulis persamaan ion bagi menjelaskan pembentukan mendakan putih dalam ujian larutan CaCl₂ [1m].<span class='en-sub'>Explain the cleansing action of the prepared soap on oily cloth in distilled water [4m], and write the ionic equation explaining the white precipitate formed in CaCl₂ [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Kemajuan kimia industri kini menekankan bahan termaju berasaskan nanoteknologi seperti grafen, penghasilan detergen yang terbiodegradasi serta pengurusan sisa kumbahan berteraskan Teknologi Hijau.<span class='en-sub' style='margin-left:18px;'>Modern industrial chemistry emphasises advanced nanomaterials like graphene, biodegradable detergents and Green Technology sewage management.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan dua contoh bahan nano yang digunakan dalam industri [PK01: 2m], dan terangkan mengapa bahan pada skala nano (1–100 nm) mempunyai sifat unggul berbanding bahan bersaiz pukal [KK01: 2m].<span class='en-sub'>State two examples of nanomaterials used in industry [2m], and explain why nanoscale materials (1–100 nm) have superior properties over bulk materials [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Huraikan dua peringkat penghasilan detergen natrium alkil sulfat daripada alkohol rantai panjang petroleum [4m], dan terangkan mengapa pengilang kini beralih kepada detergen berantai hidrokarbon LURUS berbanding rantai BERCABANG [2m].<span class='en-sub'>Describe the two stages of manufacturing sodium alkyl sulphate detergent from a long-chain petroleum alcohol [4m], and explain why manufacturers now prefer STRAIGHT-chain over BRANCHED-chain detergents [2m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Analisis struktur kimia <strong>grafen</strong> (susunan atom, ikatan dan elektron) serta hubungkaitkan sifatnya dengan <strong>tiga aplikasi industri moden</strong> [6m].<br/>(ii) Jelaskan bagaimana <strong>pencernaan anaerobik</strong> menguruskan enap cemar kumbahan secara Teknologi Hijau, termasuk dua hasil utamanya dan dua impak positif terhadap alam sekitar [4m].<span class='en-sub'>(i) Analyse the chemical structure of <strong>graphene</strong> (atomic arrangement, bonding &amp; electrons) and link its properties to <strong>three modern industrial applications</strong> [6m].<br/>(ii) Explain how <strong>anaerobic digestion</strong> manages sewage sludge sustainably, including its two main products and two positive environmental impacts [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Penguatkuasa farmasi menganalisis tiga produk krim wajah (X, Y dan Z) yang dijual di pasaran:<br/>• Produk X (Tiada NOT KKM): Mengandungi merkuri dan hidrokuinon<br/>• Produk Y (Tiada NOT KKM): Mengandungi betametason valerat dan tretinoin<br/>• Produk Z (Ada NOT KKM): Mengandungi nanozarah ZnO, gliserin, Vitamin E dan ekstrak lidah buaya<br/>Pada masa sama, sebuah kilang kosmetik berlesen ingin membina sistem Teknologi Hijau untuk merawat air sisa berwarna yang mengandungi ion Cu²⁺ dan pewarna sintetik.<span class='en-sub' style='margin-left:18px;'>Pharmacy regulators analyse three facial creams (X, Y, Z): X (No NOT: mercury &amp; hydroquinone); Y (No NOT: betamethasone valerate &amp; tretinoin); Z (MOH NOT: nano-ZnO, glycerin, Vit E, aloe vera). Meanwhile, a licensed cosmetic factory plans a Green Technology system to treat coloured wastewater containing Cu²⁺ and synthetic dyes.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan kategori kosmetik bagi krim pelindung suria dan pelembap [PK01: 1m], serta terangkan dua kelebihan kosmetik komersial berdaftar KKM berbanding kosmetik buatan sendiri tanpa kawalan [KK01: 2m].<span class='en-sub'>State the cosmetic category for sunscreen and moisturiser [1m], and explain two advantages of MOH-notified commercial cosmetics over unregulated homemade cosmetics [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Seorang mangsa kesan sampingan krim haram mengalami jangkitan bakteria kulit, ruam alergi gatal dan demam. Cadangkan satu ubat moden yang tepat bagi setiap satu daripada tiga gejala tersebut [3m] serta nyatakan satu peraturan penting pengambilan ubat jangkitan bakteria itu [1m].<span class='en-sub'>A victim of illegal creams develops a bacterial skin infection, itchy allergic rash and fever. Recommend one accurate modern medicine for each symptom [3m] and state one crucial rule for taking the bacterial infection medicine [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Analisis bahan kimia terlarang dalam <strong>Produk X</strong> dan <strong>Produk Y</strong>, serta terangkan kesan kesihatan khusus bagi keempat-empat bahan terlarang tersebut [5m].<span class='en-sub'>Analyse the banned chemicals in <strong>Product X</strong> and <strong>Product Y</strong>, and explain the specific health hazards of all four banned substances [5m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> (i) Nilaikan <strong>Produk Z</strong> berbanding Produk X dan Y serta berikan tiga justifikasi saintifik mengapa Produk Z selamat dan berkesan untuk kegunaan harian [KK04: 4m].<br/>(ii) Reka bentuk satu sistem rawatan air sisa kilang kosmetik dua peringkat menggabungkan <strong>elektro-penggumpalan</strong> dan <strong>penapisan membran grafen</strong> bagi menyingkirkan ion Cu²⁺ dan pewarna sintetik sebelum air dilepaskan ke sungai [KK05: 4m].<span class='en-sub'>(i) Evaluate <strong>Product Z</strong> versus Products X and Y and give three scientific justifications why Product Z is safe and effective for daily use [4m].<br/>(ii) Design a two-stage cosmetic factory wastewater treatment system combining <strong>electrocoagulation</strong> and <strong>graphene membrane filtration</strong> to remove Cu²⁺ and synthetic dyes before river discharge [4m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>

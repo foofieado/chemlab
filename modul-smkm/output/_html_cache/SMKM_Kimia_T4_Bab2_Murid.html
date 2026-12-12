@@ -1,0 +1,1068 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T4 BAB 2 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 4 &bull; BAB 2: JIRIM DAN STRUKTUR ATOM</div>
+      <div class="ch-en">Form 4 &bull; Chapter 2: Matter and Atomic Structure</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 2.1 Konsep Asas Jirim &bull; 2.2 Perkembangan Model Atom &bull; 2.3 Struktur Atom &bull; 2.4 Isotop dan Penggunaannya</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_heating_curve.png" alt="t4_b2_heating_curve"/><div class="diagram-cap">Rajah 0.1: Lengkung pemanasan naftalena menunjukkan suhu malar pada takat lebur (B ke C)<br/><em>Diagram 0.1: Heating curve of naphthalene showing constant temperature at melting point (B to C)</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>Tiga Jenis Zarah Jirim</strong><span class='en-sub'>Three Types of Matter Particles</span></td><td><strong>Atom</strong> (semua logam seperti Cu, Mg, Fe &amp; gas adi He, Ne, Ar), <strong>Molekul</strong> (unsur/sebatian bukan logam kovalen: O₂, H₂O, CO₂, naftalena C₁₀H₈), <strong>Ion</strong> (sebatian ion logam + bukan logam: NaCl, MgO, CuSO₄).<span class='en-sub'><strong>Atoms</strong> (all metals like Cu, Mg, Fe &amp; noble gases He, Ne, Ar), <strong>Molecules</strong> (non-metal covalent elements/compounds: O₂, H₂O, CO₂, naphthalene C₁₀H₈), <strong>Ions</strong> (metal + non-metal ionic compounds: NaCl, MgO, CuSO₄).</span></td></tr>
+<tr><td><strong>Takat Lebur &amp; Takat Beku</strong><span class='en-sub'>Melting Point &amp; Freezing Point</span></td><td><strong>Takat lebur:</strong> Suhu tetap apabila pepejal bertukar menjadi cecair pada tekanan tertentu. <strong>Suhu kekal malar semasa peleburan</strong> kerana tenaga haba yang diserap digunakan untuk <strong>mengatasi daya tarikan antara zarah</strong>.<span class='en-sub'><strong>Melting point:</strong> Constant temperature at which a solid turns into a liquid at a particular pressure. <strong>Temperature stays constant during melting</strong> because heat absorbed is used to <strong>overcome forces of attraction between particles</strong>.</span></td></tr>
+<tr><td><strong>Suhu Malar Semasa Pembekuan</strong><span class='en-sub'>Constant Temperature During Freezing</span></td><td><strong>Tenaga haba yang hilang ke persekitaran diimbangi dengan tepat oleh tenaga haba yang dibebaskan</strong> apabila zarah-zarah menarik antara satu sama lain untuk membentuk pepejal.<span class='en-sub'><strong>Heat energy lost to the surroundings is exactly balanced by the heat energy released</strong> as particles attract each other to form a solid.</span></td></tr>
+<tr><td><strong>Zarah Subatom &amp; Perwakilan Piawai</strong><span class='en-sub'>Subatomic Particles &amp; Standard Representation</span></td><td><strong>Proton (+1, jisim relatif 1)</strong> &amp; <strong>Neutron (0, jisim 1)</strong> di dalam nukleus; <strong>Elektron (−1, jisim 1/1840)</strong> mengelilingi nukleus. Perwakilan piawai ᴬ_Z X: <strong>Z = Nombor proton</strong> (bil. proton), <strong>A = Nombor nukleon</strong> (bil. proton + bil. neutron).<span class='en-sub'><strong>Proton (+1, rel. mass 1)</strong> &amp; <strong>Neutron (0, mass 1)</strong> in nucleus; <strong>Electron (−1, mass 1/1840)</strong> orbiting nucleus. Standard representation ᴬ_Z X: <strong>Z = Proton number</strong>, <strong>A = Nucleon number</strong> (protons + neutrons).</span></td></tr>
+<tr><td><strong>Isotop &amp; Sifat Kimia/Fizik</strong><span class='en-sub'>Isotopes &amp; Chemical/Physical Properties</span></td><td><strong>Isotop:</strong> Atom-atom daripada <strong>unsur yang sama</strong> dengan <strong>bilangan proton yang sama</strong> tetapi <strong>bilangan neutron yang berbeza</strong>. Mempunyai <strong>sifat kimia sama</strong> (bil. elektron valens sama) tetapi <strong>sifat fizik berbeza</strong> (jisim/ketumpatan/takat didih berbeza).<span class='en-sub'><strong>Isotopes:</strong> Atoms of the <strong>same element</strong> with the <strong>same number of protons</strong> but <strong>different numbers of neutrons</strong>. <strong>Same chemical properties</strong> (same valence electrons), <strong>different physical properties</strong> (different mass/density/boiling point).</span></td></tr>
+<tr><td><strong>Kegunaan Isotop (KSSM Wajib)</strong><span class='en-sub'>Uses of Isotopes (KSSM Core)</span></td><td><strong>Kobalt-60</strong> (radioterapi bunuh sel kanser / steril alat), <strong>Iodin-131</strong> (rawat tiroid), <strong>Karbon-14</strong> (pentarikhan fosil/artifak), <strong>Fosforus-32</strong> (kaji kadar penyerapan baja), <strong>Natrium-24</strong> (kesan kebocoran paip bawah tanah), <strong>Uranium-235</strong> (jana kuasa nuklear).<span class='en-sub'><strong>Cobalt-60</strong> (radiotherapy to kill cancer cells / sterilisation), <strong>Iodine-131</strong> (treat thyroid), <strong>Carbon-14</strong> (dating fossils/artefacts), <strong>Phosphorus-32</strong> (study fertiliser absorption), <strong>Sodium-24</strong> (detect underground pipe leaks), <strong>Uranium-235</strong> (nuclear power).</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; Nombor nukleon (A) = Bilangan proton (Z) + Bilangan neutron (n)   ⇒   n = A − Z <span class='en-inline'>/ Nucleon number (A) = Number of protons (Z) + Number of neutrons (n)   ⇒   n = A − Z</span></div>
+<div style='margin-top:3px;'>&bull; Bagi atom neutral: Bilangan elektron = Bilangan proton (Z). Kapasiti petala (Z = 1–20): 2 . 8 . 8 . 2 <span class='en-inline'>/ For a neutral atom: Number of electrons = Number of protons (Z). Shell capacity (Z = 1–20): 2 . 8 . 8 . 2</span></div>
+<div style='margin-top:3px;'>&bull; Jisim Atom Relatif (JAR) = Σ (% Kelimpahan × Jisim isotop) / 100 <span class='en-inline'>/ Relative Atomic Mass (RAM) = Σ (% Natural abundance × Isotopic mass) / 100</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Keadaan Jirim &amp; Zarah)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (States of Matter &amp; Particles)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Naftalena (C₁₀H₈) terdiri daripada zarah ( atom / molekul / ion ), manakala natrium klorida (NaCl) terdiri daripada zarah ( atom / molekul / ion ).<span class='en-sub'>Naphthalene (C₁₀H₈) consists of ( atoms / molecules / ions ), whereas sodium chloride (NaCl) consists of ( atoms / molecules / ions ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Apabila suhu suatu bahan berada DI BAWAH takat leburnya, keadaan fizik bahan tersebut ialah ( pepejal / cecair / gas ).<span class='en-sub'>When the temperature of a substance is BELOW its melting point, its physical state is ( solid / liquid / gas ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Proses perubahan langsung pepejal iodin kepada wap iodin tanpa melalui keadaan cecair dinamakan ( peleburan / pemejalwapan / pemendapan ).<span class='en-sub'>The direct change of solid iodine to iodine vapour without passing through liquid state is called ( melting / sublimation / deposition ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Dalam eksperimen menentukan takat lebur naftalena, kukus air digunakan supaya pemanasan berlaku secara ( sekata / sangat pantas ).<span class='en-sub'>In determining the melting point of naphthalene, a water bath is used so heating occurs ( evenly / very rapidly ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Isotop Karbon-12 dan Karbon-14 mempunyai sifat kimia yang ( sama / berbeza ) kerana mempunyai bilangan elektron valens yang ( sama / berbeza ).<span class='en-sub'>Carbon-12 and Carbon-14 isotopes have the ( same / different ) chemical properties because they have the ( same / different ) number of valence electrons.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Zarah Subatom &amp; Susunan Elektron (Gaya PCSK)</strong><span class='en-sub'>Drill 2: Subatomic Particles &amp; Electron Arrangement Table (PCSK Style)</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut bagi atom neutral P, Q, R dan S.<span class='en-sub'>Complete the following table for neutral atoms P, Q, R and S.</span></div>
+<table class="std"><thead><tr><th>Atom</th><th>Nombor Proton (Z)</th><th>Nombor Nukleon (A)</th><th>Bil. Neutron (A−Z)</th><th>Susunan Elektron</th><th>Bil. Elektron Valens</th></tr></thead><tbody>
+<tr><td style='height:26px;'>P (⁶₁₂C)</td><td style='height:26px;'>6</td><td style='height:26px;'>12</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Q (⁶₁₄C)</td><td style='height:26px;'>6</td><td style='height:26px;'>14</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>R (¹²₂₄Mg)</td><td style='height:26px;'>12</td><td style='height:26px;'>24</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>S (¹⁷₃₅Cl)</td><td style='height:26px;'>17</td><td style='height:26px;'>35</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Meramal Keadaan Jirim daripada Takat Lebur &amp; Takat Didih</strong><span class='en-sub'>Drill 3: Predicting Physical State from Melting &amp; Boiling Points</span>
+<div style='margin:3px 0 5px;'>Diberi Naftalena (TL = 80 °C, TD = 218 °C) dan Argon (TL = −101 °C, TD = −35 °C). Nyatakan keadaan fizik bahan pada suhu berikut:<span class='en-sub'>Given Naphthalene (MP = 80 °C, BP = 218 °C) and Argon (MP = −101 °C, BP = −35 °C). State the physical state at the following temperatures:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Naftalena pada 25 °C dan pada 100 °C:<span class='en-sub'>Naphthalene at 25 °C and at 100 °C:</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Argon pada −150 °C dan pada 25 °C:<span class='en-sub'>Argon at −150 °C and at 25 °C:</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Hitung jisim atom relatif (JAR) klorin jika kelimpahan Cl-35 ialah 75% dan Cl-37 ialah 25%:<span class='en-sub'>Calculate the RAM of chlorine if Cl-35 is 75% and Cl-37 is 25%:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Lukisan Struktur Atom vs Susunan Elektron</strong><span class='en-sub'>Drill 4: Drawing Atomic Structure vs Electron Arrangement</span>
+<div style='margin:3px 0 5px;'>Lukiskan struktur atom bagi Natrium (¹¹₂₃Na — tulis 11p, 12n dalam nukleus) dan susunan elektron bagi Ion Mg²⁺ (Z = 12).<span class='en-sub'>Draw the atomic structure of Sodium (¹¹₂₃Na — write 11p, 12n inside nucleus) and the electron arrangement of Mg²⁺ ion (Z = 12).</span></div>
+<div class='draw-box'><strong>Kotak A: Struktur atom Natrium (²³₁₁Na) — nukleus 11p, 12n + 3 petala (2.8.1)</strong> / <em>Box A: Atomic structure of Sodium (²³₁₁Na) — nucleus 11p, 12n + 3 shells (2.8.1)</em></div>
+<div class='draw-box'><strong>Kotak B: Susunan elektron Ion Mg²⁺ — simbol Mg di tengah, 2 petala (2.8), kurungan [ ]²⁺</strong> / <em>Box B: Electron arrangement of Mg²⁺ ion — Mg symbol, 2 shells (2.8), brackets [ ]²⁺</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Model Atom &amp; Zarah Subatom)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (Atomic Models &amp; Subatomic Particles)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Zarah subatom yang bercas negatif dan bergerak mengelilingi nukleus ditemui oleh ( John Dalton / J.J. Thomson / James Chadwick ).<span class='en-sub'>The negatively charged subatomic particle orbiting the nucleus was discovered by ( John Dalton / J.J. Thomson / James Chadwick ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Eksperimen kerajang emas oleh ( Ernest Rutherford / Niels Bohr ) membuktikan kewujudan nukleus bercas positif di pusat atom.<span class='en-sub'>The gold foil experiment by ( Ernest Rutherford / Niels Bohr ) proved the existence of a positively charged nucleus at the centre of an atom.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Jisim relatif bagi satu elektron ialah ( 1 / 1/1840 ), manakala cas relatif bagi satu neutron ialah ( +1 / 0 / −1 ).<span class='en-sub'>The relative mass of an electron is ( 1 / 1/1840 ), whereas the relative charge of a neutron is ( +1 / 0 / −1 ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Niels Bohr mencadangkan bahawa elektron bergerak dalam ( petala tertentu / garisan rawak ) mengelilingi nukleus.<span class='en-sub'>Niels Bohr proposed that electrons move in ( specific shells / random paths ) around the nucleus.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Suatu atom bersifat neutral secara elektrik kerana bilangan proton adalah ( sama / lebih besar ) daripada bilangan elektron.<span class='en-sub'>An atom is electrically neutral because the number of protons is ( equal to / greater than ) the number of electrons.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Perbandingan Atom Neutral dan Ion</strong><span class='en-sub'>Drill 6: Comparison Table of Neutral Atoms and Ions</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut bagi atom neutral dan ion yang terbentuk daripadanya.<span class='en-sub'>Complete the following table for neutral atoms and the ions formed from them.</span></div>
+<table class="std"><thead><tr><th>Zarah / Particle</th><th>Bil. Proton (p)</th><th>Bil. Neutron (n)</th><th>Bil. Elektron (e)</th><th>Susunan Elektron</th><th>Cas / Charge</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Atom O (¹⁶₈O)</td><td style='height:26px;'>8</td><td style='height:26px;'>8</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'>0</td></tr>
+<tr><td style='height:26px;'>Ion O²⁻</td><td style='height:26px;'>8</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'>2−</td></tr>
+<tr><td style='height:26px;'>Atom Al (²⁷₁₃Al)</td><td style='height:26px;'>13</td><td style='height:26px;'></td><td style='height:26px;'>13</td><td style='height:26px;'></td><td style='height:26px;'>0</td></tr>
+<tr><td style='height:26px;'>Ion Al³⁺</td><td style='height:26px;'></td><td style='height:26px;'>14</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'>3+</td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Kegunaan Isotop &amp; Pengiraan Jisim Atom Relatif (JAR)</strong><span class='en-sub'>Drill 7: Uses of Isotopes &amp; Relative Atomic Mass (RAM) Calculation</span>
+<div style='margin:3px 0 5px;'>Jawab soalan berikut dengan ringkas dan tepat.<span class='en-sub'>Answer the following questions concisely and accurately.</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Nyatakan satu kegunaan bagi setiap isotop berikut: (i) Iodin-131   (ii) Fosforus-32<span class='en-sub'>State one use for each of the following isotopes: (i) Iodine-131   (ii) Phosphorus-32</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Nyatakan isotop radioaktif yang digunakan untuk mengesan kebocoran paip bawah tanah:<span class='en-sub'>State the radioactive isotope used to detect underground pipe leaks:</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Hitung jisim atom relatif (JAR) neon jika sampel semula jadi mengandungi 90% ²⁰Ne dan 10% ²²Ne:<span class='en-sub'>Calculate the RAM of neon if a natural sample contains 90% ²⁰Ne and 10% ²²Ne:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lukisan Struktur Atom Fluorin &amp; Susunan Elektron Ion Oksida</strong><span class='en-sub'>Drill 8: Drawing Atomic Structure of Fluorine &amp; Electron Arrangement of Oxide Ion</span>
+<div style='margin:3px 0 5px;'>Lukiskan struktur atom bagi Fluorin (¹⁹₉F) dan susunan elektron bagi Ion Oksida, O²⁻ (Z = 8).<span class='en-sub'>Draw the atomic structure of Fluorine (¹⁹₉F) and the electron arrangement of Oxide ion, O²⁻ (Z = 8).</span></div>
+<div class='draw-box'><strong>Kotak A: Struktur atom Fluorin (¹⁹₉F) — nukleus 9p, 10n + 2 petala (2.7)</strong> / <em>Box A: Atomic structure of Fluorine (¹⁹₉F) — nucleus 9p, 10n + 2 shells (2.7)</em></div>
+<div class='draw-box'><strong>Kotak B: Susunan elektron Ion O²⁻ — simbol O di tengah, 2 petala (2.8), kurungan [ ]²⁻</strong> / <em>Box B: Electron arrangement of O²⁻ ion — O symbol at centre, 2 shells (2.8), brackets [ ]²⁻</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (Perubahan Keadaan &amp; Lengkung Penyejukan)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (Changes of State &amp; Cooling Curve)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Proses perubahan wap air secara langsung kepada hablur ais tanpa melalui keadaan cecair ialah ( pemejalwapan / pemendapan / kondensasi ).<span class='en-sub'>The direct change of water vapour into ice crystals without passing through liquid state is ( sublimation / deposition / condensation ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Semasa cecair membeku pada takat bekunya, tenaga haba ( diserap daripada / dibebaskan ke ) persekitaran.<span class='en-sub'>When a liquid freezes at its freezing point, heat energy is ( absorbed from / released to ) the surroundings.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Kegagalan mengacau cecair asetamida semasa penyejukan boleh menyebabkan fenomena ( penyejukan lampau / pendidihan lampau ).<span class='en-sub'>Failure to stir liquid acetamide during cooling may cause the phenomenon of ( supercooling / superheating ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Apabila suhu sesuatu gas dinaikkan, tenaga kinetik zarah-zarah gas akan ( meningkat / berkurang / kekal malar ).<span class='en-sub'>When the temperature of a gas is increased, the kinetic energy of the gas particles will ( increase / decrease / remain constant ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Kehadiran sedikit bendasing di dalam sampel naftalena akan menyebabkan takat leburnya menjadi lebih ( rendah / tinggi ) daripada 80 °C.<span class='en-sub'>The presence of a small impurity in a naphthalene sample causes its melting point to be ( lower / higher ) than 80 °C.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual Penentuan Keadaan Fizik &amp; Jenis Zarah Bahan</strong><span class='en-sub'>Drill 10: Determining Physical State &amp; Particle Type of Substances Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut berdasarkan takat lebur (TL) dan takat didih (TD) setiap bahan.<span class='en-sub'>Complete the following table based on the melting point (MP) and boiling point (BP) of each substance.</span></div>
+<table class="std"><thead><tr><th>Bahan / Substance</th><th>TL / MP (°C)</th><th>TD / BP (°C)</th><th>Keadaan pada 25 °C</th><th>Keadaan pada 100 °C</th><th>Jenis Zarah</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Etanol / Ethanol, C₂H₅OH</td><td style='height:26px;'>−114</td><td style='height:26px;'>78</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Ferum / Iron, Fe</td><td style='height:26px;'>1538</td><td style='height:26px;'>2862</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Bromin / Bromine, Br₂</td><td style='height:26px;'>−7</td><td style='height:26px;'>59</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kalium klorida / KCl</td><td style='height:26px;'>770</td><td style='height:26px;'>1420</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Perwakilan Piawai, Mengenal Pasti Isotop &amp; Pengiraan JAR</strong><span class='en-sub'>Drill 11: Standard Representation, Identifying Isotopes &amp; RAM Calculation</span>
+<div style='margin:3px 0 5px;'>Selesaikan soalan-soalan berikut dengan menunjukkan jalan kerja yang jelas.<span class='en-sub'>Solve the following questions showing clear working.</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Atom Q mempunyai 15 proton dan 16 neutron. Tuliskan perwakilan piawai ᴬ_Z Q dan susunan elektronnya:<span class='en-sub'>Atom Q has 15 protons and 16 neutrons. Write its standard representation ᴬ_Z Q and electron arrangement:</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Diberi empat atom: ³⁵₁₇W, ³⁹₁₉X, ³⁷₁₇Y dan ⁴⁰₁₈Z. Kenal pasti pasangan isotop dan berikan satu sebab:<span class='en-sub'>Given four atoms: ³⁵₁₇W, ³⁹₁₉X, ³⁷₁₇Y and ⁴⁰₁₈Z. Identify the pair of isotopes and give one reason:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Galium terdiri daripada 60% ⁶⁹Ga dan 40% ⁷¹Ga. Hitungkan jisim atom relatif (JAR) galium:<span class='en-sub'>Gallium consists of 60% ⁶⁹Ga and 40% ⁷¹Ga. Calculate the relative atomic mass (RAM) of gallium:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lukisan Struktur Atom Kalsium &amp; Susunan Elektron Ion Aluminium</strong><span class='en-sub'>Drill 12: Drawing Atomic Structure of Calcium &amp; Electron Arrangement of Aluminium Ion</span>
+<div style='margin:3px 0 5px;'>Lukiskan struktur atom bagi Kalsium (⁴⁰₂₀Ca) dan susunan elektron bagi Ion Aluminium, Al³⁺ (Z = 13).<span class='en-sub'>Draw the atomic structure of Calcium (⁴⁰₂₀Ca) and the electron arrangement of Aluminium ion, Al³⁺ (Z = 13).</span></div>
+<div class='draw-box'><strong>Kotak A: Struktur atom Kalsium (⁴⁰₂₀Ca) — nukleus 20p, 20n + 4 petala (2.8.8.2)</strong> / <em>Box A: Atomic structure of Calcium (⁴⁰₂₀Ca) — nucleus 20p, 20n + 4 shells (2.8.8.2)</em></div>
+<div class='draw-box'><strong>Kotak B: Susunan elektron Ion Al³⁺ — simbol Al di tengah, 2 petala (2.8), kurungan [ ]³⁺</strong> / <em>Box B: Electron arrangement of Al³⁺ ion — Al symbol at centre, 2 shells (2.8), brackets [ ]³⁺</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah terdiri daripada zarah molekul?<span class='en-sub'>Which of the following substances consists of molecules?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kuprum<span class='en-sub'>Copper</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Naftalena<span class='en-sub'>Naphthalene</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Magnesium oksida<span class='en-sub'>Magnesium oxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gas argon<span class='en-sub'>Argon gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Apakah nama proses perubahan keadaan jirim secara langsung daripada pepejal kepada gas apabila ubat gegat dibiarkan terdedah di dalam almari?<span class='en-sub'>What is the name of the direct change of state from solid to gas when mothballs are left exposed in a cupboard?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pemejalwapan<span class='en-sub'>Sublimation</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pendidihan<span class='en-sub'>Boiling</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kondensasi<span class='en-sub'>Condensation</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pemendapan<span class='en-sub'>Deposition</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Siapakah ahli sains yang menemui neutron, iaitu zarah neutral di dalam nukleus atom?<span class='en-sub'>Which scientist discovered the neutron, the neutral particle inside the atomic nucleus?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>J.J. Thomson</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ernest Rutherford</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>James Chadwick</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Niels Bohr</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan nombor nukleon bagi suatu atom?<span class='en-sub'>What is meant by the nucleon number of an atom?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bilangan elektron di dalam petala terluar<span class='en-sub'>Number of electrons in the outermost shell</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bilangan proton di dalam nukleus atom<span class='en-sub'>Number of protons in the nucleus of an atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Jumlah bilangan proton dan elektron di dalam atom<span class='en-sub'>Total number of protons and electrons in an atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jumlah bilangan proton dan neutron di dalam nukleus atom<span class='en-sub'>Total number of protons and neutrons in the nucleus of an atom</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Pernyataan manakah yang paling tepat mendefinisikan isotop?<span class='en-sub'>Which statement most accurately defines isotopes?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Atom unsur berbeza yang mempunyai nombor nukleon yang sama<span class='en-sub'>Atoms of different elements with the same nucleon number</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atom unsur yang sama dengan bilangan proton yang sama tetapi bilangan neutron yang berbeza<span class='en-sub'>Atoms of the same element with the same number of protons but different numbers of neutrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Atom unsur yang sama dengan bilangan neutron sama tetapi bilangan elektron berbeza<span class='en-sub'>Atoms of the same element with the same number of neutrons but different electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Molekul yang mempunyai formula empirik sama tetapi formula molekul berbeza<span class='en-sub'>Molecules with the same empirical formula but different molecular formulae</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Isotop manakah yang digunakan dalam bidang perubatan untuk membunuh sel kanser melalui radioterapi?<span class='en-sub'>Which isotope is used in medicine to destroy cancer cells through radiotherapy?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kobalt-60<span class='en-sub'>Cobalt-60</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Karbon-14<span class='en-sub'>Carbon-14</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Natrium-24<span class='en-sub'>Sodium-24</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Fosforus-32<span class='en-sub'>Phosphorus-32</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Antara zarah subatom berikut, yang manakah berada di dalam nukleus suatu atom?<span class='en-sub'>Which of the following subatomic particles are located inside the nucleus of an atom?</span></div>
+<div class="k1-stmts">
+<div>I   Proton<span class='en-sub' style='margin-left:18px;'>I   Proton</span></div>
+<div>II  Neutron<span class='en-sub' style='margin-left:18px;'>II  Neutron</span></div>
+<div>III Elektron<span class='en-sub' style='margin-left:18px;'>III Electron</span></div>
+<div>IV  Ion<span class='en-sub' style='margin-left:18px;'>IV  Ion</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Nombor proton bagi atom kalsium ialah 20. Apakah susunan elektron bagi atom kalsium?<span class='en-sub'>The proton number of a calcium atom is 20. What is the electron arrangement of a calcium atom?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>2.8.10</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2.8.6.4</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2.6.8.4</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>2.8.8.2</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Rajah 9 menunjukkan lengkung pemanasan naftalena. Mengapakah suhu kekal malar dari B ke C walaupun pemanasan diteruskan?<span class='en-sub'>Diagram 9 shows the heating curve of naphthalene. Why does the temperature remain constant from B to C even though heating continues?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_heating_curve.png" alt="t4_b2_heating_curve"/><div class="diagram-cap">Rajah 9: Lengkung pemanasan naftalena<br/><em>Diagram 9: Heating curve of naphthalene</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tenaga haba yang diserap digunakan untuk mengatasi daya tarikan antara molekul naftalena<span class='en-sub'>Heat energy absorbed is used to overcome the forces of attraction between naphthalene molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tenaga haba diserap untuk memutuskan ikatan kovalen di dalam molekul naftalena<span class='en-sub'>Heat energy is absorbed to break covalent bonds inside naphthalene molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tiada tenaga haba diserap oleh naftalena dari B ke C<span class='en-sub'>No heat energy is absorbed by naphthalene from B to C</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tenaga kinetik zarah berkurang untuk menyejukkan naftalena<span class='en-sub'>Kinetic energy of particles decreases to cool naphthalene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Mengapakah cecair naftalena perlu dikacau secara berterusan semasa eksperimen menentukan takat bekunya?<span class='en-sub'>Why must liquid naphthalene be stirred continuously during the experiment to determine its freezing point?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk menaikkan takat beku naftalena<span class='en-sub'>To increase the freezing point of naphthalene</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk memastikan penyejukan sekata dan mengelakkan penyejukan lampau<span class='en-sub'>To ensure uniform cooling and prevent supercooling</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk membenarkan udara larut ke dalam naftalena<span class='en-sub'>To allow air to dissolve into naphthalene</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk mempercepatkan pemejalwapan naftalena<span class='en-sub'>To speed up the sublimation of naphthalene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Rajah 11 menunjukkan susunan zarah bagi tiga keadaan jirim. Apabila suatu bahan bertukar daripada keadaan pepejal kepada gas, apakah perubahan yang berlaku pada susunan zarah dan tenaga kinetiknya?<span class='en-sub'>Diagram 11 shows the particle arrangement in three states of matter. When a substance changes from solid to gas, what happens to its particle arrangement and kinetic energy?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_states_particles.png" alt="t4_b2_states_particles"/><div class="diagram-cap">Rajah 11: Susunan zarah pepejal, cecair dan gas<br/><em>Diagram 11: Particle arrangement in solid, liquid and gas</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Lebih rapat dan tenaga kinetik berkurang<span class='en-sub'>Closer together and kinetic energy decreases</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Lebih rapat dan tenaga kinetik meningkat<span class='en-sub'>Closer together and kinetic energy increases</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Lebih berjauhan dan tenaga kinetik meningkat<span class='en-sub'>Further apart and kinetic energy increases</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Lebih berjauhan dan tenaga kinetik berkurang<span class='en-sub'>Further apart and kinetic energy decreases</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Perwakilan piawai bagi atom aluminium ialah ²⁷₁₃Al. Berapakah bilangan proton, neutron dan elektron bagi satu atom aluminium?<span class='en-sub'>The standard representation of an aluminium atom is ²⁷₁₃Al. What are the numbers of protons, neutrons and electrons in one aluminium atom?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Proton: 13, Neutron: 14, Elektron: 13<span class='en-sub'>Protons: 13, Neutrons: 14, Electrons: 13</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Proton: 13, Neutron: 27, Elektron: 13<span class='en-sub'>Protons: 13, Neutrons: 27, Electrons: 13</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Proton: 14, Neutron: 13, Elektron: 14<span class='en-sub'>Protons: 14, Neutrons: 13, Electrons: 14</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Proton: 13, Neutron: 14, Elektron: 10<span class='en-sub'>Protons: 13, Neutrons: 14, Electrons: 10</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Antara pernyataan berikut, yang manakah BENAR bagi pasangan isotop Klorin-35 (³⁵₁₇Cl) dan Klorin-37 (³⁷₁₇Cl)?<span class='en-sub'>Which of the following statements are TRUE for the isotope pair Chlorine-35 (³⁵₁₇Cl) and Chlorine-37 (³⁷₁₇Cl)?</span></div>
+<div class="k1-stmts">
+<div>I   Mempunyai bilangan proton yang sama (17)<span class='en-sub' style='margin-left:18px;'>I   Have the same number of protons (17)</span></div>
+<div>II  Mempunyai sifat kimia yang sama<span class='en-sub' style='margin-left:18px;'>II  Have the same chemical properties</span></div>
+<div>III Mempunyai ketumpatan dan jisim atom yang sama<span class='en-sub' style='margin-left:18px;'>III Have the same density and atomic mass</span></div>
+<div>IV  Mempunyai bilangan neutron yang berbeza (18 dan 20)<span class='en-sub' style='margin-left:18px;'>IV  Have different numbers of neutrons (18 and 20)</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>Rajah 14 menunjukkan lengkung penyejukan cecair asetamida. Mengapakah suhu kekal malar pada 79 °C dari Q ke R?<span class='en-sub'>Diagram 14 shows the cooling curve of liquid acetamide. Why does the temperature remain constant at 79 °C from Q to R?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_cooling_curve.png" alt="t4_b2_cooling_curve"/><div class="diagram-cap">Rajah 14: Lengkung penyejukan asetamida<br/><em>Diagram 14: Cooling curve of acetamide</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tenaga haba diserap untuk mengatasi daya tarikan antara zarah<span class='en-sub'>Heat energy is absorbed to overcome forces of attraction between particles</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tenaga haba yang hilang ke persekitaran diimbangi oleh tenaga haba yang dibebaskan semasa zarah menarik antara satu sama lain<span class='en-sub'>Heat lost to surroundings is balanced by heat released as particles attract each other</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asetamida berhenti membebaskan haba ke persekitaran<span class='en-sub'>Acetamide stops releasing heat to the surroundings</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tenaga kinetik zarah meningkat sepanjang Q ke R<span class='en-sub'>Kinetic energy of particles increases along Q to R</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Atom magnesium (²⁴₁₂Mg) menderma dua elektron untuk membentuk ion Mg²⁺. Berapakah bilangan proton, neutron dan elektron dalam ion Mg²⁺?<span class='en-sub'>A magnesium atom (²⁴₁₂Mg) donates two electrons to form an Mg²⁺ ion. What are the numbers of protons, neutrons and electrons in an Mg²⁺ ion?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Proton: 10, Neutron: 12, Elektron: 12<span class='en-sub'>Protons: 10, Neutrons: 12, Electrons: 12</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Proton: 12, Neutron: 10, Elektron: 10<span class='en-sub'>Protons: 12, Neutrons: 10, Electrons: 10</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Proton: 12, Neutron: 12, Elektron: 10<span class='en-sub'>Protons: 12, Neutrons: 12, Electrons: 10</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Proton: 12, Neutron: 12, Elektron: 14<span class='en-sub'>Protons: 12, Neutrons: 12, Electrons: 14</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>Bahan M mempunyai takat lebur −40 °C dan takat didih 58 °C. Apakah keadaan fizik bahan M pada suhu bilik (25 °C) dan pada suhu 75 °C?<span class='en-sub'>Substance M has a melting point of −40 °C and a boiling point of 58 °C. What are the physical states of M at room temperature (25 °C) and at 75 °C?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>25 °C: Cecair  |  75 °C: Gas<span class='en-sub'>25 °C: Liquid  |  75 °C: Gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>25 °C: Pepejal |  75 °C: Cecair<span class='en-sub'>25 °C: Solid   |  75 °C: Liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>25 °C: Gas     |  75 °C: Gas</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>25 °C: Cecair  |  75 °C: Cecair<span class='en-sub'>25 °C: Liquid  |  75 °C: Liquid</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>Unsur magnesium semula jadi mengandungi 79.0% ²⁴Mg, 10.0% ²⁵Mg dan 11.0% ²⁶Mg. Hitungkan jisim atom relatif bagi magnesium.<span class='en-sub'>Naturally occurring magnesium contains 79.0% ²⁴Mg, 10.0% ²⁵Mg and 11.0% ²⁶Mg. Calculate the relative atomic mass of magnesium.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>24.00</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>24.32</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>24.50</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>25.00</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>Boron terdiri daripada dua isotop, ¹⁰B dan ¹¹B. Jika jisim atom relatif boron ialah 10.8, berapakah peratus kelimpahan semula jadi isotop ¹¹B?<span class='en-sub'>Boron consists of two isotopes, ¹⁰B and ¹¹B. If the relative atomic mass of boron is 10.8, what is the percentage natural abundance of ¹¹B?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>20%</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>50%</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>80%</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>90%</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>Ion X³⁻ mempunyai 18 elektron dan 16 neutron. Apakah perwakilan piawai bagi ATOM neutral X?<span class='en-sub'>An X³⁻ ion has 18 electrons and 16 neutrons. What is the standard representation of the neutral ATOM X?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>³⁴₁₈X</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>³¹₁₈X</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>³⁴₁₅X</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>³¹₁₅X</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Maklumat empat zarah diberikan seperti berikut:<br/>W: 8p, 8n, 8e   |   X: 8p, 10n, 8e   |   Y: 8p, 8n, 10e   |   Z: 10p, 10n, 10e<br/>Pernyataan manakah yang BETUL berdasarkan analisis data di atas?<span class='en-sub'>Information of four particles: W (8p, 8n, 8e), X (8p, 10n, 8e), Y (8p, 8n, 10e), Z (10p, 10n, 10e). Which statements are CORRECT?</span></div>
+<div class="k1-stmts">
+<div>I   W dan X ialah pasangan isotop<span class='en-sub' style='margin-left:18px;'>I   W and X are a pair of isotopes</span></div>
+<div>II  Y ialah ion bercas 2− yang terbentuk daripada atom W<span class='en-sub' style='margin-left:18px;'>II  Y is a 2− ion formed from atom W</span></div>
+<div>III Y dan Z mempunyai susunan elektron yang sama (2.8)<span class='en-sub' style='margin-left:18px;'>III Y and Z have the same electron arrangement (2.8)</span></div>
+<div>IV  X dan Z ialah isotop kerana bilangan neutron sama<span class='en-sub' style='margin-left:18px;'>IV  X and Z are isotopes because they have the same neutrons</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah terdiri daripada zarah ion?<span class='en-sub'>Which of the following substances consists of ions?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Karbon dioksida<span class='en-sub'>Carbon dioxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Gas neon<span class='en-sub'>Neon gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kalium bromida<span class='en-sub'>Potassium bromide</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Sulfur<span class='en-sub'>Sulphur</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Apakah nama proses perubahan keadaan jirim secara langsung daripada gas kepada pepejal tanpa melalui keadaan cecair?<span class='en-sub'>What is the name of the direct change of state from gas to solid without passing through the liquid state?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kondensasi<span class='en-sub'>Condensation</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pemendapan<span class='en-sub'>Deposition</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pembekuan<span class='en-sub'>Freezing</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pemejalwapan<span class='en-sub'>Sublimation</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Ahli sains manakah yang mencadangkan bahawa atom ialah sfera bercas positif dengan elektron bertaburan di dalamnya?<span class='en-sub'>Which scientist proposed that an atom is a positively charged sphere with electrons scattered inside it?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>J.J. Thomson</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>John Dalton</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ernest Rutherford</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Niels Bohr</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Apakah jisim relatif dan cas relatif bagi satu zarah elektron?<span class='en-sub'>What are the relative mass and relative charge of an electron?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Jisim relatif: 1  |  Cas relatif: +1<span class='en-sub'>Relative mass: 1  |  Relative charge: +1</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Jisim relatif: 1  |  Cas relatif: 0<span class='en-sub'>Relative mass: 1  |  Relative charge: 0</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Jisim relatif: 1/1840  |  Cas relatif: +1<span class='en-sub'>Relative mass: 1/1840  |  Relative charge: +1</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jisim relatif: 1/1840  |  Cas relatif: −1<span class='en-sub'>Relative mass: 1/1840  |  Relative charge: −1</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan nombor proton bagi suatu unsur?<span class='en-sub'>What is meant by the proton number of an element?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Jumlah bilangan proton dan neutron di dalam nukleus atom<span class='en-sub'>Total number of protons and neutrons in the nucleus</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bilangan neutron di dalam nukleus suatu atom<span class='en-sub'>Number of neutrons in the nucleus of an atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bilangan proton di dalam nukleus suatu atom<span class='en-sub'>Number of protons in the nucleus of an atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Bilangan elektron valens di dalam petala terluar atom<span class='en-sub'>Number of valence electrons in the outermost shell</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Isotop radioaktif manakah yang digunakan dalam bidang pertanian untuk mengkaji kadar penyerapan baja fosfat oleh tumbuhan?<span class='en-sub'>Which radioactive isotope is used in agriculture to study the rate of absorption of phosphate fertilisers by plants?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Iodin-131<span class='en-sub'>Iodine-131</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Fosforus-32<span class='en-sub'>Phosphorus-32</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Uranium-235</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kobalt-60<span class='en-sub'>Cobalt-60</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Antara proses perubahan keadaan jirim berikut, yang manakah melibatkan PENYERAPAN tenaga haba daripada persekitaran?<span class='en-sub'>Which of the following changes of state involve ABSORPTION of heat energy from the surroundings?</span></div>
+<div class="k1-stmts">
+<div>I   Peleburan<span class='en-sub' style='margin-left:18px;'>I   Melting</span></div>
+<div>II  Pendidihan<span class='en-sub' style='margin-left:18px;'>II  Boiling</span></div>
+<div>III Pemejalwapan<span class='en-sub' style='margin-left:18px;'>III Sublimation</span></div>
+<div>IV  Kondensasi<span class='en-sub' style='margin-left:18px;'>IV  Condensation</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Nombor proton bagi atom sulfur ialah 16. Apakah susunan elektron bagi atom sulfur?<span class='en-sub'>The proton number of a sulphur atom is 16. What is the electron arrangement of a sulphur atom?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>2.8.4</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2.6.8</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2.8.8</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>2.8.6</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Suatu model atom menggambarkan elektron bergerak di dalam petala-petala tertentu yang mengelilingi nukleus bercas positif. Model ini dicadangkan oleh...<span class='en-sub'>An atomic model describes electrons moving in specific shells around a positively charged nucleus. This model was proposed by...</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>John Dalton</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Niels Bohr</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>J.J. Thomson</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>James Chadwick</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Dalam eksperimen menentukan takat beku naftalena, mengapakah tabung didih yang mengandungi cecair naftalena diletakkan di dalam kelalang kon kosong?<span class='en-sub'>In determining the freezing point of naphthalene, why is the boiling tube containing liquid naphthalene placed inside an empty conical flask?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk memanaskan naftalena dengan lebih cepat<span class='en-sub'>To heat naphthalene more rapidly</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk menyerap wap naftalena yang terbebas<span class='en-sub'>To absorb released naphthalene vapour</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk mengelakkan gangguan aliran udara dan memastikan penyejukan berlaku secara sekata<span class='en-sub'>To prevent air draughts and ensure uniform cooling</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk menaikkan takat beku naftalena<span class='en-sub'>To increase the freezing point of naphthalene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Merujuk kepada Rajah 31 (lengkung pemanasan naftalena), apakah perubahan yang berlaku kepada tenaga kinetik zarah dan keadaan fizik naftalena dari A ke B?<span class='en-sub'>Referring to Diagram 31 (heating curve of naphthalene), what happens to the kinetic energy of particles and the physical state from A to B?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_heating_curve.png" alt="t4_b2_heating_curve"/><div class="diagram-cap">Rajah 31: Lengkung pemanasan naftalena<br/><em>Diagram 31: Heating curve of naphthalene</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tenaga kinetik meningkat; wujud sebagai pepejal sahaja<span class='en-sub'>Kinetic energy increases; exists as solid only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tenaga kinetik malar; wujud sebagai pepejal dan cecair<span class='en-sub'>Kinetic energy is constant; exists as solid and liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tenaga kinetik meningkat; wujud sebagai cecair sahaja<span class='en-sub'>Kinetic energy increases; exists as liquid only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tenaga kinetik berkurang; wujud sebagai pepejal sahaja<span class='en-sub'>Kinetic energy decreases; exists as solid only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Atom fluorin diwakili dengan simbol piawai ¹⁹₉F. Berapakah bilangan proton, neutron dan elektron valens bagi satu atom fluorin?<span class='en-sub'>A fluorine atom is represented as ¹⁹₉F. What are the numbers of protons, neutrons and valence electrons in one fluorine atom?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Proton: 9, Neutron: 19, Elektron valens: 7<span class='en-sub'>Protons: 9, Neutrons: 19, Valence electrons: 7</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Proton: 9, Neutron: 10, Elektron valens: 9<span class='en-sub'>Protons: 9, Neutrons: 10, Valence electrons: 9</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Proton: 10, Neutron: 9, Elektron valens: 7<span class='en-sub'>Protons: 10, Neutrons: 9, Valence electrons: 7</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Proton: 9, Neutron: 10, Elektron valens: 7<span class='en-sub'>Protons: 9, Neutrons: 10, Valence electrons: 7</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Antara pernyataan berikut, yang manakah BENAR mengenai kesimpulan eksperimen kerajang emas oleh Ernest Rutherford?<span class='en-sub'>Which of the following statements are TRUE regarding the conclusions of Ernest Rutherford&#x27;s gold foil experiment?</span></div>
+<div class="k1-stmts">
+<div>I   Sebahagian besar daripada atom ialah ruang kosong<span class='en-sub' style='margin-left:18px;'>I   Most of an atom is empty space</span></div>
+<div>II  Nukleus yang bercas positif terletak di pusat atom<span class='en-sub' style='margin-left:18px;'>II  A positively charged nucleus is located at the centre of the atom</span></div>
+<div>III Hampir seluruh jisim atom tertumpu di dalam nukleus<span class='en-sub' style='margin-left:18px;'>III Almost all of the mass of an atom is concentrated in the nucleus</span></div>
+<div>IV  Neutron ditemui di dalam nukleus melalui eksperimen ini<span class='en-sub' style='margin-left:18px;'>IV  Neutrons were discovered in the nucleus through this experiment</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Atom oksigen (¹⁶₈O) menerima dua elektron untuk membentuk ion oksida, O²⁻. Berapakah bilangan proton, neutron dan elektron bagi ion O²⁻?<span class='en-sub'>An oxygen atom (¹⁶₈O) gains two electrons to form an oxide ion, O²⁻. What are the numbers of protons, neutrons and electrons in an O²⁻ ion?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Proton: 8, Neutron: 8, Elektron: 10<span class='en-sub'>Protons: 8, Neutrons: 8, Electrons: 10</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Proton: 8, Neutron: 8, Elektron: 6<span class='en-sub'>Protons: 8, Neutrons: 8, Electrons: 6</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Proton: 10, Neutron: 8, Elektron: 10<span class='en-sub'>Protons: 10, Neutrons: 8, Electrons: 10</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Proton: 8, Neutron: 10, Elektron: 10<span class='en-sub'>Protons: 8, Neutrons: 10, Electrons: 10</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Berdasarkan Rajah 35, bahan X bertukar daripada keadaan cecair kepada pepejal. Perubahan manakah yang betul tentang jarak antara zarah dan daya tarikan antara zarah?<span class='en-sub'>Based on Diagram 35, substance X changes from liquid to solid. Which change is correct regarding particle spacing and forces of attraction?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_states_particles.png" alt="t4_b2_states_particles"/><div class="diagram-cap">Rajah 35: Susunan zarah dalam tiga keadaan jirim<br/><em>Diagram 35: Particle arrangement in three states of matter</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Jarak antara zarah bertambah; daya tarikan melemah<span class='en-sub'>Distance between particles increases; forces weaken</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Jarak antara zarah bertambah; daya tarikan menguat<span class='en-sub'>Distance between particles increases; forces strengthen</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Jarak antara zarah berkurang; daya tarikan menguat<span class='en-sub'>Distance between particles decreases; forces strengthen</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jarak antara zarah berkurang; daya tarikan melemah<span class='en-sub'>Distance between particles decreases; forces weaken</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Bahan Y mempunyai takat lebur 44 °C dan takat didih 280 °C. Pada suhu manakah bahan Y wujud dalam keadaan CECAIR?<span class='en-sub'>Substance Y has a melting point of 44 °C and a boiling point of 280 °C. At which temperature does substance Y exist as a LIQUID?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>25 °C</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>40 °C</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>300 °C</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>150 °C</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>Neon semula jadi mengandungi 90.0% ²⁰Ne, 0.3% ²¹Ne dan 9.7% ²²Ne. Hitungkan jisim atom relatif bagi neon.<span class='en-sub'>Naturally occurring neon contains 90.0% ²⁰Ne, 0.3% ²¹Ne and 9.7% ²²Ne. Calculate the relative atomic mass of neon.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>20.10</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>20.20</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>21.00</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>21.80</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>Unsur bromin terdiri daripada dua isotop, ⁷⁹Br dan ⁸¹Br. Jika jisim atom relatif bromin ialah 79.90, berapakah peratus kelimpahan semula jadi bagi isotop ⁷⁹Br?<span class='en-sub'>Bromine consists of two isotopes, ⁷⁹Br and ⁸¹Br. If the relative atomic mass of bromine is 79.90, what is the percentage natural abundance of ⁷⁹Br?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>55%</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>45%</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>50%</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>65%</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>Ion M²⁺ mempunyai susunan elektron 2.8 dan 12 neutron. Apakah perwakilan piawai bagi ATOM neutral M?<span class='en-sub'>An M²⁺ ion has an electron arrangement of 2.8 and 12 neutrons. What is the standard representation of the neutral ATOM M?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>²²₁₀M</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>²⁴₁₀M</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>²⁴₁₂M</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>²²₁₂M</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Bilangan zarah subatom bagi empat zarah P, Q, R dan S diberikan berikut:<br/>P: 17p, 18n, 17e   |   Q: 17p, 20n, 17e   |   R: 17p, 18n, 18e   |   S: 18p, 22n, 18e<br/>Pernyataan manakah yang BETUL berdasarkan analisis maklumat di atas?<span class='en-sub'>Subatomic particles of four species: P (17p, 18n, 17e), Q (17p, 20n, 17e), R (17p, 18n, 18e), S (18p, 22n, 18e). Which statements are CORRECT?</span></div>
+<div class="k1-stmts">
+<div>I   P dan Q ialah pasangan isotop<span class='en-sub' style='margin-left:18px;'>I   P and Q are a pair of isotopes</span></div>
+<div>II  R ialah anion bercas 1− yang mempunyai susunan elektron sama seperti S (2.8.8)<span class='en-sub' style='margin-left:18px;'>II  R is a 1− anion having the same electron arrangement as S (2.8.8)</span></div>
+<div>III P dan Q mempunyai nombor nukleon yang sama<span class='en-sub' style='margin-left:18px;'>III P and Q have the same nucleon number</span></div>
+<div>IV  Nombor nukleon bagi zarah Q ialah 37<span class='en-sub' style='margin-left:18px;'>IV  The nucleon number of particle Q is 37</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah wujud sebagai zarah atom pada keadaan bilik?<span class='en-sub'>Which of the following substances exists as atoms at room conditions?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gas klorin<span class='en-sub'>Chlorine gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Air tulen<span class='en-sub'>Pure water</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Plumbum(II) bromida<span class='en-sub'>Lead(II) bromide</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gas helium<span class='en-sub'>Helium gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Apakah proses perubahan keadaan jirim yang berlaku apabila titisan air terbentuk di permukaan luar gelas yang berisi ais?<span class='en-sub'>What change of state occurs when water droplets form on the outer surface of a glass containing ice?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Penyejatan<span class='en-sub'>Evaporation</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pembekuan<span class='en-sub'>Freezing</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kondensasi<span class='en-sub'>Condensation</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Peleburan<span class='en-sub'>Melting</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Siapakah ahli sains yang mencadangkan bahawa jirim terdiri daripada zarah amat kecil berbentuk sfera pejal yang tidak boleh dibahagi lagi?<span class='en-sub'>Which scientist proposed that matter consists of tiny, indivisible solid spheres?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>J.J. Thomson</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>John Dalton</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ernest Rutherford</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>James Chadwick</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Isotop manakah yang digunakan dalam bidang perubatan untuk merawat penyakit kelenjar tiroid?<span class='en-sub'>Which isotope is used in medicine to treat thyroid gland disorders?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Iodin-131<span class='en-sub'>Iodine-131</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Natrium-24<span class='en-sub'>Sodium-24</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Karbon-14<span class='en-sub'>Carbon-14</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Uranium-235</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Apakah bilangan elektron maksimum yang boleh dimuatkan di dalam petala pertama dan petala kedua bagi suatu atom?<span class='en-sub'>What are the maximum numbers of electrons that can occupy the first shell and the second shell of an atom?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>2 dan 6<span class='en-sub'>2 and 6</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>4 dan 8<span class='en-sub'>4 and 8</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2 dan 8<span class='en-sub'>2 and 8</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>8 dan 8<span class='en-sub'>8 and 8</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Apakah kegunaan isotop Uranium-235 dalam bidang tenaga?<span class='en-sub'>What is the use of Uranium-235 isotope in the energy sector?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Mengesan kebocoran paip bawah tanah<span class='en-sub'>Detecting underground pipe leaks</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menganggarkan usia fosil purba<span class='en-sub'>Estimating the age of ancient fossils</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mensterilkan peralatan pembedahan<span class='en-sub'>Sterilising surgical instruments</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menjana tenaga elektrik di stesen kuasa nuklear<span class='en-sub'>Generating electrical energy in nuclear power stations</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Antara bahan kimia berikut, yang manakah wujud sebagai molekul pada suhu bilik?<span class='en-sub'>Which of the following chemical substances exist as molecules at room temperature?</span></div>
+<div class="k1-stmts">
+<div>I   Gas oksigen, O₂<span class='en-sub' style='margin-left:18px;'>I   Oxygen gas, O₂</span></div>
+<div>II  Air, H₂O<span class='en-sub' style='margin-left:18px;'>II  Water, H₂O</span></div>
+<div>III Glukosa, C₆H₁₂O₆<span class='en-sub' style='margin-left:18px;'>III Glucose, C₆H₁₂O₆</span></div>
+<div>IV  Logam zink, Zn<span class='en-sub' style='margin-left:18px;'>IV  Zinc metal, Zn</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Suatu atom neutral bagi kalium mempunyai 19 proton dan 20 neutron. Apakah nombor nukleon bagi atom kalium tersebut?<span class='en-sub'>A neutral potassium atom has 19 protons and 20 neutrons. What is the nucleon number of the potassium atom?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>39</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>19</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>20</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>38</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Rajah 49 menunjukkan lengkung penyejukan cecair asetamida. Pada bahagian manakah kedua-dua keadaan cecair dan pepejal wujud bersama?<span class='en-sub'>Diagram 49 shows the cooling curve of liquid acetamide. Along which segment do both liquid and solid states coexist?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_cooling_curve.png" alt="t4_b2_cooling_curve"/><div class="diagram-cap">Rajah 49: Lengkung penyejukan asetamida<br/><em>Diagram 49: Cooling curve of acetamide</em></div></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>P ke Q sahaja<span class='en-sub'>P to Q only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>R ke S sahaja<span class='en-sub'>R to S only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Q ke R sahaja<span class='en-sub'>Q to R only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>P ke R sahaja<span class='en-sub'>P to R only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Atom fosforus mempunyai nombor proton 15. Berapakah bilangan petala berisi elektron dan bilangan elektron valens bagi atom fosforus?<span class='en-sub'>A phosphorus atom has a proton number of 15. How many occupied electron shells and valence electrons does a phosphorus atom have?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>2 petala, 5 elektron valens<span class='en-sub'>2 shells, 5 valence electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>3 petala, 5 elektron valens<span class='en-sub'>3 shells, 5 valence electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>3 petala, 3 elektron valens<span class='en-sub'>3 shells, 3 valence electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>4 petala, 5 elektron valens<span class='en-sub'>4 shells, 5 valence electrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Semasa penyejukan cecair naftalena, fenomena penyejukan lampau (supercooling) berlaku apabila...<span class='en-sub'>During the cooling of liquid naphthalene, supercooling occurs when...</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>pepejal naftalena terus memejalwap menjadi gas<span class='en-sub'>solid naphthalene sublimes directly into gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>suhu cecair meningkat melebihi takat didihnya<span class='en-sub'>liquid temperature rises above its boiling point</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>cecair naftalena membeku pada suhu lebih tinggi daripada 80 °C<span class='en-sub'>liquid naphthalene freezes at a temperature above 80 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>suhu cecair turun di bawah takat bekunya tanpa membeku buat seketika<span class='en-sub'>liquid temperature drops below its freezing point temporarily without freezing</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>Perwakilan piawai bagi atom kalium ialah ³⁹₁₉K. Apakah susunan elektron dan bilangan neutron bagi ion kalium, K⁺?<span class='en-sub'>The standard representation of a potassium atom is ³⁹₁₉K. What are the electron arrangement and number of neutrons of a potassium ion, K⁺?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>2.8.8 dan 20 neutron<span class='en-sub'>2.8.8 and 20 neutrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2.8.8.1 dan 20 neutron<span class='en-sub'>2.8.8.1 and 20 neutrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2.8.8 dan 19 neutron<span class='en-sub'>2.8.8 and 19 neutrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>2.8.8.2 dan 20 neutron<span class='en-sub'>2.8.8.2 and 20 neutrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Hidrogen mempunyai tiga isotop semula jadi iaitu Protium (¹₁H), Deuterium (²₁H) dan Tritium (³₁H). Pernyataan manakah yang BENAR tentang ketiga-tiga isotop ini?<span class='en-sub'>Hydrogen has three natural isotopes: Protium (¹₁H), Deuterium (²₁H) and Tritium (³₁H). Which statements are TRUE about these three isotopes?</span></div>
+<div class="k1-stmts">
+<div>I   Semuanya mempunyai 1 proton dan 1 elektron<span class='en-sub' style='margin-left:18px;'>I   All have 1 proton and 1 electron</span></div>
+<div>II  Bilangan neutronnya masing-masing ialah 0, 1 dan 2<span class='en-sub' style='margin-left:18px;'>II  Their numbers of neutrons are 0, 1 and 2 respectively</span></div>
+<div>III Ketiga-tiganya bertindak balas secara kimia dengan cara yang sama dengan oksigen<span class='en-sub' style='margin-left:18px;'>III All three react chemically in the same way with oxygen</span></div>
+<div>IV  Ketiga-tiganya mempunyai ketumpatan yang sama<span class='en-sub' style='margin-left:18px;'>IV  All three have the same density</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Apabila hablur kuprum(II) sulfat diletakkan di dalam gel agar-agar, warna biru merebak perlahan-lahan ke seluruh gel selepas beberapa hari. Eksperimen ini membuktikan bahawa...<span class='en-sub'>When copper(II) sulphate crystals are placed in agar gel, the blue colour spreads slowly throughout the gel after several days. This experiment proves that...</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>jirim bersifat berterusan tanpa ruang kosong<span class='en-sub'>matter is continuous without empty spaces</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>jirim terdiri daripada zarah-zarah seni yang diskrit dan sentiasa bergerak<span class='en-sub'>matter consists of tiny discrete particles in constant motion</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>zarah pepejal bergerak lebih pantas daripada zarah gas<span class='en-sub'>solid particles move faster than gas particles</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>zarah kuprum(II) sulfat tidak mempunyai tenaga kinetik<span class='en-sub'>copper(II) sulphate particles have no kinetic energy</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Berdasarkan Rajah 55, atom manakah yang akan mencapai susunan elektron oktet stabil dengan MENDERMA dua elektron?<span class='en-sub'>Based on Diagram 55, which atom will achieve a stable octet electron arrangement by DONATING two electrons?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_atom_diagrams.png" alt="t4_b2_atom_diagrams"/><div class="diagram-cap">Rajah 55: Struktur atom Mg, Cl dan C-14<br/><em>Diagram 55: Atomic structures of Mg, Cl and C-14</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Isotop C-14<span class='en-sub'>C-14 isotope</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atom Cl<span class='en-sub'>Cl atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Atom Cl dan Isotop C-14<span class='en-sub'>Cl atom and C-14 isotope</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Atom Mg<span class='en-sub'>Mg atom</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Takat lebur (TL) dan takat didih (TD) bagi empat bahan diberikan:<br/>P (TL −183 °C, TD −162 °C)  |  Q (TL −114 °C, TD 78 °C)  |  R (TL 42 °C, TD 182 °C)  |  S (TL 660 °C, TD 2470 °C)<br/>Bahan manakah yang wujud sebagai CECAIR pada suhu 60 °C?<span class='en-sub'>Melting (MP) and boiling points (BP) of four substances: P (−183, −162 °C), Q (−114, 78 °C), R (42, 182 °C), S (660, 2470 °C). Which substances exist as LIQUIDS at 60 °C?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Q dan R sahaja<span class='en-sub'>Q and R only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>P dan Q sahaja<span class='en-sub'>P and Q only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>R dan S sahaja<span class='en-sub'>R and S only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Q sahaja<span class='en-sub'>Q only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>Unsur silikon semula jadi mengandungi 92.2% ²⁸Si, 4.7% ²⁹Si dan 3.1% ³⁰Si. Hitungkan jisim atom relatif bagi silikon.<span class='en-sub'>Naturally occurring silicon contains 92.2% ²⁸Si, 4.7% ²⁹Si and 3.1% ³⁰Si. Calculate the relative atomic mass of silicon.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>28.00</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>28.50</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>28.11</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>29.00</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>Galium mempunyai jisim atom relatif 69.8 dan terdiri daripada dua isotop, ⁶⁹Ga dan ⁷¹Ga. Berapakah peratus kelimpahan semula jadi bagi isotop ⁷¹Ga?<span class='en-sub'>Gallium has a relative atomic mass of 69.8 and consists of two isotopes, ⁶⁹Ga and ⁷¹Ga. What is the percentage natural abundance of ⁷¹Ga?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>60%</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>50%</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>30%</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>40%</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>Suatu ion Y²⁻ mempunyai nombor nukleon 32 dan susunan elektron 2.8.8. Berapakah bilangan proton dan bilangan neutron di dalam nukleus ion Y²⁻?<span class='en-sub'>An ion Y²⁻ has a nucleon number of 32 and an electron arrangement of 2.8.8. What are the numbers of protons and neutrons in the nucleus of ion Y²⁻?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>18 proton, 14 neutron<span class='en-sub'>18 protons, 14 neutrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>16 proton, 16 neutron<span class='en-sub'>16 protons, 16 neutrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>16 proton, 18 neutron<span class='en-sub'>16 protons, 18 neutrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>14 proton, 18 neutron<span class='en-sub'>14 protons, 18 neutrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>Empat spesies kimia diwakili seperti berikut:<br/>¹⁹₉J⁻   |   ²⁰₁₀K   |   ²³₁₁L⁺   |   ²⁴₁₂M<br/>Antara pernyataan berikut, yang manakah BETUL?<span class='en-sub'>Four chemical species are represented as ¹⁹₉J⁻, ²⁰₁₀K, ²³₁₁L⁺ and ²⁴₁₂M. Which of the following statements are CORRECT?</span></div>
+<div class="k1-stmts">
+<div>I   J⁻, K dan L⁺ semuanya mempunyai susunan elektron 2.8<span class='en-sub' style='margin-left:18px;'>I   J⁻, K and L⁺ all have the electron arrangement 2.8</span></div>
+<div>II  Bilangan neutron bagi K ialah 10 manakala bagi L⁺ ialah 12<span class='en-sub' style='margin-left:18px;'>II  The number of neutrons in K is 10 while in L⁺ is 12</span></div>
+<div>III Atom M mempunyai bilangan elektron valens paling banyak antara atom neutral J, K, L dan M<span class='en-sub' style='margin-left:18px;'>III Atom M has the most valence electrons among neutral atoms J, K, L and M</span></div>
+<div>IV  J⁻ dan L⁺ mempunyai bilangan proton yang berbeza<span class='en-sub' style='margin-left:18px;'>IV  J⁻ and L⁺ have different numbers of protons</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Jadual 1 menunjukkan maklumat bagi tiga bahan kimia: Kuprum (Cu), Naftalena (C₁₀H₈) dan Natrium klorida (NaCl).<span class='en-sub' style='margin-left:18px;'>Table 1 shows information on three chemical substances: Copper (Cu), Naphthalene (C₁₀H₈) and Sodium chloride (NaCl).</span></div><table class="std"><thead><tr><th>Bahan / Substance</th><th>Takat Lebur / MP (°C)</th><th>Takat Didih / BP (°C)</th></tr></thead><tbody><tr><td>Kuprum / Copper, Cu</td><td>1085</td><td>2562</td></tr><tr><td>Naftalena / Naphthalene, C₁₀H₈</td><td>80</td><td>218</td></tr><tr><td>Natrium klorida / Sodium chloride, NaCl</td><td>801</td><td>1413</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan jenis zarah (atom, molekul atau ion) yang wujud di dalam:<br/>(i) Kuprum   (ii) Naftalena   (iii) Natrium klorida<span class='en-sub'>State the type of particles (atom, molecule or ion) present in:<br/>(i) Copper   (ii) Naphthalene   (iii) Sodium chloride</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan keadaan fizik bagi naftalena pada suhu 120 °C.<span class='en-sub'>State the physical state of naphthalene at 120 °C.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan susunan dan pergerakan zarah kuprum pada suhu bilik (25 °C).<span class='en-sub'>State the arrangement and movement of copper particles at room temperature (25 °C).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Rajah 2 menunjukkan struktur atom bagi tiga zarah neutral: Atom Mg, Atom Cl dan Isotop C-14.<span class='en-sub' style='margin-left:18px;'>Diagram 2 shows the atomic structures of three neutral particles: Mg atom, Cl atom and C-14 isotope.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_atom_diagrams.png" alt="t4_b2_atom_diagrams"/><div class="diagram-cap">Rajah 2: Struktur atom bagi Mg, Cl dan C-14<br/><em>Diagram 2: Atomic structures of Mg, Cl and C-14</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud nombor proton.<span class='en-sub'>State the meaning of proton number.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan perwakilan piawai ᴬ_Z X bagi atom Mg dan atom Cl berdasarkan Rajah 2.<span class='en-sub'>Write the standard representation ᴬ_Z X for the Mg atom and Cl atom based on Diagram 2.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan susunan elektron bagi ion klorida, Cl⁻ yang terbentuk apabila atom Cl menerima satu elektron.<span class='en-sub'>Draw the electron arrangement of a chloride ion, Cl⁻ formed when a Cl atom gains one electron.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Nyatakan satu kegunaan isotop Karbon-14 dan terangkan mengapa Karbon-14 mempunyai sifat kimia yang sama dengan Karbon-12.<span class='en-sub'>State one use of Carbon-14 isotope and explain why Carbon-14 has the same chemical properties as Carbon-12.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; Rajah 3 menunjukkan lengkung pemanasan apabila pepejal naftalena, C₁₀H₈ dipanaskan secara perlahan menggunakan kukus air dari suhu 30 °C sehingga 105 °C.<span class='en-sub' style='margin-left:18px;'>Diagram 3 shows the heating curve when solid naphthalene, C₁₀H₈ is heated gently using a water bath from 30 °C to 105 °C.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_heating_curve.png" alt="t4_b2_heating_curve"/><div class="diagram-cap">Rajah 3: Lengkung pemanasan naftalena<br/><em>Diagram 3: Heating curve of naphthalene</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Berdasarkan Rajah 3, nyatakan takat lebur naftalena.<span class='en-sub'>Based on Diagram 3, state the melting point of naphthalene.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan keadaan fizik naftalena pada segmen B ke C.<span class='en-sub'>State the physical state of naphthalene along segment B to C.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa suhu naftalena kekal malar dari B ke C walaupun haba terus dibekalkan.<span class='en-sub'>Explain why the temperature of naphthalene remains constant from B to C even though heat continues to be supplied.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa kukus air digunakan dan bukannya pemanasan terus menggunakan nyalaan penunu Bunsen.<span class='en-sub'>Explain why a water bath is used instead of direct heating with a Bunsen burner flame.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Ramalkan perubahan pada takat lebur dan bentuk lengkung B ke C sekiranya sampel naftalena itu mengandungi sedikit bendasing.<span class='en-sub'>Predict the change in melting point and shape of segment B to C if the naphthalene sample contains a small amount of impurity.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Jadual 4 menunjukkan maklumat tentang dua isotop semula jadi bagi unsur kuprum, Cu, serta dua isotop radioaktif yang digunakan dalam industri dan perubatan.<span class='en-sub' style='margin-left:18px;'>Table 4 shows information about two natural isotopes of copper, Cu, and two radioactive isotopes used in industry and medicine.</span></div><table class="std"><thead><tr><th>Isotop / Isotope</th><th>Nombor Proton / Z</th><th>Nombor Nukleon / A</th><th>Kelimpahan Semula Jadi / Natural Abundance (%)</th></tr></thead><tbody><tr><td>Kuprum-63 (⁶³Cu)</td><td>29</td><td>63</td><td>69.0</td></tr><tr><td>Kuprum-65 (⁶⁵Cu)</td><td>29</td><td>65</td><td>31.0</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud kelimpahan semula jadi bagi suatu isotop.<span class='en-sub'>State the meaning of natural abundance of an isotope.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Mengapakah Kuprum-63 dan Kuprum-65 dikelaskan sebagai isotop?<span class='en-sub'>Why are Copper-63 and Copper-65 classified as isotopes?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Jadual 4, hitungkan jisim atom relatif bagi kuprum.<span class='en-sub'>Based on Table 4, calculate the relative atomic mass of copper.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Satu sampel klorin mempunyai jisim atom relatif 35.5 dan terdiri daripada isotop ³⁵Cl (75%) serta isotop ʸCl (25%). Tentukan nilai y.<span class='en-sub'>A sample of chlorine has a RAM of 35.5 and consists of ³⁵Cl (75%) and ʸCl (25%). Determine the value of y.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah syarikat utiliti air ingin mengesan kebocoran pada paip air bawah tanah. Jurutera perlu memilih antara Natrium-24 (separuh hayat = 15 jam) dengan Kobalt-60 (separuh hayat = 5.3 tahun). Isotop manakah yang paling wajar dipilih? Nilaikan dan berikan dua justifikasi.<span class='en-sub'>A water utility company wants to detect leaks in underground water pipes. Engineers must choose between Sodium-24 (half-life = 15 hours) and Cobalt-60 (half-life = 5.3 years). Which isotope is most appropriate? Evaluate and give two justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Jadual 5 menunjukkan penerangan bagi tiga model atom yang dikemukakan oleh ahli sains sepanjang sejarah perkembangan struktur atom.<span class='en-sub' style='margin-left:18px;'>Table 5 shows descriptions of three atomic models proposed by scientists throughout the history of atomic structure.</span></div><table class="std"><thead><tr><th>Model</th><th>Penerangan Utama / Key Description</th></tr></thead><tbody><tr><td>Model X</td><td>Atom ialah sfera bercas positif dengan elektron bertaburan di dalamnya / Positively charged sphere with electrons scattered inside</td></tr><tr><td>Model Y</td><td>Nukleus kecil bercas positif di pusat atom dan elektron bergerak mengelilinginya / Small positive nucleus at centre with electrons moving around it</td></tr><tr><td>Model Z</td><td>Elektron bergerak mengelilingi nukleus di dalam petala-petala tertentu / Electrons move around the nucleus in specific shells</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Namakan ahli sains yang mengemukakan:<br/>(i) Model X   (ii) Model Y<span class='en-sub'>Name the scientists who proposed:<br/>(i) Model X   (ii) Model Y</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan nama zarah subatom neutral yang ditemui oleh James Chadwick pada tahun 1932.<span class='en-sub'>State the name of the neutral subatomic particle discovered by James Chadwick in 1932.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Huraikan dua perbezaan antara Model Atom John Dalton dengan Model Z (Model Atom Niels Bohr).<span class='en-sub'>Describe two differences between John Dalton&#x27;s Atomic Model and Model Z (Niels Bohr&#x27;s Atomic Model).</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Jadual 6 menunjukkan bilangan proton dan bilangan neutron bagi empat atom neutral W, X, Y dan Z. Huruf yang digunakan bukan simbol sebenar unsur.<span class='en-sub' style='margin-left:18px;'>Table 6 shows the numbers of protons and neutrons for four neutral atoms W, X, Y and Z. Letters used are not actual element symbols.</span></div><table class="std"><thead><tr><th>Atom</th><th>Bilangan Proton / Protons</th><th>Bilangan Neutron / Neutrons</th></tr></thead><tbody><tr><td>W</td><td>8</td><td>8</td></tr><tr><td>X</td><td>11</td><td>12</td></tr><tr><td>Y</td><td>13</td><td>14</td></tr><tr><td>Z</td><td>19</td><td>20</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud elektron valens.<span class='en-sub'>State the meaning of valence electrons.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan perwakilan piawai ᴬ_Z X bagi atom W dan atom Y.<span class='en-sub'>Write the standard representation ᴬ_Z X for atom W and atom Y.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan struktur atom bagi atom W.<span class='en-sub'>Draw the atomic structure of atom W.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Atom Z membentuk ion Z⁺. Nyatakan susunan elektron bagi ion Z⁺ dan terangkan bagaimana ion Z⁺ terbentuk daripada atom Z.<span class='en-sub'>Atom Z forms a Z⁺ ion. State the electron arrangement of ion Z⁺ and explain how ion Z⁺ is formed from atom Z.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; Rajah 7 menunjukkan lengkung penyejukan apabila cecair asetamida disejukkan secara sekata di dalam kelalang kon daripada 95 °C hingga 45 °C.<span class='en-sub' style='margin-left:18px;'>Diagram 7 shows the cooling curve when liquid acetamide is cooled evenly inside a conical flask from 95 °C to 45 °C.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_cooling_curve.png" alt="t4_b2_cooling_curve"/><div class="diagram-cap">Rajah 7: Lengkung penyejukan asetamida<br/><em>Diagram 7: Cooling curve of acetamide</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Berdasarkan Rajah 7, nyatakan takat beku asetamida.<span class='en-sub'>Based on Diagram 7, state the freezing point of acetamide.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan keadaan fizik asetamida sepanjang segmen P ke Q.<span class='en-sub'>State the physical state of acetamide along segment P to Q.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa suhu asetamida kekal malar dari Q ke R walaupun tenaga haba terus hilang ke persekitaran.<span class='en-sub'>Explain why the temperature of acetamide remains constant from Q to R even though heat energy continues to be lost to the surroundings.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Nyatakan perubahan pada tenaga kinetik dan susunan molekul asetamida apabila suhu menurun daripada titik P (95 °C) ke titik S (45 °C).<span class='en-sub'>State the changes in kinetic energy and arrangement of acetamide molecules as temperature drops from point P (95 °C) to point S (45 °C).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Namakan fenomena yang mungkin berlaku berhampiran titik Q sekiranya cecair asetamida TIDAK dikacau semasa penyejukan, dan terangkan kesannya terhadap bentuk lengkung.<span class='en-sub'>Name the phenomenon that may occur near point Q if liquid acetamide is NOT stirred during cooling, and explain its effect on the shape of the curve.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Jadual 8 menunjukkan maklumat bagi dua isotop semula jadi unsur rubidium, Rb.<span class='en-sub' style='margin-left:18px;'>Table 8 shows information for two naturally occurring isotopes of rubidium, Rb.</span></div><table class="std"><thead><tr><th>Isotop / Isotope</th><th>Nombor Proton / Z</th><th>Nombor Nukleon / A</th><th>Kelimpahan Semula Jadi / Natural Abundance (%)</th></tr></thead><tbody><tr><td>Rubidium-85 (⁸⁵Rb)</td><td>37</td><td>85</td><td>72.0</td></tr><tr><td>Rubidium-87 (⁸⁷Rb)</td><td>37</td><td>87</td><td>28.0</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan satu kegunaan isotop Fosforus-32 dalam bidang pertanian.<span class='en-sub'>State one use of Phosphorus-32 isotope in agriculture.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tentukan bilangan neutron bagi satu atom Rubidium-85 dan satu atom Rubidium-87.<span class='en-sub'>Determine the number of neutrons in one Rubidium-85 atom and one Rubidium-87 atom.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Jadual 8, hitungkan jisim atom relatif bagi rubidium.<span class='en-sub'>Based on Table 8, calculate the relative atomic mass of rubidium.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Unsur litium mempunyai jisim atom relatif 6.92 dan terdiri daripada isotop ⁶Li (x%) serta isotop ⁷Li ((100 − x)%). Hitungkan nilai x.<span class='en-sub'>Lithium has a relative atomic mass of 6.92 and consists of isotopes ⁶Li (x%) and ⁷Li ((100 − x)%). Calculate the value of x.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang ahli arkeologi menemui serpihan tulang purba berusia ribuan tahun. Beliau perlu memilih antara Karbon-14 (separuh hayat = 5 730 tahun) dengan Natrium-24 (separuh hayat = 15 jam) untuk menentukan usia tulang tersebut. Isotop manakah yang paling sesuai? Nilaikan dan berikan dua justifikasi.<span class='en-sub'>An archaeologist discovers ancient bone fragments thousands of years old. She must choose between Carbon-14 (half-life = 5 730 years) and Sodium-24 (half-life = 15 hours) to determine the age of the bones. Which isotope is most suitable? Evaluate and give two justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Rajah 9 menunjukkan susunan zarah bagi tiga keadaan jirim, manakala Jadual 9 menunjukkan takat lebur dan takat didih bagi etanol dan ammonia.<span class='en-sub' style='margin-left:18px;'>Diagram 9 shows particle arrangements in three states of matter, while Table 9 shows melting and boiling points of ethanol and ammonia.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b2_states_particles.png" alt="t4_b2_states_particles"/><div class="diagram-cap">Rajah 9: Susunan zarah pepejal, cecair dan gas<br/><em>Diagram 9: Particle arrangement in solid, liquid and gas</em></div></div><table class="std"><thead><tr><th>Bahan / Substance</th><th>Takat Lebur / MP (°C)</th><th>Takat Didih / BP (°C)</th></tr></thead><tbody><tr><td>Etanol / Ethanol, C₂H₅OH</td><td>−114</td><td>78</td></tr><tr><td>Ammonia, NH₃</td><td>−78</td><td>−33</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Berdasarkan Rajah 9, namakan proses perubahan keadaan jirim daripada:<br/>(i) Pepejal kepada cecair   (ii) Gas kepada cecair<span class='en-sub'>Based on Diagram 9, name the change-of-state process from:<br/>(i) Solid to liquid   (ii) Gas to liquid</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan keadaan fizik bagi etanol dan ammonia pada suhu bilik (25 °C).<span class='en-sub'>State the physical state of ethanol and ammonia at room temperature (25 °C).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Bandingkan kekuatan daya tarikan antara zarah dalam keadaan pepejal dengan keadaan gas.<span class='en-sub'>Compare the strength of forces of attraction between particles in the solid state and the gaseous state.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; Jadual 10 menunjukkan perwakilan piawai bagi empat atom unsur J, K, L dan M. Huruf yang digunakan bukan simbol sebenar unsur.<span class='en-sub' style='margin-left:18px;'>Table 10 shows the standard representations of four atoms J, K, L and M. Letters used are not actual element symbols.</span></div><table class="std"><thead><tr><th>Atom</th><th>Perwakilan Piawai / Standard Representation</th></tr></thead><tbody><tr><td>J</td><td>¹⁴₇J</td></tr><tr><td>K</td><td>²⁰₁₀K</td></tr><tr><td>L</td><td>²⁷₁₃L</td></tr><tr><td>M</td><td>³²₁₆M</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud nombor nukleon.<span class='en-sub'>State the meaning of nucleon number.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tentukan bilangan neutron dan bilangan elektron valens bagi atom M (³²₁₆M).<span class='en-sub'>Determine the number of neutrons and number of valence electrons of atom M (³²₁₆M).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan susunan elektron bagi ion L³⁺ yang terbentuk apabila atom L menderma tiga elektron.<span class='en-sub'>Draw the electron arrangement of an L³⁺ ion formed when atom L donates three electrons.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa atom K (²⁰₁₀K) bersifat lengai dan tidak reaktif secara kimia.<span class='en-sub'>Explain why atom K (²⁰₁₀K) is inert and chemically unreactive.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; Jadual 11 menunjukkan bacaan suhu apabila pepejal asid laurik dipanaskan secara perlahan menggunakan kukus air selama 7 minit.<span class='en-sub' style='margin-left:18px;'>Table 11 shows temperature readings when solid lauric acid is heated gently using a water bath for 7 minutes.</span></div><table class="std"><thead><tr><th>Masa / Time (min)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr></thead><tbody><tr><td>Suhu / Temperature (°C)</td><td>25</td><td>34</td><td>44</td><td>44</td><td>44</td><td>44</td><td>54</td><td>64</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Berdasarkan Jadual 11, tentukan takat lebur bagi asid laurik.<span class='en-sub'>Based on Table 11, determine the melting point of lauric acid.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan sela masa apabila asid laurik wujud sebagai campuran pepejal dan cecair.<span class='en-sub'>State the time interval when lauric acid exists as a mixture of solid and liquid.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa suhu asid laurik meningkat dari minit ke-0 hingga minit ke-2 berdasarkan Teori Kinetik Jirim.<span class='en-sub'>Explain why the temperature of lauric acid increases from minute 0 to minute 2 based on the Kinetic Theory of Matter.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa suhu kekal malar pada 44 °C dari minit ke-2 hingga minit ke-5 walaupun pemanasan diteruskan.<span class='en-sub'>Explain why the temperature remains constant at 44 °C from minute 2 to minute 5 even though heating continues.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang murid memanaskan asid laurik secara terus di atas nyalaan penunu Bunsen tanpa kukus air lalu memperoleh nilai takat lebur 48 °C. Jelaskan punca ralat tersebut dan cadangkan satu langkah pembetulan.<span class='en-sub'>A student heated lauric acid directly over a Bunsen burner flame without a water bath and obtained a melting point of 48 °C. Explain the cause of this error and suggest one correction.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Jadual 12 menunjukkan data bagi dua isotop semula jadi unsur argentum, Ag.<span class='en-sub' style='margin-left:18px;'>Table 12 shows data for two naturally occurring isotopes of silver, Ag.</span></div><table class="std"><thead><tr><th>Isotop / Isotope</th><th>Nombor Proton / Z</th><th>Nombor Nukleon / A</th><th>Kelimpahan Semula Jadi / Natural Abundance (%)</th></tr></thead><tbody><tr><td>Argentum-107 (¹⁰⁷Ag)</td><td>47</td><td>107</td><td>52.0</td></tr><tr><td>Argentum-109 (¹⁰⁹Ag)</td><td>47</td><td>109</td><td>48.0</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud isotop.<span class='en-sub'>State the meaning of isotopes.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Bandingkan sifat kimia dan satu sifat fizik bagi Argentum-107 dan Argentum-109.<span class='en-sub'>Compare the chemical properties and one physical property of Silver-107 and Silver-109.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Jadual 12, hitungkan jisim atom relatif bagi argentum.<span class='en-sub'>Based on Table 12, calculate the relative atomic mass of silver.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Unsur antimoni, Sb mempunyai jisim atom relatif 121.8 dan terdiri daripada 60% isotop ¹²¹Sb serta 40% isotop ᵐSb. Hitungkan nilai nombor nukleon m.<span class='en-sub'>Antimony, Sb has a relative atomic mass of 121.8 and consists of 60% ¹²¹Sb and 40% ᵐSb. Calculate the nucleon number m.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang doktor ingin merawat pesakit yang menghidap hipertiroidisme (kelenjar tiroid terlebih aktif) secara rawatan dalaman. Beliau perlu memilih antara Iodin-131 (separuh hayat = 8 hari, diserap khusus oleh tiroid) dengan Kobalt-60 (separuh hayat = 5.3 tahun, sumber radioterapi luaran). Isotop manakah yang paling wajar dipilih? Nilaikan dan berikan dua justifikasi.<span class='en-sub'>A doctor wants to treat a patient with hyperthyroidism (overactive thyroid gland) via internal therapy. He must choose between Iodine-131 (half-life = 8 days, selectively absorbed by thyroid) and Cobalt-60 (half-life = 5.3 years, external radiotherapy source). Which isotope is most appropriate? Evaluate and give two justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Jadual 5 menunjukkan maklumat bagi empat atom unsur P, Q, R dan S. Huruf yang digunakan bukan simbol sebenar unsur.<span class='en-sub' style='margin-left:18px;'>Table 5 shows information of four atoms P, Q, R and S. Letters used are not actual chemical symbols.</span></div>
+<table class="std"><thead><tr><th>Atom</th><th>Bilangan Proton / Protons</th><th>Bilangan Neutron / Neutrons</th><th>Susunan Elektron / Electron Arrangement</th></tr></thead><tbody>
+<tr><td>P</td><td>6</td><td>6</td><td>2.4</td></tr>
+<tr><td>Q</td><td>6</td><td>8</td><td>2.4</td></tr>
+<tr><td>R</td><td>11</td><td>12</td><td>2.8.1</td></tr>
+<tr><td>S</td><td>17</td><td>18</td><td>2.8.7</td></tr>
+</tbody></table>
+<div class='essay-part'><strong>(a)</strong> Nyatakan dua zarah subatom yang bercas elektrik berserta casnya [PK01: 2m] dan huraikan sumbangan model atom Ernest Rutherford berbanding Niels Bohr [KK01: 2m].<span class='en-sub'>State two electrically charged subatomic particles with their charges [2m] and describe the contribution of Ernest Rutherford&#x27;s atomic model compared to Niels Bohr [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Berdasarkan Jadual 5:<br/>(i) Tuliskan perwakilan piawai ᴬ_Z X bagi atom P, R dan S [3m].<br/>(ii) Lukiskan struktur atom bagi atom R dan nyatakan bilangan elektron valensnya [3m].<span class='en-sub'>Based on Table 5:<br/>(i) Write the standard representation ᴬ_Z X for atoms P, R and S [3m].<br/>(ii) Draw the atomic structure of atom R and state its number of valence electrons [3m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Kenal pasti pasangan isotop dalam Jadual 5. Bandingkan persamaan dan perbezaan antara kedua-dua atom tersebut dari segi struktur atom, sifat kimia dan sifat fizik [6m].<br/>(ii) Atom R membentuk ion R⁺ manakala atom S membentuk ion S⁻. Bandingkan bilangan proton, elektron, susunan elektron dan cas antara atom S dengan ion S⁻ [4m].<span class='en-sub'>(i) Identify the pair of isotopes in Table 5. Compare similarities and differences between them in terms of atomic structure, chemical properties and physical properties [6m].<br/>(ii) Atom R forms R⁺ while atom S forms S⁻. Compare the protons, electrons, electron arrangement and charge of atom S and ion S⁻ [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Naftalena ialah sebatian organik yang sering digunakan di makmal kimia Tingkatan 4 untuk mengkaji lengkung pemanasan dan lengkung penyejukan berdasarkan Teori Kinetik Jirim.<span class='en-sub' style='margin-left:18px;'>Naphthalene is an organic compound frequently used in Form 4 chemistry laboratories to study heating and cooling curves based on the Kinetic Theory of Matter.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud takat beku [PK01: 1m] dan terangkan mengapa suhu kekal malar semasa cecair naftalena membeku pada takat bekunya [KK01: 2m].<span class='en-sub'>State the meaning of freezing point [1m] and explain why the temperature remains constant while liquid naphthalene freezes at its freezing point [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Berdasarkan Teori Kinetik Jirim, terangkan perubahan dari segi susunan zarah, pergerakan zarah, tenaga kinetik dan daya tarikan antara zarah apabila cecair naftalena menyejuk daripada 95 °C kepada 50 °C.<span class='en-sub'>Based on the Kinetic Theory of Matter, explain the changes in particle arrangement, movement, kinetic energy and forces of attraction as liquid naphthalene cools from 95 °C to 50 °C.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan satu eksperimen makmal untuk menentukan takat beku naftalena. Huraian anda mesti merangkumi bahan dan radas [2m], prosedur lengkap [5m] dan langkah mencegah penyejukan lampau [1m].<span class='en-sub'>Describe a laboratory experiment to determine the freezing point of naphthalene. Your answer must include materials and apparatus [2m], complete procedure [5m] and step to prevent supercooling [1m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Lakar graf lengkung penyejukan yang dijangkakan dan tandakan takat beku (80 °C) [3m]. Kemudian terangkan bagaimana bentuk graf berubah jika naftalena TIDAK dikacau semasa penyejukan [2m].<span class='en-sub'>Sketch the expected cooling curve and label the freezing point (80 °C) [3m]. Then explain how the graph shape changes if naphthalene is NOT stirred during cooling [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Jadual 15 menunjukkan maklumat bagi empat atom neutral A, B, C dan D. Huruf yang digunakan bukan simbol sebenar unsur.<span class='en-sub' style='margin-left:18px;'>Table 15 shows information for four neutral atoms A, B, C and D. Letters used are not actual chemical symbols.</span></div>
+<table class="std"><thead><tr><th>Atom</th><th>Bilangan Proton / Protons</th><th>Bilangan Neutron / Neutrons</th><th>Susunan Elektron / Electron Arrangement</th></tr></thead><tbody>
+<tr><td>A</td><td>9</td><td>10</td><td>2.7</td></tr>
+<tr><td>B</td><td>10</td><td>10</td><td>2.8</td></tr>
+<tr><td>C</td><td>12</td><td>12</td><td>2.8.2</td></tr>
+<tr><td>D</td><td>12</td><td>14</td><td>2.8.2</td></tr>
+</tbody></table>
+<div class='essay-part'><strong>(a)</strong> Nyatakan jisim relatif dan cas relatif bagi neutron dan elektron [PK01: 2m], serta huraikan dua perbezaan utama antara Model Atom J.J. Thomson dengan Model Atom Ernest Rutherford [KK01: 2m].<span class='en-sub'>State the relative mass and relative charge of a neutron and an electron [2m], and describe two main differences between J.J. Thomson&#x27;s and Ernest Rutherford&#x27;s atomic models [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Berdasarkan Jadual 15:<br/>(i) Tuliskan perwakilan piawai ᴬ_Z X bagi atom A, B dan C [3m].<br/>(ii) Lukiskan struktur atom bagi atom A [2m] dan nyatakan bilangan elektron valens bagi atom C [1m].<span class='en-sub'>Based on Table 15:<br/>(i) Write the standard representation ᴬ_Z X for atoms A, B and C [3m].<br/>(ii) Draw the atomic structure of atom A [2m] and state the number of valence electrons of atom C [1m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Kenal pasti pasangan isotop dalam Jadual 15. Bandingkan kedua-dua atom tersebut dari segi bilangan proton, bilangan neutron, nombor nukleon, susunan elektron, sifat kimia dan sifat fizik [6m].<br/>(ii) Atom A membentuk ion A⁻ manakala atom C membentuk ion C²⁺. Bandingkan ion A⁻, atom B dan ion C²⁺ dari segi bilangan proton, bilangan elektron, susunan elektron dan cas elektrik [4m].<span class='en-sub'>(i) Identify the pair of isotopes in Table 15. Compare both atoms in terms of protons, neutrons, nucleon number, electron arrangement, chemical properties and physical properties [6m].<br/>(ii) Atom A forms ion A⁻ while atom C forms ion C²⁺. Compare ion A⁻, atom B and ion C²⁺ in terms of protons, electrons, electron arrangement and electrical charge [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Asid laurik ialah asid lemak tepu (takat lebur = 44 °C) yang sering digunakan sebagai pengganti naftalena di makmal sekolah kerana lebih selamat dan kurang berbau tajam untuk mengkaji lengkung pemanasan.<span class='en-sub' style='margin-left:18px;'>Lauric acid is a saturated fatty acid (melting point = 44 °C) frequently used as a safer, low-odour substitute for naphthalene in school laboratories to study heating curves.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud takat lebur [PK01: 1m] dan terangkan mengapa suhu kekal malar pada 44 °C semasa pepejal asid laurik sedang melebur [KK01: 2m].<span class='en-sub'>State the meaning of melting point [1m] and explain why the temperature remains constant at 44 °C while solid lauric acid is melting [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Berdasarkan Teori Kinetik Jirim, terangkan perubahan dari segi susunan zarah, pergerakan zarah, tenaga kinetik dan daya tarikan antara zarah apabila pepejal asid laurik dipanaskan daripada 25 °C kepada 65 °C.<span class='en-sub'>Based on the Kinetic Theory of Matter, explain the changes in particle arrangement, movement, kinetic energy and forces of attraction as solid lauric acid is heated from 25 °C to 65 °C.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan satu eksperimen makmal untuk menentukan takat lebur asid laurik menggunakan kaedah kukus air. Huraian anda mesti merangkumi bahan dan radas [2m], prosedur lengkap [5m] serta satu langkah berjaga-jaga [1m].<span class='en-sub'>Describe a laboratory experiment to determine the melting point of lauric acid using a water bath. Your answer must include materials and apparatus [2m], complete procedure [5m] and one precaution [1m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Lakar graf lengkung pemanasan asid laurik tulen yang dijangkakan dan tandakan takat leburnya (44 °C) [3m]. Kemudian ramalkan dan terangkan dua perubahan pada graf sekiranya sampel asid laurik itu mengandungi sedikit bendasing [2m].<span class='en-sub'>Sketch the expected heating curve of pure lauric acid and label its melting point (44 °C) [3m]. Then predict and explain two changes to the graph if the lauric acid sample contains a small impurity [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Jadual 17 menunjukkan maklumat bagi tiga isotop semula jadi unsur sulfur, S (Nombor proton = 16).<span class='en-sub' style='margin-left:18px;'>Table 17 shows information for three naturally occurring isotopes of sulphur, S (Proton number = 16).</span></div>
+<table class="std"><thead><tr><th>Isotop / Isotope</th><th>Nombor Proton / Z</th><th>Nombor Nukleon / A</th><th>Kelimpahan Semula Jadi / Natural Abundance (%)</th></tr></thead><tbody>
+<tr><td>Sulfur-32 (³²S)</td><td>16</td><td>32</td><td>95.0</td></tr>
+<tr><td>Sulfur-33 (³³S)</td><td>16</td><td>33</td><td>1.0</td></tr>
+<tr><td>Sulfur-34 (³⁴S)</td><td>16</td><td>34</td><td>4.0</td></tr>
+</tbody></table>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud isotop dan kelimpahan semula jadi [PK01: 2m], kemudian terangkan mengapa ³²₁₆S dan ³⁴₁₆S mempunyai sifat kimia yang sama tetapi ketumpatan yang berbeza [KK01: 2m].<span class='en-sub'>State the meaning of isotopes and natural abundance [2m], then explain why ³²₁₆S and ³⁴₁₆S have the same chemical properties but different densities [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> (i) Berdasarkan Jadual 17, hitungkan jisim atom relatif bagi sulfur [3m].<br/>(ii) Lukiskan struktur atom bagi isotop ³²₁₆S [2m] dan nyatakan bilangan neutron bagi isotop ³⁴₁₆S [1m].<span class='en-sub'>(i) Based on Table 17, calculate the relative atomic mass of sulphur [3m].<br/>(ii) Draw the atomic structure of isotope ³²₁₆S [2m] and state the number of neutrons in isotope ³⁴₁₆S [1m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Atom sulfur (³²₁₆S) menerima dua elektron untuk membentuk ion sulfida, S²⁻. Bandingkan atom S dengan ion S²⁻ dari segi bilangan proton, bilangan neutron, bilangan elektron, susunan elektron dan kestabilan [5m].<br/>(ii) Huraikan kegunaan khusus bagi lima isotop berikut dalam bidang masing-masing: Kobalt-60, Iodin-131, Karbon-14, Fosforus-32 dan Natrium-24 [5m].<span class='en-sub'>(i) A sulphur atom (³²₁₆S) gains two electrons to form a sulphide ion, S²⁻. Compare atom S and ion S²⁻ in terms of protons, neutrons, electrons, electron arrangement and stability [5m].<br/>(ii) Describe the specific use of each of these five isotopes in their respective fields: Cobalt-60, Iodine-131, Carbon-14, Phosphorus-32 and Sodium-24 [5m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Fenomena resapan zarah dalam keadaan pepejal, cecair dan gas merupakan bukti eksperimen yang kukuh bagi menyokong Teori Kinetik Jirim.<span class='en-sub' style='margin-left:18px;'>The phenomenon of particle diffusion in solid, liquid and gaseous states provides strong experimental evidence supporting the Kinetic Theory of Matter.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud resapan [PK01: 1m] dan terangkan bagaimana fenomena resapan membuktikan Teori Kinetik Jirim [KK01: 2m].<span class='en-sub'>State the meaning of diffusion [1m] and explain how diffusion proves the Kinetic Theory of Matter [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Bandingkan kadar resapan dalam pepejal, cecair dan gas, serta terangkan perbezaan tersebut dari segi ruang antara zarah dan pergerakan zarah.<span class='en-sub'>Compare the rate of diffusion in solids, liquids and gases, and explain these differences in terms of spaces between particles and particle movement.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Rancangkan satu eksperimen makmal untuk membandingkan kadar resapan zarah dalam keadaan GAS (menggunakan wap bromin) dan dalam keadaan PEPEJAL (menggunakan hablur kuprum(II) sulfat di dalam gel agar-agar). Huraian anda mesti merangkumi bahan dan radas [2m], prosedur lengkap [3m] dan pemerhatian yang dijangkakan [1m].<span class='en-sub'>Plan a laboratory experiment to compare the rate of particle diffusion in GAS (using bromine vapour) and SOLID (using copper(II) sulphate crystals in agar gel). Include materials and apparatus [2m], complete procedure [3m] and expected observations [1m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Seorang murid memasukkan sebutir hablur kalium manganat(VII) ke dalam Bikar P yang berisi air sejuk (5 °C) dan Bikar Q yang berisi air panas (80 °C).<br/>(i) Bikar manakah yang bertukar ungu sepenuhnya dengan lebih cepat? [1m]<br/>(ii) Analisis dan terangkan jawapan anda dari segi suhu, tenaga kinetik, kelajuan pergerakan zarah dan kadar resapan [4m].<span class='en-sub'>A student drops a potassium manganate(VII) crystal into Beaker P containing cold water (5 °C) and Beaker Q containing hot water (80 °C).<br/>(i) Which beaker turns completely purple faster? [1m]<br/>(ii) Analyse and explain your answer in terms of temperature, kinetic energy, speed of particle movement and rate of diffusion [4m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(e)</strong> Guru mewajibkan eksperimen resapan wap bromin dijalankan di dalam kebuk wasap, atau menggantikannya dengan semburan minyak wangi sekiranya dijalankan di makmal terbuka. Nilaikan kewajaran langkah keselamatan ini dengan dua justifikasi.<span class='en-sub'>The teacher requires the bromine vapour diffusion experiment to be conducted inside a fume chamber, or replaced with perfume spray if done in an open lab. Evaluate this safety measure with two justifications.</span><span class='essay-marks'>[2 markah / <em>2 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>

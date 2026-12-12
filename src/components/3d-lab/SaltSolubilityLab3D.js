@@ -69,8 +69,8 @@
           nameEn: "Magnesium sulphate",
           soluble: true,
           hotSoluble: false,
-          obsCold: "Pepejal putih MgSO₄ melarut sepenuhnya dalam air suling membentuk larutan jernih.",
-          obsColdEn: "White solid MgSO₄ dissolves completely in distilled water to form a clear solution.",
+          obsCold: "Pepejal putih MgSO₄ melarut sepenuhnya dalam air suling membentuk larutan tidak berwarna.",
+          obsColdEn: "White solid MgSO₄ dissolves completely in distilled water to form a colourless solution.",
           cat: "Garam Terlarutkan"
         },
         {
@@ -114,8 +114,8 @@
           nameEn: "Sodium chloride",
           soluble: true,
           hotSoluble: false,
-          obsCold: "Pepejal putih NaCl melarut sepenuhnya membentuk larutan tidak berwarna yang jernih.",
-          obsColdEn: "White solid NaCl dissolves completely to form a clear colourless solution.",
+          obsCold: "Pepejal putih NaCl melarut sepenuhnya membentuk larutan tidak berwarna.",
+          obsColdEn: "White solid NaCl dissolves completely to form a colourless solution.",
           cat: "Garam Terlarutkan"
         },
         {
@@ -138,8 +138,8 @@
           hotSoluble: true,
           obsCold: "Tidak larut dalam air sejuk — mendakan putih PbCl₂ mendap di dasar. Perlu Ujian Air Panas (Langkah 3)!",
           obsColdEn: "Insoluble in cold water — white precipitate PbCl₂ settles at the bottom. Requires Hot Water Test (Step 3)!",
-          obsHot: "Melarut sepenuhnya dalam air panas membentuk larutan jernih, kemudian termendak semula sebagai hablur jarum putih apabila disejukkan!",
-          obsHotEn: "Dissolves completely in hot water to form a clear solution, then re-precipitates as white needle-like crystals upon cooling!",
+          obsHot: "Melarut sepenuhnya dalam air panas membentuk larutan tidak berwarna, kemudian termendak semula sebagai hablur jarum putih apabila disejukkan!",
+          obsHotEn: "Dissolves completely in hot water to form a colourless solution, then re-precipitates as white needle-like crystals upon cooling!",
           cat: "Garam Tak Terlarutkan (Larut dalam air panas)"
         }
       ]
@@ -701,7 +701,7 @@
       state.feedback = {
         kind: "info",
         title: `Menambah 5.0 cm³ Air Suling & Mengacau (${fam.short})...<span class="bi-en">Adding 5.0 cm³ Distilled Water & Stirring (${fam.shortEn})...</span>`,
-        text: "Memerhatikan sama ada garam melarut sepenuhnya menjadi larutan jernih atau kekal mendap sebagai baki putih di dasar tabung uji.<span class=\"bi-en\">Observing whether the salt dissolves completely to form a clear solution or remains settled as a white residue at the bottom of the test tube.</span>"
+        text: "Memerhatikan sama ada garam melarut sepenuhnya menjadi larutan tidak berwarna atau kekal mendap sebagai baki putih di dasar tabung uji.<span class=\"bi-en\">Observing whether the salt dissolves completely to form a colourless solution or remains settled as a white residue at the bottom of the test tube.</span>"
       };
       renderUI();
     }

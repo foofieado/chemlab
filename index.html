@@ -13,7 +13,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=75" />
+  <link rel="stylesheet" href="styles.css?v=83" />
+  <link rel="stylesheet" href="mobile-ux.css?v=85" />
 </head>
 <body>
   <!-- Latar Molekul Heksagon Futuristik (Sifar Gangguan Bacaan) -->
@@ -21,6 +22,18 @@
   <!-- ==================== BAR NAVIGASI UTAMA ==================== -->
   <header class="topbar">
     <div class="topbar-inner">
+      <!-- Bar Atas 1-Baris Khas Telefon Pintar (<= 768px) -->
+      <div id="mobileAppBar" class="mob-appbar" role="navigation" aria-label="Bar Pantas Telefon Pintar">
+        <button id="mobChapterTrigger" class="mob-ch-trigger" type="button" aria-label="Pilih Bab KSSM / Choose KSSM Chapter">
+          <span id="mobAppBarBadge" class="mob-ch-badge">T4 B1</span>
+          <span id="mobAppBarTitle" class="mob-ch-name">Pengenalan kepada Kimia</span>
+          <span class="mob-ch-chev" aria-hidden="true">▾</span>
+        </button>
+        <button id="mobSearchBtn" class="mob-icon-btn" type="button" aria-label="Carian Pantas / Quick Search" title="Cari">⌕</button>
+        <button id="mobLangBtn" class="mob-lang-btn" type="button" aria-label="Tukar Bahasa / Switch Language" title="BM / EN / DLP">BM</button>
+        <button id="mobMoreTopBtn" class="mob-icon-btn" type="button" aria-label="Menu Utiliti &amp; Lagi / Utilities Menu" title="Lagi">⋮</button>
+      </div>
+
       <div class="topbar-left">
         <button id="mobileMenuBtn" class="icon-btn lg-hidden" type="button" aria-label="Buka Menu Bab" title="Buka Menu Bab">
           <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
@@ -190,6 +203,15 @@
     </aside>
 
     <main class="workspace">
+      <!-- Sepanduk Profil Nipis (Tidak Mengganggu) Khas Telefon Pintar -->
+      <div id="mobileProfileBanner" class="mob-profile-banner hidden no-print" role="region" aria-label="Profil Pelajar">
+        <span class="mob-pb-text">👤 <span class="bi-bm-inline">Isi Profil Pelajar untuk rekod PBD</span><span class="bi-sep"> </span><em class="bi-en-inline">Set Student Profile for PBD sync</em></span>
+        <span class="mob-pb-actions">
+          <button id="mobProfileFillBtn" class="mob-pb-fill" type="button"><span class="bi-bm-inline">Isi</span><span class="bi-sep"> </span><em class="bi-en-inline">Fill</em></button>
+          <button id="mobProfileDismissBtn" class="mob-pb-close" type="button" aria-label="Tutup / Dismiss">✕</button>
+        </span>
+      </div>
+
       <!-- Bar Kawalan Atas Ruang Kerja: Tab Segmen Modul Utama + Penukar Tingkatan -->
       <section class="workspace-top-hub no-print" aria-label="Navigasi Modul Utama dan Tingkatan / Main Modules and Form Navigation">
         <div class="hub-row-primary">
@@ -244,6 +266,22 @@
 
       <!-- Paparan Ruang Kerja Bab -->
       <div id="chapterWorkspaceView" class="stack-lg">
+        <!-- Bar Konteks Mini Khas Telefon Pintar (38px: Prev | Tab & DSKP | Next) -->
+        <div id="mobileContextBar" class="mob-context-bar no-print">
+          <button id="mobCtxPrevBtn" class="mob-ctx-nav" type="button" aria-label="Bab Sebelum / Previous Chapter">◀</button>
+          <div class="mob-ctx-center">
+            <span id="mobCtxTabLabel" class="mob-ctx-tab-lbl">📖 Nota &amp; Peta Minda</span>
+            <button id="mobDskpToggle" class="mob-dskp-pill" type="button">DSKP ▾</button>
+          </div>
+          <button id="mobCtxNextBtn" class="mob-ctx-nav" type="button" aria-label="Bab Seterusnya / Next Chapter">▶</button>
+        </div>
+
+        <!-- Penukar 2-Pil Amali Wajib | Simulasi 3D Khas Telefon Apabila di Tab Lab -->
+        <div id="mobileLabSwitcher" class="mob-lab-switcher hidden no-print" role="tablist">
+          <button type="button" class="mob-lab-btn active" data-mob-lab="amali">🧪 <span class="bi-bm-inline">Amali Wajib</span><span class="bi-sep"> </span><em class="bi-en-inline">Compulsory Labs</em></button>
+          <button type="button" class="mob-lab-btn" data-mob-lab="simulasi">🔬 <span class="bi-bm-inline">Simulasi 3D</span><span class="bi-sep"> </span><em class="bi-en-inline">3D Simulations</em></button>
+        </div>
+
         <!-- Kad Hero Bab -->
         <section class="chapter-hero">
           <svg class="hero-molecule-art" viewBox="0 0 260 180" fill="none" aria-hidden="true">
@@ -541,24 +579,95 @@
 
   <!-- ==================== BAR NAVIGASI DOK BAWAH TELEFON PINTAR ==================== -->
   <nav id="mobileBottomNav" class="mobile-bottom-nav no-print" aria-label="Navigasi Pantas Telefon Pintar / Mobile Quick Navigation">
-    <button type="button" class="mbn-btn" data-mbn="menu"><span class="mbn-ico">📚</span><small><span class="bi-bm">Bab</span><em class="bi-en-sub">Chapters</em></small></button>
     <button type="button" class="mbn-btn" data-mbn="nota"><span class="mbn-ico">📖</span><small><span class="bi-bm">Nota</span><em class="bi-en-sub">Notes</em></small></button>
-    <button type="button" class="mbn-btn" data-mbn="amali"><span class="mbn-ico">🧪</span><small><span class="bi-bm">Amali</span><em class="bi-en-sub">Labs</em></small></button>
-    <button type="button" class="mbn-btn" data-mbn="simulasi"><span class="mbn-ico">🔬</span><small><span class="bi-bm">3D Lab</span><em class="bi-en-sub">3D Lab</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="bahan"><span class="mbn-ico">🎯</span><small><span class="bi-bm">Modul</span><em class="bi-en-sub">Module</em></small></button>
     <button type="button" class="mbn-btn" data-mbn="modul"><span class="mbn-ico">✅</span><small><span class="bi-bm">Kuiz</span><em class="bi-en-sub">Quiz</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="lab"><span class="mbn-ico">🧪</span><small><span class="bi-bm">Lab 3D</span><em class="bi-en-sub">3D Lab</em></small></button>
+    <button type="button" class="mbn-btn" data-mbn="more"><span class="mbn-ico">☰</span><small><span class="bi-bm">Lagi</span><em class="bi-en-sub">More</em></small></button>
   </nav>
+
+  <!-- ==================== BOTTOM SHEET 1: PEMILIH BAB PANTAS TELEFON ==================== -->
+  <div id="mobileChapterSheet" class="mob-sheet-backdrop hidden no-print" role="dialog" aria-modal="true" aria-label="Pilih Bab Kimia KSSM / Choose KSSM Chapter">
+    <div class="mob-sheet">
+      <div class="mob-sheet-handle" aria-hidden="true"></div>
+      <div class="mob-sheet-head">
+        <strong>📚 <span class="bi-bm-inline">Pilih Bab Kimia KSSM</span><span class="bi-sep"> </span><em class="bi-en-inline">Choose KSSM Chapter</em></strong>
+        <button type="button" class="mob-icon-btn" data-close-mob-sheet aria-label="Tutup / Close">✕</button>
+      </div>
+      <div class="mob-form-tabs" role="tablist">
+        <button type="button" class="mob-form-tab active" data-mob-form="4">Tingkatan 4 (8 Bab)</button>
+        <button type="button" class="mob-form-tab" data-mob-form="5">Tingkatan 5 (5 Bab)</button>
+      </div>
+      <div id="mobChapterSheetList" class="mob-sheet-body mob-ch-list"></div>
+    </div>
+  </div>
+
+  <!-- ==================== BOTTOM SHEET 2: MENU LAGI & UTILITI TELEFON ==================== -->
+  <div id="mobileMoreSheet" class="mob-sheet-backdrop hidden no-print" role="dialog" aria-modal="true" aria-label="Menu Lagi &amp; Utiliti ChemLab">
+    <div class="mob-sheet">
+      <div class="mob-sheet-handle" aria-hidden="true"></div>
+      <div class="mob-sheet-head">
+        <strong>⚛️ <span class="bi-bm-inline">Hab &amp; Utiliti ChemLab</span><span class="bi-sep"> </span><em class="bi-en-inline">ChemLab Hub &amp; Tools</em></strong>
+        <button type="button" class="mob-icon-btn" data-close-mob-sheet aria-label="Tutup / Close">✕</button>
+      </div>
+      <div class="mob-sheet-body">
+        <div class="mob-sheet-section-lbl"><span class="bi-bm-inline">Peperiksaan &amp; Pemulihan</span><span class="bi-sep"> </span><em class="bi-en-inline">Exam &amp; Mastery</em></div>
+        <div class="mob-tile-grid">
+          <button type="button" class="mob-tile-btn accent" data-mob-action="spm"><span class="mt-ico">📄</span><span><span class="bi-bm-inline">Soalan &amp; Percubaan SPM</span><span class="bi-sep"> </span><em class="bi-en-inline">SPM Papers</em></span></button>
+          <button type="button" class="mob-tile-btn" data-mob-action="spmRef"><span class="mt-ico">📋</span><span><span class="bi-bm-inline">Lampiran Rumus SPM</span><span class="bi-sep"> </span><em class="bi-en-inline">SPM Ref Sheet</em></span></button>
+          <button type="button" class="mob-tile-btn" data-mob-action="clinic"><span class="mt-ico">🆘</span><span><span class="bi-bm-inline">Klinik Asas</span><span class="bi-sep"> </span><em class="bi-en-inline">Basic Clinic</em></span></button>
+          <button type="button" class="mob-tile-btn" data-mob-action="diag"><span class="mt-ico">📊</span><span><span class="bi-bm-inline">Diagnostik PBD</span><span class="bi-sep"> </span><em class="bi-en-inline">PBD Report</em></span></button>
+          <button type="button" class="mob-tile-btn" data-mob-action="masterAmali"><span class="mt-ico">🧪</span><span><span class="bi-bm-inline">Senarai 46 Amali</span><span class="bi-sep"> </span><em class="bi-en-inline">All 46 Labs</em></span></button>
+          <button type="button" class="mob-tile-btn" data-mob-action="share"><span class="mt-ico">📱</span><span><span class="bi-bm-inline">Kongsi / Kod QR</span><span class="bi-sep"> </span><em class="bi-en-inline">Share / QR</em></span></button>
+        </div>
+
+        <div class="mob-sheet-section-lbl"><span class="bi-bm-inline">Paparan &amp; Bahasa</span><span class="bi-sep"> </span><em class="bi-en-inline">Display &amp; Language</em></div>
+        <div class="mob-control-row">
+          <span>🔤 Bahasa</span>
+          <div class="mob-pill-group">
+            <button type="button" class="mob-mini-pill" data-mob-lang="bm">BM</button>
+            <button type="button" class="mob-mini-pill" data-mob-lang="en">EN</button>
+            <button type="button" class="mob-mini-pill" data-mob-lang="dlp">DLP</button>
+          </div>
+        </div>
+        <div class="mob-control-row">
+          <span>🌓 Mod Cahaya</span>
+          <div class="mob-pill-group">
+            <button type="button" class="mob-mini-pill" data-mob-dark="false">☀ Terang</button>
+            <button type="button" class="mob-mini-pill" data-mob-dark="true">☾ Gelap</button>
+          </div>
+        </div>
+        <div class="mob-control-row">
+          <span>🔠 Saiz Teks</span>
+          <div class="mob-pill-group">
+            <button type="button" class="mob-mini-pill" data-mob-font="sm">A-</button>
+            <button type="button" class="mob-mini-pill" data-mob-font="md">A</button>
+            <button type="button" class="mob-mini-pill" data-mob-font="lg">A+</button>
+          </div>
+        </div>
+
+        <div class="mob-sheet-section-lbl"><span class="bi-bm-inline">Akaun &amp; Guru</span><span class="bi-sep"> </span><em class="bi-en-inline">Account &amp; Teacher</em></div>
+        <div class="mob-tile-grid">
+          <button type="button" class="mob-tile-btn" data-mob-action="profile"><span class="mt-ico">👤</span><span>Profil Pelajar<br/><small id="mobMoreProfileSub" style="font-weight:500;opacity:0.75;">Belum diisi</small></span></button>
+          <button type="button" class="mob-tile-btn" data-mob-action="theme"><span class="mt-ico">🎨</span><span><span class="bi-bm-inline">Tema Warna</span><span class="bi-sep"> </span><em class="bi-en-inline">Color Theme</em></span></button>
+          <button type="button" class="mob-tile-btn" data-mob-action="teacher" style="grid-column:1 / -1;"><span class="mt-ico">⚙</span><span><span class="bi-bm-inline">Tukar ke Mod Guru (CMS &amp; Skema)</span><span class="bi-sep"> </span><em class="bi-en-inline">Teacher Mode</em></span></button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- ==================== FOOTER ==================== -->
   <footer class="footer">
     <p><strong id="footerSiteTitle">Mutiara ChemLab</strong> &bull; <span class="bi-bm">Panitia Kimia SMK Mutiara, Labuan &bull; Nota Visual &amp; Peta Minda Kimia KSSM, 46 Amali Wajib (100% Simulasi Makmal 3D), Klinik Asas, Kad Laporan Diagnostik &amp; Bank Soalan SPM</span><span class="bi-en">Chemistry Panel SMK Mutiara, Labuan &bull; KSSM Chemistry Visual Notes &amp; Mind Maps, 46 Compulsory Experiments (100% 3D Virtual Labs), Basic Clinic, Diagnostic Report Card &amp; SPM Question Bank</span></p>
   </footer>
 
-  <script src="bilingual.js?v=75"></script>
-  <script src="data.js?v=69"></script>
-  <script src="notes-t4.js?v=69"></script>
-  <script src="notes-t5.js?v=69"></script>
-  <script src="diagrams.js?v=69"></script>
-  <script src="spm-bank.js?v=69"></script>
+  <script src="bilingual.js?v=78"></script>
+  <script src="data.js?v=84"></script>
+  <script src="notes-t4.js?v=79"></script>
+  <script src="notes-t5.js?v=79"></script>
+  <script src="spm-guides.js?v=84"></script>
+  <script src="diagrams.js?v=84"></script>
+  <script src="spm-bank.js?v=78"></script>
   <script src="quizzes-bank.js?v=69"></script>
   <script>window.CHEMQUEST_2025 = [];</script>
   <script src="chemquest/cq-t4-b1.js?v=69"></script>
@@ -569,11 +678,16 @@
   <script src="chemquest/cq-t4-b6.js?v=69"></script>
   <script src="chemquest/cq-t4-b7.js?v=69"></script>
   <script src="chemquest/cq-t4-b8.js?v=69"></script>
-  <script src="chemquest/cq-t5-b1.js?v=69"></script>
+  <script src="chemquest/cq-t5-b1.js?v=78"></script>
   <script src="chemquest/cq-t5-b2.js?v=69"></script>
   <script src="chemquest/cq-t5-b3.js?v=69"></script>
   <script src="chemquest/cq-t5-b4.js?v=69"></script>
   <script src="chemquest/cq-t5-b5.js?v=69"></script>
+  <script src="mip2025/mip-obj-t4.js?v=76"></script>
+  <script src="mip2025/mip-obj-t5.js?v=76"></script>
+  <script src="mip2025/mip-subj-t4.js?v=76"></script>
+  <script src="mip2025/mip-subj-t5.js?v=76"></script>
+  <script src="mip2025/mip-analysis.js?v=76"></script>
   <script src="src/components/3d-lab/vendor/three.min.js?v=40"></script>
   <script src="src/components/3d-lab/vendor/OrbitControls.js?v=40"></script>
   <script src="src/components/3d-lab/ApparatusLibrary.js?v=75"></script>
@@ -582,14 +696,14 @@
   <script src="src/components/3d-lab/RateConcLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/ElectrolysisLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/SaltPrepLab3D.js?v=69"></script>
-  <script src="src/components/3d-lab/GalvanicLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/GalvanicLab3D.js?v=84"></script>
   <script src="src/components/3d-lab/HeatNeutLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/VulcanizationLab3D.js?v=69"></script>
-  <script src="src/components/3d-lab/QualitativeAnalysisLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/QualitativeAnalysisLab3D.js?v=78"></script>
   <script src="src/components/3d-lab/RustingLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/AlkaneAlkeneLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/NaphthaleneLab3D.js?v=69"></script>
-  <script src="src/components/3d-lab/EmpFormulaLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/EmpFormulaLab3D.js?v=78"></script>
   <script src="src/components/3d-lab/Group117Lab3D.js?v=75"></script>
   <script src="src/components/3d-lab/IonicCovLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/RateSizeCatLab3D.js?v=69"></script>
@@ -599,16 +713,16 @@
   <script src="src/components/3d-lab/LatexSoapLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/HeatCombustionLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/ElectrolysisFactorsAppLab3D.js?v=69"></script>
-  <script src="src/components/3d-lab/HeatSaltLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/HeatSaltLab3D.js?v=78"></script>
   <script src="src/components/3d-lab/SolubilityTempLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/Period3OxidesLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/AcidAlkaliWaterLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/PhConcentrationLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/AcidChemLab3D.js?v=69"></script>
-  <script src="src/components/3d-lab/AlkaliChemLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/AlkaliChemLab3D.js?v=78"></script>
   <script src="src/components/3d-lab/StdSolutionLab3D.js?v=69"></script>
-  <script src="src/components/3d-lab/SaltSolubilityLab3D.js?v=69"></script>
-  <script src="src/components/3d-lab/InsolubleSaltLab3D.js?v=69"></script>
+  <script src="src/components/3d-lab/SaltSolubilityLab3D.js?v=78"></script>
+  <script src="src/components/3d-lab/InsolubleSaltLab3D.js?v=78"></script>
   <script src="src/components/3d-lab/ContinuousVarLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/AlloyHardnessLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/UTubeRedoxLab3D.js?v=69"></script>
@@ -619,11 +733,13 @@
   <script src="src/components/3d-lab/NylonSynthesisLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/LatexDippingLab3D.js?v=69"></script>
   <script src="src/components/3d-lab/SaponificationLab3D.js?v=69"></script>
-  <script src="simulations.js?v=69"></script>
+  <script src="simulations.js?v=84"></script>
   <script src="qr-svg.js?v=74"></script>
-  <script src="clinic-basic.js?v=75"></script>
-  <script src="curriculum-kssm.js?v=74"></script>
-  <script src="spm-pro.js?v=71"></script>
-  <script src="app.js?v=75"></script>
+  <script src="clinic-basic.js?v=78"></script>
+  <script src="curriculum-kssm.js?v=78"></script>
+  <script src="spm-pro.js?v=78"></script>
+  <script src="modul-smkm/modul-smkm-renderer.js?v=85"></script>
+  <script src="app.js?v=85"></script>
+  <script src="mobile-ux.js?v=85"></script>
 </body>
 </html>

@@ -1,0 +1,1058 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T4 BAB 5 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 4 &bull; BAB 5: IKATAN KIMIA</div>
+      <div class="ch-en">Form 4 &bull; Chapter 5: Chemical Bond</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 5.1 Asas Pembentukan Sebatian &bull; 5.2 Ikatan Ion &bull; 5.3 Ikatan Kovalen &bull; 5.4 Ikatan Hidrogen &bull; 5.5 Ikatan Datif &bull; 5.6 Ikatan Logam &bull; 5.7 Sebatian Ion dan Sebatian Kovalen</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b5_ionic_covalent.png" alt="t4_b5_ionic_covalent"/><div class="diagram-cap">Rajah 0.1: Perbandingan pembentukan Ikatan Ion (NaCl — pemindahan e⁻) dan Ikatan Kovalen Ganda Dua (CO₂ — perkongsian e⁻)<br/><em>Diagram 0.1: Comparison of Ionic Bond (NaCl — electron transfer) and Double Covalent Bond (CO₂ — electron sharing)</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>Ikatan Ion (Logam + Bukan Logam)</strong><span class='en-sub'>Ionic Bond (Metal + Non-metal)</span></td><td>Terbentuk melalui <strong>pemindahan elektron</strong> daripada atom logam (derma e⁻ membentuk <strong>kation</strong> positif) kepada atom bukan logam (terima e⁻ membentuk <strong>anion</strong> negatif) untuk mencapai <strong>susunan elektron oktet/duplet stabil</strong>. Ion berlawanan cas tertarik oleh <strong>daya tarikan elektrostatik yang kuat</strong>.<span class='en-sub'>Formed by <strong>electron transfer</strong> from metal atom (donates e⁻ to form <strong>cation</strong>) to non-metal atom (accepts e⁻ to form <strong>anion</strong>) to achieve a <strong>stable octet/duplet arrangement</strong>. Oppositely charged ions are held by <strong>strong electrostatic forces of attraction</strong>.</span></td></tr>
+<tr><td><strong>Ikatan Kovalen (Bukan Logam + Bukan Logam)</strong><span class='en-sub'>Covalent Bond (Non-metal + Non-metal)</span></td><td>Terbentuk melalui <strong>perkongsian pasangan elektron</strong> antara atom bukan logam untuk mencapai susunan duplet/oktet stabil. <strong>Ikatan tunggal</strong> (1 pasang e⁻: H₂, Cl₂, H₂O, CH₄, NH₃), <strong>ikatan ganda dua</strong> (2 pasang e⁻: O₂, CO₂), <strong>ikatan ganda tiga</strong> (3 pasang e⁻: N₂).<span class='en-sub'>Formed by <strong>sharing pairs of electrons</strong> between non-metal atoms to achieve stable duplet/octet. <strong>Single bond</strong> (1 pair: H₂, H₂O, CH₄), <strong>double bond</strong> (2 pairs: O₂, CO₂), <strong>triple bond</strong> (3 pairs: N₂).</span></td></tr>
+<tr><td><strong>Ikatan Hidrogen</strong><span class='en-sub'>Hydrogen Bond</span></td><td>Daya tarikan antara <strong>atom hidrogen (H)</strong> yang telah terikat secara kovalen dengan atom berelektronegatifan tinggi (<strong>N, O atau F</strong>) dengan <strong>pasangan elektron bebas</strong> pada atom <strong>N, O atau F</strong> molekul lain. Kesan: menaikkan takat didih (H₂O, HF, NH₃), etanol larut dalam air, rambut basah melekat.<span class='en-sub'>Attraction between a <strong>hydrogen atom (H)</strong> covalently bonded to a highly electronegative atom (<strong>N, O or F</strong>) and a <strong>lone pair</strong> on <strong>N, O or F</strong> of another molecule. Effects: raises BP (H₂O, HF, NH₃), ethanol dissolves in water, wet hair sticks together.</span></td></tr>
+<tr><td><strong>Ikatan Datif (Ikatan Koordinat)</strong><span class='en-sub'>Dative (Coordinate) Bond</span></td><td>Jenis ikatan kovalen di mana <strong>pasangan elektron yang dikongsi disumbangkan oleh SATU atom sahaja</strong>. Contoh wajib KSSM: <strong>Ion ammonium, NH₄⁺</strong> (atom N dalam NH₃ sumbang 1 pasang e⁻ bebas kepada ion H⁺) dan <strong>ion hidroksonium, H₃O⁺</strong> (atom O dalam H₂O sumbang 1 pasang e⁻ bebas kepada H⁺).<span class='en-sub'>A covalent bond where the <strong>shared pair of electrons is contributed by ONE atom only</strong>. Core KSSM examples: <strong>Ammonium ion, NH₄⁺</strong> (N in NH₃ donates lone pair to H⁺) and <strong>hydroxonium ion, H₃O⁺</strong> (O in H₂O donates lone pair to H⁺).</span></td></tr>
+<tr><td><strong>Ikatan Logam</strong><span class='en-sub'>Metallic Bond</span></td><td><strong>Daya tarikan elektrostatik antara lautan elektron valens yang dinyahsetempatkan dengan ion logam bercas positif</strong>. Elektron dinyahsetempatkan bebas bergerak membawa cas elektrik — sebab logam mengkonduksikan elektrik dalam keadaan <strong>pepejal dan leburan</strong>.<span class='en-sub'><strong>Electrostatic attraction between the sea of delocalised valence electrons and positively charged metal ions</strong>. Free-moving delocalised electrons conduct electricity in <strong>solid and molten</strong> states.</span></td></tr>
+<tr><td><strong>Sifat Fizik: Ion vs Kovalen Ringkas</strong><span class='en-sub'>Physical Properties: Ionic vs Simple Covalent</span></td><td><strong>Sebatian Ion (NaCl, MgO):</strong> Takat lebur/didih <strong>tinggi</strong> (daya elektrostatik kuat perlu banyak tenaga haba); konduksi elektrik dalam <strong>leburan &amp; akueus sahaja</strong> (<strong>ion bebas bergerak</strong>), TIDAK dalam pepejal (ion terikat tetap); larut dalam air, tak larut pelarut organik.<br/><strong>Kovalen Ringkas (CH₄, CCl₄):</strong> Takat lebur/didih <strong>rendah</strong> (daya van der Waals antara molekul lemah); <strong>tidak mengkonduksikan elektrik</strong> (<strong>molekul neutral</strong>, tiada ion bebas); larut dalam pelarut organik.<span class='en-sub'><strong>Ionic:</strong> <strong>High MP/BP</strong> (strong electrostatic forces); conducts in <strong>molten/aqueous only</strong> (<strong>free-moving ions</strong>), not solid.<br/><strong>Simple Covalent:</strong> <strong>Low MP/BP</strong> (weak intermolecular van der Waals forces); <strong>non-conductor</strong> (<strong>neutral molecules</strong>).</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; Formula Ion daripada Susunan Elektron: X (2.8.2 → X²⁺) + Y (2.8.7 → Y⁻) ⇒ Formula: XY₂ <span class='en-inline'>/ Ionic formula from electron arrangement: X²⁺ + 2Y⁻ ⇒ XY₂</span></div>
+<div style='margin-top:3px;'>&bull; Formula Kovalen daripada Susunan Elektron: C (2.4, perlu 4 e⁻) + O (2.6, perlu 2 e⁻) ⇒ Formula: CO₂ (2 ikatan ganda dua) <span class='en-inline'>/ Covalent formula: C (needs 4) + 2 O (each needs 2) ⇒ CO₂ (2 double bonds)</span></div>
+<div style='margin-top:3px;'>&bull; Pembentukan Ion Ammonium (Ikatan Datif):  NH₃ + H⁺ → NH₄⁺   |   H₂O + H⁺ → H₃O⁺ <span class='en-inline'>/ Dative bond formation: NH₃ + H⁺ → NH₄⁺   |   H₂O + H⁺ → H₃O⁺</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Jenis Ikatan &amp; Sifat Fizik)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (Bond Types &amp; Physical Properties)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Ikatan ion terbentuk antara atom logam dengan atom bukan logam melalui ( pemindahan / perkongsian ) elektron.<span class='en-sub'>An ionic bond forms between a metal and a non-metal via electron ( transfer / sharing ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Sebatian kovalen ringkas mempunyai takat didih yang ( tinggi / rendah ) kerana daya tarikan antara molekul (van der Waals) adalah ( kuat / lemah ).<span class='en-sub'>Simple covalent compounds have ( high / low ) boiling points because intermolecular van der Waals forces are ( strong / weak ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Pepejal natrium klorida ( boleh / tidak boleh ) mengkonduksikan elektrik kerana ion-ionnya terikat pada kedudukan tetap, tetapi leburan NaCl ( boleh / tidak boleh ) mengkonduksikan elektrik kerana terdapat ion bebas bergerak.<span class='en-sub'>Solid NaCl ( can / cannot ) conduct electricity as ions are fixed, but molten NaCl ( can / cannot ) conduct electricity due to free-moving ions.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Dalam ion ammonium NH₄⁺, terdapat tiga ikatan kovalen tunggal dan satu ikatan ( hidrogen / datif / logam ).<span class='en-sub'>In ammonium ion NH₄⁺, there are three single covalent bonds and one ( hydrogen / dative / metallic ) bond.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Air (H₂O) mempunyai takat didih lebih tinggi daripada hidrogen sulfida (H₂S) kerana wujud ikatan ( hidrogen / ion ) antara molekul air.<span class='en-sub'>Water (H₂O) has a higher boiling point than H₂S due to ( hydrogen / ionic ) bonds between water molecules.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Ramalan Jenis Ikatan &amp; Formula Sebatian</strong><span class='en-sub'>Drill 2: Predicting Bond Type &amp; Compound Formula Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut berdasarkan nombor proton unsur P (6), Q (8), R (12) dan S (17).<span class='en-sub'>Complete the table based on proton numbers P (6), Q (8), R (12) and S (17).</span></div>
+<table class="std"><thead><tr><th>Pasangan Unsur</th><th>Susunan Elektron</th><th>Jenis Ikatan (Ion/Kovalen)</th><th>Formula Sebatian</th><th>Konduksi Elektrik (Leburan)</th></tr></thead><tbody>
+<tr><td style='height:26px;'>R (12) dan S (17)</td><td style='height:26px;'>R: 2.8.2 ; S: 2.8.7</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>R (12) dan Q (8)</td><td style='height:26px;'>R: 2.8.2 ; Q: 2.6</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>P (6) dan Q (8)</td><td style='height:26px;'>P: 2.4 ; Q: 2.6</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>P (6) dan S (17)</td><td style='height:26px;'>P: 2.4 ; S: 2.8.7</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Latih Tubi Ayat Skema Ikatan Hidrogen, Datif &amp; Logam</strong><span class='en-sub'>Drill 3: Sentence Drills for Hydrogen, Dative &amp; Metallic Bonds</span>
+<div style='margin:3px 0 5px;'>Jawab dengan ringkas menggunakan kata kunci LPM:<span class='en-sub'>Answer concisely using LPM keywords:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Nyatakan tiga unsur berelektronegatifan tinggi yang membolehkan pembentukan ikatan hidrogen:<span class='en-sub'>State three highly electronegative elements enabling hydrogen bonding:</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Terangkan secara ringkas bagaimana ikatan datif terbentuk apabila NH₃ bertindak balas dengan ion H⁺:<span class='en-sub'>Briefly explain how a dative bond forms when NH₃ reacts with H⁺:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Mengapakah kuprum boleh mengkonduksikan elektrik dalam keadaan pepejal?<span class='en-sub'>Why can copper conduct electricity in the solid state?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Lukisan Susunan Elektron Sebatian Ion &amp; Kovalen</strong><span class='en-sub'>Drill 4: Drawing Electron Arrangements of Ionic &amp; Covalent Compounds</span>
+<div style='margin:3px 0 5px;'>Lukiskan susunan elektron lengkap bagi sebatian MgO (Mg: 12, O: 8) dan molekul NH₃ (N: 7, H: 1).<span class='en-sub'>Draw complete electron arrangements for MgO (Mg: 12, O: 8) and NH₃ (N: 7, H: 1).</span></div>
+<div class='draw-box'><strong>Kotak A: Sebatian ion Magnesium oksida, MgO — [Mg]²⁺ (2.8) dan [O]²⁻ (2.8)</strong> / <em>Box A: Ionic compound MgO — [Mg]²⁺ (2.8) and [O]²⁻ (2.8)</em></div>
+<div class='draw-box'><strong>Kotak B: Molekul kovalen Ammonia, NH₃ — 1 N (2.5) berkongsi 3 ikatan tunggal dengan 3 H (1), 1 pasang e⁻ bebas pada N</strong> / <em>Box B: Covalent molecule NH₃ — 1 N sharing 3 single bonds with 3 H, 1 lone pair on N</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Kestabilan Elektron, Ikatan Ion &amp; Kovalen)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (Electron Stability, Ionic &amp; Covalent Bonds)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Gas adi seperti helium dan neon tidak membentuk ikatan kimia kerana telah mencapai susunan elektron ( duplet atau oktet / tidak stabil ) yang stabil.<span class='en-sub'>Noble gases such as helium and neon do not form chemical bonds because they have achieved a ( duplet or octet / unstable ) stable electron arrangement.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Atom logam ( menderma / menerima ) elektron valens untuk membentuk ion bercas ( positif / negatif ) yang disebut kation.<span class='en-sub'>Metal atoms ( donate / accept ) valence electrons to form ( positively / negatively ) charged ions called cations.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Dalam molekul oksigen (O₂), dua atom oksigen berkongsi ( dua / tiga ) pasangan elektron untuk membentuk ikatan kovalen ( ganda dua / ganda tiga ).<span class='en-sub'>In an oxygen molecule (O₂), two oxygen atoms share ( two / three ) pairs of electrons to form a ( double / triple ) covalent bond.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Atom litium (susunan elektron 2.1) menderma satu elektron untuk mencapai susunan elektron ( duplet / oktet ) yang stabil.<span class='en-sub'>A lithium atom (electron arrangement 2.1) donates one electron to achieve a stable ( duplet / octet ) electron arrangement.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Sebatian kovalen struktur gergasi seperti silikon(IV) oksida (SiO₂) mempunyai takat lebur yang sangat ( tinggi / rendah ) kerana semua atom dihubungkan oleh ( ikatan kovalen kuat / daya van der Waals lemah ).<span class='en-sub'>Giant covalent compounds such as silicon(IV) oxide (SiO₂) have a very ( high / low ) melting point because all atoms are linked by ( strong covalent bonds / weak van der Waals forces ).</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Perbandingan Enam Jenis Ikatan &amp; Struktur Kimia</strong><span class='en-sub'>Drill 6: Comparison Table of Six Types of Chemical Bonds &amp; Structures</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut bagi membezakan jenis zarah, daya tarikan dan contoh bahan.<span class='en-sub'>Complete the table below to distinguish particle types, attractive forces and examples.</span></div>
+<table class="std"><thead><tr><th>Jenis Ikatan / Struktur</th><th>Zarah Terlibat</th><th>Daya Tarikan Utama</th><th>Contoh Bahan</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Ikatan Ion</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kovalen Ringkas</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kovalen Gergasi</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Ikatan Hidrogen</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Ikatan Datif</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Ikatan Logam</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Latih Tubi Ayat Skema Sifat Fizik Sebatian Ion vs Kovalen</strong><span class='en-sub'>Drill 7: Sentence Drills on Physical Properties of Ionic vs Covalent Compounds</span>
+<div style='margin:3px 0 5px;'>Jawab setiap soalan dengan tepat menggunakan kata kunci LPM:<span class='en-sub'>Answer each question accurately using LPM keywords:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Mengapakah takat lebur natrium klorida (801 °C) jauh lebih tinggi daripada karbon tetraklorida (−23 °C)?<span class='en-sub'>Why is the melting point of sodium chloride (801 °C) much higher than tetrachloromethane (−23 °C)?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Mengapakah larutan akueus kalium klorida boleh mengkonduksikan elektrik tetapi pepejal kalium klorida tidak boleh?<span class='en-sub'>Why can aqueous potassium chloride conduct electricity while solid potassium chloride cannot?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Mengapakah kebanyakan sebatian kovalen ringkas tidak larut di dalam air tetapi larut dalam pelarut organik?<span class='en-sub'>Why are most simple covalent compounds insoluble in water but soluble in organic solvents?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lukisan Susunan Elektron Sebatian Ion (NaF) &amp; Molekul Kovalen Ganda Dua (O₂)</strong><span class='en-sub'>Drill 8: Drawing Electron Arrangements of Ionic (NaF) &amp; Double Covalent (O₂)</span>
+<div style='margin:3px 0 5px;'>Lukiskan susunan elektron lengkap bagi sebatian natrium fluorida, NaF (Na: 11, F: 9) dan molekul oksigen, O₂ (O: 8).<span class='en-sub'>Draw complete electron arrangements for sodium fluoride, NaF (Na: 11, F: 9) and oxygen molecule, O₂ (O: 8).</span></div>
+<div class='draw-box'><strong>Kotak A: Sebatian ion Natrium fluorida, NaF — [Na]⁺ (2.8) dan [F]⁻ (2.8)</strong> / <em>Box A: Ionic compound NaF — [Na]⁺ (2.8) and [F]⁻ (2.8)</em></div>
+<div class='draw-box'><strong>Kotak B: Molekul kovalen Oksigen, O₂ — 2 atom O (2.6) berkongsi 2 pasangan elektron (ikatan ganda dua)</strong> / <em>Box B: Covalent molecule O₂ — 2 O atoms (2.6) sharing 2 pairs of electrons (double bond)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (Ikatan Hidrogen, Datif &amp; Logam)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (Hydrogen, Dative &amp; Metallic Bonds)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Ikatan hidrogen terbentuk apabila atom hidrogen terikat secara kovalen dengan atom berelektronegatifan tinggi seperti ( N, O atau F / C, S atau Cl ).<span class='en-sub'>Hydrogen bonds form when hydrogen is covalently bonded to a highly electronegative atom such as ( N, O or F / C, S or Cl ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Dalam pembentukan ion hidroksonium (H₃O⁺), pasangan elektron bebas disumbangkan oleh atom ( oksigen dalam H₂O / ion H⁺ ) untuk dikongsi bersama.<span class='en-sub'>In forming hydroxonium ion (H₃O⁺), the lone pair of electrons is donated by the ( oxygen atom in H₂O / H⁺ ion ) to be shared.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Etanol (C₂H₅OH) larut sepenuhnya di dalam air kerana kumpulan –OH pada etanol membentuk ikatan ( hidrogen / ion ) dengan molekul air.<span class='en-sub'>Ethanol (C₂H₅OH) dissolves completely in water because its –OH group forms ( hydrogen / ionic ) bonds with water molecules.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Logam boleh ditempa dan mulur kerana lapisan ion logam positif boleh ( menggelongsor / pecah ) apabila daya dikenakan tanpa memutuskan tarikan dengan ( lautan elektron / molekul neutral ).<span class='en-sub'>Metals are malleable and ductile because layers of positive metal ions can ( slide over each other / shatter ) when a force is applied without breaking attraction to the ( sea of electrons / neutral molecules ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Pepejal ammonium klorida (NH₄Cl) mengandungi ikatan ion, ikatan kovalen tunggal dan ikatan ( datif / logam ).<span class='en-sub'>Solid ammonium chloride (NH₄Cl) contains ionic bonds, single covalent bonds and a ( dative / metallic ) bond.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual Ramalan Formula Sebatian Daripada Nombor Proton</strong><span class='en-sub'>Drill 10: Predicting Compound Formulae from Proton Numbers Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut berdasarkan nombor proton unsur K (19), Ca (20), N (7), O (8), F (9) dan H (1).<span class='en-sub'>Complete the table using proton numbers K (19), Ca (20), N (7), O (8), F (9) and H (1).</span></div>
+<table class="std"><thead><tr><th>Pasangan Unsur</th><th>Susunan Elektron</th><th>Cara Mencapai Kestabilan</th><th>Formula Sebatian</th><th>Jenis Ikatan</th></tr></thead><tbody>
+<tr><td style='height:26px;'>K (19) dan O (8)</td><td style='height:26px;'>K: 2.8.8.1 ; O: 2.6</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Ca (20) dan F (9)</td><td style='height:26px;'>Ca: 2.8.8.2 ; F: 2.7</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>N (7) dan H (1)</td><td style='height:26px;'>N: 2.5 ; H: 1</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>H (1) dan F (9)</td><td style='height:26px;'>H: 1 ; F: 2.7</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Latih Tubi Konsep Lanjutan: Ikatan Datif, Hidrogen &amp; Kovalen Gergasi</strong><span class='en-sub'>Drill 11: Advanced Concept Drills: Dative, Hydrogen &amp; Giant Covalent Bonds</span>
+<div style='margin:3px 0 5px;'>Berikan penerangan ringkas berdasarkan kata kunci skema SPM:<span class='en-sub'>Give concise explanations using SPM marking scheme keywords:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Terangkan perbezaan antara ikatan kovalen biasa dengan ikatan datif.<span class='en-sub'>Explain the difference between a normal covalent bond and a dative bond.</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Mengapakah takat didih ammonia (NH₃, −33 °C) lebih tinggi daripada fosfina (PH₃, −88 °C)?<span class='en-sub'>Why is the boiling point of ammonia (NH₃, −33 °C) higher than phosphine (PH₃, −88 °C)?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Mengapakah berlian tidak mengkonduksikan elektrik walaupun merupakan sebatian kovalen struktur gergasi yang sangat keras?<span class='en-sub'>Why does diamond not conduct electricity despite being a very hard giant covalent structure?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lukisan Susunan Elektron Sebatian Ion (Li₂O) &amp; Molekul Kovalen Ganda Tiga (N₂)</strong><span class='en-sub'>Drill 12: Drawing Electron Arrangements of Ionic (Li₂O) &amp; Triple Covalent (N₂)</span>
+<div style='margin:3px 0 5px;'>Lukiskan susunan elektron lengkap bagi sebatian litium oksida, Li₂O (Li: 3, O: 8) dan molekul nitrogen, N₂ (N: 7).<span class='en-sub'>Draw complete electron arrangements for lithium oxide, Li₂O (Li: 3, O: 8) and nitrogen molecule, N₂ (N: 7).</span></div>
+<div class='draw-box'><strong>Kotak A: Sebatian ion Litium oksida, Li₂O — 2 [Li]⁺ (duplet 2) dan [O]²⁻ (oktet 2.8)</strong> / <em>Box A: Ionic compound Li₂O — 2 [Li]⁺ (duplet 2) and [O]²⁻ (octet 2.8)</em></div>
+<div class='draw-box'><strong>Kotak B: Molekul kovalen Nitrogen, N₂ — 2 atom N (2.5) berkongsi 3 pasangan elektron (ikatan ganda tiga)</strong> / <em>Box B: Covalent molecule N₂ — 2 N atoms (2.5) sharing 3 pairs of electrons (triple bond)</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Mengapakah atom-atom unsur membentuk ikatan kimia antara satu sama lain?<span class='en-sub'>Why do atoms of elements form chemical bonds with one another?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk mencapai susunan elektron duplet atau oktet yang stabil<span class='en-sub'>To achieve a stable duplet or octet electron arrangement</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk menambahkan bilangan proton di dalam nukleus<span class='en-sub'>To increase the number of protons in the nucleus</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk menukarkan neutron menjadi elektron<span class='en-sub'>To convert neutrons into electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk mengurangkan nombor nukleon atom<span class='en-sub'>To reduce the nucleon number of atoms</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Bagaimanakah ikatan ion terbentuk antara atom natrium dengan atom klorin?<span class='en-sub'>How is an ionic bond formed between a sodium atom and a chlorine atom?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Perkongsian satu pasang elektron antara kedua-dua atom<span class='en-sub'>Sharing one pair of electrons between both atoms</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pemindahan satu elektron daripada atom natrium kepada atom klorin<span class='en-sub'>Transfer of one electron from a sodium atom to a chlorine atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pemindahan satu elektron daripada atom klorin kepada atom natrium<span class='en-sub'>Transfer of one electron from a chlorine atom to a sodium atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tarikan antara ion natrium dengan lautan elektron bebas<span class='en-sub'>Attraction between sodium ions and a sea of free electrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Molekul manakah yang mengandungi ikatan kovalen ganda tiga?<span class='en-sub'>Which molecule contains a triple covalent bond?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Hidrogen, H₂<span class='en-sub'>Hydrogen, H₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Oksigen, O₂<span class='en-sub'>Oxygen, O₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Nitrogen, N₂</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Karbon dioksida, CO₂<span class='en-sub'>Carbon dioxide, CO₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah TIDAK dapat membentuk ikatan hidrogen antara molekulnya?<span class='en-sub'>Which of the following substances CANNOT form hydrogen bonds between its molecules?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air, H₂O<span class='en-sub'>Water, H₂O</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ammonia, NH₃</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Hidrogen fluorida, HF<span class='en-sub'>Hydrogen fluoride, HF</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Metana, CH₄<span class='en-sub'>Methane, CH₄</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Antara zarah berikut, yang manakah mengandungi ikatan datif (ikatan koordinat)?<span class='en-sub'>Which of the following particles contain a dative (coordinate) bond?</span></div>
+<div class="k1-stmts">
+<div>I   Ion ammonium, NH₄⁺<span class='en-sub' style='margin-left:18px;'>I   Ammonium ion, NH₄⁺</span></div>
+<div>II  Ion hidroksonium, H₃O⁺<span class='en-sub' style='margin-left:18px;'>II  Hydroxonium ion, H₃O⁺</span></div>
+<div>III Molekul metana, CH₄<span class='en-sub' style='margin-left:18px;'>III Methane molecule, CH₄</span></div>
+<div>IV  Sebatian natrium klorida, NaCl<span class='en-sub' style='margin-left:18px;'>IV  Sodium chloride, NaCl</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>III dan IV sahaja<span class='en-sub'>III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Apakah yang membolehkan dawai kuprum mengkonduksikan elektrik dalam keadaan pepejal?<span class='en-sub'>What enables copper wire to conduct electricity in the solid state?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Elektron valens yang dinyahsetempatkan dan bebas bergerak<span class='en-sub'>Delocalised valence electrons that move freely</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ion kuprum(II) yang bebas bergerak dalam pepejal<span class='en-sub'>Copper(II) ions that move freely in the solid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Molekul kuprum yang mempunyai ikatan hidrogen<span class='en-sub'>Copper molecules with hydrogen bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Atom kuprum berkongsi elektron dengan udara<span class='en-sub'>Copper atoms sharing electrons with air</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Antara yang berikut, yang manakah ciri-ciri bagi sebatian kovalen ringkas seperti tetraklorometana, CCl₄?<span class='en-sub'>Which of the following are characteristics of a simple covalent compound such as tetrachloromethane, CCl₄?</span></div>
+<div class="k1-stmts">
+<div>I   Takat lebur dan takat didih rendah<span class='en-sub' style='margin-left:18px;'>I   Low melting and boiling points</span></div>
+<div>II  Tidak mengkonduksikan elektrik dalam semua keadaan<span class='en-sub' style='margin-left:18px;'>II  Does not conduct electricity in any state</span></div>
+<div>III Larut dalam pelarut organik<span class='en-sub' style='margin-left:18px;'>III Soluble in organic solvents</span></div>
+<div>IV  Terdiri daripada ion positif dan ion negatif<span class='en-sub' style='margin-left:18px;'>IV  Consists of positive and negative ions</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Sebatian kovalen manakah yang mempunyai struktur molekul gergasi dan takat lebur yang sangat tinggi?<span class='en-sub'>Which covalent substance has a giant molecular structure and a very high melting point?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Naftalena<span class='en-sub'>Naphthalene</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Etanol<span class='en-sub'>Ethanol</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Karbon dioksida<span class='en-sub'>Carbon dioxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Silikon(IV) oksida (kuarza)<span class='en-sub'>Silicon(IV) oxide (quartz)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Mengapakah magnesium oksida (MgO) mempunyai takat lebur yang sangat tinggi (2852 °C)?<span class='en-sub'>Why does magnesium oxide (MgO) have a very high melting point (2852 °C)?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ion Mg²⁺ dan O²⁻ tertarik oleh daya tarikan elektrostatik yang sangat kuat dan banyak tenaga haba diperlukan untuk mengatasinya<span class='en-sub'>Mg²⁺ and O²⁻ ions are held by very strong electrostatic forces requiring a lot of heat energy to overcome</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Molekul MgO mempunyai daya van der Waals yang sangat kuat<span class='en-sub'>MgO molecules have very strong van der Waals forces</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Atom Mg dan O dihubungkan oleh ikatan hidrogen<span class='en-sub'>Mg and O atoms are linked by hydrogen bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>MgO mengandungi lautan elektron yang dinyahsetempatkan<span class='en-sub'>MgO contains a sea of delocalised electrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Mengapakah hujung jari yang dibasahkan dengan air memudahkan kita menyelak helaian kertas buku?<span class='en-sub'>Why does wetting fingertips with water make it easier to turn pages of a book?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air membentuk ikatan ion dengan kertas<span class='en-sub'>Water forms ionic bonds with paper</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Molekul air membentuk ikatan hidrogen dengan molekul selulosa dalam kertas<span class='en-sub'>Water molecules form hydrogen bonds with cellulose molecules in paper</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Air melarutkan kertas menjadi cecair<span class='en-sub'>Water dissolves paper into a liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Air membentuk ikatan logam pada permukaan kertas<span class='en-sub'>Water forms metallic bonds on the paper surface</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Pepejal plumbum(II) bromida, PbBr₂ tidak menyalakan mentol litar elektrik, tetapi apabila dipanaskan sehingga melebur, mentol menyala terang. Mengapa?<span class='en-sub'>Solid lead(II) bromide, PbBr₂ does not light up a bulb, but when heated until molten, the bulb lights up brightly. Why?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Dalam leburan, elektron bebas terhasil daripada haba<span class='en-sub'>In molten state, free electrons are generated by heat</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Dalam pepejal, tiada ion wujud di dalam PbBr₂<span class='en-sub'>In solid state, no ions exist in PbBr₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Dalam pepejal ion Pb²⁺ dan Br⁻ terikat tetap, manakala dalam leburan ion-ion tersebut bebas bergerak<span class='en-sub'>In solid state Pb²⁺ and Br⁻ ions are fixed in position, whereas in molten state the ions move freely</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Leburan PbBr₂ bertukar menjadi molekul kovalen<span class='en-sub'>Molten PbBr₂ turns into covalent molecules</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Walaupun etanol (C₂H₅OH) ialah sebatian kovalen, ia larut sepenuhnya di dalam air. Apakah sebab utama bagi sifat ini?<span class='en-sub'>Although ethanol (C₂H₅OH) is a covalent compound, it dissolves completely in water. What is the main reason for this?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kumpulan –OH pada etanol membentuk ikatan hidrogen dengan molekul air<span class='en-sub'>The –OH group in ethanol forms hydrogen bonds with water molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Etanol terurai menjadi ion C₂H₅⁺ dan OH⁻ di dalam air<span class='en-sub'>Ethanol dissociates into C₂H₅⁺ and OH⁻ ions in water</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Etanol mempunyai jisim molekul yang lebih kecil daripada air<span class='en-sub'>Ethanol has a smaller molecular mass than water</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Etanol membentuk ikatan datif dengan molekul air<span class='en-sub'>Ethanol forms dative bonds with water molecules</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Apabila gas hidrogen klorida dilarutkan dalam air, ion hidroksonium (H₃O⁺) terbentuk daripada H₂O dan H⁺. Bagaimanakah ikatan datif dalam H₃O⁺ terbentuk?<span class='en-sub'>When HCl dissolves in water, H₃O⁺ forms from H₂O and H⁺. How is the dative bond in H₃O⁺ formed?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ion H⁺ menderma satu pasangan elektron kepada atom oksigen<span class='en-sub'>H⁺ ion donates a pair of electrons to the oxygen atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atom hidrogen dalam H₂O memindahkan elektron kepada ion H⁺<span class='en-sub'>Hydrogen atom in H₂O transfers an electron to H⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Atom oksigen dan ion H⁺ masing-masing menyumbangkan satu elektron<span class='en-sub'>Oxygen and H⁺ each contribute one electron</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Atom oksigen dalam H₂O menyumbangkan satu pasangan elektron bebas untuk dikongsi dengan ion H⁺<span class='en-sub'>Oxygen atom in H₂O donates one lone pair of electrons to be shared with the H⁺ ion</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>Rajah 14 menunjukkan molekul karbon dioksida, CO₂. Berapakah jumlah pasangan elektron yang DIKONGSI di dalam SATU molekul CO₂?<span class='en-sub'>Diagram 14 shows a carbon dioxide molecule, CO₂. How many pairs of electrons are SHARED in ONE CO₂ molecule?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b5_ionic_covalent.png" alt="t4_b5_ionic_covalent"/><div class="diagram-cap">Rajah 14: Sebatian ion NaCl dan molekul kovalen CO₂<br/><em>Diagram 14: Ionic compound NaCl and covalent molecule CO₂</em></div></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>2 pasang elektron<span class='en-sub'>2 pairs of electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>4 pasang elektron<span class='en-sub'>4 pairs of electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>6 pasang elektron<span class='en-sub'>6 pairs of electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>8 pasang elektron<span class='en-sub'>8 pairs of electrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Atom magnesium (2.8.2) bertindak balas dengan atom klorin (2.8.7) membentuk magnesium klorida. Pernyataan manakah yang tepat?<span class='en-sub'>Magnesium atom (2.8.2) reacts with chlorine atom (2.8.7) to form magnesium chloride. Which statement is accurate?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Satu atom Mg menerima dua elektron daripada dua atom Cl<span class='en-sub'>One Mg atom accepts two electrons from two Cl atoms</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Satu atom Mg berkongsi dua elektron dengan satu atom Cl<span class='en-sub'>One Mg atom shares two electrons with one Cl atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Satu atom Mg menderma dua elektron; setiap satu daripada dua atom Cl menerima satu elektron<span class='en-sub'>One Mg atom donates two electrons; each of two Cl atoms accepts one electron</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Dua atom Mg menderma satu elektron kepada satu atom Cl<span class='en-sub'>Two Mg atoms donate one electron to one Cl atom</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>Atom X mempunyai susunan elektron 2.8.3 dan atom Y mempunyai susunan elektron 2.6. Apakah formula kimia dan jenis ikatan bagi sebatian yang terbentuk antara X dan Y?<span class='en-sub'>Atom X has electron arrangement 2.8.3 and atom Y has 2.6. What is the chemical formula and bond type of the compound formed between X and Y?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>X₂Y₃ ; Ikatan ion<span class='en-sub'>X₂Y₃ ; Ionic bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>X₃Y₂ ; Ikatan ion<span class='en-sub'>X₃Y₂ ; Ionic bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>X₂Y₃ ; Ikatan kovalen<span class='en-sub'>X₂Y₃ ; Covalent bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>XY ; Ikatan ion<span class='en-sub'>XY ; Ionic bond</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>Nombor proton bagi unsur P ialah 7 dan unsur Q ialah 9. Apakah formula kimia sebatian yang terbentuk antara P dengan Q dan bilangan pasangan elektron bebas pada atom pusat P?<span class='en-sub'>Proton number of P is 7 and Q is 9. What is the formula of the compound formed between P and Q and the number of lone pairs on central atom P?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>PQ₃ ; 0 pasangan bebas<span class='en-sub'>PQ₃ ; 0 lone pairs</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>PQ₃ ; 1 pasangan bebas<span class='en-sub'>PQ₃ ; 1 lone pair</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>P₃Q ; 1 pasangan bebas<span class='en-sub'>P₃Q ; 1 lone pair</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>PQ₂ ; 2 pasangan bebas<span class='en-sub'>PQ₂ ; 2 lone pairs</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>Bahan J mempunyai takat lebur 1610 °C, tidak larut dalam air dan tidak mengkonduksikan elektrik dalam keadaan pepejal mahupun leburan. Struktur bahan J ialah...<span class='en-sub'>Substance J has MP 1610 °C, insoluble in water and does not conduct electricity in solid or molten states. Its structure is...</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Sebatian ion<span class='en-sub'>Ionic compound</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Molekul kovalen ringkas<span class='en-sub'>Simple covalent molecule</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Sebatian kovalen struktur gergasi<span class='en-sub'>Giant covalent structure</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Logam tulen<span class='en-sub'>Pure metal</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>Pepejal ammonium klorida, NH₄Cl mengandungi ion NH₄⁺ dan ion Cl⁻. Apakah jenis ikatan kimia yang wujud di dalam pepejal NH₄Cl?<span class='en-sub'>Solid ammonium chloride, NH₄Cl contains NH₄⁺ and Cl⁻ ions. Which types of chemical bonds exist in solid NH₄Cl?</span></div>
+<div class="k1-stmts">
+<div>I   Ikatan ion (antara NH₄⁺ dengan Cl⁻)<span class='en-sub' style='margin-left:18px;'>I   Ionic bond (between NH₄⁺ and Cl⁻)</span></div>
+<div>II  Ikatan kovalen tunggal (antara N dengan H)<span class='en-sub' style='margin-left:18px;'>II  Single covalent bond (between N and H)</span></div>
+<div>III Ikatan datif (antara N dengan H⁺)<span class='en-sub' style='margin-left:18px;'>III Dative bond (between N and H⁺)</span></div>
+<div>IV  Ikatan logam<span class='en-sub' style='margin-left:18px;'>IV  Metallic bond</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Empat bahan diuji kekonduksian elektriknya:<br/>• W: Konduksi (pepejal: Ya, leburan: Ya)  |  TL = 1085 °C<br/>• X: Konduksi (pepejal: Tidak, leburan: Ya) | TL = 801 °C<br/>• Y: Konduksi (pepejal: Tidak, leburan: Tidak) | TL = −23 °C<br/>• Z: Konduksi (pepejal: Tidak, leburan: Tidak) | TL = 3550 °C<br/>Padanan manakah yang BETUL bagi W, X, Y dan Z?<span class='en-sub'>W (conducts solid &amp; molten, MP 1085°C), X (molten only, MP 801°C), Y (neither, MP −23°C), Z (neither, MP 3550°C). Which match is CORRECT?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>W: Kuprum | X: Natrium klorida | Y: Tetraklorometana | Z: Berlian<span class='en-sub'>W: Copper | X: Sodium chloride | Y: Tetrachloromethane | Z: Diamond</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>W: Natrium klorida | X: Kuprum | Y: Berlian | Z: Tetraklorometana<span class='en-sub'>W: NaCl | X: Copper | Y: Diamond | Z: CCl₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>W: Kuprum | X: Berlian | Y: Natrium klorida | Z: Tetraklorometana<span class='en-sub'>W: Copper | X: Diamond | Y: NaCl | Z: CCl₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>W: Berlian | X: Natrium klorida | Y: Kuprum | Z: Tetraklorometana<span class='en-sub'>W: Diamond | X: NaCl | Y: Copper | Z: CCl₄</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Mengapakah unsur gas adi seperti neon dan argon wujud sebagai gas monoatom dan tidak membentuk ikatan kimia?<span class='en-sub'>Why do noble gases such as neon and argon exist as monoatomic gases and do not form chemical bonds?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Atomnya mempunyai bilangan neutron yang sama dengan proton<span class='en-sub'>Their atoms have equal numbers of neutrons and protons</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atomnya telah mencapai susunan elektron oktet yang stabil<span class='en-sub'>Their atoms have already achieved a stable octet electron arrangement</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Atomnya tidak mempunyai sebarang elektron di dalam petala<span class='en-sub'>Their atoms have no electrons in their shells</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Atomnya mempunyai saiz atom yang terlalu besar untuk bertindak balas<span class='en-sub'>Their atoms are too large to react</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Apakah jenis daya yang mengikat ion positif dan ion negatif bersama di dalam suatu sebatian ion?<span class='en-sub'>What type of force holds positive ions and negative ions together in an ionic compound?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Daya tarikan elektrostatik yang kuat<span class='en-sub'>Strong electrostatic force of attraction</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Daya tarikan antara molekul van der Waals<span class='en-sub'>Intermolecular van der Waals force</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ikatan hidrogen antara ion<span class='en-sub'>Hydrogen bond between ions</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Daya geseran antara petala elektron<span class='en-sub'>Frictional force between electron shells</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Antara molekul berikut, yang manakah mengandungi ikatan kovalen ganda dua?<span class='en-sub'>Which of the following molecules contains a double covalent bond?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Klorin, Cl₂<span class='en-sub'>Chlorine, Cl₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Metana, CH₄<span class='en-sub'>Methane, CH₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Nitrogen, N₂</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Oksigen, O₂<span class='en-sub'>Oxygen, O₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Apakah jenis ikatan kimia yang terbentuk apabila atom bukan logam berkongsi elektron valens sesama sendiri?<span class='en-sub'>What type of chemical bond is formed when non-metal atoms share valence electrons with each other?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ikatan ion<span class='en-sub'>Ionic bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ikatan logam<span class='en-sub'>Metallic bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ikatan kovalen<span class='en-sub'>Covalent bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ikatan elektrostatik<span class='en-sub'>Electrostatic bond</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah dapat membentuk ikatan hidrogen antara molekul-molekulnya?<span class='en-sub'>Which of the following substances can form hydrogen bonds between their molecules?</span></div>
+<div class="k1-stmts">
+<div>I   Hidrogen fluorida, HF<span class='en-sub' style='margin-left:18px;'>I   Hydrogen fluoride, HF</span></div>
+<div>II  Ammonia, NH₃<span class='en-sub' style='margin-left:18px;'>II  Ammonia, NH₃</span></div>
+<div>III Air, H₂O<span class='en-sub' style='margin-left:18px;'>III Water, H₂O</span></div>
+<div>IV  Hidrogen klorida, HCl<span class='en-sub' style='margin-left:18px;'>IV  Hydrogen chloride, HCl</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Pernyataan manakah yang paling tepat mentakrifkan ikatan datif (ikatan koordinat)?<span class='en-sub'>Which statement best defines a dative (coordinate) bond?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ikatan kovalen di mana pasangan elektron yang dikongsi disumbangkan oleh satu atom sahaja<span class='en-sub'>A covalent bond where the shared pair of electrons comes from one atom only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ikatan ion di mana satu atom menderma dua elektron kepada dua atom lain<span class='en-sub'>An ionic bond where one atom donates two electrons to two other atoms</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Daya tarikan antara atom hidrogen dengan atom oksigen dalam molekul berbeza<span class='en-sub'>Attraction between a hydrogen atom and an oxygen atom in different molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Perkongsian elektron di mana setiap atom menyumbangkan satu elektron<span class='en-sub'>Electron sharing where each atom contributes one electron</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Ikatan logam terbentuk hasil daripada daya tarikan elektrostatik antara...<span class='en-sub'>A metallic bond is formed due to the electrostatic force of attraction between...</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Atom logam neutral dengan molekul udara<span class='en-sub'>Neutral metal atoms and air molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ion logam negatif dengan proton di dalam nukleus<span class='en-sub'>Negative metal ions and protons in the nucleus</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pasangan elektron kongsi dengan atom bukan logam<span class='en-sub'>Shared electron pairs and non-metal atoms</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Lautan elektron valens yang dinyahsetempatkan dengan ion logam bercas positif<span class='en-sub'>Sea of delocalised valence electrons and positively charged metal ions</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Antara sifat berikut, yang manakah benar bagi sebatian ion seperti kalium bromida, KBr?<span class='en-sub'>Which of the following properties are true for an ionic compound such as potassium bromide, KBr?</span></div>
+<div class="k1-stmts">
+<div>I   Mempunyai takat lebur dan takat didih yang tinggi<span class='en-sub' style='margin-left:18px;'>I   Has high melting and boiling points</span></div>
+<div>II  Larut di dalam air<span class='en-sub' style='margin-left:18px;'>II  Soluble in water</span></div>
+<div>III Mengkonduksikan elektrik dalam keadaan larutan akueus<span class='en-sub' style='margin-left:18px;'>III Conducts electricity in aqueous solution</span></div>
+<div>IV  Terdiri daripada molekul-molekul neutral<span class='en-sub' style='margin-left:18px;'>IV  Consists of neutral molecules</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Atom litium mempunyai nombor proton 3 (susunan elektron 2.1). Bagaimanakah atom litium mencapai susunan elektron stabil semasa membentuk ikatan ion?<span class='en-sub'>A lithium atom has proton number 3 (electron arrangement 2.1). How does it achieve a stable electron arrangement when forming an ionic bond?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Menerima 1 elektron membentuk ion Li⁻ (2.2)<span class='en-sub'>Accepts 1 electron to form Li⁻ (2.2)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menerima 7 elektron membentuk ion Li⁷⁻ (2.8)<span class='en-sub'>Accepts 7 electrons to form Li⁷⁻ (2.8)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Menderma 1 elektron membentuk ion Li⁺ dengan susunan duplet (2)<span class='en-sub'>Donates 1 electron to form Li⁺ ion with a duplet arrangement (2)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Berkongsi 2 elektron dengan atom logam lain<span class='en-sub'>Shares 2 electrons with another metal atom</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Mengapakah helai rambut yang basah cenderung melekat antara satu sama lain berbanding rambut yang kering?<span class='en-sub'>Why do strands of wet hair tend to stick together compared to dry hair?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Molekul air membentuk ikatan hidrogen dengan molekul protein rambut yang bersebelahan<span class='en-sub'>Water molecules form hydrogen bonds with neighbouring hair protein molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Air membentuk ikatan ion yang kuat antara helai rambut<span class='en-sub'>Water forms strong ionic bonds between hair strands</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Protein rambut melebur dan bercantum apabila terkena air<span class='en-sub'>Hair proteins melt and fuse when wet</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Molekul air melepaskan elektron bebas di permukaan rambut<span class='en-sub'>Water molecules release free electrons on the hair surface</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Metana, CH₄ ialah gas pada suhu bilik dengan takat didih −161 °C. Penerangan manakah yang BETUL bagi takat didihnya yang sangat rendah?<span class='en-sub'>Methane, CH₄ is a gas at room temperature with a boiling point of −161 °C. Which explanation is CORRECT for its very low boiling point?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ikatan kovalen antara atom C dan H sangat lemah dan mudah diputuskan<span class='en-sub'>Covalent bonds between C and H atoms are very weak and easily broken</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ion C⁴⁺ dan H⁻ dalam metana mempunyai tarikan elektrostatik yang lemah<span class='en-sub'>C⁴⁺ and H⁻ ions in methane have weak electrostatic attraction</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Molekul CH₄ dihubungkan oleh ikatan hidrogen yang mudah terputus<span class='en-sub'>CH₄ molecules are linked by easily broken hydrogen bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Daya tarikan antara molekul (van der Waals) antara molekul CH₄ adalah lemah, maka sedikit tenaga haba sahaja diperlukan untuk mengatasinya<span class='en-sub'>Intermolecular van der Waals forces between CH₄ molecules are weak, so only a small amount of heat energy is needed to overcome them</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Oksigen dan sulfur berada dalam Kumpulan 16, namun takat didih air (H₂O = 100 °C) jauh lebih tinggi daripada hidrogen sulfida (H₂S = −60 °C). Mengapa?<span class='en-sub'>Oxygen and sulphur are both in Group 16, yet water (H₂O, 100 °C) has a much higher boiling point than hydrogen sulphide (H₂S, −60 °C). Why?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air ialah sebatian ion manakala H₂S ialah sebatian kovalen<span class='en-sub'>Water is an ionic compound whereas H₂S is a covalent compound</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Molekul H₂O dihubungkan oleh ikatan hidrogen yang kuat selain daya van der Waals, manakala H₂S hanya mempunyai daya van der Waals yang lemah<span class='en-sub'>H₂O molecules are held by strong hydrogen bonds in addition to van der Waals forces, whereas H₂S only has weak van der Waals forces</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Jisim molekul relatif air lebih besar daripada hidrogen sulfida<span class='en-sub'>The relative molecular mass of water is larger than that of H₂S</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ikatan kovalen O–H putus semasa air mendidih<span class='en-sub'>O–H covalent bonds break when water boils</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Rajah 33 membandingkan sebatian ion NaCl dan molekul kovalen CO₂. Apakah perubahan susunan elektron yang berlaku pada atom natrium (Z = 11) dan atom klorin (Z = 17) semasa pembentukan NaCl?<span class='en-sub'>Diagram 33 compares ionic NaCl and covalent CO₂. What change in electron arrangement occurs for sodium (Z = 11) and chlorine (Z = 17) during NaCl formation?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b5_ionic_covalent.png" alt="t4_b5_ionic_covalent"/><div class="diagram-cap">Rajah 33: Pembentukan ikatan ion NaCl dan ikatan kovalen CO₂<br/><em>Diagram 33: Formation of ionic NaCl and covalent CO₂</em></div></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Na: 2.8.1 → 2.8  ;  Cl: 2.8.7 → 2.8.8</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Na: 2.8.1 → 2.8.2  ;  Cl: 2.8.7 → 2.8.6</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Na: 2.8.1 → 2.8.8  ;  Cl: 2.8.7 → 2.8</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Na: 2.8.1 → 2.8.1  ;  Cl: 2.8.7 → 2.8.7</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Mengapakah kepingan logam aluminium boleh dibengkokkan dan ditempa menjadi pelbagai bentuk tanpa mudah retak atau pecah?<span class='en-sub'>Why can aluminium metal sheets be bent and hammered into shapes without cracking or shattering easily?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Atom aluminium terikat oleh daya van der Waals yang sangat lemah<span class='en-sub'>Aluminium atoms are held by very weak van der Waals forces</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Logam aluminium terdiri daripada molekul kovalen yang anjal<span class='en-sub'>Aluminium metal consists of elastic covalent molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Lapisan ion logam positif boleh menggelongsor antara satu sama lain manakala lautan elektron tetap mengekalkan tarikan elektrostatik<span class='en-sub'>Layers of positive metal ions can slide over one another while the sea of electrons maintains electrostatic attraction</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Elektron valens aluminium terikat tetap pada satu atom sahaja<span class='en-sub'>Aluminium valence electrons are fixed to one atom only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Larutan akueus natrium klorida menyalakan mentol elektrik, tetapi larutan akueus etanol tidak menyalakan mentol. Pernyataan manakah yang menerangkan perbezaan ini?<span class='en-sub'>Aqueous sodium chloride lights up a bulb, whereas aqueous ethanol does not. Which statements explain this difference?</span></div>
+<div class="k1-stmts">
+<div>I   Natrium klorida dalam air mengandungi ion Na⁺ dan Cl⁻ yang bebas bergerak<span class='en-sub' style='margin-left:18px;'>I   Sodium chloride in water contains free-moving Na⁺ and Cl⁻ ions</span></div>
+<div>II  Etanol dalam air wujud sebagai molekul neutral tanpa ion bebas bergerak<span class='en-sub' style='margin-left:18px;'>II  Ethanol in water exists as neutral molecules with no free-moving ions</span></div>
+<div>III Etanol tidak larut di dalam air<span class='en-sub' style='margin-left:18px;'>III Ethanol does not dissolve in water</span></div>
+<div>IV  Natrium klorida membebaskan lautan elektron bebas di dalam air<span class='en-sub' style='margin-left:18px;'>IV  Sodium chloride releases a sea of free electrons in water</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Nombor proton bagi unsur M ialah 20 dan unsur X ialah 9. Apakah formula kimia dan jenis ikatan bagi sebatian yang terbentuk antara M dengan X?<span class='en-sub'>The proton number of element M is 20 and element X is 9. What is the chemical formula and bond type of the compound formed between M and X?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>MX ; Ikatan ion<span class='en-sub'>MX ; Ionic bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>M₂X ; Ikatan ion<span class='en-sub'>M₂X ; Ionic bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>MX₂ ; Ikatan kovalen<span class='en-sub'>MX₂ ; Covalent bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>MX₂ ; Ikatan ion<span class='en-sub'>MX₂ ; Ionic bond</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>Unsur W mempunyai nombor proton 6 dan unsur Y mempunyai nombor proton 17. Apakah formula molekul dan bilangan ikatan kovalen tunggal dalam satu molekul sebatian yang terbentuk antara W dengan Y?<span class='en-sub'>Element W has proton number 6 and element Y has proton number 17. What is the molecular formula and number of single covalent bonds in one molecule formed between W and Y?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>WY₄ ; 4 ikatan kovalen tunggal<span class='en-sub'>WY₄ ; 4 single covalent bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>WY₂ ; 2 ikatan kovalen tunggal<span class='en-sub'>WY₂ ; 2 single covalent bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>W₄Y ; 4 ikatan kovalen tunggal<span class='en-sub'>W₄Y ; 4 single covalent bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>WY₄ ; 2 ikatan kovalen ganda dua<span class='en-sub'>WY₄ ; 2 double covalent bonds</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>Apabila gas ammonia (NH₃) bertindak balas dengan ion hidrogen (H⁺), ion ammonium (NH₄⁺) terbentuk. Berapakah bilangan ikatan kovalen tunggal biasa, ikatan datif dan pasangan elektron bebas pada atom nitrogen dalam SATU ion NH₄⁺?<span class='en-sub'>When ammonia (NH₃) reacts with H⁺, an ammonium ion (NH₄⁺) forms. How many normal single covalent bonds, dative bonds and lone pairs on nitrogen exist in ONE NH₄⁺ ion?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>3 kovalen tunggal | 1 datif | 1 pasangan bebas<span class='en-sub'>3 single covalent | 1 dative | 1 lone pair</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>3 kovalen tunggal | 1 datif | 0 pasangan bebas<span class='en-sub'>3 single covalent | 1 dative | 0 lone pairs</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2 kovalen tunggal | 2 datif | 0 pasangan bebas<span class='en-sub'>2 single covalent | 2 dative | 0 lone pairs</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>4 kovalen tunggal | 0 datif | 1 pasangan bebas<span class='en-sub'>4 single covalent | 0 dative | 1 lone pair</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>Berlian ialah unsur karbon yang mempunyai struktur molekul kovalen gergasi. Antara pernyataan berikut, yang manakah benar tentang berlian?<span class='en-sub'>Diamond is carbon with a giant covalent molecular structure. Which of the following statements are true about diamond?</span></div>
+<div class="k1-stmts">
+<div>I   Sangat keras kerana setiap atom karbon terikat secara kovalen kuat kepada empat atom karbon lain dalam rangkaian 3D<span class='en-sub' style='margin-left:18px;'>I   Very hard because each carbon atom is strongly covalently bonded to four other carbon atoms in a 3D network</span></div>
+<div>II  Tidak mengkonduksikan elektrik kerana tiada elektron valens yang bebas bergerak<span class='en-sub' style='margin-left:18px;'>II  Does not conduct electricity because there are no free-moving valence electrons</span></div>
+<div>III Mempunyai takat lebur yang sangat tinggi<span class='en-sub' style='margin-left:18px;'>III Has a very high melting point</span></div>
+<div>IV  Mudah larut di dalam pelarut organik seperti sikloheksana<span class='en-sub' style='margin-left:18px;'>IV  Easily soluble in organic solvents such as cyclohexane</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Empat bahan P, Q, R dan S diuji sifat fiziknya:<br/>• P: Larut dalam air, tak larut dalam propanon, TL = 770 °C<br/>• Q: Tak larut dalam air, larut dalam propanon, TL = 80 °C<br/>• R: Larut dalam air dan propanon, TD = 78 °C<br/>• S: Tak larut dalam air dan propanon, TL = 1710 °C<br/>Padanan manakah yang PALING TEPAT bagi P, Q, R dan S?<span class='en-sub'>Four substances are tested:<br/>• P: Soluble in water, insoluble in propanone, MP = 770 °C<br/>• Q: Insoluble in water, soluble in propanone, MP = 80 °C<br/>• R: Soluble in water &amp; propanone, BP = 78 °C<br/>• S: Insoluble in both, MP = 1710 °C<br/>Which match is MOST ACCURATE?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>P: Naftalena | Q: Kalium klorida | R: Silikon(IV) oksida | S: Etanol<span class='en-sub'>P: Naphthalene | Q: KCl | R: SiO₂ | S: Ethanol</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>P: Kalium klorida | Q: Etanol | R: Naftalena | S: Silikon(IV) oksida<span class='en-sub'>P: KCl | Q: Ethanol | R: Naphthalene | S: SiO₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>P: Silikon(IV) oksida | Q: Naftalena | R: Etanol | S: Kalium klorida<span class='en-sub'>P: SiO₂ | Q: Naphthalene | R: Ethanol | S: KCl</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>P: Kalium klorida | Q: Naftalena | R: Etanol | S: Silikon(IV) oksida<span class='en-sub'>P: Potassium chloride | Q: Naphthalene | R: Ethanol | S: Silicon(IV) oxide</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Zarah subatom manakah yang terlibat secara langsung dalam pembentukan ikatan ion dan ikatan kovalen?<span class='en-sub'>Which subatomic particles are directly involved in the formation of ionic and covalent bonds?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Proton di dalam nukleus<span class='en-sub'>Protons in the nucleus</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Neutron di dalam nukleus<span class='en-sub'>Neutrons in the nucleus</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Elektron valens pada petala terluar<span class='en-sub'>Valence electrons in the outermost shell</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Elektron pada petala terdalam sahaja<span class='en-sub'>Electrons in the innermost shell only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Antara pasangan unsur berikut, yang manakah bertindak balas membentuk sebatian ion?<span class='en-sub'>Which pair of elements reacts to form an ionic compound?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kalium dan oksigen<span class='en-sub'>Potassium and oxygen</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Karbon dan oksigen<span class='en-sub'>Carbon and oxygen</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Hidrogen dan klorin<span class='en-sub'>Hydrogen and chlorine</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Nitrogen dan hidrogen<span class='en-sub'>Nitrogen and hydrogen</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Berapakah bilangan pasangan elektron yang dikongsi antara dua atom untuk membentuk satu ikatan kovalen ganda dua?<span class='en-sub'>How many pairs of electrons are shared between two atoms to form one double covalent bond?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>1 pasang elektron<span class='en-sub'>1 pair of electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2 pasang elektron<span class='en-sub'>2 pairs of electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>3 pasang elektron<span class='en-sub'>3 pairs of electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>4 pasang elektron<span class='en-sub'>4 pairs of electrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah merupakan suatu sebatian kovalen?<span class='en-sub'>Which of the following substances is a covalent compound?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Natrium oksida, Na₂O<span class='en-sub'>Sodium oxide, Na₂O</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kalsium klorida, CaCl₂<span class='en-sub'>Calcium chloride, CaCl₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Magnesium fluorida, MgF₂<span class='en-sub'>Magnesium fluoride, MgF₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ammonia, NH₃</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Untuk membolehkan ikatan hidrogen terbentuk, atom hidrogen mestilah terikat secara kovalen dengan atom unsur yang manakah?<span class='en-sub'>For a hydrogen bond to form, the hydrogen atom must be covalently bonded to atoms of which elements?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Nitrogen, oksigen atau fluorin<span class='en-sub'>Nitrogen, oxygen or fluorine</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Karbon, silikon atau fosforus<span class='en-sub'>Carbon, silicon or phosphorus</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Natrium, magnesium atau aluminium<span class='en-sub'>Sodium, magnesium or aluminium</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Klorin, bromin atau iodin<span class='en-sub'>Chlorine, bromine or iodine</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Dalam pembentukan ion hidroksonium (H₃O⁺) daripada molekul air (H₂O) dan ion H⁺, atom manakah yang menyumbangkan pasangan elektron bebas bagi ikatan datif?<span class='en-sub'>In forming the hydroxonium ion (H₃O⁺) from H₂O and H⁺, which atom donates the lone pair of electrons for the dative bond?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ion hidrogen, H⁺<span class='en-sub'>Hydrogen ion, H⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atom hidrogen dalam molekul H₂O<span class='en-sub'>Hydrogen atom in H₂O</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Atom oksigen dalam molekul H₂O<span class='en-sub'>Oxygen atom in H₂O</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kedua-dua atom oksigen dan ion H⁺ secara sama rata<span class='en-sub'>Both oxygen atom and H⁺ ion equally</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Antara sifat fizik logam berikut, yang manakah disebabkan oleh kehadiran lautan elektron valens yang dinyahsetempatkan?<span class='en-sub'>Which of the following physical properties of metals are due to the presence of a sea of delocalised valence electrons?</span></div>
+<div class="k1-stmts">
+<div>I   Mengkonduksikan elektrik dalam keadaan pepejal<span class='en-sub' style='margin-left:18px;'>I   Conducts electricity in the solid state</span></div>
+<div>II  Mengkonduksikan elektrik dalam keadaan leburan<span class='en-sub' style='margin-left:18px;'>II  Conducts electricity in the molten state</span></div>
+<div>III Konduktor haba yang baik<span class='en-sub' style='margin-left:18px;'>III Good conductor of heat</span></div>
+<div>IV  Larut dengan mudah di dalam air tulen<span class='en-sub' style='margin-left:18px;'>IV  Dissolves easily in pure water</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Pelarut manakah yang paling sesuai digunakan untuk melarutkan pepejal naftalena di dalam makmal?<span class='en-sub'>Which solvent is most suitable to dissolve solid naphthalene in the laboratory?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air suling<span class='en-sub'>Distilled water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Larutan natrium klorida akueus<span class='en-sub'>Aqueous sodium chloride solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asid hidroklorik cair<span class='en-sub'>Dilute hydrochloric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Sikloheksana (pelarut organik)<span class='en-sub'>Cyclohexane (organic solvent)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Atom kalsium (2.8.8.2) bertindak balas dengan atom oksigen (2.6) membentuk sebatian ion kalsium oksida. Apakah cas bagi ion kalsium dan ion oksida yang terbentuk?<span class='en-sub'>A calcium atom (2.8.8.2) reacts with an oxygen atom (2.6) to form ionic calcium oxide. What are the charges of the calcium ion and oxide ion formed?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ca²⁺ dan O²⁻<span class='en-sub'>Ca²⁺ and O²⁻</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ca⁺ dan O⁻<span class='en-sub'>Ca⁺ and O⁻</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ca²⁻ dan O²⁺<span class='en-sub'>Ca²⁻ and O²⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ca³⁺ dan O²⁻<span class='en-sub'>Ca³⁺ and O²⁻</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Mengapakah pepejal kalium iodida, KI tidak mengkonduksikan arus elektrik?<span class='en-sub'>Why does solid potassium iodide, KI not conduct electric current?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pepejal KI tidak mengandungi sebarang ion<span class='en-sub'>Solid KI does not contain any ions</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pepejal KI terdiri daripada molekul kovalen neutral<span class='en-sub'>Solid KI consists of neutral covalent molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Elektron dalam KI terlepas keluar ke udara<span class='en-sub'>Electrons in KI escape into the air</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ion K⁺ dan I⁻ terikat pada kedudukan tetap dalam kekisi dan tidak bebas bergerak<span class='en-sub'>K⁺ and I⁻ ions are held in fixed positions in the lattice and cannot move freely</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Nombor proton klorin ialah 17. Bagaimanakah dua atom klorin membentuk molekul gas klorin, Cl₂?<span class='en-sub'>The proton number of chlorine is 17. How do two chlorine atoms form a chlorine molecule, Cl₂?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Satu atom Cl memindahkan 1 elektron kepada atom Cl yang satu lagi<span class='en-sub'>One Cl atom transfers 1 electron to the other Cl atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Setiap atom Cl menyumbangkan 1 elektron untuk berkongsi satu pasangan elektron membentuk ikatan kovalen tunggal<span class='en-sub'>Each Cl atom contributes 1 electron to share one pair of electrons forming a single covalent bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Setiap atom Cl menyumbangkan 2 elektron membentuk ikatan kovalen ganda dua<span class='en-sub'>Each Cl atom contributes 2 electrons forming a double covalent bond</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Satu atom Cl menyumbangkan pasangan elektron bebas membentuk ikatan datif<span class='en-sub'>One Cl atom donates a lone pair forming a dative bond</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>Hidrogen fluorida, HF mempunyai takat didih +19.5 °C manakala hidrogen klorida, HCl mempunyai takat didih −85 °C. Mengapakah takat didih HF jauh lebih tinggi daripada HCl?<span class='en-sub'>Hydrogen fluoride, HF has a boiling point of +19.5 °C whereas hydrogen chloride, HCl has a boiling point of −85 °C. Why is HF&#x27;s boiling point much higher?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>HF ialah sebatian ion manakala HCl ialah sebatian kovalen<span class='en-sub'>HF is an ionic compound whereas HCl is covalent</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Saiz molekul HF lebih besar daripada molekul HCl<span class='en-sub'>HF molecules are larger than HCl molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Molekul HF membentuk ikatan hidrogen yang kuat antara molekul, manakala HCl hanya mempunyai daya van der Waals yang lemah<span class='en-sub'>HF molecules form strong intermolecular hydrogen bonds, whereas HCl only has weak van der Waals forces</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>HF mempunyai ikatan kovalen ganda dua manakala HCl mempunyai ikatan tunggal<span class='en-sub'>HF has a double covalent bond whereas HCl has a single bond</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Mengapakah molekul air, H₂O berupaya membentuk ikatan datif dengan ion hidrogen, H⁺?<span class='en-sub'>Why is a water molecule, H₂O able to form a dative bond with a hydrogen ion, H⁺?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Atom oksigen dalam H₂O mempunyai pasangan elektron bebas manakala ion H⁺ tiada elektron<span class='en-sub'>Oxygen in H₂O has lone pairs of electrons while H⁺ has no electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atom hidrogen dalam H₂O mempunyai pasangan elektron bebas untuk didermakan<span class='en-sub'>Hydrogen atoms in H₂O have lone pairs to donate</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ion H⁺ mempunyai dua elektron valens untuk dikongsi<span class='en-sub'>H⁺ ion has two valence electrons to share</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Molekul H₂O bersifat logam dan mempunyai elektron dinyahsetempatkan<span class='en-sub'>H₂O is metallic and has delocalised electrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Silikon(IV) oksida, SiO₂ melebur pada 1710 °C manakala karbon dioksida, CO₂ memejalwap pada −78 °C. Pernyataan manakah yang menerangkan perbezaan ketara ini?<span class='en-sub'>Silicon(IV) oxide, SiO₂ melts at 1710 °C whereas carbon dioxide, CO₂ sublimes at −78 °C. Which statements explain this stark difference?</span></div>
+<div class="k1-stmts">
+<div>I   SiO₂ mempunyai struktur kovalen gergasi manakala CO₂ terdiri daripada molekul kovalen ringkas<span class='en-sub' style='margin-left:18px;'>I   SiO₂ has a giant covalent structure whereas CO₂ consists of simple covalent molecules</span></div>
+<div>II  Banyak tenaga haba diperlukan untuk memutuskan ikatan kovalen yang kuat dalam rangkaian 3D SiO₂<span class='en-sub' style='margin-left:18px;'>II  A large amount of heat energy is needed to break strong covalent bonds in SiO₂&#x27;s 3D network</span></div>
+<div>III Hanya daya tarikan antara molekul (van der Waals) yang lemah perlu diatasi dalam CO₂<span class='en-sub' style='margin-left:18px;'>III Only weak intermolecular van der Waals forces need to be overcome in CO₂</span></div>
+<div>IV  SiO₂ merupakan sebatian ion yang mengandungi ion Si⁴⁺ dan O²⁻<span class='en-sub' style='margin-left:18px;'>IV  SiO₂ is an ionic compound containing Si⁴⁺ and O²⁻ ions</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Pepejal putih X larut dalam air tetapi tidak larut dalam propanon. Larutan akueus X menyalakan mentol elektrik. Apakah jenis zarah yang membina bahan X?<span class='en-sub'>White solid X dissolves in water but not in propanone. Aqueous X lights up a bulb. What type of particles make up substance X?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Atom logam tulen<span class='en-sub'>Pure metal atoms</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Molekul kovalen ringkas<span class='en-sub'>Simple covalent molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Rangkaian atom kovalen gergasi<span class='en-sub'>Giant covalent network of atoms</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ion positif dan ion negatif<span class='en-sub'>Positive ions and negative ions</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Atom P mempunyai nombor proton 3 dan atom Q mempunyai nombor proton 7. Apakah formula kimia bagi sebatian ion yang terbentuk apabila P bertindak balas dengan Q?<span class='en-sub'>Atom P has proton number 3 and atom Q has proton number 7. What is the chemical formula of the ionic compound formed when P reacts with Q?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>PQ₃</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>P₃Q</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>P₂Q₃</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>PQ</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>Nombor proton bagi nitrogen ialah 7 dan hidrogen ialah 1. Berapakah JUMLAH BILANGAN ELEKTRON yang dikongsi di dalam SATU molekul ammonia, NH₃?<span class='en-sub'>The proton numbers of nitrogen and hydrogen are 7 and 1 respectively. What is the TOTAL NUMBER OF ELECTRONS shared in ONE ammonia molecule, NH₃?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>2 elektron<span class='en-sub'>2 electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>3 elektron<span class='en-sub'>3 electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>6 elektron<span class='en-sub'>6 electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>8 elektron<span class='en-sub'>8 electrons</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>Ion R²⁺ mempunyai susunan elektron 2.8.8 manakala ion T⁻ mempunyai susunan elektron 2.8. Apakah nombor proton atom R dan atom T, serta formula sebatian yang terbentuk antara R dengan T?<span class='en-sub'>Ion R²⁺ has electron arrangement 2.8.8 while ion T⁻ has electron arrangement 2.8. What are the proton numbers of atoms R and T, and the formula of the compound formed?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>R = 20, T = 9 ; Formula RT₂</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>R = 16, T = 11 ; Formula R₂T</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>R = 18, T = 10 ; Formula RT</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>R = 20, T = 11 ; Formula RT₂</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>Ion hidroksonium, H₃O⁺ terbentuk apabila asid nitrik dilarutkan di dalam air. Pernyataan manakah yang BENAR tentang satu ion H₃O⁺?<span class='en-sub'>Hydroxonium ion, H₃O⁺ is formed when nitric acid dissolves in water. Which statements are TRUE about one H₃O⁺ ion?</span></div>
+<div class="k1-stmts">
+<div>I   Mengandungi dua ikatan kovalen tunggal dan satu ikatan datif<span class='en-sub' style='margin-left:18px;'>I   Contains two single covalent bonds and one dative bond</span></div>
+<div>II  Atom oksigen masih mempunyai satu pasangan elektron bebas<span class='en-sub' style='margin-left:18px;'>II  The oxygen atom still has one lone pair of electrons</span></div>
+<div>III Ketiga-tiga atom hidrogen mencapai susunan elektron duplet stabil<span class='en-sub' style='margin-left:18px;'>III All three hydrogen atoms achieve a stable duplet arrangement</span></div>
+<div>IV  Atom oksigen mengekalkan susunan elektron oktet stabil<span class='en-sub' style='margin-left:18px;'>IV  The oxygen atom maintains a stable octet arrangement</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>Jadual berikut menunjukkan sifat empat bahan E, F, G dan H:<br/>• E: TL = −182 °C | TD = −161 °C | Konduksi leburan: Tidak<br/>• F: TL = 801 °C  | TD = 1413 °C | Konduksi leburan: Ya<br/>• G: TL = −23 °C  | TD = 77 °C   | Konduksi leburan: Tidak<br/>• H: TL = 660 °C  | TD = 2470 °C | Konduksi pepejal: Ya<br/>Kesimpulan analisis manakah yang PALING TEPAT pada suhu bilik 25 °C?<span class='en-sub'>Properties of four substances E, F, G and H:<br/>• E: MP −182 °C | BP −161 °C | Molten cond.: No<br/>• F: MP 801 °C  | BP 1413 °C | Molten cond.: Yes<br/>• G: MP −23 °C  | BP 77 °C   | Molten cond.: No<br/>• H: MP 660 °C  | BP 2470 °C | Solid cond.: Yes<br/>Which analytical conclusion at room temperature (25 °C) is MOST ACCURATE?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>F ialah logam tulen manakala H ialah sebatian ion<span class='en-sub'>F is a pure metal whereas H is an ionic compound</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>E wujud sebagai gas kovalen ringkas manakala G wujud sebagai cecair kovalen ringkas pada 25 °C<span class='en-sub'>E exists as a simple covalent gas whereas G exists as a simple covalent liquid at 25 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>G ialah sebatian ion kerana takat didihnya melebihi 25 °C<span class='en-sub'>G is an ionic compound because its boiling point exceeds 25 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>H ialah sebatian kovalen gergasi seperti silikon(IV) oksida<span class='en-sub'>H is a giant covalent compound such as silicon(IV) oxide</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Selain ikatan ion dan ikatan kovalen, terdapat tiga jenis ikatan lain yang penting dalam kimia KSSM iaitu ikatan hidrogen, ikatan datif dan ikatan logam.<span class='en-sub' style='margin-left:18px;'>Besides ionic and covalent bonds, three other important bonds in KSSM chemistry are hydrogen, dative and metallic bonds.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud ikatan datif.<span class='en-sub'>State the meaning of a dative bond.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan jenis ikatan yang wujud:<br/>(i) Di antara molekul-molekul air, H₂O<br/>(ii) Di dalam sekeping logam aluminium tulen<span class='en-sub'>State the type of bond present:<br/>(i) Between water molecules, H₂O<br/>(ii) Inside a piece of pure aluminium metal</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan bagaimana ikatan logam terbentuk di dalam logam aluminium.<span class='en-sub'>Explain how metallic bonding is formed in aluminium metal.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Nombor proton bagi magnesium ialah 12 dan bagi klorin ialah 17. Magnesium bertindak balas dengan gas klorin untuk membentuk sebatian magnesium klorida.<span class='en-sub' style='margin-left:18px;'>Proton numbers of magnesium and chlorine are 12 and 17 respectively. Magnesium reacts with chlorine gas to form magnesium chloride.</span></div><div class='k2a-part'><div><strong>(a)</strong> Tuliskan susunan elektron bagi atom magnesium dan atom klorin.<span class='en-sub'>Write the electron arrangements of magnesium and chlorine atoms.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Huraikan langkah demi langkah pembentukan sebatian magnesium klorida dari segi pemindahan elektron.<span class='en-sub'>Describe step-by-step the formation of magnesium chloride in terms of electron transfer.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan susunan elektron bagi sebatian magnesium klorida yang terbentuk.<span class='en-sub'>Draw the electron arrangement of the magnesium chloride formed.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; Rajah 3 menunjukkan molekul karbon dioksida, CO₂ (C: Z = 6, O: Z = 8). Gas ammonia, NH₃ (N: Z = 7, H: Z = 1) pula bertindak balas dengan ion hidrogen, H⁺ daripada asid membentuk ion ammonium, NH₄⁺.<span class='en-sub' style='margin-left:18px;'>Diagram 3 shows carbon dioxide, CO₂ (C: Z = 6, O: Z = 8). Ammonia gas, NH₃ reacts with H⁺ ion from acid to form ammonium ion, NH₄⁺.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b5_ionic_covalent.png" alt="t4_b5_ionic_covalent"/><div class="diagram-cap">Rajah 3: Perbandingan sebatian ion NaCl dan molekul kovalen CO₂<br/><em>Diagram 3: Comparison of ionic NaCl and covalent CO₂</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan jenis ikatan kovalen di antara atom karbon dengan setiap atom oksigen dalam molekul CO₂.<span class='en-sub'>State the type of covalent bond between carbon and each oxygen atom in CO₂.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Berapakah bilangan elektron yang disumbangkan oleh satu atom karbon untuk dikongsi dalam molekul CO₂?<span class='en-sub'>How many electrons are contributed by one carbon atom for sharing in CO₂?</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan bagaimana ion ammonium, NH₄⁺ terbentuk daripada molekul NH₃ dan ion H⁺.<span class='en-sub'>Explain how an ammonium ion, NH₄⁺ is formed from an NH₃ molecule and an H⁺ ion.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Mengapakah molekul metana, CH₄ tidak dapat membentuk ikatan datif dengan ion H⁺ seperti yang dilakukan oleh NH₃?<span class='en-sub'>Why cannot methane, CH₄ form a dative bond with H⁺ like NH₃ does?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Jadual 4 membandingkan sifat fizik dua bahan: Sebatian P (Natrium klorida, NaCl) dan Sebatian Q (Naftalena, C₁₀H₈).<span class='en-sub' style='margin-left:18px;'>Table 4 compares physical properties of Compound P (NaCl) and Compound Q (Naphthalene, C₁₀H₈).</span></div><table class="std"><thead><tr><th>Sifat Fizik / Property</th><th>Sebatian P (NaCl)</th><th>Sebatian Q (C₁₀H₈)</th></tr></thead><tbody><tr><td>Takat lebur / Melting point (°C)</td><td>801</td><td>80</td></tr><tr><td>Keterlarutan dalam air / Solubility in water</td><td>Larut / Soluble</td><td>Tidak larut / Insoluble</td></tr><tr><td>Konduksi elektrik (Leburan) / Molten conductivity</td><td>Ya / Yes</td><td>Tidak / No</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan jenis sebatian bagi P dan Q.<span class='en-sub'>State the type of compound for P and Q.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Cadangkan satu pelarut yang boleh melarutkan Sebatian Q.<span class='en-sub'>Suggest one solvent that can dissolve Compound Q.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa takat lebur Sebatian P (801 °C) jauh lebih tinggi daripada Sebatian Q (80 °C).<span class='en-sub'>Explain why the melting point of P (801 °C) is much higher than Q (80 °C).</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan perbezaan kekonduksian elektrik antara leburan P dengan leburan Q.<span class='en-sub'>Explain the difference in electrical conductivity between molten P and molten Q.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah syarikat ingin memilih bahan pelapis dalaman relau peleburan bersuhu 1500 °C antara Magnesium oksida (MgO, TL = 2852 °C) dengan Silikon(IV) oksida (SiO₂, TL = 1710 °C) atau Naftalena (TL = 80 °C). Nilaikan dan pilih bahan terbaik berserta dua justifikasi berdasarkan ikatan kimia.<span class='en-sub'>A company needs a furnace lining operating at 1500 °C choosing among MgO (MP 2852 °C), SiO₂ (MP 1710 °C) or Naphthalene (MP 80 °C). Evaluate and choose the best material with two bonding justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Jadual 5 menunjukkan nombor proton bagi empat unsur P, Q, R dan S: P = 10, Q = 11, R = 17 dan S = 1.<span class='en-sub' style='margin-left:18px;'>Table 5 shows the proton numbers of four elements P, Q, R and S: P = 10, Q = 11, R = 17 and S = 1.</span></div><table class="std"><thead><tr><th>Unsur / Element</th><th>P</th><th>Q</th><th>R</th><th>S</th></tr></thead><tbody><tr><td>Nombor proton / Proton number</td><td>10</td><td>11</td><td>17</td><td>1</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Antara P, Q, R dan S, unsur manakah yang tidak membentuk sebatian kimia dengan unsur lain?<span class='en-sub'>Among P, Q, R and S, which element does not form chemical compounds with other elements?</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Berikan satu sebab bagi jawapan anda di 5(a).<span class='en-sub'>Give one reason for your answer in 5(a).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan jenis ikatan kimia yang terbentuk antara:<br/>(i) Unsur Q dengan R<br/>(ii) Unsur S dengan R<span class='en-sub'>State the type of chemical bond formed between:<br/>(i) Elements Q and R<br/>(ii) Elements S and R</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan perbezaan cara elektron valens terlibat dalam pembentukan sebatian QR berbanding sebatian SR.<span class='en-sub'>Explain the difference in how valence electrons are involved in forming compound QR compared to compound SR.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Metana, CH₄ ialah komponen utama gas asli yang terbentuk daripada unsur karbon (Z = 6) dan unsur hidrogen (Z = 1).<span class='en-sub' style='margin-left:18px;'>Methane, CH₄ is the main component of natural gas formed from carbon (Z = 6) and hydrogen (Z = 1).</span></div><div class='k2a-part'><div><strong>(a)</strong> Tuliskan susunan elektron bagi atom karbon dan atom hidrogen.<span class='en-sub'>Write the electron arrangements of carbon and hydrogen atoms.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Huraikan pembentukan ikatan kimia dalam satu molekul metana, CH₄.<span class='en-sub'>Describe the formation of chemical bonds in one methane molecule, CH₄.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan susunan elektron lengkap bagi satu molekul metana, CH₄.<span class='en-sub'>Draw the complete electron arrangement of one methane molecule, CH₄.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Metana wujud sebagai gas pada suhu bilik dengan takat didih −161 °C. Terangkan mengapa takat didih metana sangat rendah.<span class='en-sub'>Methane exists as a gas at room temperature with a boiling point of −161 °C. Explain why methane&#x27;s boiling point is very low.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; Air (H₂O) ialah pelarut semesta yang unik. Apabila etanol (C₂H₅OH) dicampurkan ke dalam air, satu larutan sekata terbentuk. Apabila gas hidrogen klorida (HCl) dilarutkan dalam air pula, ion hidroksonium (H₃O⁺) terhasil.<span class='en-sub' style='margin-left:18px;'>Water (H₂O) is a unique solvent. When ethanol (C₂H₅OH) is mixed with water, a uniform solution forms. When hydrogen chloride gas (HCl) dissolves in water, hydroxonium ions (H₃O⁺) are formed.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan jenis daya tarikan antara molekul etanol dengan molekul air yang membolehkan etanol larut dalam air.<span class='en-sub'>State the type of attractive force between ethanol and water molecules that enables ethanol to dissolve in water.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan bagaimana ikatan hidrogen terbentuk antara molekul etanol (C₂H₅OH) dengan molekul air (H₂O).<span class='en-sub'>Explain how hydrogen bonds form between ethanol (C₂H₅OH) and water (H₂O) molecules.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan pembentukan ikatan datif dalam ion hidroksonium, H₃O⁺ apabila molekul H₂O bertindak balas dengan ion H⁺.<span class='en-sub'>Explain the formation of the dative bond in hydroxonium ion, H₃O⁺ when H₂O reacts with H⁺.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Walaupun etana (C₂H₆) mempunyai jisim molekul relatif yang lebih kecil daripada etanol (C₂H₅OH), etana tidak larut dalam air dan wujud sebagai gas pada suhu bilik. Analisis sebab perbezaan ini.<span class='en-sub'>Although ethane (C₂H₆) has a smaller relative molecular mass than ethanol (C₂H₅OH), ethane is insoluble in water and is a gas at room temperature. Analyse the reason for this difference.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Jadual 8 menunjukkan sifat fizik bagi tiga bahan X (Kuprum, Cu), Y (Kalsium klorida, CaCl₂) dan Z (Berlian, C).<span class='en-sub' style='margin-left:18px;'>Table 8 shows the physical properties of three substances X (Copper, Cu), Y (Calcium chloride, CaCl₂) and Z (Diamond, C).</span></div><table class="std"><thead><tr><th>Sifat Fizik / Property</th><th>Bahan X (Cu)</th><th>Bahan Y (CaCl₂)</th><th>Bahan Z (Berlian / Diamond)</th></tr></thead><tbody><tr><td>Takat lebur / Melting point (°C)</td><td>1085</td><td>772</td><td>3550</td></tr><tr><td>Konduksi elektrik (Pepejal) / Solid conductivity</td><td>Ya / Yes</td><td>Tidak / No</td><td>Tidak / No</td></tr><tr><td>Konduksi elektrik (Leburan) / Molten conductivity</td><td>Ya / Yes</td><td>Ya / Yes</td><td>Tidak / No</td></tr><tr><td>Sifat mekanikal / Mechanical property</td><td>Boleh ditempa / Malleable</td><td>Rapuh / Brittle</td><td>Sangat keras / Very hard</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan jenis ikatan kimia yang wujud dalam Bahan X dan Bahan Z.<span class='en-sub'>State the type of chemical bond present in Substance X and Substance Z.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Mengapakah Bahan X dapat mengkonduksikan elektrik dalam keadaan pepejal?<span class='en-sub'>Why can Substance X conduct electricity in the solid state?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa takat lebur Bahan Z (3550 °C) sangat tinggi dan mengapa Bahan Z tidak mengkonduksikan elektrik dalam sebarang keadaan.<span class='en-sub'>Explain why Substance Z has a very high melting point (3550 °C) and does not conduct electricity in any state.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Bandingkan punca kekonduksian elektrik bagi leburan X dengan leburan Y.<span class='en-sub'>Compare the cause of electrical conductivity in molten X with molten Y.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang jurutera perlu memilih bahan daripada Jadual 8 untuk membuat (i) kabel penghantaran elektrik rumah dan (ii) mata gerudi pemotong batuan keras. Nilaikan dan pilih bahan paling sesuai bagi setiap kegunaan berserta justifikasi berdasarkan struktur ikatannya.<span class='en-sub'>An engineer must select materials from Table 8 for (i) household electrical wiring cables and (ii) drill bits for cutting hard rock. Evaluate and choose the most suitable material for each use with bonding justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Ikatan hidrogen dan ikatan logam memainkan peranan penting dalam menerangkan fenomena harian seperti rambut basah yang melekat, menyelak kertas dengan jari basah, serta keupayaan logam menghantar elektrik dan haba.<span class='en-sub' style='margin-left:18px;'>Hydrogen bonds and metallic bonds play vital roles in explaining daily phenomena such as wet hair sticking together, turning paper pages with wet fingers, and metals conducting electricity and heat.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud ikatan hidrogen.<span class='en-sub'>State the meaning of a hydrogen bond.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Selain air (H₂O), berikan dua contoh molekul lain yang membentuk ikatan hidrogen antara molekulnya.<span class='en-sub'>Besides water (H₂O), give two other examples of molecules that form intermolecular hydrogen bonds.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Mengapakah hujung jari yang dibasahkan dengan sedikit air memudahkan penyelakan helaian kertas buku?<span class='en-sub'>Why does moistening fingertips with a little water make turning book pages easier?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa logam magnesium boleh ditempa menjadi kepingan nipis dan mengkonduksikan elektrik dalam keadaan pepejal.<span class='en-sub'>Explain why magnesium metal can be hammered into thin sheets and conducts electricity in the solid state.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; Logam litium (nombor proton = 3) terbakar cergas dalam gas oksigen (nombor proton = 8) membentuk pepejal putih litium oksida.<span class='en-sub' style='margin-left:18px;'>Lithium metal (proton number = 3) burns vigorously in oxygen gas (proton number = 8) to form white solid lithium oxide.</span></div><div class='k2a-part'><div><strong>(a)</strong> Tuliskan susunan elektron bagi atom litium dan atom oksigen.<span class='en-sub'>Write the electron arrangements of lithium and oxygen atoms.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Huraikan pembentukan ikatan ion dalam litium oksida dari segi pemindahan elektron.<span class='en-sub'>Describe the formation of the ionic bond in lithium oxide in terms of electron transfer.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan susunan elektron bagi sebatian litium oksida yang terbentuk.<span class='en-sub'>Draw the electron arrangement of the lithium oxide formed.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; Rajah 11 membandingkan sebatian ion NaCl dan molekul kovalen CO₂. Unsur nitrogen (Z = 7) pula membentuk gas dwi-atom N₂ yang sangat stabil di atmosfera, manakala garam ammonium klorida (NH₄Cl) mengandungi beberapa jenis ikatan kimia serentak.<span class='en-sub' style='margin-left:18px;'>Diagram 11 compares ionic NaCl and covalent CO₂. Nitrogen (Z = 7) forms very stable diatomic N₂ gas in the atmosphere, while ammonium chloride (NH₄Cl) contains several types of chemical bonds simultaneously.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b5_ionic_covalent.png" alt="t4_b5_ionic_covalent"/><div class="diagram-cap">Rajah 11: Struktur ikatan ion (NaCl) dan ikatan kovalen (CO₂)<br/><em>Diagram 11: Ionic bonding (NaCl) and covalent bonding (CO₂)</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan jenis ikatan kovalen yang terbentuk antara dua atom nitrogen dalam molekul N₂.<span class='en-sub'>State the type of covalent bond formed between two nitrogen atoms in an N₂ molecule.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Berapakah bilangan pasangan elektron bebas pada setiap atom nitrogen dalam molekul N₂?<span class='en-sub'>How many lone pairs of electrons are on each nitrogen atom in an N₂ molecule?</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Huraikan pembentukan molekul N₂ daripada dua atom nitrogen (Z = 7).<span class='en-sub'>Describe the formation of an N₂ molecule from two nitrogen atoms (Z = 7).</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Pepejal ammonium klorida, NH₄Cl mengandungi ion NH₄⁺ dan ion Cl⁻. Kenal pasti dan terangkan KETIGA-TIGA jenis ikatan kimia yang wujud di dalam pepejal NH₄Cl.<span class='en-sub'>Solid ammonium chloride, NH₄Cl contains NH₄⁺ and Cl⁻ ions. Identify and explain ALL THREE types of chemical bonds present in solid NH₄Cl.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Jadual 12 membandingkan sifat fizik tiga sebatian kimia: Sebatian J (Kalium bromida, KBr), Sebatian K (Sikloheksana, C₆H₁₂) dan Sebatian L (Silikon(IV) oksida, SiO₂).<span class='en-sub' style='margin-left:18px;'>Table 12 compares physical properties of three compounds: Compound J (Potassium bromide, KBr), Compound K (Cyclohexane, C₆H₁₂) and Compound L (Silicon(IV) oxide, SiO₂).</span></div><table class="std"><thead><tr><th>Sifat Fizik / Property</th><th>Sebatian J (KBr)</th><th>Sebatian K (C₆H₁₂)</th><th>Sebatian L (SiO₂)</th></tr></thead><tbody><tr><td>Takat lebur / Melting point (°C)</td><td>734</td><td>6.5</td><td>1710</td></tr><tr><td>Takat didih / Boiling point (°C)</td><td>1435</td><td>81</td><td>2230</td></tr><tr><td>Keterlarutan dalam air / Solubility in water</td><td>Larut / Soluble</td><td>Tidak larut / Insoluble</td><td>Tidak larut / Insoluble</td></tr><tr><td>Konduksi elektrik (Leburan) / Molten conductivity</td><td>Ya / Yes</td><td>Tidak / No</td><td>Tidak / No</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan keadaan fizik bagi Sebatian J dan Sebatian K pada suhu bilik (25 °C).<span class='en-sub'>State the physical states of Compound J and Compound K at room temperature (25 °C).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Mengapakah Sebatian J dapat mengkonduksikan elektrik apabila dilarutkan di dalam air?<span class='en-sub'>Why can Compound J conduct electricity when dissolved in water?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa takat lebur Sebatian L (1710 °C) jauh lebih tinggi daripada Sebatian K (6.5 °C) walaupun kedua-duanya merupakan sebatian kovalen.<span class='en-sub'>Explain why the melting point of Compound L (1710 °C) is much higher than Compound K (6.5 °C) even though both are covalent compounds.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Sebuah makmal ingin menanggalkan kotoran gris (sebatian kovalen tak berkutub) pada peralatan kaca. Antara air dengan Sebatian K, pelarut manakah yang patut dipilih? Jelaskan.<span class='en-sub'>A laboratory needs to remove grease stains (non-polar covalent compound) from glassware. Between water and Compound K, which solvent should be chosen? Explain.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah kilang kaca makmal ingin menghasilkan mangkuk pijar tahan suhu 1200 °C yang boleh memanaskan bahan kimia berair tanpa larut atau mengkonduksikan elektrik. Nilaikan ketiga-tiga bahan dalam Jadual 12 dan tentukan bahan terbaik dengan dua justifikasi kukuh.<span class='en-sub'>A labware factory wants to make crucibles withstanding 1200 °C that hold aqueous chemicals without dissolving or conducting electricity. Evaluate all three substances in Table 12 and determine the best choice with two strong justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Tiga unsur diberi nombor proton berikut: Hidrogen (H = 1), Oksigen (O = 8) dan Natrium (Na = 11). Unsur oksigen boleh bertindak balas dengan natrium membentuk Sebatian J (Na₂O), dan dengan hidrogen membentuk Sebatian K (H₂O).<span class='en-sub' style='margin-left:18px;'>Three elements with proton numbers: H (1), O (8) and Na (11). Oxygen reacts with sodium to form Compound J (Na₂O), and with hydrogen to form Compound K (H₂O).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan jenis ikatan dan jenis zarah bagi Sebatian J dan Sebatian K [PK01: 2m], serta jelaskan mengapa atom oksigen perlu bertindak balas dengan unsur lain [KK01: 2m].<span class='en-sub'>State the bond type and particle type for J and K [2m], and explain why oxygen atoms react with other elements [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Huraikan pembentukan ikatan kimia dalam Sebatian J (Na₂O) berserta lukisan susunan elektronnya [6m].<span class='en-sub'>Describe the formation of chemical bond in Compound J (Na₂O) with its electron arrangement diagram [6m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Huraikan pembentukan ikatan kovalen dalam Sebatian K (H₂O) [4m].<br/>(ii) Banding dan terangkan perbezaan antara Sebatian J (Na₂O) dengan Sebatian K (H₂O) dari segi takat didih dan kekonduksian elektrik dalam keadaan leburan [6m].<span class='en-sub'>(i) Describe covalent bond formation in K (H₂O) [4m].<br/>(ii) Compare and explain the differences between J and K in terms of boiling point and molten electrical conductivity [6m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Anda dibekalkan dengan dua serbuk putih tanpa label: Sebatian A (plumbum(II) bromida, PbBr₂ — sebatian ion) dan Sebatian B (naftalena, C₁₀H₈ — sebatian kovalen). Rancang satu eksperimen makmal untuk membezakan kedua-dua sebatian tersebut berdasarkan kekonduksian elektrik dalam keadaan pepejal dan leburan.<span class='en-sub' style='margin-left:18px;'>You are given two unlabelled white powders: Compound A (lead(II) bromide, PbBr₂ — ionic) and Compound B (naphthalene, C₁₀H₈ — covalent). Plan a laboratory experiment to distinguish them based on electrical conductivity in solid and molten states.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis bagi eksperimen ini [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis for this experiment [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senarai bahan &amp; radas yang diperlukan [1m].<span class='en-sub'>State all three variables [3m] and list the materials &amp; apparatus needed [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen lengkap langkah demi langkah [6m] beserta satu langkah keselamatan penting [1m] dan jadual pemerhatian yang dijangkakan [1m].<span class='en-sub'>Describe the complete step-by-step procedure [6m], one important safety precaution [1m] and the expected observation table [1m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Terangkan sebab saintifik bagi semua pemerhatian dalam jadual anda [4m] dan cadangkan satu ujian fizik lain yang boleh mengesahkan identiti kedua-dua bahan [1m].<span class='en-sub'>Explain the scientific reasons for all observations in your table [4m] and suggest one other physical test to confirm both identities [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Tiga unsur diberi nombor proton berikut: Karbon (C = 6), Klorin (Cl = 17) dan Kalsium (Ca = 20). Klorin bertindak balas dengan kalsium membentuk Sebatian X (CaCl₂), dan dengan karbon membentuk Sebatian Y (CCl₄).<span class='en-sub' style='margin-left:18px;'>Three elements with proton numbers: Carbon (C = 6), Chlorine (Cl = 17) and Calcium (Ca = 20). Chlorine reacts with calcium to form Compound X (CaCl₂), and with carbon to form Compound Y (CCl₄).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan jenis ikatan kimia dan jenis zarah bagi Sebatian X dan Sebatian Y [PK01: 2m], serta terangkan mengapa atom klorin cenderung bertindak balas dengan unsur lain [KK01: 2m].<span class='en-sub'>State the chemical bond type and particle type for X and Y [2m], and explain why chlorine atoms tend to react with other elements [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Huraikan pembentukan ikatan kimia dalam Sebatian X (CaCl₂) berserta lukisan susunan elektronnya [6m].<span class='en-sub'>Describe the formation of the chemical bond in Compound X (CaCl₂) with its electron arrangement diagram [6m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Huraikan pembentukan ikatan kovalen dalam Sebatian Y (CCl₄) [4m].<br/>(ii) Banding dan terangkan perbezaan antara Sebatian X (CaCl₂) dengan Sebatian Y (CCl₄) dari segi takat lebur, kekonduksian elektrik dalam keadaan leburan dan keterlarutan dalam air serta pelarut organik [6m].<span class='en-sub'>(i) Describe covalent bond formation in Y (CCl₄) [4m].<br/>(ii) Compare and explain differences between X and Y in melting point, molten electrical conductivity, and solubility in water and organic solvents [6m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Anda dibekalkan dengan dua pepejal putih: Magnesium klorida (MgCl₂ — sebatian ion) dan Naftalena (C₁₀H₈ — sebatian kovalen ringkas). Rancang satu eksperimen makmal untuk membandingkan keterlarutan kedua-dua sebatian tersebut di dalam air suling dan pelarut organik (sikloheksana) serta membandingkan takat leburnya.<span class='en-sub' style='margin-left:18px;'>You are given two white solids: Magnesium chloride (MgCl₂ — ionic) and Naphthalene (C₁₀H₈ — simple covalent). Plan a laboratory experiment to compare their solubility in distilled water and an organic solvent (cyclohexane) as well as their melting points.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis bagi eksperimen ini [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis for this experiment [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senarai bahan serta radas yang diperlukan [1m].<span class='en-sub'>State all three variables [3m] and list the materials and apparatus required [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen lengkap bagi ujian keterlarutan dan perbandingan takat lebur [6m], satu langkah keselamatan penting [1m] dan jadual pemerhatian yang dijangkakan [1m].<span class='en-sub'>Describe the complete procedure for solubility and melting point comparison [6m], one key safety precaution [1m] and the expected observation table [1m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Terangkan sebab saintifik bagi perbezaan keterlarutan [2m] dan perbezaan takat lebur [2m] antara MgCl₂ dengan naftalena, serta ramalkan pemerhatian jika larutan akueus MgCl₂ diuji kekonduksian elektriknya [1m].<span class='en-sub'>Explain the scientific reasons for the differences in solubility [2m] and melting point [2m] between MgCl₂ and naphthalene, and predict the observation if aqueous MgCl₂ is tested for electrical conductivity [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Selain ikatan ion dan ikatan kovalen biasa, sifat unik banyak bahan kimia ditentukan oleh ikatan hidrogen, ikatan datif dan ikatan logam. Sebagai contoh, air (H₂O) mendidih pada 100 °C, ion hidroksonium (H₃O⁺) terbentuk dalam larutan berasid, dan dawai kuprum digunakan secara meluas sebagai konduktor elektrik.<span class='en-sub' style='margin-left:18px;'>Besides ionic and normal covalent bonds, unique properties of many substances are governed by hydrogen, dative and metallic bonds. For example, water (H₂O) boils at 100 °C, hydroxonium ions (H₃O⁺) form in acidic solutions, and copper wire is widely used as an electrical conductor.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud ikatan hidrogen dan ikatan logam [PK01: 2m], serta jelaskan mengapa etanol (C₂H₅OH) larut sepenuhnya di dalam air [KK01: 2m].<span class='en-sub'>State the meanings of hydrogen bond and metallic bond [2m], and explain why ethanol (C₂H₅OH) dissolves completely in water [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Huraikan pembentukan ikatan datif dalam ion hidroksonium, H₃O⁺ daripada molekul air (H₂O) dan ion hidrogen (H⁺) berserta lukisan susunan elektron atau rajah titik-silang lengkap bagi ion H₃O⁺ [6m].<span class='en-sub'>Describe dative bond formation in the hydroxonium ion, H₃O⁺ from water (H₂O) and H⁺ with a complete electron arrangement / dot-and-cross diagram of H₃O⁺ [6m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Banding dan terangkan perbezaan takat didih antara air (H₂O = 100 °C) dengan hidrogen sulfida (H₂S = −60 °C) [4m].<br/>(ii) Banding dan terangkan struktur zarah serta kekonduksian elektrik (keadaan pepejal dan leburan) bagi kuprum (Cu), natrium klorida (NaCl) dan silikon(IV) oksida (SiO₂) [6m].<span class='en-sub'>(i) Compare and explain the boiling point difference between water (100 °C) and hydrogen sulphide (−60 °C) [4m].<br/>(ii) Compare and explain particle structure and electrical conductivity (solid and molten) of copper (Cu), sodium chloride (NaCl) and silicon(IV) oxide (SiO₂) [6m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Tiga botol sampel di makmal telah tertanggal labelnya: Sampel P (serbuk kalium klorida, KCl), Sampel Q (serbuk glukosa, C₆H₁₂O₆) dan Sampel R (jalur magnesium, Mg). Anda dikehendaki merancang satu eksperimen berdasarkan kekonduksian elektrik dalam keadaan pepejal dan larutan akueus untuk mengenal pasti ketiga-tiga sampel, serta menilai pemilihan bahan bagi pembuatan periuk memasak.<span class='en-sub' style='margin-left:18px;'>Three sample bottles lost their labels: Sample P (potassium chloride, KCl), Sample Q (glucose, C₆H₁₂O₆) and Sample R (magnesium strip, Mg). Plan an experiment using electrical conductivity in solid state and aqueous solution to identify all three samples, and evaluate material selection for making a cooking pot.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis bagi eksperimen mengenal pasti Sampel P, Q dan R [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis for identifying Samples P, Q and R [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan pemboleh ubah dimanipulasi, bergerak balas dan dimalarkan [3m] serta senarai bahan dan radas [1m].<span class='en-sub'>State the manipulated, responding and fixed variables [3m] and list materials and apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen yang tersusun langkah demi langkah untuk menguji dan mengenal pasti Sampel P, Q dan R [4m] beserta jadual keputusan yang dijangkakan [1m].<span class='en-sub'>Describe a systematic step-by-step procedure to test and identify Samples P, Q and R [4m] with the expected results table [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Terangkan sebab saintifik bagi pemerhatian kekonduksian elektrik bagi ketiga-tiga sampel P, Q dan R berdasarkan jenis zarah dan ikatan kimianya [5m].<span class='en-sub'>Explain the scientific reasons for the conductivity observations of P, Q and R based on their particles and bonding [5m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(e)</strong> Sebuah syarikat ingin menghasilkan periuk memasak yang cepat memanaskan makanan tetapi mempunyai pemegang yang selamat dipegang tanpa melecur. Nilaikan dan cadangkan jenis ikatan bahan terbaik bagi (i) badan periuk dan (ii) pemegang periuk berserta justifikasi kimia.<span class='en-sub'>A company wants to manufacture a cooking pot that heats food quickly yet has a handle safe to hold without burning. Evaluate and recommend the best bonding type for (i) the pot body and (ii) the handle with chemical justifications.</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>

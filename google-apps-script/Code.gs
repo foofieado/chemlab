@@ -57,7 +57,7 @@ function hashPinSimple_(raw) {
 }
 
 function getSingleTp_(pct) {
-  var n = Number(pct || 0);
+  var n = Math.max(0, Math.min(100, Math.round(Number(pct || 0))));
   if (n >= 85) return "TP6";
   if (n >= 70) return "TP5";
   if (n >= 55) return "TP4";
@@ -145,7 +145,7 @@ function doPost(e) {
     var kod = normSchool_(data.kodSekolah || data.schoolCode);
     var kelas = normClass_(data.kelas || data.className);
     var nama = String(data.namaMurid || data.studentName || "").trim().toUpperCase();
-    var skor = Number(data.skorPeratus != null ? data.skorPeratus : (data.overallPbdPct || 0));
+    var skor = Math.max(0, Math.min(100, Math.round(Number(data.skorPeratus != null ? data.skorPeratus : (data.overallPbdPct || 0)))));
     var tpBand = String(data.tahapPenguasaan || (skor >= 70 ? "TP5 - TP6" : skor >= 40 ? "TP3 - TP4" : "TP1 - TP2"));
     var singleTp = String(data.tpTunggal || getSingleTp_(skor));
 
@@ -220,9 +220,14 @@ function doGet(e) {
       });
     }
 
-    // Sahkan PIN Sekolah (jika ditetapkan pada PIN_SEKOLAH_LALAI atau tab Konfigurasi_Sekolah)
+    // Sahkan PIN Sekolah (wajibkan kodSekolah supaya data sekolah lain tidak boleh diakses tanpa pengesahan)
     var suppliedPin = String(p.pinSekolah || "").trim();
     var suppliedHash = String(p.pinHash || hashPinSimple_(suppliedPin)).trim();
+    if (!kod) {
+      if (!PIN_SEKOLAH_LALAI || (suppliedPin !== PIN_SEKOLAH_LALAI && suppliedHash !== hashPinSimple_(PIN_SEKOLAH_LALAI))) {
+        return jsonOut_({ ok: false, authRequired: true, error: "kodSekolah diperlukan untuk mengakses rekod PBD." });
+      }
+    }
     if (PIN_SEKOLAH_LALAI && suppliedPin !== PIN_SEKOLAH_LALAI && suppliedHash !== hashPinSimple_(PIN_SEKOLAH_LALAI)) {
       return jsonOut_({ ok: false, authRequired: true, error: "PIN Sekolah diperlukan untuk melihat data murid." });
     }

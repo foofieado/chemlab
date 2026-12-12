@@ -529,7 +529,7 @@
       paperRef: "2025-Terengganu MPP2-40",
       slot: "ChemQuest 2025 • 1.2 Keupayaan Elektrod Piawai§§ChemQuest 2025 • 1.2 Standard Electrode Potential",
       question: "Rajah 40 menunjukkan susunan radas satu eksperimen untuk mengkaji tindak balas redoks berdasarkan pemindahan elektron pada satu jarak.§§Diagram 40 shows the apparatus set-up of an experiment to study a redox reaction based on the transfer of electrons at a distance.",
-      svg: `<svg viewBox="0 0 385 185" class="cq-svg" role="img" aria-label="Tiub U dengan larutan kalium iodida di X dan larutan KMnO4 berasid di Y">
+      svg: `<svg viewBox="0 0 385 185" class="cq-svg" role="img" aria-label="Tiub U dengan larutan kalium iodida di X dan larutan KMnO₄ berasid di Y">
   <rect width="385" height="185" rx="8" fill="#ffffff"/>
   <path d="M148,58 L148,136 A42,42 0 0,0 232,136 L232,58 M168,58 L168,136 A22,22 0 0,0 212,136 L212,58" fill="none" stroke="#0f172a" stroke-width="2"/>
   <path d="M150,118 L166,118 L166,136 A24,24 0 0,0 214,136 L214,118 L230,118 L230,136 A40,40 0 0,1 150,136 Z" fill="#e2e8f0"/>
@@ -617,7 +617,7 @@
       source: "ChemQuest 2025",
       paperRef: "2025-Melaka-30",
       slot: "ChemQuest 2025 • 1.2 Keupayaan Elektrod Piawai§§ChemQuest 2025 • 1.2 Standard Electrode Potential",
-      question: "Diberi persamaan ion berikut.\n\nCr₂O₇²⁻ + Fe²⁺ → Cr³⁺ + Fe³⁺\n\nApakah pemerhatian dan perubahan nombor pengoksidaan yang berlaku semasa tindak balas ini?\n§§\nGiven the following ionic equation.\n\nCr₂O₇²⁻ + Fe²⁺ → Cr³⁺ + Fe³⁺\n\nWhat are the observation and change in oxidation number that occur during this reaction?",
+      question: "Diberi persamaan ion berikut.\n\nCr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O\n\nApakah pemerhatian dan perubahan nombor pengoksidaan yang berlaku semasa tindak balas ini?\n§§\nGiven the following ionic equation.\n\nCr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O\n\nWhat are the observation and change in oxidation number that occur during this reaction?",
       optionTableHeaders: ["Pemerhatian§§Observation", "Perubahan nombor pengoksidaan bagi kromium§§Change in oxidation number of chromium"],
       optionTableRows: [
         ["Ungu kepada tidak berwarna§§Purple to colourless", "+4 kepada +3§§+4 to +3"],
@@ -752,7 +752,7 @@
       paperRef: "2025-Pahang-22",
       slot: "ChemQuest 2025 • 1.2 Keupayaan Elektrod Piawai§§ChemQuest 2025 • 1.2 Standard Electrode Potential",
       question: "Rajah 7 menunjukkan susunan radas suatu eksperimen untuk mengkaji pertukaran ion ferum(II), Fe²⁺ kepada ion ferum(III), Fe³⁺.§§Diagram 7 shows the apparatus set-up of an experiment to study the conversion of iron(II) ions, Fe²⁺ to iron(III) ions, Fe³⁺.",
-      svg: `<svg viewBox="0 0 330 140" class="cq-svg" role="img" aria-label="Bahan X dititiskan ke dalam larutan ferum(II) sulfat FeSO4">
+      svg: `<svg viewBox="0 0 330 140" class="cq-svg" role="img" aria-label="Bahan X dititiskan ke dalam larutan ferum(II) sulfat FeSO₄">
   <rect width="330" height="140" rx="8" fill="#ffffff"/>
   <path d="M90,48 L90,114 A15,15 0 0,0 120,114 L120,48" fill="none" stroke="#0f172a" stroke-width="2"/>
   <path d="M91,86 L119,86 L119,114 A14,14 0 0,1 91,114 Z" fill="#bbf7d0" stroke="#0f172a" stroke-width="1"/>
@@ -1766,7 +1766,7 @@
       paperRef: "2025-SarawakSet-01-20",
       slot: "ChemQuest 2025 • 1.5 Pengekstrakan Logam daripada Bijihnya§§ChemQuest 2025 • 1.5 Extraction of Metal from Its Ore",
       question: "Rajah 7 menunjukkan susunan radas untuk penyaduran sebentuk cincin besi.§§Diagram 7 shows the apparatus set-up for electroplating an iron ring.",
-      svg: `<svg viewBox="0 0 360 165" class="cq-svg" role="img" aria-label="Penyaduran cincin besi di katod negatif dengan kepingan kuprum di anod positif dalam CuSO4">
+      svg: `<svg viewBox="0 0 360 165" class="cq-svg" role="img" aria-label="Penyaduran cincin besi di katod negatif dengan kepingan kuprum di anod positif dalam CuSO₄">
   <rect width="360" height="165" rx="8" fill="#ffffff"/>
   <path d="M126,76 L126,142 Q126,150 134,150 L210,150 Q218,150 218,142 L218,76" fill="none" stroke="#0f172a" stroke-width="2"/>
   <rect x="128" y="100" width="88" height="48" fill="#bfdbfe"/>

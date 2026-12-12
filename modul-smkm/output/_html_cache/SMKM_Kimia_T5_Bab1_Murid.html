@@ -1,0 +1,1043 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T5 BAB 1 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 5 &bull; BAB 1: KESEIMBANGAN REDOKS</div>
+      <div class="ch-en">Form 5 &bull; Chapter 1: Redox Equilibrium</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 1.1 Pengoksidaan dan Penurunan &bull; 1.2 Keupayaan Elektrod Piawai &bull; 1.3 Sel Kimia &bull; 1.4 Sel Elektrolisis &bull; 1.5 Pengekstrakan Logam daripada Bijihnya &bull; 1.6 Pengaratan</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b1_galvanic_cell.png" alt="t5_b1_galvanic_cell"/><div class="diagram-cap">Rajah 0.1: Sel Kimia Daniell (Zn | Zn²⁺ || Cu²⁺ | Cu) — Aliran elektron dari anod (E° lebih negatif) ke katod (E° lebih positif)<br/><em>Diagram 0.1: Daniell Chemical Cell — Electron flow from anode (more negative E°) to cathode (more positive E°)</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>4 Definisi Redoks &amp; Agen</strong><span class='en-sub'>4 Redox Definitions &amp; Agents</span></td><td><strong>Pengoksidaan:</strong> Terima O / hilang H / <strong>derma elektron</strong> / <strong>nombor pengoksidaan meningkat</strong> (berlaku pada <strong>agen penurunan</strong>).<br/><strong>Penurunan:</strong> Hilang O / terima H / <strong>terima elektron</strong> / <strong>nombor pengoksidaan menurun</strong> (berlaku pada <strong>agen pengoksidaan</strong>).<span class='en-sub'><strong>Oxidation:</strong> Gain O / lose H / <strong>lose e⁻</strong> / <strong>oxidation number increases</strong> (reducing agent).<br/><strong>Reduction:</strong> Lose O / gain H / <strong>gain e⁻</strong> / <strong>oxidation number decreases</strong> (oxidising agent).</span></td></tr>
+<tr><td><strong>Keupayaan Elektrod Piawai (E°) &amp; Sel Kimia</strong><span class='en-sub'>Standard Electrode Potential (E°) &amp; Chemical Cell</span></td><td>Nilai <strong>E° lebih negatif</strong> → lebih mudah menderma e⁻ → <strong>agen penurunan lebih kuat</strong> → menjadi <strong>Anod / Terminal (−)</strong> dalam sel kimia.<br/>Nilai <strong>E° lebih positif</strong> → lebih mudah menerima e⁻ → <strong>agen pengoksidaan lebih kuat</strong> → menjadi <strong>Katod / Terminal (+)</strong>.<br/>Voltan sel: <strong>E°sel = E°katod − E°anod</strong>.<span class='en-sub'><strong>More negative E°</strong> → stronger reducing agent → <strong>Anode (−)</strong>.<br/><strong>More positive E°</strong> → stronger oxidising agent → <strong>Cathode (+)</strong>.<br/><strong>E°cell = E°cathode − E°anode</strong>.</span></td></tr>
+<tr><td><strong>Tiub-U (Pemindahan Elektron pada Suatu Jarak)</strong><span class='en-sub'>U-Tube (Electron Transfer at a Distance)</span></td><td>Terminal (−): Agen penurunan <strong>teroksida</strong> (cth. Fe²⁺ → Fe³⁺ + e⁻, hijau → perang; atau 2I⁻ → I₂ + 2e⁻, jernih → perang).<br/>Terminal (+): Agen pengoksidaan <strong>diturunkan</strong> (cth. MnO₄⁻ berasid: ungu → tak berwarna; Cr₂O₇²⁻ berasid: jingga → hijau). Fungsi H₂SO₄ cair = <strong>memisahkan dua larutan &amp; membenarkan pergerakan ion melengkapkan litar</strong>.<span class='en-sub'>Negative terminal: Reducing agent <strong>oxidised</strong>. Positive terminal: Oxidising agent <strong>reduced</strong>. Dilute H₂SO₄ separates both solutions and allows <strong>ion movement to complete the circuit</strong>.</span></td></tr>
+<tr><td><strong>3 Faktor Pemilihan Nyahcas Elektrolisis</strong><span class='en-sub'>3 Factors of Selective Discharge in Electrolysis</span></td><td>1. <strong>Nilai E°:</strong> Di katod pilih ion dengan <strong>E° lebih positif</strong>; di anod pilih ion dengan <strong>E° lebih negatif</strong>.<br/>2. <strong>Kepekatan:</strong> Bagi halida pekat (Cl⁻, Br⁻, I⁻ ≥ 1.0 M), <strong>ion halida dipilih di anod</strong> walaupun E° lebih positif daripada OH⁻.<br/>3. <strong>Jenis elektrod (aktif):</strong> Elektrod aktif (cth. Cu dalam CuSO₄) → <strong>atom anod mengion</strong> (Cu → Cu²⁺ + 2e⁻), anod menipis &amp; kepekatan biru CuSO₄ kekal malar.<span class='en-sub'>1. <strong>E° value:</strong> Cathode picks <strong>more positive E°</strong>; anode picks <strong>more negative E°</strong>.<br/>2. <strong>Concentration:</strong> Concentrated halides (Cl⁻/Br⁻/I⁻) discharged at anode.<br/>3. <strong>Active electrode:</strong> Anode dissolves (Cu → Cu²⁺ + 2e⁻).</span></td></tr>
+<tr><td><strong>Pengekstrakan Logam (Al &amp; Fe)</strong><span class='en-sub'>Extraction of Metals (Al &amp; Fe)</span></td><td><strong>Logam lebih reaktif daripada karbon (K, Na, Ca, Mg, Al):</strong> Elektrolisis bijih lebur — bauksit (Al₂O₃) dicampur <strong>kriolit (Na₃AlF₆)</strong> untuk <strong>merendahkan takat lebur Al₂O₃</strong> (2045 °C → ~980 °C).<br/><strong>Logam kurang reaktif daripada karbon (Zn, Fe, Sn, Pb):</strong> Penurunan oleh karbon/CO dalam <strong>relau bagas</strong> (Fe₂O₃ + 3CO → 2Fe + 3CO₂; CaCO₃ → CaO + CO₂; CaO + SiO₂ → CaSiO₃ sanga).<span class='en-sub'><strong>Above C (Al):</strong> Electrolysis of molten Al₂O₃ with <strong>cryolite</strong> to lower melting point.<br/><strong>Below C (Fe):</strong> Reduction by C/CO in <strong>blast furnace</strong>; limestone forms <strong>CaSiO₃ slag</strong>.</span></td></tr>
+<tr><td><strong>Pengaratan Besi &amp; Logam Korban</strong><span class='en-sub'>Rusting of Iron &amp; Sacrificial Protection</span></td><td>Anod (pusat titisan): <strong>Fe → Fe²⁺ + 2e⁻</strong>; Katod (tepi titisan): <strong>O₂ + 2H₂O + 4e⁻ → 4OH⁻</strong> → Fe(OH)₂ teroksida membentuk karat perang <strong>Fe₂O₃·xH₂O</strong>.<br/>Dililit <strong>logam lebih elektropositif (Mg/Zn)</strong>: Mg/Zn teroksida dahulu (<strong>mencegah pengaratan</strong>; merah jambu dengan fenolftalein). Dililit <strong>Cu/Sn</strong>: <strong>mempercepatkan pengaratan</strong> (biru tua dengan K₃Fe(CN)₆).<span class='en-sub'>Anode: <strong>Fe → Fe²⁺ + 2e⁻</strong>; Cathode: <strong>O₂ + 2H₂O + 4e⁻ → 4OH⁻</strong> → <strong>Fe₂O₃·xH₂O</strong>.<br/><strong>More electropositive (Mg/Zn)</strong> prevents rusting (sacrificial); <strong>Cu/Sn</strong> speeds up rusting.</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; E°sel = E°katod − E°anod   |   Notasi Sel:  Anod(p) | Ion anod (1.0 mol dm⁻³) || Ion katod (1.0 mol dm⁻³) | Katod(p) <span class='en-inline'>/ E°cell = E°cathode − E°anode   |   Cell notation</span></div>
+<div style='margin-top:3px;'>&bull; Persamaan Setengah Wajib:  MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O   |   Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O   |   4OH⁻ → 2H₂O + O₂ + 4e⁻ <span class='en-inline'>/ Mandatory half-equations for SPM Paper 2</span></div>
+<div style='margin-top:3px;'>&bull; Penyaduran / Penulenan Kuprum: Anod (+) = Logam penyadur (Cu tak tulen/Cu tulen); Katod (−) = Objek disadur / Cu tulen; Elektrolit = CuSO₄(ak). <span class='en-inline'>/ Electroplating/Purification: Anode (+) = Plating metal; Cathode (−) = Object; Electrolyte = Salt of plating metal.</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Redoks, Sel Kimia &amp; Elektrolisis)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (Redox, Chemical Cells &amp; Electrolysis)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan jawapan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct answer in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Dalam tindak balas redoks, bahan yang MENDERMA elektron mengalami ( pengoksidaan / penurunan ) dan bertindak sebagai agen ( pengoksidaan / penurunan ).<span class='en-sub'>In a redox reaction, a substance that DONATES electrons undergoes ( oxidation / reduction ) and acts as a(n) ( oxidising / reducing ) agent.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Dalam sel kimia, elektrod dengan nilai E° yang lebih ( negatif / positif ) bertindak sebagai terminal negatif (anod) dan menderma elektron.<span class='en-sub'>In a chemical cell, the electrode with the more ( negative / positive ) E° value acts as the negative terminal (anode).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Semasa elektrolisis larutan natrium klorida PEKAT 2.0 mol dm⁻³ menggunakan elektrod karbon, gas ( oksigen / klorin ) terhasil di anod.<span class='en-sub'>During electrolysis of CONCENTRATED 2.0 M NaCl using carbon electrodes, ( oxygen / chlorine ) gas is produced at the anode.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Untuk menyadur kunci besi dengan logam argentum, kunci besi mesti disambungkan ke terminal ( positif / negatif ) bateri.<span class='en-sub'>To electroplate an iron key with silver, the iron key must be connected to the ( positive / negative ) terminal.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Apabila paku besi dililit dengan pita magnesium, pengaratan besi ( dicegah / dipercepatkan ) kerana magnesium lebih ( elektropositif / elektronegatif ) daripada besi.<span class='en-sub'>When an iron nail is coiled with magnesium, rusting is ( prevented / accelerated ) because Mg is more ( electropositive / electronegative ) than iron.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Penentuan Nombor Pengoksidaan &amp; Nilai E°sel</strong><span class='en-sub'>Drill 2: Oxidation Numbers &amp; E°cell Calculation Table</span>
+<div style='margin:3px 0 5px;'>Tentukan nombor pengoksidaan unsur bergaris serta hitung nilai E°sel bagi pasangan elektrod berikut.<span class='en-sub'>Determine the oxidation number of the specified element and calculate E°cell.</span></div>
+<table class="std"><thead><tr><th>Bahan / Pasangan Sel</th><th>Maklumat Diberi</th><th>Jawapan (Nombor Pengoksidaan / E°sel)</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Mn dalam KMnO₄</td><td style='height:26px;'>K = +1, O = −2</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Cr dalam K₂Cr₂O₇</td><td style='height:26px;'>K = +1, O = −2</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>S dalam H₂SO₄</td><td style='height:26px;'>H = +1, O = −2</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Sel Zn / Cu</td><td style='height:26px;'>E° Zn²⁺/Zn = −0.76 V ; Cu²⁺/Cu = +0.34 V</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Sel Mg / Ag</td><td style='height:26px;'>E° Mg²⁺/Mg = −2.38 V ; Ag⁺/Ag = +0.80 V</td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Latih Tubi Persamaan Setengah &amp; Notasi Sel</strong><span class='en-sub'>Drill 3: Half-Equations &amp; Cell Notation Drill</span>
+<div style='margin:3px 0 5px;'>Tuliskan persamaan setengah atau notasi sel yang lengkap bagi setiap item berikut:<span class='en-sub'>Write the complete half-equations or cell notation for each item:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Persamaan setengah pengoksidaan Fe²⁺ kepada Fe³⁺ dan penurunan Cl₂ kepada Cl⁻:<span class='en-sub'>Oxidation half-equation of Fe²⁺ to Fe³⁺ and reduction of Cl₂ to Cl⁻:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Notasi sel bagi sel kimia Mg (anod) dan Ag (katod) dengan larutan 1.0 mol dm⁻³:<span class='en-sub'>Cell notation for Mg (anode) and Ag (cathode) with 1.0 M solutions:</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Persamaan setengah di katod dan anod bagi elektrolisis larutan CuSO₄ 0.5 mol dm⁻³ menggunakan elektrod karbon:<span class='en-sub'>Cathode and anode half-equations for electrolysis of 0.5 M CuSO₄ using carbon electrodes:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Lakaran Susunan Radas Penyaduran Kunci Besi dengan Kuprum</strong><span class='en-sub'>Drill 4: Sketching Electroplating Setup (Iron Key with Copper)</span>
+<div style='margin:3px 0 5px;'>Lakarkan susunan radas berlabel bagi menyadur sebatang kunci besi dengan logam kuprum.<span class='en-sub'>Sketch the labelled apparatus setup to electroplate an iron key with copper.</span></div>
+<div class='draw-box'><strong>Kotak Lukisan: Bateri (+ ke kepingan Cu sebagai anod, − ke kunci besi sebagai katod), elektrolit CuSO₄(ak), suis/ammeter</strong> / <em>Drawing Box: Battery (+ to Cu plate anode, − to iron key cathode), CuSO₄(aq) electrolyte</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Redoks, Tiub-U, Relau Bagas &amp; Pengaratan)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (Redox, U-Tube, Blast Furnace &amp; Rusting)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan jawapan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct answer in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Apabila magnesium membakar dalam gas oksigen membentuk MgO, nombor pengoksidaan magnesium ( meningkat / menurun ) daripada 0 kepada +2.<span class='en-sub'>When magnesium burns in oxygen to form MgO, the oxidation number of magnesium ( increases / decreases ) from 0 to +2.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Air bromin dapat menyesarkan iodin daripada larutan KI kerana bromin ialah agen ( pengoksidaan / penurunan ) yang lebih kuat daripada iodin.<span class='en-sub'>Bromine water displaces iodine from KI solution because bromine is a stronger ( oxidising / reducing ) agent than iodine.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Di dalam Tiub-U yang mengandungi KI(ak) dan K₂Cr₂O₇ berasid, elektron mengalir dari elektrod ( KI / K₂Cr₂O₇ ) ke elektrod satu lagi melalui litar luar.<span class='en-sub'>In a U-tube containing KI(aq) and acidified K₂Cr₂O₇, electrons flow from the ( KI / K₂Cr₂O₇ ) electrode to the other via the external circuit.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Di dalam relau bagas, gas ( karbon dioksida / karbon monoksida ) bertindak sebagai agen penurunan utama yang menurunkan hematit (Fe₂O₃) kepada leburan besi.<span class='en-sub'>In the blast furnace, ( carbon dioxide / carbon monoxide ) gas acts as the main reducing agent reducing haematite (Fe₂O₃) to molten iron.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Apabila paku besi dililit dengan jalur kuprum, pengaratan besi ( dicegah / dipercepatkan ) kerana besi lebih ( elektropositif / elektronegatif ) daripada kuprum.<span class='en-sub'>When an iron nail is coiled with a copper strip, rusting is ( prevented / accelerated ) because iron is more ( electropositive / electronegative ) than copper.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Nombor Pengoksidaan &amp; Pengiraan Voltan Sel Piawai (E°sel)</strong><span class='en-sub'>Drill 6: Oxidation Numbers &amp; Standard Cell Voltage (E°cell) Calculation Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut dengan menentukan nombor pengoksidaan unsur yang dinyatakan dan menghitung nilai E°sel.<span class='en-sub'>Complete the table by determining the oxidation number of the stated element and calculating E°cell.</span></div>
+<table class="std"><thead><tr><th>Bahan / Pasangan Sel</th><th>Maklumat Diberi</th><th>Jawapan (Nombor Pengoksidaan / E°sel)</th></tr></thead><tbody>
+<tr><td style='height:26px;'>N dalam HNO₃</td><td style='height:26px;'>H = +1, O = −2</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Cl dalam NaClO</td><td style='height:26px;'>Na = +1, O = −2</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Fe dalam Fe₂O₃</td><td style='height:26px;'>O = −2</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Sel Fe / Cu</td><td style='height:26px;'>E° Fe²⁺/Fe = −0.44 V ; Cu²⁺/Cu = +0.34 V</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Sel Zn / Pb</td><td style='height:26px;'>E° Zn²⁺/Zn = −0.76 V ; Pb²⁺/Pb = −0.13 V</td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Latih Tubi Persamaan Setengah, Notasi Sel &amp; Elektrolisis Leburan Al₂O₃</strong><span class='en-sub'>Drill 7: Half-Equations, Cell Notation &amp; Electrolysis of Molten Al₂O₃ Drill</span>
+<div style='margin:3px 0 5px;'>Tuliskan persamaan setengah atau notasi sel yang lengkap bagi setiap item berikut:<span class='en-sub'>Write the complete half-equations or cell notation for each item:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Persamaan setengah pengoksidaan dan penurunan bagi tindak balas antara air bromin (Br₂) dengan larutan kalium iodida (KI):<span class='en-sub'>Oxidation and reduction half-equations for the reaction between bromine water (Br₂) and potassium iodide solution (KI):</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Notasi sel bagi sel kimia yang terdiri daripada elektrod ferum (anod) dan argentum (katod) pada kepekatan 1.0 mol dm⁻³:<span class='en-sub'>Cell notation for a chemical cell with iron (anode) and silver (cathode) at 1.0 mol dm⁻³:</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Persamaan setengah di katod dan anod semasa pengekstrakan aluminium daripada leburan Al₂O₃:<span class='en-sub'>Cathode and anode half-equations during extraction of aluminium from molten Al₂O₃:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lakaran Susunan Radas Tiub-U (KI + K₂Cr₂O₇ Berasid)</strong><span class='en-sub'>Drill 8: Sketching U-Tube Apparatus Setup (KI + Acidified K₂Cr₂O₇)</span>
+<div style='margin:3px 0 5px;'>Lakarkan susunan radas Tiub-U berlabel untuk mengkaji pemindahan elektron pada suatu jarak antara larutan KI dengan larutan K₂Cr₂O₇ berasid.<span class='en-sub'>Sketch the labelled U-tube setup to investigate electron transfer at a distance between KI(aq) and acidified K₂Cr₂O₇(aq).</span></div>
+<div class='draw-box'><strong>Kotak Lukisan: Tiub-U mengandungi asid sulfurik cair di bahagian bawah, KI(ak) di lengan kiri, K₂Cr₂O₇ berasid di lengan kanan, 2 elektrod karbon, galvanometer (G) &amp; anak panah arah aliran elektron</strong> / <em>Drawing Box: U-tube with dilute H₂SO₄ at bottom, KI(aq) left arm, acidified K₂Cr₂O₇ right arm, 2 carbon electrodes, galvanometer (G) &amp; electron flow arrow</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (SHE, Elektrolisis, Penulenan &amp; Pengaratan)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (SHE, Electrolysis, Purification &amp; Rusting)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan jawapan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct answer in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Keupayaan elektrod piawai (E°) bagi Elektrod Hidrogen Piawai (SHE) ditetapkan pada nilai ( 0.00 V / +1.00 V ).<span class='en-sub'>The standard electrode potential (E°) of the Standard Hydrogen Electrode (SHE) is assigned as ( 0.00 V / +1.00 V ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Semasa elektrolisis asid hidroklorik CAIR 0.001 mol dm⁻³ menggunakan elektrod karbon, gas ( oksigen / klorin ) terhasil di anod.<span class='en-sub'>During electrolysis of DILUTE 0.001 M hydrochloric acid using carbon electrodes, ( oxygen / chlorine ) gas is produced at the anode.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Dalam penulenan kuprum secara elektrolisis, kepingan kuprum TAK TULEN disambungkan sebagai ( anod / katod ), manakala kuprum tulen sebagai ( anod / katod ).<span class='en-sub'>In electrolytic purification of copper, IMPURE copper is connected as the ( anode / cathode ), while pure copper is the ( anode / cathode ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Logam natrium dan aluminium diekstrak secara ( penurunan dengan karbon / elektrolisis sebatian lebur ) kerana kedua-duanya lebih reaktif daripada karbon.<span class='en-sub'>Sodium and aluminium are extracted by ( reduction with carbon / electrolysis of molten compound ) because both are more reactive than carbon.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Di bawah titisan air pada permukaan besi, bahagian tepi titisan yang kaya dengan oksigen bertindak sebagai ( anod / katod ) di mana ion ( Fe²⁺ / OH⁻ ) terbentuk.<span class='en-sub'>Under a water droplet on iron, the oxygen-rich edge acts as the ( anode / cathode ) where ( Fe²⁺ / OH⁻ ) ions are formed.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual Ramalan Hasil Elektrolisis di Anod &amp; Katod</strong><span class='en-sub'>Drill 10: Electrolysis Products Prediction Table (Anode &amp; Cathode)</span>
+<div style='margin:3px 0 5px;'>Lengkapkan hasil yang terbentuk di anod (+) dan katod (−) bagi setiap sel elektrolisis berikut.<span class='en-sub'>Complete the products formed at the anode (+) and cathode (−) for each electrolytic cell below.</span></div>
+<table class="std"><thead><tr><th>Elektrolit &amp; Jenis Elektrod</th><th>Hasil di Anod (+)</th><th>Hasil di Katod (−)</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Leburan NaCl (elektrod karbon)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Larutan H₂SO₄ cair (elektrod karbon)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Larutan KI 2.0 mol dm⁻³ pekat (elektrod karbon)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Larutan CuSO₄ 0.5 mol dm⁻³ (elektrod kuprum)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Larutan AgNO₃ 0.1 mol dm⁻³ (elektrod karbon)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Latih Tubi Persamaan Setengah Redoks, Persamaan Ion &amp; Pengaratan</strong><span class='en-sub'>Drill 11: Redox Half-Equations, Ionic Equations &amp; Rusting Drill</span>
+<div style='margin:3px 0 5px;'>Tuliskan persamaan yang seimbang dan nilai E°sel bagi setiap item berikut:<span class='en-sub'>Write balanced equations and E°cell value for each item below:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Persamaan setengah penurunan bagi ion dikromat(VI) berasid (Cr₂O₇²⁻ → Cr³⁺):<span class='en-sub'>Reduction half-equation for acidified dichromate(VI) ion (Cr₂O₇²⁻ → Cr³⁺):</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Persamaan ion keseluruhan dan nilai E°sel bagi sel Mg(p) | Mg²⁺(ak) || Ag⁺(ak) | Ag(p) [E° Mg²⁺/Mg = −2.38 V; Ag⁺/Ag = +0.80 V]:<span class='en-sub'>Overall ionic equation and E°cell for Mg(s) | Mg²⁺(aq) || Ag⁺(aq) | Ag(s):</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Persamaan setengah di anod (pusat titisan) dan di katod (tepi titisan) semasa pengaratan besi:<span class='en-sub'>Half-equations at the anode (centre) and cathode (edge) during rusting of iron:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lakaran Susunan Radas Sel Kimia Mg / Cu dengan Titian Garam</strong><span class='en-sub'>Drill 12: Sketching Mg / Cu Chemical Cell Setup with Salt Bridge</span>
+<div style='margin:3px 0 5px;'>Lakarkan susunan radas sel kimia berlabel yang terdiri daripada elektrod magnesium dalam larutan MgSO₄ dan elektrod kuprum dalam larutan CuSO₄.<span class='en-sub'>Sketch a labelled chemical cell apparatus consisting of a magnesium electrode in MgSO₄(aq) and a copper electrode in CuSO₄(aq).</span></div>
+<div class='draw-box'><strong>Kotak Lukisan: 2 bikar (Mg dalam MgSO₄ 1.0 M sebagai anod −; Cu dalam CuSO₄ 1.0 M sebagai katod +), titian garam KNO₃(ak), voltmeter (V) &amp; arah aliran elektron (Mg → Cu)</strong> / <em>Drawing Box: 2 beakers (Mg in 1.0 M MgSO₄ anode −; Cu in 1.0 M CuSO₄ cathode +), KNO₃(aq) salt bridge, voltmeter (V) &amp; electron flow (Mg → Cu)</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan tindak balas redoks?<span class='en-sub'>What is meant by a redox reaction?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tindak balas kimia di mana pengoksidaan dan penurunan berlaku secara serentak<span class='en-sub'>A chemical reaction in which oxidation and reduction occur simultaneously</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tindak balas antara asid dan alkali membentuk garam dan air<span class='en-sub'>A reaction between an acid and an alkali to form salt and water</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tindak balas pemendakan yang menghasilkan garam tak larut<span class='en-sub'>A precipitation reaction forming an insoluble salt</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tindak balas penguraian bahan oleh haba sahaja<span class='en-sub'>A decomposition reaction caused by heat only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Berapakah nombor pengoksidaan bagi kromium (Cr) di dalam ion dikromat(VI), Cr₂O₇²⁻?<span class='en-sub'>What is the oxidation number of chromium (Cr) in dichromate(VI) ion, Cr₂O₇²⁻?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>+3</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>+6</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>+7</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>+12</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Apakah suhu, tekanan gas H₂ dan kepekatan ion H⁺ bagi Elektrod Hidrogen Piawai (SHE)?<span class='en-sub'>What are the temperature, H₂ gas pressure and H⁺ concentration for the Standard Hydrogen Electrode (SHE)?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>0 °C, 1 atm, 0.1 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>25 °C, 2 atm, 1.0 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>25 °C (298 K), 1 atm, 1.0 mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>100 °C, 1 atm, 2.0 mol dm⁻³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Mengapakah kriolit (Na₃AlF₆) dicampurkan bersama aluminium oksida (Al₂O₃) semasa pengekstrakan aluminium secara elektrolisis?<span class='en-sub'>Why is cryolite (Na₃AlF₆) mixed with aluminium oxide (Al₂O₃) during electrolytic extraction of aluminium?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk mengoksidakan ion aluminium<span class='en-sub'>To oxidise aluminium ions</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk meneutralkan gas oksigen di anod<span class='en-sub'>To neutralise oxygen gas at the anode</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk menyingkirkan bendasing pasir sebagai sanga<span class='en-sub'>To remove sand impurities as slag</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk merendahkan takat lebur aluminium oksida<span class='en-sub'>To lower the melting point of aluminium oxide</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Dalam pengekstrakan besi di dalam relau bagas, batu kapur (CaCO₃) terurai kepada kalsium oksida (CaO) yang bertindak balas dengan pasir (SiO₂) membentuk sanga. Apakah formula kimia sanga?<span class='en-sub'>In the blast furnace, CaO reacts with sand (SiO₂) to form slag. What is the chemical formula of slag?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>CaCO₃</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>CaSiO₃</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>FeSiO₃</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>CaO₂</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Apakah formula kimia bagi karat besi (ferum(III) oksida terhidrat)?<span class='en-sub'>What is the chemical formula of rust (hydrated iron(III) oxide)?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Fe₂O₃·xH₂O</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>FeO·xH₂O</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Fe(OH)₂</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Fe₃O₄</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Antara tindak balas berikut, yang manakah BUKAN tindak balas redoks?<span class='en-sub'>Which of the following reactions are NOT redox reactions?</span></div>
+<div class="k1-stmts">
+<div>I   HCl + NaOH → NaCl + H₂O (Peneutralan)<span class='en-sub' style='margin-left:18px;'>I   HCl + NaOH → NaCl + H₂O (Neutralisation)</span></div>
+<div>II  AgNO₃ + NaCl → AgCl + NaNO₃ (Penguraian ganda dua)<span class='en-sub' style='margin-left:18px;'>II  AgNO₃ + NaCl → AgCl + NaNO₃ (Double decomposition)</span></div>
+<div>III Zn + CuSO₄ → ZnSO₄ + Cu (Penyesaran)<span class='en-sub' style='margin-left:18px;'>III Zn + CuSO₄ → ZnSO₄ + Cu (Displacement)</span></div>
+<div>IV  2FeCl₂ + Cl₂ → 2FeCl₃<span class='en-sub' style='margin-left:18px;'>IV  2FeCl₂ + Cl₂ → 2FeCl₃</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>III dan IV sahaja<span class='en-sub'>III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Bahan manakah yang boleh mengoksidakan ion ferum(II), Fe²⁺ (hijau) kepada ion ferum(III), Fe³⁺ (perang)?<span class='en-sub'>Which substance can oxidise iron(II) ions, Fe²⁺ (green) to iron(III) ions, Fe³⁺ (brown)?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Serbuk zink, Zn<span class='en-sub'>Zinc powder, Zn</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Serbuk magnesium, Mg<span class='en-sub'>Magnesium powder, Mg</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Larutan kalium iodida, KI<span class='en-sub'>Potassium iodide solution, KI</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Air bromin, Br₂<span class='en-sub'>Bromine water, Br₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Air klorin ditambah ke dalam larutan kalium iodida, kemudian dikocak bersama 1,1,1-trikloroetana. Apakah warna lapisan organik (bawah) yang terbentuk?<span class='en-sub'>Chlorine water is added to potassium iodide solution and shaken with 1,1,1-trichloroethane. What is the colour of the organic layer?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ungu<span class='en-sub'>Purple</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Perang<span class='en-sub'>Brown</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kuning pucat<span class='en-sub'>Pale yellow</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tidak berwarna<span class='en-sub'>Colourless</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Dalam elektrolisis leburan plumbum(II) bromida, PbBr₂ menggunakan elektrod karbon, apakah hasil yang terbentuk di anod dan katod?<span class='en-sub'>In the electrolysis of molten PbBr₂ using carbon electrodes, what are the products at the anode and cathode?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Anod: Logam plumbum  |  Katod: Gas bromin<span class='en-sub'>Anode: Lead metal  |  Cathode: Bromine gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Anod: Gas bromin (perang)  |  Katod: Logam plumbum (kelabu berkilat)<span class='en-sub'>Anode: Bromine gas (brown)  |  Cathode: Lead metal (shiny grey)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Anod: Gas oksigen  |  Katod: Gas hidrogen<span class='en-sub'>Anode: Oxygen gas  |  Cathode: Hydrogen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Anod: Gas bromin  |  Katod: Gas hidrogen<span class='en-sub'>Anode: Bromine gas  |  Cathode: Hydrogen gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Rajah 11 menunjukkan susunan Tiub-U bagi tindak balas antara FeSO₄ dengan KMnO₄ berasid. Pernyataan manakah yang BETUL?<span class='en-sub'>Diagram 11 shows a U-tube setup with FeSO₄ and acidified KMnO₄. Which statement is CORRECT?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b1_utube_redox.png" alt="t5_b1_utube_redox"/><div class="diagram-cap">Rajah 11: Pemindahan elektron pada suatu jarak (Tiub-U)<br/><em>Diagram 11: Electron transfer at a distance (U-tube)</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Elektron mengalir dari elektrod KMnO₄ ke elektrod FeSO₄<span class='en-sub'>Electrons flow from KMnO₄ electrode to FeSO₄ electrode</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ion MnO₄⁻ mengalami pengoksidaan membentuk Mn²⁺<span class='en-sub'>MnO₄⁻ ions undergo oxidation to Mn²⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ion Fe²⁺ menderma elektron (teroksida kepada Fe³⁺) dan warna ungu KMnO₄ dinyahwarnakan<span class='en-sub'>Fe²⁺ ions donate electrons (oxidised to Fe³⁺) and purple KMnO₄ is decolourised</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Larutan FeSO₄ bertukar daripada perang kepada hijau<span class='en-sub'>FeSO₄ turns from brown to green</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Dalam elektrolisis larutan kuprum(II) sulfat menggunakan elektrod KUPRUM, keamatan warna biru larutan KEKAL MALAR. Mengapakah hal ini berlaku?<span class='en-sub'>In electrolysis of CuSO₄ solution using COPPER electrodes, the blue colour intensity REMAINS CONSTANT. Why?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kadar pengionan atom kuprum di anod sama dengan kadar nyahcas ion Cu²⁺ di katod, maka kepekatan ion Cu²⁺ kekal malar<span class='en-sub'>Rate of Cu ionisation at anode equals rate of Cu²⁺ discharge at cathode, keeping [Cu²⁺] constant</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tiada ion Cu²⁺ yang dinyahcas di katod<span class='en-sub'>No Cu²⁺ ions are discharged at the cathode</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ion OH⁻ dinyahcas menggantikan ion Cu²⁺<span class='en-sub'>OH⁻ ions are discharged instead of Cu²⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Elektrod kuprum tidak bertindak balas dengan larutan CuSO₄<span class='en-sub'>Copper electrodes do not react with CuSO₄</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Sebatang paku besi dililit dengan dawai kuprum dan direndam dalam agar-agar panas mengandungi K₃Fe(CN)₆ dan fenolftalein. Apakah pemerhatian yang dilihat selepas sehari?<span class='en-sub'>An iron nail coiled with copper wire is placed in warm agar with K₃Fe(CN)₆ and phenolphthalein. What is observed after one day?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tiada tompokan biru; banyak tompokan merah jambu<span class='en-sub'>No blue spots; intense pink spots</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tiada sebarang perubahan warna<span class='en-sub'>No colour change</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mendakan kuning terbentuk di sekeliling kuprum<span class='en-sub'>Yellow precipitate around copper</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tompokan biru tua yang banyak di sekeliling paku besi (kepekatan ion Fe²⁺ tinggi)<span class='en-sub'>Intense dark blue spots around the iron nail (high concentration of Fe²⁺ ions)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>Antara perbandingan berikut, yang manakah TEPAT antara Sel Kimia dengan Sel Elektrolisis?<span class='en-sub'>Which comparison between a Chemical Cell and an Electrolytic Cell is ACCURATE?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Sel kimia menukar tenaga elektrik kepada kimia<span class='en-sub'>Chemical cell converts electrical to chemical energy</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Dalam kedua-dua sel, pengoksidaan berlaku di anod dan penurunan berlaku di katod<span class='en-sub'>In both cells, oxidation occurs at the anode and reduction occurs at the cathode</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Dalam sel elektrolisis, anod ialah terminal negatif<span class='en-sub'>In electrolytic cell, anode is negative terminal</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Sel kimia memerlukan bekalan bateri luar<span class='en-sub'>Chemical cell requires an external battery</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Dalam pengekstrakan aluminium daripada leburan bauksit, mengapakah elektrod anod karbon perlu digantikan secara berkala?<span class='en-sub'>In the extraction of aluminium from molten bauxite, why must the carbon anodes be replaced periodically?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Anod karbon bertindak balas dengan leburan aluminium<span class='en-sub'>Carbon anodes react with molten aluminium</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Anod karbon larut di dalam kriolit<span class='en-sub'>Carbon anodes dissolve in cryolite</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gas oksigen panas yang terhasil di anod bertindak balas dengan karbon membentuk gas CO₂ sehingga anod terhakis<span class='en-sub'>Hot oxygen gas produced at the anode reacts with carbon to form CO₂, burning away the anode</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Anod karbon melebur pada suhu 980 °C<span class='en-sub'>Carbon anodes melt at 980 °C</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>Diberi E°:  Zn²⁺/Zn = −0.76 V  |  Ag⁺/Ag = +0.80 V.<br/>Hitungkan nilai voltan sel (E°sel) bagi sel kimia Zn(p) | Zn²⁺(ak) || Ag⁺(ak) | Ag(p).<span class='en-sub'>Given E°: Zn²⁺/Zn = −0.76 V; Ag⁺/Ag = +0.80 V. Calculate E°cell for Zn(s) | Zn²⁺(aq) || Ag⁺(aq) | Ag(s).</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>+1.56 V</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>+0.04 V</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>−1.56 V</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>+2.36 V</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>Diberi nilai E°:<br/>Mg²⁺/Mg = −2.38 V  |  Fe²⁺/Fe = −0.44 V  |  Cu²⁺/Cu = +0.34 V  |  Ag⁺/Ag = +0.80 V<br/>Antara tindak balas berikut, yang manakah BOLEH BERLAKU secara spontan?<span class='en-sub'>Given E° values above, which of the following reactions CAN OCCUR spontaneously?</span></div>
+<div class="k1-stmts">
+<div>I   Mg(p) + Fe²⁺(ak) → Mg²⁺(ak) + Fe(p)<span class='en-sub' style='margin-left:18px;'>I   Mg(s) + Fe²⁺(aq) → Mg²⁺(aq) + Fe(s)</span></div>
+<div>II  Cu(p) + 2Ag⁺(ak) → Cu²⁺(ak) + 2Ag(p)<span class='en-sub' style='margin-left:18px;'>II  Cu(s) + 2Ag⁺(aq) → Cu²⁺(aq) + 2Ag(s)</span></div>
+<div>III Cu(p) + Fe²⁺(ak) → Cu²⁺(ak) + Fe(p)<span class='en-sub' style='margin-left:18px;'>III Cu(s) + Fe²⁺(aq) → Cu²⁺(aq) + Fe(s)</span></div>
+<div>IV  Fe(p) + Mg²⁺(ak) → Fe²⁺(ak) + Mg(p)<span class='en-sub' style='margin-left:18px;'>IV  Fe(s) + Mg²⁺(aq) → Fe²⁺(aq) + Mg(s)</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>Elektrolisis dijalankan ke atas (X) HCl 0.001 mol dm⁻³ dan (Y) HCl 2.0 mol dm⁻³ menggunakan elektrod karbon. Apakah gas yang terhasil di ANOD bagi sel X dan sel Y?<span class='en-sub'>Electrolysis of (X) 0.001 M HCl and (Y) 2.0 M HCl using carbon electrodes. What gas forms at the ANODE in X and Y?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>X: Gas klorin  |  Y: Gas klorin<span class='en-sub'>X: Chlorine  |  Y: Chlorine</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>X: Gas hidrogen  |  Y: Gas klorin<span class='en-sub'>X: Hydrogen  |  Y: Chlorine</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>X: Gas oksigen  |  Y: Gas klorin<span class='en-sub'>X: Oxygen  |  Y: Chlorine</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>X: Gas klorin  |  Y: Gas oksigen<span class='en-sub'>X: Chlorine  |  Y: Oxygen</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>Persamaan ion bagi pengoksidaan Fe²⁺ oleh MnO₄⁻ berasid ialah:<br/>MnO₄⁻ + xH⁺ + yFe²⁺ → Mn²⁺ + yFe³⁺ + 4H₂O<br/>Apakah nilai bagi x dan y?<span class='en-sub'>For MnO₄⁻ + xH⁺ + yFe²⁺ → Mn²⁺ + yFe³⁺ + 4H₂O, what are the values of x and y?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>x = 4 , y = 2</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>x = 8 , y = 2</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>x = 4 , y = 5</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>x = 8 , y = 5</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Tiga sel kimia dibina daripada empat logam P, Q, R dan S:<br/>• Sel 1 (P &amp; Q): Voltan = 1.1 V, P ialah terminal negatif<br/>• Sel 2 (Q &amp; R): Voltan = 0.5 V, R ialah terminal negatif<br/>• Sel 3 (P &amp; S): Voltan = 0.7 V, S ialah terminal negatif<br/>Susunkan logam mengikut kekuatan AGEN PENURUNAN yang semakin MENURUN (E° paling negatif → paling positif).<span class='en-sub'>Cell 1 (P−, Q+, 1.1 V); Cell 2 (R−, Q+, 0.5 V); Cell 3 (S−, P+, 0.7 V). Arrange metals in DECREASING reducing agent strength.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>S, P, R, Q</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>P, S, R, Q</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Q, R, P, S</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>S, R, P, Q</span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Persamaan berikut mewakili tindak balas antara magnesium dengan kuprum(II) oksida:<br/>Mg(p) + CuO(p) → MgO(p) + Cu(p)<br/>Bahan manakah yang mengalami PENGOKSIDAAN?<span class='en-sub'>The equation represents the reaction between magnesium and copper(II) oxide: Mg(s) + CuO(s) → MgO(s) + Cu(s). Which substance undergoes OXIDATION?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kuprum(II) oksida, CuO<span class='en-sub'>Copper(II) oxide, CuO</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kuprum, Cu<span class='en-sub'>Copper, Cu</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Magnesium, Mg</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Magnesium oksida, MgO<span class='en-sub'>Magnesium oxide, MgO</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Berapakah nombor pengoksidaan bagi unsur nitrogen (N) di dalam ion nitrat, NO₃⁻?<span class='en-sub'>What is the oxidation number of nitrogen (N) in the nitrate ion, NO₃⁻?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>+5</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>+3</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>+6</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−3</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Apakah nama IUPAC yang betul bagi sebatian yang mempunyai formula kimia Cu₂O?<span class='en-sub'>What is the correct IUPAC name for the compound with chemical formula Cu₂O?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kuprum(II) oksida<span class='en-sub'>Copper(II) oxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kuprum(I) oksida<span class='en-sub'>Copper(I) oxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Dikuprum oksida<span class='en-sub'>Dicopper oxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kuprum(IV) oksida<span class='en-sub'>Copper(IV) oxide</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Apakah fungsi utama titian garam yang mengandungi larutan kalium nitrat (KNO₃) di dalam sebuah sel kimia?<span class='en-sub'>What is the main function of a salt bridge containing potassium nitrate (KNO₃) solution in a chemical cell?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Membekalkan elektron ke litar luar<span class='en-sub'>Supplies electrons to the external circuit</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Meningkatkan nilai voltan piawai sel<span class='en-sub'>Increases the standard cell voltage</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bertindak balas dengan kedua-dua elektrod logam<span class='en-sub'>Reacts with both metal electrodes</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Membenarkan pergerakan ion untuk melengkapkan litar dan mengekalkan keseimbangan cas<span class='en-sub'>Allows movement of ions to complete the circuit and maintain electrical neutrality</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Antara pernyataan berikut, yang manakah BENAR mengenai suatu logam yang merupakan AGEN PENURUNAN yang kuat?<span class='en-sub'>Which of the following statements are TRUE about a metal that is a strong REDUCING AGENT?</span></div>
+<div class="k1-stmts">
+<div>I   Mempunyai nilai E° yang lebih negatif<span class='en-sub' style='margin-left:18px;'>I   Has a more negative E° value</span></div>
+<div>II  Lebih mudah menderma elektron membentuk kation<span class='en-sub' style='margin-left:18px;'>II  Donates electrons more easily to form cations</span></div>
+<div>III Mudah mengalami proses pengoksidaan<span class='en-sub' style='margin-left:18px;'>III Easily undergoes oxidation</span></div>
+<div>IV  Bertindak sebagai katod (+) dalam sel kimia<span class='en-sub' style='margin-left:18px;'>IV  Acts as the cathode (+) in a chemical cell</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Antara logam berikut, yang manakah diekstrak daripada bijih oksidanya melalui pemanasan dengan karbon di dalam relau bagas?<span class='en-sub'>Which of the following metals is extracted from its oxide ore by heating with carbon in a blast furnace?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Natrium<span class='en-sub'>Sodium</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Magnesium</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Aluminium</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ferum (Besi)<span class='en-sub'>Iron</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Apakah tujuan menambahkan larutan kalium heksasianoferat(III), K₃Fe(CN)₆ ke dalam agar-agar panas semasa mengkaji pengaratan paku besi?<span class='en-sub'>What is the purpose of adding potassium hexacyanoferrate(III), K₃Fe(CN)₆ solution to warm agar when studying rusting of iron nails?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Mengesan kehadiran ion Fe²⁺ dengan menghasilkan warna biru tua<span class='en-sub'>Detects presence of Fe²⁺ ions by forming a dark blue colour</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mengesan kehadiran ion OH⁻ dengan menghasilkan warna merah jambu<span class='en-sub'>Detects presence of OH⁻ ions by forming a pink colour</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mempercepatkan pengoksidaan logam magnesium<span class='en-sub'>Accelerates oxidation of magnesium metal</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menyingkirkan gas oksigen terlarut daripada agar-agar<span class='en-sub'>Removes dissolved oxygen from the agar</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Bahan manakah yang boleh menurunkan larutan ferum(III) klorida (perang) kepada ion ferum(II) (hijau pucat)?<span class='en-sub'>Which substance can reduce iron(III) chloride solution (brown) to iron(II) ions (pale green)?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air klorin, Cl₂<span class='en-sub'>Chlorine water, Cl₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Larutan KMnO₄ berasid<span class='en-sub'>Acidified KMnO₄ solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Serbuk zink, Zn<span class='en-sub'>Zinc powder, Zn</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Air bromin, Br₂<span class='en-sub'>Bromine water, Br₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Sekeping zink dicelupkan ke dalam larutan kuprum(II) nitrat, Cu(NO₃)₂ yang berwarna biru. Apakah pemerhatian yang dilihat selepas 15 minit?<span class='en-sub'>A piece of zinc is dipped into blue copper(II) nitrate solution, Cu(NO₃)₂. What is observed after 15 minutes?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pepejal perang terenap pada zink dan warna biru larutan menjadi semakin pudar<span class='en-sub'>Brown solid deposits on zinc and the blue solution fades</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pepejal kelabu terenap dan larutan bertukar daripada tak berwarna kepada biru<span class='en-sub'>Grey solid deposits and solution turns from colourless to blue</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gelembung gas perang dibebaskan dan tiada enapan pepejal<span class='en-sub'>Brown gas bubbles evolved with no solid deposit</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tiada sebarang perubahan diperhatikan<span class='en-sub'>No observable change</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Dalam elektrolisis leburan natrium klorida, NaCl menggunakan elektrod karbon, apakah hasil yang terbentuk di katod dan anod?<span class='en-sub'>In the electrolysis of molten sodium chloride, NaCl using carbon electrodes, what are the products at the cathode and anode?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Katod: Gas hidrogen  |  Anod: Gas klorin<span class='en-sub'>Cathode: Hydrogen gas  |  Anode: Chlorine gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Katod: Gas klorin  |  Anod: Logam natrium<span class='en-sub'>Cathode: Chlorine gas  |  Anode: Sodium metal</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Katod: Logam natrium  |  Anod: Gas oksigen<span class='en-sub'>Cathode: Sodium metal  |  Anode: Oxygen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Katod: Logam natrium  |  Anod: Gas klorin<span class='en-sub'>Cathode: Sodium metal  |  Anode: Chlorine gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Rajah 31 menunjukkan Sel Kimia Daniell yang dibiarkan beroperasi selama satu jam. Apakah perubahan yang berlaku pada jisim elektrod zink dan keamatan warna biru larutan CuSO₄?<span class='en-sub'>Diagram 31 shows a Daniell Chemical Cell left running for one hour. What happens to the mass of the zinc electrode and the blue colour intensity of CuSO₄ solution?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b1_galvanic_cell.png" alt="t5_b1_galvanic_cell"/><div class="diagram-cap">Rajah 31: Sel Kimia Daniell (Zn / Cu)<br/><em>Diagram 31: Daniell Chemical Cell (Zn / Cu)</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Jisim Zn bertambah ; Warna biru semakin pekat<span class='en-sub'>Mass of Zn increases ; Blue colour intensifies</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Jisim Zn berkurang ; Warna biru semakin pudar<span class='en-sub'>Mass of Zn decreases ; Blue colour fades</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Jisim Zn berkurang ; Warna biru kekal malar<span class='en-sub'>Mass of Zn decreases ; Blue colour stays constant</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jisim Zn kekal ; Warna biru semakin pudar<span class='en-sub'>Mass of Zn stays constant ; Blue colour fades</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Dalam satu eksperimen Tiub-U menggunakan larutan kalium iodida, KI(ak) di lengan kiri dan larutan kalium dikromat(VI) berasid, K₂Cr₂O₇ di lengan kanan, apakah perubahan warna yang diperhatikan?<span class='en-sub'>In a U-tube experiment with KI(aq) in the left arm and acidified K₂Cr₂O₇(aq) in the right arm, what colour changes are observed?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Lengan KI: Tak berwarna → perang  |  Lengan K₂Cr₂O₇: Jingga → hijau<span class='en-sub'>KI arm: Colourless → brown  |  K₂Cr₂O₇ arm: Orange → green</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Lengan KI: Perang → tak berwarna  |  Lengan K₂Cr₂O₇: Hijau → jingga<span class='en-sub'>KI arm: Brown → colourless  |  K₂Cr₂O₇ arm: Green → orange</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Lengan KI: Tak berwarna → ungu  |  Lengan K₂Cr₂O₇: Ungu → tak berwarna<span class='en-sub'>KI arm: Colourless → purple  |  K₂Cr₂O₇ arm: Purple → colourless</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Lengan KI: Hijau → perang  |  Lengan K₂Cr₂O₇: Jingga → kuning<span class='en-sub'>KI arm: Green → brown  |  K₂Cr₂O₇ arm: Orange → yellow</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Susunan manakah yang BETUL untuk menulenkan sekeping logam kuprum tak tulen secara elektrolisis?<span class='en-sub'>Which setup is CORRECT for purifying a piece of impure copper by electrolysis?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Anod: Kuprum tulen | Katod: Kuprum tak tulen | Elektrolit: CuSO₄(ak)<span class='en-sub'>Anode: Pure Cu | Cathode: Impure Cu | Electrolyte: CuSO₄(aq)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Anod: Karbon | Katod: Kuprum tak tulen | Elektrolit: H₂SO₄(ak)<span class='en-sub'>Anode: Carbon | Cathode: Impure Cu | Electrolyte: H₂SO₄(aq)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Anod: Kuprum tak tulen | Katod: Kuprum tulen | Elektrolit: CuSO₄(ak)<span class='en-sub'>Anode: Impure Cu | Cathode: Pure Cu | Electrolyte: CuSO₄(aq)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Anod: Kuprum tak tulen | Katod: Karbon | Elektrolit: NaCl(ak)<span class='en-sub'>Anode: Impure Cu | Cathode: Carbon | Electrolyte: NaCl(aq)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Asid sulfurik cair, H₂SO₄ dielektrolisis menggunakan elektrod karbon. Antara pernyataan berikut, yang manakah BENAR?<span class='en-sub'>Dilute sulphuric acid, H₂SO₄ is electrolysed using carbon electrodes. Which statements are TRUE?</span></div>
+<div class="k1-stmts">
+<div>I   Gas hidrogen terhasil di katod<span class='en-sub' style='margin-left:18px;'>I   Hydrogen gas is produced at the cathode</span></div>
+<div>II  Gas oksigen terhasil di anod<span class='en-sub' style='margin-left:18px;'>II  Oxygen gas is produced at the anode</span></div>
+<div>III Nisbah isi padu gas di katod kepada anod ialah 2 : 1<span class='en-sub' style='margin-left:18px;'>III Volume ratio of gas at cathode to anode is 2 : 1</span></div>
+<div>IV  Kepekatan asid sulfurik berkurang selepas elektrolisis<span class='en-sub' style='margin-left:18px;'>IV  Concentration of sulphuric acid decreases after electrolysis</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Berdasarkan Rajah 35, mengapakah mendakan karat perang Fe₂O₃·xH₂O terbentuk di kawasan TEPI titisan air dan bukannya di bahagian tengah?<span class='en-sub'>Based on Diagram 35, why does brown rust Fe₂O₃·xH₂O form near the EDGE of the water droplet rather than the centre?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b1_rusting_droplet.png" alt="t5_b1_rusting_droplet"/><div class="diagram-cap">Rajah 35: Mekanisme pengaratan titisan air di atas besi<br/><em>Diagram 35: Mechanism of rusting under a water droplet</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ion Fe²⁺ dari tengah titisan meresap ke tepi titisan lalu bergabung dengan ion OH⁻ dan dioksidakan oleh oksigen udara<span class='en-sub'>Fe²⁺ ions diffuse from the centre to the edge to combine with OH⁻ ions and get oxidised by atmospheric oxygen</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tiada atom besi wujud di bahagian tengah titisan air<span class='en-sub'>No iron atoms exist at the centre of the water droplet</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Elektron tidak dapat mengalir melalui logam besi ke tepi titisan<span class='en-sub'>Electrons cannot flow through iron metal to the edge</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gas hidrogen terhasil di bahagian tengah dan menolak karat ke tepi<span class='en-sub'>Hydrogen gas forms at the centre and pushes rust to the edge</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Diberi E°: Fe²⁺/Fe = −0.44 V  |  Ag⁺/Ag = +0.80 V.<br/>Hitungkan nilai E°sel bagi sel kimia Fe(p) | Fe²⁺(ak) || Ag⁺(ak) | Ag(p).<span class='en-sub'>Given E°: Fe²⁺/Fe = −0.44 V; Ag⁺/Ag = +0.80 V. Calculate E°cell for Fe(s) | Fe²⁺(aq) || Ag⁺(aq) | Ag(s).</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>+0.36 V</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>−1.24 V</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>+1.16 V</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>+1.24 V</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>Diberi nilai E°:<br/>I₂/I⁻ = +0.54 V  |  Fe³⁺/Fe²⁺ = +0.77 V  |  Br₂/Br⁻ = +1.07 V  |  Cl₂/Cl⁻ = +1.36 V<br/>Antara tindak balas berikut, yang manakah BOLEH BERLAKU secara spontan?<span class='en-sub'>Given the E° values above, which reactions CAN OCCUR spontaneously?</span></div>
+<div class="k1-stmts">
+<div>I   Br₂(ak) + 2I⁻(ak) → 2Br⁻(ak) + I₂(ak)<span class='en-sub' style='margin-left:18px;'>I   Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq)</span></div>
+<div>II  Cl₂(ak) + 2Fe²⁺(ak) → 2Cl⁻(ak) + 2Fe³⁺(ak)<span class='en-sub' style='margin-left:18px;'>II  Cl₂(aq) + 2Fe²⁺(aq) → 2Cl⁻(aq) + 2Fe³⁺(aq)</span></div>
+<div>III I₂(ak) + 2Br⁻(ak) → 2I⁻(ak) + Br₂(ak)<span class='en-sub' style='margin-left:18px;'>III I₂(aq) + 2Br⁻(aq) → 2I⁻(aq) + Br₂(aq)</span></div>
+<div>IV  I₂(ak) + 2Fe²⁺(ak) → 2I⁻(ak) + 2Fe³⁺(ak)<span class='en-sub' style='margin-left:18px;'>IV  I₂(aq) + 2Fe²⁺(aq) → 2I⁻(aq) + 2Fe³⁺(aq)</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>III dan IV sahaja<span class='en-sub'>III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>Larutan kuprum(II) klorida, CuCl₂ 1.0 mol dm⁻³ dielektrolisis dalam Sel P (elektrod karbon) dan Sel Q (elektrod kuprum). Apakah hasil yang terbentuk di ANOD bagi Sel P dan Sel Q?<span class='en-sub'>1.0 mol dm⁻³ CuCl₂(aq) is electrolysed in Cell P (carbon electrodes) and Cell Q (copper electrodes). What are the ANODE products in Cell P and Cell Q?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Sel P: Gas oksigen  |  Sel Q: Gas klorin<span class='en-sub'>Cell P: Oxygen gas  |  Cell Q: Chlorine gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Sel P: Gas klorin  |  Sel Q: Ion Cu²⁺ (anod kuprum melarut)<span class='en-sub'>Cell P: Chlorine gas  |  Cell Q: Cu²⁺ ions (copper anode dissolves)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Sel P: Gas klorin  |  Sel Q: Gas oksigen<span class='en-sub'>Cell P: Chlorine gas  |  Cell Q: Oxygen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Sel P: Logam kuprum  |  Sel Q: Ion Cu²⁺<span class='en-sub'>Cell P: Copper metal  |  Cell Q: Cu²⁺ ions</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>Persamaan ion bagi tindak balas antara ion dikromat(VI) berasid dengan ion iodida ialah:<br/>Cr₂O₇²⁻ + xH⁺ + yI⁻ → 2Cr³⁺ + 3I₂ + 7H₂O<br/>Apakah nilai bagi x dan y?<span class='en-sub'>For Cr₂O₇²⁻ + xH⁺ + yI⁻ → 2Cr³⁺ + 3I₂ + 7H₂O, what are the values of x and y?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>x = 7 , y = 3</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>x = 7 , y = 6</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>x = 14 , y = 6</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>x = 14 , y = 3</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Jadual berikut menunjukkan voltan dan terminal negatif bagi tiga sel kimia yang dibina daripada logam W, X, Y dan Z:<br/>• Pasangan W &amp; Z: 1.5 V (W = terminal negatif)<br/>• Pasangan X &amp; Z: 0.9 V (X = terminal negatif)<br/>• Pasangan Y &amp; Z: 0.4 V (Z = terminal negatif)<br/>Ramalkan nilai voltan dan terminal negatif jika pasangan logam X dan Y digunakan untuk membina sel kimia.<span class='en-sub'>Given cell voltages: W &amp; Z = 1.5 V (W−); X &amp; Z = 0.9 V (X−); Y &amp; Z = 0.4 V (Z−). Predict the voltage and negative terminal for cell X &amp; Y.</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.5 V ; X sebagai terminal negatif<span class='en-sub'>0.5 V ; X as negative terminal</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>0.5 V ; Y sebagai terminal negatif<span class='en-sub'>0.5 V ; Y as negative terminal</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>1.3 V ; Y sebagai terminal negatif<span class='en-sub'>1.3 V ; Y as negative terminal</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>1.3 V ; X sebagai terminal negatif<span class='en-sub'>1.3 V ; X as negative terminal</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Berapakah nombor pengoksidaan bagi klorin (Cl) di dalam kalium klorat(V), KClO₃?<span class='en-sub'>What is the oxidation number of chlorine (Cl) in potassium chlorate(V), KClO₃?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>+1</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>+5</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>+3</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>+7</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan agen penurunan dalam suatu tindak balas redoks?<span class='en-sub'>What is meant by a reducing agent in a redox reaction?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bahan yang menurunkan bahan lain dan dirinya sendiri mengalami pengoksidaan (menderma elektron)<span class='en-sub'>A substance that reduces another substance and is itself oxidised (donates electrons)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bahan yang mengoksidakan bahan lain dengan menerima elektron<span class='en-sub'>A substance that oxidises another substance by accepting electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bahan yang nombor pengoksidaannya berkurang semasa tindak balas<span class='en-sub'>A substance whose oxidation number decreases during the reaction</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Bahan yang hanya membekalkan ion hidrogen dalam larutan akueus<span class='en-sub'>A substance that only supplies hydrogen ions in aqueous solution</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Berapakah nilai keupayaan elektrod piawai (E°) bagi Elektrod Hidrogen Piawai (SHE) dan logam apakah yang digunakan sebagai elektrodnya?<span class='en-sub'>What is the E° value of the Standard Hydrogen Electrode (SHE) and which metal is used as its electrode?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>+1.00 V ; Elektrod kuprum<span class='en-sub'>+1.00 V ; Copper electrode</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>0.00 V ; Elektrod karbon<span class='en-sub'>0.00 V ; Carbon electrode</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>0.00 V ; Elektrod platinum bersalut platinum oksida (platinum hitam)<span class='en-sub'>0.00 V ; Platinum electrode coated with platinum black</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−0.76 V ; Elektrod zink<span class='en-sub'>−0.76 V ; Zinc electrode</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Dalam notasi sel kimia Zn(p) | Zn²⁺(ak) || Cu²⁺(ak) | Cu(p), apakah yang diwakili oleh garisan berganda ||?<span class='en-sub'>In the cell notation Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s), what does the double vertical line || represent?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Sempadan fasa antara pepejal dan cecair<span class='en-sub'>Phase boundary between solid and liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bekalan kuasa bateri<span class='en-sub'>Battery power supply</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Arah aliran elektron<span class='en-sub'>Direction of electron flow</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Titian garam atau pasu berliang yang memisahkan dua sel setengah<span class='en-sub'>Salt bridge or porous pot separating the two half-cells</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Kombinasi anod, katod dan elektrolit manakah yang paling sesuai untuk menyadur sebatang sudu keluli dengan logam argentum?<span class='en-sub'>Which combination of anode, cathode and electrolyte is suitable to electroplate a steel spoon with silver?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Anod: Kepingan argentum | Katod: Sudu keluli | Elektrolit: AgNO₃(ak)<span class='en-sub'>Anode: Silver plate | Cathode: Steel spoon | Electrolyte: AgNO₃(aq)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Anod: Sudu keluli | Katod: Kepingan argentum | Elektrolit: AgNO₃(ak)<span class='en-sub'>Anode: Steel spoon | Cathode: Silver plate | Electrolyte: AgNO₃(aq)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Anod: Kepingan argentum | Katod: Sudu keluli | Elektrolit: FeSO₄(ak)<span class='en-sub'>Anode: Silver plate | Cathode: Steel spoon | Electrolyte: FeSO₄(aq)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Anod: Karbon | Katod: Sudu keluli | Elektrolit: NaCl(ak)<span class='en-sub'>Anode: Carbon | Cathode: Steel spoon | Electrolyte: NaCl(aq)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Kaedah manakah yang digunakan dalam industri untuk mengekstrak logam yang lebih reaktif daripada karbon seperti kalium, natrium dan aluminium daripada bijihnya?<span class='en-sub'>Which industrial method is used to extract metals more reactive than carbon such as K, Na and Al from their ores?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Penurunan dengan gas karbon monoksida di dalam relau bagas<span class='en-sub'>Reduction with carbon monoxide in a blast furnace</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pemanasan langsung bijih dengan serbuk karbon<span class='en-sub'>Direct heating of ore with carbon powder</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Elektrolisis sebatian oksida atau klorida logam dalam keadaan lebur<span class='en-sub'>Electrolysis of the molten metal oxide or chloride</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Penyesaran menggunakan larutan asid sulfurik<span class='en-sub'>Displacement using sulphuric acid solution</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Antara kaedah berikut, yang manakah dapat MENCEGAH pengaratan objek besi atau keluli?<span class='en-sub'>Which of the following methods can PREVENT rusting of iron or steel objects?</span></div>
+<div class="k1-stmts">
+<div>I   Menggalvani besi dengan lapisan logam zink<span class='en-sub' style='margin-left:18px;'>I   Galvanising iron with a layer of zinc</span></div>
+<div>II  Mengaloikan besi dengan kromium dan nikel membentuk keluli nirkarat<span class='en-sub' style='margin-left:18px;'>II  Alloying iron with chromium and nickel to form stainless steel</span></div>
+<div>III Menyambungkan blok magnesium sebagai logam korban pada paip besi bawah tanah<span class='en-sub' style='margin-left:18px;'>III Connecting magnesium blocks as sacrificial anodes to underground iron pipes</span></div>
+<div>IV  Melilit paip besi dengan dawai kuprum<span class='en-sub' style='margin-left:18px;'>IV  Wrapping iron pipes with copper wire</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Dalam eksperimen pengaratan paku besi yang dililit pita magnesium di dalam agar-agar panas, tompokan warna merah jambu terbentuk. Apakah ion yang dikesan oleh penunjuk fenolftalein?<span class='en-sub'>In the warm agar rusting experiment with an iron nail coiled with magnesium, pink spots appear. Which ion is detected by phenolphthalein?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ion ferum(II), Fe²⁺<span class='en-sub'>Iron(II) ion, Fe²⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ion magnesium, Mg²⁺<span class='en-sub'>Magnesium ion, Mg²⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ion hidrogen, H⁺<span class='en-sub'>Hydrogen ion, H⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ion hidroksida, OH⁻<span class='en-sub'>Hydroxide ion, OH⁻</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Antara campuran halogen dan larutan halida berikut, yang manakah TIDAK menunjukkan sebarang tindak balas penyesaran?<span class='en-sub'>Which mixture of halogen and halide solution shows NO displacement reaction?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air klorin + larutan kalium bromida<span class='en-sub'>Chlorine water + potassium bromide solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Air klorin + larutan kalium iodida<span class='en-sub'>Chlorine water + potassium iodide solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Air bromin + larutan natrium klorida<span class='en-sub'>Bromine water + sodium chloride solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Air bromin + larutan kalium iodida<span class='en-sub'>Bromine water + potassium iodide solution</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Apakah persamaan setengah yang berlaku di KATOD semasa pengekstrakan aluminium daripada leburan aluminium oksida, Al₂O₃?<span class='en-sub'>What is the half-equation occurring at the CATHODE during the extraction of aluminium from molten Al₂O₃?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Al³⁺ + 3e⁻ → Al</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Al → Al³⁺ + 3e⁻</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2O²⁻ → O₂ + 4e⁻</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>O₂ + 4e⁻ → 2O²⁻</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Rajah 51 menunjukkan susunan penyaduran kunci besi dengan kuprum. Apakah yang akan berlaku jika seorang murid tersalah menyambungkan kunci besi ke terminal POSITIF (+) dan kepingan kuprum ke terminal NEGATIF (−) bateri?<span class='en-sub'>Diagram 51 shows electroplating of an iron key with copper. What happens if a student accidentally connects the iron key to the POSITIVE (+) terminal and copper plate to the NEGATIVE (−) terminal?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b1_electroplating.png" alt="t5_b1_electroplating"/><div class="diagram-cap">Rajah 51: Susunan penyaduran kunci besi dengan logam kuprum<br/><em>Diagram 51: Setup for electroplating iron key with copper</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kunci besi disadur dengan lapisan kuprum dua kali lebih tebal<span class='en-sub'>Iron key is plated with copper twice as thick</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kunci besi tidak disadur; sebaliknya atom besi mengion dan kunci besi terhakis (menipis)<span class='en-sub'>Iron key is not plated; instead iron atoms ionise and the key corrodes (thins)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gas oksigen sahaja terhasil pada kedua-dua elektrod<span class='en-sub'>Only oxygen gas forms at both electrodes</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tiada arus elektrik mengalir melalui larutan CuSO₄<span class='en-sub'>No electric current flows through CuSO₄ solution</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>Dalam eksperimen Tiub-U antara larutan FeSO₄(ak) dengan larutan K₂Cr₂O₇ berasid, pernyataan manakah yang BETUL mengenai arah aliran elektron dan perubahan warna larutan K₂Cr₂O₇?<span class='en-sub'>In a U-tube experiment between FeSO₄(aq) and acidified K₂Cr₂O₇(aq), which statement is CORRECT regarding electron flow and colour change of K₂Cr₂O₇?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Elektron mengalir dari K₂Cr₂O₇ ke FeSO₄ ; K₂Cr₂O₇ bertukar jingga kepada tak berwarna<span class='en-sub'>Electrons flow K₂Cr₂O₇ to FeSO₄ ; K₂Cr₂O₇ turns orange to colourless</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Elektron mengalir dari K₂Cr₂O₇ ke FeSO₄ ; K₂Cr₂O₇ bertukar hijau kepada jingga<span class='en-sub'>Electrons flow K₂Cr₂O₇ to FeSO₄ ; K₂Cr₂O₇ turns green to orange</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Elektron mengalir dari FeSO₄ ke K₂Cr₂O₇ ; K₂Cr₂O₇ bertukar ungu kepada tak berwarna<span class='en-sub'>Electrons flow FeSO₄ to K₂Cr₂O₇ ; K₂Cr₂O₇ turns purple to colourless</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Elektron mengalir dari FeSO₄ ke K₂Cr₂O₇ ; K₂Cr₂O₇ bertukar jingga kepada hijau<span class='en-sub'>Electrons flow FeSO₄ to K₂Cr₂O₇ ; K₂Cr₂O₇ turns orange to green</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Larutan argentum nitrat, AgNO₃ 0.1 mol dm⁻³ dielektrolisis menggunakan elektrod karbon. Apakah pemerhatian yang dilihat di katod dan anod?<span class='en-sub'>0.1 mol dm⁻³ silver nitrate solution, AgNO₃ is electrolysed using carbon electrodes. What is observed at the cathode and anode?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Katod: Pepejal kelabu berkilat terenap  |  Anod: Gelembung gas tak berwarna menyalakan kayu uji berbara<span class='en-sub'>Cathode: Shiny grey solid deposited  |  Anode: Colourless gas relighting a glowing splinter</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Katod: Gelembung gas berbunyi &#x27;pop&#x27;  |  Anod: Gas perang terbebas<span class='en-sub'>Cathode: Gas giving &#x27;pop&#x27; sound  |  Anode: Brown gas evolved</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Katod: Pepejal perang terenap  |  Anod: Gelembung gas kuning kehijauan<span class='en-sub'>Cathode: Brown solid deposited  |  Anode: Greenish-yellow gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Katod: Gelembung gas tak berwarna  |  Anod: Pepejal kelabu berkilat terenap<span class='en-sub'>Cathode: Colourless gas bubbles  |  Anode: Shiny grey solid deposited</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Antara pernyataan berikut, yang manakah BENAR tentang pengekstrakan besi di dalam relau bagas?<span class='en-sub'>Which of the following statements are TRUE about iron extraction in a blast furnace?</span></div>
+<div class="k1-stmts">
+<div>I   Udara panas ditiup masuk dari bahagian bawah relau untuk membakar arang kok<span class='en-sub' style='margin-left:18px;'>I   Hot air is blasted in at the bottom of the furnace to burn coke</span></div>
+<div>II  Leburan besi lebih tumpat daripada leburan sanga (CaSiO₃), maka ia mengalir di lapisan bawah<span class='en-sub' style='margin-left:18px;'>II  Molten iron is denser than molten slag (CaSiO₃), so it collects at the bottom layer</span></div>
+<div>III Batu kapur (CaCO₃) terurai oleh haba menghasilkan kalsium oksida (CaO) untuk menyingkirkan pasir (SiO₂)<span class='en-sub' style='margin-left:18px;'>III Limestone (CaCO₃) decomposes on heating to form CaO which removes sand (SiO₂)</span></div>
+<div>IV  Leburan sanga berfungsi sebagai mangkin bagi pembakaran karbon<span class='en-sub' style='margin-left:18px;'>IV  Molten slag acts as a catalyst for carbon combustion</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Apabila permukaan tergores sehingga mendedahkan besi, tin makanan bersadur timah (Sn) berkarat dengan CEPAT, sedangkan bumbung besi tergalvani (bersadur Zn) TIDAK berkarat serta-merta. Mengapa?<br/>[E°: Zn²⁺/Zn = −0.76 V ; Fe²⁺/Fe = −0.44 V ; Sn²⁺/Sn = −0.14 V]<span class='en-sub'>When scratched to expose iron, a tin-plated food can rusts RAPIDLY whereas a galvanised (Zn-coated) iron roof does NOT rust immediately. Why?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Timah lebih elektropositif daripada besi, manakala zink kurang elektropositif daripada besi<span class='en-sub'>Tin is more electropositive than iron, whereas zinc is less electropositive</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Besi lebih elektropositif daripada timah (Fe teroksida cepat), manakala zink lebih elektropositif daripada besi (Zn teroksida melindungi Fe)<span class='en-sub'>Iron is more electropositive than tin (Fe oxidises rapidly), whereas zinc is more electropositive than iron (Zn oxidises sacrificially)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Lapisan timah larut dalam air hujan manakala lapisan zink tidak larut<span class='en-sub'>Tin dissolves in rainwater while zinc does not</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Zink bertindak balas dengan gas nitrogen di udara membentuk lapisan pelindung<span class='en-sub'>Zinc reacts with atmospheric nitrogen to form a protective layer</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Diberi E°: Mg²⁺/Mg = −2.38 V  |  Pb²⁺/Pb = −0.13 V.<br/>Hitungkan voltan sel piawai (E°sel) bagi sel kimia Mg(p) | Mg²⁺(ak) || Pb²⁺(ak) | Pb(p).<span class='en-sub'>Given E°: Mg²⁺/Mg = −2.38 V; Pb²⁺/Pb = −0.13 V. Calculate E°cell for Mg(s) | Mg²⁺(aq) || Pb²⁺(aq) | Pb(s).</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>+2.51 V</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>−2.25 V</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>+2.25 V</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>+1.25 V</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>Antara larutan akueus berikut, yang manakah menghasilkan GAS HIDROGEN di katod dan GAS OKSIGEN di anod apabila dielektrolisis menggunakan elektrod karbon?<span class='en-sub'>Which of the following aqueous solutions produce HYDROGEN gas at the cathode and OXYGEN gas at the anode when electrolysed with carbon electrodes?</span></div>
+<div class="k1-stmts">
+<div>I   Larutan natrium sulfat, Na₂SO₄ 0.1 mol dm⁻³<span class='en-sub' style='margin-left:18px;'>I   0.1 mol dm⁻³ sodium sulphate solution, Na₂SO₄</span></div>
+<div>II  Larutan kalium nitrat, KNO₃ 0.1 mol dm⁻³<span class='en-sub' style='margin-left:18px;'>II  0.1 mol dm⁻³ potassium nitrate solution, KNO₃</span></div>
+<div>III Larutan kuprum(II) sulfat, CuSO₄ 0.1 mol dm⁻³<span class='en-sub' style='margin-left:18px;'>III 0.1 mol dm⁻³ copper(II) sulphate solution, CuSO₄</span></div>
+<div>IV  Larutan natrium klorida pekat, NaCl 2.0 mol dm⁻³<span class='en-sub' style='margin-left:18px;'>IV  2.0 mol dm⁻³ concentrated sodium chloride solution, NaCl</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>Suatu sel kimia yang diwakili oleh notasi sel X(p) | X²⁺(ak) || Cu²⁺(ak) | Cu(p) memberikan bacaan voltmeter E°sel = +0.59 V.<br/>Diberi E° Cu²⁺/Cu = +0.34 V. Hitungkan nilai keupayaan elektrod piawai bagi X²⁺/X.<span class='en-sub'>A chemical cell X(s) | X²⁺(aq) || Cu²⁺(aq) | Cu(s) gives E°cell = +0.59 V. Given E° Cu²⁺/Cu = +0.34 V, calculate E° of X²⁺/X.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>+0.93 V</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>+0.25 V</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>−0.93 V</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−0.25 V</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>Persamaan ion bagi pengoksidaan ion iodida oleh ion manganat(VII) berasid ialah:<br/>2MnO₄⁻ + xH⁺ + yI⁻ → 2Mn²⁺ + 5I₂ + 8H₂O<br/>Apakah nilai bagi x dan y?<span class='en-sub'>For 2MnO₄⁻ + xH⁺ + yI⁻ → 2Mn²⁺ + 5I₂ + 8H₂O, what are the values of x and y?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>x = 8 , y = 5</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>x = 16 , y = 5</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>x = 16 , y = 10</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>x = 8 , y = 10</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>Keputusan tindak balas penyesaran antara empat logam J, K, L dan M dengan larutan garamnya adalah seperti berikut:<br/>• Logam J menyesarkan ion K²⁺, L²⁺ dan M²⁺<br/>• Logam L menyesarkan ion K²⁺ dan M²⁺ sahaja<br/>• Logam M menyesarkan ion K²⁺ sahaja<br/>• Logam K tidak menyesarkan sebarang ion logam lain<br/>Pasangan elektrod manakah yang menghasilkan VOLTAN SEL PALING BESAR dan ion manakah merupakan AGEN PENGOKSIDAAN PALING KUAT?<span class='en-sub'>Displacement results: J displaces K²⁺, L²⁺, M²⁺; L displaces K²⁺, M²⁺; M displaces K²⁺; K displaces none. Which electrode pair gives the LARGEST cell voltage and which ion is the STRONGEST oxidising agent?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pasangan J &amp; L  |  Agen pengoksidaan terkuat: J²⁺<span class='en-sub'>Pair J &amp; L  |  Strongest oxidising agent: J²⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pasangan J &amp; K  |  Agen pengoksidaan terkuat: K²⁺<span class='en-sub'>Pair J &amp; K  |  Strongest oxidising agent: K²⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pasangan L &amp; M  |  Agen pengoksidaan terkuat: M²⁺<span class='en-sub'>Pair L &amp; M  |  Strongest oxidising agent: M²⁺</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pasangan J &amp; K  |  Agen pengoksidaan terkuat: J²⁺<span class='en-sub'>Pair J &amp; K  |  Strongest oxidising agent: J²⁺</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Rajah 1 menunjukkan susunan radas Tiub-U bagi mengkaji pemindahan elektron pada suatu jarak antara larutan ferum(II) sulfat, FeSO₄ dengan larutan kalium manganat(VII) berasid, KMnO₄.<span class='en-sub' style='margin-left:18px;'>Diagram 1 shows the U-tube setup studying electron transfer at a distance between FeSO₄ and acidified KMnO₄.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b1_utube_redox.png" alt="t5_b1_utube_redox"/><div class="diagram-cap">Rajah 1: Susunan radas Tiub-U FeSO₄ dan KMnO₄ berasid<br/><em>Diagram 1: U-tube setup of FeSO₄ and acidified KMnO₄</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan fungsi asid sulfurik cair di dalam Tiub-U.<span class='en-sub'>State the function of dilute sulphuric acid in the U-tube.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan agen pengoksidaan dan agen penurunan dalam tindak balas ini.<span class='en-sub'>State the oxidising agent and reducing agent.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan setengah di elektrod negatif (FeSO₄) dan nyatakan perubahan warna larutan FeSO₄.<span class='en-sub'>Write the half-equation at the negative electrode and state the colour change of FeSO₄.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Rajah 2 menunjukkan sel kimia Daniell yang dibina daripada elektrod zink (E° = −0.76 V) dan elektrod kuprum (E° = +0.34 V).<span class='en-sub' style='margin-left:18px;'>Diagram 2 shows a Daniell cell constructed from zinc (E° = −0.76 V) and copper (E° = +0.34 V) electrodes.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b1_galvanic_cell.png" alt="t5_b1_galvanic_cell"/><div class="diagram-cap">Rajah 2: Sel Kimia Daniell<br/><em>Diagram 2: Daniell Chemical Cell</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Kenal pasti terminal negatif (anod) dan terminal positif (katod) sel kimia ini.<span class='en-sub'>Identify the negative terminal (anode) and positive terminal (cathode).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan pemilihan anod berdasarkan nilai E° dan nyatakan arah aliran elektron di litar luar.<span class='en-sub'>Explain the anode selection using E° values and state the electron flow direction.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan notasi sel dan persamaan ion keseluruhan bagi sel kimia ini.<span class='en-sub'>Write the cell notation and overall ionic equation.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan nilai voltan sel piawai (E°sel) bagi sel ini dan nyatakan satu pemerhatian pada elektrod kuprum.<span class='en-sub'>Calculate the standard cell voltage (E°cell) and state one observation at the copper electrode.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; Rajah 3 menunjukkan proses penyaduran sebatang kunci besi dengan logam kuprum menggunakan larutan kuprum(II) sulfat 0.5 mol dm⁻³.<span class='en-sub' style='margin-left:18px;'>Diagram 3 shows electroplating of an iron key with copper using 0.5 mol dm⁻³ CuSO₄ solution.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b1_electroplating.png" alt="t5_b1_electroplating"/><div class="diagram-cap">Rajah 3: Penyaduran kunci besi dengan logam kuprum<br/><em>Diagram 3: Electroplating an iron key with copper</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan dua tujuan menyadur objek logam seperti kunci besi atau sudu.<span class='en-sub'>State two aims of electroplating metal objects.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan perubahan jisim pada kepingan kuprum (anod) dan kunci besi (katod) selepas 20 minit.<span class='en-sub'>State the mass changes of the copper plate (anode) and iron key (cathode) after 20 minutes.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan setengah di anod dan katod [2m] serta terangkan mengapa keamatan warna biru larutan CuSO₄ kekal tidak berubah [2m].<span class='en-sub'>Write half-equations at anode and cathode [2m] and explain why blue colour intensity stays constant [2m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Cadangkan dua langkah untuk memastikan lapisan saduran kuprum pada kunci besi adalah sekata, licin dan melekat kuat.<span class='en-sub'>Suggest two steps to ensure the copper plating on the key is even, smooth and firmly adhered.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Rajah 4 menunjukkan mekanisme pengaratan besi apabila setitis air berada di atas permukaan logam besi yang terdedah kepada udara.<span class='en-sub' style='margin-left:18px;'>Diagram 4 shows the rusting mechanism when a water droplet rests on an iron surface exposed to air.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b1_rusting_droplet.png" alt="t5_b1_rusting_droplet"/><div class="diagram-cap">Rajah 4: Mekanisme pengaratan titisan air di atas besi<br/><em>Diagram 4: Rusting mechanism under a water droplet on iron</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan dua syarat wajib bagi pengaratan besi berlaku.<span class='en-sub'>State two mandatory conditions for rusting of iron.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Mengapakah bahagian tengah titisan air bertindak sebagai anod (−)?<span class='en-sub'>Why does the centre of the water droplet act as the anode (−)?</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Huraikan tindak balas di anod dan katod beserta persamaan setengah yang membawa kepada pembentukan karat perang Fe₂O₃·xH₂O.<span class='en-sub'>Describe the anode and cathode reactions with half-equations leading to brown rust Fe₂O₃·xH₂O.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa badan besi kapal yang tergores lapisan catnya berkarat jauh lebih cepat di dalam air laut berbanding air tawar.<span class='en-sub'>Explain why a scratched iron ship hull rusts much faster in seawater than in freshwater.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Untuk melindungi badan keluli kapal daripada berkarat, dua blok logam dicadangkan untuk dilekatkan pada badan kapal: <strong>Blok Zink (E° = −0.76 V)</strong> atau <strong>Blok Stanum/Timah (E° = −0.14 V)</strong> [E° Fe²⁺/Fe = −0.44 V]. Nilaikan logam manakah yang wajar dipilih dan jelaskan kesan buruk jika logam satu lagi dipilih.<span class='en-sub'>To protect a steel ship hull, either <strong>Zinc (E° = −0.76 V)</strong> or <strong>Tin (E° = −0.14 V)</strong> is proposed [E° Fe = −0.44 V]. Evaluate which should be chosen and the harmful effect of choosing the other.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Seorang murid menambahkan 2 cm³ air klorin (Cl₂) ke dalam tabung uji yang mengandungi 2 cm³ larutan kalium iodida (KI). Kemudian, 2 cm³ pelarut 1,1,1-trikloroetana ditambahkan dan campuran itu digoncang dengan kuat.<span class='en-sub' style='margin-left:18px;'>A student adds 2 cm³ of chlorine water (Cl₂) into a test tube containing 2 cm³ of potassium iodide (KI) solution, followed by 2 cm³ of 1,1,1-trichloroethane, and shakes vigorously.</span></div><div class='k2a-part'><div><strong>(a)</strong> Kenal pasti bahan yang bertindak sebagai agen pengoksidaan dalam tindak balas ini.<span class='en-sub'>Identify the substance that acts as the oxidising agent in this reaction.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan warna lapisan organik (1,1,1-trikloroetana) yang diperhatikan selepas digoncang.<span class='en-sub'>State the colour of the organic layer (1,1,1-trichloroethane) observed after shaking.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan setengah bagi proses pengoksidaan dan penurunan yang berlaku.<span class='en-sub'>Write the half-equations for the oxidation and reduction processes.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Ramalkan dan terangkan apa yang berlaku jika eksperimen diulang menggunakan air bromin (E° = +1.07 V) dan larutan kalium klorida, KCl (E° Cl₂/Cl⁻ = +1.36 V).<span class='en-sub'>Predict and explain what happens if the experiment is repeated using bromine water (E° = +1.07 V) and potassium chloride, KCl (E° Cl₂/Cl⁻ = +1.36 V).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Jadual 6 menunjukkan nilai keupayaan elektrod piawai (E°) bagi empat persamaan setengah sel. Suatu sel kimia dibina dengan menyambungkan elektrod ferum (Fe) dalam larutan FeSO₄ 1.0 mol dm⁻³ dan elektrod argentum (Ag) dalam larutan AgNO₃ 1.0 mol dm⁻³ melalui titian garam KNO₃(ak).<span class='en-sub' style='margin-left:18px;'>Table 6 shows standard electrode potential (E°) values for four half-cells. A chemical cell is constructed connecting Fe in 1.0 M FeSO₄ and Ag in 1.0 M AgNO₃ via a KNO₃(aq) salt bridge.</span></div><table class="std"><thead><tr><th>Persamaan Setengah Sel</th><th>E° (V)</th></tr></thead><tbody><tr><td>Mg²⁺(ak) + 2e⁻ ⇌ Mg(p)</td><td>−2.38</td></tr><tr><td>Fe²⁺(ak) + 2e⁻ ⇌ Fe(p)</td><td>−0.44</td></tr><tr><td>Cu²⁺(ak) + 2e⁻ ⇌ Cu(p)</td><td>+0.34</td></tr><tr><td>Ag⁺(ak) + e⁻ ⇌ Ag(p)</td><td>+0.80</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan satu fungsi titian garam KNO₃(ak) dalam sel kimia ini.<span class='en-sub'>State one function of the KNO₃(aq) salt bridge in this chemical cell.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Kenal pasti anod (−) dan katod (+) bagi sel Fe/Ag serta terangkan jawapan anda berdasarkan nilai E° dalam Jadual 6.<span class='en-sub'>Identify the anode (−) and cathode (+) of the Fe/Ag cell and explain using E° values in Table 6.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan notasi sel dan persamaan ion keseluruhan bagi sel kimia Fe/Ag ini.<span class='en-sub'>Write the cell notation and overall ionic equation for this Fe/Ag chemical cell.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan nilai E°sel bagi sel Fe/Ag [1m]. Jika elektrod Fe dan larutan FeSO₄ digantikan dengan elektrod Mg dan larutan MgSO₄, hitungkan E°sel baharu dan nyatakan sama ada bacaan voltmeter bertambah atau berkurang [1m].<span class='en-sub'>Calculate E°cell of the Fe/Ag cell [1m]. If Fe/FeSO₄ is replaced by Mg/MgSO₄, calculate the new E°cell and state whether the voltmeter reading increases or decreases [1m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; Jadual 7 menunjukkan maklumat bagi dua sel elektrolisis yang mengandungi larutan kuprum(II) sulfat, CuSO₄ 0.5 mol dm⁻³ tetapi menggunakan jenis elektrod yang berbeza.<br/>[Diberi E°: 2H⁺/H₂ = 0.00 V; Cu²⁺/Cu = +0.34 V; O₂/OH⁻ = +0.40 V; S₂O₈²⁻/SO₄²⁻ = +2.01 V]<span class='en-sub' style='margin-left:18px;'>Table 7 shows two electrolytic cells containing 0.5 mol dm⁻³ CuSO₄ solution using different types of electrodes.</span></div><table class="std"><thead><tr><th>Sel Elektrolisis</th><th>Jenis Elektrod</th><th>Elektrolit</th></tr></thead><tbody><tr><td>Sel P</td><td>Elektrod karbon (lengai)</td><td>Larutan CuSO₄ 0.5 mol dm⁻³</td></tr><tr><td>Sel Q</td><td>Elektrod kuprum (aktif)</td><td>Larutan CuSO₄ 0.5 mol dm⁻³</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Senaraikan semua ion yang hadir di dalam larutan akueus kuprum(II) sulfat.<span class='en-sub'>List all ions present in aqueous copper(II) sulphate solution.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Namakan hasil yang terbentuk di anod Sel P dan tuliskan persamaan setengahnya.<span class='en-sub'>Name the product formed at the anode of Cell P and write its half-equation.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Bandingkan perubahan warna biru larutan CuSO₄ dalam Sel P dan Sel Q selepas 30 minit [1m] dan terangkan sebab perbezaan tersebut [2m].<span class='en-sub'>Compare the blue colour change of CuSO₄ in Cell P and Cell Q after 30 minutes [1m] and explain the difference [2m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan bagaimana prinsip Sel Q diaplikasikan dalam industri untuk menulenkan logam kuprum yang mengandungi bendasing argentum.<span class='en-sub'>Explain how the principle of Cell Q is applied industrially to purify copper containing silver impurities.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Aluminium merupakan logam ringan yang digunakan secara meluas dalam industri penerbangan dan tin minuman. Logam ini diekstrak secara elektrolisis daripada leburan aluminium oksida (Al₂O₃) pada suhu kira-kira 980 °C menggunakan elektrod karbon.<span class='en-sub' style='margin-left:18px;'>Aluminium is a lightweight metal widely used in aviation and beverage cans. It is extracted electrolytically from molten aluminium oxide (Al₂O₃) at around 980 °C using carbon electrodes.</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan bijih utama semula jadi bagi aluminium.<span class='en-sub'>Name the main natural ore of aluminium.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Namakan sebatian yang dicampurkan bersama aluminium oksida sebelum elektrolisis dan terangkan fungsinya.<span class='en-sub'>Name the compound mixed with aluminium oxide before electrolysis and explain its function.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan setengah di katod, persamaan setengah di anod, dan persamaan kimia keseluruhan bagi elektrolisis leburan Al₂O₃.<span class='en-sub'>Write the cathode half-equation, anode half-equation, and overall chemical equation for electrolysis of molten Al₂O₃.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa elektrod anod karbon perlu digantikan secara berkala sepanjang proses pengekstrakan ini.<span class='en-sub'>Explain why the carbon anodes must be replaced periodically during this extraction process.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Nilaikan mengapa aluminium TIDAK boleh diekstrak melalui pemanasan dengan karbon di dalam relau bagas [1m], serta wajarkan mengapa program <strong>kitar semula tin aluminium</strong> jauh lebih lestari daripada segi ekonomi dan alam sekitar berbanding pengekstrakan baharu daripada bauksit [2m].<span class='en-sub'>Evaluate why aluminium CANNOT be extracted by heating with carbon in a blast furnace [1m], and justify why <strong>recycling aluminium cans</strong> is far more sustainable economically and environmentally than extracting new aluminium from bauxite [2m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Sebanyak 2 cm³ larutan ferum(II) sulfat, FeSO₄ yang baharu disediakan dimasukkan ke dalam sebuah tabung uji. Beberapa titik air bromin (Br₂) dititiskan ke dalamnya dan campuran itu digoncang.<span class='en-sub' style='margin-left:18px;'>2 cm³ of freshly prepared iron(II) sulphate solution, FeSO₄ is poured into a test tube. A few drops of bromine water (Br₂) are added and the mixture is shaken.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan nombor pengoksidaan bagi ferum dalam ion Fe²⁺ dan ion Fe³⁺ [1m], serta nyatakan sama ada penukaran Fe²⁺ kepada Fe³⁺ ialah pengoksidaan atau penurunan [1m].<span class='en-sub'>State the oxidation number of iron in Fe²⁺ and Fe³⁺ [1m], and state whether Fe²⁺ to Fe³⁺ is oxidation or reduction [1m].</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan perubahan warna larutan FeSO₄ yang diperhatikan dan tuliskan persamaan ion seimbang bagi tindak balas ini.<span class='en-sub'>State the colour change observed in FeSO₄ solution and write the balanced ionic equation.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Cadangkan satu ujian kimia (reagen dan pemerhatian) untuk mengesahkan kehadiran ion Fe³⁺ di dalam campuran hasil.<span class='en-sub'>Suggest one chemical test (reagent and observation) to confirm the presence of Fe³⁺ ions in the product mixture.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; Satu eksperimen Tiub-U dijalankan bagi mengkaji pemindahan elektron pada suatu jarak antara larutan kalium iodida, KI(ak) (lengan X) dengan larutan kalium dikromat(VI) berasid, K₂Cr₂O₇(ak) (lengan Y) menggunakan asid sulfurik cair di bahagian bawah dan elektrod karbon.<br/>[Diberi E°: I₂/I⁻ = +0.54 V ; Cr₂O₇²⁻/Cr³⁺ = +1.33 V]<span class='en-sub' style='margin-left:18px;'>A U-tube experiment studies electron transfer at a distance between KI(aq) (arm X) and acidified K₂Cr₂O₇(aq) (arm Y) using dilute H₂SO₄ at the bottom and carbon electrodes.</span></div><div class='k2a-part'><div><strong>(a)</strong> Kenal pasti agen pengoksidaan dan agen penurunan dalam tindak balas ini.<span class='en-sub'>Identify the oxidising agent and reducing agent in this reaction.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan perubahan warna larutan di lengan X (KI) dan lengan Y (K₂Cr₂O₇ berasid) selepas beberapa minit.<span class='en-sub'>State the colour changes in arm X (KI) and arm Y (acidified K₂Cr₂O₇) after a few minutes.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan setengah di elektrod X (pengoksidaan) dan di elektrod Y (penurunan).<span class='en-sub'>Write the half-equations at electrode X (oxidation) and electrode Y (reduction).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Tuliskan persamaan ion keseluruhan yang seimbang [1m] dan nyatakan satu ujian pengesahan bagi hasil yang terbentuk di lengan X [1m].<span class='en-sub'>Write the balanced overall ionic equation [1m] and state one confirmatory test for the product formed in arm X [1m].</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; Sel Kimia X (elektrod Mg dalam larutan MgSO₄ 1.0 M dan elektrod Cu dalam larutan CuSO₄ 1.0 M) disambungkan secara bersiri kepada Sel Elektrolisis Y (larutan CuSO₄ 0.1 M dengan elektrod karbon P dan Q) seperti dalam Jadual 11.<br/>[Diberi E°: Mg²⁺/Mg = −2.38 V ; 2H⁺/H₂ = 0.00 V ; Cu²⁺/Cu = +0.34 V ; O₂/OH⁻ = +0.40 V]<span class='en-sub' style='margin-left:18px;'>Chemical Cell X (Mg in 1.0 M MgSO₄ and Cu in 1.0 M CuSO₄) is connected in series to Electrolytic Cell Y (0.1 M CuSO₄ with carbon electrodes P and Q) as shown in Table 11.</span></div><table class="std"><thead><tr><th>Sel</th><th>Elektrod &amp; Sambungan</th><th>Elektrolit</th></tr></thead><tbody><tr><td>Sel Kimia X</td><td>Elektrod Mg disambung ke elektrod karbon Q; Elektrod Cu disambung ke elektrod karbon P</td><td>MgSO₄ 1.0 M &amp; CuSO₄ 1.0 M (titian garam KNO₃)</td></tr><tr><td>Sel Elektrolisis Y</td><td>Elektrod karbon P dan elektrod karbon Q</td><td>Larutan CuSO₄ 0.1 mol dm⁻³</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan perubahan tenaga yang berlaku di dalam Sel X dan Sel Y.<span class='en-sub'>State the energy changes occurring in Cell X and Cell Y.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Hitungkan nilai E°sel bagi Sel X [1m] dan nyatakan arah aliran elektron antara elektrod Mg dengan elektrod karbon Q [1m].<span class='en-sub'>Calculate E°cell of Cell X [1m] and state the direction of electron flow between Mg and carbon electrode Q [1m].</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Kenal pasti elektrod karbon manakah (P atau Q) yang bertindak sebagai anod dalam Sel Y [1m], lalu tuliskan persamaan setengah di elektrod P dan elektrod Q [2m].<span class='en-sub'>Identify which carbon electrode (P or Q) acts as the anode in Cell Y [1m], then write half-equations at P and Q [2m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Bandingkan perubahan warna biru larutan CuSO₄ dalam Sel X dan Sel Y selepas 20 minit serta berikan sebab kimianya.<span class='en-sub'>Compare the blue colour change of CuSO₄ in Cell X and Cell Y after 20 minutes and give the chemical reason.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Jadual 12 menunjukkan pemerhatian selepas 1 hari apabila empat batang paku besi yang dililit dengan logam berbeza direndam dalam agar-agar panas mengandungi larutan K₃Fe(CN)₆ dan fenolftalein.<br/>[Diberi E°: Mg²⁺/Mg = −2.38 V ; Zn²⁺/Zn = −0.76 V ; Fe²⁺/Fe = −0.44 V ; Sn²⁺/Sn = −0.14 V ; Cu²⁺/Cu = +0.34 V]<span class='en-sub' style='margin-left:18px;'>Table 12 shows observations after 1 day when four iron nails coiled with different metals are placed in warm agar containing K₃Fe(CN)₆ and phenolphthalein.</span></div><table class="std"><thead><tr><th>Tabung Uji</th><th>Pasangan Logam</th><th>Keamatan Warna Biru Tua</th><th>Keamatan Warna Merah Jambu</th></tr></thead><tbody><tr><td>1</td><td>Fe + Mg</td><td>Tiada</td><td>Sangat banyak</td></tr><tr><td>2</td><td>Fe + Zn</td><td>Tiada</td><td>Banyak</td></tr><tr><td>3</td><td>Fe + Sn</td><td>Banyak</td><td>Sedikit</td></tr><tr><td>4</td><td>Fe + Cu</td><td>Sangat banyak</td><td>Sedikit</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan ion yang menyebabkan pembentukan warna biru tua dan warna merah jambu dalam eksperimen ini.<span class='en-sub'>State the ions responsible for the dark blue colour and the pink colour in this experiment.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Kelaskan empat logam (Mg, Zn, Sn, Cu) kepada logam yang MENCEGAH pengaratan besi dan logam yang MEMPERCEPATKAN pengaratan besi.<span class='en-sub'>Classify the four metals (Mg, Zn, Sn, Cu) into metals that PREVENT rusting and metals that ACCELERATE rusting.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa Tabung Uji 4 (Fe + Cu) menghasilkan warna biru tua yang lebih pekat berbanding Tabung Uji 3 (Fe + Sn).<span class='en-sub'>Explain why Test Tube 4 (Fe + Cu) produces a deeper dark blue colour than Test Tube 3 (Fe + Sn).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Berdasarkan keputusan di atas, terangkan mengapa tin makanan bersadur timah yang tergores berkarat jauh lebih cepat berbanding bumbung besi bersadur zink yang turut tergores.<span class='en-sub'>Based on the results above, explain why a scratched tin-plated food can rusts much faster than a scratched zinc-coated iron roof.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah syarikat air ingin melindungi paip keluli bawah tanah sedia ada daripada berkarat dengan menyambungkannya kepada blok logam melalui dawai kuprum berpenebat. Dua cadangan dikemukakan: <strong>Blok Magnesium (Mg)</strong> atau <strong>Blok Kuprum (Cu)</strong>. Nilaikan cadangan yang tepat dan wajarkan mengapa blok tersebut perlu diselenggara secara berkala.<span class='en-sub'>A water company wants to protect an existing underground steel pipeline using metal blocks connected via insulated copper wire: <strong>Magnesium (Mg) blocks</strong> or <strong>Copper (Cu) blocks</strong>. Evaluate the right choice and justify why the blocks need periodic maintenance.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Dua sel elektrolisis menggunakan elektrod karbon disediakan:<br/>• Sel I: Larutan kalium klorida, KCl <strong>0.001 mol dm⁻³</strong> (cair)<br/>• Sel II: Larutan kalium klorida, KCl <strong>2.0 mol dm⁻³</strong> (pekat)<br/>[Diberi E°: K⁺/K = −2.92 V; 2H⁺/H₂ = 0.00 V; O₂/OH⁻ = +0.40 V; Cl₂/Cl⁻ = +1.36 V]<span class='en-sub' style='margin-left:18px;'>Two electrolytic cells with carbon electrodes: Cell I (0.001 M KCl dilute) and Cell II (2.0 M KCl concentrated).</span></div>
+<div class='essay-part'><strong>(a)</strong> Senaraikan semua ion yang hadir di dalam larutan akueus KCl [PK01: 2m] dan nyatakan faktor pemilihan ion yang menentukan hasil di anod bagi Sel I berbanding Sel II [KK01: 2m].<span class='en-sub'>List all ions present in aqueous KCl [2m] and state the selective discharge factor at the anode in Cell I vs Cell II [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Terangkan tindak balas pengekstrakan logam besi daripada bijih hematit (Fe₂O₃) di dalam relau bagas termasuk peranan arang kok (C) dan batu kapur (CaCO₃) berserta tiga persamaan kimia seimbang [6m].<span class='en-sub'>Explain iron extraction from haematite (Fe₂O₃) in the blast furnace including roles of coke (C) and limestone (CaCO₃) with three balanced equations [6m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Bandingkan proses elektrolisis di <strong>ANOD</strong> dan <strong>KATOD</strong> bagi <strong>Sel I (KCl cair)</strong> dengan <strong>Sel II (KCl pekat)</strong> daripada aspek: ion dipilih untuk dinyahcas, sebab pemilihan, persamaan setengah, pemerhatian dan ujian pengesahan gas [10m].<span class='en-sub'>Compare electrolysis at <strong>ANODE</strong> and <strong>CATHODE</strong> for <strong>Cell I (dilute KCl)</strong> vs <strong>Cell II (conc. KCl)</strong> covering ion discharged, reason, half-equations, observations and gas confirmatory tests [10m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Pengaratan besi boleh dicegah atau dipercepatkan apabila besi bersentuhan dengan logam lain. Rancang satu eksperimen makmal menggunakan agar-agar panas, larutan kalium heksasianoferat(III) [K₃Fe(CN)₆] dan penunjuk fenolftalein untuk menyiasat kesan <strong>magnesium</strong> dan <strong>kuprum</strong> ke atas pengaratan paku besi.<span class='en-sub' style='margin-left:18px;'>Rusting of iron can be prevented or accelerated in contact with other metals. Plan a lab experiment using warm agar, K₃Fe(CN)₆ and phenolphthalein to investigate the effect of <strong>magnesium</strong> and <strong>copper</strong> on rusting of an iron nail.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan fungsi larutan K₃Fe(CN)₆ dan penunjuk fenolftalein [PK01: 1m], serta nyatakan hipotesis bagi eksperimen ini [KK01: 2m].<span class='en-sub'>State the roles of K₃Fe(CN)₆ and phenolphthalein [1m], and state the hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senarai bahan serta radas eksperimen [1m].<span class='en-sub'>State all three variables [3m] and list materials &amp; apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah [6m] beserta jadual pemerhatian jangkaan bagi 3 tabung uji (Fe kawalan, Fe+Mg, Fe+Cu) [2m].<span class='en-sub'>Describe the step-by-step procedure [6m] and expected observation table for all 3 test tubes [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Terangkan secara kimia pemerhatian dalam <strong>Tabung B (Fe+Mg)</strong> dan <strong>Tabung C (Fe+Cu)</strong> berserta persamaan setengah [4m], serta nyatakan mengapa agar-agar (dan bukannya air biasa) digunakan [1m].<span class='en-sub'>Explain chemically the observations in <strong>Tube B (Fe+Mg)</strong> and <strong>Tube C (Fe+Cu)</strong> with half-equations [4m], and state why agar is used instead of plain water [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Dua sel kimia dibina pada keadaan piawai (25 °C, kepekatan larutan 1.0 mol dm⁻³) menggunakan titian garam KNO₃(ak):<br/>• Sel I: Elektrod zink (Zn) dalam ZnSO₄(ak) dan elektrod kuprum (Cu) dalam CuSO₄(ak)<br/>• Sel II: Elektrod magnesium (Mg) dalam MgSO₄(ak) dan elektrod argentum (Ag) dalam AgNO₃(ak)<br/>[Diberi E°: Mg²⁺/Mg = −2.38 V ; Zn²⁺/Zn = −0.76 V ; Cu²⁺/Cu = +0.34 V ; Ag⁺/Ag = +0.80 V]<span class='en-sub' style='margin-left:18px;'>Two chemical cells are constructed at standard conditions (25 °C, 1.0 mol dm⁻³) with KNO₃(aq) salt bridges: Cell I (Zn/Cu) and Cell II (Mg/Ag).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud keupayaan elektrod piawai (E°) serta dua keadaan piawai pengukurannya [PK01: 2m], dan terangkan dua fungsi titian garam KNO₃(ak) dalam kedua-dua sel [KK01: 2m].<span class='en-sub'>State the meaning of standard electrode potential (E°) and two standard measurement conditions [2m], and explain two functions of the KNO₃(aq) salt bridge [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Logam kuprum yang diekstrak daripada bijih masih mengandungi bendasing. Terangkan proses <strong>penulenan logam kuprum secara elektrolisis</strong> di makmal/industri termasuk pemilihan anod, katod, elektrolit, persamaan setengah di kedua-dua elektrod serta nasib bendasing yang hadir [6m].<span class='en-sub'>Extracted copper still contains impurities. Explain <strong>electrolytic purification of copper</strong>, including choice of anode, cathode, electrolyte, half-equations at both electrodes, and fate of impurities [6m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Bandingkan <strong>Sel I (Zn/Cu)</strong> dengan <strong>Sel II (Mg/Ag)</strong> daripada aspek: penentuan terminal negatif &amp; positif beserta sebab berdasarkan E°, arah aliran elektron, persamaan setengah di anod dan katod, persamaan ion keseluruhan, pengiraan E°sel, serta penjelasan mengapa Sel II menghasilkan voltan yang lebih tinggi [10m].<span class='en-sub'>Compare <strong>Cell I (Zn/Cu)</strong> and <strong>Cell II (Mg/Ag)</strong> in terms of: negative/positive terminals with E° reasoning, direction of electron flow, anode &amp; cathode half-equations, overall ionic equations, E°cell calculations, and why Cell II produces a higher voltage [10m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Jenis elektrod yang digunakan dalam sel elektrolisis (elektrod lengai atau elektrod aktif) mempengaruhi hasil yang terbentuk di anod. Rancang satu eksperimen makmal menggunakan <strong>larutan kuprum(II) sulfat 0.5 mol dm⁻³</strong> untuk menyiasat kesan <strong>elektrod karbon</strong> berbanding <strong>elektrod kuprum</strong> terhadap hasil elektrolisis di anod dan warna elektrolit.<span class='en-sub' style='margin-left:18px;'>The type of electrodes used in an electrolytic cell (inert vs active) affects the product formed at the anode. Plan a laboratory experiment using <strong>0.5 mol dm⁻³ copper(II) sulphate solution</strong> to investigate the effect of <strong>carbon electrodes</strong> versus <strong>copper electrodes</strong> on anode products and electrolyte colour.</span></div>
+<div class='essay-part'><strong>(a)</strong> Senaraikan semua ion yang hadir di dalam larutan akueus kuprum(II) sulfat [PK01: 1m], dan nyatakan hipotesis bagi eksperimen ini [KK01: 2m].<span class='en-sub'>List all ions present in aqueous copper(II) sulphate [1m], and state the hypothesis for this experiment [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senaraikan bahan serta radas yang diperlukan [1m].<span class='en-sub'>State all three variables [3m] and list the materials and apparatus required [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah termasuk ujian pengesahan gas di anod karbon [6m], serta bina satu jadual pemerhatian jangkaan bagi Sel A (elektrod karbon) dan Sel B (elektrod kuprum) [2m].<span class='en-sub'>Describe the step-by-step experimental procedure including the confirmatory gas test at the carbon anode [6m], and construct an expected observation table for Cell A (carbon) and Cell B (copper) [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Terangkan secara kimia perbezaan tindak balas di anod dan perubahan keamatan warna biru larutan CuSO₄ antara <strong>Sel A (karbon)</strong> dengan <strong>Sel B (kuprum)</strong> berserta persamaan setengah yang terlibat [5m].<span class='en-sub'>Explain chemically the differences in anode reactions and blue colour change of CuSO₄ between <strong>Cell A (carbon)</strong> and <strong>Cell B (copper)</strong> with relevant half-equations [5m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Dua set eksperimen Tiub-U dijalankan menggunakan asid sulfurik cair dan elektrod karbon:<br/>• Set I: Larutan kalium iodida, KI(ak) dan larutan kalium manganat(VII) berasid, KMnO₄(ak)<br/>• Set II: Larutan ferum(II) sulfat, FeSO₄(ak) dan larutan kalium dikromat(VI) berasid, K₂Cr₂O₇(ak)<br/>[Diberi E°: I₂/I⁻ = +0.54 V ; Fe³⁺/Fe²⁺ = +0.77 V ; Cr₂O₇²⁻/Cr³⁺ = +1.33 V ; MnO₄⁻/Mn²⁺ = +1.52 V]<span class='en-sub' style='margin-left:18px;'>Two U-tube experiments are carried out using dilute H₂SO₄ and carbon electrodes: Set I (KI + acidified KMnO₄) and Set II (FeSO₄ + acidified K₂Cr₂O₇).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan definisi pengoksidaan dan penurunan dari segi pemindahan elektron serta perubahan nombor pengoksidaan [PK01: 2m], dan terangkan peranan asid sulfurik cair di dalam Tiub-U [KK01: 2m].<span class='en-sub'>State definitions of oxidation and reduction in terms of electron transfer and oxidation number [2m], and explain the role of dilute H₂SO₄ in the U-tube [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Huraikan proses <strong>pengekstrakan logam aluminium daripada bijih bauksit (Al₂O₃)</strong> secara elektrolisis dalam industri, merangkumi peranan kriolit, persamaan setengah di katod dan anod, persamaan keseluruhan, serta sebab anod karbon perlu diganti secara berkala [6m].<span class='en-sub'>Describe industrial <strong>extraction of aluminium from bauxite (Al₂O₃)</strong> by electrolysis, covering the role of cryolite, cathode &amp; anode half-equations, overall equation, and periodic replacement of carbon anodes [6m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Bandingkan <strong>Set I (KI + KMnO₄ berasid)</strong> dengan <strong>Set II (FeSO₄ + K₂Cr₂O₇ berasid)</strong> daripada aspek: agen pengoksidaan dan penurunan, arah aliran elektron, perubahan warna di kedua-dua lengan, persamaan setengah dan persamaan ion keseluruhan seimbang, serta ujian pengesahan hasil teroksida (I₂ dan Fe³⁺) [10m].<span class='en-sub'>Compare <strong>Set I (KI + acidified KMnO₄)</strong> and <strong>Set II (FeSO₄ + acidified K₂Cr₂O₇)</strong> covering: oxidising &amp; reducing agents, electron flow direction, colour changes in both arms, half-equations &amp; balanced overall ionic equations, and confirmatory tests for oxidised products (I₂ and Fe³⁺) [10m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Karbon digunakan secara meluas untuk mengekstrak sesetengah logam daripada bijih oksidanya kerana murah dan mudah diperoleh, namun tidak semua oksida logam dapat diturunkan oleh karbon. Rancang satu eksperimen makmal dengan memanaskan <strong>serbuk karbon</strong> bersama <strong>magnesium oksida (MgO)</strong>, <strong>zink oksida (ZnO)</strong> dan <strong>kuprum(II) oksida (CuO)</strong> untuk menentukan kedudukan karbon dalam siri kereaktifan logam, serta nilaikan implikasinya terhadap pemilihan kaedah pengekstrakan logam.<span class='en-sub' style='margin-left:18px;'>Carbon is widely used to extract some metals from their oxide ores, yet not all metal oxides can be reduced by carbon. Plan a laboratory experiment heating <strong>carbon powder</strong> with <strong>MgO</strong>, <strong>ZnO</strong>, and <strong>CuO</strong> to determine carbon&#x27;s position in the reactivity series, and evaluate implications for metal extraction methods.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan peranan karbon dalam tindak balas penurunan oksida logam [PK01: 1m], serta nyatakan hipotesis bagi eksperimen ini [KK01: 2m].<span class='en-sub'>State the role of carbon in reduction of metal oxides [1m], and state the hypothesis for this experiment [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senaraikan bahan serta radas eksperimen [1m].<span class='en-sub'>State all three variables [3m] and list the materials and apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah [4m] dan bina jadual pemerhatian jangkaan bagi ketiga-tiga campuran (MgO + C, ZnO + C dan CuO + C) [2m].<span class='en-sub'>Describe the step-by-step procedure [4m] and construct an expected observation table for MgO + C, ZnO + C, and CuO + C [2m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Tuliskan persamaan kimia seimbang bagi tindak balas <strong>CuO + C</strong> dan <strong>ZnO + C</strong> [2m], terangkan tindak balas CuO + C sebagai tindak balas redoks berdasarkan perubahan nombor pengoksidaan [2m], dan deduksikan susunan kereaktifan (Mg, Zn, Cu dan C) daripada paling reaktif kepada paling kurang reaktif [1m].<span class='en-sub'>Write balanced chemical equations for <strong>CuO + C</strong> and <strong>ZnO + C</strong> [2m], explain CuO + C as a redox reaction using oxidation numbers [2m], and deduce the reactivity order (Mg, Zn, Cu, C) from most to least reactive [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(e)</strong> Nilaikan kaedah pengekstrakan yang sesuai bagi bijih magnesium/aluminium berbanding bijih besi/zink [1m], serta wajarkan satu manfaat alam sekitar daripada amalan kitar semula logam [1m].<span class='en-sub'>Evaluate the suitable extraction method for Mg/Al ores versus Fe/Zn ores [1m], and justify one environmental benefit of recycling metals [1m].</span><span class='essay-marks'>[2 markah / <em>2 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>

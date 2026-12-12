@@ -24,6 +24,8 @@
 
   const QUIZ_BANK = window.KIMIA_QUIZ_BANK || [];
   const CHEMQUEST_BANK = window.CHEMQUEST_2025 || [];
+  const MIP_OBJ_BANK = window.MIP2025_OBJ || [];
+  const MIP_SUBJ_BANK = window.MIP2025_SUBJ || [];
   const BASE_QUESTIONS = QUIZ_BANK.length
     ? [
         ...DEFAULT_QUESTIONS.filter((q) => q.chapterId === "T4-B1"),
@@ -32,12 +34,36 @@
     : DEFAULT_QUESTIONS;
   const MASTER_DEFAULT_QUESTIONS = [
     ...CHEMQUEST_BANK,
+    ...MIP_OBJ_BANK,
     ...BASE_QUESTIONS
   ];
 
+  const MIP_K1_ITEMS = MIP_OBJ_BANK.map((q) => {
+    const chObj = CHAPTERS.find((c) => c.id === q.chapterId);
+    return {
+      id: `k1-${q.id}`,
+      source: "MIP 2025 JPNT",
+      year: "MIP 2025",
+      form: chObj ? chObj.form : (String(q.chapterId).startsWith("T5") ? 5 : 4),
+      chapterId: q.chapterId,
+      topic: q.slot ? q.slot.split("§§").map((p) => p.replace(/^MIP 2025 •\s*/i, "")).join("§§") : (chObj ? chObj.title : q.chapterId),
+      prompt: q.question,
+      svg: q.svg || "",
+      table: q.table || null,
+      questionAfter: q.questionAfter || "",
+      options: q.options,
+      optionSvgs: q.optionSvgs || null,
+      optionTableHeaders: q.optionTableHeaders || null,
+      optionTableRows: q.optionTableRows || null,
+      answer: q.correctIndex,
+      explanation: q.explanation
+    };
+  });
+
   const SPM_BANK = {
-    kertas1: [...(window.KIMIA_SPM_BANK?.kertas1 || [])],
+    kertas1: [...(window.KIMIA_SPM_BANK?.kertas1 || []), ...MIP_K1_ITEMS],
     kertas2: [
+      ...MIP_SUBJ_BANK,
       ...(window.KIMIA_KERTAS2_EXTRA || []),
       ...(window.KIMIA_SPM_BANK?.kertas2 || [])
     ],
@@ -173,9 +199,21 @@
         ? "diagReport"
         : "chapter";
 
+  const savedDeletedNoteIds = Object.assign({}, saved?.deletedNoteIds || {});
+  const initialNotes = (() => {
+    const defaults = cloneData(MASTER_DEFAULT_NOTES).filter((defNote) => !savedDeletedNoteIds[defNote.id]);
+    if (!Array.isArray(saved?.notes) || !saved.notes.length) return defaults;
+    const savedById = new Map(saved.notes.map((n) => [n.id, n]));
+    const defaultIds = new Set(MASTER_DEFAULT_NOTES.map((n) => n.id));
+    const merged = defaults.map((defNote) => savedById.get(defNote.id) || defNote);
+    const customExtras = saved.notes.filter((n) => !defaultIds.has(n.id) && !savedDeletedNoteIds[n.id]);
+    return [...merged, ...customExtras];
+  })();
+
   let state = {
     settings: initialSettings,
-    notes: Array.isArray(saved?.notes) && saved.notes.length ? saved.notes : cloneData(MASTER_DEFAULT_NOTES),
+    notes: initialNotes,
+    deletedNoteIds: savedDeletedNoteIds,
     amali: Array.isArray(saved?.amali) && saved.amali.length ? saved.amali : cloneData(DEFAULT_AMALI),
     simulations: Array.isArray(saved?.simulations) && saved.simulations.length ? saved.simulations : cloneData(DEFAULT_SIMULATIONS),
     questions: initialQuestions,
@@ -230,6 +268,9 @@
     spmK1ExamSubmitted: false,
     spmK1ExamPicks: {},
     spmK2FilterSection: "all",
+    spmK2FilterSource: "all",
+    spmK2FilterForm: "all",
+    spmK2FilterChapter: "all",
     spmPapersFilterYear: "all",
     spmPapersQuery: "",
     masterViewMode: "grid",
@@ -249,6 +290,7 @@
         JSON.stringify({
           settings: state.settings,
           notes: state.notes,
+          deletedNoteIds: state.deletedNoteIds,
           amali: state.amali,
           simulations: state.simulations,
           customQuestions: state.customQuestions,
@@ -272,8 +314,6 @@
           guestTeacherMode: !!state.guestTeacherMode
         })
       );
-      const badge = document.getElementById("cloudStatusBadge");
-      if (badge) badge.innerHTML = `<span class="status-dot"></span><span>${biPair("Disimpan", "Saved", true)}</span>`;
     } catch (_) {}
   }
 
@@ -449,9 +489,14 @@
       updatedAt: payload.updatedAt || new Date().toISOString()
     };
     const idx = state.pbdRecords.findIndex((r) => r.key === key);
-    if (idx >= 0) state.pbdRecords[idx] = entry;
-    else state.pbdRecords.unshift(entry);
-    persistStore();
+    if (idx >= 0) {
+      const prevTs = String(state.pbdRecords[idx].updatedAt || "");
+      const nextTs = String(entry.updatedAt || "");
+      if (!prevTs || !nextTs || nextTs >= prevTs) state.pbdRecords[idx] = entry;
+    } else {
+      state.pbdRecords.unshift(entry);
+    }
+    if (!payload._skipPersist) persistStore();
   }
 
   /**
@@ -584,13 +629,16 @@
     }
   }
 
-  async function publishSchoolCloudConfig(kod) {
+  async function publishSchoolCloudConfig(kod, prevPinHashOverride) {
     const norm = normalisasiKodSekolah(kod);
     if (!norm) return { ok: false, error: "Kod sekolah kosong" };
     const endpoint = getActiveGasUrl(norm);
     if (!endpoint) return { ok: false, error: "URL Web App tiada" };
     const prof = getSchoolProfile(norm);
     const cls = getClassesForSchool(norm);
+    const currentHash = prevPinHashOverride !== undefined
+      ? prevPinHashOverride
+      : (state.teacherSessionPin ? hashSecretPin(state.teacherSessionPin) : (prof.pinHash || ""));
     const payload = {
       action: "saveConfig",
       kodSekolah: norm,
@@ -602,7 +650,7 @@
       principalName: prof.principalName,
       dskpTeacherNotes: state.dskpTeacherNotes || {},
       newPinHash: prof.pinHash || "",
-      currentPinHash: state.teacherSessionPin ? hashSecretPin(state.teacherSessionPin) : (prof.pinHash || "")
+      currentPinHash: currentHash
     };
     try {
       const resp = await fetch(endpoint, {
@@ -829,6 +877,12 @@
 
   function biPair(bm, en, asInline) {
     return BI ? BI.pair(bm, en, asInline) : escapeRaw(bm);
+  }
+
+  function biPairHtml(bmHtml, enHtml, asInline) {
+    return BI && typeof BI.pairHtml === "function"
+      ? BI.pairHtml(bmHtml, enHtml, asInline)
+      : `<span class="bi-bm">${bmHtml}</span>${enHtml ? `<span class="bi-en">${enHtml}</span>` : ""}`;
   }
 
   function biSub(bm, en) {
@@ -1299,15 +1353,32 @@
     setTabBadgeCount("countAmali", chAmali.length);
     setTabBadgeCount("countSimulasi", chSims.length);
     setTabBadgeCount("countModul", chQuests.length);
-    setTabBadgeCount("countBahan", chMods.length);
+    const smkmExtra =
+      (window.MODUL_SMKM_UI && window.MODUL_SMKM_UI.hasChapter && window.MODUL_SMKM_UI.hasChapter(ch.id)) ||
+      (window.MODUL_SMKM_DATA && window.MODUL_SMKM_DATA[ch.id])
+        ? 1
+        : 0;
+    setTabBadgeCount("countBahan", chMods.length + smkmExtra);
     setTabBadgeCount("countSpm", spmTotalCount);
 
     document.querySelectorAll(".ws-tab-btn").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.tab === state.activeWsTab);
     });
     document.querySelectorAll("#mobileBottomNav [data-mbn]").forEach((btn) => {
-      btn.classList.toggle("active", state.studentSubView === "chapter" && btn.dataset.mbn === state.activeWsTab);
+      const mbn = btn.dataset.mbn;
+      let isAct = false;
+      if (state.studentSubView === "chapter") {
+        if (mbn === "lab") isAct = state.activeWsTab === "amali" || state.activeWsTab === "simulasi";
+        else if (mbn === "more") isAct = state.activeWsTab === "spm";
+        else isAct = mbn === state.activeWsTab;
+      } else {
+        isAct = mbn === "more";
+      }
+      btn.classList.toggle("active", isAct);
     });
+    if (window.CHEMLAB_MOBILE_UX && typeof window.CHEMLAB_MOBILE_UX.syncChrome === "function") {
+      window.CHEMLAB_MOBILE_UX.syncChrome();
+    }
 
     const content = document.getElementById("workspaceContent");
     if (state.activeWsTab === "nota") renderNotesTab(content, chNotes);
@@ -1583,22 +1654,22 @@
                   <!-- Teks Atas -->
                   ${
                     top2
-                      ? `<text x="130" y="84" text-anchor="middle" class="tri-txt-top">${escapeRaw(top1)}</text>
-                         <text x="130" y="98" text-anchor="middle" class="tri-txt-top-sub"${topBi ? ' font-style="italic"' : ""}>${escapeRaw(top2)}</text>`
+                      ? `<text x="130" y="84" text-anchor="middle" class="tri-txt-top${topBi ? " bi-bm" : ""}">${escapeRaw(top1)}</text>
+                         <text x="130" y="98" text-anchor="middle" class="tri-txt-top-sub${topBi ? " bi-en" : ""}"${topBi ? ' font-style="italic"' : ""}>${escapeRaw(top2)}</text>`
                       : `<text x="130" y="90" text-anchor="middle" class="tri-txt-top">${escapeRaw(top1)}</text>`
                   }
                   <!-- Teks Bawah Kiri -->
                   ${
                     left2
-                      ? `<text x="76" y="155" text-anchor="middle" class="tri-txt-bot">${escapeRaw(left1)}</text>
-                         <text x="74" y="170" text-anchor="middle" class="tri-txt-bot-sub"${leftBi ? ' font-style="italic"' : ""}>${escapeRaw(left2)}</text>`
+                      ? `<text x="76" y="155" text-anchor="middle" class="tri-txt-bot${leftBi ? " bi-bm" : ""}">${escapeRaw(left1)}</text>
+                         <text x="74" y="170" text-anchor="middle" class="tri-txt-bot-sub${leftBi ? " bi-en" : ""}"${leftBi ? ' font-style="italic"' : ""}>${escapeRaw(left2)}</text>`
                       : `<text x="76" y="162" text-anchor="middle" class="tri-txt-bot">${escapeRaw(left1)}</text>`
                   }
                   <!-- Teks Bawah Kanan -->
                   ${
                     right2
-                      ? `<text x="184" y="155" text-anchor="middle" class="tri-txt-bot">${escapeRaw(right1)}</text>
-                         <text x="186" y="170" text-anchor="middle" class="tri-txt-bot-sub"${rightBi ? ' font-style="italic"' : ""}>${escapeRaw(right2)}</text>`
+                      ? `<text x="184" y="155" text-anchor="middle" class="tri-txt-bot${rightBi ? " bi-bm" : ""}">${escapeRaw(right1)}</text>
+                         <text x="186" y="170" text-anchor="middle" class="tri-txt-bot-sub${rightBi ? " bi-en" : ""}"${rightBi ? ' font-style="italic"' : ""}>${escapeRaw(right2)}</text>`
                       : `<text x="184" y="162" text-anchor="middle" class="tri-txt-bot">${escapeRaw(right1)}</text>`
                   }
                 </svg>
@@ -1607,7 +1678,10 @@
               })
               .join("")}
           </div>
-          <p class="mm-tri-guide">💡 <strong>Cara guna:</strong> Tutup kuantiti yang hendak dicari — garisan melintang bermaksud <strong>bahagi (÷)</strong> dan garisan menegak bermaksud <strong>darab (×)</strong>.<span class="bi-en">How to use: Cover the quantity you want to find — horizontal line means divide (÷) and vertical line means multiply (×).</span></p>
+          <p class="mm-tri-guide">${biPairHtml(
+            "💡 <strong>Cara guna:</strong> Tutup kuantiti yang hendak dicari — garisan melintang bermaksud <strong>bahagi (÷)</strong> dan garisan menegak bermaksud <strong>darab (×)</strong>.",
+            "💡 <strong>How to use:</strong> Cover the quantity you want to find — horizontal line means <strong>divide (÷)</strong> and vertical line means <strong>multiply (×)</strong>."
+          )}</p>
         </div>
       `;
     }
@@ -1633,15 +1707,50 @@
     `;
   }
 
+  function findSafeLabelColon(safeStr, maxLen) {
+    const colonIdx = safeStr.indexOf(":");
+    if (colonIdx <= 0 || colonIdx > maxLen) return -1;
+    const prefix = safeStr.slice(0, colonIdx);
+    if (prefix.includes("→") || prefix.includes("⇌") || prefix.includes("=")) return -1;
+    if (/\s$/.test(prefix)) return -1;
+    if (/\d$/.test(prefix) && /^\d/.test(safeStr.slice(colonIdx + 1))) return -1;
+    if ((prefix.match(/\(/g) || []).length !== (prefix.match(/\)/g) || []).length) return -1;
+    const nextCh = safeStr[colonIdx + 1];
+    if (nextCh && !/\s/.test(nextCh)) return -1;
+    return colonIdx;
+  }
+
+  function applySafeRichMarkup(safeStr) {
+    return String(safeStr ?? "")
+      .replace(/`([^`\n]+)`/g, '<code class="chem-inline">$1</code>')
+      .replace(/\*\*([^*\n]+)\*\*/g, '<strong class="kw-lpm">$1</strong>')
+      .replace(/\[(\d+m)\]/g, '<span class="mark-pill">[$1]</span>');
+  }
+
   function formatSingleHighlight(part) {
     const safe = escapeRaw(part);
-    const colonIdx = safe.indexOf(":");
-    if (colonIdx > 0 && colonIdx <= 68 && !safe.slice(0, colonIdx).includes("→") && !safe.slice(0, colonIdx).includes("=")) {
-      const head = safe.slice(0, colonIdx + 1);
-      const rest = safe.slice(colonIdx + 1);
+    const colonIdx = findSafeLabelColon(safe, 68);
+    if (colonIdx > 0) {
+      const head = applySafeRichMarkup(safe.slice(0, colonIdx + 1));
+      const rest = applySafeRichMarkup(safe.slice(colonIdx + 1));
       return `<strong class="lead-key">${head}</strong>${rest}`;
     }
-    return safe;
+    return applySafeRichMarkup(safe);
+  }
+
+  function formatBiRich(str) {
+    const s = String(str ?? "");
+    if (!s) return "";
+    const renderRich = (txt) => applySafeRichMarkup(escapeRaw(txt)).replace(/\n/g, "<br>");
+    if (s.includes("§§")) {
+      const idx = s.indexOf("§§");
+      const bm = s.slice(0, idx).trim();
+      const en = s.slice(idx + 2).trim();
+      return en
+        ? `<span class="bi-bm">${renderRich(bm)}</span><span class="bi-en">${renderRich(en)}</span>`
+        : renderRich(bm);
+    }
+    return renderRich(s);
   }
 
   function formatInlineHighlight(line) {
@@ -1650,7 +1759,9 @@
       const idx = s.indexOf("§§");
       const bm = s.slice(0, idx).trim();
       const en = s.slice(idx + 2).trim().replace(/^[•\-]\s*/, "");
-      return `${formatSingleHighlight(bm)}${en ? `<span class="bi-en">${formatSingleHighlight(en)}</span>` : ""}`;
+      return en
+        ? `<span class="bi-bm">${formatSingleHighlight(bm)}</span><span class="bi-en">${formatSingleHighlight(en)}</span>`
+        : formatSingleHighlight(bm);
     }
     return formatSingleHighlight(s);
   }
@@ -1659,21 +1770,37 @@
     if (!rawEq) return "";
     const text = String(rawEq);
     const parts = [];
+    const isCellNotation = (str) => /\|\||Notasi Sel|Cell Notation/i.test(str);
     text
       .split(/\n+/)
       .forEach((rawLine) => {
         const trimmed = rawLine.trim();
         if (!trimmed) return;
         if (trimmed.includes("§§")) {
+          const idx = trimmed.indexOf("§§");
+          const bm = trimmed.slice(0, idx).trim();
+          const en = trimmed.slice(idx + 2).trim();
+          if (!isCellNotation(bm) && !isCellNotation(en) && /\s+\|\s+/.test(bm) && /\s+\|\s+/.test(en)) {
+            const bmSegs = bm.split(/\s+\|\s+/).map((s) => s.trim()).filter(Boolean);
+            const enSegs = en.split(/\s+\|\s+/).map((s) => s.trim()).filter(Boolean);
+            if (bmSegs.length === enSegs.length) {
+              bmSegs.forEach((bs, si) => parts.push(`${bs}§§${enSegs[si]}`));
+              return;
+            }
+          }
           parts.push(trimmed);
           return;
         }
-        const segments = trimmed.split(/\s*\|\s*/).map((s) => s.trim()).filter(Boolean);
+        if (isCellNotation(trimmed)) {
+          parts.push(trimmed);
+          return;
+        }
+        const segments = trimmed.split(/\s+\|\s+/).map((s) => s.trim()).filter(Boolean);
         segments.forEach((seg) => parts.push(seg));
       });
     if (!parts.length) return "";
     const isFormulaOrEq =
-      /[⇌]|(^[A-Za-z0-9()₀-₉⁺⁻\s]+→)|(\b[A-Z][a-z]?[₀-₉]*\s*\+)|(\b(pH|pOH|JAR|JMR|JFR|Q|ΔH|E°sel|M₁V₁|n|Kadar)\s*=)/m.test(text);
+      /[⇌→]|([A-Z][a-z]?[₀-₉⁰-⁹⁺⁻]*(?:\([a-z]+\))?\s*\+)|((?:^|[\s(])(pH|pOH|JAR|JMR|JFR|Q|ΔH|E°sel|E°cell|M₁V₁|n|Kadar)\s*=)/m.test(text);
     const boxTitle = customTitle
       ? escapeHtml(customTitle)
       : isFormulaOrEq
@@ -1681,8 +1808,8 @@
         : `📋 Ringkasan &amp; Panduan Penting ${biEn("Key Summary & Guide")}`;
     const formatEqPart = (seg) => {
       const safe = escapeRaw(seg);
-      const colonIdx = safe.indexOf(":");
-      if (colonIdx > 0 && colonIdx <= 62 && !safe.slice(0, colonIdx).includes("→")) {
+      const colonIdx = findSafeLabelColon(safe, 62);
+      if (colonIdx > 0) {
         return `<span class="eq-label">${safe.slice(0, colonIdx + 1)}</span> <span class="eq-formula">${safe.slice(colonIdx + 1).trim()}</span>`;
       }
       return `<span class="eq-formula">${safe}</span>`;
@@ -1693,7 +1820,7 @@
           const idx = line.indexOf("§§");
           const bm = line.slice(0, idx).trim();
           const en = line.slice(idx + 2).trim();
-          return `<div class="eq-line">${formatEqPart(bm)}${en ? `<span class="bi-en">${formatEqPart(en)}</span>` : ""}</div>`;
+          return `<div class="eq-line">${en ? `<span class="bi-bm">${formatEqPart(bm)}</span><span class="bi-en">${formatEqPart(en)}</span>` : formatEqPart(bm)}</div>`;
         }
         return `<div class="eq-line">${formatEqPart(line)}</div>`;
       })
@@ -1713,7 +1840,7 @@
       const idx = rawStr.indexOf("\n§§\n");
       const bmBlock = rawStr.slice(0, idx).trim();
       const enBlock = rawStr.slice(idx + 4).trim();
-      return `${renderFormattedNoteBody(bmBlock)}<div class="bi-en-block">${renderFormattedNoteBody(enBlock)}</div>`;
+      return `<div class="bi-bm-block">${renderFormattedNoteBody(bmBlock)}</div><div class="bi-en-block">${renderFormattedNoteBody(enBlock)}</div>`;
     }
     const lines = rawStr.split(/\n+/).map((l) => l.trim()).filter(Boolean);
     const hasBullets = lines.some((l) => l.startsWith("•") || l.startsWith("- "));
@@ -1740,7 +1867,7 @@
         const clean = isBullet ? line.replace(/^[•\-]\s*/, "") : line;
         return `<div class="worked-line ${isBullet ? "is-bullet" : ""}">${formatSingleHighlight(clean)}</div>`;
       }).join("");
-      bodyHtml = `<div>${renderLines(rawStr.slice(0, idx).trim())}</div><div class="bi-en-block">${renderLines(rawStr.slice(idx + 4).trim())}</div>`;
+      bodyHtml = `<div class="bi-bm-block">${renderLines(rawStr.slice(0, idx).trim())}</div><div class="bi-en-block">${renderLines(rawStr.slice(idx + 4).trim())}</div>`;
     } else {
       const lines = rawStr.split(/\n+/).map((l) => l.trim()).filter(Boolean);
       bodyHtml = lines
@@ -1762,12 +1889,127 @@
     `;
   }
 
+  function renderChapterSpmGuide(chapterId) {
+    const guides = window.KIMIA_SPM_GUIDES || {};
+    const g = guides[chapterId];
+    if (!g) return "";
+    const templates = Array.isArray(g.templates) ? g.templates : [];
+    const examples = Array.isArray(g.examples) ? g.examples : [];
+    const mistakes = Array.isArray(g.mistakes) ? g.mistakes : [];
+
+    return `
+      <details id="spm-guide-card" class="card note-card spm-guide-card" open>
+        <summary class="note-card-summary spm-guide-summary">
+          <div class="note-summary-left">
+            <span class="note-index-badge spm-guide-badge">🎯</span>
+            <div>
+              <span class="sp-chip spm-guide-chip">${biPair("TEKNIK MENJAWAB & KATA KUNCI LPM (SPM 4541/2)", "SPM 4541/2 ANSWERING TECHNIQUE & LPM KEYWORDS", true)}</span>
+              <h3 class="note-summary-title">${biPair("Cara Jawab SPM — " + (g.titleBm || ""), "How to Answer SPM — " + (g.titleEn || g.titleBm || ""))}</h3>
+            </div>
+          </div>
+          <div class="note-summary-right no-print">
+            <span class="hero-pill pill-amber">${templates.length} ${biPair("Template", "Templates", true)} &bull; ${examples.length} ${biPair("Contoh", "Examples", true)} &bull; ${mistakes.length} ${biPair("Kesilapan", "Mistakes", true)}</span>
+            <span class="note-chevron" aria-hidden="true">▾</span>
+          </div>
+        </summary>
+        <div class="note-card-body spm-guide-body">
+          <div class="spm-guide-tabs no-print" role="tablist" aria-label="Bahagian Cara Jawab SPM">
+            <button type="button" class="spm-guide-tab active" data-sg-tab="template" role="tab" aria-selected="true">📋 ${biPair("1. Template Ayat & Kata Kunci LPM", "1. LPM Sentence Templates & Keywords", true)}</button>
+            <button type="button" class="spm-guide-tab" data-sg-tab="examples" role="tab" aria-selected="false">✍️ ${biPair("2. Contoh Soalan & Jawapan [1m]", "2. SPM Model Questions & [1m] Answers", true)}</button>
+            <button type="button" class="spm-guide-tab" data-sg-tab="mistakes" role="tab" aria-selected="false">⚠️ ${biPair("3. Kesilapan Lazim Calon", "3. Common Candidate Mistakes", true)}</button>
+          </div>
+
+          <div class="spm-guide-panel active" data-sg-panel="template">
+            <div class="spm-guide-intro">
+              ${biPairHtml(
+                "<strong>Panduan Pemeriksa SPM:</strong> Gunakan rangka ayat standard di bawah. Setiap <strong>kata kunci bergaris/tebal</strong> menyumbang markah <span class=\"mark-pill\">[1m]</span> dalam skema LPM.",
+                "<strong>SPM Examiner Guide:</strong> Use the standard sentence frames below. Every <strong>highlighted keyword</strong> awards <span class=\"mark-pill\">[1m]</span> in the official LPM marking scheme."
+              )}
+            </div>
+            <div class="spm-tpl-list">
+              ${templates
+                .map(
+                  (tpl, ti) => `
+                  <div class="spm-tpl-card">
+                    <div class="spm-tpl-head">
+                      <span class="spm-tpl-num">T${ti + 1}</span>
+                      <strong>${escapeHtml(tpl.title)}</strong>
+                    </div>
+                    ${tpl.flow ? `<div class="spm-tpl-flow">${formatBiRich(tpl.flow)}</div>` : ""}
+                    <ol class="spm-tpl-steps">
+                      ${(tpl.steps || []).map((st) => `<li>${formatBiRich(st)}</li>`).join("")}
+                    </ol>
+                  </div>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
+
+          <div class="spm-guide-panel" data-sg-panel="examples">
+            <div class="spm-ex-list">
+              ${examples
+                .map(
+                  (ex, ei) => `
+                  <div class="spm-ex-card">
+                    <div class="spm-ex-head">
+                      <span class="sp-chip">${biPair(`CONTOH SPM ${ei + 1}`, `SPM EXAMPLE ${ei + 1}`, true)}</span>
+                      <span class="hero-pill pill-lime">${escapeRaw(ex.marksLabel || "")}</span>
+                    </div>
+                    <div class="spm-ex-q">${formatBiRich(ex.question)}</div>
+                    <details class="note-subacc spm-ex-ans-acc" open>
+                      <summary>
+                        <span>✅ ${biPair("Jawapan Markah Penuh (Skema LPM)", "Full-Marks Model Answer (LPM Scheme)", true)}</span>
+                        <span class="subacc-hint">${biPair("Agihan [1m] setiap poin", "[1m] per scoring point", true)}</span>
+                      </summary>
+                      <div class="spm-ex-ans-body">
+                        <ol class="spm-ans-points">
+                          ${(ex.answerPoints || []).map((pt) => `<li>${formatBiRich(pt)}</li>`).join("")}
+                        </ol>
+                        ${ex.note ? `<div class="spm-ex-note">💡 ${formatBiRich(ex.note)}</div>` : ""}
+                      </div>
+                    </details>
+                  </div>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
+
+          <div class="spm-guide-panel" data-sg-panel="mistakes">
+            <div class="spm-mistake-grid">
+              ${mistakes
+                .map(
+                  (mk, mi) => `
+                  <div class="spm-mistake-card">
+                    <div class="spm-mistake-title"><span class="spm-mistake-idx">!${mi + 1}</span> <strong>${escapeHtml(mk.title)}</strong></div>
+                    <div class="spm-mistake-row is-wrong">
+                      <span class="spm-m-tag wrong">❌ ${biPair("ELAKKAN", "AVOID", true)}</span>
+                      <div>${formatBiRich(mk.wrong)}</div>
+                    </div>
+                    <div class="spm-mistake-row is-right">
+                      <span class="spm-m-tag right">✅ ${biPair("TULIS BEGINI", "WRITE THIS", true)}</span>
+                      <div>${formatBiRich(mk.right)}</div>
+                    </div>
+                  </div>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
+        </div>
+      </details>
+    `;
+  }
+
   function renderNotesTab(container, notes) {
     if (!notes.length) {
       container.innerHTML = renderEmpty("Tiada nota bagi bab ini§§No notes for this chapter", "Guru boleh menambah nota baharu melalui Mod Guru.§§Teachers can add new notes via Teacher Mode.");
       return;
     }
     const readCount = notes.filter((n) => state.notesRead[n.id]).length;
+    const spmGuideHtml = renderChapterSpmGuide(state.selectedChapterId);
+    const hasSpmGuide = !!spmGuideHtml;
     const indexHtml = `
       <div class="card note-toc-card stack-sm no-print">
         <div class="card-header" style="margin-bottom:0">
@@ -1777,6 +2019,7 @@
           </div>
           <div class="btn-row">
             <span class="hero-pill pill-lime">✓ Dibaca ${biEn("Read")}: ${readCount} / ${notes.length}</span>
+            ${hasSpmGuide ? `<button id="jumpSpmGuideBtn" class="btn btn-brand btn-sm" type="button">🎯 ${biPair("Cara Jawab SPM", "How to Answer SPM", true)}</button>` : ""}
             <button id="toggleAllNotesBtn" class="btn btn-light btn-sm" type="button" data-expanded="false">📂 Buka Semua ${biEn("Expand All")}</button>
             <button id="printNotesBtn" class="btn btn-light btn-sm" type="button">🖨 Cetak / PDF ${biEn("Print")}</button>
           </div>
@@ -1796,6 +2039,15 @@
               `;
             })
             .join("")}
+          ${hasSpmGuide ? `
+            <button type="button" id="tocJumpSpmGuideBtn" class="note-toc-item spm-guide-toc">
+              <span class="toc-num">🎯</span>
+              <span class="toc-text">
+                <small>${biPair("Skema LPM • [1m]", "LPM Scheme • [1m]", true)}</small>
+                <strong>${biPair("Cara Jawab SPM (Template, Contoh & Kesilapan Lazim)", "How to Answer SPM (Templates, Models & Common Mistakes)")}</strong>
+              </span>
+            </button>
+          ` : ""}
         </div>
       </div>
     `;
@@ -1810,7 +2062,7 @@
               ? `
                 <details class="note-subacc obj-acc">
                   <summary>
-                    <span>🎯 Objektif Pembelajaran (${n.objectives.length}) ${biEn("Learning Objectives")}</span>
+                    <span>🎯 ${biPair(`Objektif Pembelajaran (${n.objectives.length})`, `Learning Objectives (${n.objectives.length})`, true)}</span>
                     <span class="subacc-hint">Klik untuk lihat ${biEn("Click to view")}</span>
                   </summary>
                   <div class="obj-box obj-inner">
@@ -1830,6 +2082,8 @@
           const workedHtml = renderFormattedWorkedBox(n.workedExample);
           const nextNote = notes[idx + 1];
           const nextShortBm = nextNote ? (BI ? BI.bmOnly(nextNote.subtopic) : nextNote.subtopic).slice(0, 34) : "";
+          const nextShortEnRaw = nextNote ? (BI ? BI.enOnly(nextNote.subtopic) : "") : "";
+          const nextShortEn = (nextShortEnRaw || nextShortBm).slice(0, 34);
 
           return `
             <details id="note-card-${n.id}" class="card note-card ${isRead ? "note-card-done" : ""}" ${isOpenByDefault ? "open" : ""}>
@@ -1861,14 +2115,15 @@
                 ${n.spmTip ? `<div class="tip-box"><span class="box-kicker tip-kicker">🎯 Fokus Skema &amp; Tip Skor A+ SPM ${biEn("Marking Scheme Focus & SPM A+ Tip")}</span><p>${escapeHtml(n.spmTip)}</p></div>` : ""}
                 <div class="note-card-footer no-print">
                   <button type="button" data-mark-next="${n.id}" ${nextNote ? `data-next-id="${nextNote.id}"` : ""} class="btn ${isRead ? "btn-light" : "btn-lime"} btn-sm note-done-next-btn">
-                    ${nextNote ? (isRead ? `Seterusnya ${biEn("Next")}: ${escapeRaw(nextShortBm)}${nextShortBm.length >= 34 ? "…" : ""} →` : `✓ Selesai &amp; Buka Topik Seterusnya ${biEn("Done & Next Topic")} →`) : (isRead ? `✓ Topik Terakhir Selesai ${biEn("Final Topic Completed")}` : `✓ Tandakan Selesai Dibaca ${biEn("Mark as Read")}`)}
+                    ${nextNote ? (isRead ? `${biPair(`Seterusnya: ${nextShortBm}${nextShortBm.length >= 34 ? "…" : ""}`, `Next: ${nextShortEn}${nextShortEn.length >= 34 ? "…" : ""}`, true)} →` : `✓ Selesai &amp; Buka Topik Seterusnya ${biEn("Done & Next Topic")} →`) : (isRead ? `✓ Topik Terakhir Selesai ${biEn("Final Topic Completed")}` : `✓ Tandakan Selesai Dibaca ${biEn("Mark as Read")}`)}
                   </button>
                 </div>
               </div>
             </details>
           `;
         })
-        .join("");
+        .join("") +
+      spmGuideHtml;
 
     const openAndFocusNote = (noteId) => {
       const target = container.querySelector(`#note-card-${noteId}`);
@@ -1876,6 +2131,33 @@
       target.open = true;
       target.scrollIntoView({ behavior: "smooth", block: "start" });
     };
+
+    const openSpmGuide = () => {
+      const guideEl = container.querySelector("#spm-guide-card");
+      if (!guideEl) return;
+      guideEl.open = true;
+      guideEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+    const jumpGuideBtn = container.querySelector("#jumpSpmGuideBtn");
+    const tocGuideBtn = container.querySelector("#tocJumpSpmGuideBtn");
+    if (jumpGuideBtn) jumpGuideBtn.addEventListener("click", openSpmGuide);
+    if (tocGuideBtn) tocGuideBtn.addEventListener("click", openSpmGuide);
+
+    container.querySelectorAll(".spm-guide-tab").forEach((tabBtn) => {
+      tabBtn.addEventListener("click", () => {
+        const key = tabBtn.dataset.sgTab;
+        const card = tabBtn.closest("#spm-guide-card");
+        if (!card) return;
+        card.querySelectorAll(".spm-guide-tab").forEach((b) => {
+          const act = b.dataset.sgTab === key;
+          b.classList.toggle("active", act);
+          b.setAttribute("aria-selected", act ? "true" : "false");
+        });
+        card.querySelectorAll(".spm-guide-panel").forEach((p) => {
+          p.classList.toggle("active", p.dataset.sgPanel === key);
+        });
+      });
+    });
 
     container.querySelectorAll("[data-jump-note]").forEach((btn) => {
       btn.addEventListener("click", () => openAndFocusNote(btn.dataset.jumpNote));
@@ -2520,14 +2802,17 @@
     }
 
     const cqCount = quests.filter((q) => q.source === "ChemQuest 2025").length;
-    const baseCount = quests.length - cqCount;
+    const mipCount = quests.filter((q) => q.source === "MIP 2025 JPNT").length;
+    const baseCount = quests.length - cqCount - mipCount;
 
     if (state.activeQuizSourceFilter === "CQ25" && !cqCount) state.activeQuizSourceFilter = "ALL";
+    if (state.activeQuizSourceFilter === "MIP25" && !mipCount) state.activeQuizSourceFilter = "ALL";
     if (state.activeQuizSourceFilter === "BASE" && !baseCount) state.activeQuizSourceFilter = "ALL";
 
     const sourceFiltered = quests.filter((q) => {
       if (state.activeQuizSourceFilter === "CQ25") return q.source === "ChemQuest 2025";
-      if (state.activeQuizSourceFilter === "BASE") return q.source !== "ChemQuest 2025";
+      if (state.activeQuizSourceFilter === "MIP25") return q.source === "MIP 2025 JPNT";
+      if (state.activeQuizSourceFilter === "BASE") return q.source !== "ChemQuest 2025" && q.source !== "MIP 2025 JPNT";
       return true;
     });
 
@@ -2560,14 +2845,16 @@
     const startIdx = pageSize === 9999 ? 0 : (state.quizPage - 1) * pageSize;
     const pagedQuests = pageSize === 9999 ? visibleQuests : visibleQuests.slice(startIdx, startIdx + pageSize);
 
+    const activeSourceKinds = [cqCount, mipCount, baseCount].filter((c) => c > 0).length;
     const sourceBarHtml =
-      cqCount > 0 && baseCount > 0
+      activeSourceKinds >= 2
         ? `
           <div class="cq-filter-controls">
             <div class="subtab-bar">
               <button type="button" data-q-src="ALL" class="subtab-btn ${state.activeQuizSourceFilter === "ALL" ? "active" : ""}">Semua Soalan ${biEn("All")} (${quests.length})</button>
-              <button type="button" data-q-src="CQ25" class="subtab-btn ${state.activeQuizSourceFilter === "CQ25" ? "active" : ""}">🧪 ChemQuest 2025 (${cqCount})</button>
-              <button type="button" data-q-src="BASE" class="subtab-btn ${state.activeQuizSourceFilter === "BASE" ? "active" : ""}">📘 Kuiz Asas KSSM ${biEn("Core Quiz")} (${baseCount})</button>
+              ${cqCount > 0 ? `<button type="button" data-q-src="CQ25" class="subtab-btn ${state.activeQuizSourceFilter === "CQ25" ? "active" : ""}">🧪 ChemQuest 2025 (${cqCount})</button>` : ""}
+              ${mipCount > 0 ? `<button type="button" data-q-src="MIP25" class="subtab-btn ${state.activeQuizSourceFilter === "MIP25" ? "active" : ""}">📗 MIP 2025 JPNT (${mipCount})</button>` : ""}
+              ${baseCount > 0 ? `<button type="button" data-q-src="BASE" class="subtab-btn ${state.activeQuizSourceFilter === "BASE" ? "active" : ""}">📘 Kuiz Asas KSSM ${biEn("Core Quiz")} (${baseCount})</button>` : ""}
             </div>
             <div class="btn-row">
               <select id="quizStatusFilterSel" class="select-field" style="width:auto;padding:0.38rem 0.7rem;font-size:0.8rem;">
@@ -2593,7 +2880,7 @@
             ${slots
               .map((sl) => {
                 const cnt = sourceFiltered.filter((q) => q.slot === sl).length;
-                const shortLabel = sl.replace(/^ChemQuest 2025 •\s*/i, "");
+                const shortLabel = sl.split("§§").map((p) => p.replace(/^(ChemQuest 2025|MIP 2025) •\s*/i, "")).join("§§");
                 return `<button type="button" data-slot-filter="${escapeRaw(sl)}" class="slot-filter-btn ${state.activeQuizSlotFilter === sl ? "active" : ""}">${biInline(shortLabel)} (${cnt})</button>`;
               })
               .join("")}
@@ -2613,7 +2900,11 @@
       }
       return `
         <div class="cq-pager-bar">
-          <span class="muted-text" style="font-size:0.8rem;">Menunjukkan soalan <strong>${startIdx + 1}–${Math.min(startIdx + pagedQuests.length, visibleQuests.length)}</strong> daripada <strong>${visibleQuests.length}</strong> ${biEn(`Showing questions ${startIdx + 1}–${Math.min(startIdx + pagedQuests.length, visibleQuests.length)} of ${visibleQuests.length}`)}</span>
+          <span class="muted-text" style="font-size:0.8rem;">${biPairHtml(
+            `Menunjukkan soalan <strong>${startIdx + 1}–${Math.min(startIdx + pagedQuests.length, visibleQuests.length)}</strong> daripada <strong>${visibleQuests.length}</strong>`,
+            `Showing questions <strong>${startIdx + 1}–${Math.min(startIdx + pagedQuests.length, visibleQuests.length)}</strong> of <strong>${visibleQuests.length}</strong>`,
+            true
+          )}</span>
           <div class="cq-pager-btns">
             <button type="button" class="cq-page-btn" data-qpage="${state.quizPage - 1}" ${state.quizPage <= 1 ? "disabled" : ""}>&larr; Sebelum ${biEn("Prev")}</button>
             ${pageNums
@@ -2671,13 +2962,15 @@
             const picked = state.quizAnswers[q.id];
             const isAns = picked !== undefined;
             const isCq = q.source === "ChemQuest 2025";
-            const slotLabel = q.slot ? q.slot.replace(/^ChemQuest 2025 •\s*/i, "") : "";
+            const isMip = q.source === "MIP 2025 JPNT";
+            const slotLabel = q.slot ? q.slot.split("§§").map((p) => p.replace(/^(ChemQuest 2025|MIP 2025) •\s*/i, "")).join("§§") : "";
             return `
               <article class="card stack-sm" data-qcard-id="${q.id}">
                 <div class="card-header" style="margin-bottom:0">
                   <div class="btn-row">
                     <span class="sp-chip">SOALAN ${qNum} ${biEn(`Q${qNum}`)}</span>
                     ${isCq ? `<span class="cq-source-badge">ChemQuest 2025</span>` : ""}
+                    ${isMip ? `<span class="cq-source-badge mip-badge">MIP 2025 JPNT</span>` : ""}
                     ${q.paperRef ? `<span class="cq-ref-badge">${escapeRaw(q.paperRef)}</span>` : ""}
                     ${slotLabel ? `<span class="hero-pill pill-amber">${biInline(slotLabel)}</span>` : ""}
                   </div>
@@ -2861,7 +3154,7 @@
           const pbdPill = container.querySelector("#quizPbdPill");
           if (pbdPill) {
             pbdPill.className = `tp-pill ${newPbd.badgeClass}`;
-            pbdPill.title = biAttr(newPbd.shortLabel);
+            pbdPill.title = biPlain(newPbd.shortLabel);
             pbdPill.innerHTML = `${biPair("Anggaran PBD", "Est. PBD", true)}: ${newPbd.band} &bull; ${biInline(newPbd.shortLabel)}`;
           }
           const intSlot = container.querySelector("#quizPbdInterventionSlot");
@@ -2919,11 +3212,14 @@
     const chQuests = state.questions.filter((q) => q.chapterId === chapterId).slice(0, 6);
     const w = window.open("", "_blank", "width=900,height=720");
     if (!w) { showToast("Benarkan tetingkap pop-up untuk mencetak lembaran ulang kaji.§§Allow pop-ups to print the revision sheet.", "error"); return; }
-    w.document.write(`<!DOCTYPE html><html lang="ms"><head><meta charset="UTF-8"><title>Modul Ulang Kaji / Revision Module — ${biAttr(ch.title)}</title>
+    const activeLangMode = state.settings.langMode || "bm";
+    w.document.write(`<!DOCTYPE html><html lang="${activeLangMode === "en" ? "en" : "ms"}" data-lang="${activeLangMode}"><head><meta charset="UTF-8"><title>Modul Ulang Kaji / Revision Module — ${biAttr(ch.title)}</title>
       <style>body{font-family:Segoe UI,Arial,sans-serif;max-width:820px;margin:24px auto;padding:0 16px;color:#111;line-height:1.5}
       h1{border-bottom:3px solid #1e3a8a;padding-bottom:8px}h2{background:#eef2ff;padding:6px 10px;border-left:4px solid #1e3a8a;margin-top:20px}
       .box{border:1px solid #cbd5e1;border-radius:6px;padding:10px 12px;margin:10px 0}.eq{font-family:Consolas,monospace;background:#f8fafc;padding:6px 8px;border-radius:4px;margin:6px 0}
       .bi-en,.bi-en-block{display:block;font-style:italic;color:#475569;font-size:0.9em;margin-top:2px}.bi-en-inline{font-style:italic;color:#475569;font-size:0.9em}.bi-row{display:block;margin-bottom:4px}
+      html[data-lang="bm"] .bi-en,html[data-lang="bm"] .bi-en-block,html[data-lang="bm"] .bi-en-inline,html[data-lang="bm"] .bi-sep{display:none!important}
+      html[data-lang="en"] .bi-bm,html[data-lang="en"] .bi-bm-block,html[data-lang="en"] .bi-bm-inline,html[data-lang="en"] .bi-sep{display:none!important}
       @media print{.noprint{display:none}}</style></head><body>
       <div class="noprint" style="margin-bottom:14px;"><button onclick="window.print()" style="padding:8px 16px;font-weight:700;cursor:pointer;">🖨 Cetak / Simpan sebagai PDF (Print / Save as PDF)</button></div>
       <h1>Modul Ulang Kaji Kimia KSSM: Tingkatan ${ch.form} Bab ${escapeRaw(ch.code)} — ${escapeHtml(ch.title)}</h1>
@@ -2940,11 +3236,18 @@
   }
 
   function renderDownloadModulesTab(container, mods) {
-    if (!mods.length) {
+    const smkmHostId = "smkmModulHost";
+    const activeChId = state.selectedChapterId;
+    const hasSmkm = !!(
+      window.MODUL_SMKM_UI &&
+      ((window.MODUL_SMKM_UI.hasChapter && window.MODUL_SMKM_UI.hasChapter(activeChId)) ||
+        (window.MODUL_SMKM_DATA && window.MODUL_SMKM_DATA[activeChId]))
+    );
+    if (!mods.length && !hasSmkm) {
       container.innerHTML = renderEmpty("Tiada modul bagi bab ini§§No modules for this chapter", "Guru boleh menambah pautan modul melalui Mod Guru.§§Teachers can add module links via Teacher Mode.");
       return;
     }
-    container.innerHTML = mods
+    const legacyHtml = mods
       .map(
         (m) => `
         <div class="card" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;">
@@ -2966,6 +3269,11 @@
       )
       .join("");
 
+    container.innerHTML = (hasSmkm ? `<div id="${smkmHostId}"></div>` : "") + legacyHtml;
+    if (hasSmkm) {
+      window.MODUL_SMKM_UI.renderInto(container.querySelector(`#${smkmHostId}`), activeChId);
+    }
+
     container.querySelectorAll(".print-mod-sheet-btn").forEach((b) => {
       b.addEventListener("click", () => openPrintableModuleSheet(b.dataset.printModCh));
     });
@@ -2974,19 +3282,103 @@
   /* ========================================================================
      TAB 6: HUB SOALAN TAHUN LEPAS & PERCUBAAN SPM (K1 + K2 + MUAT TURUN)
      ======================================================================== */
+  function renderSpmK1OptionsHtml(q, picked, reveal, isExam, locked) {
+    if (Array.isArray(q.optionSvgs) && q.optionSvgs.length) {
+      return `
+        <div class="cq-opt-visual-grid">
+          ${q.optionSvgs
+            .map((svgMarkup, oi) => {
+              let cls = "opt-btn cq-opt-visual";
+              if (reveal) {
+                if (oi === q.answer) cls += " correct";
+                else if (oi === picked) cls += " wrong";
+              } else if (isExam && oi === picked) {
+                cls += " exam-picked";
+              }
+              const cap = Array.isArray(q.options) && q.options[oi] ? q.options[oi] : "";
+              const showCap = cap && !/^Rajah\s+[A-D](\s*§§.*)?$/i.test(cap.trim());
+              return `
+                <button data-sk1="${q.id}" data-oi="${oi}" class="${cls} spm-k1-opt" type="button" ${locked ? "disabled" : ""}>
+                  <div class="cq-opt-visual-head">
+                    <span class="opt-key">${String.fromCharCode(65 + oi)}</span>
+                    ${showCap ? `<span>${escapeHtml(cap)}</span>` : `<span class="muted-text" style="font-size:0.78rem;">Pilihan ${String.fromCharCode(65 + oi)} ${biEn(`Option ${String.fromCharCode(65 + oi)}`)}</span>`}
+                  </div>
+                  <div class="cq-opt-svg-frame">${prepareQuizSvg(svgMarkup, true)}</div>
+                </button>
+              `;
+            })
+            .join("")}
+        </div>
+      `;
+    }
+
+    if (Array.isArray(q.optionTableHeaders) && Array.isArray(q.optionTableRows) && q.optionTableRows.length) {
+      return `
+        <div class="cq-opt-table-wrap">
+          <table class="cq-opt-table">
+            <thead>
+              <tr>
+                <th style="width:44px;">Pilihan<span class="bi-en">Option</span></th>
+                ${q.optionTableHeaders.map((h) => `<th>${escapeHtml(h)}</th>`).join("")}
+              </tr>
+            </thead>
+            <tbody>
+              ${q.optionTableRows
+                .map((row, oi) => {
+                  let cls = "cq-opt-row";
+                  if (reveal) {
+                    if (oi === q.answer) cls += " correct";
+                    else if (oi === picked) cls += " wrong";
+                  } else if (isExam && oi === picked) {
+                    cls += " exam-picked";
+                  }
+                  return `
+                    <tr data-sk1="${q.id}" data-oi="${oi}" data-locked="${locked ? "1" : "0"}" class="${cls} spm-k1-opt" role="button" tabindex="0">
+                      <td class="cq-key-cell"><span class="opt-key">${String.fromCharCode(65 + oi)}</span></td>
+                      ${row.map((cell) => `<td>${escapeHtml(cell)}</td>`).join("")}
+                    </tr>
+                  `;
+                })
+                .join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    return `
+      <div class="option-grid">
+        ${q.options
+          .map((opt, oi) => {
+            let cls = "opt-btn";
+            if (reveal) {
+              if (oi === q.answer) cls += " correct";
+              else if (oi === picked) cls += " wrong";
+            } else if (isExam && oi === picked) {
+              cls += " exam-picked";
+            }
+            return `<button data-sk1="${q.id}" data-oi="${oi}" class="${cls} spm-k1-opt" type="button" ${locked ? "disabled" : ""}><span class="opt-key">${String.fromCharCode(65 + oi)}</span><span>${escapeHtml(opt)}</span></button>`;
+          })
+          .join("")}
+      </div>
+    `;
+  }
+
   function renderSpmHubTab(container) {
     const sub = state.activeSpmSubTab;
+    const mipAnalysis = window.MIP2025_ANALYSIS || null;
     const headerHtml = `
       <div class="card stack-sm">
         <div class="card-header" style="margin-bottom:0">
           <div>
-            <span class="hero-pill pill-pink">BANK SOALAN PEPERIKSAAN SEBENAR &amp; KLON ${biEn("PAST & CLONE EXAM BANK")}</span>
-            <h3 style="margin-top:0.4rem;">Soalan Tahun Lepas &amp; Percubaan SPM Kimia<span class="bi-en">SPM Chemistry Past-Year &amp; Trial Questions</span></h3>
+            <span class="hero-pill pill-pink">BANK SOALAN PEPERIKSAAN SEBENAR, KLON &amp; MIP 2025 ${biEn("PAST, CLONE & MIP 2025 EXAM BANK")}</span>
+            <h3 style="margin-top:0.4rem;">Soalan Tahun Lepas, MIP 2025 &amp; Percubaan SPM Kimia<span class="bi-en">SPM Chemistry Past-Year, MIP 2025 &amp; Trial Questions</span></h3>
           </div>
           <div class="subtab-bar">
             <button data-spm-sub="kertas1" class="subtab-btn ${sub === "kertas1" ? "active" : ""}" type="button">${biSub(`Kertas 1: Objektif (${SPM_BANK.kertas1.length})`, "Paper 1: Objective")}</button>
             <button data-spm-sub="kertas2" class="subtab-btn ${sub === "kertas2" ? "active" : ""}" type="button">${biSub(`Kertas 2: Struktur & Esei (${SPM_BANK.kertas2.length})`, "Paper 2: Structured & Essay")}</button>
             <button data-spm-sub="kertas3" class="subtab-btn ${sub === "kertas3" ? "active" : ""}" type="button">${biSub(`Kertas 3: Amali 4541/3 (${SPM_BANK.kertas3.length})`, "Paper 3: Practical")}</button>
+            ${mipAnalysis ? `<button data-spm-sub="mipAnalysis" class="subtab-btn ${sub === "mipAnalysis" ? "active" : ""}" type="button">${biSub(`📊 Analisis MIP 2025 (${MIP_OBJ_BANK.length + MIP_SUBJ_BANK.length})`, "📊 MIP 2025 Analysis")}</button>` : ""}
             <button data-spm-sub="papers" class="subtab-btn ${sub === "papers" ? "active" : ""}" type="button">${biSub(`Set Percubaan Negeri (${state.spmPapers.length})`, "State Trial Papers")}</button>
           </div>
         </div>
@@ -2998,7 +3390,7 @@
     if (sub === "kertas1") {
       const isExam = !!state.spmK1ExamMode;
       const filtered = isExam
-        ? SPM_BANK.kertas1
+        ? SPM_BANK.kertas1.filter((q) => q.source !== "MIP 2025 JPNT").slice(0, 40)
         : SPM_BANK.kertas1.filter((q) => {
             const okY = state.spmK1FilterYear === "all" || q.year === state.spmK1FilterYear;
             const okF = state.spmK1FilterForm === "all" || String(q.form) === state.spmK1FilterForm;
@@ -3045,7 +3437,8 @@
                 ? `<span class="hero-pill pill-pink">MOD DEWAN PEPERIKSAAN 4541/1 ${biEn("EXAM HALL MODE")}</span><span id="spmK1ExamCount" class="sp-chip soft">Dijawab ${biEn("Answered")}: ${ans} / ${filtered.length}</span>`
                 : `
                   <select id="spmK1Year" class="select-field" style="width:auto;">
-                    <option value="all">Semua Tahun / All Years</option>
+                    <option value="all">Semua Tahun &amp; MIP / All Years (${SPM_BANK.kertas1.length})</option>
+                    <option value="MIP 2025" ${state.spmK1FilterYear === "MIP 2025" ? "selected" : ""}>📗 MIP 2025 JPNT (${MIP_K1_ITEMS.length} Soalan + Grafik)</option>
                     <option value="2024" ${state.spmK1FilterYear === "2024" ? "selected" : ""}>SPM 2024 (Klon / Clone)</option>
                     <option value="2023" ${state.spmK1FilterYear === "2023" ? "selected" : ""}>SPM 2023</option>
                     <option value="2022" ${state.spmK1FilterYear === "2022" ? "selected" : ""}>SPM 2022</option>
@@ -3071,30 +3464,21 @@
             const picked = activePicks[q.id];
             const isAns = picked !== undefined;
             const reveal = !isExam ? isAns : state.spmK1ExamSubmitted;
+            const locked = (!isExam && isAns) || (isExam && state.spmK1ExamSubmitted);
+            const isMip = q.source === "MIP 2025 JPNT";
             return `
               <article class="card stack-sm" data-spm-k1-card="${q.id}">
                 <div class="btn-row">
                   <span class="sp-chip">SOALAN ${i + 1} ${biEn(`Q${i + 1}`)}</span>
-                  <span class="hero-pill pill-amber">SPM ${q.year}</span>
+                  ${isMip ? `<span class="cq-source-badge mip-badge">MIP 2025 JPNT</span>` : `<span class="hero-pill pill-amber">SPM ${escapeRaw(q.year)}</span>`}
                   <span class="sp-chip soft">T${q.form} &bull; ${biInline(q.topic)}</span>
                 </div>
-                <p style="font-weight:700;">${escapeHtml(q.prompt)}</p>
+                <p class="cq-q-text" style="font-weight:700;">${escapeHtml(q.prompt)}</p>
                 ${q.stem ? `<div class="eq-box" style="white-space:pre-line;font-size:0.82rem;">${escapeHtml(q.stem)}</div>` : ""}
-                <div class="option-grid">
-                  ${q.options
-                    .map((opt, oi) => {
-                      let cls = "opt-btn";
-                      if (reveal) {
-                        if (oi === q.answer) cls += " correct";
-                        else if (oi === picked) cls += " wrong";
-                      } else if (isExam && oi === picked) {
-                        cls += " exam-picked";
-                      }
-                      const disabledAttr = (!isExam && isAns) || (isExam && state.spmK1ExamSubmitted) ? "disabled" : "";
-                      return `<button data-sk1="${q.id}" data-oi="${oi}" class="${cls} spm-k1-opt" type="button" ${disabledAttr}><span class="opt-key">${String.fromCharCode(65 + oi)}</span><span>${escapeHtml(opt)}</span></button>`;
-                    })
-                    .join("")}
-                </div>
+                ${q.svg ? `<div class="cq-diagram-box">${prepareQuizSvg(q.svg, false)}</div>` : ""}
+                ${q.table ? renderQuizTableHtml(q.table) : ""}
+                ${q.questionAfter ? `<p class="cq-q-after">${escapeHtml(q.questionAfter)}</p>` : ""}
+                ${renderSpmK1OptionsHtml(q, picked, reveal, isExam, locked)}
                 ${reveal ? `<div class="def-box"><strong>Langkah Kerja &amp; Penjelasan ${biEn("Working & Explanation")}:</strong> ${escapeHtml(q.explanation)}</div>` : ""}
               </article>
             `;
@@ -3102,39 +3486,85 @@
           .join("")}
       `;
     } else if (sub === "kertas2") {
-      const filtered = SPM_BANK.kertas2.filter((q) => state.spmK2FilterSection === "all" || q.section === state.spmK2FilterSection);
-      let totalM = 0, earnedM = 0;
-      SPM_BANK.kertas2.forEach((q) =>
-        q.parts.forEach((p) => {
-          totalM += p.marks;
-          p.points.forEach((_, pi) => { if (state.spmK2Checks[`${p.id}-${pi}`]) earnedM++; });
-        })
-      );
+      const k2Chapters = [...new Set(SPM_BANK.kertas2.map((q) => q.chapterId).filter(Boolean))];
+      const filtered = SPM_BANK.kertas2.filter((q) => {
+        const okS = state.spmK2FilterSection === "all" || q.section === state.spmK2FilterSection;
+        const okSrc =
+          state.spmK2FilterSource === "all" ||
+          (state.spmK2FilterSource === "MIP" ? q.source === "MIP 2025 JPNT" : q.source !== "MIP 2025 JPNT");
+        const okF = state.spmK2FilterForm === "all" || String(q.form) === state.spmK2FilterForm;
+        const okCh = state.spmK2FilterChapter === "all" || q.chapterId === state.spmK2FilterChapter;
+        return okS && okSrc && okF && okCh;
+      });
+      const calcK2Marks = () => {
+        let tot = 0, ear = 0;
+        SPM_BANK.kertas2.forEach((q) =>
+          q.parts.forEach((p) => {
+            tot += p.marks;
+            p.points.forEach((pt, pi) => {
+              if (state.spmK2Checks[`${p.id}-${pi}`]) {
+                const mm = String(pt || "").match(/\((\d+)m\)/);
+                ear += mm ? +mm[1] : 1;
+              }
+            });
+          })
+        );
+        return { tot, ear };
+      };
+      const { tot: totalM, ear: earnedM } = calcK2Marks();
 
       bodyHtml = `
         <div class="quiz-toolbar">
-          <select id="spmK2Sec" class="select-field" style="width:auto;">
-            <option value="all">Semua Bahagian / All Sections (A, B &amp; C)</option>
-            <option value="A" ${state.spmK2FilterSection === "A" ? "selected" : ""}>Bahagian A (Struktur / Structured)</option>
-            <option value="B" ${state.spmK2FilterSection === "B" ? "selected" : ""}>Bahagian B (Esei Respons Terhad / Limited Response Essay)</option>
-            <option value="C" ${state.spmK2FilterSection === "C" ? "selected" : ""}>Bahagian C (Esei Eksperimen / Experimental Essay)</option>
-          </select>
-          <span class="hero-pill pill-lime">Markah Semak Kendiri ${biEn("Self-Check Marks")}: ${earnedM} / ${totalM}</span>
+          <div class="btn-row">
+            <select id="spmK2Src" class="select-field" style="width:auto;">
+              <option value="all" ${state.spmK2FilterSource === "all" ? "selected" : ""}>Semua Sumber / All (${SPM_BANK.kertas2.length})</option>
+              <option value="MIP" ${state.spmK2FilterSource === "MIP" ? "selected" : ""}>📗 MIP 2025 JPNT (${MIP_SUBJ_BANK.length})</option>
+              <option value="SPM" ${state.spmK2FilterSource === "SPM" ? "selected" : ""}>📄 Kertas 2 SPM Asal (${SPM_BANK.kertas2.length - MIP_SUBJ_BANK.length})</option>
+            </select>
+            <select id="spmK2Form" class="select-field" style="width:auto;">
+              <option value="all" ${state.spmK2FilterForm === "all" ? "selected" : ""}>T4 &amp; T5</option>
+              <option value="4" ${state.spmK2FilterForm === "4" ? "selected" : ""}>Tingkatan 4</option>
+              <option value="5" ${state.spmK2FilterForm === "5" ? "selected" : ""}>Tingkatan 5</option>
+            </select>
+            <select id="spmK2Sec" class="select-field" style="width:auto;">
+              <option value="all">Semua Bahagian / All Sections</option>
+              <option value="A" ${state.spmK2FilterSection === "A" ? "selected" : ""}>Bahagian A (Struktur)</option>
+              <option value="B" ${state.spmK2FilterSection === "B" ? "selected" : ""}>Bahagian B (Esei Terhad)</option>
+              <option value="C" ${state.spmK2FilterSection === "C" ? "selected" : ""}>Bahagian C (Esei Eksperimen)</option>
+            </select>
+            <select id="spmK2Ch" class="select-field" style="width:auto;">
+              <option value="all" ${state.spmK2FilterChapter === "all" ? "selected" : ""}>Semua Bab / All Chapters</option>
+              ${k2Chapters
+                .map((cid) => {
+                  const chObj = CHAPTERS.find((c) => c.id === cid);
+                  const lbl = chObj ? `${cid} • ${biPlain(chObj.title)}` : cid;
+                  return `<option value="${escapeRaw(cid)}" ${state.spmK2FilterChapter === cid ? "selected" : ""}>${escapeRaw(lbl)}</option>`;
+                })
+                .join("")}
+            </select>
+          </div>
+          <div class="btn-row">
+            <span class="sp-chip soft">Dipapar ${biEn("Shown")}: ${filtered.length}</span>
+            <span id="spmK2ScorePill" class="hero-pill pill-lime">Markah Semak Kendiri ${biEn("Self-Check Marks")}: ${earnedM} / ${totalM}</span>
+          </div>
         </div>
         ${filtered
           .map((q, idx) => {
             const sumM = q.parts.reduce((a, p) => a + p.marks, 0);
+            const isMip = q.source === "MIP 2025 JPNT";
             return `
               <article class="card stack-sm">
                 <div class="card-header" style="margin-bottom:0">
                   <div class="btn-row">
                     <span class="sp-chip">BAHAGIAN ${q.section} ${biEn(`SECTION ${q.section}`)}</span>
-                    <span class="hero-pill pill-pink">${escapeRaw(q.year)}</span>
+                    ${isMip ? `<span class="cq-source-badge mip-badge">${escapeRaw(q.year)}</span>` : `<span class="hero-pill pill-pink">${escapeRaw(q.year)}</span>`}
                     <span class="sp-chip soft">T${q.form} &bull; ${biInline(q.topic)}</span>
                   </div>
                   <span class="hero-pill pill-amber">${sumM} markah ${biEn("marks")}</span>
                 </div>
                 <p style="font-weight:700;">${idx + 1}. ${escapeHtml(q.intro)}</p>
+                ${q.svg ? `<div class="cq-diagram-box">${prepareQuizSvg(q.svg, false)}</div>` : ""}
+                ${q.table ? renderQuizTableHtml(q.table) : ""}
                 ${q.parts
                   .map(
                     (part) => `
@@ -3143,12 +3573,15 @@
                         <strong>${escapeHtml(part.label)}</strong>
                         <span class="sp-chip soft">[${part.marks}m]</span>
                       </div>
+                      ${part.svg ? `<div class="cq-diagram-box">${prepareQuizSvg(part.svg, false)}</div>` : ""}
+                      ${part.table ? renderQuizTableHtml(part.table) : ""}
                       <textarea class="textarea-field" placeholder="Taip draf jawapan, persamaan kimia atau pengiraan anda di sini... / Type your draft answer, chemical equation or calculation here..."></textarea>
                       <div>
                         <button type="button" class="btn btn-brand btn-sm toggle-k2-btn" data-target="sch-${part.id}">Tunjuk Skema Jawapan Rasmi ${biEn("Show Official Marking Scheme")}</button>
                       </div>
                       <div id="sch-${part.id}" class="k2-scheme hidden">
                         <strong>Skema Pemarkahan (Tandakan poin yang betul) ${biEn("Marking Scheme (Tick correct points)")}:</strong>
+                        ${part.schemeSvg ? `<div class="k2-scheme-svg-box"><strong>📐 Rajah / Graf Skema Rasmi ${biEn("Official Scheme Diagram / Graph")}</strong><div class="cq-diagram-box">${prepareQuizSvg(part.schemeSvg, false)}</div></div>` : ""}
                         ${part.points
                           .map((pt, pi) => {
                             const key = `${part.id}-${pi}`;
@@ -3164,16 +3597,25 @@
               </article>
             `;
           })
-          .join("")}
+          .join("") || renderEmpty("Tiada soalan Kertas 2 sepadan§§No matching Paper 2 questions", "Cuba ubah penapis sumber, tingkatan, bahagian atau bab di atas.§§Try changing the source, form, section or chapter filter above.")}
       `;
     } else if (sub === "kertas3") {
-      let totalK3 = 0, earnedK3 = 0;
-      SPM_BANK.kertas3.forEach((q) =>
-        q.parts.forEach((p) => {
-          totalK3 += p.marks;
-          p.points.forEach((_, pi) => { if (state.spmK3Checks[`${p.id}-${pi}`]) earnedK3++; });
-        })
-      );
+      const calcK3Marks = () => {
+        let tot = 0, ear = 0;
+        SPM_BANK.kertas3.forEach((q) =>
+          q.parts.forEach((p) => {
+            tot += p.marks;
+            p.points.forEach((pt, pi) => {
+              if (state.spmK3Checks[`${p.id}-${pi}`]) {
+                const mm = String(pt || "").match(/\((\d+)m\)/);
+                ear += mm ? +mm[1] : 1;
+              }
+            });
+          })
+        );
+        return { tot, ear };
+      };
+      const { tot: totalK3, ear: earnedK3 } = calcK3Marks();
 
       bodyHtml = `
         <div class="quiz-toolbar">
@@ -3181,7 +3623,7 @@
             <strong>Latih Tubi Ujian Amali Sains (Kimia 4541/3) ${biEn("Practical Science Test Drill")}:</strong>
             <span class="muted-text" style="margin-left:0.35rem;">Fokus DSO, tempat perpuluhan radas, pemboleh ubah &amp; langkah berjaga-jaga.<span class="bi-en">Focus on operational definitions, apparatus decimal places, variables &amp; precautions.</span></span>
           </div>
-          <span class="hero-pill pill-lime">Markah Kertas 3 ${biEn("Paper 3 Marks")}: ${earnedK3} / ${totalK3}</span>
+          <span id="spmK3ScorePill" class="hero-pill pill-lime">Markah Kertas 3 ${biEn("Paper 3 Marks")}: ${earnedK3} / ${totalK3}</span>
         </div>
         ${SPM_BANK.kertas3
           .map((q, idx) => {
@@ -3227,6 +3669,135 @@
             `;
           })
           .join("")}
+      `;
+    } else if (sub === "mipAnalysis" && mipAnalysis) {
+      const totalSubjMarks = MIP_SUBJ_BANK.reduce((acc, q) => acc + q.parts.reduce((a, p) => a + p.marks, 0), 0);
+      const totalSvgs =
+        MIP_OBJ_BANK.reduce((acc, q) => acc + (q.svg ? 1 : 0) + (Array.isArray(q.optionSvgs) ? q.optionSvgs.length : 0), 0) +
+        MIP_SUBJ_BANK.reduce((acc, q) => acc + (q.svg ? 1 : 0) + q.parts.reduce((a, p) => a + (p.svg ? 1 : 0) + (p.schemeSvg ? 1 : 0), 0), 0);
+
+      bodyHtml = `
+        <div class="card stack-sm">
+          <div class="card-header" style="margin-bottom:0">
+            <div>
+              <span class="cq-source-badge mip-badge">ANALISIS MODUL INTERVENSI PEMBELAJARAN (MIP) SPM 2025</span>
+              <h3 style="margin-top:0.35rem;">${escapeHtml(mipAnalysis.meta.title)}</h3>
+              <p class="muted-text" style="font-size:0.84rem;margin-top:0.2rem;">${escapeHtml(mipAnalysis.meta.publisher)} &bull; ${mipAnalysis.meta.totalPages} halaman (Soalan: m/s ${mipAnalysis.meta.questionPages}; Skema: m/s ${mipAnalysis.meta.schemePages})</p>
+            </div>
+            <div class="btn-row">
+              <button type="button" id="mipJumpK1All" class="btn btn-brand btn-sm">📝 Latih 140 Objektif MIP</button>
+              <button type="button" id="mipJumpK2All" class="btn btn-lime btn-sm">✍️ Latih 62 Subjektif MIP</button>
+            </div>
+          </div>
+
+          <div class="mip-kpi-grid">
+            <div class="mip-kpi-card">
+              <span class="mip-kpi-num">${MIP_OBJ_BANK.length}</span>
+              <span class="mip-kpi-lbl">Soalan Objektif ${biEn("Objective Items")}</span>
+              <span class="mip-kpi-sub">80 T4 + 60 T5 (Kertas 1 &amp; Tab Kuiz)</span>
+            </div>
+            <div class="mip-kpi-card">
+              <span class="mip-kpi-num">${MIP_SUBJ_BANK.length}</span>
+              <span class="mip-kpi-lbl">Soalan Subjektif ${biEn("Subjective Items")}</span>
+              <span class="mip-kpi-sub">35 T4 + 27 T5 (${totalSubjMarks} markah penuh)</span>
+            </div>
+            <div class="mip-kpi-card">
+              <span class="mip-kpi-num">${totalSvgs}</span>
+              <span class="mip-kpi-lbl">Grafik Vektor SVG ${biEn("Vector SVG Graphics")}</span>
+              <span class="mip-kpi-sub">Rajah soalan, pilihan visual &amp; rajah skema</span>
+            </div>
+            <div class="mip-kpi-card">
+              <span class="mip-kpi-num">${mipAnalysis.auditFixes.length}</span>
+              <span class="mip-kpi-lbl">Kelompok Ralat Diaudit ${biEn("Audited Error Groups")}</span>
+              <span class="mip-kpi-sub">100% disemak mengikut KSSM &amp; DLP</span>
+            </div>
+          </div>
+
+          <div class="mip-insight-grid">
+            ${mipAnalysis.spmInsights
+              .map(
+                (ins) => `
+              <div class="mip-insight-card">
+                <span class="hero-pill pill-amber">${escapeRaw(ins.tag)}</span>
+                <p>${escapeHtml(ins.text)}</p>
+              </div>
+            `
+              )
+              .join("")}
+          </div>
+        </div>
+
+        <div class="card stack-sm">
+          <h3>Taburan 13 Modul Mengikut Bab KSSM ${biEn("13-Module Distribution by KSSM Chapter")}</h3>
+          <div class="mip-table-scroll">
+            <table class="mip-analysis-table">
+              <thead>
+                <tr>
+                  <th>Modul</th>
+                  <th>Bab &amp; Tajuk / Chapter</th>
+                  <th>Objektif</th>
+                  <th>Subjektif</th>
+                  <th>Fokus Kemahiran &amp; Grafik / Focus &amp; Graphics</th>
+                  <th>Latihan Pantas / Practice</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${mipAnalysis.modules
+                  .map((m) => {
+                    const chMarks = MIP_SUBJ_BANK.filter((q) => q.chapterId === m.chapterId).reduce(
+                      (acc, q) => acc + q.parts.reduce((a, p) => a + p.marks, 0),
+                      0
+                    );
+                    return `
+                      <tr>
+                        <td><strong>M${m.moduleNo}</strong><br/><span class="sp-chip soft">T${m.form}</span></td>
+                        <td><strong>${escapeRaw(m.chapterId)}</strong><br/>${escapeHtml(m.title)}</td>
+                        <td><strong>${m.objCount}</strong></td>
+                        <td><strong>${m.subjCount}</strong><br/><span class="muted-text" style="font-size:0.74rem;">(${m.chapterId === "T4-B6" ? "Bab 6: " + chMarks + "m" : chMarks + "m"})</span></td>
+                        <td><div>${escapeHtml(m.focusSkills)}</div><div class="muted-text" style="font-size:0.74rem;margin-top:0.2rem;">📐 ${escapeHtml(m.graphicsNote)}</div></td>
+                        <td>
+                          <div class="btn-row" style="gap:0.35rem;">
+                            <button type="button" class="btn btn-brand btn-sm mip-go-obj" data-ch="${escapeRaw(m.chapterId)}">Kuiz Obj</button>
+                            <button type="button" class="btn btn-light btn-sm mip-go-subj" data-ch="${escapeRaw(m.chapterId)}">Kertas 2</button>
+                          </div>
+                        </td>
+                      </tr>
+                    `;
+                  })
+                  .join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card stack-sm">
+          <h3>Log Audit &amp; Pembetulan Ralat Kimia KSSM ${biEn("KSSM Chemistry Audit & Correction Log")}</h3>
+          <p class="muted-text" style="font-size:0.84rem;">Semua ralat kunci jawapan teranjak, pengiraan bahan pengehad, persamaan tidak seimbang dan istilah BI dalam PDF asal telah dibetulkan secara automatik dalam bank soalan portal ini.<span class="bi-en">All shifted keys, limiting-reactant calculations, unbalanced equations and EN terms in the original PDF have been corrected across this portal.</span></p>
+          <div class="mip-table-scroll">
+            <table class="mip-analysis-table">
+              <thead>
+                <tr>
+                  <th style="width:20%;">Lokasi / Location</th>
+                  <th style="width:40%;">Ralat Dalam PDF Asal / Original PDF Issue</th>
+                  <th style="width:40%;">Pembetulan KSSM / KSSM Correction</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${mipAnalysis.auditFixes
+                  .map(
+                    (f) => `
+                  <tr>
+                    <td><strong>${escapeRaw(f.loc)}</strong></td>
+                    <td>${escapeHtml(f.issue)}</td>
+                    <td><strong>✓</strong> ${escapeHtml(f.fix)}</td>
+                  </tr>
+                `
+                  )
+                  .join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>
       `;
     } else {
       const years = [...new Set(state.spmPapers.map((p) => String(p.year)))].sort((a, b) => b.localeCompare(a));
@@ -3307,6 +3878,22 @@
     });
 
     if (sub === "kertas1") {
+      const submitSpmK1Exam = (isTimeout) => {
+        clearInterval(spmTimerHandle);
+        spmTimerHandle = null;
+        state.spmK1ExamSubmitted = true;
+        Object.assign(state.spmK1Answers, state.spmK1ExamPicks);
+        persistStore();
+        renderSidebar();
+        if (isTimeout) {
+          showToast("Masa tamat! Kertas 1 telah disemak automatik.§§Time is up! Paper 1 has been automatically graded.");
+        }
+        if (state.mode === "student" && state.studentSubView === "chapter" && state.activeWsTab === "spm" && state.activeSpmSubTab === "kertas1") {
+          renderWorkspace();
+          if (!isTimeout) window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      };
+
       const startExamCountdown = () => {
         clearInterval(spmTimerHandle);
         spmTimerHandle = setInterval(() => {
@@ -3315,11 +3902,7 @@
             const t = document.getElementById("spmTimerTxt");
             if (t) t.textContent = `⏱ ${String(Math.floor(spmExamRemainSec / 60)).padStart(2, "0")}:${String(spmExamRemainSec % 60).padStart(2, "0")}`;
           } else {
-            clearInterval(spmTimerHandle);
-            spmTimerHandle = null;
-            state.spmK1ExamSubmitted = true;
-            showToast("Masa tamat! Kertas 1 telah disemak automatik.§§Time is up! Paper 1 has been automatically graded.");
-            renderWorkspace();
+            submitSpmK1Exam(true);
           }
         }, 1000);
       };
@@ -3338,13 +3921,7 @@
       });
 
       const subExamBtn = container.querySelector("#spmExamSubmitBtn");
-      if (subExamBtn) subExamBtn.addEventListener("click", () => {
-        clearInterval(spmTimerHandle); spmTimerHandle = null;
-        state.spmK1ExamSubmitted = true;
-        Object.assign(state.spmK1Answers, state.spmK1ExamPicks);
-        persistStore(); renderSidebar(); renderWorkspace();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      });
+      if (subExamBtn) subExamBtn.addEventListener("click", () => submitSpmK1Exam(false));
 
       const retryExamBtn = container.querySelector("#spmExamRetryBtn");
       if (retryExamBtn) retryExamBtn.addEventListener("click", () => {
@@ -3379,13 +3956,14 @@
         renderWorkspace();
       });
       container.querySelectorAll(".spm-k1-opt").forEach((btn) => {
-        btn.addEventListener("click", () => {
+        const handleSelect = () => {
+          if (btn.disabled || btn.dataset.locked === "1") return;
           const sk1Id = btn.dataset.sk1;
           const oi = +btn.dataset.oi;
           const cardEl = btn.closest("[data-spm-k1-card]");
           const isExamMode = !!state.spmK1ExamMode;
           const filteredList = isExamMode
-            ? SPM_BANK.kertas1
+            ? SPM_BANK.kertas1.filter((q) => q.source !== "MIP 2025 JPNT").slice(0, 40)
             : SPM_BANK.kertas1.filter((q) => {
                 const okY = state.spmK1FilterYear === "all" || q.year === state.spmK1FilterYear;
                 const okF = state.spmK1FilterForm === "all" || String(q.form) === state.spmK1FilterForm;
@@ -3415,7 +3993,8 @@
                 optEl.classList.remove("correct", "wrong");
                 if (idxOpt === qObj.answer) optEl.classList.add("correct");
                 else if (idxOpt === oi) optEl.classList.add("wrong");
-                optEl.disabled = true;
+                if ("disabled" in optEl) optEl.disabled = true;
+                optEl.dataset.locked = "1";
               });
               if (!cardEl.querySelector(".def-box")) {
                 const expEl = document.createElement("div");
@@ -3433,10 +4012,26 @@
               window.scrollTo({ top: prevY, behavior: "auto" });
             }
           }
-        });
+        };
+        btn.addEventListener("click", handleSelect);
+        if (btn.tagName === "TR") {
+          btn.addEventListener("keydown", (ev) => {
+            if (ev.key === "Enter" || ev.key === " ") {
+              ev.preventDefault();
+              handleSelect();
+            }
+          });
+        }
       });
     } else if (sub === "kertas2") {
-      container.querySelector("#spmK2Sec").addEventListener("change", (e) => { state.spmK2FilterSection = e.target.value; renderWorkspace(); });
+      const srcSel = container.querySelector("#spmK2Src");
+      const formSel = container.querySelector("#spmK2Form");
+      const secSel = container.querySelector("#spmK2Sec");
+      const chSel = container.querySelector("#spmK2Ch");
+      if (srcSel) srcSel.addEventListener("change", (e) => { state.spmK2FilterSource = e.target.value; renderWorkspace(); });
+      if (formSel) formSel.addEventListener("change", (e) => { state.spmK2FilterForm = e.target.value; renderWorkspace(); });
+      if (secSel) secSel.addEventListener("change", (e) => { state.spmK2FilterSection = e.target.value; renderWorkspace(); });
+      if (chSel) chSel.addEventListener("change", (e) => { state.spmK2FilterChapter = e.target.value; renderWorkspace(); });
       container.querySelectorAll(".toggle-k2-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
           const box = document.getElementById(btn.dataset.target);
@@ -3451,7 +4046,21 @@
           if (cb.checked) state.spmK2Checks[cb.dataset.k2Chk] = true;
           else delete state.spmK2Checks[cb.dataset.k2Chk];
           persistStore();
-          renderWorkspace();
+          let tot = 0, ear = 0;
+          SPM_BANK.kertas2.forEach((q) =>
+            q.parts.forEach((p) => {
+              tot += p.marks;
+              p.points.forEach((pt, pi) => {
+                if (state.spmK2Checks[`${p.id}-${pi}`]) {
+                  const mm = String(pt || "").match(/\((\d+)m\)/);
+                  ear += mm ? +mm[1] : 1;
+                }
+              });
+            })
+          );
+          const pill = container.querySelector("#spmK2ScorePill");
+          if (pill) pill.innerHTML = `Markah Semak Kendiri ${biEn("Self-Check Marks")}: ${ear} / ${tot}`;
+          renderSidebar();
         });
       });
     } else if (sub === "kertas3") {
@@ -3469,7 +4078,65 @@
           if (cb.checked) state.spmK3Checks[cb.dataset.k3Chk] = true;
           else delete state.spmK3Checks[cb.dataset.k3Chk];
           persistStore();
+          let tot = 0, ear = 0;
+          SPM_BANK.kertas3.forEach((q) =>
+            q.parts.forEach((p) => {
+              tot += p.marks;
+              p.points.forEach((pt, pi) => {
+                if (state.spmK3Checks[`${p.id}-${pi}`]) {
+                  const mm = String(pt || "").match(/\((\d+)m\)/);
+                  ear += mm ? +mm[1] : 1;
+                }
+              });
+            })
+          );
+          const pill = container.querySelector("#spmK3ScorePill");
+          if (pill) pill.innerHTML = `Markah Kertas 3 ${biEn("Paper 3 Marks")}: ${ear} / ${tot}`;
+          renderSidebar();
+        });
+      });
+    } else if (sub === "mipAnalysis") {
+      const jK1 = container.querySelector("#mipJumpK1All");
+      const jK2 = container.querySelector("#mipJumpK2All");
+      if (jK1) jK1.addEventListener("click", () => {
+        state.spmK1ExamMode = false;
+        state.spmK1FilterYear = "MIP 2025";
+        state.spmK1FilterForm = "all";
+        state.activeSpmSubTab = "kertas1";
+        renderWorkspace();
+      });
+      if (jK2) jK2.addEventListener("click", () => {
+        state.spmK2FilterSource = "MIP";
+        state.spmK2FilterForm = "all";
+        state.spmK2FilterSection = "all";
+        state.spmK2FilterChapter = "all";
+        state.activeSpmSubTab = "kertas2";
+        renderWorkspace();
+      });
+      container.querySelectorAll(".mip-go-obj").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const cid = btn.dataset.ch;
+          const chObj = CHAPTERS.find((c) => c.id === cid);
+          if (chObj) state.selectedForm = chObj.form;
+          state.selectedChapterId = cid;
+          state.activeWsTab = "modul";
+          state.activeQuizSourceFilter = "MIP25";
+          state.activeQuizSlotFilter = "ALL";
+          state.quizPage = 1;
+          renderSidebar();
           renderWorkspace();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+      container.querySelectorAll(".mip-go-subj").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.spmK2FilterSource = "MIP";
+          state.spmK2FilterForm = "all";
+          state.spmK2FilterSection = "all";
+          state.spmK2FilterChapter = btn.dataset.ch;
+          state.activeSpmSubTab = "kertas2";
+          renderWorkspace();
+          window.scrollTo({ top: 0, behavior: "smooth" });
         });
       });
     } else {
@@ -3557,8 +4224,9 @@ function doPost(e) {
       return jsonOut_({ ok: true, action: "saveConfig", kodSekolah: kodCfg });
     }
     var sh = getOrCreateSheet_(SHEET_REKOD, ["Tarikh & Masa","Kod Sekolah","Nama Sekolah","Kelas","Nama Murid","ID Aktiviti","Jenis Aktiviti","Tajuk Bab","Skor (%)","Tahap Penguasaan","Cadangan TP (idMe)","Bil Amali","Bil Klinik"]);
-    var skor = Number(data.skorPeratus != null ? data.skorPeratus : (data.overallPbdPct || 0));
-    sh.appendRow([new Date().toISOString(), normSchool_(data.kodSekolah||data.schoolCode), String(data.namaSekolah||""), normClass_(data.kelas||data.className), String(data.namaMurid||data.studentName||"").toUpperCase(), String(data.idAktiviti||"DIAGNOSTIK_PBD"), String(data.jenisAktiviti||"Diagnostik PBD"), String(data.tajukBab||"KSSM Kimia"), skor, String(data.tahapPenguasaan||""), String(data.tpTunggal||getSingleTp_(skor)), Number(data.bilAmaliSelesai||0), Number(data.bilKlinikSelesai||0)]);
+    var skor = Math.max(0, Math.min(100, Math.round(Number(data.skorPeratus != null ? data.skorPeratus : (data.overallPbdPct || 0)))));
+    var tpBand = String(data.tahapPenguasaan || (skor >= 70 ? "TP5 - TP6" : skor >= 40 ? "TP3 - TP4" : "TP1 - TP2"));
+    sh.appendRow([new Date().toISOString(), normSchool_(data.kodSekolah||data.schoolCode), String(data.namaSekolah||""), normClass_(data.kelas||data.className), String(data.namaMurid||data.studentName||"").toUpperCase(), String(data.idAktiviti||"DIAGNOSTIK_PBD"), String(data.jenisAktiviti||"Diagnostik PBD"), String(data.tajukBab||"KSSM Kimia"), skor, tpBand, String(data.tpTunggal||getSingleTp_(skor)), Number(data.bilAmaliSelesai||0), Number(data.bilKlinikSelesai||0)]);
     return jsonOut_({ ok: true });
   } catch (err) { return jsonOut_({ ok: false, error: String(err) }); }
 }
@@ -3569,6 +4237,7 @@ function doGet(e) {
     if (action === "ping") return jsonOut_({ ok: true, service: "ChemLab Multi-School PBD Sync", version: "2.0", timestamp: new Date().toISOString() });
     var kod = normSchool_(p.kodSekolah || p.school);
     if (action === "config") {
+      if (!kod) return jsonOut_({ ok: false, error: "kodSekolah diperlukan" });
       var shC = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEET_CONFIG);
       var f = shC ? findConfigRow_(shC, kod) : null;
       if (!f) return jsonOut_({ ok: true, config: null });
@@ -3577,6 +4246,7 @@ function doGet(e) {
     }
     var supPin = String(p.pinSekolah || "").trim();
     var supHash = String(p.pinHash || hashPinSimple_(supPin)).trim();
+    if (!kod && (!PIN_SEKOLAH_LALAI || (supPin !== PIN_SEKOLAH_LALAI && supHash !== hashPinSimple_(PIN_SEKOLAH_LALAI)))) return jsonOut_({ ok: false, authRequired: true, error: "kodSekolah diperlukan." });
     if (PIN_SEKOLAH_LALAI && supPin !== PIN_SEKOLAH_LALAI && supHash !== hashPinSimple_(PIN_SEKOLAH_LALAI)) return jsonOut_({ ok: false, authRequired: true, error: "PIN Sekolah diperlukan." });
     if (kod) {
       var shA = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEET_CONFIG);
@@ -3605,10 +4275,10 @@ function doGet(e) {
       <div class="def-box">
         <strong>${biPair("Panduan 3 Minit Memasang Google Sheets Sekolah Sendiri", "3-Minute Guide to Set Up Your Own School Google Sheet")}:</strong>
         <ol class="gas-steps-list">
-          <li>${biPair("Klik butang <strong>Buka Google Sheets Baharu</strong> di bawah untuk mencipta fail helaian PBD sekolah anda.", "Click <strong>Open New Google Sheet</strong> below to create your school's PBD spreadsheet.")}</li>
-          <li>${biPair("Dalam Google Sheets, klik menu <strong>Extensions → Apps Script</strong>, padam kod lalai, dan tampal kod <code>Code.gs</code> di bawah.", "In Google Sheets, click <strong>Extensions → Apps Script</strong>, clear the default code, and paste <code>Code.gs</code> below.")}</li>
-          <li>${biPair("Klik <strong>Deploy → New deployment → Web app</strong>. Tetapkan <em>Execute as: Me</em> dan <em>Who has access: Anyone</em>, kemudian klik <strong>Deploy</strong>.", "Click <strong>Deploy → New deployment → Web app</strong>. Set <em>Execute as: Me</em> and <em>Who has access: Anyone</em>, then click <strong>Deploy</strong>.")}</li>
-          <li>${biPair("Salin URL <code>/exec</code> yang dijana, tampal ke dalam <strong>Tab 7</strong>, klik <strong>🔌 Uji Sambungan</strong>, dan klik <strong>☁️ Terbitkan Konfigurasi Sekolah ke Awan</strong>.", "Copy the generated <code>/exec</code> URL, paste into <strong>Tab 7</strong>, click <strong>🔌 Test Connection</strong>, and click <strong>☁️ Publish School Config to Cloud</strong>.")}</li>
+          <li>${biPairHtml("Klik butang <strong>Buka Google Sheets Baharu</strong> di bawah untuk mencipta fail helaian PBD sekolah anda.", "Click <strong>Open New Google Sheet</strong> below to create your school's PBD spreadsheet.")}</li>
+          <li>${biPairHtml("Dalam Google Sheets, klik menu <strong>Extensions → Apps Script</strong>, padam kod lalai, dan tampal kod <code>Code.gs</code> di bawah.", "In Google Sheets, click <strong>Extensions → Apps Script</strong>, clear the default code, and paste <code>Code.gs</code> below.")}</li>
+          <li>${biPairHtml("Klik <strong>Deploy → New deployment → Web app</strong>. Tetapkan <em>Execute as: Me</em> dan <em>Who has access: Anyone</em>, kemudian klik <strong>Deploy</strong>.", "Click <strong>Deploy → New deployment → Web app</strong>. Set <em>Execute as: Me</em> and <em>Who has access: Anyone</em>, then click <strong>Deploy</strong>.")}</li>
+          <li>${biPairHtml("Salin URL <code>/exec</code> yang dijana, tampal ke dalam <strong>Tab 7</strong>, klik <strong>🔌 Uji Sambungan</strong>, dan klik <strong>☁️ Terbitkan Konfigurasi Sekolah ke Awan</strong>.", "Copy the generated <code>/exec</code> URL, paste into <strong>Tab 7</strong>, click <strong>🔌 Test Connection</strong>, and click <strong>☁️ Publish School Config to Cloud</strong>.")}</li>
         </ol>
       </div>
       <div class="btn-row" style="flex-wrap:wrap;">
@@ -3910,9 +4580,9 @@ function doGet(e) {
             <div>
               <span class="hero-pill pill-amber">🔒 ${biPair("PERLINDUNGAN PRIVASI DATA MURID", "STUDENT DATA PRIVACY PROTECTION", true)}</span>
               <h3 style="margin-top:0.4rem;">📊 ${biPair("Pemantauan PBD Memerlukan Profil & PIN Sekolah", "PBD Monitor Requires School Code & PIN")}</h3>
-              <p class="muted-text" style="font-size:0.86rem;">${biPair(
-                "Anda kini berada dalam <strong>Mod PdP Sahaja</strong> (skema jawapan & projektor telah dibuka). Untuk melindungi privasi rekod PBD murid setiap sekolah, sila daftar masuk menggunakan <strong>Kod Sekolah & PIN Sekolah</strong> anda sendiri.",
-                "You are currently in <strong>PdP-Only Mode</strong> (answer schemes & projector unlocked). To protect student PBD privacy across schools, please sign in with your own <strong>School Code & School PIN</strong>."
+              <p class="muted-text" style="font-size:0.86rem;">${biPairHtml(
+                "Anda kini berada dalam <strong>Mod PdP Sahaja</strong> (skema jawapan &amp; projektor telah dibuka). Untuk melindungi privasi rekod PBD murid setiap sekolah, sila daftar masuk menggunakan <strong>Kod Sekolah &amp; PIN Sekolah</strong> anda sendiri.",
+                "You are currently in <strong>PdP-Only Mode</strong> (answer schemes &amp; projector unlocked). To protect student PBD privacy across schools, please sign in with your own <strong>School Code &amp; School PIN</strong>."
               )}</p>
             </div>
             <div class="btn-row">
@@ -3979,10 +4649,10 @@ function doGet(e) {
           }
         }
         if (searchQ && !r.namaMurid.includes(searchQ) && !r.kelas.includes(searchQ)) return false;
-        const s = r.skorPeratus;
+        const s = Math.max(0, Math.min(100, Math.round(Number(r.skorPeratus) || 0)));
         const exact = r.tpTunggal || (KSSM ? KSSM.getPbdBand(s).exact : "TP1");
-        if (state.pbdFilterTp === "LOW" && s > 39) return false;
-        if (state.pbdFilterTp === "MID" && (s < 40 || s > 69)) return false;
+        if (state.pbdFilterTp === "LOW" && s >= 40) return false;
+        if (state.pbdFilterTp === "MID" && (s < 40 || s >= 70)) return false;
         if (state.pbdFilterTp === "HIGH" && s < 70) return false;
         if (/^TP[1-6]$/.test(state.pbdFilterTp) && exact !== state.pbdFilterTp) return false;
         return true;
@@ -4000,9 +4670,10 @@ function doGet(e) {
       const filteredLogs = sortList(filterList(chapterFilteredRaw));
 
       const totalRec = filteredStudents.length;
-      const lowCnt = filteredStudents.filter((r) => r.skorPeratus <= 39).length;
-      const midCnt = filteredStudents.filter((r) => r.skorPeratus >= 40 && r.skorPeratus <= 69).length;
-      const highCnt = filteredStudents.filter((r) => r.skorPeratus >= 70).length;
+      const roundPct = (v) => Math.max(0, Math.min(100, Math.round(Number(v) || 0)));
+      const lowCnt = filteredStudents.filter((r) => roundPct(r.skorPeratus) < 40).length;
+      const midCnt = filteredStudents.filter((r) => { const s = roundPct(r.skorPeratus); return s >= 40 && s < 70; }).length;
+      const highCnt = filteredStudents.filter((r) => roundPct(r.skorPeratus) >= 70).length;
       const tpDistSingle = { TP1: 0, TP2: 0, TP3: 0, TP4: 0, TP5: 0, TP6: 0 };
       filteredStudents.forEach((r) => {
         const ex = r.tpTunggal || (KSSM ? KSSM.getPbdBand(r.skorPeratus).exact : "TP1");
@@ -4489,7 +5160,6 @@ function doGet(e) {
           ? hashSecretPin(state.teacherSessionPin)
           : (getSchoolProfile(normalized).pinHash || "");
         let getUrl = `${endpoint}${sep}kodSekolah=${encodeURIComponent(normalized)}&kelas=${encodeURIComponent(curKelas)}`;
-        if (state.teacherSessionPin) getUrl += `&pinSekolah=${encodeURIComponent(state.teacherSessionPin)}`;
         if (pinHash) getUrl += `&pinHash=${encodeURIComponent(pinHash)}`;
 
         try {
@@ -4523,9 +5193,11 @@ function doGet(e) {
                 tpTunggal: rec.tpTunggal || "",
                 bilAmaliSelesai: Number(rec.bilAmaliSelesai ?? rec.amaliDone ?? 0),
                 bilKlinikSelesai: Number(rec.bilKlinikSelesai ?? rec.clinicScore ?? 0),
-                updatedAt: rec.updatedAt || rec.timestamp || new Date().toISOString()
+                updatedAt: rec.updatedAt || rec.timestamp || new Date().toISOString(),
+                _skipPersist: true
               });
             });
+            persistStore();
             showToast(`☁️ Data PBD (${normalized}) dimuat turun (${incoming.length} rekod awan)§§☁️ Loaded PBD data (${normalized}: ${incoming.length} cloud records)`);
           } else {
             showToast(`Memaparkan rekod setempat bagi ${normalized} (HTTP ${resp.status}).§§Showing local records for ${normalized}.`, "error");
@@ -5015,8 +5687,17 @@ function doGet(e) {
       });
 
       area.querySelector("#publishSchoolCloudBtn").addEventListener("click", async () => {
+        const previewCode = normalisasiKodSekolah(area.querySelector("#setSchoolCode").value) || activeSchoolCode;
+        const prevProf = getSchoolProfile(previewCode);
+        const prevSessionPin = state.teacherSessionPin;
+        const prevPinHash = prevSessionPin ? hashSecretPin(prevSessionPin) : (prevProf.pinHash || "");
         const targetCode = persistSchoolSettingsFromForm();
-        const res = await publishSchoolCloudConfig(targetCode);
+        const res = await publishSchoolCloudConfig(targetCode, prevPinHash);
+        if (!res || !res.ok) {
+          // Kembalikan PIN asal jika penerbitan awan gagal supaya sesi guru tidak terkunci
+          state.teacherSessionPin = prevSessionPin;
+          saveSchoolProfile(targetCode, { pinHash: prevProf.pinHash || "" });
+        }
         renderTeacherCms();
         if (res && res.ok) {
           showToast(`☁️ Konfigurasi ${targetCode} diterbitkan ke Google Sheets! Murid akan menerima senarai kelas & nama sekolah automatik.§§☁️ Config for ${targetCode} published to Google Sheets!`);
@@ -5320,7 +6001,11 @@ function doGet(e) {
     area.querySelectorAll(".cms-del-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const id = btn.dataset.delId;
-        if (tab === "notes") state.notes = state.notes.filter((x) => x.id !== id);
+        if (tab === "notes") {
+          state.notes = state.notes.filter((x) => x.id !== id);
+          if (!state.deletedNoteIds) state.deletedNoteIds = {};
+          state.deletedNoteIds[id] = true;
+        }
         else if (tab === "amali") state.amali = state.amali.filter((x) => x.id !== id);
         else if (tab === "simulations") state.simulations = state.simulations.filter((x) => x.id !== id);
         else if (tab === "questions") {
@@ -5384,9 +6069,14 @@ function doGet(e) {
         state.selectedForm = ch.form;
         state.selectedChapterId = ch.id;
         state.activeQuizSlotFilter = "ALL";
+        state.activeQuizSourceFilter = "ALL";
+        state.activeQuizStatusFilter = "ALL";
+        state.quizPage = 1;
         state.activeWsTab = h.tab;
         if (h.sub) state.activeSpmSubTab = h.sub;
         targetEl.classList.add("hidden");
+        const mobBar = document.getElementById("mobileSearchBar");
+        if (mobBar && targetEl.id === "mobileSearchResults") mobBar.classList.add("hidden");
         updateViewMode();
         renderSidebar();
         renderWorkspace();
@@ -5430,14 +6120,17 @@ function doGet(e) {
         ["Zn²⁺(ak) + 2e⁻ ⇌ Zn(p)", "−0.76"], ["Fe²⁺(ak) + 2e⁻ ⇌ Fe(p)", "−0.44"],
         ["Ni²⁺(ak) + 2e⁻ ⇌ Ni(p)", "−0.25"], ["Sn²⁺(ak) + 2e⁻ ⇌ Sn(p)", "−0.14"],
         ["Pb²⁺(ak) + 2e⁻ ⇌ Pb(p)", "−0.13"], ["2H⁺(ak) + 2e⁻ ⇌ H₂(g) [EHP]", "0.00"],
-        ["Cu²⁺(ak) + 2e⁻ ⇌ Cu(p)", "+0.34"], ["O₂(g) + 2H₂O + 4e⁻ ⇌ 4OH⁻(ak)", "+0.40"],
+        ["Cu²⁺(ak) + 2e⁻ ⇌ Cu(p)", "+0.34"], ["O₂(g) + 2H₂O(ce) + 4e⁻ ⇌ 4OH⁻(ak)", "+0.40"],
         ["I₂(p) + 2e⁻ ⇌ 2I⁻(ak)", "+0.54"], ["Fe³⁺(ak) + e⁻ ⇌ Fe²⁺(ak)", "+0.77"],
         ["Ag⁺(ak) + e⁻ ⇌ Ag(p)", "+0.80"], ["Br₂(ce) + 2e⁻ ⇌ 2Br⁻(ak)", "+1.07"],
-        ["Cr₂O₇²⁻ + 14H⁺ + 6e⁻ ⇌ 2Cr³⁺ + 7H₂O", "+1.33"], ["Cl₂(g) + 2e⁻ ⇌ 2Cl⁻(ak)", "+1.36"],
-        ["MnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O", "+1.52"], ["F₂(g) + 2e⁻ ⇌ 2F⁻(ak)", "+2.87"]
+        ["Cr₂O₇²⁻(ak) + 14H⁺(ak) + 6e⁻ ⇌ 2Cr³⁺(ak) + 7H₂O(ce)", "+1.33"], ["Cl₂(g) + 2e⁻ ⇌ 2Cl⁻(ak)", "+1.36"],
+        ["MnO₄⁻(ak) + 8H⁺(ak) + 5e⁻ ⇌ Mn²⁺(ak) + 4H₂O(ce)", "+1.52"], ["F₂(g) + 2e⁻ ⇌ 2F⁻(ak)", "+2.87"]
       ];
       body.innerHTML = `
-        <div class="tip-box"><strong>Tip Pantas E° ${biEn("E° Quick Tip")}:</strong> Lebih <strong>NEGATIF</strong> → Agen Penurunan lebih kuat (Anod sel kimia, mudah teroksida). Lebih <strong>POSITIF</strong> → Agen Pengoksidaan lebih kuat (Katod sel kimia, mudah diturunkan). Rumus: <code>E°sel = E°katod − E°anod</code>.<span class="bi-en">More NEGATIVE → Stronger reducing agent (Chemical cell anode, easily oxidised). More POSITIVE → Stronger oxidising agent (Chemical cell cathode, easily reduced). Formula: E°cell = E°cathode − E°anode.</span></div>
+        <div class="tip-box">${biPairHtml(
+          "<strong>Tip Pantas E°:</strong> Lebih <strong>NEGATIF</strong> → Agen Penurunan lebih kuat (Anod sel kimia, mudah teroksida). Lebih <strong>POSITIF</strong> → Agen Pengoksidaan lebih kuat (Katod sel kimia, mudah diturunkan). Rumus: <code>E°sel = E°katod − E°anod</code>.",
+          "<strong>E° Quick Tip:</strong> More <strong>NEGATIVE</strong> → Stronger reducing agent (Chemical cell anode, easily oxidised). More <strong>POSITIVE</strong> → Stronger oxidising agent (Chemical cell cathode, easily reduced). Formula: <code>E°cell = E°cathode − E°anode</code>."
+        )}</div>
         <div class="note-table-wrap"><table class="note-table"><thead><tr><th>Setengah Persamaan Penurunan (25 °C, 1.0 mol dm⁻³)<span class="bi-en">Reduction Half-Equation (25 °C, 1.0 mol dm⁻³)</span></th><th>Nilai E° (V)<span class="bi-en">E° Value (V)</span></th></tr></thead><tbody>
           ${e0Rows.map((r) => `<tr><td style="font-family:var(--font-mono);">${r[0]}</td><td><strong>${r[1]}</strong></td></tr>`).join("")}
         </tbody></table></div>
@@ -5456,30 +6149,33 @@ function doGet(e) {
         <div class="note-table-wrap"><table class="note-table"><thead><tr><th>Kation<span class="bi-en">Cation</span></th><th>Sedikit NaOH<span class="bi-en">Little NaOH</span></th><th>NaOH Berlebihan<span class="bi-en">Excess NaOH</span></th><th>Sedikit NH₃<span class="bi-en">Little NH₃</span></th><th>NH₃ Berlebihan<span class="bi-en">Excess NH₃</span></th><th>Ujian Pengesahan<span class="bi-en">Confirmatory Test</span></th></tr></thead><tbody>
           <tr><td><strong>Ca²⁺</strong></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>Tiada perubahan<span class="bi-en">No change</span></td><td>Tiada perubahan<span class="bi-en">No change</span></td><td>Tiada mendakan dengan NH₃<span class="bi-en">No precipitate with NH₃</span></td></tr>
           <tr><td><strong>Mg²⁺</strong></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>—</td></tr>
-          <tr><td><strong>Al³⁺</strong></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td><strong>Larut (ZAP)</strong><span class="bi-en">Soluble</span></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>Tiada mendakan kuning dgn KI<span class="bi-en">No yellow ppt with KI</span></td></tr>
-          <tr><td><strong>Pb²⁺</strong></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td><strong>Larut (ZAP)</strong><span class="bi-en">Soluble</span></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>+ KI → <strong>Mendakan kuning PbI₂</strong><span class="bi-en">Yellow ppt PbI₂</span></td></tr>
-          <tr><td><strong>Zn²⁺</strong></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td><strong>Larut (ZAP)</strong><span class="bi-en">Soluble</span></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td><strong>Larut (Unik!)</strong><span class="bi-en">Soluble (Unique!)</span></td><td>Larut dalam kedua-dua berlebihan<span class="bi-en">Soluble in both excesses</span></td></tr>
-          <tr><td><strong>Cu²⁺</strong></td><td>Mendakan biru<span class="bi-en">Blue ppt</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>Mendakan biru<span class="bi-en">Blue ppt</span></td><td><strong>Larut → Biru tua</strong><span class="bi-en">Soluble → Dark blue</span></td><td>Kompleks [Cu(NH₃)₄]²⁺<span class="bi-en">Complex ion</span></td></tr>
-          <tr><td><strong>Fe²⁺</strong></td><td>Hijau kotor<span class="bi-en">Dirty green</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>Hijau kotor<span class="bi-en">Dirty green</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>+ K₃Fe(CN)₆ → <strong>Biru tua</strong><span class="bi-en">Dark blue ppt</span></td></tr>
-          <tr><td><strong>Fe³⁺</strong></td><td>Perang<span class="bi-en">Brown</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>Perang<span class="bi-en">Brown</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>+ KSCN → <strong>Merah darah</strong><span class="bi-en">Blood-red solution</span></td></tr>
-          <tr><td><strong>NH₄⁺</strong></td><td>Tiada mendakan<span class="bi-en">No ppt</span></td><td>Panaskan → NH₃<span class="bi-en">Heat → NH₃</span></td><td>Tiada perubahan<span class="bi-en">No change</span></td><td>Tiada perubahan<span class="bi-en">No change</span></td><td>+ Reagen Nessler → <strong>Perang</strong><span class="bi-en">Nessler's reagent → Brown ppt</span></td></tr>
+          <tr><td><strong>Al³⁺</strong></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td>${biPairHtml("<strong>Larut (ZAP)</strong>", "<strong>Soluble (ZAP)</strong>")}</td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>Tiada mendakan kuning dgn KI<span class="bi-en">No yellow ppt with KI</span></td></tr>
+          <tr><td><strong>Pb²⁺</strong></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td>${biPairHtml("<strong>Larut (ZAP)</strong>", "<strong>Soluble (ZAP)</strong>")}</td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>${biPairHtml("+ KI → <strong>Mendakan kuning PbI₂</strong>", "+ KI → <strong>Yellow ppt PbI₂</strong>")}</td></tr>
+          <tr><td><strong>Zn²⁺</strong></td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td>${biPairHtml("<strong>Larut (ZAP)</strong>", "<strong>Soluble (ZAP)</strong>")}</td><td>Mendakan putih<span class="bi-en">White ppt</span></td><td>${biPairHtml("<strong>Larut (Unik!)</strong>", "<strong>Soluble (Unique!)</strong>")}</td><td>Larut dalam kedua-dua berlebihan<span class="bi-en">Soluble in both excesses</span></td></tr>
+          <tr><td><strong>Cu²⁺</strong></td><td>Mendakan biru<span class="bi-en">Blue ppt</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>Mendakan biru<span class="bi-en">Blue ppt</span></td><td>${biPairHtml("<strong>Larut → Biru tua</strong>", "<strong>Soluble → Dark blue</strong>")}</td><td>Kompleks [Cu(NH₃)₄]²⁺<span class="bi-en">Complex ion</span></td></tr>
+          <tr><td><strong>Fe²⁺</strong></td><td>Hijau kotor<span class="bi-en">Dirty green</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>Hijau kotor<span class="bi-en">Dirty green</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>${biPairHtml("+ K₃Fe(CN)₆ → <strong>Biru tua</strong>", "+ K₃Fe(CN)₆ → <strong>Dark blue ppt</strong>")}</td></tr>
+          <tr><td><strong>Fe³⁺</strong></td><td>Perang<span class="bi-en">Brown</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>Perang<span class="bi-en">Brown</span></td><td>Tidak larut<span class="bi-en">Insoluble</span></td><td>${biPairHtml("+ KSCN → <strong>Merah darah</strong>", "+ KSCN → <strong>Blood-red solution</strong>")}</td></tr>
+          <tr><td><strong>NH₄⁺</strong></td><td>Tiada mendakan<span class="bi-en">No ppt</span></td><td>Panaskan → NH₃<span class="bi-en">Heat → NH₃</span></td><td>Tiada perubahan<span class="bi-en">No change</span></td><td>Tiada perubahan<span class="bi-en">No change</span></td><td>${biPairHtml("+ Reagen Nessler → <strong>Perang</strong>", "+ Nessler's reagent → <strong>Brown ppt</strong>")}</td></tr>
         </tbody></table></div>
         <div class="info-tile"><strong class="label">Ujian 4 Anion &amp; 8 Gas Penting ${biEn("Tests for 4 Anions & 8 Key Gases")}</strong>• <strong>CO₃²⁻:</strong> + HCl → CO₂ keruhkan air kapur ${biEn("turns limewater chalky")} | <strong>Cl⁻:</strong> + HNO₃ + AgNO₃ → mendakan putih AgCl ${biEn("white ppt")} | <strong>SO₄²⁻:</strong> + HCl + BaCl₂ → mendakan putih BaSO₄ ${biEn("white ppt")} | <strong>NO₃⁻:</strong> + H₂SO₄ cair + FeSO₄ + H₂SO₄ pekat → Cincin Perang ${biEn("Brown ring")}.<br/>• <strong>Gas ${biEn("Gases")}:</strong> O₂ (berbara menyala ${biEn("glowing splinter relights")}), H₂ (bunyi 'pop' ${biEn("'pop' sound")}), CO₂ (air kapur keruh ${biEn("limewater chalky")}), NH₃ (litmus merah → biru ${biEn("red → blue")}), Cl₂ (litmus biru → merah → luntur ${biEn("blue → red → bleached")}), HCl (+ NH₃ pekat → wasap putih ${biEn("white fumes")}), SO₂ (nyahwarna KMnO₄ ${biEn("decolourises KMnO₄")}), NO₂ (perang, litmus biru → merah ${biEn("brown, blue → red")}).</div>
       `;
     } else {
       body.innerHTML = `
-        <div class="eq-box" style="white-space:pre-line;line-height:1.65;"><strong>Peta Saling Pertukaran Sebatian Karbon ${biEn("Carbon Compound Interconversion Map")}:</strong>
-Alkana / <em>Alkane</em> ◄──[Penghidrogenan / <em>Hydrogenation</em>: H₂, Ni, 180 °C]── Alkena / <em>Alkene</em>
-Alkena / <em>Alkene</em> ──[Penghidratan / <em>Hydration</em>: Stim/<em>Steam</em>, H₃PO₄, 300 °C, 60 atm]──► Alkohol / <em>Alcohol</em>
-Alkohol / <em>Alcohol</em> ──[Pendehidratan / <em>Dehydration</em>: Serpihan porselin / <em>Porcelain chips</em> / Al₂O₃]──► Alkena + H₂O
-Glukosa / <em>Glucose</em> ──[Penapaian / <em>Fermentation</em>: Enzim zimase yis / <em>Yeast zymase</em>, 30 °C]──► Etanol + CO₂
-Alkohol / <em>Alcohol</em> ──[Pengoksidaan / <em>Oxidation</em>: KMnO₄ / K₂Cr₂O₇ berasid / <em>acidified</em>, refluks]──► Asid Karboksilik / <em>Carboxylic Acid</em>
-Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO₄ pekat / <em>conc.</em>, panas]──► Ester + H₂O</div>
+        <div class="eq-box" style="white-space:pre-line;line-height:1.65;"><strong>${biPair("Peta Saling Pertukaran Sebatian Karbon:", "Carbon Compound Interconversion Map:", true)}</strong>
+${biPair("Alkana ◄──[Penghidrogenan: H₂, Ni, 180 °C]── Alkena", "Alkane ◄──[Hydrogenation: H₂, Ni, 180 °C]── Alkene", false)}
+${biPair("Alkena ──[Penghidratan: Stim, H₃PO₄, 300 °C, 60 atm]──► Alkohol", "Alkene ──[Hydration: Steam, H₃PO₄, 300 °C, 60 atm]──► Alcohol", false)}
+${biPair("Alkohol ──[Pendehidratan: Serpihan porselin / Al₂O₃]──► Alkena + H₂O", "Alcohol ──[Dehydration: Porcelain chips / Al₂O₃]──► Alkene + H₂O", false)}
+${biPair("Glukosa ──[Penapaian: Enzim zimase yis, 30 °C]──► Etanol + CO₂", "Glucose ──[Fermentation: Yeast zymase, 30 °C]──► Ethanol + CO₂", false)}
+${biPair("Alkohol ──[Pengoksidaan: KMnO₄ / K₂Cr₂O₇ berasid, refluks]──► Asid Karboksilik + H₂O", "Alcohol ──[Oxidation: Acidified KMnO₄ / K₂Cr₂O₇, reflux]──► Carboxylic Acid + H₂O", false)}
+${biPair("Alkohol + Asid Karboksilik ──[Pengesteran: H₂SO₄ pekat, panas]──► Ester + H₂O", "Alcohol + Carboxylic Acid ──[Esterification: Conc. H₂SO₄, heat]──► Ester + H₂O", false)}</div>
         <div class="info-tile"><strong class="label">Himpunan Rumus Pengiraan Wajib SPM ${biEn("Essential SPM Calculation Formulae")}</strong>
-          • <code>n = Jisim / Jisim molar</code> ${biEn("(Mass / Molar mass)")} = <code>Bil. Zarah / (6.02 × 10²³)</code> = <code>Isi padu gas / 24 (bilik / r.t.p.) atau 22.4 (STP)</code><br/>
-          • <code>n = MV / 1000</code> &nbsp;|&nbsp; Pencairan ${biEn("Dilution")}: <code>M₁V₁ = M₂V₂</code> &nbsp;|&nbsp; Pentitratan ${biEn("Titration")}: <code>(M<sub>a</sub>V<sub>a</sub>) / (M<sub>b</sub>V<sub>b</sub>) = a / b</code><br/>
+          • ${biPairHtml(
+            "<code>n = Jisim (g) / Jisim molar</code> = <code>Bil. Zarah / (6.02 × 10²³)</code> = <code>Isi padu gas (dm³) / 24 (bilik) atau 22.4 (STP)</code>",
+            "<code>n = Mass (g) / Molar mass</code> = <code>No. of Particles / (6.02 × 10²³)</code> = <code>Gas volume (dm³) / 24 (r.t.p.) or 22.4 (STP)</code>"
+          )}<br/>
+          • <code>n = MV / 1000</code> &nbsp;|&nbsp; ${biPair("Pencairan", "Dilution", true)}: <code>M₁V₁ = M₂V₂</code> &nbsp;|&nbsp; ${biPair("Pentitratan", "Titration", true)}: <code>(M<sub>a</sub>V<sub>a</sub>) / (M<sub>b</sub>V<sub>b</sub>) = a / b</code><br/>
           • <code>pH = −log[H⁺]</code> &nbsp;|&nbsp; <code>pOH = −log[OH⁻]</code> &nbsp;|&nbsp; <code>pH + pOH = 14</code><br/>
-          • Termokimia ${biEn("Thermochemistry")}: <code>Q = mcθ</code> (c = 4.2 J g⁻¹ °C⁻¹) &nbsp;|&nbsp; <code>ΔH = ±(Q/1000) ÷ n</code> &nbsp;|&nbsp; <code>Nilai Bahan Api / Fuel Value = Haba pembakaran ÷ Jisim molar</code>
+          • ${biPair("Termokimia", "Thermochemistry", true)}: <code>Q = mcθ</code> (c = 4.2 J g⁻¹ °C⁻¹) &nbsp;|&nbsp; <code>ΔH = ±(Q/1000) ÷ n</code> &nbsp;|&nbsp; ${biPairHtml("<code>Nilai Bahan Api = Haba pembakaran ÷ Jisim molar</code>", "<code>Fuel Value = Heat of combustion ÷ Molar mass</code>", true)}
         </div>
       `;
     }
@@ -5541,6 +6237,8 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
   }
 
   function bindEvents() {
+    const confirmModalEl = document.getElementById("confirmModal");
+    if (confirmModalEl) confirmModalEl.addEventListener("click", (e) => { if (e.target === confirmModalEl) { confirmModalEl.classList.add("hidden"); confirmCallback = null; } });
     document.getElementById("confirmCancelBtn").addEventListener("click", () => { document.getElementById("confirmModal").classList.add("hidden"); confirmCallback = null; });
     document.getElementById("confirmOkBtn").addEventListener("click", () => { document.getElementById("confirmModal").classList.add("hidden"); if (typeof confirmCallback === "function") confirmCallback(); confirmCallback = null; });
 
@@ -5602,7 +6300,7 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
       }
     }
 
-    function openStudentProfileModal() {
+    function openStudentProfileModal(preserveTyped) {
       if (!profModal) return;
       const urlInfo = getUrlSchoolInfo();
       const savedProf = state.studentProfile || {};
@@ -5611,6 +6309,7 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
         ? urlInfo.normalized
         : normalisasiKodSekolah(savedProf.schoolCode);
       const urlKelas = normalisasiNamaKelas(urlInfo.kelas || "");
+      const currentTypedName = preserveTyped && profNameInp ? profNameInp.value : "";
 
       if (profSchoolInp) {
         profSchoolInp.value = activeCode;
@@ -5624,8 +6323,15 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
       updateProfileSchoolHint(activeCode);
       if (profClassOther) profClassOther.value = "";
       syncProfileClassField(activeCode, urlKelas || savedProf.className || "");
+      if (profClassSel) profClassSel.disabled = !!urlKelas;
+      if (profClassCustom) profClassCustom.readOnly = !!urlKelas;
+      if (profClassOther) profClassOther.readOnly = !!urlKelas;
 
-      if (profNameInp) profNameInp.value = String(savedProf.name || "").toUpperCase();
+      if (profNameInp) {
+        profNameInp.value = (preserveTyped && currentTypedName.trim())
+          ? currentTypedName
+          : String(savedProf.name || "").toUpperCase();
+      }
       profModal.classList.remove("hidden");
     }
     window.openStudentProfileModalGlobal = openStudentProfileModal;
@@ -5792,6 +6498,21 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
         if (mView) renderMasterAmaliView(mView);
       } else if (state.mode === "teacher") {
         renderTeacherCms();
+      } else if (state.mode === "student" && state.studentSubView === "chapter" && state.activeWsTab === "spm" && state.activeSpmSubTab === "kertas2") {
+        const k2ChSel = document.getElementById("spmK2Ch");
+        if (k2ChSel) {
+          Array.from(k2ChSel.options).forEach((opt) => {
+            if (opt.value && opt.value !== "all") {
+              const chObj = CHAPTERS.find((c) => c.id === opt.value);
+              if (chObj) opt.textContent = `${opt.value} • ${biPlain(chObj.title)}`;
+            }
+          });
+        }
+      }
+      const refModal = document.getElementById("spmRefModal");
+      if (refModal && !refModal.classList.contains("hidden")) {
+        const activeRefBtn = document.querySelector("#spmRefTabs [data-ref-tab].active");
+        if (activeRefBtn) renderSpmRefTab(activeRefBtn.dataset.refTab);
       }
       const msgMap = {
         bm: "Paparan Bahasa Melayu diaktifkan",
@@ -5922,18 +6643,32 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
       });
     }
 
-    // Bar Navigasi Bawah Smartphone (Bab / Nota / Amali / Simulasi / Kuiz)
+    // Bar Navigasi Bawah Smartphone (Nota / Modul 3x / Kuiz / Lab 3D / Lagi)
     document.querySelectorAll("#mobileBottomNav [data-mbn]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const action = btn.dataset.mbn;
         if (action === "menu") {
-          document.getElementById("chapterSidebar").classList.toggle("open");
-          document.getElementById("sidebarBackdrop").classList.toggle("hidden");
+          if (window.CHEMLAB_MOBILE_UX && window.CHEMLAB_MOBILE_UX.openChapterSheet) {
+            window.CHEMLAB_MOBILE_UX.openChapterSheet();
+          } else {
+            document.getElementById("chapterSidebar").classList.toggle("open");
+            document.getElementById("sidebarBackdrop").classList.toggle("hidden");
+          }
+          return;
+        }
+        if (action === "more") {
+          if (window.CHEMLAB_MOBILE_UX && window.CHEMLAB_MOBILE_UX.openMoreSheet) {
+            window.CHEMLAB_MOBILE_UX.openMoreSheet();
+          }
           return;
         }
         state.mode = "student";
         state.studentSubView = "chapter";
-        state.activeWsTab = action;
+        if (action === "lab") {
+          state.activeWsTab = state.activeWsTab === "simulasi" ? "simulasi" : "amali";
+        } else {
+          state.activeWsTab = action;
+        }
         closeMobileSidebar();
         updateViewMode();
         renderSidebar();
@@ -5941,6 +6676,41 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
         window.scrollTo({ top: 0, behavior: "smooth" });
       });
     });
+
+    // Jambatan API ringan untuk mobile-ux.js (sifar perubahan isi)
+    window.CHEMLAB_MOBILE_API = {
+      getState: () => ({
+        selectedChapterId: state.selectedChapterId,
+        activeWsTab: state.activeWsTab,
+        studentSubView: state.studentSubView,
+        mode: state.mode,
+        guestTeacherMode: state.guestTeacherMode,
+        studentProfile: state.studentProfile
+      }),
+      selectChapterById: (chId) => {
+        const ch = CHAPTERS.find((c) => c.id === chId);
+        if (!ch) return;
+        state.mode = "student";
+        state.studentSubView = "chapter";
+        state.selectedForm = ch.form;
+        state.selectedChapterId = ch.id;
+        closeMobileSidebar();
+        updateViewMode();
+        renderSidebar();
+        renderWorkspace();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      },
+      switchTab: (tab) => {
+        state.mode = "student";
+        state.studentSubView = "chapter";
+        state.activeWsTab = tab;
+        closeMobileSidebar();
+        updateViewMode();
+        renderSidebar();
+        renderWorkspace();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    };
 
     const fontCycleBtn = document.getElementById("fontSizeCycleBtn");
     if (fontCycleBtn) {
@@ -6076,7 +6846,11 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
       if (idx < CHAPTERS.length - 1) { const n = CHAPTERS[idx + 1]; state.selectedForm = n.form; state.selectedChapterId = n.id; state.activeQuizSlotFilter = "ALL"; state.quizPage = 1; renderSidebar(); renderWorkspace(); }
     });
 
-    document.querySelectorAll(".ws-tab-btn").forEach((b) => b.addEventListener("click", () => { state.activeWsTab = b.dataset.tab; renderWorkspace(); }));
+    document.querySelectorAll(".ws-tab-btn").forEach((b) => b.addEventListener("click", () => {
+      state.activeWsTab = b.dataset.tab;
+      renderSidebar();
+      renderWorkspace();
+    }));
     document.querySelectorAll(".cms-tab-btn").forEach((b) => b.addEventListener("click", () => { state.activeCmsTab = b.dataset.cmsTab; renderTeacherCms(); }));
 
     document.getElementById("modeSwitchBtn").addEventListener("click", () => {
@@ -6087,6 +6861,8 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
       }
     });
     document.getElementById("backToStudentBtn").addEventListener("click", () => { state.mode = "student"; updateViewMode(); renderWorkspace(); });
+    const authModalEl = document.getElementById("teacherAuthModal");
+    if (authModalEl) authModalEl.addEventListener("click", (e) => { if (e.target === authModalEl) authModalEl.classList.add("hidden"); });
     document.getElementById("closeAuthModalBtn").addEventListener("click", () => document.getElementById("teacherAuthModal").classList.add("hidden"));
 
     // Penukar Tab Modal Akses Mod Guru (Sekolah Lain/PdP vs Pentadbir Utama)
@@ -6218,6 +6994,28 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
       runSearch(e.target.value, document.getElementById("mobileSearchResults"));
       syncSmartSearch(e.target.value);
     });
+
+    // Tutup panel carian apabila klik di luar kotak carian
+    document.addEventListener("click", (e) => {
+      if (gPanel && !gPanel.classList.contains("hidden") && !e.target.closest(".search-wrap")) {
+        gPanel.classList.add("hidden");
+      }
+    });
+
+    // Sokongan kekunci Escape untuk menutup modal, lightbox, popover tema dan panel carian
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape") return;
+      const lb = document.getElementById("visualLightbox");
+      if (lb && !lb.classList.contains("hidden")) { lb.classList.add("hidden"); return; }
+      const modalIds = ["confirmModal", "schemeModal", "gasTemplateModal", "spmRefModal", "teacherAuthModal", "studentProfileModal"];
+      for (const mid of modalIds) {
+        const m = document.getElementById(mid);
+        if (m && !m.classList.contains("hidden")) { m.classList.add("hidden"); return; }
+      }
+      const tp = document.getElementById("themePickerPopover");
+      if (tp && !tp.classList.contains("hidden")) tp.classList.add("hidden");
+      if (gPanel && !gPanel.classList.contains("hidden")) gPanel.classList.add("hidden");
+    });
   }
 
   document.addEventListener("DOMContentLoaded", () => {
@@ -6231,7 +7029,7 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
     if (bootCode && (BOOT_URL_PARAMS.school || BOOT_URL_PARAMS.gas)) {
       fetchSchoolCloudConfig(bootCode, true).then((cfg) => {
         if (cfg && document.getElementById("studentProfileModal") && !document.getElementById("studentProfileModal").classList.contains("hidden")) {
-          if (typeof window.openStudentProfileModalGlobal === "function") window.openStudentProfileModalGlobal();
+          if (typeof window.openStudentProfileModalGlobal === "function") window.openStudentProfileModalGlobal(true);
         }
       });
     }
@@ -6241,11 +7039,15 @@ Alkohol + Asid Karboksilik ──[Pengesteran / <em>Esterification</em>: H₂SO�
       return;
     }
 
-    // Buka modal Profil Pelajar ChemLab secara automatik pada lawatan pertama (kecuali guru memilih Mod PdP)
+    // Buka modal Profil Pelajar ChemLab secara automatik pada lawatan pertama di desktop sahaja;
+    // Pada telefon pintar (<= 768px), guna sepanduk nipis tidak mengganggu agar murid terus nampak nota.
     const p = state.studentProfile || {};
+    const isPhoneFirstVisit = window.matchMedia && window.matchMedia("(max-width: 768px)").matches;
     if (!state.guestTeacherMode && (!p.name || !p.className || !normalisasiKodSekolah(p.schoolCode))) {
-      if (typeof window.openStudentProfileModalGlobal === "function") {
+      if (!isPhoneFirstVisit && typeof window.openStudentProfileModalGlobal === "function") {
         window.openStudentProfileModalGlobal();
+      } else if (window.CHEMLAB_MOBILE_UX && typeof window.CHEMLAB_MOBILE_UX.syncChrome === "function") {
+        window.CHEMLAB_MOBILE_UX.syncChrome();
       }
     } else if (p.name && p.className && normalisasiKodSekolah(p.schoolCode)) {
       flushPbdOfflineQueue(false);

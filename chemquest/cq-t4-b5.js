@@ -741,7 +741,7 @@
           </g>
           <circle cx="79" cy="54" r="3" fill="#0f172a"/>
         </svg>`,
-        `<svg viewBox="0 0 180 86" class="cq-svg" role="img" aria-label="Struktur ion H+ dan Cl-">
+        `<svg viewBox="0 0 180 86" class="cq-svg" role="img" aria-label="Struktur ion H⁺ dan Cl⁻">
           <rect width="180" height="86" rx="6" fill="#ffffff"/>
           <path d="M26 20 H20 V68 H26 M58 20 H64 V68 H58 M88 18 H82 V70 H88 M148 18 H154 V70 H148" fill="none" stroke="#0f172a" stroke-width="1.5"/>
           <g fill="#0f172a" font-weight="700" text-anchor="middle">
@@ -1012,7 +1012,7 @@
             <text x="150" y="48" font-size="10.5" font-weight="600">Ikatan hidrogen</text>
           </g>
         </svg>`,
-        `<svg viewBox="0 0 210 92" class="cq-svg" role="img" aria-label="Dua molekul CH4 dengan garis putus-putus">
+        `<svg viewBox="0 0 210 92" class="cq-svg" role="img" aria-label="Dua molekul CH₄ dengan garis putus-putus">
           <rect width="210" height="92" rx="6" fill="#ffffff"/>
           <g fill="none" stroke="#0f172a" stroke-width="1.3">
             <line x1="48" y1="54" x2="36" y2="42"/><line x1="48" y1="54" x2="62" y2="42"/><line x1="48" y1="54" x2="36" y2="66"/><line x1="48" y1="54" x2="62" y2="66"/>
@@ -1049,7 +1049,7 @@
       paperRef: "2025-Selangor-20",
       slot: "ChemQuest 2025 • 5.4 Ikatan Hidrogen§§ChemQuest 2025 • 5.4 Hydrogen Bond",
       question: "Rajah 7 menunjukkan struktur Lewis bagi molekul air.§§Diagram 7 shows the Lewis structure of a water molecule.",
-      svg: `<svg viewBox="0 0 240 88" class="cq-svg" role="img" aria-label="Struktur Lewis molekul air H2O dengan dua pasangan elektron bebas">
+      svg: `<svg viewBox="0 0 240 88" class="cq-svg" role="img" aria-label="Struktur Lewis molekul air H₂O dengan dua pasangan elektron bebas">
         <rect width="240" height="88" rx="8" fill="#ffffff"/>
         <g fill="#0f172a" font-weight="700" text-anchor="middle">
           <text x="54" y="54" font-size="28">H</text><text x="120" y="54" font-size="28">O</text><text x="186" y="54" font-size="28">H</text>
@@ -1110,7 +1110,7 @@
       paperRef: "2025-KL-09",
       slot: "ChemQuest 2025 • 5.5 Ikatan Datif§§ChemQuest 2025 • 5.5 Dative Bond",
       question: "Rajah 3 menunjukkan pembentukan ikatan bagi membentuk ion hidroksonium.§§Diagram 3 shows the formation of a bond to form a hydroxonium ion.",
-      svg: `<svg viewBox="0 0 380 116" class="cq-svg" role="img" aria-label="Pembentukan ion hidroksonium H3O+ daripada H2O dan H+">
+      svg: `<svg viewBox="0 0 380 116" class="cq-svg" role="img" aria-label="Pembentukan ion hidroksonium H3O+ daripada H₂O dan H⁺">
         <rect width="380" height="116" rx="8" fill="#ffffff"/>
         <g fill="#0f172a" font-weight="700" text-anchor="middle">
           <text x="88" y="34" font-size="24">H</text>

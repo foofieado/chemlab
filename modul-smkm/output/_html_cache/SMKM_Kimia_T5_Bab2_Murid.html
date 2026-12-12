@@ -1,0 +1,1051 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T5 BAB 2 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 5 &bull; BAB 2: SEBATIAN KARBON</div>
+      <div class="ch-en">Form 5 &bull; Chapter 2: Carbon Compounds</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 2.1 Jenis-jenis Sebatian Karbon &bull; 2.2 Siri Homolog &bull; 2.3 Sifat Kimia dan Saling Pertukaran antara Siri Homolog &bull; 2.4 Isomer dan Penamaan mengikut IUPAC</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b2_organic_map.png" alt="t5_b2_organic_map"/><div class="diagram-cap">Rajah 0.1: Peta Saling Pertukaran Siri Homolog KSSM (Alkana ↔ Alkena ↔ Alkohol ↔ Asid Karboksilik → Ester)<br/><em>Diagram 0.1: KSSM Homologous Series Interconversion Map</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>Hidrokarbon Tepu vs Tak Tepu</strong><span class='en-sub'>Saturated vs Unsaturated Hydrocarbons</span></td><td><strong>Hidrokarbon:</strong> Sebatian organik mengandungi <strong>unsur karbon (C) dan hidrogen (H) SAHAJA</strong>. <strong>Tepu (Alkana):</strong> ikatan kovalen tunggal C–C sahaja. <strong>Tak tepu (Alkena/Alkuna):</strong> sekurang-kurangnya satu <strong>ikatan ganda dua C=C</strong> atau <strong>ganda tiga C≡C</strong>.<span class='en-sub'><strong>Hydrocarbon:</strong> Contains <strong>C and H ONLY</strong>. <strong>Saturated (Alkane):</strong> C–C single bonds only. <strong>Unsaturated (Alkene/Alkyne):</strong> at least one <strong>C=C</strong> or <strong>C≡C</strong>.</span></td></tr>
+<tr><td><strong>6 Siri Homolog &amp; Kumpulan Berfungsi</strong><span class='en-sub'>6 Homologous Series &amp; Functional Groups</span></td><td><strong>Alkana</strong> (CₙH₂ₙ₊₂, C–C) | <strong>Alkena</strong> (CₙH₂ₙ, <strong>C=C</strong>) | <strong>Alkuna</strong> (CₙH₂ₙ₋₂, <strong>C≡C</strong>) | <strong>Alkohol</strong> (CₙH₂ₙ₊₁OH, <strong>hidroksil –OH</strong>) | <strong>Asid karboksilik</strong> (CₙH₂ₙ₊₁COOH, <strong>karboksil –COOH</strong>) | <strong>Ester</strong> (CₘH₂ₘ₊₁COOCₙH₂ₙ₊₁, <strong>karboksilat –COO–</strong>). Setiap ahli berturutan berbeza dengan <strong>–CH₂– (JMR +14)</strong>.<span class='en-sub'><strong>Alkane</strong> (C–C) | <strong>Alkene</strong> (<strong>C=C</strong>) | <strong>Alkyne</strong> (<strong>C≡C</strong>) | <strong>Alcohol</strong> (<strong>hydroxyl –OH</strong>) | <strong>Carboxylic acid</strong> (<strong>carboxyl –COOH</strong>) | <strong>Ester</strong> (<strong>carboxylate –COO–</strong>). Consecutive members differ by <strong>–CH₂–</strong>.</span></td></tr>
+<tr><td><strong>Ujian Membezakan Alkana vs Alkena</strong><span class='en-sub'>Distinguishing Alkane vs Alkene</span></td><td>1. <strong>Air bromin, Br₂:</strong> Alkana → kekal perang (tiada perubahan dalam gelap); Alkena → <strong>warna perang dinyahwarnakan</strong> (penambahan).<br/>2. <strong>Larutan KMnO₄ berasid:</strong> Alkana → kekal ungu; Alkena → <strong>warna ungu dinyahwarnakan</strong>.<br/>3. <strong>Kejelagaan nyalaan:</strong> Alkena membakar dengan nyalaan <strong>lebih berjelaga</strong> kerana <strong>peratus karbon mengikut jisim lebih tinggi</strong>.<span class='en-sub'>1. <strong>Bromine water:</strong> Alkene <strong>decolourises brown Br₂</strong>. 2. <strong>Acidified KMnO₄:</strong> Alkene <strong>decolourises purple KMnO₄</strong>. 3. <strong>Sootiness:</strong> Alkene burns with <strong>sootier flame</strong> (higher % carbon by mass).</span></td></tr>
+<tr><td><strong>Tindak Balas Alkohol (C₂H₅OH)</strong><span class='en-sub'>Reactions of Alcohol (C₂H₅OH)</span></td><td>1. <strong>Penapaian glukosa:</strong> C₆H₁₂O₆ —(yis/zimase, 30 °C)→ 2C₂H₅OH + 2CO₂.<br/>2. <strong>Pengoksidaan:</strong> C₂H₅OH + 2[O] —(KMnO₄/K₂Cr₂O₇ berasid, refluks)→ <strong>CH₃COOH + H₂O</strong> (ungu→jernih / jingga→hijau).<br/>3. <strong>Pendehidratan:</strong> C₂H₅OH —(serpihan porselin/Al₂O₃, panas)→ <strong>C₂H₄ + H₂O</strong>.<span class='en-sub'>1. <strong>Fermentation:</strong> glucose → ethanol + CO₂. 2. <strong>Oxidation:</strong> ethanol → <strong>ethanoic acid</strong> (purple→colourless / orange→green). 3. <strong>Dehydration:</strong> ethanol → <strong>ethene + water</strong>.</span></td></tr>
+<tr><td><strong>Pengesteran &amp; Penamaan Ester</strong><span class='en-sub'>Esterification &amp; Naming Esters</span></td><td>Asid karboksilik + Alkohol —(<strong>H₂SO₄ pekat sebagai mangkin</strong>, refluks)→ <strong>Ester + Air</strong>.<br/><strong>Petua Nama Ester:</strong> Bahagian <strong>alkohol (–yl)</strong> disebut dahulu + bahagian <strong>asid (–oat)</strong> kedua! Contoh: Asid etanoik + Propan-1-ol → <strong>Propil etanoat</strong> (CH₃COOC₃H₇, berbau buah pir/harum).<span class='en-sub'>Carboxylic acid + Alcohol —(<strong>conc. H₂SO₄ catalyst</strong>)→ <strong>Ester + Water</strong>. Name = <strong>[alkyl from alcohol] [alkanoate from acid]</strong> (e.g. <strong>propyl ethanoate</strong>).</span></td></tr>
+<tr><td><strong>Isomerisme Struktur &amp; Penamaan IUPAC</strong><span class='en-sub'>Structural Isomerism &amp; IUPAC Naming</span></td><td><strong>Isomer:</strong> Molekul yang mempunyai <strong>formula molekul yang sama</strong> tetapi <strong>formula struktur yang berbeza</strong>. (1) Cari rantai karbon terpanjang yang mengandungi kumpulan berfungsi; (2) Nomborkan supaya kumpulan berfungsi (C=C atau –OH) mendapat <strong>nombor terkecil</strong>; (3) Namakan cabang alkil (metil/etil) terlebih dahulu.<span class='en-sub'><strong>Isomers:</strong> Molecules with the <strong>same molecular formula</strong> but <strong>different structural formulae</strong>. Number the longest chain so functional group gets the <strong>lowest locant</strong>.</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; Peratus jisim karbon (%C) = [ (Bil. atom C × 12) / JMR ] × 100% <span class='en-inline'>/ % carbon by mass = [ (No. of C atoms × 12) / RMM ] × 100%</span></div>
+<div style='margin-top:3px;'>&bull; Pembakaran Lengkap Alkana/Alkena/Alkohol:  Bahan Organik + O₂ → CO₂ + H₂O (seimbangkan C → H → O!) <span class='en-inline'>/ Complete combustion: Organic + O₂ → CO₂ + H₂O (balance C → H → O)</span></div>
+<div style='margin-top:3px;'>&bull; Pengesteran:  CH₃COOH + C₃H₇OH —(H₂SO₄ pekat)→ CH₃COOC₃H₇ (propil etanoat) + H₂O <span class='en-inline'>/ Esterification example: propyl ethanoate</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Siri Homolog &amp; Tindak Balas Organik)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (Homologous Series &amp; Organic Reactions)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang tepat di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Heksena (C₆H₁₂) ialah hidrokarbon ( tepu / tak tepu ) dan ( menyahwarnakan / tidak menyahwarnakan ) warna perang air bromin.<span class='en-sub'>Hexene (C₆H₁₂) is a(n) ( saturated / unsaturated ) hydrocarbon and ( decolourises / does not decolourise ) brown bromine water.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Tindak balas menukarkan etena (C₂H₄) kepada etana (C₂H₆) menggunakan gas H₂ dan mangkin nikel pada 180 °C dinamakan ( penghidrogenan / penghidratan ).<span class='en-sub'>Converting ethene to ethane using H₂ and Ni catalyst at 180 °C is called ( hydrogenation / hydration ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Apabila etanol dipanaskan bersama larutan kalium dikromat(VI) berasid, etanol mengalami ( pengoksidaan / pendehidratan ) dan warna larutan bertukar daripada ( jingga kepada hijau / ungu kepada jernih ).<span class='en-sub'>Heating ethanol with acidified K₂Cr₂O₇ causes ( oxidation / dehydration ) and the solution turns from ( orange to green / purple to colourless ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Dalam tindak balas pengesteran antara asid propanoik dengan etanol, ester yang terbentuk dinamakan ( etil propanoat / propil etanoat ) dengan mangkin ( H₂SO₄ pekat / Al₂O₃ ).<span class='en-sub'>Esterification of propanoic acid + ethanol forms ( ethyl propanoate / propyl ethanoate ) using ( conc. H₂SO₄ / Al₂O₃ ) catalyst.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Heksena terbakar dengan nyalaan lebih berjelaga daripada heksana kerana peratus ( karbon / hidrogen ) mengikut jisim dalam heksena adalah lebih tinggi.<span class='en-sub'>Hexene burns with a sootier flame than hexane because its percentage of ( carbon / hydrogen ) by mass is higher.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Formula Am, Kumpulan Berfungsi &amp; Penamaan Ester</strong><span class='en-sub'>Drill 2: General Formula, Functional Group &amp; Ester Naming Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual siri homolog dan ester berikut.<span class='en-sub'>Complete the homologous series and ester table below.</span></div>
+<table class="std"><thead><tr><th>Sebatian / Compound</th><th>Siri Homolog / Series</th><th>Formula Molekul / Formula</th><th>Kumpulan Berfungsi / Functional Group</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Propena / Propene</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Butan-1-ol / Butan-1-ol</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Asid etanoik / Ethanoic acid</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Butil metanoat / Butyl methanoate</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Latih Tubi Pengiraan % Karbon &amp; Menamakan Isomer</strong><span class='en-sub'>Drill 3: % Carbon Calculation &amp; Naming Isomers Drill</span>
+<div style='margin:3px 0 5px;'>Selesaikan latihan berikut [JAR: H = 1, C = 12]:<span class='en-sub'>Solve the following drills [RAM: H = 1, C = 12]:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Hitung peratus karbon mengikut jisim bagi heksana (C₆H₁₄) dan heksena (C₆H₁₂):<span class='en-sub'>Calculate % carbon by mass in hexane (C₆H₁₄) and hexene (C₆H₁₂):</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Nyatakan nama IUPAC bagi kesemua 3 isomer struktur bagi butena (C₄H₈):<span class='en-sub'>State IUPAC names for all 3 structural isomers of butene (C₄H₈):</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Namakan asid karboksilik dan alkohol yang diperlukan untuk menghasilkan ester metil butanoat:<span class='en-sub'>Name the carboxylic acid and alcohol needed to make methyl butanoate:</span></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Lukisan Formula Struktur Isomer Butena (C₄H₈) &amp; Ester</strong><span class='en-sub'>Drill 4: Drawing Structural Formulae of Butene Isomers &amp; Ester</span>
+<div style='margin:3px 0 5px;'>Lukiskan formula struktur lengkap (tunjukkan semua ikatan kovalen) bagi 2-metilpropena dan etil etanoat.<span class='en-sub'>Draw complete structural formulae (showing all covalent bonds) for 2-methylpropene and ethyl ethanoate.</span></div>
+<div class='draw-box'><strong>Kotak A: 2-metilpropena (CH₂=C(CH₃)₂ — pastikan setiap karbon ada tepat 4 ikatan!)</strong> / <em>Box A: 2-methylpropene (ensure every C has exactly 4 bonds!)</em></div>
+<div class='draw-box'><strong>Kotak B: Etil etanoat (CH₃–COO–CH₂CH₃ — tunjukkan ikatan C=O dan C–O–C)</strong> / <em>Box B: Ethyl ethanoate (show C=O and C–O–C bonds)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Petroleum, Peretakan &amp; Penambahan Alkena)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (Petroleum, Cracking &amp; Alkene Addition)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang tepat di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Petroleum mentah diasingkan kepada pecahan berguna mengikut perbezaan ( takat didih / ketumpatan ) melalui proses ( penyulingan berperingkat / penapaian ).<span class='en-sub'>Crude petroleum is separated into useful fractions based on differences in ( boiling point / density ) by ( fractional distillation / fermentation ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Proses peretakan memecahkan alkana rantai panjang menggunakan mangkin ( aluminium oksida / nikel ) pada suhu tinggi menghasilkan alkana rantai pendek dan ( alkena / ester ).<span class='en-sub'>Cracking breaks long-chain alkanes using ( aluminium oxide / nickel ) catalyst at high temperature to form shorter alkanes and ( alkenes / esters ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Tindak balas metana dengan gas klorin memerlukan kehadiran ( sinaran ultraungu / serpihan porselin ) dan dikenali sebagai tindak balas ( penukargantian / penambahan ).<span class='en-sub'>The reaction of methane with chlorine gas requires ( ultraviolet light / porcelain chips ) and is called a ( substitution / addition ) reaction.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Apabila gas propena dialirkan ke dalam larutan kalium manganat(VII) berasid, warna ( ungu / jingga ) larutan dinyahwarnakan membentuk ( propana-1,2-diol / asid propanoik ).<span class='en-sub'>When propene gas is bubbled into acidified potassium manganate(VII) solution, the ( purple / orange ) colour is decolourised forming ( propane-1,2-diol / propanoic acid ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Penghidrogenan minyak sayuran tak tepu dengan gas hidrogen dan mangkin nikel pada 180 °C digunakan secara industri untuk membuat ( marjerin / sabun ).<span class='en-sub'>Hydrogenation of unsaturated vegetable oil with hydrogen gas and nickel catalyst at 180 °C is used industrially to manufacture ( margarine / soap ).</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Sintesis &amp; Penamaan Ester (Asid Karboksilik + Alkohol)</strong><span class='en-sub'>Drill 6: Ester Synthesis &amp; Naming Table (Carboxylic Acid + Alcohol)</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual nama ester dan formula struktur bagi tindak balas pengesteran berikut.<span class='en-sub'>Complete the table of ester names and structural formulae for the following esterification reactions.</span></div>
+<table class="std"><thead><tr><th>Asid Karboksilik / Carboxylic Acid</th><th>Alkohol / Alcohol</th><th>Nama Ester / Ester Name</th><th>Formula Ester / Ester Formula</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Asid metanoik / Methanoic acid</td><td style='height:26px;'>Etanol / Ethanol</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Asid propanoik / Propanoic acid</td><td style='height:26px;'>Propan-1-ol / Propan-1-ol</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Asid etanoik / Ethanoic acid</td><td style='height:26px;'>Butan-1-ol / Butan-1-ol</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Asid butanoik / Butanoic acid</td><td style='height:26px;'>Metanol / Methanol</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Latih Tubi Persamaan Peretakan, Pembakaran &amp; % Karbon</strong><span class='en-sub'>Drill 7: Cracking, Combustion Equations &amp; % Carbon Drill</span>
+<div style='margin:3px 0 5px;'>Selesaikan persamaan dan pengiraan berikut [JAR: H = 1, C = 12]:<span class='en-sub'>Solve the following equations and calculations [RAM: H = 1, C = 12]:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Lengkapkan persamaan peretakan berikut: C₁₂H₂₆ → C₈H₁₈ + 2___ (namakan hasil alkena itu).<span class='en-sub'>Complete the cracking equation: C₁₂H₂₆ → C₈H₁₈ + 2___ (name the alkene product).</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Tuliskan persamaan kimia seimbang bagi pembakaran lengkap propana (C₃H₈) dan etanol (C₂H₅OH):<span class='en-sub'>Write balanced chemical equations for complete combustion of propane (C₃H₈) and ethanol (C₂H₅OH):</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Hitung peratus karbon mengikut jisim bagi butana (C₄H₁₀) dan butena (C₄H₈), kemudian nyatakan bahan yang lebih berjelaga:<span class='en-sub'>Calculate % carbon by mass of butane (C₄H₁₀) and butene (C₄H₈), then state which burns with a sootier flame:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lukisan Formula Struktur Alkana Bercabang &amp; Isomer Alkohol</strong><span class='en-sub'>Drill 8: Drawing Structural Formulae of Branched Alkane &amp; Alcohol Isomer</span>
+<div style='margin:3px 0 5px;'>Lukiskan formula struktur lengkap (tunjukkan semua ikatan kovalen) bagi 2-metilbutana dan propan-2-ol.<span class='en-sub'>Draw complete structural formulae (showing all covalent bonds) for 2-methylbutane and propan-2-ol.</span></div>
+<div class='draw-box'><strong>Kotak A: 2-metilbutana (CH₃–CH(CH₃)–CH₂–CH₃ — rantai terpanjang 4 karbon)</strong> / <em>Box A: 2-methylbutane (longest chain 4 carbons)</em></div>
+<div class='draw-box'><strong>Kotak B: Propan-2-ol (CH₃–CH(OH)–CH₃ — kumpulan –OH pada karbon ke-2)</strong> / <em>Box B: Propan-2-ol (–OH group on carbon-2)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (Alkohol, Asid Karboksilik &amp; Isomerisme)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (Alcohols, Carboxylic Acids &amp; Isomerism)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang tepat di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Penapaian larutan glukosa oleh yis menghasilkan etanol dan gas ( karbon dioksida / hidrogen ) pada suhu optimum ( 30 °C – 37 °C / 78 °C – 100 °C ).<span class='en-sub'>Fermentation of glucose solution by yeast produces ethanol and ( carbon dioxide / hydrogen ) gas at an optimum temperature of ( 30 °C – 37 °C / 78 °C – 100 °C ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Apabila asid etanoik bertindak balas dengan kalsium karbonat, garam yang terbentuk ialah ( kalsium etanoat / kalsium etoksida ) berserta air dan gas ( CO₂ / H₂ ).<span class='en-sub'>When ethanoic acid reacts with calcium carbonate, the salt formed is ( calcium ethanoate / calcium ethoxide ) together with water and ( CO₂ / H₂ ) gas.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Asid karboksilik merupakan asid ( lemah / kuat ) yang mengion secara ( separa / lengkap ) di dalam air untuk menghasilkan ion hidrogen, H⁺.<span class='en-sub'>Carboxylic acids are ( weak / strong ) acids that ionise ( partially / completely ) in water to produce hydrogen ions, H⁺.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Bilangan isomer struktur bagi pentana (C₅H₁₂) ialah ( 3 / 4 ), manakala propana (C₃H₈) mempunyai ( tiada / 2 ) isomer struktur.<span class='en-sub'>The number of structural isomers of pentane (C₅H₁₂) is ( 3 / 4 ), whereas propane (C₃H₈) has ( no / 2 ) structural isomers.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Isomer dalam siri homolog yang sama mempunyai sifat kimia yang ( sama / berbeza ) tetapi sifat fizik seperti takat didih yang ( berbeza / sama ).<span class='en-sub'>Isomers in the same homologous series have the ( same / different ) chemical properties but ( different / same ) physical properties such as boiling point.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual Syarat Tindak Balas &amp; Hasil Saling Pertukaran Siri Homolog</strong><span class='en-sub'>Drill 10: Homologous Series Interconversion Conditions &amp; Products Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual jenis tindak balas, reagen/syarat, dan hasil utama berikut.<span class='en-sub'>Complete the table of reaction types, reagents/conditions, and main products below.</span></div>
+<table class="std"><thead><tr><th>Pertukaran / Conversion</th><th>Jenis Tindak Balas / Reaction Type</th><th>Reagen &amp; Syarat / Reagents &amp; Conditions</th><th>Hasil Utama / Main Product</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Etena → Etana</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Etena → Etanol</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Propan-1-ol → Asid propanoik</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Butan-1-ol → But-1-ena</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Latih Tubi Penamaan IUPAC (Alkana, Alkena, Alkuna &amp; Alkohol)</strong><span class='en-sub'>Drill 11: IUPAC Naming Drill (Alkanes, Alkenes, Alkynes &amp; Alcohols)</span>
+<div style='margin:3px 0 5px;'>Nyatakan nama IUPAC yang tepat bagi setiap formula struktur berikut:<span class='en-sub'>State the accurate IUPAC name for each of the following structural formulae:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Namakan kesemua 3 isomer bagi pentana (C₅H₁₂):<span class='en-sub'>Name all 3 structural isomers of pentane (C₅H₁₂):</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Nyatakan nama IUPAC bagi: (i) CH₃–C≡C–CH₃  dan  (ii) CH₂=C(CH₃)–CH₂–CH₃<span class='en-sub'>State the IUPAC names of: (i) CH₃–C≡C–CH₃  and  (ii) CH₂=C(CH₃)–CH₂–CH₃</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Nyatakan nama IUPAC bagi kedua-dua isomer alkohol C₃H₇OH:<span class='en-sub'>State the IUPAC names of both alcohol isomers of C₃H₇OH:</span></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lukisan Formula Struktur Isomer Alkena &amp; Ester</strong><span class='en-sub'>Drill 12: Drawing Structural Formulae of Alkene Isomer &amp; Ester</span>
+<div style='margin:3px 0 5px;'>Lukiskan formula struktur lengkap (tunjukkan semua ikatan kovalen) bagi but-2-ena dan propil metanoat.<span class='en-sub'>Draw complete structural formulae (showing all covalent bonds) for but-2-ene and propyl methanoate.</span></div>
+<div class='draw-box'><strong>Kotak A: But-2-ena (CH₃–CH=CH–CH₃ — ikatan ganda dua pada C2=C3)</strong> / <em>Box A: But-2-ene (C=C double bond between C2 and C3)</em></div>
+<div class='draw-box'><strong>Kotak B: Propil metanoat (H–COO–CH₂–CH₂–CH₃ — tunjukkan ikatan C=O dan C–O–C)</strong> / <em>Box B: Propyl methanoate (show C=O and C–O–C bonds)</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah merupakan suatu HIDROKARBON?<span class='en-sub'>Which of the following substances is a HYDROCARBON?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Propena, C₃H₆<span class='en-sub'>Propene, C₃H₆</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Etanol, C₂H₅OH<span class='en-sub'>Ethanol, C₂H₅OH</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asid etanoik, CH₃COOH<span class='en-sub'>Ethanoic acid, CH₃COOH</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Etil etanoat, CH₃COOC₂H₅<span class='en-sub'>Ethyl ethanoate, CH₃COOC₂H₅</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Apakah formula am bagi siri homolog alkuna?<span class='en-sub'>What is the general formula of the alkyne homologous series?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>CₙH₂ₙ₊₂ , n = 1, 2, 3...</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>CₙH₂ₙ₋₂ , n = 2, 3, 4...</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>CₙH₂ₙ , n = 2, 3, 4...</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>CₙH₂ₙ₊₁OH , n = 1, 2, 3...</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Apakah nama kumpulan berfungsi bagi siri homolog asid karboksilik?<span class='en-sub'>What is the name of the functional group of carboxylic acids?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Hidroksil (–OH)<span class='en-sub'>Hydroxyl (–OH)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Karboksilat (–COO–)<span class='en-sub'>Carboxylate (–COO–)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Karboksil (–COOH)<span class='en-sub'>Carboxyl (–COOH)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Karbonil (C=O)<span class='en-sub'>Carbonyl (C=O)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Apakah tujuan utama proses PERETAKAN (cracking) dalam industri penapisan petroleum?<span class='en-sub'>What is the main purpose of CRACKING in petroleum refining?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Memisahkan pecahan petroleum mengikut takat didih<span class='en-sub'>Separating petroleum fractions by boiling point</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menggabungkan molekul kecil menjadi polimer panjang<span class='en-sub'>Combining small molecules into long polymers</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mengoksidakan alkana menjadi asid karboksilik<span class='en-sub'>Oxidising alkanes to carboxylic acids</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Memecahkan molekul hidrokarbon rantai panjang kepada molekul lebih pendek dan alkena berguna<span class='en-sub'>Breaking long-chain hydrocarbons into shorter useful molecules and alkenes</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Etena bertindak balas dengan stim (H₂O) untuk menghasilkan etanol secara industri. Apakah mangkin, suhu dan tekanan yang digunakan?<span class='en-sub'>Ethene reacts with steam to manufacture ethanol industrially. What catalyst, temperature and pressure are used?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Nikel, 180 °C, 1 atm<span class='en-sub'>Nickel, 180 °C, 1 atm</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid fosforik (H₃PO₄), 300 °C, 60 atm<span class='en-sub'>Phosphoric acid (H₃PO₄), 300 °C, 60 atm</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asid sulfurik pekat, 170 °C, 1 atm<span class='en-sub'>Conc. H₂SO₄, 170 °C, 1 atm</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Serpihan porselin (Al₂O₃), 450 °C, 200 atm<span class='en-sub'>Porcelain chips (Al₂O₃), 450 °C, 200 atm</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Apakah nama enzim yang dirembeskan oleh yis untuk menukarkan glukosa kepada etanol dan gas karbon dioksida?<span class='en-sub'>What is the name of the enzyme secreted by yeast to convert glucose into ethanol and CO₂?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Zimase<span class='en-sub'>Zymase</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Amilase<span class='en-sub'>Amylase</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Protease</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Lipase</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Antara yang berikut, yang manakah merupakan ciri-ciri ahli dalam satu siri homolog yang sama?<span class='en-sub'>Which of the following are characteristics of members of the same homologous series?</span></div>
+<div class="k1-stmts">
+<div>I   Mempunyai formula am dan kumpulan berfungsi yang sama<span class='en-sub' style='margin-left:18px;'>I   Share the same general formula and functional group</span></div>
+<div>II  Ahli berturutan berbeza dengan satu unit –CH₂– (JMR bertambah 14)<span class='en-sub' style='margin-left:18px;'>II  Consecutive members differ by –CH₂– (RMM +14)</span></div>
+<div>III Mempunyai sifat kimia yang serupa<span class='en-sub' style='margin-left:18px;'>III Have similar chemical properties</span></div>
+<div>IV  Mempunyai takat didih yang sama bagi semua ahli<span class='en-sub' style='margin-left:18px;'>IV  Have the same boiling point for all members</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Antara yang berikut, yang manakah sifat fizik bagi ester seperti etil etanoat?<span class='en-sub'>Which of the following is a physical property of esters such as ethyl ethanoate?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pepejal putih dengan takat lebur tinggi<span class='en-sub'>White solid with high melting point</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Larut sepenuhnya dalam air dan menukarkan litmus biru ke merah<span class='en-sub'>Completely soluble in water and acidic</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gas tidak berwarna berbau sengit<span class='en-sub'>Pungent colourless gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Cecair tidak berwarna berbau harum buah-buahan, mudah meruap dan tidak larut dalam air<span class='en-sub'>Sweet fruity-smelling volatile colourless liquid, insoluble in water</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Gas metana bertindak balas dengan gas klorin di bawah cahaya matahari (sinaran UV) menghasilkan klorometana dan gas hidrogen klorida. Apakah jenis tindak balas ini?<span class='en-sub'>Methane reacts with chlorine under UV sunlight to form chloromethane and HCl. What type of reaction is this?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tindak balas penukargantian<span class='en-sub'>Substitution reaction</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tindak balas penambahan<span class='en-sub'>Addition reaction</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tindak balas pendehidratan<span class='en-sub'>Dehydration reaction</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tindak balas pengesteran<span class='en-sub'>Esterification reaction</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Mengapakah takat didih meningkat daripada metana (CH₄) kepada pentana (C₅H₁₂) apabila bilangan atom karbon per molekul bertambah?<span class='en-sub'>Why does boiling point increase from methane (CH₄) to pentane (C₅H₁₂) as the number of carbon atoms increases?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ikatan kovalen C–H menjadi semakin kuat<span class='en-sub'>C–H covalent bonds become stronger</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Saiz molekul bertambah, daya tarikan antara molekul (van der Waals) semakin kuat dan lebih banyak tenaga haba diperlukan<span class='en-sub'>Molecular size increases, intermolecular van der Waals forces become stronger requiring more heat energy</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bilangan ikatan hidrogen bertambah<span class='en-sub'>Number of hydrogen bonds increases</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Alkana bertukar menjadi sebatian ion<span class='en-sub'>Alkanes become ionic compounds</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Rajah 11 menunjukkan susunan radas pendehidratan etanol. Apakah nama gas yang terkumpul di dalam tabung uji dan pemerhatiannya apabila diuji dengan air bromin?<span class='en-sub'>Diagram 11 shows dehydration of ethanol. Name the gas collected and its observation with bromine water.</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b2_dehydration_setup.png" alt="t5_b2_dehydration_setup"/><div class="diagram-cap">Rajah 11: Susunan radas pendehidratan etanol<br/><em>Diagram 11: Dehydration of ethanol setup</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gas etana ; warna perang air bromin kekal<span class='en-sub'>Ethane gas ; brown bromine remains unchanged</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Gas karbon dioksida ; air kapur keruh<span class='en-sub'>CO₂ gas ; limewater turns chalky</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gas etena ; warna perang air bromin dinyahwarnakan menjadi tidak berwarna<span class='en-sub'>Ethene gas ; brown bromine water is decolourised</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gas hidrogen ; bunyi &#x27;pop&#x27; dengan kayu uji menyala<span class='en-sub'>Hydrogen gas ; &#x27;pop&#x27; sound</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Asid etanoik, CH₃COOH ialah asid lemah yang menunjukkan sifat asid lazim. Antara tindak balas berikut, yang manakah berlaku dengan asid etanoik?<span class='en-sub'>Ethanoic acid, CH₃COOH shows typical acidic properties. Which reactions occur with ethanoic acid?</span></div>
+<div class="k1-stmts">
+<div>I   + Pita magnesium → Magnesium etanoat + gas H₂<span class='en-sub' style='margin-left:18px;'>I   + Mg ribbon → Magnesium ethanoate + H₂</span></div>
+<div>II  + Kalsium karbonat → Kalsium etanoat + H₂O + gas CO₂<span class='en-sub' style='margin-left:18px;'>II  + CaCO₃ → Calcium ethanoate + H₂O + CO₂</span></div>
+<div>III + Larutan NaOH → Natrium etanoat + H₂O<span class='en-sub' style='margin-left:18px;'>III + NaOH → Sodium ethanoate + H₂O</span></div>
+<div>IV  + Logam kuprum → Kuprum(II) etanoat + gas H₂<span class='en-sub' style='margin-left:18px;'>IV  + Copper metal → Copper(II) ethanoate + H₂</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Ahli alkana yang paling kecil yang mempunyai isomer struktur ialah...<span class='en-sub'>The smallest alkane member that exhibits structural isomerism is...</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Metana, CH₄<span class='en-sub'>Methane, CH₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Etana, C₂H₆<span class='en-sub'>Ethane, C₂H₆</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Propana, C₃H₈<span class='en-sub'>Propane, C₃H₈</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Butana, C₄H₁₀<span class='en-sub'>Butane, C₄H₁₀</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>Apakah hasil yang terbentuk apabila gas propena, CH₃CH=CH₂ dialirkan ke dalam air bromin, Br₂?<span class='en-sub'>What product is formed when propene gas, CH₃CH=CH₂ is bubbled into bromine water, Br₂?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>1-bromopropana<span class='en-sub'>1-bromopropane</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>1,2-dibromopropana<span class='en-sub'>1,2-dibromopropane</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>1,3-dibromopropana<span class='en-sub'>1,3-dibromopropane</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>2,2-dibromopropana<span class='en-sub'>2,2-dibromopropane</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Apakah nama IUPAC bagi ester yang mempunyai formula struktur CH₃CH₂COOCH₃?<span class='en-sub'>What is the IUPAC name of the ester with structural formula CH₃CH₂COOCH₃?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Etil metanoat<span class='en-sub'>Ethyl methanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Propil metanoat<span class='en-sub'>Propyl methanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Metil propanoat<span class='en-sub'>Methyl propanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Etil etanoat<span class='en-sub'>Ethyl ethanoate</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>Dalam satu proses peretakan bermangkin, dekana (C₁₀H₂₂) diretakkan menjadi heksana (C₆H₁₄) dan dua molekul alkena X:<br/>C₁₀H₂₂ → C₆H₁₄ + 2X<br/>Apakah formula molekul bagi alkena X?<span class='en-sub'>In cracking: C₁₀H₂₂ → C₆H₁₄ + 2X. What is the molecular formula of alkene X?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>C₂H₄</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>C₄H₈</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>C₂H₆</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>C₃H₆</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>Berapakah bilangan isomer struktur alkohol bagi formula molekul C₄H₉OH?<span class='en-sub'>How many structural alcohol isomers exist for the molecular formula C₄H₉OH?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>2</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>4</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>3</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>5</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>14.0 g gas butena (C₄H₈) terbakar lengkap dalam oksigen berlebihan:<br/>C₄H₈(g) + 6O₂(g) → 4CO₂(g) + 4H₂O(ce)<br/>Hitungkan isi padu gas CO₂ yang terhasil pada keadaan bilik. [JAR: H = 1, C = 12; Vₘ = 24 dm³ mol⁻¹]<span class='en-sub'>14.0 g of butene (C₄H₈) burns completely: C₄H₈ + 6O₂ → 4CO₂ + 4H₂O. Calculate the volume of CO₂ produced at room conditions.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>6.0 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>12.0 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>24.0 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>48.0 dm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>Apakah nama IUPAC yang tepat bagi alkana berformula struktur (CH₃)₂CH–CH₂–CH₃?<span class='en-sub'>What is the accurate IUPAC name for the alkane (CH₃)₂CH–CH₂–CH₃?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pentana<span class='en-sub'>Pentane</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>3-metilbutana<span class='en-sub'>3-methylbutane</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2,2-dimetilpropana<span class='en-sub'>2,2-dimethylpropane</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>2-metilbutana<span class='en-sub'>2-methylbutane</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Sebatian organik P (C₃H₈O) menjalani dua tindak balas:<br/>• Tindak balas I (P + Al₂O₃ panas) → Gas Q (menyahwarnakan air bromin)<br/>• Tindak balas II (P + K₂Cr₂O₇ berasid, refluks) → Cecair R (pH 3)<br/>Jika P dan R dipanaskan bersama H₂SO₄ pekat, apakah nama ester yang terhasil?<span class='en-sub'>Compound P (C₃H₈O) gives alkene Q via dehydration and acidic liquid R via oxidation. Heating P + R with conc. H₂SO₄ forms which ester?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Propil propanoat<span class='en-sub'>Propyl propanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Etil propanoat<span class='en-sub'>Ethyl propanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Propil etanoat<span class='en-sub'>Propyl ethanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Butil propanoat<span class='en-sub'>Butyl propanoate</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Antara sebatian karbon berikut, yang manakah merupakan sebatian TAK ORGANIK?<span class='en-sub'>Which of the following carbon compounds is an INORGANIC compound?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Metana, CH₄<span class='en-sub'>Methane, CH₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kalsium karbonat, CaCO₃<span class='en-sub'>Calcium carbonate, CaCO₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Glukosa, C₆H₁₂O₆<span class='en-sub'>Glucose, C₆H₁₂O₆</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid metanoik, HCOOH<span class='en-sub'>Methanoic acid, HCOOH</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Pecahan petroleum manakah yang mempunyai takat didih paling tinggi (&gt; 350 °C) dan digunakan untuk menurap permukaan jalan raya?<span class='en-sub'>Which petroleum fraction has the highest boiling point (&gt; 350 °C) and is used for paving roads?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kerosin<span class='en-sub'>Kerosene</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Nafta<span class='en-sub'>Naphtha</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bitumen</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Diesel</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Apakah formula am bagi siri homolog asid karboksilik?<span class='en-sub'>What is the general formula of the carboxylic acid homologous series?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>CₙH₂ₙ₊₁COOH , n = 0, 1, 2, 3...</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>CₙH₂ₙ₊₁OH , n = 1, 2, 3...</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>CₙH₂ₙCOOH , n = 1, 2, 3...</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>CₘH₂ₘ₊₁COOCₙH₂ₙ₊₁ , m = 0, 1... ; n = 1, 2...</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Apakah nama kumpulan berfungsi yang terdapat dalam semua molekul ester?<span class='en-sub'>What is the name of the functional group present in all ester molecules?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kumpulan hidroksil (–OH)<span class='en-sub'>Hydroxyl group (–OH)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kumpulan karboksil (–COOH)<span class='en-sub'>Carboxyl group (–COOH)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ikatan ganda dua (C=C)<span class='en-sub'>Double bond (C=C)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kumpulan karboksilat (–COO–)<span class='en-sub'>Carboxylate group (–COO–)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Minyak sayuran cecair (lemak tak tepu) ditukarkan kepada marjerin pepejal melalui tindak balas penghidrogenan. Apakah mangkin dan suhu yang digunakan?<span class='en-sub'>Liquid vegetable oil (unsaturated fat) is converted into solid margarine by hydrogenation. What catalyst and temperature are used?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid fosforik (H₃PO₄), 300 °C<span class='en-sub'>Phosphoric acid (H₃PO₄), 300 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Nikel (Ni), 180 °C<span class='en-sub'>Nickel (Ni), 180 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Aluminium oksida (Al₂O₃), 400 °C<span class='en-sub'>Aluminium oxide (Al₂O₃), 400 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid sulfurik pekat (H₂SO₄), 70 °C<span class='en-sub'>Concentrated H₂SO₄, 70 °C</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Antara reagen berikut, yang manakah sesuai digunakan sebagai agen pengoksidaan untuk menukarkan etanol kepada asid etanoik di makmal?<span class='en-sub'>Which of the following reagents is suitable as an oxidising agent to convert ethanol to ethanoic acid in the laboratory?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air bromin<span class='en-sub'>Bromine water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Larutan natrium hidroksida akueus<span class='en-sub'>Aqueous sodium hydroxide solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Larutan kalium dikromat(VI) berasid<span class='en-sub'>Acidified potassium dichromate(VI) solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Serpihan porselin panas<span class='en-sub'>Hot porcelain chips</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Antara sebatian organik berikut, yang manakah dikelaskan sebagai BUKAN HIDROKARBON?<span class='en-sub'>Which of the following organic compounds are classified as NON-HYDROCARBONS?</span></div>
+<div class="k1-stmts">
+<div>I   Propan-1-ol, C₃H₇OH<span class='en-sub' style='margin-left:18px;'>I   Propan-1-ol, C₃H₇OH</span></div>
+<div>II  Asid butanoik, C₃H₇COOH<span class='en-sub' style='margin-left:18px;'>II  Butanoic acid, C₃H₇COOH</span></div>
+<div>III Metil etanoat, CH₃COOCH₃<span class='en-sub' style='margin-left:18px;'>III Methyl ethanoate, CH₃COOCH₃</span></div>
+<div>IV  But-1-ena, C₄H₈<span class='en-sub' style='margin-left:18px;'>IV  But-1-ene, C₄H₈</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Apakah maksud ISOMER dalam kimia organik?<span class='en-sub'>What is the meaning of ISOMERS in organic chemistry?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Molekul yang mempunyai formula struktur sama tetapi formula molekul berbeza<span class='en-sub'>Molecules with the same structural formula but different molecular formulae</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Molekul yang berbeza dengan satu kumpulan –CH₂– antara satu sama lain<span class='en-sub'>Molecules differing by a –CH₂– unit from one another</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Atom unsur yang sama dengan bilangan neutron berbeza<span class='en-sub'>Atoms of the same element with different numbers of neutrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Molekul yang mempunyai formula molekul sama tetapi formula struktur berbeza<span class='en-sub'>Molecules with the same molecular formula but different structural formulae</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Etanol (C₂H₅OH) larut sepenuhnya dalam air, manakala pentan-1-ol (C₅H₁₁OH) hanya sedikit larut dalam air. Mengapakah keterlarutan alkohol dalam air berkurang apabila bilangan atom karbon bertambah?<span class='en-sub'>Ethanol (C₂H₅OH) is completely soluble in water, whereas pentan-1-ol (C₅H₁₁OH) is only slightly soluble. Why does solubility of alcohols in water decrease as the number of carbon atoms increases?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kumpulan hidroksil (–OH) hilang daripada molekul<span class='en-sub'>The hydroxyl group (–OH) disappears from the molecule</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Saiz bahagian rantai hidrokarbon yang tidak larut dalam air semakin panjang<span class='en-sub'>The size of the water-insoluble hydrocarbon chain becomes longer</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Alkohol rantai panjang menjadi sebatian ion<span class='en-sub'>Long-chain alcohols become ionic compounds</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Bilangan ikatan ganda dua C=C bertambah<span class='en-sub'>The number of C=C double bonds increases</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Apakah pemerhatian apabila gas propena dialirkan ke dalam larutan kalium manganat(VII) berasid?<span class='en-sub'>What is observed when propene gas is bubbled into acidified potassium manganate(VII) solution?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Warna ungu larutan dinyahwarnakan menjadi tidak berwarna<span class='en-sub'>The purple solution is decolourised to colourless</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Warna jingga larutan bertukar menjadi hijau<span class='en-sub'>The orange solution turns green</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mendakan putih terbentuk<span class='en-sub'>A white precipitate is formed</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tiada perubahan warna diperhatikan<span class='en-sub'>No colour change is observed</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Beribu-ribu molekul etena (CH₂=CH₂) bergabung pada suhu 200 °C dan tekanan 2000 atm membentuk polimer polietena. Apakah perubahan ikatan yang berlaku semasa tindak balas ini?<span class='en-sub'>Thousands of ethene (CH₂=CH₂) molecules combine at 200 °C and 2000 atm to form polyethene. What bond change occurs during this reaction?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ikatan tunggal C–C bertukar menjadi ikatan ganda dua C=C<span class='en-sub'>C–C single bonds change into C=C double bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atom hidrogen disingkirkan sebagai gas H₂<span class='en-sub'>Hydrogen atoms are eliminated as H₂ gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ikatan ganda dua C=C terbuka menjadi ikatan tunggal C–C membentuk rantai panjang<span class='en-sub'>C=C double bonds open up into C–C single bonds forming a long chain</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Molekul air disingkirkan antara monomer<span class='en-sub'>Water molecules are eliminated between monomers</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Antara pernyataan berikut, yang manakah BENAR tentang sifat kimia etanol, C₂H₅OH?<span class='en-sub'>Which of the following statements are TRUE about the chemical properties of ethanol, C₂H₅OH?</span></div>
+<div class="k1-stmts">
+<div>I   Terbakar lengkap dengan nyalaan biru tanpa jelaga membentuk CO₂ dan H₂O<span class='en-sub' style='margin-left:18px;'>I   Burns completely with a clean blue sootless flame forming CO₂ and H₂O</span></div>
+<div>II  Dioksidakan oleh KMnO₄ berasid membentuk asid etanoik<span class='en-sub' style='margin-left:18px;'>II  Oxidised by acidified KMnO₄ to form ethanoic acid</span></div>
+<div>III Didehidratkan oleh serpihan porselin panas membentuk gas etena dan air<span class='en-sub' style='margin-left:18px;'>III Dehydrated by hot porcelain chips to form ethene gas and water</span></div>
+<div>IV  Bertindak balas dengan kalsium karbonat membebaskan gas CO₂<span class='en-sub' style='margin-left:18px;'>IV  Reacts with calcium carbonate releasing CO₂ gas</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Pasangan asid karboksilik dan alkohol manakah yang dipanaskan bersama asid sulfurik pekat untuk menghasilkan ester BUTIL ETANOAT (CH₃COOC₄H₉)?<span class='en-sub'>Which pair of carboxylic acid and alcohol is heated with concentrated H₂SO₄ to produce BUTYL ETHANOATE (CH₃COOC₄H₉)?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid butanoik dan etanol<span class='en-sub'>Butanoic acid and ethanol</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid etanoik dan butan-1-ol<span class='en-sub'>Ethanoic acid and butan-1-ol</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asid metanoik dan butan-1-ol<span class='en-sub'>Methanoic acid and butan-1-ol</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid etanoik dan propan-1-ol<span class='en-sub'>Ethanoic acid and propan-1-ol</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Merujuk Rajah 34 (Peta Saling Pertukaran Siri Homolog), apakah jenis tindak balas bagi menukarkan (i) alkena kepada alkohol, dan (ii) alkohol kepada asid karboksilik?<span class='en-sub'>Referring to Diagram 34 (Homologous Series Interconversion Map), what reaction types convert (i) alkene to alcohol, and (ii) alcohol to carboxylic acid?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b2_organic_map.png" alt="t5_b2_organic_map"/><div class="diagram-cap">Rajah 34: Peta saling pertukaran siri homolog<br/><em>Diagram 34: Homologous series interconversion map</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>(i) Penghidratan  ;  (ii) Pengoksidaan<span class='en-sub'>(i) Hydration  ;  (ii) Oxidation</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>(i) Pendehidratan  ;  (ii) Penghidrogenan<span class='en-sub'>(i) Dehydration  ;  (ii) Hydrogenation</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>(i) Penghidrogenan  ;  (ii) Pengesteran<span class='en-sub'>(i) Hydrogenation  ;  (ii) Esterification</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>(i) Penukargantian  ;  (ii) Pendehidratan<span class='en-sub'>(i) Substitution  ;  (ii) Dehydration</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Antara sebatian organik berikut, yang manakah TIDAK mempunyai isomer struktur dalam siri homolognya sendiri?<span class='en-sub'>Which of the following organic compounds do NOT have structural isomers within their own homologous series?</span></div>
+<div class="k1-stmts">
+<div>I   Propana, C₃H₈<span class='en-sub' style='margin-left:18px;'>I   Propane, C₃H₈</span></div>
+<div>II  Propena, C₃H₆<span class='en-sub' style='margin-left:18px;'>II  Propene, C₃H₆</span></div>
+<div>III Etanol, C₂H₅OH<span class='en-sub' style='margin-left:18px;'>III Ethanol, C₂H₅OH</span></div>
+<div>IV  Butana, C₄H₁₀<span class='en-sub' style='margin-left:18px;'>IV  Butane, C₄H₁₀</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Antara hidrokarbon berikut, yang manakah terbakar di udara dengan nyalaan PALING BERJELAGA? [JAR: H = 1, C = 12]<span class='en-sub'>Which of the following hydrocarbons burns in air with the SOOTIEST flame? [RAM: H = 1, C = 12]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Propana, C₃H₈<span class='en-sub'>Propane, C₃H₈</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Butana, C₄H₁₀<span class='en-sub'>Butane, C₄H₁₀</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>But-1-ena, C₄H₈<span class='en-sub'>But-1-ene, C₄H₈</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>But-1-una, C₄H₆<span class='en-sub'>But-1-yne, C₄H₆</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>45.0 g glukosa (C₆H₁₂O₆) mengalami penapaian lengkap oleh yis mengikut persamaan:<br/>C₆H₁₂O₆(ak) → 2C₂H₅OH(ak) + 2CO₂(g)<br/>Hitungkan jisim maksimum etanol yang terhasil. [JAR: H = 1, C = 12, O = 16]<span class='en-sub'>45.0 g of glucose (C₆H₁₂O₆) undergoes complete fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Calculate the maximum mass of ethanol produced. [RAM: H = 1, C = 12, O = 16]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>23.0 g</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>11.5 g</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>46.0 g</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>92.0 g</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>Apakah nama IUPAC bagi alkena yang mempunyai formula struktur CH₂=C(CH₃)–CH₂–CH₃?<span class='en-sub'>What is the IUPAC name of the alkene with structural formula CH₂=C(CH₃)–CH₂–CH₃?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>3-metilbut-3-ena<span class='en-sub'>3-methylbut-3-ene</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2-metilbut-1-ena<span class='en-sub'>2-methylbut-1-ene</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2-metilbut-2-ena<span class='en-sub'>2-methylbut-2-ene</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pent-1-ena<span class='en-sub'>Pent-1-ene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>Antara sebatian berikut, yang manakah merupakan isomer struktur bagi formula molekul C₅H₁₂?<span class='en-sub'>Which of the following compounds are structural isomers with molecular formula C₅H₁₂?</span></div>
+<div class="k1-stmts">
+<div>I   Pentana<span class='en-sub' style='margin-left:18px;'>I   Pentane</span></div>
+<div>II  2-metilbutana<span class='en-sub' style='margin-left:18px;'>II  2-methylbutane</span></div>
+<div>III 2,2-dimetilpropana<span class='en-sub' style='margin-left:18px;'>III 2,2-dimethylpropane</span></div>
+<div>IV  2-metilpentana<span class='en-sub' style='margin-left:18px;'>IV  2-methylpentane</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Hidrokarbon X (JMR = 56) menyahwarnakan air bromin. X menjalani urutan tindak balas:<br/>• X + stim (H₃PO₄, 300 °C, 60 atm) → Alkohol Y (C₄H₉OH)<br/>• Y + KMnO₄ berasid (refluks) → Asid Z<br/>• Asid Z + Metanol (H₂SO₄ pekat) → Ester W<br/>Apakah nama IUPAC bagi Ester W? [JAR: H = 1, C = 12]<span class='en-sub'>Hydrocarbon X (RMM = 56) decolourises bromine water. X undergoes hydration to alcohol Y (C₄H₉OH), then oxidation to acid Z. Acid Z reacts with methanol (conc. H₂SO₄) to form ester W. Name ester W.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Butil metanoat<span class='en-sub'>Butyl methanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Etil butanoat<span class='en-sub'>Ethyl butanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Metil propanoat<span class='en-sub'>Methyl propanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Metil butanoat<span class='en-sub'>Methyl butanoate</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah merupakan suatu HIDROKARBON TAK TEPU?<span class='en-sub'>Which of the following substances is an UNSATURATED HYDROCARBON?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Etana, C₂H₆<span class='en-sub'>Ethane, C₂H₆</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Butana, C₄H₁₀<span class='en-sub'>Butane, C₄H₁₀</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pent-2-ena, C₅H₁₀<span class='en-sub'>Pent-2-ene, C₅H₁₀</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Propan-1-ol, C₃H₇OH</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Apakah mangkin yang biasa digunakan dalam proses peretakan bermangkin molekul hidrokarbon rantai panjang?<span class='en-sub'>What catalyst is commonly used in the catalytic cracking of long-chain hydrocarbons?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Campuran aluminium oksida (Al₂O₃) dan silikon(IV) oksida (SiO₂)<span class='en-sub'>Mixture of aluminium oxide (Al₂O₃) and silicon(IV) oxide (SiO₂)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Serbuk besi (Fe)<span class='en-sub'>Iron powder (Fe)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Vanadium(V) oksida (V₂O₅)<span class='en-sub'>Vanadium(V) oxide (V₂O₅)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid sulfurik pekat (H₂SO₄)<span class='en-sub'>Concentrated sulphuric acid (H₂SO₄)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Apakah formula am bagi siri homolog alkohol?<span class='en-sub'>What is the general formula of the alcohol homologous series?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>CₙH₂ₙ₊₂ , n = 1, 2, 3...</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>CₙH₂ₙOH , n = 1, 2, 3...</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>CₙH₂ₙ₊₁COOH , n = 0, 1, 2...</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>CₙH₂ₙ₊₁OH , n = 1, 2, 3...</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Apakah kumpulan berfungsi bagi siri homolog alkuna seperti etuna (C₂H₂) dan propuna (C₃H₄)?<span class='en-sub'>What is the functional group of the alkyne homologous series such as ethyne (C₂H₂) and propyne (C₃H₄)?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ikatan ganda dua karbon-karbon (C=C)<span class='en-sub'>Carbon-carbon double bond (C=C)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ikatan ganda tiga karbon-karbon (C≡C)<span class='en-sub'>Carbon-carbon triple bond (C≡C)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ikatan tunggal karbon-karbon (C–C)<span class='en-sub'>Carbon-carbon single bond (C–C)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kumpulan hidroksil (–OH)<span class='en-sub'>Hydroxyl group (–OH)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Apakah syarat yang diperlukan supaya gas etana (C₂H₆) dapat bertindak balas dengan gas klorin (Cl₂) membentuk kloroetana dan hidrogen klorida?<span class='en-sub'>What condition is required for ethane gas (C₂H₆) to react with chlorine gas (Cl₂) to form chloroethane and HCl?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kehadiran cahaya matahari atau sinaran ultraungu (UV)<span class='en-sub'>Presence of sunlight or ultraviolet (UV) radiation</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kehadiran mangkin nikel pada 180 °C<span class='en-sub'>Presence of nickel catalyst at 180 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kehadiran asid fosforik pada 300 °C dan 60 atm<span class='en-sub'>Presence of phosphoric acid at 300 °C and 60 atm</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Dalam keadaan gelap sepenuhnya pada suhu bilik<span class='en-sub'>In complete darkness at room temperature</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Apakah julat suhu optimum bagi penapaian larutan glukosa menggunakan yis untuk menghasilkan etanol?<span class='en-sub'>What is the optimum temperature range for fermenting glucose solution using yeast to produce ethanol?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>0 °C – 10 °C</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>15 °C – 20 °C</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>30 °C – 37 °C</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>78 °C – 100 °C</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Antara padanan pecahan petroleum dan kegunaannya berikut, yang manakah BETUL?<span class='en-sub'>Which of the following pairs of petroleum fractions and their uses are CORRECT?</span></div>
+<div class="k1-stmts">
+<div>I   Kerosin — bahan api pesawat jet<span class='en-sub' style='margin-left:18px;'>I   Kerosene — jet aircraft fuel</span></div>
+<div>II  Diesel — bahan api lori dan bas<span class='en-sub' style='margin-left:18px;'>II  Diesel — fuel for lorries and buses</span></div>
+<div>III Nafta — bahan mentah industri petrokimia dan plastik<span class='en-sub' style='margin-left:18px;'>III Naphtha — feedstock for petrochemical &amp; plastic industry</span></div>
+<div>IV  Gas petroleum — minyak pelincir enjin<span class='en-sub' style='margin-left:18px;'>IV  Petroleum gas — engine lubricating oil</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Mengapakah ester seperti pentil etanoat (bau pisang) dan oktil etanoat (bau oren) digunakan secara meluas dalam industri makanan dan kosmetik?<span class='en-sub'>Why are esters such as pentyl ethanoate (banana scent) and octyl ethanoate (orange scent) widely used in food and cosmetic industries?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bersifat sangat berasid untuk membunuh bakteria<span class='en-sub'>Highly acidic to kill bacteria</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mempunyai takat didih melebihi 400 °C<span class='en-sub'>Have boiling points above 400 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Berfungsi sebagai agen pengoksidaan kuat<span class='en-sub'>Act as strong oxidising agents</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Berbau harum buah-buahan, mudah meruap dan tidak toksik pada kepekatan rendah<span class='en-sub'>Have sweet fruity aromas, are volatile, and non-toxic in low concentrations</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Apakah perbezaan formula dan jisim molekul relatif (JMR) antara propan-1-ol (C₃H₇OH) dengan ahli seterusnya butan-1-ol (C₄H₉OH)? [JAR: H = 1, C = 12]<span class='en-sub'>What is the difference in formula and relative molecular mass (RMM) between propan-1-ol (C₃H₇OH) and the next member butan-1-ol (C₄H₉OH)? [RAM: H = 1, C = 12]</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Berbeza dengan –CH₃– dan JMR bertambah 15<span class='en-sub'>Differ by –CH₃– and RMM increases by 15</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Berbeza dengan –OH dan JMR bertambah 17<span class='en-sub'>Differ by –OH and RMM increases by 17</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Berbeza dengan –CH₂– dan JMR bertambah 14<span class='en-sub'>Differ by –CH₂– and RMM increases by 14</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Berbeza dengan –C₂H₄– dan JMR bertambah 28<span class='en-sub'>Differ by –C₂H₄– and RMM increases by 28</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Pembakaran hidrokarbon dalam bekalan oksigen yang terhad menghasilkan zarah jelaga hitam (C) dan sejenis gas beracun yang mengurangkan keupayaan darah mengangkut oksigen. Namakan gas beracun itu.<span class='en-sub'>Incomplete combustion of hydrocarbons in limited oxygen produces black soot (C) and a toxic gas that reduces blood&#x27;s oxygen-carrying capacity. Name this toxic gas.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Karbon monoksida, CO<span class='en-sub'>Carbon monoxide, CO</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Karbon dioksida, CO₂<span class='en-sub'>Carbon dioxide, CO₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Nitrogen dioksida, NO₂<span class='en-sub'>Nitrogen dioxide, NO₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Sulfur dioksida, SO₂<span class='en-sub'>Sulphur dioxide, SO₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Rajah 51 menunjukkan susunan radas pendehidratan di mana etanol digantikan dengan cecair PROPAN-1-OL (C₃H₇OH). Apakah gas hidrokarbon yang terkumpul di dalam tabung uji?<span class='en-sub'>Diagram 51 shows a dehydration apparatus where ethanol is replaced by PROPAN-1-OL (C₃H₇OH). What hydrocarbon gas is collected in the test tube?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b2_dehydration_setup.png" alt="t5_b2_dehydration_setup"/><div class="diagram-cap">Rajah 51: Susunan radas pendehidratan alkohol<br/><em>Diagram 51: Alcohol dehydration setup</em></div></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gas etena, C₂H₄<span class='en-sub'>Ethene gas, C₂H₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Gas propana, C₃H₈<span class='en-sub'>Propane gas, C₃H₈</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gas but-1-ena, C₄H₈<span class='en-sub'>But-1-ene gas, C₄H₈</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gas propena, C₃H₆<span class='en-sub'>Propene gas, C₃H₆</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>Antara tindak balas berikut, yang manakah merupakan tindak balas PENAMBAHAN bagi gas etena (C₂H₄)?<span class='en-sub'>Which of the following are ADDITION reactions of ethene gas (C₂H₄)?</span></div>
+<div class="k1-stmts">
+<div>I   Etena + H₂ (Ni, 180 °C) → Etana<span class='en-sub' style='margin-left:18px;'>I   Ethene + H₂ (Ni, 180 °C) → Ethane</span></div>
+<div>II  Etena + Br₂ → 1,2-dibromoetana<span class='en-sub' style='margin-left:18px;'>II  Ethene + Br₂ → 1,2-dibromoethane</span></div>
+<div>III Etena + H₂O (H₃PO₄, 300 °C, 60 atm) → Etanol<span class='en-sub' style='margin-left:18px;'>III Ethene + H₂O (H₃PO₄, 300 °C, 60 atm) → Ethanol</span></div>
+<div>IV  Etena + Cl₂ (UV) → Kloroetana + HCl<span class='en-sub' style='margin-left:18px;'>IV  Ethene + Cl₂ (UV) → Chloroethane + HCl</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Apakah hasil yang terbentuk apabila asid propanoik (C₂H₅COOH) ditambahkan kepada pepejal natrium karbonat (Na₂CO₃)?<span class='en-sub'>What products are formed when propanoic acid (C₂H₅COOH) is added to solid sodium carbonate (Na₂CO₃)?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Natrium propanoat, air dan gas karbon dioksida<span class='en-sub'>Sodium propanoate, water and carbon dioxide gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Natrium propanoat dan gas hidrogen<span class='en-sub'>Sodium propanoate and hydrogen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Natrium etanoat, air dan gas karbon dioksida<span class='en-sub'>Sodium ethanoate, water and carbon dioxide gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Propil natrium dan air<span class='en-sub'>Propyl sodium and water</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Apakah nama IUPAC bagi ester yang mempunyai formula struktur HCOOCH₂CH₂CH₃?<span class='en-sub'>What is the IUPAC name of the ester with structural formula HCOOCH₂CH₂CH₃?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Metil propanoat<span class='en-sub'>Methyl propanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Etil etanoat<span class='en-sub'>Ethyl ethanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Propil metanoat<span class='en-sub'>Propyl methanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Butil metanoat<span class='en-sub'>Butyl methanoate</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Apabila bilangan atom karbon per molekul meningkat daripada metana (CH₄) kepada oktana (C₈H₁₈) dalam siri alkana, perubahan manakah yang berlaku?<span class='en-sub'>As the number of carbon atoms per molecule increases from methane (CH₄) to octane (C₈H₁₈) in the alkane series, which changes occur?</span></div>
+<div class="k1-stmts">
+<div>I   Takat didih dan takat lebur meningkat<span class='en-sub' style='margin-left:18px;'>I   Boiling point and melting point increase</span></div>
+<div>II  Kelikatan cecair bertambah<span class='en-sub' style='margin-left:18px;'>II  Viscosity of the liquid increases</span></div>
+<div>III Kemudahbakaran berkurang dan nyalaan lebih berjelaga<span class='en-sub' style='margin-left:18px;'>III Flammability decreases and flame becomes sootier</span></div>
+<div>IV  Keterlarutan dalam air bertambah<span class='en-sub' style='margin-left:18px;'>IV  Solubility in water increases</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Tetradekana (C₁₄H₃₀) mengalami peretakan bermangkin mengikut persamaan:<br/>C₁₄H₃₀ → C₈H₁₈ + 2Y<br/>Apakah nama dan formula molekul bagi hidrokarbon Y?<span class='en-sub'>Tetradecane (C₁₄H₃₀) undergoes catalytic cracking: C₁₄H₃₀ → C₈H₁₈ + 2Y. What is the name and molecular formula of hydrocarbon Y?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Etena, C₂H₄<span class='en-sub'>Ethene, C₂H₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Propena, C₃H₆<span class='en-sub'>Propene, C₃H₆</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Propana, C₃H₈<span class='en-sub'>Propane, C₃H₈</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Heksena, C₆H₁₂<span class='en-sub'>Hexene, C₆H₁₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>9.2 g etanol (C₂H₅OH) terbakar lengkap mengikut persamaan:<br/>C₂H₅OH(ce) + 3O₂(g) → 2CO₂(g) + 3H₂O(ce)<br/>Hitungkan isi padu gas oksigen yang diperlukan pada STP. [JAR: H = 1, C = 12, O = 16; Vₘ pada STP = 22.4 dm³ mol⁻¹]<span class='en-sub'>9.2 g of ethanol (C₂H₅OH) burns completely: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Calculate the volume of O₂ gas required at STP. [Vₘ = 22.4 dm³ mol⁻¹]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>13.44 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>4.48 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>8.96 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>22.40 dm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>Berapakah bilangan isomer struktur alkena bagi formula molekul C₅H₁₀?<span class='en-sub'>How many structural alkene isomers exist for the molecular formula C₅H₁₀?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>2</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>3</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>4</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>5</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>Antara padanan formula struktur mampat dan nama IUPAC berikut, yang manakah TEPAT?<span class='en-sub'>Which of the following pairs of condensed structural formulae and IUPAC names are ACCURATE?</span></div>
+<div class="k1-stmts">
+<div>I   CH₃CH(OH)CH₃ — Propan-2-ol<span class='en-sub' style='margin-left:18px;'>I   CH₃CH(OH)CH₃ — Propan-2-ol</span></div>
+<div>II  CH₃CH₂C≡CH — But-1-una<span class='en-sub' style='margin-left:18px;'>II  CH₃CH₂C≡CH — But-1-yne</span></div>
+<div>III CH₃C(CH₃)₂CH₃ — 2,2-dimetilpropana<span class='en-sub' style='margin-left:18px;'>III CH₃C(CH₃)₂CH₃ — 2,2-dimethylpropane</span></div>
+<div>IV  CH₃CH(CH₃)CH₂CH₃ — 3-metilbutana<span class='en-sub' style='margin-left:18px;'>IV  CH₃CH(CH₃)CH₂CH₃ — 3-methylbutane</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>Sebatian cecair J (C₄H₁₀O) dipanaskan secara refluks dengan larutan K₂Cr₂O₇ berasid (jingga → hijau) menghasilkan cecair berasid K (C₄H₈O₂). Apabila K dipanaskan bersama etanol dan H₂SO₄ pekat, ester berbau nanas M terbentuk. Apakah formula struktur dan nama IUPAC bagi Ester M?<span class='en-sub'>Liquid J (C₄H₁₀O) is refluxed with acidified K₂Cr₂O₇ (orange → green) forming acidic liquid K (C₄H₈O₂). Heating K with ethanol and conc. H₂SO₄ forms pineapple-scented ester M. Identify M.</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>CH₃COOC₄H₉ — Butil etanoat<span class='en-sub'>CH₃COOC₄H₉ — Butyl ethanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>C₃H₇COOC₂H₅ — Etil butanoat<span class='en-sub'>C₃H₇COOC₂H₅ — Ethyl butanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>C₂H₅COOC₄H₉ — Butil propanoat<span class='en-sub'>C₂H₅COOC₄H₉ — Butyl propanoate</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>C₃H₇COOC₃H₇ — Propil butanoat<span class='en-sub'>C₃H₇COOC₃H₇ — Propyl butanoate</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Dua cecair tidak berwarna, Sebatian A (heksana, C₆H₁₄) dan Sebatian B (heksena, C₆H₁₂), diuji di makmal kimia.<span class='en-sub' style='margin-left:18px;'>Two colourless liquids, Compound A (hexane, C₆H₁₄) and Compound B (hexene, C₆H₁₂), are tested in the lab.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud hidrokarbon.<span class='en-sub'>State the meaning of hydrocarbon.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan siri homolog dan kumpulan berfungsi bagi Sebatian B (heksena).<span class='en-sub'>State the homologous series and functional group of Compound B.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan pemerhatian apabila air bromin dititiskan ke dalam Sebatian A dan Sebatian B.<span class='en-sub'>State the observations when bromine water is added to A and B.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Rajah 2 menunjukkan susunan radas untuk menukarkan etanol (C₂H₅OH) kepada gas etena (C₂H₄) di makmal.<span class='en-sub' style='margin-left:18px;'>Diagram 2 shows apparatus converting ethanol (C₂H₅OH) to ethene gas (C₂H₄) in the lab.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b2_dehydration_setup.png" alt="t5_b2_dehydration_setup"/><div class="diagram-cap">Rajah 2: Pendehidratan etanol<br/><em>Diagram 2: Dehydration of ethanol</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Namakan proses kimia yang berlaku dalam Rajah 2.<span class='en-sub'>Name the chemical process occurring in Diagram 2.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan fungsi serpihan porselin dan mengapa wul kaca digunakan untuk merendam etanol.<span class='en-sub'>State the role of porcelain chips and why glass wool is used.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan kimia seimbang bagi tindak balas dalam Rajah 2.<span class='en-sub'>Write the balanced chemical equation for the reaction.</span></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Nyatakan satu langkah keselamatan penting sebelum memadamkan nyalaan penunu Bunsen pada akhir eksperimen dan berikan sebabnya.<span class='en-sub'>State one crucial safety step before turning off the Bunsen burner at the end and give its reason.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; Butena mempunyai formula molekul C₄H₈ dan wujud sebagai tiga isomer struktur.<span class='en-sub' style='margin-left:18px;'>Butene has molecular formula C₄H₈ and exists as three structural isomers.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud isomer.<span class='en-sub'>State the meaning of isomers.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Mengapakah etena (C₂H₄) dan propena (C₃H₆) tidak mempunyai isomer alkena?<span class='en-sub'>Why do ethene and propene have no alkene isomers?</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan formula struktur dan nyatakan nama IUPAC bagi mana-mana DUA isomer bagi butena (C₄H₈).<span class='en-sub'>Draw structural formulae and state IUPAC names for any TWO isomers of butene (C₄H₈).</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Bandingkan sifat kimia dan sifat fizik (takat didih) antara butana (rantai lurus) dengan 2-metilpropana (rantai bercabang).<span class='en-sub'>Compare the chemical properties and boiling points of butane (straight chain) vs 2-methylpropane (branched).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Rajah 4 menunjukkan peta saling pertukaran antara siri homolog bagi sebatian karbon 2-karbon (etana, etena, etanol, asid etanoik dan etil etanoat).<span class='en-sub' style='margin-left:18px;'>Diagram 4 shows the homologous series interconversion map for 2-carbon compounds.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b2_organic_map.png" alt="t5_b2_organic_map"/><div class="diagram-cap">Rajah 4: Peta saling pertukaran siri homolog<br/><em>Diagram 4: Homologous series interconversion map</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Namakan mangkin yang digunakan bagi tindak balas pengesteran antara asid etanoik dengan etanol.<span class='en-sub'>Name the catalyst used in esterification between ethanoic acid and ethanol.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan perubahan warna apabila etanol direfluks dengan larutan kalium manganat(VII) berasid.<span class='en-sub'>State the colour change when ethanol is refluxed with acidified KMnO₄.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan kimia bagi:<br/>(i) Pengoksidaan etanol kepada asid etanoik [1m]<br/>(ii) Pengesteran asid etanoik dengan propan-1-ol membentuk propil etanoat [2m]<span class='en-sub'>Write chemical equations for: (i) Oxidation of ethanol [1m]   (ii) Esterification of ethanoic acid + propan-1-ol [2m]</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Mengapakah asid sulfurik pekat memainkan peranan berganda dalam penyediaan ester dan mengapakah campuran dipanaskan secara refluks?<span class='en-sub'>Why does conc. H₂SO₄ play a dual role in esterification and why is the mixture heated under reflux?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah bandar bercadang menggantikan sebahagian petrol (oktana, C₈H₁₈) dengan <strong>bioetanol (C₂H₅OH)</strong> yang dihasilkan daripada penapaian tebu/jagung. Nilaikan langkah ini dengan memberikan dua kelebihan dan satu cabaran/kelemahan.<span class='en-sub'>A city plans to blend petrol with <strong>bioethanol (C₂H₅OH)</strong> from sugarcane fermentation. Evaluate this move with two advantages and one challenge/disadvantage.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Petroleum mentah merupakan campuran pelbagai hidrokarbon yang diproses di kilang penapisan minyak melalui dua proses utama sebelum digunakan sebagai bahan api dan bahan mentah petrokimia.<span class='en-sub' style='margin-left:18px;'>Crude petroleum is a mixture of hydrocarbons processed in oil refineries through two major processes before use as fuels and petrochemical feedstocks.</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan proses yang digunakan untuk memisahkan petroleum mentah kepada pecahan-pecahannya berdasarkan perbezaan takat didih.<span class='en-sub'>Name the process used to separate crude petroleum into its fractions based on differences in boiling points.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Namakan satu mangkin yang digunakan dalam proses peretakan bermangkin hidrokarbon rantai panjang.<span class='en-sub'>Name one catalyst used in catalytic cracking of long-chain hydrocarbons.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Bandingkan dan terangkan perbezaan kelikatan antara pecahan petrol (40–75 °C) dengan pecahan minyak pelincir (250–300 °C).<span class='en-sub'>Compare and explain the difference in viscosity between petrol fraction (40–75 °C) and lubricating oil fraction (250–300 °C).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Lengkapkan persamaan kimia bagi peretakan dodekana (C₁₂H₂₆) menjadi oktana (C₈H₁₈) dan satu molekul alkena:<br/>C₁₂H₂₆ → C₈H₁₈ + ...................<span class='en-sub'>Complete the cracking equation of dodecane (C₁₂H₂₆) into octane (C₈H₁₈) and one alkene molecule: C₁₂H₂₆ → C₈H₁₈ + ....</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Gas propena (C₃H₆) ialah ahli kedua dalam siri homolog alkena yang sangat aktif secara kimia dan menjadi bahan mentah penting dalam industri kimia.<span class='en-sub' style='margin-left:18px;'>Propene gas (C₃H₆) is the second member of the alkene homologous series, chemically reactive and vital in the chemical industry.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan mangkin dan suhu yang digunakan untuk menukarkan gas propena kepada gas propana melalui tindak balas penghidrogenan.<span class='en-sub'>State the catalyst and temperature used to convert propene gas to propane gas via hydrogenation.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa propena (C₃H₆) lebih reaktif secara kimia berbanding propana (C₃H₈).<span class='en-sub'>Explain why propene (C₃H₆) is chemically more reactive than propane (C₃H₈).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan kimia seimbang bagi pembakaran lengkap gas propena dalam oksigen berlebihan.<span class='en-sub'>Write a balanced chemical equation for the complete combustion of propene gas in excess oxygen.</span></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan isi padu gas karbon dioksida yang terhasil pada keadaan bilik apabila 8.4 g gas propena terbakar lengkap. [JAR: H = 1, C = 12; Isi padu molar = 24 dm³ mol⁻¹]<span class='en-sub'>Calculate the volume of CO₂ gas produced at room conditions when 8.4 g of propene burns completely. [RAM: H = 1, C = 12; Vₘ = 24 dm³ mol⁻¹]</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; Propanol mempunyai formula molekul C₃H₇OH dan wujud sebagai dua isomer struktur. Salah satu isomernya, propan-1-ol, dipanaskan secara refluks dengan larutan kalium dikromat(VI) berasid menghasilkan Cecair X.<span class='en-sub' style='margin-left:18px;'>Propanol has molecular formula C₃H₇OH and exists as two structural isomers. One isomer, propan-1-ol, is refluxed with acidified potassium dichromate(VI) solution to form Liquid X.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan nama kumpulan berfungsi bagi siri homolog alkohol.<span class='en-sub'>State the name of the functional group of the alcohol homologous series.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan perubahan warna larutan kalium dikromat(VI) berasid semasa tindak balas tersebut dan nyatakan peranannya.<span class='en-sub'>State the colour change of acidified potassium dichromate(VI) solution during the reaction and state its role.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan formula struktur dan nyatakan nama IUPAC bagi kedua-dua isomer alkohol bagi C₃H₇OH.<span class='en-sub'>Draw the structural formulae and state the IUPAC names of both alcohol isomers of C₃H₇OH.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Tuliskan persamaan kimia bagi pengoksidaan propan-1-ol kepada Cecair X (asid propanoik).<span class='en-sub'>Write the chemical equation for the oxidation of propan-1-ol to Liquid X (propanoic acid).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Huraikan satu ujian kimia ringkas menggunakan pepejal natrium karbonat (Na₂CO₃) untuk membezakan propan-1-ol daripada Cecair X di dalam tabung uji.<span class='en-sub'>Describe a simple chemical test using solid sodium carbonate (Na₂CO₃) to distinguish propan-1-ol from Liquid X in test tubes.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Rajah 8 menunjukkan peta saling pertukaran bagi sebatian karbon 2-karbon. Selain menghasilkan etanol, gas etena (C₂H₄) turut dipolimerkan secara besar-besaran bagi menghasilkan beg plastik polietena.<span class='en-sub' style='margin-left:18px;'>Diagram 8 shows the interconversion map for 2-carbon compounds. Besides producing ethanol, ethene gas (C₂H₄) is polymerised extensively to manufacture polyethene plastic bags.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b2_organic_map.png" alt="t5_b2_organic_map"/><div class="diagram-cap">Rajah 8: Peta saling pertukaran siri homolog<br/><em>Diagram 8: Homologous series interconversion map</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Namakan proses yang menggabungkan monomer etena menjadi polimer polietena.<span class='en-sub'>Name the process that combines ethene monomers into polyethene polymer.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Apabila gas etana bertindak balas dengan gas klorin, nyatakan jenis tindak balas dan syarat yang diperlukan.<span class='en-sub'>When ethane gas reacts with chlorine gas, state the reaction type and condition required.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan kimia seimbang bagi:<br/>(i) Penghidratan etena kepada etanol [1m]<br/>(ii) Tindak balas asid etanoik dengan pita magnesium [1m]<span class='en-sub'>Write balanced chemical equations for: (i) Hydration of ethene to ethanol [1m]  (ii) Ethanoic acid with magnesium ribbon [1m]</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Buktikan secara pengiraan peratus karbon mengikut jisim mengapa etena (C₂H₄) terbakar dengan nyalaan lebih berjelaga daripada etana (C₂H₆). [JAR: H = 1, C = 12]<span class='en-sub'>Prove by % carbon by mass calculation why ethene (C₂H₄) burns with a sootier flame than ethane (C₂H₆). [RAM: H = 1, C = 12]</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Kerajaan mencadangkan pengharaman beg plastik polietena sekali guna di pasar raya. Nilaikan cadangan ini dengan menyatakan satu sifat kimia polietena yang mencemarkan alam sekitar, satu kesan buruknya, dan satu langkah alternatif yang lestari.<span class='en-sub'>The government proposes banning single-use polyethene plastic bags in supermarkets. Evaluate this proposal by stating one polluting property of polyethene, one negative impact, and one sustainable alternative.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Jadual 9 menunjukkan takat didih bagi tiga ahli pertama dalam siri homolog alkuna:<br/>• Etuna (C₂H₂): −84 °C<br/>• Propuna (C₃H₄): −23 °C<br/>• But-1-una (C₄H₆): +8 °C<span class='en-sub' style='margin-left:18px;'>Table 9 shows the boiling points of the first three members of the alkyne homologous series:<br/>• Ethyne (C₂H₂): −84 °C | Propyne (C₃H₄): −23 °C | But-1-yne (C₄H₆): +8 °C</span></div><div class='k2a-part'><div><strong>(a)</strong> Tuliskan formula am bagi siri homolog alkuna.<span class='en-sub'>Write the general formula of the alkyne homologous series.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan nama kumpulan berfungsi bagi siri homolog alkuna.<span class='en-sub'>State the name of the functional group of alkynes.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa takat didih meningkat daripada etuna kepada but-1-una.<span class='en-sub'>Explain why the boiling point increases from ethyne to but-1-yne.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Ramalkan formula molekul dan nama IUPAC bagi ahli keempat (n = 5) rantai lurus bagi siri homolog alkuna.<span class='en-sub'>Predict the molecular formula and IUPAC name of the straight-chain fourth member (n = 5) of the alkyne series.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; Asid propanoik (C₂H₅COOH) digunakan sebagai bahan pengawet makanan dalam roti untuk menghalang pertumbuhan kulat. Larutan akueus asid propanoik 0.1 mol dm⁻³ mempunyai nilai pH sekitar 3.0.<span class='en-sub' style='margin-left:18px;'>Propanoic acid (C₂H₅COOH) is used as a food preservative in bread to inhibit mould growth. A 0.1 mol dm⁻³ aqueous propanoic acid solution has a pH of about 3.0.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan kumpulan berfungsi yang terdapat dalam asid propanoik.<span class='en-sub'>State the functional group present in propanoic acid.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa nilai pH bagi asid propanoik 0.1 mol dm⁻³ (pH 3.0) lebih tinggi daripada asid hidroklorik 0.1 mol dm⁻³ (pH 1.0).<span class='en-sub'>Explain why 0.1 mol dm⁻³ propanoic acid has a higher pH (3.0) than 0.1 mol dm⁻³ hydrochloric acid (pH 1.0).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tuliskan persamaan kimia seimbang bagi tindak balas antara asid propanoik dengan kalsium karbonat (CaCO₃).<span class='en-sub'>Write a balanced chemical equation for the reaction between propanoic acid and calcium carbonate (CaCO₃).</span></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Asid propanoik dipanaskan secara refluks bersama butan-1-ol (C₄H₉OH) dengan beberapa titik H₂SO₄ pekat. Nyatakan nama IUPAC dan formula bagi ester yang terbentuk.<span class='en-sub'>Propanoic acid is refluxed with butan-1-ol (C₄H₉OH) and a few drops of conc. H₂SO₄. State the IUPAC name and formula of the ester formed.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; Pentana (C₅H₁₂) mempunyai tiga isomer struktur. Takat didih pentana rantai lurus ialah 36.1 °C, manakala takat didih isomer bercabangnya 2,2-dimetilpropana hanyalah 9.5 °C.<span class='en-sub' style='margin-left:18px;'>Pentane (C₅H₁₂) has three structural isomers. The boiling point of straight-chain pentane is 36.1 °C, whereas its branched isomer 2,2-dimethylpropane boils at only 9.5 °C.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan nama bagi isomer rantai lurus C₅H₁₂.<span class='en-sub'>State the name of the straight-chain isomer of C₅H₁₂.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Seorang murid menamakan satu isomer pentana sebagai &#x27;3-metilbutana&#x27;. Terangkan mengapa nama IUPAC tersebut tidak tepat.<span class='en-sub'>A student named one pentane isomer as &#x27;3-methylbutane&#x27;. Explain why this IUPAC name is incorrect.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan formula struktur lengkap dan nyatakan nama IUPAC bagi KEDUA-DUA isomer bercabang bagi C₅H₁₂.<span class='en-sub'>Draw complete structural formulae and state the IUPAC names of BOTH branched isomers of C₅H₁₂.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa 2,2-dimetilpropana mempunyai takat didih jauh lebih rendah (9.5 °C) daripada pentana (36.1 °C) walaupun kedua-duanya mempunyai jisim molekul relatif yang sama.<span class='en-sub'>Explain why 2,2-dimethylpropane has a much lower boiling point (9.5 °C) than pentane (36.1 °C) despite having the same RMM.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Rajah 12 menunjukkan susunan radas pendehidratan alkohol di mana cecair butan-1-ol (C₄H₉OH) digunakan untuk menghasilkan gas alkena X. Di peringkat industri pula, alkohol seperti etanol boleh dihasilkan melalui penapaian tebu atau penghidratan etena.<span class='en-sub' style='margin-left:18px;'>Diagram 12 shows an alcohol dehydration setup using liquid butan-1-ol (C₄H₉OH) to produce alkene gas X. Industrially, ethanol is produced either via sugarcane fermentation or hydration of ethene.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b2_dehydration_setup.png" alt="t5_b2_dehydration_setup"/><div class="diagram-cap">Rajah 12: Pendehidratan butan-1-ol<br/><em>Diagram 12: Dehydration of butan-1-ol</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Namakan gas alkena X yang terhasil daripada pendehidratan butan-1-ol.<span class='en-sub'>Name the alkene gas X formed from the dehydration of butan-1-ol.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan pemerhatian apabila gas X digoncang dengan larutan kalium manganat(VII) berasid.<span class='en-sub'>State the observation when gas X is shaken with acidified potassium manganate(VII) solution.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> (i) Tuliskan persamaan kimia seimbang bagi pendehidratan butan-1-ol [1m].<br/>(ii) Hitungkan jisim maksimum gas X yang terhasil daripada 14.8 g butan-1-ol [JAR: H = 1, C = 12, O = 16] [2m].<span class='en-sub'>(i) Write the balanced equation for dehydration of butan-1-ol [1m].<br/>(ii) Calculate the maximum mass of gas X formed from 14.8 g of butan-1-ol [2m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Bandingkan kadar tindak balas dan ketulenan etanol yang terhasil antara kaedah penapaian glukosa dengan penghidratan etena.<span class='en-sub'>Compare the reaction rate and ethanol purity between glucose fermentation and hydration of ethene.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah negara membangun mempunyai ladang tebu yang sangat luas tetapi tiada rizab petroleum. Cadangkan kaedah penghasilan etanol yang paling sesuai bagi negara ini dan wajarkan pilihan anda dengan dua sebab.<span class='en-sub'>A developing country has vast sugarcane plantations but no petroleum reserves. Recommend the most suitable method of producing ethanol for this country and justify your choice with two reasons.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Heksana (C₆H₁₄) dan heksena (C₆H₁₂) merupakan cecair hidrokarbon yang serupa secara fizikal tetapi berbeza sifat kimianya. Sementara itu, etanol (C₂H₅OH) boleh dihasilkan secara makmal (penapaian) atau industri (penghidratan).<span class='en-sub' style='margin-left:18px;'>Hexane (C₆H₁₄) and hexene (C₆H₁₂) look physically similar but differ chemically. Meanwhile, ethanol can be made via fermentation or hydration.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan dua kaedah penghasilan etanol beserta persamaan kimia masing-masing [PK01: 2m + KK01: 2m].<span class='en-sub'>State two methods of producing ethanol with their respective chemical equations [4m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Hitungkan peratus karbon mengikut jisim bagi heksana (C₆H₁₄) dan heksena (C₆H₁₂) [JAR: H = 1, C = 12] [4m], lalu hubung kaitkan jawapan anda dengan kejelagaan nyalaan pembakaran kedua-dua bahan [2m].<span class='en-sub'>Calculate % carbon by mass of hexane and hexene [4m] and relate to flame sootiness [2m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Huraikan tiga ujian kimia yang boleh digunakan di makmal untuk membezakan heksana daripada heksena, lengkap dengan pemerhatian dan jenis tindak balas [6m].<br/>(ii) Huraikan bagaimana etil etanoat (CH₃COOC₂H₅) disediakan di makmal daripada etanol dan asid etanoik, serta nyatakan dua pemerhatian fizik yang mengesahkan ester terbentuk [4m].<span class='en-sub'>(i) Describe three lab tests distinguishing hexane from hexene with observations &amp; reaction types [6m].<br/>(ii) Describe lab preparation of ethyl ethanoate from ethanol + ethanoic acid and two physical observations confirming ester formation [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Etanol boleh disediakan di dalam makmal sekolah daripada larutan glukosa melalui proses penapaian diikuti dengan penyulingan berperingkat untuk mengasingkan etanol tulen daripada campuran air.<span class='en-sub' style='margin-left:18px;'>Ethanol can be prepared in a school lab from glucose via fermentation followed by fractional distillation to isolate pure ethanol from water.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan takat didih etanol tulen [PK01: 1m] dan terangkan mengapa penyulingan berperingkat dapat mengasingkan etanol daripada air [KK01: 2m].<span class='en-sub'>State the boiling point of pure ethanol [1m] and explain why fractional distillation separates ethanol from water [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan senarai bahan dan radas lengkap bagi kedua-dua peringkat (penapaian + penyulingan berperingkat) serta nyatakan suhu optimum bagi yis.<span class='en-sub'>List complete materials &amp; apparatus for both stages (fermentation + fractional distillation) and state the optimum temperature for yeast.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur lengkap penyediaan etanol tulen (Peringkat 1: Penapaian [4m] + Peringkat 2: Penyulingan Berperingkat [4m]).<span class='en-sub'>Describe the complete procedure (Stage 1: Fermentation [4m] + Stage 2: Fractional Distillation [4m]).</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Terangkan: (i) mengapa hujung salur penghantar direndam dalam air kapur [2m], (ii) fungsi kondenser Liebig &amp; arah aliran air [2m], dan (iii) satu ujian pengesahan hasil sulingan ialah etanol [1m].<span class='en-sub'>Explain: (i) why dip delivery tube in limewater [2m], (ii) function &amp; water direction of Liebig condenser [2m], (iii) one confirmatory test for ethanol [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Dalam industri petrokimia, hidrokarbon rantai panjang daripada penyulingan petroleum diretakkan untuk menghasilkan bahan api petrol (seperti heptana, C₇H₁₆) dan alkena berguna (seperti etena, C₂H₄ dan heptena, C₇H₁₄).<span class='en-sub' style='margin-left:18px;'>In the petrochemical industry, long-chain hydrocarbons from petroleum distillation are cracked to produce petrol fuels (such as heptane, C₇H₁₆) and useful alkenes (such as ethene, C₂H₄ and heptene, C₇H₁₄).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud peretakan dan satu mangkin yang digunakan [PK01: 2m], kemudian terangkan dua kepentingan proses peretakan dalam industri petroleum [KK01: 2m].<span class='en-sub'>State the meaning of cracking and one catalyst used [2m], then explain two importances of cracking in the petroleum industry [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> (i) Undekana (C₁₁H₂₄) diretakkan menjadi heptana (C₇H₁₆) dan dua molekul alkena X: C₁₁H₂₄ → C₇H₁₆ + 2X. Tentukan formula molekul dan nama IUPAC bagi X [2m].<br/>(ii) Hitungkan peratus karbon mengikut jisim bagi heptana (C₇H₁₆) dan heptena (C₇H₁₄) [JAR: H = 1, C = 12], lalu nyatakan hidrokarbon yang terbakar dengan nyalaan lebih berjelaga [4m].<span class='en-sub'>(i) Undecane cracks as C₁₁H₂₄ → C₇H₁₆ + 2X. Determine the formula and IUPAC name of X [2m].<br/>(ii) Calculate % carbon by mass of heptane (C₇H₁₆) and heptene (C₇H₁₄), then state which burns with a sootier flame [4m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Huraikan empat tindak balas penambahan bagi gas etena (C₂H₄): penghidrogenan, penghalogenan (air bromin), penghidratan, dan pempolimeran penambahan — sertakan reagen/syarat dan persamaan kimia seimbang bagi setiap satu [8m].<br/>(ii) Terangkan bagaimana tindak balas penghidrogenan menukarkan minyak sayuran cecair kepada marjerin pepejal [2m].<span class='en-sub'>(i) Describe four addition reactions of ethene (C₂H₄): hydrogenation, bromination, hydration, and addition polymerisation — include reagents/conditions and balanced equations [8m].<br/>(ii) Explain how hydrogenation converts liquid vegetable oil into solid margarine [2m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Dua botol reagen tanpa label di dalam makmal diketahui mengandungi cecair heksana (C₆H₁₄) dan cecair heksena (C₆H₁₂). Kedua-duanya ialah cecair tidak berwarna yang tidak larut dalam air. Anda dikehendaki mereka bentuk satu siri eksperimen makmal untuk membandingkan sifat kimia kedua-dua hidrokarbon tersebut.<span class='en-sub' style='margin-left:18px;'>Two unlabelled reagent bottles in the lab contain liquid hexane (C₆H₁₄) and liquid hexene (C₆H₁₂). Both are colourless liquids insoluble in water. Design a laboratory experiment to compare the chemical properties of these two hydrocarbons.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan siri homolog bagi heksana dan heksena [PK01: 1m], lalu terangkan dari segi ikatan kovalen mengapa heksena lebih reaktif daripada heksana [KK01: 2m].<span class='en-sub'>State the homologous series of hexane and hexene [1m], and explain in terms of covalent bonding why hexene is more reactive than hexane [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan pernyataan masalah, hipotesis, semua pemboleh ubah (MV, RV, CV), serta senarai bahan dan radas lengkap bagi eksperimen ini.<span class='en-sub'>State the problem statement, hypothesis, all variables (MV, RV, CV), and complete list of materials and apparatus for this experiment.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur makmal lengkap bagi ketiga-tiga ujian perbandingan: Ujian 1 Pembakaran &amp; Kejelagaan [3m], Ujian 2 Tindak Balas dengan Air Bromin [2m], dan Ujian 3 Tindak Balas dengan Larutan KMnO₄ Berasid [3m].<span class='en-sub'>Describe the complete laboratory procedure for all three tests: Test 1 Combustion &amp; Sootiness [3m], Test 2 Reaction with Bromine Water [2m], and Test 3 Reaction with Acidified KMnO₄ [3m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> (i) Jadualkan pemerhatian yang dijangkakan bagi ketiga-tiga ujian ke atas heksana dan heksena [3m].<br/>(ii) Tuliskan persamaan kimia seimbang bagi pembakaran lengkap heksana dan tindak balas penambahan air bromin dengan heksena [2m].<span class='en-sub'>(i) Tabulate expected observations for all three tests on hexane and hexene [3m].<br/>(ii) Write balanced equations for complete combustion of hexane and addition of bromine to hexene [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Alkohol dan asid karboksilik merupakan dua siri homolog bukan hidrokarbon yang penting. Propan-1-ol (C₃H₇OH) terbakar bersih sebagai bahan api, manakala asid propanoik (C₂H₅COOH) menunjukkan sifat asid lazim dan bertindak balas dengan alkohol membentuk ester wangi.<span class='en-sub' style='margin-left:18px;'>Alcohols and carboxylic acids are important non-hydrocarbon series. Propan-1-ol (C₃H₇OH) burns cleanly as a fuel, while propanoic acid (C₂H₅COOH) shows acidic properties and reacts with alcohols to form fragrant esters.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan formula am dan kumpulan berfungsi bagi siri homolog asid karboksilik [PK01: 2m], kemudian terangkan mengapa asid etanoik larut sepenuhnya dalam air sedangkan asid heksanoik hanya sedikit larut [KK01: 2m].<span class='en-sub'>State the general formula and functional group of carboxylic acids [2m], then explain why ethanoic acid is completely soluble in water while hexanoic acid is only slightly soluble [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> 12.0 g cecair propan-1-ol (C₃H₇OH) terbakar lengkap dalam oksigen berlebihan.<br/>(i) Tuliskan persamaan kimia seimbang bagi pembakaran lengkap propan-1-ol [2m].<br/>(ii) Hitungkan isi padu gas CO₂ yang terhasil pada keadaan bilik [2m] dan jisim air yang terbentuk [2m]. [JAR: H = 1, C = 12, O = 16; Vₘ = 24 dm³ mol⁻¹]<span class='en-sub'>12.0 g of propan-1-ol (C₃H₇OH) burns completely in excess oxygen. (i) Write the balanced equation [2m]. (ii) Calculate volume of CO₂ at room conditions [2m] and mass of water formed [2m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Huraikan pemerhatian dan tuliskan persamaan kimia seimbang apabila asid propanoik (C₂H₅COOH) bertindak balas secara berasingan dengan: (1) pita magnesium, (2) serbuk kuprum(II) oksida hitam (dipanaskan), dan (3) larutan natrium karbonat [6m].<br/>(ii) Butil etanoat dan etil butanoat merupakan dua ester berlainan yang mempunyai formula molekul sama (C₆H₁₂O₂). Tuliskan persamaan pengesteran bagi kedua-dua ester ini [2m] dan jelaskan mengapa kedua-duanya dikelaskan sebagai isomer [2m].<span class='en-sub'>(i) Describe observations and balanced equations when propanoic acid reacts separately with Mg ribbon, hot black CuO powder, and Na₂CO₃ solution [6m].<br/>(ii) Write esterification equations for butyl ethanoate and ethyl butanoate [2m] and explain why they are isomers [2m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Cecair propan-1-ol (C₃H₇OH) boleh ditukarkan di makmal kepada dua sebatian organik daripada siri homolog berbeza:<br/>• Eksperimen I: Pendehidratan propan-1-ol membentuk gas hidrokarbon tak tepu.<br/>• Eksperimen II: Pengoksidaan propan-1-ol menggunakan agen pengoksidaan berasid membentuk cecair berasid.<span class='en-sub' style='margin-left:18px;'>Liquid propan-1-ol (C₃H₇OH) can be converted in the lab into two compounds of different homologous series:<br/>• Experiment I: Dehydration of propan-1-ol to an unsaturated hydrocarbon gas.<br/>• Experiment II: Oxidation of propan-1-ol with an acidified oxidising agent to an acidic liquid.</span></div>
+<div class='essay-part'><strong>(a)</strong> Namakan hasil organik utama bagi Eksperimen I dan Eksperimen II [PK01: 1m], serta tuliskan persamaan kimia seimbang bagi kedua-dua tindak balas [KK01: 2m].<span class='en-sub'>Name the main organic products of Experiment I and Experiment II [1m], and write balanced chemical equations for both reactions [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Senaraikan bahan dan radas lengkap bagi Eksperimen I [2m] dan Eksperimen II [2m].<span class='en-sub'>List complete materials and apparatus for Experiment I [2m] and Experiment II [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur makmal lengkap bagi Eksperimen I (Pendehidratan) [3m] dan Eksperimen II (Pengoksidaan secara refluks &amp; penyulingan) [3m].<span class='en-sub'>Describe the complete laboratory procedure for Experiment I (Dehydration) [3m] and Experiment II (Oxidation under reflux &amp; distillation) [3m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Nyatakan ujian pengesahan dan pemerhatian bagi hasil Eksperimen I [2m] serta hasil Eksperimen II [2m], dan terangkan langkah keselamatan sebelum memadamkan api pada akhir Eksperimen I [1m].<span class='en-sub'>State confirmatory tests &amp; observations for products of Exp I [2m] and Exp II [2m], and explain the safety step before turning off the flame at the end of Exp I [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(e)</strong> Seorang murid mencadangkan agar Eksperimen II dijalankan dengan memanaskan propan-1-ol dan K₂Cr₂O₇ berasid di dalam bikar terbuka di atas api penunu Bunsen tanpa kondenser refluks. Nilaikan cadangan murid ini dengan memberikan dua alasan.<span class='en-sub'>A student suggests running Experiment II by heating propan-1-ol and acidified K₂Cr₂O₇ in an open beaker over a Bunsen flame without a reflux condenser. Evaluate this suggestion with two reasons.</span><span class='essay-marks'>[2 markah / <em>2 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>

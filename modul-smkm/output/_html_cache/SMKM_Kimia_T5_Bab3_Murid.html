@@ -1,0 +1,1037 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T5 BAB 3 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 5 &bull; BAB 3: TERMOKIMIA</div>
+      <div class="ch-en">Form 5 &bull; Chapter 3: Thermochemistry</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 3.1 Perubahan Haba dalam Tindak Balas &bull; 3.2 Haba Tindak Balas &bull; 3.3 Aplikasi Tindak Balas Endotermik dan Eksotermik dalam Kehidupan Harian</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b3_energy_levels.png" alt="t5_b3_energy_levels"/><div class="diagram-cap">Rajah 0.1: Perbandingan Gambar Rajah Aras Tenaga Tindak Balas Eksotermik (ΔH negatif) dan Endotermik (ΔH positif)<br/><em>Diagram 0.1: Comparison of Exothermic (negative ΔH) and Endothermic (positive ΔH) Energy Level Diagrams</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>Eksotermik vs Endotermik</strong><span class='en-sub'>Exothermic vs Endothermic</span></td><td><strong>Eksotermik:</strong> <strong>Membebaskan haba ke persekitaran</strong> → suhu campuran <strong>meningkat</strong> → bekas terasa panas → <strong>ΔH bertanda NEGATIF (−)</strong> (tenaga haba dibebas semasa pembentukan ikatan &gt; tenaga haba diserap semasa pemutusan ikatan).<br/><strong>Endotermik:</strong> <strong>Menyerap haba daripada persekitaran</strong> → suhu campuran <strong>menurun</strong> → bekas terasa sejuk → <strong>ΔH bertanda POSITIF (+)</strong>.<span class='en-sub'><strong>Exothermic:</strong> <strong>Releases heat</strong> → temperature <strong>increases</strong> → <strong>ΔH negative (−)</strong> (bond forming &gt; bond breaking).<br/><strong>Endothermic:</strong> <strong>Absorbs heat</strong> → temperature <strong>decreases</strong> → <strong>ΔH positive (+)</strong>.</span></td></tr>
+<tr><td><strong>4 Jenis Haba Tindak Balas KSSM</strong><span class='en-sub'>4 Types of Heat of Reaction</span></td><td>1. <strong>Haba Pemendakan:</strong> Perubahan haba apabila <strong>1 mol mendakan</strong> terbentuk daripada ion-ionnya dalam larutan akueus.<br/>2. <strong>Haba Penyesaran:</strong> Perubahan haba apabila <strong>1 mol logam</strong> disesarkan daripada larutan garamnya oleh logam lebih elektropositif.<br/>3. <strong>Haba Peneutralan:</strong> Perubahan haba apabila <strong>1 mol air</strong> terbentuk daripada tindak balas asid dan alkali.<br/>4. <strong>Haba Pembakaran:</strong> Haba dibebaskan apabila <strong>1 mol bahan dibakar lengkap dalam oksigen berlebihan</strong>.<span class='en-sub'>1. <strong>Heat of Precipitation:</strong> <strong>1 mol precipitate</strong> formed. 2. <strong>Heat of Displacement:</strong> <strong>1 mol metal</strong> displaced. 3. <strong>Heat of Neutralisation:</strong> <strong>1 mol water</strong> formed. 4. <strong>Heat of Combustion:</strong> <strong>1 mol substance</strong> burnt completely in excess O₂.</span></td></tr>
+<tr><td><strong>Haba Peneutralan: Asid Kuat vs Asid Lemah</strong><span class='en-sub'>Heat of Neutralisation: Strong vs Weak Acid</span></td><td>Asid kuat + Alkali kuat (cth. HCl + NaOH): <strong>ΔH = −57 kJ mol⁻¹</strong> (mengion lengkap).<br/>Asid lemah + Alkali kuat (cth. CH₃COOH + NaOH): <strong>ΔH = −55 kJ mol⁻¹</strong> (kurang eksotermik / magnitud lebih kecil daripada 57) kerana <strong>sebahagian haba yang dibebaskan diserap untuk mengionkan molekul asid lemah sepenuhnya</strong>.<span class='en-sub'>Strong acid + Strong alkali: <strong>−57 kJ mol⁻¹</strong>. Weak acid + Strong alkali: <strong>−55 kJ mol⁻¹</strong> (less exothermic) because <strong>part of heat released is absorbed to completely ionise weak acid molecules</strong>.</span></td></tr>
+<tr><td><strong>Aliran Haba Pembakaran Alkohol &amp; Ralat Eksperimen</strong><span class='en-sub'>Alcohol Heat of Combustion Trend &amp; Errors</span></td><td>Semakin bertambah <strong>bilangan atom karbon per molekul alkohol</strong> (metanol → etanol → propanol → butanol), haba pembakaran <strong>semakin meningkat</strong> (lebih banyak ikatan C=O dan O–H terbentuk menghasilkan lebih banyak CO₂ &amp; H₂O).<br/>Nilai eksperimen sentiasa <strong>lebih rendah daripada teori</strong> kerana: (1) <strong>kehilangan haba ke persekitaran</strong>, (2) <strong>pembakaran tidak lengkap</strong> (jelaga), (3) <strong>haba diserap oleh tin kuprum</strong>.<span class='en-sub'>More <strong>carbon atoms per alcohol molecule</strong> → higher heat of combustion. Experimental value is lower than theoretical due to <strong>heat loss to surroundings</strong>, <strong>incomplete combustion</strong> and <strong>heat absorbed by copper can</strong>.</span></td></tr>
+<tr><td><strong>Nilai Bahan Api (Fuel Value)</strong><span class='en-sub'>Fuel Value</span></td><td><strong>Nilai bahan api:</strong> Kuantiti tenaga haba yang dibebaskan apabila <strong>1 g bahan api dibakar lengkap</strong> dalam oksigen berlebihan. Unit wajib: <strong>kJ g⁻¹</strong>.<br/>Formula: <strong>Nilai bahan api = |ΔH pembakaran (kJ mol⁻¹)| ÷ Jisim molar (g mol⁻¹)</strong>.<span class='en-sub'><strong>Fuel value:</strong> Heat energy released when <strong>1 g of fuel burns completely</strong> in excess O₂. Unit: <strong>kJ g⁻¹</strong>.</span></td></tr>
+<tr><td><strong>Aplikasi Eksotermik &amp; Endotermik Harian</strong><span class='en-sub'>Daily Exothermic &amp; Endothermic Applications</span></td><td><strong>Pek panas segera (eksotermik):</strong> Pelarutan <strong>kalsium klorida kontang (CaCl₂)</strong> / pengoksidaan serbuk besi / tin makanan pemanas sendiri (CaO + H₂O).<br/><strong>Pek sejuk segera (endotermik):</strong> Pelarutan <strong>ammonium nitrat (NH₄NO₃)</strong> dalam air (merawat bengkak/kecederaan sukan).<span class='en-sub'><strong>Hot packs (exothermic):</strong> Anhydrous CaCl₂ / CaO + H₂O. <strong>Cold packs (endothermic):</strong> Ammonium nitrate (NH₄NO₃) dissolving in water.</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; Haba dibebaskan / diserap:  Q = m c θ   (c = 4.2 J g⁻¹ °C⁻¹, ketumpatan larutan = 1.0 g cm⁻³) <span class='en-inline'>/ Heat change: Q = m c θ (m = total volume in cm³ for aqueous reactions)</span></div>
+<div style='margin-top:3px;'>&bull; Perubahan Haba Molar:  ΔH = ± (Q / 1000) ÷ n   (unit: kJ mol⁻¹ — WAJIB tanda − bagi eksotermik, + bagi endotermik!) <span class='en-inline'>/ Molar enthalpy ΔH = ±(Q/1000) / n (kJ mol⁻¹ — MUST include − or + sign!)</span></div>
+<div style='margin-top:3px;'>&bull; Nilai Bahan Api (kJ g⁻¹) = |Haba pembakaran (kJ mol⁻¹)| ÷ Jisim molar (g mol⁻¹) <span class='en-inline'>/ Fuel value (kJ g⁻¹) = |Heat of combustion| / Molar mass</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Eksotermik, Endotermik &amp; Haba Tindak Balas)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (Exothermic, Endothermic &amp; Heats of Reaction)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang tepat di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Tindak balas eksotermik ( membebaskan / menyerap ) haba ke persekitaran, suhu campuran ( meningkat / menurun ) dan nilai ΔH bertanda ( negatif / positif ).<span class='en-sub'>Exothermic reactions ( release / absorb ) heat, temperature ( rises / falls ) and ΔH is ( negative / positive ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Pek sejuk segera mengandungi pepejal ( ammonium nitrat / kalsium klorida kontang ) yang melarut secara ( eksotermik / endotermik ) di dalam air.<span class='en-sub'>Instant cold packs contain ( ammonium nitrate / anhydrous CaCl₂ ) which dissolves ( exothermically / endothermically ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Haba peneutralan antara asid etanoik (asid lemah) dengan NaOH adalah ( kurang / lebih ) daripada −57 kJ mol⁻¹ kerana sebahagian haba diserap untuk ( mengionkan / membekukan ) molekul asid lemah.<span class='en-sub'>Heat of neutralisation of ethanoic acid + NaOH is ( less / more ) exothermic than −57 kJ mol⁻¹ because heat is absorbed to ( ionise / freeze ) weak acid molecules.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Dalam eksperimen haba pembakaran alkohol, penghadang angin digunakan untuk mengurangkan ( kehilangan haba ke persekitaran / kemeruapan air ).<span class='en-sub'>In heat of combustion, a wind shield reduces ( heat loss to surroundings / evaporation of water ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Unit bagi haba pembakaran ialah ( kJ mol⁻¹ / kJ g⁻¹ ), manakala unit bagi nilai bahan api ialah ( kJ mol⁻¹ / kJ g⁻¹ ).<span class='en-sub'>Unit for heat of combustion is ( kJ mol⁻¹ / kJ g⁻¹ ), whereas unit for fuel value is ( kJ mol⁻¹ / kJ g⁻¹ ).</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Langkah Demi Langkah Pengiraan ΔH (4 Langkah Emas)</strong><span class='en-sub'>Drill 2: 4-Step Guided ΔH Calculation Table</span>
+<div style='margin:3px 0 5px;'>50 cm³ HCl 1.0 mol dm⁻³ dicampurkan dengan 50 cm³ NaOH 1.0 mol dm⁻³ dalam cawan polistirena. Suhu meningkat daripada 28.0 °C kepada 34.8 °C. Lengkapkan 4 langkah kiraan berikut.<span class='en-sub'>50 cm³ 1.0 M HCl + 50 cm³ 1.0 M NaOH; temperature rises from 28.0 °C to 34.8 °C. Complete the 4 steps.</span></div>
+<table class="std"><thead><tr><th>Langkah / Step</th><th>Rumus / Formula</th><th>Jalan Kira &amp; Jawapan / Working &amp; Answer</th></tr></thead><tbody>
+<tr><td style='height:26px;'>1. Bilangan mol air, n</td><td style='height:26px;'>n = MV / 1000</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>2. Perubahan suhu, θ</td><td style='height:26px;'>θ = T₂ − T₁</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>3. Haba dibebaskan, Q</td><td style='height:26px;'>Q = m c θ  (m = 50 + 50 g)</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>4. Haba peneutralan, ΔH</td><td style='height:26px;'>ΔH = −(Q / 1000) / n</td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Latih Tubi Nilai Bahan Api &amp; Pembandingan Eksotermik/Endotermik</strong><span class='en-sub'>Drill 3: Fuel Value &amp; Exothermic/Endothermic Comparison Drill</span>
+<div style='margin:3px 0 5px;'>Selesaikan latihan berikut:<span class='en-sub'>Solve the following drills:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Haba pembakaran metanol (CH₃OH, JMR = 32) ialah −720 kJ mol⁻¹. Hitungkan nilai bahan api metanol (kJ g⁻¹):<span class='en-sub'>Heat of combustion of methanol (RMM = 32) is −720 kJ mol⁻¹. Calculate its fuel value (kJ g⁻¹):</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Nyatakan perubahan suhu (meningkat/menurun) apabila 100 cm³ HCl 1.0 M dicampurkan dengan 100 cm³ NaOH 1.0 M berbanding 50 cm³ + 50 cm³ (kepekatan sama):<span class='en-sub'>Compare temperature rise when doubling both volumes (100 + 100 cm³ vs 50 + 50 cm³ at same molarity):</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Lukisan Gambar Rajah Aras Tenaga (Wajib SPM)</strong><span class='en-sub'>Drill 4: Drawing Energy Level Diagrams (SPM Core)</span>
+<div style='margin:3px 0 5px;'>Lukiskan gambar rajah aras tenaga lengkap bagi tindak balas: Zn(p) + Cu²⁺(ak) → Zn²⁺(ak) + Cu(p) ; ΔH = −210 kJ mol⁻¹.<span class='en-sub'>Draw a complete energy level diagram for Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s) ; ΔH = −210 kJ mol⁻¹.</span></div>
+<div class='draw-box'><strong>Kotak Lukisan: Paksi Tenaga menghala ke atas, garis bahan (atas) = Zn + Cu²⁺, garis hasil (bawah) = Zn²⁺ + Cu, anak panah ke bawah &amp; label ΔH = −210 kJ mol⁻¹</strong> / <em>Drawing Box: Energy axis upward, reactants above products, downward arrow, label ΔH = −210 kJ mol⁻¹</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Tenaga Ikatan &amp; Haba Penyesaran)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (Bond Energy &amp; Heat of Displacement)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang tepat di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Pemutusan ikatan kimia sentiasa ( menyerap / membebaskan ) haba, manakala pembentukan ikatan baharu sentiasa ( menyerap / membebaskan ) haba.<span class='en-sub'>Bond breaking always ( absorbs / releases ) heat, whereas bond formation always ( absorbs / releases ) heat.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Dalam tindak balas endotermik, jumlah kandungan tenaga hasil tindak balas adalah lebih ( tinggi / rendah ) daripada bahan tindak balas.<span class='en-sub'>In an endothermic reaction, the total energy content of products is ( higher / lower ) than that of reactants.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Tin makanan pemanas sendiri menggunakan tindak balas ( eksotermik / endotermik ) antara pepejal ( kalsium oksida / ammonium klorida ) dengan air.<span class='en-sub'>Self-heating food cans use an ( exothermic / endothermic ) reaction between solid ( calcium oxide / ammonium chloride ) and water.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Semakin jauh jarak dua logam dalam Siri Keupayaan Elektrod Piawai, semakin ( tinggi / rendah ) nilai haba penyesarannya.<span class='en-sub'>The further apart two metals are in the Standard Electrode Potential Series, the ( higher / lower ) the heat of displacement.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Dalam eksperimen haba penyesaran kuprum oleh zink, serbuk zink mesti ditambah secara ( berlebihan / sedikit ) supaya semua ion ( Cu²⁺ / Zn²⁺ ) disesarkan sepenuhnya.<span class='en-sub'>In heat of displacement of copper by zinc, zinc powder must be added in ( excess / small amount ) so that all ( Cu²⁺ / Zn²⁺ ) ions are completely displaced.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Pengiraan 4 Langkah Haba Pemendakan BaSO₄</strong><span class='en-sub'>Drill 6: 4-Step Guided Heat of Precipitation Calculation Table (BaSO₄)</span>
+<div style='margin:3px 0 5px;'>50 cm³ larutan Ba(NO₃)₂ 0.50 mol dm⁻³ dicampurkan dengan 50 cm³ larutan Na₂SO₄ 0.50 mol dm⁻³ dalam cawan polistirena. Suhu meningkat daripada 28.0 °C kepada 30.5 °C. Lengkapkan 4 langkah berikut.<span class='en-sub'>50 cm³ 0.50 M Ba(NO₃)₂ + 50 cm³ 0.50 M Na₂SO₄ in a polystyrene cup; temperature rises from 28.0 °C to 30.5 °C. Complete the 4 steps.</span></div>
+<table class="std"><thead><tr><th>Langkah / Step</th><th>Rumus / Formula</th><th>Jalan Kira &amp; Jawapan / Working &amp; Answer</th></tr></thead><tbody>
+<tr><td style='height:26px;'>1. Bilangan mol mendakan BaSO₄, n</td><td style='height:26px;'>n = MV / 1000</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>2. Perubahan suhu, θ</td><td style='height:26px;'>θ = T₂ − T₁</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>3. Haba dibebaskan, Q</td><td style='height:26px;'>Q = m c θ  (m = 50 + 50 g)</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>4. Haba pemendakan, ΔH</td><td style='height:26px;'>ΔH = −(Q / 1000) / n</td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Latih Tubi Tenaga Ikatan &amp; Kesan Kepekatan</strong><span class='en-sub'>Drill 7: Bond Energy &amp; Concentration Effect Drill</span>
+<div style='margin:3px 0 5px;'>Selesaikan soalan berikut dengan menunjukkan jalan kira yang jelas:<span class='en-sub'>Solve the following questions with clear working:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Hitungkan ΔH bagi tindak balas H₂(g) + F₂(g) → 2HF(g). [Tenaga ikatan (kJ mol⁻¹): H–H = 436, F–F = 158, H–F = 565]<span class='en-sub'>Calculate ΔH for H₂(g) + F₂(g) → 2HF(g). [Bond energies (kJ mol⁻¹): H–H = 436, F–F = 158, H–F = 565]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Jika kepekatan kedua-dua HCl dan NaOH (50 cm³ + 50 cm³) digandakan daripada 1.0 M kepada 2.0 M, apakah kesan ke atas (i) kenaikan suhu θ dan (ii) nilai ΔH?<span class='en-sub'>If the concentrations of both 50 cm³ HCl and 50 cm³ NaOH are doubled from 1.0 M to 2.0 M, what happens to (i) temperature rise θ and (ii) ΔH?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lukisan Gambar Rajah Aras Tenaga Endotermik</strong><span class='en-sub'>Drill 8: Drawing an Endothermic Energy Level Diagram</span>
+<div style='margin:3px 0 5px;'>Lukiskan gambar rajah aras tenaga lengkap bagi penguraian terma kalsium karbonat: CaCO₃(p) → CaO(p) + CO₂(g) ; ΔH = +178 kJ mol⁻¹.<span class='en-sub'>Draw a complete energy level diagram for the thermal decomposition of CaCO₃: CaCO₃(s) → CaO(s) + CO₂(g) ; ΔH = +178 kJ mol⁻¹.</span></div>
+<div class='draw-box'><strong>Kotak Lukisan: Paksi Tenaga ke atas, garis bahan (bawah) = CaCO₃(p), garis hasil (atas) = CaO(p) + CO₂(g), anak panah ke atas &amp; label ΔH = +178 kJ mol⁻¹</strong> / <em>Drawing Box: Upward Energy axis, reactants below products, upward arrow, label ΔH = +178 kJ mol⁻¹</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (Haba Pembakaran &amp; Langkah Berjaga-jaga)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (Heat of Combustion &amp; Precautions)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang tepat di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Dalam eksperimen haba pembakaran alkohol, kasa dawai ( digunakan / tidak digunakan ) supaya haba daripada nyalaan tidak diserap oleh kasa dawai.<span class='en-sub'>In heat of combustion of alcohols, wire gauze is ( used / not used ) so heat from the flame is not absorbed by it.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Pelita spirit hendaklah ditutup dan ditimbang dengan ( segera / perlahan ) selepas api dipadamkan untuk mengelakkan ( penyejatan / pembekuan ) alkohol.<span class='en-sub'>The spirit lamp must be capped and weighed ( immediately / slowly ) after extinguishing to prevent ( evaporation / freezing ) of alcohol.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Semakin bertambah bilangan atom karbon per molekul alkohol, nilai haba pembakaran semakin ( meningkat / menurun ) dan pembakaran menghasilkan lebih banyak ( jelaga / oksigen ).<span class='en-sub'>As the number of carbon atoms per alcohol molecule increases, heat of combustion ( increases / decreases ) and produces more ( soot / oxygen ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Haba peneutralan antara asid hidroklorik (asid kuat) dengan larutan ammonia (alkali lemah) adalah lebih ( kecil / besar ) magnitudnya daripada 57 kJ mol⁻¹.<span class='en-sub'>The magnitude of heat of neutralisation between HCl (strong acid) and aqueous ammonia (weak alkali) is ( smaller / larger ) than 57 kJ mol⁻¹.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Pemendakan kalsium karbonat (CaCO₃) ialah contoh tindak balas pemendakan ( endotermik / eksotermik ) yang mempunyai ΔH bertanda ( positif / negatif ).<span class='en-sub'>Precipitation of calcium carbonate (CaCO₃) is an example of an ( endothermic / exothermic ) precipitation with a ( positive / negative ) ΔH sign.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual Pengiraan Haba Pembakaran &amp; Nilai Bahan Api Propan-1-ol</strong><span class='en-sub'>Drill 10: Heat of Combustion &amp; Fuel Value Table for Propan-1-ol</span>
+<div style='margin:3px 0 5px;'>Sebanyak 1.20 g propan-1-ol (C₃H₇OH, JMR = 60) dibakar untuk memanaskan 250 cm³ air daripada 27.0 °C kepada 61.0 °C. Lengkapkan jadual pengiraan berikut.<span class='en-sub'>1.20 g of propan-1-ol (RMM = 60) is burnt to heat 250 cm³ of water from 27.0 °C to 61.0 °C. Complete the calculation table.</span></div>
+<table class="std"><thead><tr><th>Langkah / Step</th><th>Rumus / Formula</th><th>Jalan Kira &amp; Jawapan / Working &amp; Answer</th></tr></thead><tbody>
+<tr><td style='height:26px;'>1. Bilangan mol propan-1-ol, n</td><td style='height:26px;'>n = jisim / JMR</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>2. Perubahan suhu air, θ</td><td style='height:26px;'>θ = T₂ − T₁</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>3. Haba diserap air, Q</td><td style='height:26px;'>Q = m c θ  (m = 250 g)</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>4. Haba pembakaran, ΔH</td><td style='height:26px;'>ΔH = −(Q / 1000) / n</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>5. Nilai bahan api eksperimen</td><td style='height:26px;'>|ΔH| / JMR</td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Latih Tubi Nilai Bahan Api &amp; Pemilihan Bahan Api</strong><span class='en-sub'>Drill 11: Fuel Value &amp; Fuel Selection Drill</span>
+<div style='margin:3px 0 5px;'>Jawab soalan berikut dengan ringkas dan tepat:<span class='en-sub'>Answer the following questions concisely and accurately:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Haba pembakaran metana (CH₄, JMR = 16) ialah −880 kJ mol⁻¹. Hitungkan nilai bahan api bagi metana (kJ g⁻¹):<span class='en-sub'>The heat of combustion of methane (CH₄, RMM = 16) is −880 kJ mol⁻¹. Calculate its fuel value (kJ g⁻¹):</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Nyatakan tiga faktor selain nilai bahan api yang perlu dipertimbangkan semasa memilih bahan api untuk kegunaan harian:<span class='en-sub'>State three factors other than fuel value to consider when selecting a fuel for daily use:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lukisan Gambar Rajah Aras Tenaga Peneutralan Asid Lemah</strong><span class='en-sub'>Drill 12: Drawing Energy Level Diagram for Weak Acid Neutralisation</span>
+<div style='margin:3px 0 5px;'>Lukiskan gambar rajah aras tenaga bagi tindak balas peneutralan antara asid etanoik dengan larutan natrium hidroksida: CH₃COOH(ak) + NaOH(ak) → CH₃COONa(ak) + H₂O(ce) ; ΔH = −55 kJ mol⁻¹.<span class='en-sub'>Draw the energy level diagram for CH₃COOH(aq) + NaOH(aq) → CH₃COONa(aq) + H₂O(l) ; ΔH = −55 kJ mol⁻¹.</span></div>
+<div class='draw-box'><strong>Kotak Lukisan: Paksi Tenaga ke atas, aras bahan (atas) = CH₃COOH + NaOH, aras hasil (bawah) = CH₃COONa + H₂O, anak panah ke bawah &amp; label ΔH = −55 kJ mol⁻¹</strong> / <em>Drawing Box: Upward Energy axis, reactants above products, downward arrow, label ΔH = −55 kJ mol⁻¹</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Antara proses berikut, yang manakah merupakan tindak balas ENDOTERMIK?<span class='en-sub'>Which of the following is an ENDOTHERMIC reaction?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pelarutan pepejal ammonium nitrat di dalam air<span class='en-sub'>Dissolving solid ammonium nitrate in water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pembakaran gas metana di udara<span class='en-sub'>Combustion of methane gas in air</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Peneutralan asid hidroklorik dengan larutan NaOH<span class='en-sub'>Neutralisation of HCl with NaOH</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tindak balas pita magnesium dengan asid sulfurik<span class='en-sub'>Reaction of magnesium ribbon with H₂SO₄</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan haba pemendakan?<span class='en-sub'>What is meant by heat of precipitation?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Haba dibebaskan apabila 1 mol air terbentuk daripada asid dan alkali<span class='en-sub'>Heat released when 1 mol of water forms from acid and alkali</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Perubahan haba apabila 1 mol mendakan terbentuk daripada ion-ionnya di dalam larutan akueus<span class='en-sub'>Heat change when 1 mole of precipitate is formed from its ions in aqueous solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Haba diserap apabila 1 mol garam larut dalam air<span class='en-sub'>Heat absorbed when 1 mol of salt dissolves</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Haba dibebaskan apabila 1 mol logam disesarkan<span class='en-sub'>Heat released when 1 mol of metal is displaced</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Pernyataan manakah yang menerangkan mengapa suatu tindak balas adalah EKSOTERMIK daripada aspek ikatan kimia?<span class='en-sub'>Which statement explains why a reaction is EXOTHERMIC in terms of chemical bonds?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Haba diserap semasa pembentukan ikatan baharu<span class='en-sub'>Heat is absorbed during bond formation</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Haba diserap semasa pemutusan ikatan lebih besar daripada haba dibebaskan semasa pembentukan ikatan<span class='en-sub'>Heat absorbed in bond breaking exceeds heat released in bond forming</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Haba dibebaskan semasa pembentukan ikatan lebih besar daripada haba diserap semasa pemutusan ikatan<span class='en-sub'>Heat released during bond formation is greater than heat absorbed during bond breaking</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tiada ikatan kimia yang diputuskan dalam tindak balas eksotermik<span class='en-sub'>No chemical bonds are broken</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Apakah unit piawai bagi nilai bahan api (fuel value)?<span class='en-sub'>What is the standard unit for fuel value?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>J g⁻¹ °C⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>g mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>kJ g⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Mengapakah cawan polistirena digunakan menggantikan bikar kaca dalam eksperimen menentukan haba peneutralan?<span class='en-sub'>Why is a polystyrene cup used instead of a glass beaker in heat of neutralisation experiments?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Polistirena bertindak sebagai mangkin<span class='en-sub'>Polystyrene acts as a catalyst</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Polistirena ialah penebat haba yang baik untuk mengurangkan kehilangan haba ke persekitaran<span class='en-sub'>Polystyrene is a good heat insulator to reduce heat loss to surroundings</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Polistirena tidak mudah pecah apabila dipanaskan dengan api<span class='en-sub'>Polystyrene does not break over a flame</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Polistirena menyerap haba lebih cepat daripada kaca<span class='en-sub'>Polystyrene absorbs heat faster than glass</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Bahan kimia manakah yang digunakan di dalam pek panas segera untuk membebaskan haba apabila beg air di dalamnya dipecahkan?<span class='en-sub'>Which chemical is used in an instant hot pack to release heat when the inner water pouch is broken?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kalsium klorida kontang, CaCl₂<span class='en-sub'>Anhydrous calcium chloride, CaCl₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ammonium nitrat, NH₄NO₃<span class='en-sub'>Ammonium nitrate, NH₄NO₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kalium nitrat, KNO₃<span class='en-sub'>Potassium nitrate, KNO₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Natrium tiosulfat, Na₂S₂O₃<span class='en-sub'>Sodium thiosulphate, Na₂S₂O₃</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Antara bahan api berikut, yang manakah mempunyai nilai bahan api (kJ g⁻¹) paling TINGGI dan pembakaran paling bersih (hanya menghasilkan air)?<span class='en-sub'>Which fuel has the HIGHEST fuel value (kJ g⁻¹) and cleanest combustion (producing only water)?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Arang batu<span class='en-sub'>Coal</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Etanol<span class='en-sub'>Ethanol</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gas hidrogen, H₂<span class='en-sub'>Hydrogen gas, H₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gas asli (metana)<span class='en-sub'>Natural gas (methane)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Apakah nilai anggaran haba peneutralan bagi tindak balas antara asid nitrik (HNO₃) dengan larutan kalium hidroksida (KOH)?<span class='en-sub'>What is the approximate heat of neutralisation between HNO₃ and KOH?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>+57 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>−55 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>−114 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−57 kJ mol⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Rajah 9 menunjukkan gambar rajah aras tenaga bagi tindak balas peneutralan dan pelarutan NH₄NO₃. Pernyataan manakah yang BETUL berdasarkan Rajah 9?<span class='en-sub'>Diagram 9 shows energy level diagrams for neutralisation and dissolving NH₄NO₃. Which statements are CORRECT?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b3_energy_levels.png" alt="t5_b3_energy_levels"/><div class="diagram-cap">Rajah 9: Gambar rajah aras tenaga eksotermik dan endotermik<br/><em>Diagram 9: Exothermic and endothermic energy level diagrams</em></div></div>
+<div class="k1-stmts">
+<div>I   Jumlah tenaga kandungan bahan tindak balas (H⁺ + OH⁻) lebih tinggi daripada hasil (H₂O)<span class='en-sub' style='margin-left:18px;'>I   Total energy content of reactants (H⁺ + OH⁻) is higher than products (H₂O)</span></div>
+<div>II  57 kJ haba dibebaskan apabila 1 mol air terbentuk daripada H⁺ dan OH⁻<span class='en-sub' style='margin-left:18px;'>II  57 kJ of heat is released when 1 mol of water forms from H⁺ and OH⁻</span></div>
+<div>III Dalam pelarutan NH₄NO₃, jumlah tenaga hasil lebih tinggi daripada bahan tindak balas<span class='en-sub' style='margin-left:18px;'>III In NH₄NO₃ dissolution, total energy of products is higher than reactants</span></div>
+<div>IV  Suhu larutan meningkat semasa pelarutan NH₄NO₃<span class='en-sub' style='margin-left:18px;'>IV  Solution temperature increases when NH₄NO₃ dissolves</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Haba peneutralan antara asid etanoik (CH₃COOH) dengan NaOH ialah −55 kJ mol⁻¹, kurang eksotermik berbanding HCl + NaOH (−57 kJ mol⁻¹). Mengapa?<span class='en-sub'>Heat of neutralisation of CH₃COOH + NaOH is −55 kJ mol⁻¹, less exothermic than HCl + NaOH (−57 kJ mol⁻¹). Why?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid etanoik bertindak balas lebih cepat daripada HCl<span class='en-sub'>Ethanoic acid reacts faster than HCl</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid etanoik ialah asid lemah yang mengion separa; sebahagian haba dibebaskan diserap semula untuk mengionkan molekul asid lemah sepenuhnya<span class='en-sub'>Ethanoic acid is a weak acid that ionises partially; part of heat released is absorbed to ionise its molecules completely</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asid etanoik mempunyai jisim molar lebih besar<span class='en-sub'>Ethanoic acid has a larger molar mass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Garam natrium etanoat tidak larut dalam air<span class='en-sub'>Sodium ethanoate is insoluble in water</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Haba pembakaran metanol (−726), etanol (−1367), propan-1-ol (−2021) dan butan-1-ol (−2676 kJ mol⁻¹) meningkat secara sekata. Apakah sebab utama aliran ini?<span class='en-sub'>Heat of combustion increases regularly from methanol to butan-1-ol. What is the main reason for this trend?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ketumpatan alkohol berkurang apabila rantai karbon memanjang<span class='en-sub'>Density decreases as carbon chain lengthens</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Keterlarutan alkohol dalam air meningkat<span class='en-sub'>Solubility in water increases</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bilangan atom karbon dan hidrogen per molekul bertambah, menghasilkan lebih banyak CO₂ dan H₂O serta membebaskan lebih banyak tenaga haba<span class='en-sub'>Number of C and H atoms per molecule increases, producing more CO₂ and H₂O and releasing more heat energy</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Takat didih alkohol menurun<span class='en-sub'>Boiling point decreases</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Serbuk magnesium berlebihan dan serbuk zink berlebihan masing-masing ditambah kepada 50 cm³ larutan CuSO₄ 0.5 mol dm⁻³. Mengapakah haba penyesaran kuprum oleh magnesium (−352 kJ mol⁻¹) lebih tinggi daripada zink (−210 kJ mol⁻¹)?<span class='en-sub'>Excess Mg and excess Zn are added separately to 50 cm³ 0.5 M CuSO₄. Why is the heat of displacement by Mg (−352 kJ mol⁻¹) greater than by Zn (−210 kJ mol⁻¹)?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Magnesium lebih elektropositif daripada zink (jarak E° antara Mg dan Cu lebih besar daripada Zn dan Cu)<span class='en-sub'>Magnesium is more electropositive than zinc (greater E° difference between Mg and Cu than Zn and Cu)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Jisim atom relatif zink lebih besar daripada magnesium<span class='en-sub'>RAM of Zn is larger than Mg</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Magnesium membentuk 2 mol kuprum berbanding zink<span class='en-sub'>Mg forms 2 mol of copper</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Larutan CuSO₄ bertindak balas secara endotermik dengan zink<span class='en-sub'>CuSO₄ reacts endothermically with Zn</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Dalam eksperimen makmal (Rajah 13), nilai haba pembakaran etanol yang diperoleh ialah −1008 kJ mol⁻¹, lebih rendah daripada nilai teori (−1376 kJ mol⁻¹). Mengapakah perbezaan ini berlaku?<span class='en-sub'>In Diagram 13, experimental heat of combustion of ethanol (−1008 kJ mol⁻¹) is lower than theoretical (−1376 kJ mol⁻¹). Why?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b3_combustion_apparatus.png" alt="t5_b3_combustion_apparatus"/><div class="diagram-cap">Rajah 13: Susunan radas haba pembakaran alkohol<br/><em>Diagram 13: Heat of combustion apparatus</em></div></div>
+<div class="k1-stmts">
+<div>I   Sebahagian haba hilang ke persekitaran<span class='en-sub' style='margin-left:18px;'>I   Some heat is lost to the surroundings</span></div>
+<div>II  Sebahagian haba diserap oleh tin kuprum<span class='en-sub' style='margin-left:18px;'>II  Some heat is absorbed by the copper can</span></div>
+<div>III Pembakaran etanol tidak lengkap (jelaga terbentuk di dasar tin)<span class='en-sub' style='margin-left:18px;'>III Incomplete combustion of ethanol (soot forms on can)</span></div>
+<div>IV  Tin kuprum menghalang haba daripada sampai ke air<span class='en-sub' style='margin-left:18px;'>IV  Copper can blocks heat from reaching water</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>50 cm³ HCl 1.0 M + 50 cm³ NaOH 1.0 M menghasilkan kenaikan suhu 6.8 °C. Berapakah kenaikan suhu jika 50 cm³ H₂SO₄ 1.0 M + 50 cm³ NaOH 2.0 M dicampurkan?<span class='en-sub'>50 cm³ 1.0 M HCl + 50 cm³ 1.0 M NaOH gives ΔT = 6.8 °C. What is ΔT for 50 cm³ 1.0 M H₂SO₄ + 50 cm³ 2.0 M NaOH?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>6.8 °C</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>13.6 °C</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>3.4 °C</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>20.4 °C</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Haba pemendakan bagi AgNO₃ + NaCl ialah −65.5 kJ mol⁻¹. Apakah nilai haba pemendakan bagi AgNO₃ + KCl?<span class='en-sub'>Heat of precipitation of AgNO₃ + NaCl is −65.5 kJ mol⁻¹. What is the heat of precipitation for AgNO₃ + KCl?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>−32.8 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>−131.0 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>−65.5 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>+65.5 kJ mol⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>50 cm³ HCl 1.0 mol dm⁻³ dicampurkan dengan 50 cm³ NaOH 1.0 mol dm⁻³. Suhu campuran meningkat sebanyak 6.8 °C. Hitungkan haba peneutralan. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub'>50 cm³ 1.0 M HCl + 50 cm³ 1.0 M NaOH gives ΔT = 6.8 °C. Calculate the heat of neutralisation.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>−57.12 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>+57.12 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>−28.56 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−114.24 kJ mol⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>50 cm³ larutan AgNO₃ 0.50 mol dm⁻³ dicampurkan dengan 50 cm³ larutan NaCl 0.50 mol dm⁻³. Suhu meningkat daripada 28.0 °C kepada 31.9 °C. Hitungkan haba pemendakan bagi AgCl. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub'>50 cm³ 0.50 M AgNO₃ + 50 cm³ 0.50 M NaCl; temperature rises from 28.0 °C to 31.9 °C. Calculate ΔH precipitation of AgCl.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>−32.76 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>−65.52 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>+65.52 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−131.04 kJ mol⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>Haba pembakaran bagi etanol (C₂H₅OH) ialah −1380 kJ mol⁻¹. Hitungkan nilai bahan api bagi etanol. [JMR C₂H₅OH = 46]<span class='en-sub'>The heat of combustion of ethanol (C₂H₅OH, RMM = 46) is −1380 kJ mol⁻¹. Calculate its fuel value.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>22.5 kJ g⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>46.0 kJ g⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>30.0 kJ g⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>63.5 kJ g⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>Haba penyesaran kuprum oleh magnesium ialah −352.8 kJ mol⁻¹. Jika serbuk Mg berlebihan ditambah kepada 50 cm³ larutan CuSO₄ 0.20 mol dm⁻³, berapakah kenaikan suhu larutan? [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub'>Heat of displacement of Cu by Mg is −352.8 kJ mol⁻¹. Excess Mg is added to 50 cm³ 0.20 M CuSO₄. Calculate the temperature rise.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>8.4 °C</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>12.0 °C</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>33.6 °C</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>16.8 °C</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Dua bahan api dibandingkan:<br/>• Bahan api X (Metanol, JMR 32): ΔH = −720 kJ mol⁻¹, harga RM 3.00 / kg<br/>• Bahan api Y (Etanol, JMR 46): ΔH = −1380 kJ mol⁻¹, harga RM 4.50 / kg<br/>Analisis manakah yang TEPAT?<span class='en-sub'>Fuel X (Methanol, RMM 32, −720 kJ mol⁻¹, RM 3.00/kg) vs Fuel Y (Ethanol, RMM 46, −1380 kJ mol⁻¹, RM 4.50/kg). Which analysis is ACCURATE?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Nilai bahan api Y (30.0 kJ g⁻¹) lebih tinggi daripada X (22.5 kJ g⁻¹) tetapi kos per kJ tenaga X (7500 kJ/RM) lebih jimat berbanding Y (6667 kJ/RM)<span class='en-sub'>Fuel value of Y (30.0 kJ g⁻¹) &gt; X (22.5 kJ g⁻¹), but energy per RM of X (7500 kJ/RM) is more economical than Y (6667 kJ/RM)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Nilai bahan api X lebih tinggi daripada Y<span class='en-sub'>Fuel value of X &gt; Y</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kedua-dua X dan Y mempunyai nilai bahan api yang sama<span class='en-sub'>Both have equal fuel value</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Bahan api Y memberi tenaga lebih banyak bagi setiap RM 1 berbanding X<span class='en-sub'>Y gives more energy per RM 1 than X</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Antara proses berikut, yang manakah merupakan tindak balas EKSOTERMIK?<span class='en-sub'>Which of the following processes is an EXOTHERMIC reaction?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Penguraian terma kalsium karbonat<span class='en-sub'>Thermal decomposition of calcium carbonate</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tindak balas kalsium oksida dengan air<span class='en-sub'>Reaction of calcium oxide with water</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pelarutan pepejal kalium nitrat di dalam air<span class='en-sub'>Dissolving solid potassium nitrate in water</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Proses fotosintesis pada tumbuhan hijau<span class='en-sub'>Photosynthesis in green plants</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan haba penyesaran?<span class='en-sub'>What is meant by heat of displacement?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Haba dibebaskan apabila 1 mol bahan api dibakar lengkap dalam oksigen<span class='en-sub'>Heat released when 1 mol of fuel burns completely in oxygen</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Perubahan haba apabila 1 mol air terbentuk daripada asid dan alkali<span class='en-sub'>Heat change when 1 mol of water forms from acid and alkali</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Perubahan haba apabila 1 mol logam disesarkan daripada larutan garamnya oleh logam yang lebih elektropositif<span class='en-sub'>Heat change when 1 mole of a metal is displaced from its salt solution by a more electropositive metal</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Perubahan haba apabila 1 mol mendakan terbentuk daripada ion-ionnya<span class='en-sub'>Heat change when 1 mol of precipitate forms from its ions</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Apakah definisi yang tepat bagi haba pembakaran?<span class='en-sub'>What is the accurate definition of heat of combustion?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Haba yang dibebaskan apabila 1 mol bahan dibakar dengan lengkap dalam oksigen berlebihan<span class='en-sub'>Heat released when 1 mole of a substance is completely burnt in excess oxygen</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Haba yang dibebaskan apabila 1 gram bahan api dibakar dalam udara<span class='en-sub'>Heat released when 1 gram of fuel burns in air</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Haba yang diserap apabila 1 mol bahan api mendidih<span class='en-sub'>Heat absorbed when 1 mol of fuel boils</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Perubahan haba apabila 1 mol karbon dioksida dihasilkan<span class='en-sub'>Heat change when 1 mol of CO₂ is produced</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Manakah antara berikut ialah maksud haba peneutralan?<span class='en-sub'>Which of the following is the meaning of heat of neutralisation?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Haba yang dibebaskan apabila 1 mol garam terbentuk daripada peneutralan<span class='en-sub'>Heat released when 1 mol of salt forms</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Haba yang diserap apabila 1 mol asid dilarutkan dalam air<span class='en-sub'>Heat absorbed when 1 mol of acid dissolves</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Perubahan haba apabila 1 mol alkali bertindak balas dengan asid<span class='en-sub'>Heat change when 1 mol of alkali reacts with acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Perubahan haba apabila 1 mol air terbentuk daripada tindak balas antara asid dengan alkali<span class='en-sub'>Heat change when 1 mole of water is formed from the reaction between an acid and an alkali</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Pernyataan manakah yang BETUL mengenai perubahan tenaga haba semasa pemutusan dan pembentukan ikatan dalam suatu tindak balas ENDOTERMIK?<span class='en-sub'>Which statement is CORRECT regarding heat energy changes during bond breaking and forming in an ENDOTHERMIC reaction?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tenaga haba dibebaskan semasa pemutusan ikatan<span class='en-sub'>Heat energy is released during bond breaking</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tenaga haba diserap untuk memutuskan ikatan lebih besar daripada tenaga haba dibebaskan semasa membentuk ikatan<span class='en-sub'>Heat absorbed to break bonds is greater than heat released when forming bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tenaga haba dibebaskan semasa membentuk ikatan lebih besar daripada tenaga haba diserap untuk memutuskan ikatan<span class='en-sub'>Heat released in forming bonds exceeds heat absorbed in breaking bonds</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tenaga haba diserap sama dengan tenaga haba dibebaskan<span class='en-sub'>Heat absorbed equals heat released</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Bahan kimia manakah yang terdapat di dalam bahagian pemanas tin minuman atau makanan pemanas sendiri yang bertindak balas secara eksotermik dengan air?<span class='en-sub'>Which chemical in the heating compartment of a self-heating food can reacts exothermically with water?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ammonium nitrat, NH₄NO₃<span class='en-sub'>Ammonium nitrate, NH₄NO₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Natrium hidrogen karbonat, NaHCO₃<span class='en-sub'>Sodium hydrogencarbonate, NaHCO₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kalsium oksida, CaO<span class='en-sub'>Calcium oxide, CaO</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kalium klorida, KCl<span class='en-sub'>Potassium chloride, KCl</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Apabila bahan X dimasukkan ke dalam bikar berisi air suling, bacaan termometer menurun daripada 28.0 °C kepada 23.0 °C. Apakah bahan X yang mungkin?<span class='en-sub'>When substance X is added to a beaker of distilled water, the thermometer reading drops from 28.0 °C to 23.0 °C. What could X be?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pepejal ammonium klorida, NH₄Cl<span class='en-sub'>Solid ammonium chloride, NH₄Cl</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pepejal natrium hidroksida, NaOH<span class='en-sub'>Solid sodium hydroxide, NaOH</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kalsium klorida kontang, CaCl₂<span class='en-sub'>Anhydrous calcium chloride, CaCl₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid sulfurik pekat, H₂SO₄<span class='en-sub'>Concentrated sulphuric acid, H₂SO₄</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Dalam eksperimen menentukan haba pembakaran alkohol, mengapakah kasa dawai TIDAK diletakkan di bawah tin kuprum?<span class='en-sub'>In the experiment to determine the heat of combustion of an alcohol, why is wire gauze NOT placed beneath the copper can?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kasa dawai mudah melebur apabila dipanaskan dengan pelita spirit<span class='en-sub'>Wire gauze melts easily over a spirit lamp</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kasa dawai bertindak balas dengan tin kuprum<span class='en-sub'>Wire gauze reacts with the copper can</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kasa dawai menyebabkan alkohol terbakar terlalu cepat<span class='en-sub'>Wire gauze makes the alcohol burn too fast</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kasa dawai menyerap sebahagian haba daripada nyalaan dan menghalang pemindahan haba terus ke tin kuprum<span class='en-sub'>Wire gauze absorbs some heat from the flame and hinders direct heat transfer to the copper can</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Rajah 29 membandingkan dua jenis gambar rajah aras tenaga. Pernyataan manakah yang BENAR tentang kedua-dua tindak balas tersebut?<span class='en-sub'>Diagram 29 compares two energy level diagrams. Which statements are TRUE about both reactions?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b3_energy_levels.png" alt="t5_b3_energy_levels"/><div class="diagram-cap">Rajah 29: Aras tenaga tindak balas eksotermik dan endotermik<br/><em>Diagram 29: Exothermic and endothermic energy levels</em></div></div>
+<div class="k1-stmts">
+<div>I   Dalam tindak balas eksotermik, bekas tindak balas terasa panas<span class='en-sub' style='margin-left:18px;'>I   In an exothermic reaction, the container feels warm</span></div>
+<div>II  Dalam pelarutan NH₄NO₃, 26 kJ haba diserap apabila 1 mol NH₄NO₃ melarut dalam air<span class='en-sub' style='margin-left:18px;'>II  In NH₄NO₃ dissolution, 26 kJ of heat is absorbed per mol of NH₄NO₃</span></div>
+<div>III Dalam tindak balas eksotermik, hasil tindak balas mempunyai kandungan tenaga lebih rendah daripada bahan<span class='en-sub' style='margin-left:18px;'>III In an exothermic reaction, products have lower energy content than reactants</span></div>
+<div>IV  Kedua-dua tindak balas mempunyai anak panah mencancang ke bawah<span class='en-sub' style='margin-left:18px;'>IV  Both reactions have downward vertical arrows</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Haba peneutralan bagi HCl + larutan NH₃ ialah −52 kJ mol⁻¹, berbanding −57 kJ mol⁻¹ bagi HCl + NaOH. Apakah sebab perbezaan ini?<span class='en-sub'>Heat of neutralisation of HCl + NH₃(aq) is −52 kJ mol⁻¹, compared to −57 kJ mol⁻¹ for HCl + NaOH. What explains this difference?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid hidroklorik tidak mengion lengkap apabila dicampur dengan ammonia<span class='en-sub'>HCl does not ionise completely with ammonia</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Larutan ammonia ialah alkali lemah yang mengion separa; sebahagian haba diserap untuk mengionkan molekul NH₃ sepenuhnya<span class='en-sub'>Aqueous ammonia is a weak alkali that ionises partially; some heat is absorbed to completely ionise NH₃ molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tindak balas HCl dengan NH₃ tidak menghasilkan air<span class='en-sub'>HCl + NH₃ does not produce water</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Garam ammonium klorida yang terbentuk tidak larut dalam air<span class='en-sub'>Ammonium chloride salt formed is insoluble</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Eksperimen I mencampurkan 50 cm³ HCl 1.0 M + 50 cm³ NaOH 1.0 M. Eksperimen II mencampurkan 100 cm³ HCl 1.0 M + 100 cm³ NaOH 1.0 M. Pernyataan manakah yang BETUL apabila Eksperimen II dibandingkan dengan Eksperimen I?<span class='en-sub'>Exp I mixes 50 cm³ 1.0 M HCl + 50 cm³ 1.0 M NaOH. Exp II mixes 100 cm³ 1.0 M HCl + 100 cm³ 1.0 M NaOH. Which statements are CORRECT comparing Exp II to Exp I?</span></div>
+<div class="k1-stmts">
+<div>I   Bilangan mol air yang terbentuk berganda dua kali<span class='en-sub' style='margin-left:18px;'>I   Number of moles of water formed doubles</span></div>
+<div>II  Jumlah haba dibebaskan (Q) berganda dua kali<span class='en-sub' style='margin-left:18px;'>II  Total heat released (Q) doubles</span></div>
+<div>III Kenaikan suhu larutan (θ) kekal sama<span class='en-sub' style='margin-left:18px;'>III Temperature rise (θ) remains the same</span></div>
+<div>IV  Nilai haba peneutralan (ΔH) berganda dua kali<span class='en-sub' style='margin-left:18px;'>IV  Heat of neutralisation (ΔH) doubles</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Eksperimen X: 50 cm³ AgNO₃ 0.5 M + 50 cm³ NaCl 0.5 M menghasilkan kenaikan suhu 3.9 °C. Berapakah kenaikan suhu bagi Eksperimen Y: 50 cm³ AgNO₃ 0.5 M + 50 cm³ NaCl 1.0 M?<span class='en-sub'>Exp X: 50 cm³ 0.5 M AgNO₃ + 50 cm³ 0.5 M NaCl gives ΔT = 3.9 °C. What is ΔT for Exp Y: 50 cm³ 0.5 M AgNO₃ + 50 cm³ 1.0 M NaCl?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>7.8 °C</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>5.85 °C</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>1.95 °C</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>3.9 °C</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Serbuk logam berlebihan bagi ferum (Fe), zink (Zn) dan magnesium (Mg) ditambahkan secara berasingan kepada 50 cm³ larutan CuSO₄ 0.5 M. Susun logam mengikut kenaikan suhu larutan secara MENAIK (paling rendah kepada paling tinggi).<span class='en-sub'>Excess Fe, Zn and Mg powders are added separately to 50 cm³ 0.5 M CuSO₄. Arrange the metals in ASCENDING order of temperature rise.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Fe, Zn, Mg</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mg, Zn, Fe</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Zn, Fe, Mg</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Fe, Mg, Zn</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Antara pasangan asid dan alkali berikut, yang manakah menghasilkan magnitud haba peneutralan paling KECIL (sekitar −50 kJ mol⁻¹)?<span class='en-sub'>Which acid-alkali pair produces the SMALLEST magnitude of heat of neutralisation (around −50 kJ mol⁻¹)?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid nitrik + kalium hidroksida<span class='en-sub'>Nitric acid + potassium hydroxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid etanoik + larutan ammonia<span class='en-sub'>Ethanoic acid + aqueous ammonia</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asid etanoik + natrium hidroksida<span class='en-sub'>Ethanoic acid + sodium hydroxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid sulfurik + natrium hidroksida<span class='en-sub'>Sulphuric acid + sodium hydroxide</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Rajah 35 menunjukkan susunan radas menentukan haba pembakaran suatu alkohol. Langkah berjaga-jaga manakah yang BETUL untuk mendapatkan nilai eksperimen lebih tepat?<span class='en-sub'>Diagram 35 shows the heat of combustion apparatus. Which precautions are CORRECT to obtain a more accurate experimental value?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b3_combustion_apparatus.png" alt="t5_b3_combustion_apparatus"/><div class="diagram-cap">Rajah 35: Susunan radas penentuan haba pembakaran alkohol<br/><em>Diagram 35: Apparatus to determine heat of combustion of an alcohol</em></div></div>
+<div class="k1-stmts">
+<div>I   Kacau air secara berterusan dengan termometer semasa pemanasan<span class='en-sub' style='margin-left:18px;'>I   Stir the water continuously with the thermometer during heating</span></div>
+<div>II  Tutup dan timbang pelita spirit dengan segera selepas nyalaan dipadamkan<span class='en-sub' style='margin-left:18px;'>II  Cap and weigh the spirit lamp immediately after extinguishing the flame</span></div>
+<div>III Laraskan ketinggian bongkah kayu supaya nyalaan sangat hampir dengan dasar tin kuprum<span class='en-sub' style='margin-left:18px;'>III Adjust the wooden block so the flame is very close to the copper can base</span></div>
+<div>IV  Letakkan kepingan asbestos di antara nyalaan dengan tin kuprum<span class='en-sub' style='margin-left:18px;'>IV  Place an asbestos sheet between the flame and the copper can</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Diberi tenaga ikatan (kJ mol⁻¹): H–H = 436, Cl–Cl = 242, H–Cl = 431. Hitungkan ΔH bagi tindak balas:<br/>H₂(g) + Cl₂(g) → 2HCl(g)<span class='en-sub'>Given bond energies (kJ mol⁻¹): H–H = 436, Cl–Cl = 242, H–Cl = 431. Calculate ΔH for H₂(g) + Cl₂(g) → 2HCl(g).</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>+184 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>+247 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>−247 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−184 kJ mol⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>Serbuk ferum berlebihan ditambahkan kepada 50 cm³ larutan CuSO₄ 0.40 mol dm⁻³. Suhu larutan meningkat daripada 28.0 °C kepada 42.4 °C. Hitungkan haba penyesaran kuprum oleh ferum. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub'>Excess iron powder is added to 50 cm³ of 0.40 M CuSO₄. Temperature rises from 28.0 °C to 42.4 °C. Calculate the heat of displacement of copper by iron.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>−151.2 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>+151.2 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>−75.6 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−302.4 kJ mol⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>Pembakaran lengkap 0.90 g propan-1-ol (C₃H₇OH, JMR = 60) menaikkan suhu 250 cm³ air daripada 28.0 °C kepada 52.0 °C. Hitungkan haba pembakaran propan-1-ol. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub'>Complete combustion of 0.90 g of propan-1-ol (RMM = 60) heats 250 cm³ of water from 28.0 °C to 52.0 °C. Calculate its heat of combustion.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>−840 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>−1680 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>+1680 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−2520 kJ mol⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>Haba pembakaran etanol (C₂H₅OH, JMR = 46) ialah −1344 kJ mol⁻¹. Berapakah jisim minimum etanol yang perlu dibakar lengkap untuk menaikkan suhu 200 cm³ air sebanyak 40.0 °C? [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub'>Heat of combustion of ethanol (RMM = 46) is −1344 kJ mol⁻¹. What minimum mass of ethanol must be burnt to raise the temperature of 200 cm³ of water by 40.0 °C?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.58 g</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2.30 g</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>1.15 g</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>1.84 g</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Empat eksperimen peneutralan dijalankan:<br/>• Set I: 50 cm³ HCl 1.0 M + 50 cm³ NaOH 1.0 M<br/>• Set II: 50 cm³ H₂SO₄ 1.0 M + 50 cm³ NaOH 2.0 M<br/>• Set III: 50 cm³ CH₃COOH 1.0 M + 50 cm³ NaOH 1.0 M<br/>• Set IV: 100 cm³ HCl 1.0 M + 100 cm³ NaOH 1.0 M<br/>Perbandingan kenaikan suhu (θ) manakah yang TEPAT?<span class='en-sub'>Four neutralisation sets: I (50 cm³ 1M HCl + 50 cm³ 1M NaOH), II (50 cm³ 1M H₂SO₄ + 50 cm³ 2M NaOH), III (50 cm³ 1M CH₃COOH + 50 cm³ 1M NaOH), IV (100 cm³ 1M HCl + 100 cm³ 1M NaOH). Which temperature rise (θ) comparison is ACCURATE?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>θ(IV) &gt; θ(II) &gt; θ(I) &gt; θ(III)</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>θ(II) = θ(IV) &gt; θ(I) &gt; θ(III)</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>θ(I) = θ(II) = θ(III) = θ(IV)</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>θ(II) &gt; θ(I) = θ(IV) &gt; θ(III)</span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Antara persamaan termokimia berikut, yang manakah mewakili suatu tindak balas ENDOTERMIK?<span class='en-sub'>Which of the following thermochemical equations represents an ENDOTHERMIC reaction?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(ce) ;  ΔH = −890 kJ mol⁻¹<span class='en-sub'>CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l) ;  ΔH = −890 kJ mol⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>H⁺(ak) + OH⁻(ak) → H₂O(ce) ;  ΔH = −57 kJ mol⁻¹<span class='en-sub'>H⁺(aq) + OH⁻(aq) → H₂O(l) ;  ΔH = −57 kJ mol⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>CaCO₃(p) → CaO(p) + CO₂(g) ;  ΔH = +178 kJ mol⁻¹<span class='en-sub'>CaCO₃(s) → CaO(s) + CO₂(g) ;  ΔH = +178 kJ mol⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Zn(p) + Cu²⁺(ak) → Zn²⁺(ak) + Cu(p) ;  ΔH = −210 kJ mol⁻¹<span class='en-sub'>Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s) ;  ΔH = −210 kJ mol⁻¹</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan nilai bahan api?<span class='en-sub'>What is meant by fuel value?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kuantiti tenaga haba yang dibebaskan apabila 1 g bahan api dibakar dengan lengkap dalam oksigen berlebihan<span class='en-sub'>Quantity of heat energy released when 1 g of fuel is completely burnt in excess oxygen</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kuantiti tenaga haba yang dibebaskan apabila 1 mol bahan api dibakar lengkap<span class='en-sub'>Quantity of heat released when 1 mol of fuel burns completely</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Harga bagi setiap kilogram bahan api di pasaran<span class='en-sub'>Price per kilogram of fuel</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Suhu maksimum yang dicapai apabila bahan api dinyalakan<span class='en-sub'>Maximum temperature reached when fuel is ignited</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Apakah yang berlaku kepada haba dan suhu persekitaran semasa suatu tindak balas EKSOTERMIK berlaku?<span class='en-sub'>What happens to heat and the temperature of the surroundings during an EXOTHERMIC reaction?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Haba diserap daripada persekitaran dan suhu menurun<span class='en-sub'>Heat is absorbed from surroundings and temperature drops</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Haba diserap daripada persekitaran dan suhu meningkat<span class='en-sub'>Heat is absorbed from surroundings and temperature rises</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Haba dibebaskan ke persekitaran dan suhu menurun<span class='en-sub'>Heat is released to surroundings and temperature drops</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Haba dibebaskan ke persekitaran dan suhu meningkat<span class='en-sub'>Heat is released to surroundings and temperature rises</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Dalam pengiraan haba tindak balas larutan akueus menggunakan Q = mcθ, apakah dua andaian piawai yang dibuat terhadap larutan?<span class='en-sub'>In calculating heat of reaction of aqueous solutions using Q = mcθ, what two standard assumptions are made?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ketumpatan larutan = 2.0 g cm⁻³ dan c = 4.2 J g⁻¹ °C⁻¹<span class='en-sub'>Density = 2.0 g cm⁻³ and c = 4.2 J g⁻¹ °C⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ketumpatan larutan = ketumpatan air (1.0 g cm⁻³) dan muatan haba tentu larutan = muatan haba tentu air (4.2 J g⁻¹ °C⁻¹)<span class='en-sub'>Density of solution = density of water (1.0 g cm⁻³) and specific heat capacity = that of water (4.2 J g⁻¹ °C⁻¹)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tiada perubahan suhu berlaku dan c = 1.0 J g⁻¹ °C⁻¹<span class='en-sub'>No temperature change occurs and c = 1.0 J g⁻¹ °C⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jisim larutan sama dengan jisim garam terlarut sahaja<span class='en-sub'>Mass of solution equals mass of dissolved salt only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Antara padanan berikut, yang manakah BETUL bagi aplikasi harian dan jenis tindak balasnya?<span class='en-sub'>Which pair CORRECTLY matches the daily application with its reaction type?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tin makanan pemanas sendiri — Endotermik<span class='en-sub'>Self-heating food can — Endothermic</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pek sejuk segera (NH₄NO₃) — Eksotermik<span class='en-sub'>Instant cold pack (NH₄NO₃) — Exothermic</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Proses fotosintesis tumbuhan hijau — Endotermik<span class='en-sub'>Photosynthesis in green plants — Endothermic</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pembakaran bahan api roket — Endotermik<span class='en-sub'>Rocket fuel combustion — Endothermic</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Antara serbuk logam berikut, yang manakah TIDAK menyebabkan sebarang perubahan suhu apabila ditambahkan ke dalam larutan kuprum(II) sulfat?<span class='en-sub'>Which metal powder causes NO temperature change when added to copper(II) sulphate solution?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Argentum, Ag<span class='en-sub'>Silver, Ag</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Magnesium, Mg</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Zink, Zn<span class='en-sub'>Zinc, Zn</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ferum, Fe<span class='en-sub'>Iron, Fe</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Apakah tanda dan unit piawai yang betul bagi perubahan haba (ΔH) suatu tindak balas endotermik?<span class='en-sub'>What are the correct standard sign and unit for the heat change (ΔH) of an endothermic reaction?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Negatif (−) ; kJ g⁻¹<span class='en-sub'>Negative (−) ; kJ g⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Negatif (−) ; kJ mol⁻¹<span class='en-sub'>Negative (−) ; kJ mol⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Positif (+) ; kJ g⁻¹<span class='en-sub'>Positive (+) ; kJ g⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Positif (+) ; kJ mol⁻¹<span class='en-sub'>Positive (+) ; kJ mol⁻¹</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Selain nilai bahan api, faktor manakah yang paling penting dipertimbangkan semasa memilih bahan api yang lestari untuk kegunaan industri?<span class='en-sub'>Besides fuel value, which factors are most important when selecting a sustainable fuel for industrial use?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Warna dan bau bahan api sahaja<span class='en-sub'>Colour and odour of the fuel only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kos bahan api, ketersediaan sumber dan kesan terhadap alam sekitar<span class='en-sub'>Cost of fuel, availability of source and environmental impact</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ketumpatan air dan muatan haba tentu tin kuprum<span class='en-sub'>Density of water and specific heat capacity of copper</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jisim atom relatif oksigen di udara<span class='en-sub'>Relative atomic mass of oxygen in air</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Tindak balas lengkap 1 mol H₂SO₄ dengan 2 mol NaOH membebaskan 114 kJ haba, namun haba peneutralannya masih direkodkan sebagai −57 kJ mol⁻¹. Mengapa?<span class='en-sub'>Complete reaction of 1 mol H₂SO₄ with 2 mol NaOH releases 114 kJ, yet its heat of neutralisation is still recorded as −57 kJ mol⁻¹. Why?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tindak balas itu membentuk 2 mol air, maka haba bagi pembentukan 1 mol air ialah −114 ÷ 2 = −57 kJ mol⁻¹<span class='en-sub'>The reaction forms 2 mol of water, so heat per 1 mol of water formed is −114 ÷ 2 = −57 kJ mol⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Separuh daripada haba itu hilang ke persekitaran<span class='en-sub'>Half of the heat is lost to the surroundings</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asid sulfurik ialah asid lemah yang mengion separa<span class='en-sub'>Sulphuric acid is a weak acid that ionises partially</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Natrium sulfat menyerap 57 kJ haba semasa melarut<span class='en-sub'>Sodium sulphate absorbs 57 kJ upon dissolving</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Suatu tindak balas kimia mempunyai nilai ΔH = +26 kJ mol⁻¹. Pernyataan manakah yang BETUL mengenai tindak balas ini?<span class='en-sub'>A chemical reaction has ΔH = +26 kJ mol⁻¹. Which statements are CORRECT about this reaction?</span></div>
+<div class="k1-stmts">
+<div>I   Bekas tindak balas terasa sejuk apabila disentuh<span class='en-sub' style='margin-left:18px;'>I   The reaction vessel feels cold to the touch</span></div>
+<div>II  Tenaga diserap untuk pemutusan ikatan lebih besar daripada tenaga dibebaskan semasa pembentukan ikatan<span class='en-sub' style='margin-left:18px;'>II  Energy absorbed for bond breaking exceeds energy released during bond formation</span></div>
+<div>III Jumlah kandungan tenaga hasil tindak balas lebih tinggi daripada bahan tindak balas<span class='en-sub' style='margin-left:18px;'>III Total energy content of products is higher than reactants</span></div>
+<div>IV  Tenaga haba dibebaskan ke persekitaran<span class='en-sub' style='margin-left:18px;'>IV  Heat energy is released to the surroundings</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Haba pembakaran molar hidrogen (−286 kJ mol⁻¹) jauh lebih kecil daripada metana (−890 kJ mol⁻¹), tetapi nilai bahan api hidrogen (143 kJ g⁻¹) jauh lebih tinggi daripada metana (55.6 kJ g⁻¹). Mengapa?<span class='en-sub'>Molar heat of combustion of H₂ (−286 kJ mol⁻¹) is much smaller than CH₄ (−890 kJ mol⁻¹), yet H₂ has a much higher fuel value (143 vs 55.6 kJ g⁻¹). Why?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gas hidrogen terbakar lebih perlahan daripada metana<span class='en-sub'>Hydrogen burns slower than methane</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Jisim molar hidrogen (2 g mol⁻¹) amat kecil, maka 1 g hidrogen mengandungi jauh lebih banyak mol berbanding 1 g metana (16 g mol⁻¹)<span class='en-sub'>Molar mass of H₂ (2 g mol⁻¹) is very small, so 1 g of H₂ contains far more moles than 1 g of CH₄ (16 g mol⁻¹)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Hidrogen menghasilkan karbon dioksida yang membebaskan haba tambahan<span class='en-sub'>Hydrogen produces CO₂ which releases extra heat</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ikatan H–H lebih lemah daripada ikatan C–H<span class='en-sub'>H–H bond is weaker than C–H bond</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>50 cm³ HNO₃ 1.0 M + 50 cm³ KOH 1.0 M menghasilkan kenaikan suhu 6.8 °C dan ΔH = −57.1 kJ mol⁻¹. Jika kepekatan kedua-dua larutan dinaikkan kepada 2.0 M (isi padu kekal 50 cm³ + 50 cm³), apakah perubahan yang berlaku?<span class='en-sub'>50 cm³ 1.0 M HNO₃ + 50 cm³ 1.0 M KOH gives ΔT = 6.8 °C and ΔH = −57.1 kJ mol⁻¹. If both molarities are doubled to 2.0 M (same 50 + 50 cm³), what happens?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kenaikan suhu kekal 6.8 °C ; ΔH menjadi −114.2 kJ mol⁻¹<span class='en-sub'>ΔT stays 6.8 °C ; ΔH becomes −114.2 kJ mol⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kenaikan suhu menjadi 13.6 °C ; ΔH menjadi −114.2 kJ mol⁻¹<span class='en-sub'>ΔT becomes 13.6 °C ; ΔH becomes −114.2 kJ mol⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kenaikan suhu kekal 6.8 °C ; ΔH kekal −57.1 kJ mol⁻¹<span class='en-sub'>ΔT stays 6.8 °C ; ΔH stays −57.1 kJ mol⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kenaikan suhu menjadi 13.6 °C ; ΔH kekal −57.1 kJ mol⁻¹<span class='en-sub'>ΔT becomes 13.6 °C ; ΔH stays −57.1 kJ mol⁻¹</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Haba pemendakan bagi barium sulfat ialah −42 kJ mol⁻¹. Antara pasangan larutan akueus berikut, yang manakah akan memberikan nilai haba pemendakan yang SAMA (−42 kJ mol⁻¹)?<span class='en-sub'>The heat of precipitation of barium sulphate is −42 kJ mol⁻¹. Which pairs of aqueous solutions will give the SAME heat of precipitation (−42 kJ mol⁻¹)?</span></div>
+<div class="k1-stmts">
+<div>I   Larutan barium klorida + larutan natrium sulfat<span class='en-sub' style='margin-left:18px;'>I   Barium chloride solution + sodium sulphate solution</span></div>
+<div>II  Larutan barium nitrat + larutan kalium sulfat<span class='en-sub' style='margin-left:18px;'>II  Barium nitrate solution + potassium sulphate solution</span></div>
+<div>III Larutan barium nitrat + asid sulfurik cair<span class='en-sub' style='margin-left:18px;'>III Barium nitrate solution + dilute sulphuric acid</span></div>
+<div>IV  Larutan barium klorida + larutan argentum nitrat<span class='en-sub' style='margin-left:18px;'>IV  Barium chloride solution + silver nitrate solution</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Dalam susunan radas Rajah 54, seorang murid menggantikan tin kuprum dengan bikar kaca tebal dan menanggalkan penghadang angin. Apakah kesan tindakan ini ke atas bacaan suhu akhir air dan nilai eksperimen haba pembakaran |ΔH|?<span class='en-sub'>In Diagram 54, a student replaces the copper can with a thick glass beaker and removes the wind shield. What is the effect on final water temperature and experimental |ΔH|?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b3_combustion_apparatus.png" alt="t5_b3_combustion_apparatus"/><div class="diagram-cap">Rajah 54: Susunan radas haba pembakaran alkohol<br/><em>Diagram 54: Alcohol heat of combustion setup</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Suhu akhir lebih tinggi ; |ΔH| lebih besar<span class='en-sub'>Higher final temperature ; larger |ΔH|</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Suhu akhir lebih tinggi ; |ΔH| lebih kecil<span class='en-sub'>Higher final temperature ; smaller |ΔH|</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Suhu akhir lebih rendah ; |ΔH| lebih kecil (kurang eksotermik)<span class='en-sub'>Lower final temperature ; smaller |ΔH| (less exothermic)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tiada perubahan pada suhu akhir dan |ΔH|<span class='en-sub'>No change in final temperature or |ΔH|</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Berdasarkan gambar rajah aras tenaga dalam Rajah 55, pernyataan manakah yang TEPAT?<span class='en-sub'>Based on the energy level diagrams in Diagram 55, which statements are ACCURATE?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b3_energy_levels.png" alt="t5_b3_energy_levels"/><div class="diagram-cap">Rajah 55: Perbandingan aras tenaga eksotermik dan endotermik<br/><em>Diagram 55: Comparison of exothermic and endothermic energy levels</em></div></div>
+<div class="k1-stmts">
+<div>I   Bagi peneutralan, 57 kJ haba dibebaskan ke persekitaran bagi setiap 1 mol air yang terbentuk<span class='en-sub' style='margin-left:18px;'>I   For neutralisation, 57 kJ of heat is released to surroundings per 1 mol of water formed</span></div>
+<div>II  Bagi pelarutan NH₄NO₃, haba diserap daripada air menyebabkan suhu larutan menurun<span class='en-sub' style='margin-left:18px;'>II  For NH₄NO₃ dissolution, heat is absorbed from water causing temperature to drop</span></div>
+<div>III Aras tenaga H₂O lebih rendah daripada aras tenaga H⁺ + OH⁻<span class='en-sub' style='margin-left:18px;'>III The energy level of H₂O is lower than that of H⁺ + OH⁻</span></div>
+<div>IV  Pelarutan NH₄NO₃ membebaskan 26 kJ mol⁻¹ haba<span class='en-sub' style='margin-left:18px;'>IV  Dissolving NH₄NO₃ releases 26 kJ mol⁻¹ of heat</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Diberi tenaga ikatan (kJ mol⁻¹): H–H = 436, O=O = 498, O–H = 463. Hitungkan perubahan haba (ΔH) bagi tindak balas:<br/>2H₂(g) + O₂(g) → 2H₂O(g)<span class='en-sub'>Given bond energies (kJ mol⁻¹): H–H = 436, O=O = 498, O–H = 463. Calculate ΔH for 2H₂(g) + O₂(g) → 2H₂O(g).</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>+482 kJ</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>−241 kJ</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>−918 kJ</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−482 kJ</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>50 cm³ larutan Pb(NO₃)₂ 0.50 mol dm⁻³ dicampurkan dengan 50 cm³ larutan K₂SO₄ 1.00 mol dm⁻³. Suhu campuran meningkat sebanyak 3.0 °C. Hitungkan haba pemendakan bagi PbSO₄. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub'>50 cm³ of 0.50 M Pb(NO₃)₂ is mixed with 50 cm³ of 1.00 M K₂SO₄. The temperature rises by 3.0 °C. Calculate the heat of precipitation of PbSO₄.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>−50.4 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>−25.2 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>+50.4 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−100.8 kJ mol⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>Serbuk kuprum berlebihan ditambahkan ke dalam 100 cm³ larutan AgNO₃ 0.50 mol dm⁻³. Suhu larutan meningkat daripada 27.0 °C kepada 39.5 °C. Hitungkan haba penyesaran argentum oleh kuprum. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub'>Excess copper powder is added to 100 cm³ of 0.50 M AgNO₃. Temperature rises from 27.0 °C to 39.5 °C. Calculate the heat of displacement of silver by copper.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>−52.5 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>+105.0 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>−105.0 kJ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>−210.0 kJ mol⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>Haba pembakaran butan-1-ol (C₄H₉OH, JMR = 74) ialah −2664 kJ mol⁻¹. Berapakah tenaga haba yang dibebaskan apabila 3.70 g butan-1-ol dibakar dengan lengkap dalam oksigen berlebihan?<span class='en-sub'>The heat of combustion of butan-1-ol (RMM = 74) is −2664 kJ mol⁻¹. How much heat energy is released when 3.70 g of butan-1-ol is completely burnt in excess oxygen?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>66.6 kJ</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>133.2 kJ</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>266.4 kJ</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>36.0 kJ</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>Haba pembakaran empat alkohol pertama direkodkan seperti berikut:<br/>• Metanol (C₁): −725 kJ mol⁻¹<br/>• Etanol (C₂): −1375 kJ mol⁻¹<br/>• Propan-1-ol (C₃): −2025 kJ mol⁻¹<br/>• Butan-1-ol (C₄): −2675 kJ mol⁻¹<br/>Berdasarkan pola ini, ramalkan haba pembakaran dan nilai bahan api bagi pentan-1-ol (C₅H₁₁OH, JMR = 88).<span class='en-sub'>Heats of combustion: C₁ = −725, C₂ = −1375, C₃ = −2025, C₄ = −2675 kJ mol⁻¹. Predict the heat of combustion and fuel value of pentan-1-ol (C₅H₁₁OH, RMM = 88).</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>ΔH = −3000 kJ mol⁻¹ ; Nilai bahan api = 34.1 kJ g⁻¹<span class='en-sub'>ΔH = −3000 kJ mol⁻¹ ; Fuel value = 34.1 kJ g⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>ΔH = −3325 kJ mol⁻¹ ; Nilai bahan api = 28.4 kJ g⁻¹<span class='en-sub'>ΔH = −3325 kJ mol⁻¹ ; Fuel value = 28.4 kJ g⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>ΔH = −3650 kJ mol⁻¹ ; Nilai bahan api = 41.5 kJ g⁻¹<span class='en-sub'>ΔH = −3650 kJ mol⁻¹ ; Fuel value = 41.5 kJ g⁻¹</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>ΔH = −3325 kJ mol⁻¹ ; Nilai bahan api = 37.8 kJ g⁻¹<span class='en-sub'>ΔH = −3325 kJ mol⁻¹ ; Fuel value = 37.8 kJ g⁻¹</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Rajah 1 menunjukkan gambar rajah aras tenaga bagi dua proses kimia: peneutralan asid-alkali dan pelarutan ammonium nitrat di dalam air.<span class='en-sub' style='margin-left:18px;'>Diagram 1 shows energy level diagrams for acid-alkali neutralisation and dissolving ammonium nitrate in water.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b3_energy_levels.png" alt="t5_b3_energy_levels"/><div class="diagram-cap">Rajah 1: Aras tenaga eksotermik dan endotermik<br/><em>Diagram 1: Exothermic and endothermic energy levels</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud tindak balas endotermik.<span class='en-sub'>State the meaning of an endothermic reaction.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Berdasarkan Rajah 1, nyatakan dua maklumat yang boleh ditafsirkan daripada gambar rajah aras tenaga peneutralan (ΔH = −57 kJ mol⁻¹).<span class='en-sub'>State two pieces of information from the neutralisation energy level diagram.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan bagaimana pek sejuk segera (mengandungi NH₄NO₃ dan beg air) berfungsi untuk melegakan bengkak atlet.<span class='en-sub'>Explain how an instant cold pack (NH₄NO₃ + water pouch) relieves swelling.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Eksperimen I mencampurkan 50 cm³ HNO₃ 1.0 mol dm⁻³ dengan 50 cm³ KOH 1.0 mol dm⁻³ (ΔH = −57.1 kJ mol⁻¹). Eksperimen II menggantikan HNO₃ dengan CH₃COOH 1.0 mol dm⁻³ (ΔH = −55.0 kJ mol⁻¹).<span class='en-sub' style='margin-left:18px;'>Exp I: 50 cm³ 1.0 M HNO₃ + 50 cm³ 1.0 M KOH (ΔH = −57.1 kJ mol⁻¹). Exp II replaces HNO₃ with CH₃COOH (ΔH = −55.0 kJ mol⁻¹).</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud haba peneutralan.<span class='en-sub'>State the meaning of heat of neutralisation.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa haba peneutralan Eksperimen II (−55.0 kJ mol⁻¹) kurang eksotermik daripada Eksperimen I (−57.1 kJ mol⁻¹).<span class='en-sub'>Explain why Exp II is less exothermic than Exp I.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan gambar rajah aras tenaga bagi Eksperimen I.<span class='en-sub'>Draw the energy level diagram for Experiment I.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan kenaikan suhu (θ) dalam Eksperimen I jika 0.05 mol air terbentuk dalam 100 cm³ campuran. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub'>Calculate temperature rise (θ) in Exp I for 0.05 mol water in 100 cm³ mixture.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; Serbuk zink berlebihan ditambahkan ke dalam 100 cm³ larutan kuprum(II) sulfat, CuSO₄ 0.50 mol dm⁻³ di dalam cawan polistirena. Suhu awal larutan ialah 28.0 °C dan suhu tertinggi yang dicapai ialah 53.0 °C. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub' style='margin-left:18px;'>Excess zinc powder is added to 100 cm³ of 0.50 M CuSO₄ in a polystyrene cup. Initial temp = 28.0 °C, highest temp = 53.0 °C.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan dua pemerhatian (selain perubahan suhu) dalam eksperimen ini.<span class='en-sub'>State two observations (other than temperature change).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan persamaan ion bagi tindak balas ini.<span class='en-sub'>Write the ionic equation for this reaction.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan haba penyesaran kuprum oleh zink dalam eksperimen ini.<span class='en-sub'>Calculate the heat of displacement of copper by zinc.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Mengapakah serbuk zink mesti ditambah secara BERLEBIHAN dan bukannya tepat stoikiometri?<span class='en-sub'>Why must zinc powder be added in EXCESS?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Rajah 4 menunjukkan susunan radas menentukan haba pembakaran etanol (C₂H₅OH, JMR = 46). Sebanyak 1.38 g etanol terbakar untuk memanaskan 200 cm³ air daripada 28.0 °C kepada 64.0 °C. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub' style='margin-left:18px;'>Diagram 4 shows apparatus for heat of combustion of ethanol (RMM = 46). 1.38 g ethanol heats 200 cm³ water from 28.0 °C to 64.0 °C.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b3_combustion_apparatus.png" alt="t5_b3_combustion_apparatus"/><div class="diagram-cap">Rajah 4: Radas haba pembakaran alkohol<br/><em>Diagram 4: Alcohol heat of combustion setup</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Tuliskan persamaan kimia seimbang bagi pembakaran lengkap etanol.<span class='en-sub'>Write the balanced chemical equation for complete combustion of ethanol.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Mengapakah tin kuprum (bukan bikar kaca) dan penghadang angin digunakan dalam Rajah 4?<span class='en-sub'>Why are a copper can and a wind shield used in Diagram 4?</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan haba pembakaran etanol berdasarkan data eksperimen ini.<span class='en-sub'>Calculate the heat of combustion of ethanol from this data.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Nilai teori haba pembakaran etanol ialah −1376 kJ mol⁻¹. Cadangkan dua langkah penambahbaikan untuk merapatkan nilai eksperimen kepada nilai teori.<span class='en-sub'>Theoretical ΔH is −1376 kJ mol⁻¹. Suggest two improvements to make the experimental value closer to theoretical.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang pendaki gunung ingin memilih bahan api dapur kem antara <strong>Metana (nilai bahan api 55 kJ g⁻¹)</strong>, <strong>Etanol (30 kJ g⁻¹)</strong> dan <strong>Kayu api (17 kJ g⁻¹)</strong>. Nilaikan bahan api terbaik untuk ekspedisi mendaki gunung dan berikan dua justifikasi.<span class='en-sub'>A mountain climber chooses camping stove fuel among <strong>Methane (55 kJ g⁻¹)</strong>, <strong>Ethanol (30 kJ g⁻¹)</strong> and <strong>Wood (17 kJ g⁻¹)</strong>. Evaluate the best choice with two justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Gas hidrogen bertindak balas dengan gas klorin menghasilkan gas hidrogen klorida mengikut persamaan:<br/>H₂(g) + Cl₂(g) → 2HCl(g)<br/>Diberi tenaga ikatan (kJ mol⁻¹): H–H = 436, Cl–Cl = 242, H–Cl = 431.<span class='en-sub' style='margin-left:18px;'>Hydrogen gas reacts with chlorine gas to form hydrogen chloride gas: H₂(g) + Cl₂(g) → 2HCl(g). Given bond energies (kJ mol⁻¹): H–H = 436, Cl–Cl = 242, H–Cl = 431.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud tindak balas eksotermik.<span class='en-sub'>State the meaning of an exothermic reaction.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Namakan satu bahan kimia yang bertindak balas dengan air dalam tin makanan pemanas sendiri.<span class='en-sub'>Name one chemical that reacts with water in a self-heating food can.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan bagaimana perubahan tenaga ikatan menentukan sesuatu tindak balas itu eksotermik.<span class='en-sub'>Explain how bond energy changes determine that a reaction is exothermic.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan perubahan haba (ΔH) bagi tindak balas H₂(g) + Cl₂(g) → 2HCl(g) menggunakan data tenaga ikatan yang diberi.<span class='en-sub'>Calculate the heat change (ΔH) for H₂(g) + Cl₂(g) → 2HCl(g) using the given bond energies.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Sebanyak 50 cm³ larutan barium nitrat, Ba(NO₃)₂ 0.50 mol dm⁻³ dicampurkan dengan 50 cm³ larutan natrium sulfat, Na₂SO₄ 0.80 mol dm⁻³ di dalam sebuah cawan polistirena. Suhu awal kedua-dua larutan ialah 28.0 °C dan suhu tertinggi campuran ialah 30.5 °C. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub' style='margin-left:18px;'>50 cm³ of 0.50 M Ba(NO₃)₂ is mixed with 50 cm³ of 0.80 M Na₂SO₄ in a polystyrene cup. Initial temperature = 28.0 °C, highest temperature = 30.5 °C.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan nama dan warna mendakan yang terbentuk dalam eksperimen ini.<span class='en-sub'>State the name and colour of the precipitate formed in this experiment.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Kenal pasti bahan pengehad dalam campuran ini dan terangkan kesannya ke atas bilangan mol mendakan yang terbentuk.<span class='en-sub'>Identify the limiting reactant and explain its effect on the moles of precipitate formed.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan haba pemendakan bagi barium sulfat dalam eksperimen ini.<span class='en-sub'>Calculate the heat of precipitation of barium sulphate in this experiment.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Lukiskan gambar rajah aras tenaga bagi tindak balas pemendakan barium sulfat ini.<span class='en-sub'>Draw the energy level diagram for this precipitation reaction.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; Jadual 7 menunjukkan keputusan bagi tiga eksperimen peneutralan yang dijalankan di dalam cawan polistirena. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub' style='margin-left:18px;'>Table 7 shows results of three neutralisation experiments conducted in polystyrene cups.</span></div><table class="std"><thead><tr><th>Set</th><th>Campuran Tindak Balas / Reaction Mixture</th><th>Kenaikan Suhu, θ (°C)</th></tr></thead><tbody><tr><td>I</td><td>50 cm³ HCl 1.0 mol dm⁻³ + 50 cm³ NaOH 1.0 mol dm⁻³</td><td>6.8</td></tr><tr><td>II</td><td>50 cm³ H₂SO₄ 1.0 mol dm⁻³ + 50 cm³ NaOH 2.0 mol dm⁻³</td><td>13.6</td></tr><tr><td>III</td><td>50 cm³ HCl 1.0 mol dm⁻³ + 50 cm³ larutan NH₃ 1.0 mol dm⁻³</td><td>6.2</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Tuliskan persamaan ion bagi tindak balas peneutralan dalam Set I dan Set II.<span class='en-sub'>Write the ionic equation for the neutralisation in Set I and Set II.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Hitungkan haba peneutralan bagi Set II.<span class='en-sub'>Calculate the heat of neutralisation for Set II.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa kenaikan suhu Set II (13.6 °C) adalah dua kali ganda Set I (6.8 °C), tetapi haba peneutralan kedua-duanya adalah sama.<span class='en-sub'>Explain why ΔT in Set II is twice Set I, yet both have the same heat of neutralisation.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa kenaikan suhu Set III (6.2 °C) lebih rendah daripada Set I (6.8 °C).<span class='en-sub'>Explain why the temperature rise in Set III (6.2 °C) is lower than in Set I (6.8 °C).</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Seorang murid menambahkan serbuk kuprum berlebihan ke dalam 100 cm³ larutan argentum nitrat, AgNO₃ 0.50 mol dm⁻³ di dalam cawan polistirena. Suhu awal larutan ialah 27.0 °C dan suhu tertinggi ialah 39.5 °C. [c = 4.2 J g⁻¹ °C⁻¹; E°: Zn²⁺/Zn = −0.76 V, Cu²⁺/Cu = +0.34 V, Ag⁺/Ag = +0.80 V]<span class='en-sub' style='margin-left:18px;'>Excess copper powder is added to 100 cm³ of 0.50 M AgNO₃ in a polystyrene cup. Initial temp = 27.0 °C, highest temp = 39.5 °C.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud haba penyesaran.<span class='en-sub'>State the meaning of heat of displacement.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu pemerhatian (selain perubahan suhu) dan tuliskan persamaan ion bagi tindak balas ini.<span class='en-sub'>State one observation (other than temperature change) and write the ionic equation.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan haba penyesaran argentum oleh kuprum dalam eksperimen ini.<span class='en-sub'>Calculate the heat of displacement of silver by copper.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Ramalkan sama ada kenaikan suhu akan lebih tinggi atau lebih rendah jika serbuk kuprum digantikan dengan serbuk zink berlebihan. Berikan sebab.<span class='en-sub'>Predict whether ΔT will be higher or lower if copper powder is replaced with excess zinc powder. Give a reason.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah syarikat perkhemahan ingin mereka pek panas pakai buang untuk memanaskan makanan dengan memilih antara <strong>Pilihan P (kalsium oksida + air)</strong> atau <strong>Pilihan Q (serbuk kuprum + larutan AgNO₃)</strong>. Nilaikan pilihan terbaik dan berikan dua justifikasi.<span class='en-sub'>A camping company designs a disposable hot pack choosing between <strong>Option P (CaO + water)</strong> and <strong>Option Q (Cu powder + AgNO₃ solution)</strong>. Evaluate the best choice with two justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Sebanyak 4.0 g pepejal ammonium nitrat, NH₄NO₃ (JMR = 80) dilarutkan dalam 50 cm³ air suling di dalam cawan polistirena. Suhu air menurun daripada 29.0 °C kepada 22.8 °C. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub' style='margin-left:18px;'>4.0 g of solid NH₄NO₃ (RMM = 80) is dissolved in 50 cm³ of distilled water in a polystyrene cup. Temperature drops from 29.0 °C to 22.8 °C.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan jenis tindak balas dan tanda bagi nilai ΔH proses ini.<span class='en-sub'>State the type of reaction and the sign of ΔH for this process.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu aplikasi harian bagi tindak balas ini.<span class='en-sub'>State one daily application of this reaction.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Bandingkan jumlah kandungan tenaga hasil tindak balas dengan bahan tindak balas dalam proses ini.<span class='en-sub'>Compare the total energy content of products with that of reactants in this process.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan perubahan haba (ΔH) bagi pelarutan 1 mol NH₄NO₃ di dalam air.<span class='en-sub'>Calculate the heat change (ΔH) when 1 mol of NH₄NO₃ dissolves in water.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; 50 cm³ larutan kalsium klorida, CaCl₂ 1.0 mol dm⁻³ dicampurkan dengan 50 cm³ larutan natrium karbonat, Na₂CO₃ 1.0 mol dm⁻³ di dalam cawan polistirena. Suhu campuran menurun daripada 28.0 °C kepada 26.5 °C. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub' style='margin-left:18px;'>50 cm³ of 1.0 M CaCl₂ is mixed with 50 cm³ of 1.0 M Na₂CO₃ in a polystyrene cup. Temperature drops from 28.0 °C to 26.5 °C.</span></div><div class='k2a-part'><div><strong>(a)</strong> Tuliskan persamaan ion bagi pembentukan mendakan kalsium karbonat.<span class='en-sub'>Write the ionic equation for the formation of calcium carbonate precipitate.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa suhu campuran menurun daripada aspek pemutusan dan pembentukan ikatan kimia.<span class='en-sub'>Explain why the mixture temperature drops in terms of bond breaking and bond formation.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan haba pemendakan bagi kalsium karbonat dalam eksperimen ini.<span class='en-sub'>Calculate the heat of precipitation of calcium carbonate.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Lukiskan gambar rajah aras tenaga bagi pemendakan kalsium karbonat.<span class='en-sub'>Draw the energy level diagram for the precipitation of calcium carbonate.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; Rajah 11 menunjukkan susunan radas menentukan haba pembakaran butan-1-ol (C₄H₉OH, JMR = 74). Pembakaran 1.48 g butan-1-ol menaikkan suhu 250 cm³ air daripada 28.0 °C kepada 72.4 °C. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub' style='margin-left:18px;'>Diagram 11 shows apparatus to determine heat of combustion of butan-1-ol (RMM = 74). Burning 1.48 g heats 250 cm³ water from 28.0 °C to 72.4 °C.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b3_combustion_apparatus.png" alt="t5_b3_combustion_apparatus"/><div class="diagram-cap">Rajah 11: Susunan radas penentuan haba pembakaran butan-1-ol<br/><em>Diagram 11: Apparatus for heat of combustion of butan-1-ol</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Tuliskan persamaan kimia seimbang bagi pembakaran lengkap butan-1-ol.<span class='en-sub'>Write the balanced chemical equation for complete combustion of butan-1-ol.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Mengapakah air di dalam tin kuprum mesti dikacau secara berterusan menggunakan termometer?<span class='en-sub'>Why must the water in the copper can be stirred continuously with the thermometer?</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan data eksperimen ini, hitungkan:<br/>(i) haba pembakaran butan-1-ol [3m]<br/>(ii) nilai bahan api eksperimen bagi butan-1-ol [1m]<span class='en-sub'>From this data, calculate: (i) heat of combustion of butan-1-ol [3m]; (ii) experimental fuel value [1m].</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Selepas eksperimen, dasar tin kuprum didapati diselaputi lapisan hitam (jelaga). Terangkan punca pembentukan jelaga dan kesannya ke atas nilai haba pembakaran yang diperoleh.<span class='en-sub'>Black soot coats the copper can base after the experiment. Explain its cause and effect on the experimental heat of combustion.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Jadual 12 membandingkan tiga bahan api alternatif bagi sektor pengangkutan awam.<span class='en-sub' style='margin-left:18px;'>Table 12 compares three alternative fuels for the public transport sector.</span></div><table class="std"><thead><tr><th>Bahan Api / Fuel</th><th>JMR / RMM</th><th>ΔH Pembakaran (kJ mol⁻¹)</th><th>Ciri Utama / Key Feature</th></tr></thead><tbody><tr><td>Hidrogen (H₂)</td><td>2</td><td>−286</td><td>Hasil pembakaran H₂O sahaja; tangki tekanan tinggi</td></tr><tr><td>Metana / NGV (CH₄)</td><td>16</td><td>−880</td><td>Hasil CO₂ + H₂O; sumber gas asli, kos rendah</td></tr><tr><td>Bioetanol (C₂H₅OH)</td><td>46</td><td>−1380</td><td>Cecair suhu bilik; boleh diperbaharui daripada tebu/jagung</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud nilai bahan api.<span class='en-sub'>State the meaning of fuel value.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Hitungkan nilai bahan api (kJ g⁻¹) bagi hidrogen, metana dan bioetanol berdasarkan Jadual 12.<span class='en-sub'>Calculate the fuel value (kJ g⁻¹) for hydrogen, methane and bioethanol from Table 12.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa nilai bahan api hidrogen jauh lebih tinggi daripada bioetanol walaupun nilai |ΔH| molar hidrogen jauh lebih kecil.<span class='en-sub'>Explain why hydrogen has a much higher fuel value than bioethanol despite a much smaller molar |ΔH|.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan jisim metana yang diperlukan untuk membebaskan tenaga haba yang sama dengan pembakaran lengkap 110 g bioetanol.<span class='en-sub'>Calculate the mass of methane needed to release the same heat energy as complete combustion of 110 g of bioethanol.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Pihak berkuasa bandar raya ingin menukar bas awam kepada bahan api mesra alam dengan memilih antara <strong>hidrogen</strong> atau <strong>bioetanol</strong>. Nilaikan pilihan yang lebih sesuai dengan mengemukakan keputusan beserta dua justifikasi (kelebihan dan pertimbangan praktikal).<span class='en-sub'>City authorities choose between <strong>hydrogen</strong> and <strong>bioethanol</strong> for green public buses. Evaluate the better choice with a decision and two justifications (benefit and practical consideration).</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Jadual 5 menunjukkan data bagi dua eksperimen termokimia:<br/>• Eksperimen A: 50 cm³ Pb(NO₃)₂ 0.50 mol dm⁻³ + 50 cm³ Na₂SO₄ 0.50 mol dm⁻³ (suhu awal = 28.0 °C, suhu akhir = 31.0 °C)<br/>• Eksperimen B: Pembakaran metanol (CH₃OH, −726 kJ mol⁻¹), etanol (C₂H₅OH, −1367 kJ mol⁻¹) dan propan-1-ol (C₃H₇OH, −2021 kJ mol⁻¹).<span class='en-sub' style='margin-left:18px;'>Table 5: Exp A (50 cm³ 0.50 M Pb(NO₃)₂ + 50 cm³ 0.50 M Na₂SO₄, 28.0→31.0 °C); Exp B (combustion of methanol, ethanol, propan-1-ol).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud haba pembakaran [PK01: 1m], maksud haba penyesaran [PK01: 1m], serta bezakan tanda ΔH dan arah aliran haba bagi tindak balas eksotermik dan endotermik [KK01: 2m].<span class='en-sub'>Define heat of combustion [1m], heat of displacement [1m], and contrast ΔH sign and heat flow of exothermic vs endothermic [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Bagi Eksperimen A:<br/>(i) Tuliskan persamaan ion pembentukan mendakan [1m].<br/>(ii) Hitungkan haba pemendakan bagi plumbum(II) sulfat, PbSO₄ [3m].<br/>(iii) Lukiskan gambar rajah aras tenaga bagi Eksperimen A [2m].<span class='en-sub'>For Exp A: (i) Write ionic equation [1m]; (ii) Calculate heat of precipitation of PbSO₄ [3m]; (iii) Draw energy level diagram [2m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Bagi Eksperimen B, hitung nilai bahan api bagi ketiga-tiga alkohol [JAR: H=1, C=12, O=16] [6m].<br/>(ii) Analisis hubungan antara bilangan atom karbon dengan haba pembakaran serta ramalkan haba pembakaran butan-1-ol (C₄H₉OH) [4m].<span class='en-sub'>(i) For Exp B, calculate fuel values of all three alcohols [6m].<br/>(ii) Analyse the relationship between carbon number and heat of combustion and predict ΔH of butan-1-ol [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Anda dibekalkan dengan tiga jenis alkohol: <strong>metanol, etanol dan propan-1-ol</strong>. Rancang satu eksperimen makmal untuk menentukan dan membandingkan haba pembakaran ketiga-tiga alkohol tersebut.<span class='en-sub' style='margin-left:18px;'>Given <strong>methanol, ethanol and propan-1-ol</strong>, plan a laboratory experiment to determine and compare their heats of combustion.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis bagi eksperimen ini [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senarai bahan serta radas eksperimen [1m].<span class='en-sub'>State all three variables [3m] and list materials &amp; apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah [6m] beserta jadual penjadualan data lengkap [2m].<span class='en-sub'>Describe the step-by-step procedure [6m] with a complete data table [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Tunjukkan langkah pengiraan haba pembakaran daripada simbol jadual anda [3m] dan nyatakan dua langkah berjaga-jaga wajib untuk mengurangkan ralat [2m].<span class='en-sub'>Show calculation steps from your table symbols [3m] and state two mandatory precautions [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Maklumat berikut adalah daripada tiga eksperimen termokimia:<br/>• Eksperimen P: Serbuk magnesium berlebihan + 100 cm³ CuSO₄ 0.25 mol dm⁻³ (suhu awal = 28.0 °C, suhu tertinggi = 49.0 °C)<br/>• Eksperimen Q: Serbuk ferum berlebihan + 100 cm³ CuSO₄ 0.25 mol dm⁻³ (suhu awal = 28.0 °C, suhu tertinggi = 37.0 °C)<br/>• Eksperimen R: Pembakaran lengkap metana, CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g) [Tenaga ikatan (kJ mol⁻¹): C–H = 413, O=O = 498, C=O = 805, O–H = 463].<br/>[c = 4.2 J g⁻¹ °C⁻¹; E°: Mg²⁺/Mg = −2.38 V, Fe²⁺/Fe = −0.44 V, Cu²⁺/Cu = +0.34 V]<span class='en-sub' style='margin-left:18px;'>Three thermochemistry experiments: Exp P (excess Mg + 100 cm³ 0.25 M CuSO₄, 28.0→49.0 °C); Exp Q (excess Fe + 100 cm³ 0.25 M CuSO₄, 28.0→37.0 °C); Exp R (CH₄ + 2O₂ → CO₂ + 2H₂O with bond energies C–H=413, O=O=498, C=O=805, O–H=463 kJ mol⁻¹).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud tindak balas eksotermik [PK01: 1m], maksud haba penyesaran [PK01: 1m], serta bezakan hubungan antara tenaga pemutusan ikatan dengan tenaga pembentukan ikatan bagi tindak balas eksotermik dan endotermik [KK01: 2m].<span class='en-sub'>State the meaning of exothermic reaction [1m], heat of displacement [1m], and contrast bond breaking vs bond formation energies for exothermic and endothermic reactions [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Bagi Eksperimen P:<br/>(i) Tuliskan persamaan ion dan nyatakan dua pemerhatian (selain perubahan suhu) [2m].<br/>(ii) Hitungkan haba penyesaran kuprum oleh magnesium [2m].<br/>(iii) Lukiskan gambar rajah aras tenaga bagi Eksperimen P [2m].<span class='en-sub'>For Exp P: (i) Ionic equation &amp; two observations [2m]; (ii) Calculate heat of displacement of Cu by Mg [2m]; (iii) Draw energy level diagram [2m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Hitungkan haba penyesaran dalam Eksperimen Q [2m] dan terangkan mengapa nilai Eksperimen P lebih eksotermik daripada Eksperimen Q [2m].<br/>(ii) Ramalkan kenaikan suhu baharu jika Eksperimen P diulang menggunakan 200 cm³ larutan CuSO₄ 0.25 mol dm⁻³ dan terangkan jawapan anda [2m].<br/>(iii) Berdasarkan Eksperimen R, hitungkan ΔH pembakaran metana daripada tenaga ikatan dan tentukan sama ada tindak balas ini eksotermik atau endotermik [4m].<span class='en-sub'>(i) Calculate ΔH for Exp Q [2m] and explain why Exp P is more exothermic than Exp Q [2m].<br/>(ii) Predict and explain ΔT if Exp P uses 200 cm³ of 0.25 M CuSO₄ [2m].<br/>(iii) From Exp R bond energies, calculate ΔH of methane combustion and classify the reaction [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Anda dibekalkan dengan <strong>asid hidroklorik (HCl) 1.0 mol dm⁻³</strong>, <strong>asid etanoik (CH₃COOH) 1.0 mol dm⁻³</strong> dan <strong>larutan natrium hidroksida (NaOH) 1.0 mol dm⁻³</strong>. Rancang satu eksperimen makmal untuk menentukan dan membandingkan haba peneutralan kedua-dua asid tersebut dengan larutan NaOH.<span class='en-sub' style='margin-left:18px;'>Given <strong>1.0 M HCl</strong>, <strong>1.0 M CH₃COOH</strong> and <strong>1.0 M NaOH</strong>, plan a laboratory experiment to determine and compare their heats of neutralisation.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis bagi eksperimen ini [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] serta senarai bahan dan radas yang diperlukan [1m].<span class='en-sub'>State all three variables [3m] and list materials &amp; apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah [6m] beserta jadual penjadualan data lengkap [2m].<span class='en-sub'>Describe the step-by-step procedure [6m] with a complete data table [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Tunjukkan langkah pengiraan haba peneutralan daripada simbol jadual anda [3m], terangkan perbezaan nilai ΔH yang dijangkakan antara kedua-dua asid [1m] dan nyatakan satu langkah berjaga-jaga eksperimen [1m].<span class='en-sub'>Show calculation steps from table symbols [3m], explain expected ΔH difference [1m], and state one precaution [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Jadual 17 menunjukkan keputusan tiga eksperimen peneutralan dalam cawan polistirena [c = 4.2 J g⁻¹ °C⁻¹]:<br/>• Eksperimen I: 50 cm³ HNO₃ 2.0 mol dm⁻³ + 50 cm³ KOH 2.0 mol dm⁻³ (suhu awal = 28.0 °C, suhu tertinggi = 41.6 °C)<br/>• Eksperimen II: 50 cm³ asid metanoik (HCOOH) 2.0 mol dm⁻³ + 50 cm³ KOH 2.0 mol dm⁻³ (suhu awal = 28.0 °C, suhu tertinggi = 41.0 °C)<br/>• Eksperimen III: 50 cm³ H₂SO₄ 1.0 mol dm⁻³ + 50 cm³ KOH 2.0 mol dm⁻³ (suhu awal = 28.0 °C, suhu tertinggi = 41.6 °C).<span class='en-sub' style='margin-left:18px;'>Three neutralisation experiments: Exp I (50 cm³ 2.0 M HNO₃ + 50 cm³ 2.0 M KOH, 28.0→41.6 °C); Exp II (50 cm³ 2.0 M HCOOH + 50 cm³ 2.0 M KOH, 28.0→41.0 °C); Exp III (50 cm³ 1.0 M H₂SO₄ + 50 cm³ 2.0 M KOH, 28.0→41.6 °C).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud haba peneutralan [PK01: 1m], bezakan asid kuat dengan asid lemah daripada segi pengionan [PK01: 1m], serta berikan satu contoh aplikasi tindak balas eksotermik dan satu contoh aplikasi tindak balas endotermik dalam kehidupan harian [KK01: 2m].<span class='en-sub'>Define heat of neutralisation [1m], distinguish strong vs weak acid ionisation [1m], and give one daily exothermic and one daily endothermic application [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Bagi Eksperimen I:<br/>(i) Tuliskan persamaan kimia seimbang dan persamaan ion [2m].<br/>(ii) Hitungkan haba peneutralan [2m].<br/>(iii) Lukiskan gambar rajah aras tenaga bagi Eksperimen I [2m].<span class='en-sub'>For Exp I: (i) Balanced chemical &amp; ionic equations [2m]; (ii) Calculate heat of neutralisation [2m]; (iii) Draw energy level diagram [2m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Hitungkan haba peneutralan dalam Eksperimen II [2m] dan terangkan perbezaannya dengan Eksperimen I [2m].<br/>(ii) Terangkan mengapa kenaikan suhu Eksperimen III (13.6 °C) sama dengan Eksperimen I walaupun kemolaran H₂SO₄ hanyalah 1.0 mol dm⁻³ [3m].<br/>(iii) Jika 50 cm³ HNO₃ 2.0 mol dm⁻³ dicampurkan dengan 50 cm³ KOH 1.0 mol dm⁻³, hitungkan kenaikan suhu campuran tersebut [3m].<span class='en-sub'>(i) Calculate ΔH of Exp II [2m] and explain why it differs from Exp I [2m].<br/>(ii) Explain why ΔT in Exp III equals Exp I despite 1.0 M H₂SO₄ [3m].<br/>(iii) Calculate ΔT when 50 cm³ 2.0 M HNO₃ is mixed with 50 cm³ 1.0 M KOH [3m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Anda dibekalkan dengan dua jenis alkohol: <strong>propan-1-ol (C₃H₇OH, JMR = 60)</strong> dan <strong>butan-1-ol (C₄H₉OH, JMR = 74)</strong>. Rancang satu eksperimen makmal untuk membandingkan haba pembakaran kedua-dua alkohol tersebut, serta nilaikan kecekapan bahan apinya.<span class='en-sub' style='margin-left:18px;'>Given <strong>propan-1-ol (RMM = 60)</strong> and <strong>butan-1-ol (RMM = 74)</strong>, design a laboratory experiment to compare their heats of combustion and evaluate their fuel efficiency.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis eksperimen ini [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senarai bahan serta radas eksperimen [1m].<span class='en-sub'>State all three variables [3m] and list materials &amp; apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah [4m] beserta jadual penjadualan data [1m].<span class='en-sub'>Describe the step-by-step procedure [4m] and data table [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Dalam eksperimen tersebut, didapati <strong>1.20 g propan-1-ol</strong> dan <strong>1.11 g butan-1-ol</strong> masing-masing diperlukan untuk menaikkan suhu <strong>200 cm³ air</strong> sebanyak <strong>40.0 °C</strong>. Hitungkan haba pembakaran kedua-dua alkohol [4m] dan nyatakan satu punca nilai eksperimen lebih rendah daripada nilai teori [1m]. [c = 4.2 J g⁻¹ °C⁻¹]<span class='en-sub'>In the experiment, <strong>1.20 g propan-1-ol</strong> and <strong>1.11 g butan-1-ol</strong> each raised <strong>200 cm³ water</strong> by <strong>40.0 °C</strong>. Calculate both heats of combustion [4m] and state one reason experimental values are lower than theoretical [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(e)</strong> Hitungkan nilai bahan api eksperimen bagi kedua-dua alkohol [2m], kemudian nilaikan alkohol manakah bahan api yang lebih cekap beserta satu pertimbangan alam sekitar [1m].<span class='en-sub'>Calculate experimental fuel values of both alcohols [2m], then evaluate which alcohol is more efficient with one environmental consideration [1m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>

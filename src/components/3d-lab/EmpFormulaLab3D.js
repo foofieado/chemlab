@@ -421,7 +421,7 @@
     trapSign.mesh.rotation.x = -0.42;
     cuoRig.add(trapSign.mesh);
 
-    const cuoSign = APP.createLabelSign("Salur Kaca 12 cm / Glass Tube", "CuO → Cu + H₂O", {
+    const cuoSign = APP.createLabelSign("Salur Kaca 12 cm / Glass Tube", "CuO + H₂ → Cu + H₂O", {
       width: 1.42,
       height: 0.38,
       borderColor: "#f59e0b"

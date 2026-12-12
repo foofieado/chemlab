@@ -1,0 +1,1044 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T5 BAB 4 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 5 &bull; BAB 4: POLIMER</div>
+      <div class="ch-en">Form 5 &bull; Chapter 4: Polymer</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 4.1 Polimer &bull; 4.2 Getah Asli &bull; 4.3 Getah Sintetik</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b4_vulcanised_rubber.png" alt="t5_b4_vulcanised_rubber"/><div class="diagram-cap">Rajah 0.1: Perbandingan struktur rantai Getah Tidak Tervulkan vs Getah Tervulkan (rangkai silang sulfur –S–S–)<br/><em>Diagram 0.1: Unvulcanised vs Vulcanised Rubber (sulphur cross-links –S–S–)</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>Polimer, Monomer &amp; Pempolimeran</strong><span class='en-sub'>Polymer, Monomer &amp; Polymerisation</span></td><td><strong>Polimer:</strong> Molekul berantai panjang yang terbentuk daripada <strong>penggabungan banyak unit asas kecil berulang (monomer)</strong>. <strong>Polimer semula jadi:</strong> Kanji (glukosa), protein (asid amino), getah asli (<strong>isoprena / 2-metilbuta-1,3-diena</strong>). <strong>Polimer sintetik:</strong> Polietena, PVC, polipropena, nilon, terilena.<span class='en-sub'><strong>Polymer:</strong> Long-chain molecule formed by joining many repeating <strong>monomers</strong>. <strong>Natural:</strong> starch (glucose), protein (amino acid), natural rubber (<strong>isoprene</strong>). <strong>Synthetic:</strong> polyethene, PVC, nylon, terylene.</span></td></tr>
+<tr><td><strong>Pempolimeran Penambahan vs Kondensasi</strong><span class='en-sub'>Addition vs Condensation Polymerisation</span></td><td><strong>Penambahan:</strong> Monomer mempunyai <strong>ikatan ganda dua C=C</strong> bergabung tanpa kehilangan atom (tiada hasil sampingan). Contoh: Etena → <strong>Polietena</strong>, Kloroetena → <strong>Polikloroetena (PVC)</strong>.<br/><strong>Kondensasi:</strong> Melibatkan dua jenis monomer berlainan kumpulan berfungsi (cth. diol + asid dikarboksilik) dengan <strong>penyingkiran molekul kecil (H₂O atau HCl)</strong>. Contoh: <strong>Nilon</strong> &amp; <strong>Terilena</strong>.<span class='en-sub'><strong>Addition:</strong> Monomers with <strong>C=C</strong> join with no by-product (polyethene, PVC).<br/><strong>Condensation:</strong> Monomers with 2 functional groups join eliminating a <strong>small molecule (H₂O/HCl)</strong> (nylon, terylene).</span></td></tr>
+<tr><td><strong>3 Jenis Polimer Mengikut Sifat Haba</strong><span class='en-sub'>3 Polymer Types by Thermal Properties</span></td><td>1. <strong>Termoplastik:</strong> Rantai linear tanpa rangkai silang → <strong>boleh dilebur dan diacuan semula</strong> (boleh dikitar semula: polietena, PVC, polistirena).<br/>2. <strong>Termoset:</strong> Mempunyai <strong>rangkai silang kuat</strong> → <strong>tidak boleh dilebur/diacuan semula</strong>, terurai bila dipanaskan (bakelit, melamin).<br/>3. <strong>Elastomer:</strong> Boleh diregang dan kembali ke bentuk asal (getah silikon, SBR).<span class='en-sub'>1. <strong>Thermoplastic:</strong> Linear chains, remouldable/recyclable. 2. <strong>Thermoset:</strong> Strong cross-links, cannot remould (bakelite, melamine). 3. <strong>Elastomer:</strong> Elastic (silicone, SBR).</span></td></tr>
+<tr><td><strong>Mekanisme Penggumpalan &amp; Pencegahan Lateks</strong><span class='en-sub'>Latex Coagulation &amp; Prevention</span></td><td>Zarah getah diselaputi <strong>membran protein bercas negatif</strong> → saling menolak → lateks kekal cecair.<br/><strong>Tambah asid (cth. asid metanoik):</strong> <strong>Ion H⁺ meneutralkan cas negatif membran protein</strong> → zarah getah berlanggar → <strong>membran protein pecah</strong> → rantai polimer getah bercantum → <strong>lateks menggumpal</strong>.<br/><strong>Tambah ammonia (NH₃):</strong> <strong>Ion OH⁻ meneutralkan asid</strong> (daripada tindakan bakteria) → cas negatif kekal → <strong>mencegah penggumpalan</strong>.<span class='en-sub'>Negatively charged protein membranes repel. <strong>Acid (H⁺)</strong> neutralises negative charges → particles collide → membranes rupture → polymers combine (<strong>coagulation</strong>). <strong>Ammonia (OH⁻)</strong> neutralises bacterial acid → <strong>prevents coagulation</strong>.</span></td></tr>
+<tr><td><strong>Pemvulkanan Getah (Getah Tervulkan)</strong><span class='en-sub'>Vulcanisation of Rubber</span></td><td>Memanaskan getah asli dengan <strong>sulfur</strong> (atau merendam dalam larutan <strong>disulfur diklorida, S₂Cl₂</strong>). Atom sulfur membentuk <strong>rangkai silang sulfur (–S–S–)</strong> antara rantai polimer getah → <strong>menghalang rantai polimer daripada menggelongsor</strong> → getah menjadi <strong>lebih keras, lebih kenyal, lebih tahan haba</strong> dan <strong>lebih tahan pengoksidaan</strong> (ikatan C=C berkurang).<span class='en-sub'>Heating rubber with <strong>sulphur</strong> (or <strong>S₂Cl₂</strong>) forms <strong>sulphur cross-links (–S–S–)</strong> preventing chains from sliding → <strong>harder, more elastic, heat-resistant</strong> and <strong>oxidation-resistant</strong> (fewer C=C bonds).</span></td></tr>
+<tr><td><strong>Getah Sintetik Utama KSSM</strong><span class='en-sub'>Core KSSM Synthetic Rubbers</span></td><td><strong>Neoprena (polikloroprena):</strong> Tahan haba, tahan minyak &amp; tak mudah terbakar (pakaian selam, sarung tangan makmal, hos minyak). <strong>SBR (Stirena-butadiena):</strong> Tahan haus &amp; tahan haba (tayar kenderaan, tapak kasut). <strong>Getah nitril (NBR):</strong> Tahan minyak/pelarut organik (sarung tangan perubatan/industri). <strong>Getah silikon:</strong> Tahan suhu melampau &amp; lengai (implan perubatan, acuan kuih).<span class='en-sub'><strong>Neoprene:</strong> oil/heat/flame-resistant (wetsuits, hoses). <strong>SBR:</strong> abrasion-resistant (tyres, shoe soles). <strong>Nitrile:</strong> oil-resistant gloves. <strong>Silicone:</strong> medical implants, bakeware.</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; Monomer Getah Asli = Isoprena (2-metilbuta-1,3-diena, C₅H₈)   |   Pempolimeran Etena: n CH₂=CH₂ → –[CH₂–CH₂]ₙ– <span class='en-inline'>/ Natural rubber monomer = Isoprene (2-methylbuta-1,3-diene)</span></div>
+<div style='margin-top:3px;'>&bull; Persamaan Unit Berulang: Buka ikatan ganda dua C=C menjadi tunggal –C–C– dengan ikatan sambung di kedua-dua hujung &amp; kurungan [ ]ₙ! <span class='en-inline'>/ Repeating unit rule: Open C=C to single –C–C– with extension bonds &amp; [ ]ₙ</span></div>
+<div style='margin-top:3px;'>&bull; Penggumpalan Lateks: Asid (H⁺) → Gumpal  |  Ammonia (OH⁻) → Kekal cecair (Anti-penggumpalan) <span class='en-inline'>/ Latex: Acid (H⁺) coagulates | Ammonia (OH⁻) prevents coagulation</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Polimer, Lateks &amp; Pemvulkanan)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (Polymers, Latex &amp; Vulcanisation)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Monomer bagi getah asli ialah ( etena / isoprena ), manakala monomer bagi kanji ialah ( glukosa / asid amino ).<span class='en-sub'>The monomer of natural rubber is ( ethene / isoprene ), while the monomer of starch is ( glucose / amino acid ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Nilon dan terilena dihasilkan melalui pempolimeran ( penambahan / kondensasi ) dengan penyingkiran molekul kecil seperti air.<span class='en-sub'>Nylon and terylene are formed via ( addition / condensation ) polymerisation with elimination of small molecules like water.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Polimer ( termoplastik / termoset ) boleh dileburkan dan diacuan semula kerana tidak mempunyai rangkai silang antara rantainya.<span class='en-sub'>( Thermoplastic / Thermoset ) polymers can be melted and remoulded because they have no cross-links.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Penambahan larutan ( asid metanoik / ammonia ) menyebabkan lateks menggumpal kerana ion ( H⁺ / OH⁻ ) meneutralkan cas negatif pada membran protein.<span class='en-sub'>Adding ( methanoic acid / ammonia ) coagulates latex because ( H⁺ / OH⁻ ) ions neutralise negative charges on protein membranes.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Getah tervulkan lebih keras dan lebih kenyal kerana mempunyai ( rangkai silang sulfur / ikatan hidrogen ) yang menghalang rantai polimer daripada menggelongsor.<span class='en-sub'>Vulcanised rubber is harder and more elastic due to ( sulphur cross-links / hydrogen bonds ) preventing chains from sliding.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Padanan Monomer, Polimer &amp; Jenis Pempolimeran</strong><span class='en-sub'>Drill 2: Monomer, Polymer &amp; Polymerisation Type Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual polimer berikut.<span class='en-sub'>Complete the following polymer table.</span></div>
+<table class="std"><thead><tr><th>Polimer / Polymer</th><th>Monomer / Monomer</th><th>Jenis Pempolimeran</th><th>1 Kegunaan / Use</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Polietena</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Polikloroetena (PVC)</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Terilena</td><td style='height:26px;'>Etana-1,2-diol + Asid benzena-1,4-dikarboksilik</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Getah asli (Poliisoprena)</td><td style='height:26px;'></td><td style='height:26px;'>Semula jadi</td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Latih Tubi Penggumpalan Lateks &amp; Getah Sintetik</strong><span class='en-sub'>Drill 3: Latex Coagulation &amp; Synthetic Rubber Drill</span>
+<div style='margin:3px 0 5px;'>Jawab dengan kata kunci LPM yang tepat:<span class='en-sub'>Answer using accurate LPM keywords:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Mengapakah lateks yang dibiarkan terdedah kepada udara selama 2 hari menggumpal secara semula jadi?<span class='en-sub'>Why does latex left exposed to air for 2 days coagulate naturally?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Cadangkan satu getah sintetik yang sesuai untuk membuat: (i) Tayar kereta   (ii) Pakaian penyelam / hos minyak<span class='en-sub'>Suggest a suitable synthetic rubber for: (i) Car tyres   (ii) Wetsuits / oil hoses</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Lukisan Persamaan Pempolimeran PVC &amp; Polipropena</strong><span class='en-sub'>Drill 4: Drawing Polymerisation Equations for PVC &amp; Polypropene</span>
+<div style='margin:3px 0 5px;'>Lukiskan persamaan pempolimeran bagi pembentukan Polikloroetena (PVC) daripada kloroetena dan Polipropena daripada propena.<span class='en-sub'>Draw polymerisation equations for forming PVC from chloroethene and polypropene from propene.</span></div>
+<div class='draw-box'><strong>Kotak A: n CH₂=CHCl → –[CH₂–CHCl]ₙ– (pastikan ikatan sambung menembusi kurungan siku!)</strong> / <em>Box A: Formation of PVC (extension bonds crossing square brackets!)</em></div>
+<div class='draw-box'><strong>Kotak B: n CH₂=CH(CH₃) → –[CH₂–CH(CH₃)]ₙ– (Polipropena)</strong> / <em>Box B: Formation of Polypropene</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Jenis Polimer &amp; Getah Sintetik)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (Polymer Types &amp; Synthetic Rubbers)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Selulosa dan protein merupakan polimer ( semula jadi / sintetik ), manakala Perspeks dan polistirena ialah polimer ( semula jadi / sintetik ).<span class='en-sub'>Cellulose and protein are ( natural / synthetic ) polymers, whereas Perspex and polystyrene are ( natural / synthetic ) polymers.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Polimer ( elastomer / termoset ) boleh diregang dan kembali ke bentuk asalnya apabila daya regangan dilepaskan.<span class='en-sub'>( Elastomer / Thermoset ) polymers can be stretched and return to their original shape when the stretching force is released.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Pempolimeran ( penambahan / kondensasi ) melibatkan monomer yang mempunyai ikatan ganda dua C=C dan tidak menghasilkan hasil sampingan.<span class='en-sub'>( Addition / Condensation ) polymerisation involves monomers with C=C double bonds and produces no by-product.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Getah sintetik ( silikon / SBR ) tahan suhu melampau serta lengai secara biologi, sesuai untuk implan perubatan dan acuan membakar.<span class='en-sub'>( Silicone / SBR ) synthetic rubber withstands extreme temperatures and is biologically inert, suitable for medical implants and bakeware.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Monomer bagi getah sintetik neoprena ialah ( kloroprena / stirena ), manakala monomer bagi nilon 6,6 termasuk ( heksana-1,6-diamina / etana-1,2-diol ).<span class='en-sub'>The monomer for neoprene is ( chloroprene / styrene ), while a monomer for nylon 6,6 is ( hexane-1,6-diamine / ethane-1,2-diol ).</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Padanan Polimer Sintetik Tambahan &amp; Kondensasi</strong><span class='en-sub'>Drill 6: Additional Addition &amp; Condensation Polymers Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual polimer sintetik berikut dengan monomer, jenis pempolimeran dan kegunaan.<span class='en-sub'>Complete the following synthetic polymer table with monomer, polymerisation type and use.</span></div>
+<table class="std"><thead><tr><th>Polimer / Polymer</th><th>Monomer / Monomer</th><th>Jenis Pempolimeran</th><th>1 Kegunaan / Use</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Polipropena</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Polistirena</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Perspeks (Polimetil metakrilat)</td><td style='height:26px;'>Metil metakrilat</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Nilon 6,6</td><td style='height:26px;'></td><td style='height:26px;'>Kondensasi</td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Latih Tubi Pemvulkanan Getah &amp; Pengurusan Sisa Plastik</strong><span class='en-sub'>Drill 7: Rubber Vulcanisation &amp; Plastic Waste Management Drill</span>
+<div style='margin:3px 0 5px;'>Jawab dengan kata kunci LPM yang tepat:<span class='en-sub'>Answer using accurate LPM keywords:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Bagaimanakah pemvulkanan menggunakan sulfur meningkatkan ketahanan getah terhadap pengoksidaan oleh udara?<span class='en-sub'>How does vulcanisation using sulphur increase rubber&#x27;s resistance to oxidation by air?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Mengapakah pembakaran terbuka sisa plastik PVC dilarang, dan cadangkan dua kaedah mesra alam menguruskan sisa polimer?<span class='en-sub'>Why is open burning of PVC plastic waste prohibited, and suggest two eco-friendly methods to manage polymer waste?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lukisan Persamaan Polistirena &amp; Struktur Getah Tervulkan</strong><span class='en-sub'>Drill 8: Drawing Polystyrene Equation &amp; Vulcanised Rubber Structure</span>
+<div style='margin:3px 0 5px;'>Lukiskan persamaan pempolimeran polistirena dalam Kotak A dan rajah skematik rangkai silang sulfur getah tervulkan dalam Kotak B.<span class='en-sub'>Draw the polymerisation equation of polystyrene in Box A and a schematic diagram of sulphur cross-links in vulcanised rubber in Box B.</span></div>
+<div class='draw-box'><strong>Kotak A: Persamaan pempolimeran Polistirena — n CH₂=CH(C₆H₅) → –[CH₂–CH(C₆H₅)]ₙ–</strong> / <em>Box A: Polymerisation equation of Polystyrene from styrene (phenylethene)</em></div>
+<div class='draw-box'><strong>Kotak B: Dua rantai poliisoprena dihubungkan oleh rangkai silang sulfur (–S–S–)</strong> / <em>Box B: Two polyisoprene chains linked by sulphur cross-links (–S–S–)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (Mekanisme Lateks &amp; Pemvulkanan Alternatif)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (Latex Mechanism &amp; Alternative Vulcanisation)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Permukaan luar membran protein yang menyelaputi zarah getah dalam lateks segar bercas ( positif / negatif ).<span class='en-sub'>The outer surface of the protein membrane surrounding rubber particles in fresh latex is ( positively / negatively ) charged.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Apabila lateks dibiarkan terdedah kepada udara, bakteria menghasilkan asid ( laktik / sulfurik ) yang membekalkan ion ( H⁺ / OH⁻ ).<span class='en-sub'>When latex is left exposed to air, bacteria produce ( lactic / sulphuric ) acid which supplies ( H⁺ / OH⁻ ) ions.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Ion ( OH⁻ / Cl⁻ ) daripada larutan ammonia meneutralkan asid supaya zarah getah terus saling ( menarik / menolak ).<span class='en-sub'>( OH⁻ / Cl⁻ ) ions from ammonia solution neutralise acid so that rubber particles continue to ( attract / repel ) each other.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Pemvulkanan tanpa sulfur menggunakan ( peroksida / natrium klorida ) atau sinaran gama adalah lebih mesra alam dan mengurangkan alahan.<span class='en-sub'>Sulphur-free vulcanisation using ( peroxide / sodium chloride ) or gamma irradiation is more eco-friendly and reduces allergy risks.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Dalam pempolimeran kondensasi terilena, molekul kecil ( air / oksigen ) disingkirkan dan rangkaian ( ester / amida ) terbentuk.<span class='en-sub'>In condensation polymerisation of terylene, small molecules of ( water / oxygen ) are eliminated forming ( ester / amide ) linkages.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual Perbandingan 5 Getah Sintetik Utama KSSM</strong><span class='en-sub'>Drill 10: Comparison Table of 5 Core KSSM Synthetic Rubbers</span>
+<div style='margin:3px 0 5px;'>Lengkapkan sifat utama dan satu kegunaan khusus bagi setiap getah sintetik berikut.<span class='en-sub'>Complete the key property and one specific use for each synthetic rubber below.</span></div>
+<table class="std"><thead><tr><th>Getah Sintetik / Synthetic Rubber</th><th>Sifat Utama / Key Property</th><th>1 Kegunaan Khusus / Specific Use</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Getah stirena-butadiena (SBR)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Neoprena (Polikloroprena)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Getah nitril (NBR)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Getah silikon</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Tiokol</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Latih Tubi Struktur Polimer &amp; Monomer Kondensasi</strong><span class='en-sub'>Drill 11: Polymer Structure &amp; Condensation Monomer Drill</span>
+<div style='margin:3px 0 5px;'>Jawab dengan kata kunci LPM yang tepat:<span class='en-sub'>Answer using accurate LPM keywords:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Nyatakan perbezaan struktur rantai antara termoplastik (polietena), termoset (bakelit) dan elastomer (getah tervulkan).<span class='en-sub'>State the difference in chain structure between thermoplastic (polyethene), thermoset (bakelite) and elastomer (vulcanised rubber).</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Nyatakan dua monomer dan hasil sampingan bagi pembentukan (i) Terilena dan (ii) Nilon 6,6 (di makmal menggunakan asil klorida).<span class='en-sub'>State the two monomers and by-product for forming (i) Terylene and (ii) Nylon 6,6 (in lab using acyl chloride).</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lukisan Formula Struktur Isoprena &amp; Unit Berulang Polietena</strong><span class='en-sub'>Drill 12: Drawing Structural Formula of Isoprene &amp; Polyethene Repeating Unit</span>
+<div style='margin:3px 0 5px;'>Lukiskan formula struktur monomer isoprena dalam Kotak A dan persamaan pempolimeran polietena dalam Kotak B.<span class='en-sub'>Draw the structural formula of isoprene monomer in Box A and the polymerisation equation of polyethene in Box B.</span></div>
+<div class='draw-box'><strong>Kotak A: Formula struktur monomer getah asli — Isoprena (2-metilbuta-1,3-diena, CH₂=C(CH₃)–CH=CH₂)</strong> / <em>Box A: Structural formula of isoprene (2-methylbuta-1,3-diene)</em></div>
+<div class='draw-box'><strong>Kotak B: Persamaan pempolimeran Polietena — n CH₂=CH₂ → –[CH₂–CH₂]ₙ–</strong> / <em>Box B: Polymerisation equation of Polyethene from ethene</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah merupakan polimer SEMULA JADI?<span class='en-sub'>Which of the following is a NATURAL polymer?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kanji<span class='en-sub'>Starch</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Polietena<span class='en-sub'>Polyethene</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Nilon<span class='en-sub'>Nylon</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Polikloroetena (PVC)<span class='en-sub'>Polyvinyl chloride (PVC)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Apakah nama IUPAC bagi monomer getah asli (isoprena)?<span class='en-sub'>What is the IUPAC name of the monomer of natural rubber (isoprene)?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Buta-1,3-diena<span class='en-sub'>Buta-1,3-diene</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2-metilbuta-1,3-diena<span class='en-sub'>2-methylbuta-1,3-diene</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2-metilbut-1-ena<span class='en-sub'>2-methylbut-1-ene</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Propena<span class='en-sub'>Propene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Antara polimer sintetik berikut, yang manakah dihasilkan melalui pempolimeran KONDENSASI?<span class='en-sub'>Which of the following synthetic polymers are produced via CONDENSATION polymerisation?</span></div>
+<div class="k1-stmts">
+<div>I   Nilon<span class='en-sub' style='margin-left:18px;'>I   Nylon</span></div>
+<div>II  Terilena<span class='en-sub' style='margin-left:18px;'>II  Terylene</span></div>
+<div>III Polietena<span class='en-sub' style='margin-left:18px;'>III Polyethene</span></div>
+<div>IV  Polistirena<span class='en-sub' style='margin-left:18px;'>IV  Polystyrene</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>III dan IV sahaja<span class='en-sub'>III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Apakah bahan kimia yang ditambahkan oleh penoreh getah ke dalam lateks supaya lateks kekal dalam keadaan cecair?<span class='en-sub'>What chemical is added by rubber tappers to keep latex in the liquid state?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid metanoik<span class='en-sub'>Methanoic acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid etanoik<span class='en-sub'>Ethanoic acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Larutan natrium klorida<span class='en-sub'>Sodium chloride solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Larutan ammonia, NH₃<span class='en-sub'>Ammonia solution, NH₃</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Di dalam makmal sekolah, jalur getah asli direndam di dalam larutan bahan kimia X dalam metilbenzena untuk menghasilkan getah tervulkan. Apakah bahan X?<span class='en-sub'>In a school lab, natural rubber strips are dipped in a solution of chemical X in methylbenzene to vulcanise them. What is X?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid sulfurik pekat, H₂SO₄<span class='en-sub'>Concentrated H₂SO₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Disulfur diklorida, S₂Cl₂<span class='en-sub'>Disulphur dichloride, S₂Cl₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Natrium hidroksida, NaOH<span class='en-sub'>Sodium hydroxide, NaOH</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Hidrogen peroksida, H₂O₂<span class='en-sub'>Hydrogen peroxide, H₂O₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Getah sintetik manakah yang tahan lasak, tahan haba dan tahan geseran sehingga digunakan secara meluas untuk membuat tayar kenderaan?<span class='en-sub'>Which synthetic rubber is abrasion- and heat-resistant, widely used for vehicle tyres?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Getah stirena-butadiena (SBR)<span class='en-sub'>Styrene-butadiene rubber (SBR)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Getah silikon<span class='en-sub'>Silicone rubber</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tiokol<span class='en-sub'>Thiokol</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Bakelit<span class='en-sub'>Bakelite</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah merupakan polimer TERMOSET yang digunakan untuk membuat suis elektrik dan pemegang kuali tahan haba?<span class='en-sub'>Which of the following is a THERMOSETTING polymer used for electrical switches and heat-resistant pan handles?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Polietena<span class='en-sub'>Polyethene</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Polipropena<span class='en-sub'>Polypropene</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bakelit<span class='en-sub'>Bakelite</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Polistirena<span class='en-sub'>Polystyrene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Mengapakah pembakaran terbuka sisa plastik PVC (polikloroetena) sangat berbahaya kepada kesihatan manusia dan alam sekitar?<span class='en-sub'>Why is open burning of PVC waste extremely dangerous to human health and the environment?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Membebaskan gas oksigen berlebihan<span class='en-sub'>Releases excess oxygen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menghasilkan baja berasid untuk tanaman<span class='en-sub'>Produces acidic fertiliser</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Menyebabkan tanah menjadi terlalu beralkali<span class='en-sub'>Makes soil overly alkaline</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Membebaskan gas beracun dan mengakis seperti hidrogen klorida (HCl) dan dioksin<span class='en-sub'>Releases toxic corrosive gases such as hydrogen chloride (HCl) and dioxins</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Rajah 9 menunjukkan struktur getah tidak tervulkan dan getah tervulkan. Mengapakah getah tervulkan lebih tahan terhadap pengoksidaan oleh oksigen di udara?<span class='en-sub'>Diagram 9 shows unvulcanised and vulcanised rubber. Why is vulcanised rubber more resistant to oxidation by air?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b4_vulcanised_rubber.png" alt="t5_b4_vulcanised_rubber"/><div class="diagram-cap">Rajah 9: Struktur getah tidak tervulkan dan getah tervulkan<br/><em>Diagram 9: Unvulcanised vs vulcanised rubber</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bilangan ikatan ganda dua karbon-karbon (C=C) berkurang kerana atom sulfur telah menambah pada ikatan C=C membentuk rangkai silang<span class='en-sub'>Number of C=C double bonds is reduced as sulphur adds across C=C forming cross-links</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Rantai getah menjadi lebih pendek<span class='en-sub'>Rubber chains become shorter</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Atom sulfur menyaluti seluruh permukaan tayar<span class='en-sub'>Sulphur coats the entire tyre surface</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Getah tervulkan bertukar menjadi sebatian ion<span class='en-sub'>Vulcanised rubber becomes an ionic compound</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Mengapakah lateks segar yang baru ditoreh wujud sebagai cecair koloid dan tidak serta-merta menggumpal?<span class='en-sub'>Why does freshly tapped latex exist as a liquid colloid and not immediately coagulate?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Zarah getah tidak mempunyai sebarang cas elektrik<span class='en-sub'>Rubber particles have no electric charge</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Membran protein yang menyelaputi zarah getah bercas negatif, menyebabkan zarah getah saling menolak antara satu sama lain<span class='en-sub'>Negatively charged protein membranes surrounding rubber particles repel each other</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Air melarutkan rantai polimer poliisoprena<span class='en-sub'>Water dissolves polyisoprene chains</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Bakteria menghalang zarah getah daripada berlanggar<span class='en-sub'>Bacteria prevent particles from colliding</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Mengapakah polimer termoset seperti melamin TIDAK boleh dileburkan dan dikitar semula apabila dipanaskan?<span class='en-sub'>Why can thermosetting polymers like melamine NOT be melted and recycled when heated?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Rantai polimernya terikat oleh daya van der Waals yang lemah<span class='en-sub'>Its chains are held by weak van der Waals forces</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ia hanya mempunyai satu jenis monomer<span class='en-sub'>It has only one type of monomer</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Rantai polimernya dihubungkan oleh rangkai silang kovalen yang kuat yang menghalang rantai daripada menggelongsor atau melebur<span class='en-sub'>Its chains are joined by strong covalent cross-links preventing chains from sliding or melting</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ia terdiri daripada polimer semula jadi<span class='en-sub'>It is a natural polymer</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Susunkan urutan proses penggumpalan lateks apabila asid metanoik ditambahkan:<br/>P: Membran protein pecah dan molekul getah dibebaskan<br/>Q: Ion H⁺ meneutralkan cas negatif pada membran protein<br/>R: Zarah getah berlanggar antara satu sama lain<br/>S: Rantai polimer getah bercantum dan lateks menggumpal<span class='en-sub'>Arrange the sequence of latex coagulation on adding methanoic acid: P (membranes rupture), Q (H⁺ neutralises negative charges), R (particles collide), S (polymers combine &amp; coagulate).</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Q → R → P → S</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>R → Q → P → S</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Q → P → R → S</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>P → Q → R → S</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Apakah kelebihan getah sintetik (seperti getah nitril &amp; neoprena) berbanding getah asli tidak tervulkan?<span class='en-sub'>What are the advantages of synthetic rubbers (nitrile &amp; neoprene) over unvulcanised natural rubber?</span></div>
+<div class="k1-stmts">
+<div>I   Lebih tahan terhadap minyak dan pelarut organik<span class='en-sub' style='margin-left:18px;'>I   More resistant to oils and organic solvents</span></div>
+<div>II  Lebih tahan terhadap haba dan pengoksidaan<span class='en-sub' style='margin-left:18px;'>II  More resistant to heat and oxidation</span></div>
+<div>III Lebih tahan terhadap bahan kimia seperti asid dan alkali<span class='en-sub' style='margin-left:18px;'>III More resistant to chemicals like acids and alkalis</span></div>
+<div>IV  Terbiodegradasi dengan cepat di dalam tanah<span class='en-sub' style='margin-left:18px;'>IV  Biodegrades rapidly in soil</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>Dua jalur getah sama panjang asal (10.0 cm) digantung pemberat 500 g lalu pemberat ditanggalkan:<br/>• Jalur X: panjang selepas pemberat ditanggalkan = 10.0 cm<br/>• Jalur Y: panjang selepas pemberat ditanggalkan = 11.4 cm<br/>Kesimpulan manakah yang BETUL?<span class='en-sub'>Two 10.0 cm strips loaded with 500 g then unloaded: Strip X returns to 10.0 cm; Strip Y stays 11.4 cm. Which conclusion is CORRECT?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Jalur Y ialah getah tervulkan kerana lebih panjang<span class='en-sub'>Strip Y is vulcanised because it stretched more</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Jalur X ialah getah tervulkan kerana lebih kenyal dan kembali ke panjang asalnya apabila regangan dilepaskan<span class='en-sub'>Strip X is vulcanised rubber because it is more elastic and returns to its original length</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kedua-duanya ialah getah tidak tervulkan<span class='en-sub'>Both are unvulcanised</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jalur X lebih lembut daripada Jalur Y<span class='en-sub'>Strip X is softer than Y</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Suatu polimer penambahan mempunyai struktur: –CH₂–CH(CH₃)–CH₂–CH(CH₃)–. Apakah nama monomer bagi polimer ini?<span class='en-sub'>An addition polymer has structure –CH₂–CH(CH₃)–CH₂–CH(CH₃)–. What is the name of its monomer?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Etena<span class='en-sub'>Ethene</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kloroetena<span class='en-sub'>Chloroethene</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Propena<span class='en-sub'>Propene</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>But-1-ena<span class='en-sub'>But-1-ene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>Polimer X terbentuk daripada monomer feniletena (stirena), CH₂=CH(C₆H₅). Apakah formula bagi unit berulang polimer X?<span class='en-sub'>Polymer X forms from phenylethene (styrene), CH₂=CH(C₆H₅). What is its repeating unit?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>–[CH₂–CH(C₆H₅)]–</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>–[CH=CH(C₆H₅)]–</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>–[CH₃–CH₂(C₆H₅)]–</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>–[CH₂–C(C₆H₅)₂]–</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>Terilena terbentuk melalui pempolimeran kondensasi antara etana-1,2-diol (HO–CH₂CH₂–OH) dengan asid benzena-1,4-dikarboksilik (HOOC–C₆H₄–COOH). Apakah molekul kecil yang disingkirkan dan rangkaian yang terbentuk?<span class='en-sub'>Terylene forms from ethane-1,2-diol and benzene-1,4-dicarboxylic acid. What small molecule is eliminated and what linkage forms?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Hidrogen klorida (HCl) ; Rangkaian amida<span class='en-sub'>HCl ; Amide linkage</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Air (H₂O) ; Rangkaian ester (–COO–)<span class='en-sub'>Water (H₂O) ; Ester linkage (–COO–)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Air (H₂O) ; Rangkaian amida (–CONH–)<span class='en-sub'>Water (H₂O) ; Amide linkage (–CONH–)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tiada molekul disingkirkan ; Ikatan C–C<span class='en-sub'>No molecule eliminated ; C–C bond</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>Sebuah kilang penapisan minyak memerlukan sarung tangan dan hos pengalir petrol yang tidak kembang atau rosak apabila terkena minyak. Getah manakah yang PALING sesuai?<span class='en-sub'>An oil refinery needs gloves and petrol hoses that do not swell or degrade in oil. Which rubber is MOST suitable?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Getah asli tidak tervulkan<span class='en-sub'>Unvulcanised natural rubber</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Polistirena<span class='en-sub'>Polystyrene</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Getah nitril (NBR) atau Neoprena<span class='en-sub'>Nitrile rubber (NBR) or Neoprene</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Getah asli mentah berammonia<span class='en-sub'>Raw ammoniated latex</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>Satu molekul polietena mempunyai jisim molekul relatif 56 000. Berapakah bilangan unit monomer etena (C₂H₄, JMR = 28) di dalam satu molekul polietena tersebut?<span class='en-sub'>A polyethene molecule has RMM 56 000. How many ethene monomer units (C₂H₄, RMM = 28) are in one molecule?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>1000</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2800</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>5600</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>2000</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Tiga bikar berisi lateks segar dirawat seperti berikut:<br/>• Bikar P: + 5 cm³ asid etanoik   • Bikar Q: + 5 cm³ larutan ammonia   • Bikar R: dibiarkan terdedah 3 hari<br/>Apakah pemerhatian selepas 3 hari dan sebab bagi Bikar R?<span class='en-sub'>Three beakers of latex: P (+ ethanoic acid), Q (+ ammonia), R (left open 3 days). Observations after 3 days and reason for R:</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>P &amp; R menggumpal, Q kekal cecair; dalam R bakteria menghasilkan asid laktik yang meneutralkan cas negatif membran protein<span class='en-sub'>P &amp; R coagulate, Q stays liquid; in R bacteria produce lactic acid neutralising negative protein membranes</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>P sahaja menggumpal, Q &amp; R kekal cecair<span class='en-sub'>Only P coagulates, Q &amp; R stay liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>P, Q &amp; R kesemuanya menggumpal<span class='en-sub'>All three coagulate</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Q sahaja menggumpal; R menggumpal kerana penyejatan air semata-mata<span class='en-sub'>Only Q coagulates</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Protein ialah polimer semula jadi yang penting untuk pertumbuhan tisu haiwan. Apakah monomer bagi protein?<span class='en-sub'>Protein is an essential natural polymer for animal tissue growth. What is the monomer of protein?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid amino<span class='en-sub'>Amino acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Glukosa<span class='en-sub'>Glucose</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Isoprena<span class='en-sub'>Isoprene</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid lemak<span class='en-sub'>Fatty acid</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Polimer sintetik manakah yang lutsinar, ringan dan tahan pecah sehingga digunakan untuk membuat tingkap pesawat dan papan tanda berlampu?<span class='en-sub'>Which synthetic polymer is transparent, lightweight and shatter-resistant, making it suitable for aircraft windows and illuminated signboards?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bakelit<span class='en-sub'>Bakelite</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Perspeks (polimetil metakrilat)<span class='en-sub'>Perspex (polymethyl methacrylate)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Polikloroetena (PVC)<span class='en-sub'>Polychloroethene (PVC)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tiokol<span class='en-sub'>Thiokol</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Getah sintetik X dihasilkan daripada pempolimeran monomer kloroprena (2-klorobuta-1,3-diena). Apakah getah sintetik X?<span class='en-sub'>Synthetic rubber X is produced from polymerisation of chloroprene (2-chlorobuta-1,3-diene). What is synthetic rubber X?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Getah stirena-butadiena (SBR)<span class='en-sub'>Styrene-butadiene rubber (SBR)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Getah silikon<span class='en-sub'>Silicone rubber</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Neoprena (polikloroprena)<span class='en-sub'>Neoprene (polychloroprene)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Getah nitril (NBR)<span class='en-sub'>Nitrile rubber (NBR)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Antara monomer berikut, yang manakah digunakan untuk menghasilkan nilon 6,6?<span class='en-sub'>Which of the following monomers are used to produce nylon 6,6?</span></div>
+<div class="k1-stmts">
+<div>I   Heksana-1,6-diamina<span class='en-sub' style='margin-left:18px;'>I   Hexane-1,6-diamine</span></div>
+<div>II  Asid heksanadioik (atau heksanadioil diklorida)<span class='en-sub' style='margin-left:18px;'>II  Hexanedioic acid (or hexanedioyl dichloride)</span></div>
+<div>III Etana-1,2-diol<span class='en-sub' style='margin-left:18px;'>III Ethane-1,2-diol</span></div>
+<div>IV  Etena<span class='en-sub' style='margin-left:18px;'>IV  Ethene</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>III dan IV sahaja<span class='en-sub'>III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Polimer jenis apakah yang boleh diregang apabila dikenakan daya dan kembali ke bentuk asalnya apabila daya regangan dilepaskan?<span class='en-sub'>Which type of polymer can be stretched when a force is applied and returns to its original shape when the force is released?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Elastomer</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Termoset<span class='en-sub'>Thermoset</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Termoplastik<span class='en-sub'>Thermoplastic</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Seramik<span class='en-sub'>Ceramic</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Apabila lateks terdedah kepada udara, bakteria bertindak ke atas bahan bukan getah lalu menghasilkan suatu asid yang menyebabkan penggumpalan semula jadi. Apakah nama asid tersebut?<span class='en-sub'>When latex is exposed to air, bacteria act on non-rubber substances to produce an acid causing natural coagulation. What is the name of this acid?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid hidroklorik<span class='en-sub'>Hydrochloric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid laktik<span class='en-sub'>Lactic acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Asid nitrik<span class='en-sub'>Nitric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid sulfurik<span class='en-sub'>Sulphuric acid</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Antara getah sintetik berikut, yang manakah lengai secara biologi dan tahan suhu sangat tinggi sehingga digunakan dalam implan perubatan serta acuan membakar kek?<span class='en-sub'>Which synthetic rubber is biologically inert and withstands very high temperatures, making it suitable for medical implants and baking moulds?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Getah stirena-butadiena (SBR)<span class='en-sub'>Styrene-butadiene rubber (SBR)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tiokol<span class='en-sub'>Thiokol</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Getah silikon<span class='en-sub'>Silicone rubber</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Neoprena<span class='en-sub'>Neoprene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Selain pemanasan dengan sulfur atau rendaman dalam larutan S₂Cl₂, bahan atau kaedah manakah yang digunakan dalam pemvulkanan alternatif getah?<span class='en-sub'>Besides heating with sulphur or dipping in S₂Cl₂ solution, which substance or method is used in alternative vulcanisation of rubber?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Larutan ammonia pekat<span class='en-sub'>Concentrated ammonia solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid metanoik cair<span class='en-sub'>Dilute methanoic acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Larutan natrium klorida<span class='en-sub'>Sodium chloride solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Peroksida, oksida logam atau penyinaran (sinaran gama)<span class='en-sub'>Peroxide, metal oxide or irradiation (gamma rays)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Mengapakah pempolimeran penambahan tidak menghasilkan sebarang molekul kecil sebagai hasil sampingan?<span class='en-sub'>Why does addition polymerisation produce no small molecules as by-products?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Monomer tak tepu yang mempunyai ikatan ganda dua C=C membuka ikatannya dan bergabung secara terus tanpa kehilangan sebarang atom<span class='en-sub'>Unsaturated monomers with C=C double bonds open up and join directly without losing any atoms</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tindak balas berlaku pada suhu bilik tanpa mangkin<span class='en-sub'>The reaction occurs at room temperature without a catalyst</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Air yang terbentuk terus tersejat ke atmosfera<span class='en-sub'>Water formed immediately evaporates into the atmosphere</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Monomer yang digunakan terdiri daripada dua kumpulan berfungsi berbeza<span class='en-sub'>The monomers used contain two different functional groups</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Antara berikut, yang manakah merupakan sifat bagi getah asli TIDAK TERVULKAN?<span class='en-sub'>Which of the following are properties of UNVULCANISED natural rubber?</span></div>
+<div class="k1-stmts">
+<div>I   Lembut dan kurang kuat<span class='en-sub' style='margin-left:18px;'>I   Soft and low tensile strength</span></div>
+<div>II  Tidak tahan haba dan menjadi melekit apabila dipanaskan<span class='en-sub' style='margin-left:18px;'>II  Low heat resistance and becomes sticky when heated</span></div>
+<div>III Mudah dioksidakan oleh oksigen di udara<span class='en-sub' style='margin-left:18px;'>III Easily oxidised by oxygen in air</span></div>
+<div>IV  Sangat tahan terhadap minyak dan pelarut organik<span class='en-sub' style='margin-left:18px;'>IV  Highly resistant to oils and organic solvents</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Bagaimanakah larutan ammonia (NH₃) menghalang penggumpalan lateks apabila disimpan selama beberapa hari?<span class='en-sub'>How does ammonia solution (NH₃) prevent coagulation of latex when stored for several days?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Molekul ammonia menyaluti rantai poliisoprena dengan lapisan sulfur<span class='en-sub'>Ammonia molecules coat polyisoprene chains with a sulphur layer</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ion NH₄⁺ memecahkan membran protein zarah getah<span class='en-sub'>NH₄⁺ ions rupture the protein membranes of rubber particles</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ion OH⁻ meneutralkan ion H⁺ daripada asid laktik bakteria supaya membran protein kekal bercas negatif dan saling menolak<span class='en-sub'>OH⁻ ions neutralise H⁺ ions from bacterial lactic acid so protein membranes stay negatively charged and repel each other</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Larutan ammonia melarutkan rantai polimer getah menjadi cecair jernih<span class='en-sub'>Ammonia solution dissolves rubber polymer chains into a clear liquid</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Mengapakah botol plastik polietena dan polipropena boleh dikitar semula menjadi produk baharu melalui pemanasan dan pengacuanan semula?<span class='en-sub'>Why can polyethene and polypropene plastic bottles be recycled into new products by reheating and remoulding?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ia terdiri daripada polimer semula jadi yang terbiodegradasi<span class='en-sub'>They are biodegradable natural polymers</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Rantai polimernya mempunyai rangkai silang sulfur yang anjal<span class='en-sub'>Their polymer chains contain elastic sulphur cross-links</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ia mempunyai ikatan ion yang mudah larut dalam air panas<span class='en-sub'>They have ionic bonds that dissolve easily in hot water</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Rantai polimernya berbentuk linear tanpa rangkai silang, hanya dipegang oleh daya antara molekul yang lemah<span class='en-sub'>Their chains are linear with no cross-links, held only by weak intermolecular forces</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Rajah 33 membandingkan struktur getah tidak tervulkan dan getah tervulkan. Mengapakah jalur getah tidak tervulkan gagal kembali ke panjang asalnya selepas diregang dengan kuat?<span class='en-sub'>Diagram 33 compares unvulcanised and vulcanised rubber structures. Why does an unvulcanised rubber strip fail to return to its original length after strong stretching?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b4_vulcanised_rubber.png" alt="t5_b4_vulcanised_rubber"/><div class="diagram-cap">Rajah 33: Struktur molekul getah tidak tervulkan dan getah tervulkan<br/><em>Diagram 33: Molecular structures of unvulcanised and vulcanised rubber</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tiada rangkai silang antara rantai poliisoprena, menyebabkan rantai polimer mudah menggelongsor antara satu sama lain<span class='en-sub'>There are no cross-links between polyisoprene chains, allowing polymer chains to slide easily past one another</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atom sulfur menyekat rantai polimer daripada mengecut semula<span class='en-sub'>Sulphur atoms block the polymer chains from contracting</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ikatan ganda dua C=C dalam getah tidak tervulkan putus serta-merta apabila diregang<span class='en-sub'>C=C double bonds break immediately upon stretching</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Membran protein mengeras dan melekat pada permukaan getah<span class='en-sub'>Protein membranes harden and stick to the rubber surface</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Pernyataan manakah yang BETUL mengenai pempolimeran kondensasi?<span class='en-sub'>Which statements are CORRECT about condensation polymerisation?</span></div>
+<div class="k1-stmts">
+<div>I   Melibatkan monomer yang mempunyai sekurang-kurangnya dua kumpulan berfungsi<span class='en-sub' style='margin-left:18px;'>I   Involves monomers having at least two functional groups</span></div>
+<div>II  Menyingkirkan molekul kecil seperti air (H₂O) atau hidrogen klorida (HCl)<span class='en-sub' style='margin-left:18px;'>II  Eliminates small molecules such as water (H₂O) or hydrogen chloride (HCl)</span></div>
+<div>III Menghasilkan polimer seperti nilon 6,6 dan terilena<span class='en-sub' style='margin-left:18px;'>III Produces polymers such as nylon 6,6 and terylene</span></div>
+<div>IV  Hanya boleh berlaku jika monomer mempunyai ikatan ganda dua C=C<span class='en-sub' style='margin-left:18px;'>IV  Can only occur if monomers contain C=C double bonds</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Mengapakah pembuangan beg plastik polietena secara sembarangan ke dalam longkang dan sungai boleh mencetuskan banjir kilat serta kematian hidupan marin?<span class='en-sub'>Why does improper disposal of polyethene plastic bags into drains and rivers cause flash floods and death of marine life?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Polietena bertindak balas dengan air sungai membentuk asid kuat<span class='en-sub'>Polyethene reacts with river water to form strong acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Polietena menyerap semua oksigen terlarut di dalam air<span class='en-sub'>Polyethene absorbs all dissolved oxygen in water</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Polietena bersifat tidak terbiodegradasi oleh mikroorganisma, maka ia kekal lama, menyumbat saliran dan tertelan oleh haiwan marin<span class='en-sub'>Polyethene is non-biodegradable by microorganisms, so it persists, clogs drains and is ingested by marine animals</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Polietena mudah terurai menghasilkan logam berat merkuri<span class='en-sub'>Polyethene decomposes rapidly releasing heavy metal mercury</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Sebahagian struktur suatu polimer penambahan ditunjukkan sebagai: –CH₂–CHCl–CH₂–CHCl–CH₂–CHCl–. Apakah formula struktur bagi monomernya?<span class='en-sub'>Part of an addition polymer structure is shown as: –CH₂–CHCl–CH₂–CHCl–CH₂–CHCl–. What is the structural formula of its monomer?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>CH₃–CH₂Cl</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>CHCl=CHCl</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>CH₂=CCl₂</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>CH₂=CHCl</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>Suatu molekul polikloroetena (PVC) mempunyai jisim molekul relatif 125 000. Hitung bilangan unit monomer kloroetena (C₂H₃Cl) dalam molekul tersebut. [JAR: H = 1, C = 12, Cl = 35.5]<span class='en-sub'>A polychloroethene (PVC) molecule has a relative molecular mass of 125 000. Calculate the number of chloroethene monomer units (C₂H₃Cl) in this molecule. [RAM: H = 1, C = 12, Cl = 35.5]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>2000</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>1000</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2500</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>4000</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>Di dalam makmal, benang nilon 6,6 dihasilkan daripada tindak balas antara heksana-1,6-diamina dengan heksanadioil diklorida. Apakah molekul kecil yang disingkirkan dan nama rangkaian yang terbentuk?<span class='en-sub'>In the lab, nylon 6,6 thread is made from hexane-1,6-diamine and hexanedioyl dichloride. What small molecule is eliminated and what linkage is formed?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air (H₂O) ; Rangkaian ester (–COO–)<span class='en-sub'>Water (H₂O) ; Ester linkage (–COO–)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Hidrogen klorida (HCl) ; Rangkaian amida (–CONH–)<span class='en-sub'>Hydrogen chloride (HCl) ; Amide linkage (–CONH–)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gas klorin (Cl₂) ; Rangkaian ester (–COO–)<span class='en-sub'>Chlorine gas (Cl₂) ; Ester linkage (–COO–)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ammonia (NH₃) ; Rangkaian eter (–O–)<span class='en-sub'>Ammonia (NH₃) ; Ether linkage (–O–)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>Seorang jurutera kapal memerlukan bahan pengedap (seal) dan pelapik tangki bahan api yang sentiasa bersentuhan dengan petrol dan pelarut organik tanpa mengembang. Pilihan manakah yang PALING sesuai?<span class='en-sub'>A marine engineer needs fuel tank seals and linings continuously exposed to petrol and organic solvents without swelling. Which choice is MOST suitable?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Getah asli tidak tervulkan<span class='en-sub'>Unvulcanised natural rubber</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Polietena ketumpatan rendah<span class='en-sub'>Low-density polyethene</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tiokol atau getah nitril (NBR)<span class='en-sub'>Thiokol or nitrile rubber (NBR)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Polistirena terembang<span class='en-sub'>Expanded polystyrene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Maklumat berikut menunjukkan ciri tiga jenis polimer:<br/>• Polimer P: Melebur apabila dipanaskan dan boleh diacuan semula<br/>• Polimer Q: Kekal keras apabila dipanaskan dan hangus pada suhu tinggi<br/>• Polimer R: Memanjang apabila ditarik dan kembali ke bentuk asal apabila dilepaskan<br/>Pernyataan manakah yang BETUL?<span class='en-sub'>Information shows 3 polymers: P (melts &amp; remoulds on heating), Q (stays hard &amp; chars at high heat), R (stretches &amp; returns to original shape). Which statements are CORRECT?</span></div>
+<div class="k1-stmts">
+<div>I   Polimer P ialah termoplastik seperti polietena atau PVC<span class='en-sub' style='margin-left:18px;'>I   Polymer P is a thermoplastic such as polyethene or PVC</span></div>
+<div>II  Polimer Q mempunyai rangkai silang kovalen yang kuat antara rantai<span class='en-sub' style='margin-left:18px;'>II  Polymer Q has strong covalent cross-links between chains</span></div>
+<div>III Polimer R ialah elastomer seperti getah silikon atau getah tervulkan<span class='en-sub' style='margin-left:18px;'>III Polymer R is an elastomer such as silicone or vulcanised rubber</span></div>
+<div>IV  Polimer Q lebih mudah dikitar semula berbanding Polimer P<span class='en-sub' style='margin-left:18px;'>IV  Polymer Q is easier to recycle than Polymer P</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Polimer sintetik manakah yang ringan serta penebat haba dan penyerap hentakan yang baik, digunakan untuk bahan pembungkusan peralatan elektrik?<span class='en-sub'>Which synthetic polymer is lightweight and a good thermal insulator and shock absorber, used as packaging for electrical appliances?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Nilon<span class='en-sub'>Nylon</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Polistirena<span class='en-sub'>Polystyrene</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bakelit<span class='en-sub'>Bakelite</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Terilena<span class='en-sub'>Terylene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Apakah nama proses tindak balas kimia di mana beribu-ribu molekul kecil (monomer) bergabung membentuk suatu molekul berantai panjang?<span class='en-sub'>What is the name of the chemical reaction process in which thousands of small molecules (monomers) join to form a long-chain molecule?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pengesteran<span class='en-sub'>Esterification</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pemvulkanan<span class='en-sub'>Vulcanisation</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pempolimeran<span class='en-sub'>Polymerisation</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Penggumpalan<span class='en-sub'>Coagulation</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Apakah dua monomer yang digunakan untuk menghasilkan getah sintetik SBR?<span class='en-sub'>What are the two monomers used to produce SBR synthetic rubber?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Etena dan propena<span class='en-sub'>Ethene and propene</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kloroprena dan etena<span class='en-sub'>Chloroprene and ethene</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Isoprena dan kloroetena<span class='en-sub'>Isoprene and chloroethene</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Stirena dan buta-1,3-diena<span class='en-sub'>Styrene and buta-1,3-diene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Pinggan mangkuk melamin tidak melebur apabila diisi sup mendidih dan tidak boleh diacuan semula. Melamin tergolong dalam kumpulan polimer yang manakah?<span class='en-sub'>Melamine tableware does not melt when filled with boiling soup and cannot be remoulded. Which polymer class does melamine belong to?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Polimer termoset<span class='en-sub'>Thermosetting polymer</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Polimer termoplastik<span class='en-sub'>Thermoplastic polymer</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Elastomer semula jadi<span class='en-sub'>Natural elastomer</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Polimer penambahan terbiodegradasi<span class='en-sub'>Biodegradable addition polymer</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Antara polimer berikut, yang manakah terhasil secara semula jadi di dalam tumbuhan dan haiwan?<span class='en-sub'>Which of the following polymers occur naturally in plants and animals?</span></div>
+<div class="k1-stmts">
+<div>I   Selulosa<span class='en-sub' style='margin-left:18px;'>I   Cellulose</span></div>
+<div>II  Protein<span class='en-sub' style='margin-left:18px;'>II  Protein</span></div>
+<div>III Getah asli<span class='en-sub' style='margin-left:18px;'>III Natural rubber</span></div>
+<div>IV  Perspeks<span class='en-sub' style='margin-left:18px;'>IV  Perspex</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Dalam eksperimen pemvulkanan getah di makmal, disulfur diklorida (S₂Cl₂) dilarutkan di dalam pelarut organik tertentu sebelum jalur getah direndam. Apakah pelarut tersebut?<span class='en-sub'>In the school lab vulcanisation experiment, disulphur dichloride (S₂Cl₂) is dissolved in a specific organic solvent before dipping the rubber strip. What is this solvent?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air suling<span class='en-sub'>Distilled water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Etanol<span class='en-sub'>Ethanol</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Metilbenzena<span class='en-sub'>Methylbenzene</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Asid etanoik<span class='en-sub'>Ethanoic acid</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Getah sintetik manakah yang tahan haba, kalis api dan tahan minyak sehingga digunakan untuk membuat pakaian penyelam serta tali sawat penghantar?<span class='en-sub'>Which synthetic rubber is heat-, flame- and oil-resistant, used for making wetsuits and conveyor belts?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Getah silikon<span class='en-sub'>Silicone rubber</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Getah asli mentah<span class='en-sub'>Raw natural rubber</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tiokol<span class='en-sub'>Thiokol</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Neoprena<span class='en-sub'>Neoprene</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Apakah nama rangkaian kimia (–CONH–) yang menghubungkan unit-unit monomer di dalam rantai polimer nilon?<span class='en-sub'>What is the name of the chemical linkage (–CONH–) joining monomer units in a nylon polymer chain?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Rangkaian amida<span class='en-sub'>Amide linkage</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Rangkaian ester<span class='en-sub'>Ester linkage</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Rangkaian sulfida<span class='en-sub'>Sulphide linkage</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ikatan ganda dua alkena<span class='en-sub'>Alkene double bond</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Mengapakah kepingan getah asli tidak tervulkan menjadi lembut dan melekit apabila terdedah kepada cuaca panas?<span class='en-sub'>Why do unvulcanised natural rubber sheets become soft and sticky when exposed to hot weather?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Rangkai silang sulfur putus pada suhu 35 °C<span class='en-sub'>Sulphur cross-links break at 35 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Daya tarikan antara molekul poliisoprena adalah lemah dan tiada rangkai silang yang mengikat rantai polimer<span class='en-sub'>Intermolecular forces between polyisoprene chains are weak and there are no cross-links holding chains together</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Getah asli bertindak balas dengan gas nitrogen di udara<span class='en-sub'>Natural rubber reacts with nitrogen gas in air</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Poliisoprena berubah menjadi monomer etena apabila dipanaskan<span class='en-sub'>Polyisoprene turns into ethene monomer when heated</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Apakah peranan utama asid etanoik apabila ditambahkan ke dalam lateks di ladang getah?<span class='en-sub'>What is the main role of ethanoic acid when added to latex in a rubber plantation?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Membunuh bakteria agar lateks kekal cair<span class='en-sub'>Kills bacteria so latex stays liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Membentuk rangkai silang sulfur antara rantai getah<span class='en-sub'>Forms sulphur cross-links between rubber chains</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Membekalkan ion H⁺ untuk meneutralkan cas negatif pada membran protein zarah getah<span class='en-sub'>Supplies H⁺ ions to neutralise negative charges on the protein membranes of rubber particles</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Meningkatkan daya tolakan elektrostatik antara zarah getah<span class='en-sub'>Increases electrostatic repulsion between rubber particles</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Apakah perubahan sifat yang dialami oleh getah asli selepas menjalani proses pemvulkanan?<span class='en-sub'>What property changes does natural rubber undergo after vulcanisation?</span></div>
+<div class="k1-stmts">
+<div>I   Menjadi lebih keras dan mempunyai kekuatan tegangan lebih tinggi<span class='en-sub' style='margin-left:18px;'>I   Becomes harder with higher tensile strength</span></div>
+<div>II  Menjadi lebih tahan terhadap haba dan tidak mudah melekit<span class='en-sub' style='margin-left:18px;'>II  Becomes more heat-resistant and does not turn sticky easily</span></div>
+<div>III Bilangan ikatan ganda dua C=C berkurang menjadikannya lebih tahan pengoksidaan<span class='en-sub' style='margin-left:18px;'>III Fewer C=C double bonds make it more resistant to oxidation</span></div>
+<div>IV  Menjadi lebih mudah larut dalam pelarut organik seperti heksana<span class='en-sub' style='margin-left:18px;'>IV  Becomes more easily dissolved in organic solvents like hexane</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>Mengapakah kaedah pemvulkanan alternatif menggunakan penyinaran gama atau peroksida semakin popular bagi pengeluaran sarung tangan perubatan?<span class='en-sub'>Why are alternative vulcanisation methods using gamma irradiation or peroxide increasingly popular for producing medical gloves?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Lebih mesra alam tanpa pelepasan bahan kimia sulfur serta mengurangkan risiko alahan kulit pengguna<span class='en-sub'>More eco-friendly with no sulphur chemical waste and reduces skin allergy risks for users</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menghasilkan sarung tangan yang mudah terurai dalam larutan asid<span class='en-sub'>Produces gloves that dissolve easily in acid solutions</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Menjadikan sarung tangan lebih berat dan tidak anjal<span class='en-sub'>Makes gloves heavier and non-elastic</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menghapuskan keperluan menggunakan sebarang lateks atau getah<span class='en-sub'>Eliminates the need to use any latex or rubber</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Antara perbandingan berikut, yang manakah BETUL bagi pembentukan polietena dan nilon 6,6?<span class='en-sub'>Which comparison is CORRECT for the formation of polyethene and nylon 6,6?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kedua-duanya terbentuk melalui pempolimeran penambahan tanpa hasil sampingan<span class='en-sub'>Both form via addition polymerisation with no by-products</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Polietena terbentuk melalui pempolimeran penambahan tanpa hasil sampingan, manakala nilon 6,6 melalui pempolimeran kondensasi dengan penyingkiran H₂O atau HCl<span class='en-sub'>Polyethene forms via addition polymerisation with no by-product, whereas nylon 6,6 forms via condensation polymerisation eliminating H₂O or HCl</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Polietena menyingkirkan air, manakala nilon 6,6 tidak menyingkirkan sebarang molekul<span class='en-sub'>Polyethene eliminates water, whereas nylon 6,6 eliminates no molecule</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kedua-duanya ialah polimer semula jadi yang terbiodegradasi<span class='en-sub'>Both are biodegradable natural polymers</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Mengapakah penggunaan polimer terbiodegradasi seperti asid polilaktik (PLA) digalakkan bagi menggantikan beg plastik polietena sekali guna?<span class='en-sub'>Why is the use of biodegradable polymers such as polylactic acid (PLA) encouraged to replace single-use polyethene bags?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>PLA lebih keras daripada keluli dan kalis api<span class='en-sub'>PLA is harder than steel and fireproof</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>PLA diperbuat daripada petroleum mentah berkualiti tinggi<span class='en-sub'>PLA is made from high-grade crude petroleum</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>PLA boleh diuraikan oleh mikroorganisma kepada bahan ringkas tidak berbahaya seperti air dan karbon dioksida<span class='en-sub'>PLA can be broken down by microorganisms into harmless simple substances like water and carbon dioxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>PLA menukarkan gas rumah hijau kepada plastik kekal<span class='en-sub'>PLA converts greenhouse gases into permanent plastics</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Apakah masalah alam sekitar yang timbul akibat pelupusan tayar getah sintetik terpakai secara tidak terkawal?<span class='en-sub'>What environmental problems arise from uncontrolled disposal of used synthetic rubber tyres?</span></div>
+<div class="k1-stmts">
+<div>I   Menakung air hujan dan menjadi tempat pembiakan nyamuk Aedes<span class='en-sub' style='margin-left:18px;'>I   Collects rainwater and becomes breeding grounds for Aedes mosquitoes</span></div>
+<div>II  Pembakaran terbuka membebaskan asap hitam bertoksik dan gas rumah hijau<span class='en-sub' style='margin-left:18px;'>II  Open burning releases toxic black smoke and greenhouse gases</span></div>
+<div>III Tidak terbiodegradasi dan mengambil ruang besar di tapak pelupusan sampah<span class='en-sub' style='margin-left:18px;'>III Non-biodegradable and occupies large landfill space</span></div>
+<div>IV  Terurai dengan cepat menjadi baja organik yang menyuburkan tanah<span class='en-sub' style='margin-left:18px;'>IV  Decomposes rapidly into organic fertiliser enriching soil</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Politetrafluoroetena (Teflon) digunakan sebagai salutan kuali tidak melekat dan mempunyai unit berulang –[CF₂–CF₂]ₙ–. Apakah formula struktur monomernya?<span class='en-sub'>Polytetrafluoroethene (Teflon) is used as non-stick pan coating with repeating unit –[CF₂–CF₂]ₙ–. What is the structural formula of its monomer?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>CF₂=CF₂</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>CF₃–CF₃</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>CHF=CHF</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>CF₂=CH₂</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>Satu molekul polipropena terbentuk daripada 1500 unit monomer propena (C₃H₆). Hitung jisim molekul relatif bagi molekul polipropena tersebut. [JAR: H = 1, C = 12]<span class='en-sub'>One polypropene molecule is formed from 1500 propene monomer units (C₃H₆). Calculate the relative molecular mass of this polypropene molecule. [RAM: H = 1, C = 12]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>42 000</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>63 000</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>54 000</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>72 000</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>Kaedah manakah yang PALING lestari untuk melupuskan ribuan tayar getah sintetik terpakai di Malaysia tanpa mencemarkan udara?<span class='en-sub'>Which method is MOST sustainable for handling thousands of used synthetic rubber tyres in Malaysia without polluting the air?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Membakarnya secara terbuka di kawasan luar bandar<span class='en-sub'>Open burning in rural areas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menanamnya secara terus di kawasan tadahan hujan<span class='en-sub'>Burying them directly in water catchment areas</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mengisar tayar menjadi serbuk getah untuk campuran asfalt turapan jalan raya atau alas lantai taman permainan<span class='en-sub'>Grinding tyres into rubber crumb for rubberised road asphalt or playground flooring mats</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Membuangnya ke dalam sungai untuk membentuk empangan<span class='en-sub'>Dumping them into rivers to build dams</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>Seorang murid menambahkan 5 cm³ larutan natrium hidroksida (NaOH) ke dalam Bikar M berisi lateks segar dan 5 cm³ jus limau (mengandungi asid sitrik) ke dalam Bikar N berisi lateks segar. Apakah pemerhatian yang dijangkakan?<span class='en-sub'>A student adds 5 cm³ of sodium hydroxide (NaOH) solution into Beaker M of fresh latex and 5 cm³ of lime juice (citric acid) into Beaker N of fresh latex. What observations are expected?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kedua-dua Bikar M dan Bikar N menggumpal serta-merta<span class='en-sub'>Both Beaker M and Beaker N coagulate immediately</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bikar M menggumpal; Bikar N kekal cecair<span class='en-sub'>Beaker M coagulates; Beaker N stays liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kedua-dua Bikar M dan Bikar N kekal cecair<span class='en-sub'>Both Beaker M and Beaker N remain liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Bikar M kekal cecair kerana ion OH⁻ mengekalkan cas negatif; Bikar N menggumpal kerana ion H⁺ asid sitrik meneutralkan cas negatif membran protein<span class='en-sub'>Beaker M stays liquid as OH⁻ preserves negative charge; Beaker N coagulates as H⁺ from citric acid neutralises negative protein membranes</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>Rajah 60 menunjukkan rangkai silang sulfur dalam getah tervulkan. Tiga jalur getah sama panjang asal (10.0 cm) dengan kandungan sulfur berbeza digantung pemberat 300 g lalu dilepaskan:<br/>• Jalur P (0% S): panjang regang = 16.5 cm, panjang akhir = 11.8 cm<br/>• Jalur Q (2% S): panjang regang = 13.0 cm, panjang akhir = 10.0 cm<br/>• Jalur R (5% S): panjang regang = 11.2 cm, panjang akhir = 10.0 cm<br/>Kesimpulan manakah yang PALING tepat?<span class='en-sub'>Diagram 60 shows sulphur cross-links. Three 10.0 cm strips with 0%, 2% and 5% S loaded with 300 g then unloaded: P (16.5 → 11.8 cm), Q (13.0 → 10.0 cm), R (11.2 → 10.0 cm). Which conclusion is MOST accurate?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b4_vulcanised_rubber.png" alt="t5_b4_vulcanised_rubber"/><div class="diagram-cap">Rajah 60: Kesan rangkai silang sulfur terhadap sifat getah<br/><em>Diagram 60: Effect of sulphur cross-links on rubber properties</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Peningkatan peratusan sulfur menambah bilangan rangkai silang –S–S–, menjadikan getah lebih keras (pemanjangan lebih kecil) dan lebih kenyal (kembali ke panjang asal 10.0 cm)<span class='en-sub'>Increasing sulphur percentage increases –S–S– cross-links, making rubber harder (smaller extension) and more elastic (returns to 10.0 cm)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Jalur P paling kenyal kerana mengalami pemanjangan terbesar<span class='en-sub'>Strip P is most elastic because it has the greatest extension</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Penambahan sulfur melembutkan rantai polimer poliisoprena<span class='en-sub'>Adding sulphur softens polyisoprene polymer chains</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jalur R tidak mempunyai sebarang rangkai silang sulfur<span class='en-sub'>Strip R has no sulphur cross-links</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Polimer memainkan peranan besar dalam kehidupan harian daripada bahan biologi hingga plastik kejuruteraan.<span class='en-sub' style='margin-left:18px;'>Polymers play a major role in daily life from biological substances to engineering plastics.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud polimer.<span class='en-sub'>State the meaning of polymer.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan monomer bagi:<br/>(i) Protein   (ii) Polikloroetena (PVC)<span class='en-sub'>State the monomer for: (i) Protein   (ii) PVC</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan dua perbezaan antara pempolimeran penambahan dengan pempolimeran kondensasi.<span class='en-sub'>State two differences between addition and condensation polymerisation.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Beg plastik diperbuat daripada polietena (termoplastik), manakala suis elektrik diperbuat daripada bakelit (termoset).<span class='en-sub' style='margin-left:18px;'>Plastic bags are made of polyethene (thermoplastic), while electrical switches are made of bakelite (thermoset).</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan nama monomer bagi polietena.<span class='en-sub'>State the monomer of polyethene.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Bandingkan kesan pemanasan ke atas polietena dengan bakelit.<span class='en-sub'>Compare the effect of heating on polyethene and bakelite.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan persamaan pempolimeran bagi pembentukan polietena daripada etena.<span class='en-sub'>Draw the polymerisation equation for forming polyethene from ethene.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Cadangkan dua cara mesra alam untuk menguruskan pencemaran sisa plastik sintetik.<span class='en-sub'>Suggest two eco-friendly ways to manage synthetic plastic pollution.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; Rajah 3 menunjukkan struktur molekul getah tidak tervulkan dan getah tervulkan.<span class='en-sub' style='margin-left:18px;'>Diagram 3 shows molecular structures of unvulcanised and vulcanised rubber.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b4_vulcanised_rubber.png" alt="t5_b4_vulcanised_rubber"/><div class="diagram-cap">Rajah 3: Getah tidak tervulkan vs getah tervulkan<br/><em>Diagram 3: Unvulcanised vs vulcanised rubber</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Namakan unsur yang membentuk rangkai silang dalam getah tervulkan.<span class='en-sub'>Name the element forming cross-links in vulcanised rubber.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan dua sifat getah tervulkan yang lebih unggul berbanding getah tidak tervulkan.<span class='en-sub'>State two superior properties of vulcanised rubber.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan langkah demi langkah bagaimana penambahan asid metanoik menyebabkan lateks menggumpal.<span class='en-sub'>Explain step-by-step how adding methanoic acid coagulates latex.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Berdasarkan Rajah 3, terangkan mengapa getah tervulkan lebih kenyal (kembali ke bentuk asal) apabila regangan dilepaskan.<span class='en-sub'>Based on Diagram 3, explain why vulcanised rubber is more elastic when stretching force is released.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Industri perubatan dan automotif di Malaysia menggunakan kedua-dua getah asli tervulkan dan getah sintetik seperti getah nitril (NBR) dan SBR.<span class='en-sub' style='margin-left:18px;'>Medical and automotive industries in Malaysia use both vulcanised natural rubber and synthetic rubbers like nitrile (NBR) and SBR.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud getah sintetik.<span class='en-sub'>State the meaning of synthetic rubber.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Namakan satu alternatif pemvulkanan moden tanpa sulfur yang lebih mesra alam.<span class='en-sub'>Name one modern sulphur-free vulcanisation alternative.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berikan tiga contoh getah sintetik beserta satu kegunaan khusus bagi setiap satu.<span class='en-sub'>Give three synthetic rubbers with one specific use each.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Mengapakah tayar kapal terbang masih menggunakan campuran getah asli tervulkan yang tinggi walaupun getah sintetik (SBR) lebih tahan geseran?<span class='en-sub'>Why do aircraft tyres still use a high proportion of vulcanised natural rubber even though SBR resists wear better?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang juruteknik makmal kimia kerap mengendalikan pelarut organik (heksana, aseton) dan mengalami alahan kulit terhadap protein lateks. Antara <strong>sarung tangan getah asli</strong> dengan <strong>sarung tangan getah nitril</strong>, nilaikan pilihan terbaik berserta dua justifikasi.<span class='en-sub'>A lab technician handles organic solvents (hexane, acetone) and has a latex protein allergy. Evaluate <strong>natural rubber gloves</strong> vs <strong>nitrile gloves</strong> with two justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Polimer sintetik dikelaskan mengikut sifatnya terhadap haba kepada termoplastik, termoset dan elastomer.<span class='en-sub' style='margin-left:18px;'>Synthetic polymers are classified according to their thermal properties into thermoplastics, thermosets and elastomers.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud elastomer.<span class='en-sub'>State the meaning of elastomer.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Namakan monomer bagi polistirena.<span class='en-sub'>Name the monomer of polystyrene.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Bandingkan struktur molekul dan sifat haba antara polipropena (termoplastik) dengan melamin (termoset).<span class='en-sub'>Compare the molecular structure and thermal properties of polypropene (thermoplastic) and melamine (thermoset).</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Nilon 6,6 ialah gentian sintetik berdaya tahan tinggi, manakala polipropena dan polikloroetena (PVC) ialah plastik kejuruteraan yang luas penggunaannya.<span class='en-sub' style='margin-left:18px;'>Nylon 6,6 is a high-strength synthetic fibre, while polypropene and polychloroethene (PVC) are widely used engineering plastics.</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan jenis pempolimeran bagi pembentukan nilon 6,6.<span class='en-sub'>Name the type of polymerisation for forming nylon 6,6.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan dua monomer yang bertindak balas untuk menghasilkan nilon 6,6.<span class='en-sub'>State the two monomers that react to produce nylon 6,6.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan persamaan pempolimeran bagi pembentukan polipropena daripada propena.<span class='en-sub'>Draw the polymerisation equation for forming polypropene from propene.</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Satu molekul polikloroetena (PVC) mempunyai jisim molekul relatif 187 500. Hitung bilangan unit monomer kloroetena (C₂H₃Cl) dalam molekul tersebut. [JAR: H = 1, C = 12, Cl = 35.5]<span class='en-sub'>A polychloroethene (PVC) molecule has a relative molecular mass of 187 500. Calculate the number of chloroethene monomer units (C₂H₃Cl) in the molecule. [RAM: H = 1, C = 12, Cl = 35.5]</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; Lateks segar yang ditoreh daripada pokok getah (Hevea brasiliensis) perlu diurus dengan bahan kimia yang sesuai bergantung pada produk akhir yang ingin dihasilkan.<span class='en-sub' style='margin-left:18px;'>Fresh latex tapped from rubber trees (Hevea brasiliensis) must be treated with appropriate chemicals depending on the intended end product.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan nama IUPAC bagi monomer getah asli.<span class='en-sub'>State the IUPAC name of the monomer of natural rubber.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa zarah getah di dalam lateks segar tidak bercantum antara satu sama lain.<span class='en-sub'>Explain why rubber particles in fresh latex do not coalesce with each other.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan bagaimana penambahan larutan ammonia (NH₃) menghalang penggumpalan lateks selama beberapa hari.<span class='en-sub'>Explain how adding ammonia solution (NH₃) prevents latex coagulation over several days.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Seorang pelajar menambahkan 10 cm³ larutan glukosa ke dalam lateks segar untuk cuba menggumpalkannya. Ramalkan pemerhatian segera dan berikan sebab kimia.<span class='en-sub'>A student adds 10 cm³ of glucose solution to fresh latex to try to coagulate it. Predict the immediate observation and give a chemical reason.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Rajah 8 menunjukkan perubahan struktur molekul getah asli selepas menjalani proses pemvulkanan dengan sulfur.<span class='en-sub' style='margin-left:18px;'>Diagram 8 shows the change in molecular structure of natural rubber after undergoing vulcanisation with sulphur.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t5_b4_vulcanised_rubber.png" alt="t5_b4_vulcanised_rubber"/><div class="diagram-cap">Rajah 8: Struktur getah tidak tervulkan dan getah tervulkan<br/><em>Diagram 8: Structures of unvulcanised and vulcanised rubber</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud pemvulkanan getah.<span class='en-sub'>State the meaning of vulcanisation of rubber.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Berdasarkan Rajah 8, terangkan mengapa getah tervulkan lebih keras dan lebih tahan haba berbanding getah tidak tervulkan.<span class='en-sub'>Based on Diagram 8, explain why vulcanised rubber is harder and more heat-resistant than unvulcanised rubber.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan dua kegunaan getah sintetik getah silikon beserta sifat yang menyokong kegunaan tersebut.<span class='en-sub'>State two uses of silicone synthetic rubber together with the property supporting each use.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Mengapakah gelang getah asli tidak tervulkan cepat menjadi rapuh dan merekah apabila terdedah kepada cahaya matahari dan udara dalam tempoh lama?<span class='en-sub'>Why do unvulcanised natural rubber bands quickly turn brittle and crack when exposed to sunlight and air over time?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah syarikat perlu memilih bahan untuk menghasilkan acuan membakar kek bersuhu 230 °C dan tiub perubatan untuk hospital. Antara <strong>getah asli tervulkan</strong> dengan <strong>getah silikon</strong>, nilaikan pilihan terbaik berserta dua justifikasi.<span class='en-sub'>A company must choose a material for 230 °C cake baking moulds and hospital medical tubing. Evaluate <strong>vulcanised natural rubber</strong> vs <strong>silicone rubber</strong> with two justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Kerajaan Malaysia telah melaksanakan kempen pengharaman bekas makanan polistirena dan pengurangan plastik sekali guna bagi melindungi alam sekitar.<span class='en-sub' style='margin-left:18px;'>The Malaysian government has campaigned to ban polystyrene food containers and reduce single-use plastics to protect the environment.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan satu contoh polimer semula jadi berserta monomernya, dan satu contoh polimer sintetik berserta monomernya.<span class='en-sub'>State one example of a natural polymer with its monomer, and one example of a synthetic polymer with its monomer.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan dua kesan buruk penggunaan bekas makanan polistirena sekali guna terhadap alam sekitar [2m] dan cadangkan satu bahan pembungkusan alternatif yang lestari [1m].<span class='en-sub'>Explain two harmful environmental impacts of single-use polystyrene food containers [2m] and suggest one sustainable packaging alternative [1m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; Perspeks, polistirena dan polietena kesemuanya merupakan polimer sintetik yang dihasilkan melalui pempolimeran penambahan.<span class='en-sub' style='margin-left:18px;'>Perspex, polystyrene and polyethene are all synthetic polymers produced via addition polymerisation.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan satu kegunaan Perspeks (polimetil metakrilat) dalam kehidupan harian.<span class='en-sub'>State one daily life use of Perspex (polymethyl methacrylate).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan dua ciri bagi tindak balas pempolimeran penambahan.<span class='en-sub'>State two characteristics of addition polymerisation.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Lukiskan persamaan pempolimeran bagi pembentukan polistirena daripada monomer stirena (feniletena, CH₂=CH(C₆H₅)).<span class='en-sub'>Draw the polymerisation equation for forming polystyrene from styrene (phenylethene, CH₂=CH(C₆H₅)).</span></div><div class='draw-box'>Ruangan Lukisan / <em>Drawing Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Satu molekul polietena mengandungi 2500 unit monomer etena (C₂H₄). Hitung jisim molekul relatif bagi molekul polietena tersebut. [JAR: H = 1, C = 12]<span class='en-sub'>One polyethene molecule contains 2500 ethene monomer units (C₂H₄). Calculate the relative molecular mass of this polyethene molecule. [RAM: H = 1, C = 12]</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; Jadual 11 menunjukkan eksperimen yang dijalankan oleh seorang murid untuk mengkaji kesan tiga bahan kimia ke atas lateks segar dalam tiga tabung uji.<span class='en-sub' style='margin-left:18px;'>Table 11 shows an experiment conducted by a student to investigate the effects of three chemicals on fresh latex in three test tubes.</span></div><table class="std"><thead><tr><th>Tabung Uji / Test Tube</th><th>Bahan Ditambah ke dalam 10 cm³ Lateks Segar / Substance Added</th></tr></thead><tbody><tr><td>X</td><td>5 cm³ asid etanoik, CH₃COOH</td></tr><tr><td>Y</td><td>5 cm³ larutan natrium hidroksida, NaOH</td></tr><tr><td>Z</td><td>5 cm³ air suling (dibiarkan 3 hari)</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Namakan pelarut yang digunakan untuk melarutkan disulfur diklorida (S₂Cl₂) semasa proses pemvulkanan sejuk di makmal.<span class='en-sub'>Name the solvent used to dissolve disulphur dichloride (S₂Cl₂) during lab cold vulcanisation.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Huraikan secara ringkas langkah menyediakan kepingan getah tervulkan di makmal sekolah daripada jalur getah asli.<span class='en-sub'>Briefly describe the steps to prepare vulcanised rubber in the school lab from natural rubber strips.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Jadual 11, nyatakan pemerhatian bagi Tabung Uji X, Y dan Z [2m], dan terangkan perbezaan ion yang bertindak dalam X dan Y [1m].<span class='en-sub'>Based on Table 11, state the observations for Test Tubes X, Y and Z [2m], and explain the difference in ions acting in X and Y [1m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Mengapakah lori tangki yang mengangkut lateks dari ladang ke kilang sarung tangan wajib mencampurkan larutan ammonia sejurus selepas penorehan?<span class='en-sub'>Why must tanker lorries transporting latex from plantations to glove factories mix in ammonia solution immediately after tapping?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Getah sintetik seperti neoprena dan SBR dibangunkan daripada hasil petroleum untuk memenuhi tuntutan industri kejuruteraan moden yang tidak mampu dipenuhi getah asli semata-mata.<span class='en-sub' style='margin-left:18px;'>Synthetic rubbers such as neoprene and SBR are developed from petrochemicals to meet modern engineering demands beyond the limits of natural rubber alone.</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan monomer bagi getah neoprena (polikloroprena).<span class='en-sub'>Name the monomer of neoprene rubber (polychloroprene).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan dua kelebihan sifat getah sintetik (neoprena/nitril) berbanding getah asli tidak tervulkan.<span class='en-sub'>State two property advantages of synthetic rubbers (neoprene/nitrile) over unvulcanised natural rubber.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Cadangkan dua cara kreatif dan mesra alam untuk mengitar semula atau mengguna semula tayar getah sintetik terpakai.<span class='en-sub'>Suggest two creative and eco-friendly ways to recycle or reuse discarded synthetic rubber tyres.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Mengapakah pembakaran tayar terpakai secara terbuka berhampiran kawasan perumahan mendatangkan bahaya serius kepada kesihatan dan alam sekitar?<span class='en-sub'>Why does open burning of used tyres near residential areas pose serious hazards to health and the environment?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang kontraktor marin perlu memilih bahan untuk membuat pakaian penyelam laut dalam dan hos pemindahan minyak diesel di pelantar minyak. Antara <strong>getah asli tervulkan</strong> dengan <strong>neoprena</strong>, nilaikan pilihan terbaik berserta dua justifikasi.<span class='en-sub'>A marine contractor must choose a material for deep-sea wetsuits and diesel transfer hoses on an oil rig. Evaluate <strong>vulcanised natural rubber</strong> vs <strong>neoprene</strong> with two justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Polikloroetena (PVC) dan terilena ialah dua polimer sintetik penting. Sementara itu, Malaysia ialah pengeluar utama produk getah berasaskan lateks asli.<span class='en-sub' style='margin-left:18px;'>PVC and terylene are two key synthetic polymers, while Malaysia is a major producer of natural latex rubber products.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan dua contoh polimer termoplastik dan dua contoh polimer termoset [PK01: 2m], serta nyatakan perbezaan struktur rantai kedua-duanya [KK01: 2m].<span class='en-sub'>Give two examples each of thermoplastics and thermosets [2m], and contrast their chain structures [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Lukiskan persamaan pempolimeran bagi pembentukan <strong>polikloroetena (PVC)</strong> [2m], dan terangkan pembentukan <strong>terilena</strong> daripada monomernya melalui pempolimeran kondensasi [4m].<span class='en-sub'>Draw polymerisation equation of <strong>PVC</strong> [2m], and explain formation of <strong>terylene</strong> via condensation polymerisation [4m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Seorang pekebun kecil menambah <strong>asid metanoik</strong> ke dalam tong lateks A untuk membuat kepingan getah, dan menambah <strong>larutan ammonia</strong> ke dalam tong lateks B untuk dihantar ke kilang sarung tangan.<br/>(i) Terangkan mekanisme kimia yang berlaku dalam Tong A dan Tong B [6m].<br/>(ii) Terangkan mengapa getah kepingan dari Tong A perlu melalui proses pemvulkanan sebelum dijadikan tayar kenderaan (bandingkan 4 sifat) [4m].<span class='en-sub'>(i) Explain the chemical mechanisms in Tank A (+ methanoic acid) and Tank B (+ ammonia) [6m].<br/>(ii) Explain why rubber from Tank A must be vulcanised before making tyres (compare 4 properties) [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Anda dibekalkan dengan jalur getah asli tidak tervulkan dan jalur getah tervulkan yang sama saiz. Rancang satu eksperimen makmal untuk membandingkan <strong>kekenyalan</strong> kedua-dua jenis getah tersebut.<span class='en-sub' style='margin-left:18px;'>Given strips of unvulcanised and vulcanised rubber of identical dimensions, plan a lab experiment to compare their <strong>elasticity</strong>.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis eksperimen [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senarai bahan serta radas eksperimen [1m].<span class='en-sub'>State all three variables [3m] and list materials &amp; apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah [6m] beserta jadual penjadualan data lengkap [2m].<span class='en-sub'>Describe the step-by-step procedure [6m] and complete data table [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Nyatakan keputusan jangkaan bagi L₁ dan L₂ [2m], terangkan sebab molekulnya [2m], dan nyatakan satu langkah berjaga-jaga [1m].<span class='en-sub'>State expected L₁ and L₂ results [2m], explain molecularly [2m], and state one precaution [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Polimer sintetik seperti polipropena, nilon 6,6 dan bakelit memacu pembangunan industri moden, namun pelupusan sisa plastik menimbulkan cabaran kelestarian global.<span class='en-sub' style='margin-left:18px;'>Synthetic polymers such as polypropene, nylon 6,6 and bakelite drive modern industry, yet plastic waste disposal poses global sustainability challenges.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud pempolimeran dan maksud monomer [PK01: 2m], serta nyatakan dua perbezaan antara polimer semula jadi dengan polimer sintetik [KK01: 2m].<span class='en-sub'>State the meanings of polymerisation and monomer [2m], and state two differences between natural and synthetic polymers [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Lukiskan persamaan pempolimeran bagi pembentukan <strong>polipropena</strong> daripada propena [2m], dan terangkan pembentukan <strong>nilon 6,6</strong> melalui pempolimeran kondensasi di makmal [4m].<span class='en-sub'>Draw the polymerisation equation for forming <strong>polypropene</strong> from propene [2m], and explain the formation of <strong>nylon 6,6</strong> via condensation polymerisation in the lab [4m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Tiga jenis polimer dikaji: <strong>Polimer X (Polietena)</strong>, <strong>Polimer Y (Bakelit)</strong> dan <strong>Polimer Z (Asid polilaktik, PLA)</strong>.<br/>(i) Kelaskan Polimer X dan Polimer Y kepada termoplastik atau termoset, lalu terangkan perbezaan sifat apabila dipanaskan dan kebolehan dikitar semula berdasarkan struktur molekul masing-masing [6m].<br/>(ii) Bandingkan impak alam sekitar antara Polimer X dengan Polimer Z, dan cadangkan dua langkah berkesan mengurangkan pencemaran sisa plastik di Malaysia [4m].<span class='en-sub'>Three polymers are studied: <strong>X (Polyethene)</strong>, <strong>Y (Bakelite)</strong>, <strong>Z (Polylactic acid, PLA)</strong>.<br/>(i) Classify X and Y as thermoplastic or thermoset, and explain their thermal behaviour and recyclability based on molecular structure [6m].<br/>(ii) Compare the environmental impact of X vs Z, and suggest two effective steps to reduce plastic pollution in Malaysia [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Penoreh getah menggunakan asid untuk menggumpalkan lateks dan larutan ammonia untuk mengekalkan lateks dalam keadaan cecair. Anda dibekalkan dengan lateks segar, asid etanoik 1.0 mol dm⁻³ dan larutan ammonia 1.0 mol dm⁻³. Rancang satu eksperimen makmal untuk mengkaji kesan asid dan alkali terhadap <strong>penggumpalan lateks</strong>.<span class='en-sub' style='margin-left:18px;'>Rubber tappers use acid to coagulate latex and ammonia solution to keep it liquid. Given fresh latex, 1.0 mol dm⁻³ ethanoic acid and 1.0 mol dm⁻³ ammonia solution, plan a lab experiment to investigate the effect of acid and alkali on <strong>latex coagulation</strong>.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis eksperimen [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis of the experiment [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senarai bahan serta radas eksperimen [1m].<span class='en-sub'>State all three variables [3m] and list the materials and apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah termasuk bikar kawalan [6m] beserta jadual penjadualan pemerhatian lengkap [2m].<span class='en-sub'>Describe the step-by-step experimental procedure including a control beaker [6m] and construct a complete observation table [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Nyatakan pemerhatian jangkaan bagi Bikar A, B dan C [2m], terangkan mekanisme kimia dalam Bikar A dan Bikar B [2m], dan nyatakan satu langkah berjaga-jaga [1m].<span class='en-sub'>State expected observations for Beakers A, B and C [2m], explain the chemical mechanisms in A and B [2m], and state one precaution [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Industri getah Malaysia merangkumi penghasilan getah asli tervulkan berteknologi tinggi serta penggunaan getah sintetik bagi sektor automotif, kimia dan perubatan.<span class='en-sub' style='margin-left:18px;'>Malaysia&#x27;s rubber industry encompasses high-tech vulcanised natural rubber production and synthetic rubbers across automotive, chemical and medical sectors.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan nama biasa dan nama IUPAC bagi monomer getah asli [PK01: 2m], serta nyatakan dua kelemahan getah asli tidak tervulkan yang mengehadkan kegunaannya [KK01: 2m].<span class='en-sub'>State the common name and IUPAC name of natural rubber&#x27;s monomer [2m], and state two limitations of unvulcanised natural rubber [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Huraikan dua kaedah pemvulkanan getah iaitu pemvulkanan konvensional dengan sulfur dan satu kaedah pemvulkanan alternatif tanpa sulfur [4m], serta nyatakan dua kelebihan pemvulkanan tanpa sulfur [2m].<span class='en-sub'>Describe two vulcanisation methods — conventional sulphur vulcanisation and one sulphur-free alternative [4m] — and state two advantages of sulphur-free vulcanisation [2m].</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Sebuah kilang menghasilkan tiga produk: <strong>Produk 1 (Tayar kereta penumpang)</strong>, <strong>Produk 2 (Sarung tangan makmal pengendalian minyak &amp; pelarut organik)</strong> dan <strong>Produk 3 (Implan perubatan &amp; acuan ketuhar)</strong>.<br/>(i) Cadangkan jenis getah sintetik paling sesuai bagi setiap produk dan wajarkan setiap pilihan berdasarkan sifat fizikal serta kimianya [6m].<br/>(ii) Huraikan dua masalah alam sekitar akibat pembuangan tayar getah sintetik terpakai dan cadangkan dua langkah lestari untuk mengatasinya [4m].<span class='en-sub'>A factory makes 3 products: <strong>Product 1 (Car tyres)</strong>, <strong>Product 2 (Oil/solvent-resistant lab gloves)</strong>, <strong>Product 3 (Medical implants &amp; oven moulds)</strong>.<br/>(i) Suggest the most suitable synthetic rubber for each product and justify based on physical and chemical properties [6m].<br/>(ii) Describe two environmental problems from discarded synthetic tyres and propose two sustainable solutions [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Getah sintetik direka untuk mengatasi kelemahan getah asli terhadap minyak dan pelarut organik. Anda dibekalkan dengan kepingan getah asli tidak tervulkan, kepingan getah sintetik (getah nitril) yang sama jisim dan saiz, serta pelarut organik heksana. Rancang satu eksperimen makmal untuk membandingkan <strong>ketahanan getah asli dan getah nitril terhadap pelarut organik</strong>, kemudian nilaikan pilihan getah bagi aplikasi automotif dan perubatan.<span class='en-sub' style='margin-left:18px;'>Synthetic rubbers overcome natural rubber&#x27;s vulnerability to oils and organic solvents. Given equal-sized strips of unvulcanised natural rubber and nitrile synthetic rubber plus hexane, plan a lab experiment to compare their <strong>resistance to organic solvents</strong>, then evaluate rubber choices for automotive and medical uses.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis eksperimen [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis of the experiment [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senarai bahan serta radas eksperimen [1m].<span class='en-sub'>State all three variables [3m] and list the materials and apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah [4m] beserta jadual penjadualan data lengkap [1m].<span class='en-sub'>Describe the step-by-step experimental procedure [4m] and a complete data table [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Nyatakan keputusan jangkaan eksperimen [2m], terangkan perbezaan ketahanan kimia kedua-duanya [2m], dan nyatakan satu langkah berjaga-jaga keselamatan [1m].<span class='en-sub'>State the expected results [2m], explain the difference in chemical resistance [2m], and state one safety precaution [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(e)</strong> Sebuah hospital ingin menggantikan sarung tangan getah asli kepada sarung tangan bebas alahan, manakala sebuah syarikat automotif memilih bahan bagi bunga tayar kereta. Nilaikan pilihan getah terbaik bagi kedua-dua aplikasi tersebut berserta justifikasi kimia.<span class='en-sub'>A hospital seeks allergy-free examination gloves while an automaker selects car tyre tread material. Evaluate the best rubber choice for both applications with chemical justifications.</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>

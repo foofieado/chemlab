@@ -540,16 +540,16 @@
   const mountSolubilityTemp3DSim = (el) => mountGeneric3DSim(el, "KIMIA_SOLUBILITY_TEMP_3D", "mountSolubilityTempLab3D", "Kesan Suhu terhadap Keterlarutan Garam§§Effect of Temperature on Salt Solubility");
   const mountPeriod3Oxides3DSim = (el) => mountGeneric3DSim(el, "KIMIA_PERIOD3_OXIDES_3D", "mountPeriod3OxidesLab3D", "Sifat Kimia Oksida Kala 3§§Chemical Properties of Period 3 Oxides");
   const mountAcidAlkaliWater3DSim = (el) => mountGeneric3DSim(el, "KIMIA_ACID_ALKALI_WATER_3D", "mountAcidAlkaliWaterLab3D", "Peranan Air dalam Sifat Asid & Alkali§§Role of Water in Acid & Alkali Properties");
-  const mountPhConcentration3DSim = (el) => mountGeneric3DSim(el, "KIMIA_PH_CONC_3D", "mountPhConcentrationLab3D", "Hubungan Nilai pH dengan Kepekatan Ion H+ & OH-§§Relationship Between pH Value and H+ & OH- Ion Concentration");
+  const mountPhConcentration3DSim = (el) => mountGeneric3DSim(el, "KIMIA_PH_CONC_3D", "mountPhConcentrationLab3D", "Hubungan Nilai pH dengan Kepekatan Ion H⁺ & OH⁻§§Relationship Between pH Value and H⁺ & OH⁻ Ion Concentration");
   const mountAcidChem3DSim = (el) => mountGeneric3DSim(el, "KIMIA_ACID_CHEM_3D", "mountAcidChemLab3D", "Sifat Kimia Asid (Aktiviti 6.4)§§Chemical Properties of Acids (Activity 6.4)");
   const mountAlkaliChem3DSim = (el) => mountGeneric3DSim(el, "KIMIA_ALKALI_CHEM_3D", "mountAlkaliChemLab3D", "Sifat Kimia Alkali (Aktiviti 6.5)§§Chemical Properties of Alkalis (Activity 6.5)");
   const mountStdSolution3DSim = (el) => mountGeneric3DSim(el, "KIMIA_STD_SOLUTION_3D", "mountStdSolutionLab3D", "Penyediaan Larutan Piawai (Aktiviti 6.7 & 6.8)§§Preparation of Standard Solution (Activity 6.7 & 6.8)");
   const mountSaltSolubility3DSim = (el) => mountGeneric3DSim(el, "KIMIA_SALT_SOLUBILITY_3D", "mountSaltSolubilityLab3D", "Keterlarutan Garam dalam Air (Eksp 6.5)§§Solubility of Salts in Water (Exp 6.5)");
   const mountInsolubleSalt3DSim = (el) => mountGeneric3DSim(el, "KIMIA_INSOLUBLE_SALT_3D", "mountInsolubleSaltLab3D", "Penyediaan Garam Tak Terlarutkan (Akt 6.24)§§Preparation of Insoluble Salt (Act 6.24)");
-  const mountContinuousVar3DSim = (el) => mountGeneric3DSim(el, "KIMIA_CONT_VAR_3D", "mountContinuousVarLab3D", "Kaedah Perubahan Berterusan PbI2 (Eksp 6.6)§§Continuous Variation Method PbI2 (Exp 6.6)");
+  const mountContinuousVar3DSim = (el) => mountGeneric3DSim(el, "KIMIA_CONT_VAR_3D", "mountContinuousVarLab3D", "Kaedah Perubahan Berterusan PbI₂ (Eksp 6.6)§§Continuous Variation Method PbI₂ (Exp 6.6)");
   const mountAlloyHardness3DSim = (el) => mountGeneric3DSim(el, "KIMIA_ALLOY_HARDNESS_3D", "mountAlloyHardnessLab3D", "Kekerasan Aloi vs Logam Tulen (Eksp 8.1)§§Hardness of Alloy vs Pure Metal (Exp 8.1)");
   const mountUTubeRedox3DSim = (el) => mountGeneric3DSim(el, "KIMIA_UTUBE_REDOX_3D", "mountUTubeRedoxLab3D", "Pemindahan Elektron pada Suatu Jarak (Tiub-U)§§Transfer of Electrons at a Distance (U-Tube)");
-  const mountIronIon3DSim = (el) => mountGeneric3DSim(el, "KIMIA_IRON_ION_3D", "mountIronIonConversionLab3D", "Pertukaran Ion Fe2+ <-> Fe3+ (Akt 1B)§§Conversion of Fe2+ <-> Fe3+ Ions (Act 1B)");
+  const mountIronIon3DSim = (el) => mountGeneric3DSim(el, "KIMIA_IRON_ION_3D", "mountIronIonConversionLab3D", "Pertukaran Ion Fe²⁺ ↔ Fe³⁺ (Akt 1B)§§Conversion of Fe²⁺ ↔ Fe³⁺ Ions (Act 1B)");
   const mountMetalCorrosion3DSim = (el) => mountGeneric3DSim(el, "KIMIA_METAL_CORROSION_3D", "mountMetalCorrosionLab3D", "Kakisan Logam Kuprum & Besi (Eksp 1D)§§Corrosion of Copper & Iron Metals (Exp 1D)");
   const mountPetroleumDistill3DSim = (el) => mountGeneric3DSim(el, "KIMIA_PETROLEUM_DISTILL_3D", "mountPetroleumDistillLab3D", "Penyulingan Berperingkat Petroleum (Akt 2A)§§Fractional Distillation of Petroleum (Act 2A)");
   const mountExoEndo3DSim = (el) => mountGeneric3DSim(el, "KIMIA_EXO_ENDO_3D", "mountExoEndoLab3D", "Tindak Balas Eksotermik & Endotermik (Akt 3A)§§Exothermic & Endothermic Reactions (Act 3A)");
@@ -1277,7 +1277,8 @@
       const subC = a / d, subA = c / d;
       const polyC = cSym.length > 2 && subC > 1 ? `(${cSym})${subC}` : `${cSym}${subC > 1 ? subC : ""}`;
       const polyA = aSym.length > 1 && /[0-9H]/.test(aSym) && subA > 1 ? `(${aSym})${subA}` : `${aSym}${subA > 1 ? subA : ""}`;
-      el.querySelector("#crossOut").innerHTML = `Formula Sebatian Ion <em class="bi-en-inline">Ionic Compound Formula</em>: <strong>${escapeRaw(polyC + polyA)}</strong>`;
+      const formulaUnicode = (polyC + polyA).replace(/[0-9]/g, (ch) => "₀₁₂₃₄₅₆₇₈₉"[+ch]);
+      el.querySelector("#crossOut").innerHTML = `Formula Sebatian Ion <em class="bi-en-inline">Ionic Compound Formula</em>: <strong>${escapeRaw(formulaUnicode)}</strong>`;
     }
     ["#molSub", "#molType", "#molVal"].forEach((s) => el.querySelector(s).addEventListener("input", calcMol));
     ["#catSel", "#aniSel"].forEach((s) => el.querySelector(s).addEventListener("change", calcCross));
@@ -1457,6 +1458,7 @@
         };
       }
       if (item.z === 1) return { hasIon: true, formula: "H⁺", cfgText: "0", shells: [], charge: "+", note: "Atom H menderma 1 e⁻ membentuk ion H⁺.§§H atom donates 1 e⁻ to form H⁺ ion." };
+      if (item.z === 5) return { hasIon: false, formula: "Ikatan Kovalen§§Covalent Bond", cfgText: item.cfg.join("."), shells: item.cfg, charge: "", note: "Boron ialah metaloid (3 e⁻ valens) yang lazim berkongsi elektron membentuk ikatan kovalen, bukan ion B³⁺.§§Boron is a metalloid (3 valence e⁻) that typically shares electrons to form covalent bonds rather than B³⁺ ions." };
       if (item.grp === 1 || item.grp === 2 || item.grp === 13) {
         const ionShells = item.cfg.slice(0, -1);
         const chg = val === 1 ? "+" : `${val}+`;
@@ -1469,8 +1471,25 @@
         return { hasIon: true, formula: `${item.sym}${chg}`, cfgText: ionShells.join("."), shells: ionShells, charge: chg, note: `Atom ${item.sym} menerima ${gain} e⁻ mencapai oktet (${ionShells.join(".")}).§§${item.sym} atom accepts ${gain} e⁻ to achieve octet (${ionShells.join(".")}).` };
       }
       if (item.grp === 14) return { hasIon: false, formula: "Ikatan Kovalen§§Covalent Bond", cfgText: item.cfg.join("."), shells: item.cfg, charge: "", note: "4 e⁻ valens — berkongsi elektron membentuk ikatan kovalen.§§4 valence e⁻ — shares electrons to form covalent bonds." };
+      if (item.z === 21) {
+        return { hasIon: true, formula: "Sc³⁺", cfgText: "2.8.8", shells: [2, 8, 8], charge: "3+", note: `Skandium menderma 3 e⁻ membentuk ion tidak berwarna Sc³⁺ (lazim: ${biPlain(item.ion)}).§§Scandium donates 3 e⁻ to form colourless Sc³⁺ ion (common: ${biPlain(item.ion)}).` };
+      }
       const transShells = [...item.cfg.slice(0, -1)];
-      return { hasIon: true, formula: `${item.sym}²⁺`, cfgText: transShells.join("."), shells: transShells, charge: "2+", note: `Unsur peralihan membentuk ion berwarna (lazim: ${biPlain(item.ion)}).§§Transition element forms coloured ions (common: ${biPlain(item.ion)}).` };
+      const outerVal = item.cfg[item.cfg.length - 1] || 2;
+      if (outerVal === 1 && transShells.length > 0) {
+        transShells[transShells.length - 1] = Math.max(0, transShells[transShells.length - 1] - 1);
+      }
+      const isColourlessTrans = item.z === 30;
+      return {
+        hasIon: true,
+        formula: `${item.sym}²⁺`,
+        cfgText: transShells.join("."),
+        shells: transShells,
+        charge: "2+",
+        note: isColourlessTrans
+          ? `Zink menderma 2 e⁻ membentuk ion tidak berwarna Zn²⁺ (${transShells.join(".")}).§§Zinc donates 2 e⁻ to form colourless Zn²⁺ ion (${transShells.join(".")}).`
+          : `Unsur peralihan membentuk ion berwarna (lazim: ${biPlain(item.ion)}; susunan ${item.sym}²⁺: ${transShells.join(".")}).§§Transition element forms coloured ions (common: ${biPlain(item.ion)}; ${item.sym}²⁺ arrangement: ${transShells.join(".")}).`
+      };
     }
 
     function render() {
@@ -1656,6 +1675,18 @@
 
     function renderCovalentSvg(spA, spB, info) {
       const { shape, order, formula } = info;
+      if (shape === "poly") {
+        return `
+          <svg viewBox="0 0 560 214" style="width:100%;max-width:560px;height:auto;display:block;margin:0 auto;background:#020617;border-radius:12px;border:1px solid #334155;">
+            <text x="280" y="34" text-anchor="middle" fill="#94a3b8" font-size="9.2" font-weight="700">Sebatian Kovalen Berbilang Pusat / Multi-Centre Covalent Compound</text>
+            <rect x="90" y="56" width="380" height="94" rx="12" fill="rgba(56,189,248,0.1)" stroke="#38bdf8" stroke-width="1.6"/>
+            <text x="280" y="96" text-anchor="middle" fill="#c8ff2e" font-size="24" font-weight="800">${escapeRaw(formula)}</text>
+            <text x="280" y="124" text-anchor="middle" fill="#cbd5e1" font-size="9.5">Struktur kovalen kompleks (di luar model rajah 1-pusat asas SPM)</text>
+            <text x="280" y="139" text-anchor="middle" fill="#94a3b8" font-size="8.6" font-style="italic">Complex covalent structure (beyond single-centre SPM Lewis shell model)</text>
+            <text x="280" y="190" text-anchor="middle" fill="#7dd3fc" font-size="8.8" font-weight="700">Cuba pasangan KSSM utama: H₂, O₂, N₂, Cl₂, HCl, H₂O, NH₃, CH₄, CO₂, CCl₄</text>
+          </svg>
+        `;
+      }
       let body = "";
       if (shape === "diatomic") {
         const cx1 = 228, cx2 = 332, cy = 108, r = 64;
@@ -1733,9 +1764,11 @@
           body += `<text x="${cx}" y="${cy - rc - 11}" text-anchor="middle" fill="#fbbf24" font-size="8" font-weight="700">Pasangan e⁻ bebas / Lone pair</text>`;
         }
       }
+      const bondCount = shape === "ab4" ? 4 : shape === "ab3" ? 3 : shape === "ab2" ? 2 : 1;
+      const totalPairs = bondCount * order;
       return `
         <svg viewBox="0 0 560 214" style="width:100%;max-width:560px;height:auto;display:block;margin:0 auto;background:#020617;border-radius:12px;border:1px solid #334155;">
-          <text x="280" y="20" text-anchor="middle" fill="#94a3b8" font-size="8.8" font-weight="700">Ikatan Kovalen / Covalent Bond: ${escapeRaw(formula)} (${order} pasang e⁻ / shared pair${order > 1 ? "s" : ""})</text>
+          <text x="280" y="20" text-anchor="middle" fill="#94a3b8" font-size="8.8" font-weight="700">Ikatan Kovalen / Covalent Bond: ${escapeRaw(formula)} (${totalPairs} pasang e⁻ dikongsi / shared pair${totalPairs > 1 ? "s" : ""})</text>
           ${body}
           <text x="280" y="201" text-anchor="middle" fill="#c8ff2e" font-size="8.8" font-weight="700">Molekul neutral / Neutral molecule ${escapeRaw(formula)} — duplet / oktet stabil</text>
         </svg>
@@ -2001,7 +2034,9 @@
           name: `Sebatian Kovalen (${cSp.name} & ${oSp.name})`,
           nameEn: `Covalent Compound (${cSp.nameEn} & ${oSp.nameEn})`,
           order: Math.min(3, ord),
-          shape: nC === 1 && nO === 1 ? "diatomic" : nC === 1 && nO === 2 ? "ab2" : nC === 1 && nO === 3 ? "ab3" : nC === 1 && nO === 4 ? "ab4" : "diatomic",
+          shape: nC === 1 && nO === 1 ? "diatomic" : nC === 1 && nO === 2 ? "ab2" : nC === 1 && nO === 3 ? "ab3" : nC === 1 && nO === 4 ? "ab4" : "poly",
+          nC,
+          nO,
           center: cSp.id,
           outer: oSp.id
         };
@@ -2023,6 +2058,17 @@
           `Dua atom ${A.sym} masing-masing menyumbangkan ${info.order} elektron untuk berkongsi ${info.order} pasang elektron.§§Two ${A.sym} atoms each contribute ${info.order} electron${info.order > 1 ? "s" : ""} to share ${info.order} pair${info.order > 1 ? "s" : ""} of electrons.`,
           `Perkongsian ${info.order} pasang elektron ini membentuk satu ${bondLabel.toLowerCase()} dalam molekul dwiatom ${info.formula}.§§Sharing ${info.order} electron pair${info.order > 1 ? "s" : ""} forms a ${bondLabelEn.toLowerCase()} in the diatomic molecule ${info.formula}.`,
           `Setiap atom ${A.sym} kini mencapai susunan elektron ${A.stab} yang stabil.§§Each ${A.sym} atom now achieves a stable ${A.stabEn} electron arrangement.`
+        ];
+      } else if (info.shape === "poly") {
+        const cSp = info.center ? byId(info.center) : A;
+        const oSp = info.outer ? byId(info.outer) : B;
+        const nCenter = info.nC || 2;
+        const nOuter = info.nO || 3;
+        eqText = `${nCenter}${cSp.sym} (${cSp.cfg.join(".")}) + ${nOuter}${oSp.sym} (${oSp.cfg.join(".")}) → ${info.formula}`;
+        steps = [
+          `Atom bukan logam ${cSp.name.toLowerCase()} (${cSp.sym}) memerlukan ${cSp.need} elektron dan atom ${oSp.name.toLowerCase()} (${oSp.sym}) memerlukan ${oSp.need} elektron untuk mencapai susunan stabil.§§Non-metal ${cSp.nameEn.toLowerCase()} atom (${cSp.sym}) needs ${cSp.need} e⁻ and ${oSp.nameEn.toLowerCase()} atom (${oSp.sym}) needs ${oSp.need} e⁻ to achieve a stable arrangement.`,
+          `Nisbah gabungan teringkas ialah ${nCenter} atom ${cSp.sym} dengan ${nOuter} atom ${oSp.sym} membentuk formula ${info.formula} melalui perkongsian elektron (struktur kovalen berbilang pusat / rangkaian).§§The simplest combining ratio is ${nCenter} ${cSp.sym} atoms to ${nOuter} ${oSp.sym} atoms forming ${info.formula} via electron sharing (multi-centre/network covalent structure).`,
+          `Struktur terperinci ${info.formula} melibatkan lebih daripada satu atom pusat dan berada di luar model rajah 1-pusat asas silibus KSSM SPM.§§The detailed structure of ${info.formula} involves multiple central atoms beyond the basic single-centre KSSM SPM diagram model.`
         ];
       } else {
         const cSp = info.center ? byId(info.center) : A;
@@ -3008,7 +3054,7 @@
                 </div>
               </div>
               <label style="display:flex;justify-content:space-between;align-items:center;font-size:0.82rem;font-weight:700;cursor:pointer;padding:0.35rem 0.5rem;background:#0f172a;border-radius:9px;border:1px solid #334155;">
-                <span>⚡ Tambah Mangkin <em class="bi-en-inline">Add Catalyst</em> (cth/e.g.: CuSO₄ / MnO₂)</span>
+                <span>⚡ Simulasi Kesan Mangkin pada Eₐ <em class="bi-en-inline">Simulate Catalyst Effect on Eₐ</em> <small style="opacity:0.75;">(ilustrasi umum cth. MnO₂ bagi H₂O₂ / CuSO₄ bagi Zn+asid)</small></span>
                 <input id="cCat" type="checkbox" style="width:18px;height:18px;" />
               </label>
               <div style="padding-top:0.35rem;border-top:1px dashed #334155;">
@@ -3371,7 +3417,7 @@
         points.push(`<strong>Kepekatan Rendah (${conc.toFixed(1)} mol dm⁻³):</strong> Bilangan ion H⁺ per unit isi padu berkurang → kadar lebih rendah dan Vₘₐₖₛ = ${vMax.toFixed(0)} cm³.<span class="bi-en"><strong>Low Concentration (${conc.toFixed(1)} mol dm⁻³):</strong> Number of H⁺ ions per unit volume decreases → lower rate and Vₘₐₓ = ${vMax.toFixed(0)} cm³.</span>`);
       }
       if (temp > 30) {
-        points.push(`<strong>Suhu Lebih Tinggi (${temp} °C):</strong> Tenaga kinetik zarah bertambah, zarah bergerak lebih pantas dan lebih banyak zarah mencapai tenaga pengaktifan (Eₐ) → frekuensi perlanggaran berkesan bertambah (Vₘₐₖₛ kekal sama).<span class="bi-en"><strong>Higher Temperature (${temp} °C):</strong> Kinetic energy of particles increases, particles move faster and more particles achieve activation energy (Eₐ) → frequency of effective collisions increases (Vₘₐₖₛ remains unchanged).</span>`);
+        points.push(`<strong>Suhu Lebih Tinggi (${temp} °C):</strong> Tenaga kinetik zarah bertambah, zarah bergerak lebih pantas dan lebih banyak zarah mencapai tenaga pengaktifan (Eₐ) → frekuensi perlanggaran berkesan bertambah (Vₘₐₖₛ kekal sama).<span class="bi-en"><strong>Higher Temperature (${temp} °C):</strong> Kinetic energy of particles increases, particles move faster and more particles achieve activation energy (Eₐ) → frequency of effective collisions increases (Vₘₐₓ remains unchanged).</span>`);
       }
       if (catalyst) {
         points.push("<strong>Kehadiran Mangkin (Eksp 7.4):</strong> Mangkin menyediakan <strong>lintasan alternatif dengan tenaga pengaktifan yang lebih rendah (Eₐ')</strong> → lebih banyak zarah berlanggar mencapai Eₐ' → frekuensi perlanggaran berkesan bertambah tanpa mengubah Vₘₐₖₛ.<span class=\"bi-en\"><strong>Presence of Catalyst (Exp 7.4):</strong> Catalyst provides an <strong>alternative pathway with lower activation energy (Eₐ')</strong> → more colliding particles achieve Eₐ' → frequency of effective collisions increases without changing Vₘₐₓ.</span>");
@@ -3784,7 +3830,10 @@
       if (faster === "SAME") {
         essaySteps.push(`<strong>5. Frekuensi Perlanggaran Berkesan &amp; Kadar Awal:</strong> <strong>Frekuensi perlanggaran berkesan</strong> adalah <strong>sama</strong>, maka <strong>kadar tindak balas awal</strong> (kecerunan awal lengkung graf) bagi Eksperimen I dan Eksperimen II adalah <strong>sama</strong>.<span class="bi-en"><strong>5. Frequency of Effective Collisions &amp; Initial Rate:</strong> The <strong>frequency of effective collisions</strong> is the <strong>same</strong>, so the <strong>initial rate of reaction</strong> (initial gradient of the curve) for Experiment I and Experiment II is the <strong>same</strong>.</span>`);
       } else {
-        essaySteps.push(`<strong>5. Frekuensi Perlanggaran Berkesan &amp; Kadar Awal:</strong> <strong>Frekuensi perlanggaran berkesan</strong> dalam <strong>${hiRateLbl}</strong> adalah <strong>lebih tinggi</strong>, maka <strong>kadar tindak balas awal ${hiRateLbl} adalah lebih tinggi</strong> (lengkung graf <strong>lebih curam</strong> dan tindak balas tamat lebih awal).<span class="bi-en"><strong>5. Frequency of Effective Collisions &amp; Initial Rate:</strong> The <strong>frequency of effective collisions</strong> in <strong>${hiRateLblEn}</strong> is <strong>higher</strong>, so the <strong>initial rate of reaction of ${hiRateLblEn} is higher</strong> (the curve is <strong>steeper</strong> and the reaction finishes earlier).</span>`);
+        const finishesEarlier = hiRateExp.vMax > 0 && loRateExp.vMax > 0 && (hiRateExp.hConc / hiRateExp.vMax) > (loRateExp.hConc / loRateExp.vMax) + 1e-6;
+        const finishBm = finishesEarlier ? " dan tindak balas tamat lebih awal" : "";
+        const finishEn = finishesEarlier ? " and the reaction finishes earlier" : "";
+        essaySteps.push(`<strong>5. Frekuensi Perlanggaran Berkesan &amp; Kadar Awal:</strong> <strong>Frekuensi perlanggaran berkesan</strong> dalam <strong>${hiRateLbl}</strong> adalah <strong>lebih tinggi</strong>, maka <strong>kadar tindak balas awal ${hiRateLbl} adalah lebih tinggi</strong> (lengkung graf <strong>lebih curam</strong>${finishBm}).<span class="bi-en"><strong>5. Frequency of Effective Collisions &amp; Initial Rate:</strong> The <strong>frequency of effective collisions</strong> in <strong>${hiRateLblEn}</strong> is <strong>higher</strong>, so the <strong>initial rate of reaction of ${hiRateLblEn} is higher</strong> (the curve is <strong>steeper</strong>${finishEn}).</span>`);
       }
 
       // Poin 6: Bilangan mol ion H+ (bahan pengehad) & Isi padu maksimum gas H2 (Vmaks)
@@ -4432,7 +4481,13 @@
     function getPhysicalAnalysis(ser, nVal, iso) {
       const hasBranch = (iso.branches || []).length > 0;
       if (ser === "alkana" || ser === "alkena" || ser === "alkuna") {
-        const state = nVal <= 4 ? "Gas pada suhu bilik§§Gas at room temperature" : "Cecair pada suhu bilik§§Liquid at room temperature";
+        const isoNameLow = String(iso.name || "").toLowerCase();
+        let state = nVal <= 4 ? "Gas pada suhu bilik§§Gas at room temperature" : "Cecair pada suhu bilik§§Liquid at room temperature";
+        if (isoNameLow.includes("2,2-dimetilpropana")) {
+          state = "Gas pada suhu bilik (takat didih 9.5 °C; pencabangan sfera melemahkan daya van der Waals)§§Gas at room temperature (b.p. 9.5 °C; spherical branching weakens van der Waals forces)";
+        } else if (isoNameLow.includes("but-2-una")) {
+          state = "Cecair pada suhu bilik (takat didih 27.0 °C)§§Liquid at room temperature (b.p. 27.0 °C)";
+        }
         const typeTxt = ser === "alkana" ? "Hidrokarbon tepu (hanya ikatan tunggal C−C)" : "Hidrokarbon tak tepu (mempunyai ikatan ganda C=C / C≡C)";
         const typeTxtEn = ser === "alkana" ? "Saturated hydrocarbon (only single C−C bonds)" : "Unsaturated hydrocarbon (has double C=C / triple C≡C bonds)";
         return {
@@ -4627,7 +4682,8 @@
         5: [
           { name: "Propil etanoat§§Propyl ethanoate", condensed: "CH₃COOC₃H₇", acidLen: 2, alcLen: 3, aroma: "Bau buah pir masak / Ripe pear smell", reason: "Terbentuk daripada Propan-1-ol (3C → Propil) + Asid etanoik (2C → etanoat) → Propil etanoat.§§Formed from Propan-1-ol (3C → Propyl) + Ethanoic acid (2C → ethanoate) → Propyl ethanoate." },
           { name: "Etil propanoat§§Ethyl propanoate", condensed: "C₂H₅COOC₂H₅", acidLen: 3, alcLen: 2, aroma: "Bau buah nanas / Pineapple smell", reason: "Terbentuk daripada Etanol (2C → Etil) + Asid propanoik (3C → propanoat) → Etil propanoat.§§Formed from Ethanol (2C → Ethyl) + Propanoic acid (3C → propanoate) → Ethyl propanoate." },
-          { name: "Metil butanoat§§Methyl butanoate", condensed: "C₃H₇COOCH₃", acidLen: 4, alcLen: 1, aroma: "Bau epal / nanas / Apple / pineapple smell", reason: "Terbentuk daripada Metanol (1C → Metil) + Asid butanoik (4C → butanoat) → Metil butanoat.§§Formed from Methanol (1C → Methyl) + Butanoic acid (4C → butanoate) → Methyl butanoate." }
+          { name: "Metil butanoat§§Methyl butanoate", condensed: "C₃H₇COOCH₃", acidLen: 4, alcLen: 1, aroma: "Bau epal / nanas / Apple / pineapple smell", reason: "Terbentuk daripada Metanol (1C → Metil) + Asid butanoik (4C → butanoat) → Metil butanoat.§§Formed from Methanol (1C → Methyl) + Butanoic acid (4C → butanoate) → Methyl butanoate." },
+          { name: "Butil metanoat§§Butyl methanoate", condensed: "HCOOC₄H₉", acidLen: 1, alcLen: 4, aroma: "Bau buah plum / raspberi / Plum / raspberry smell", reason: "Terbentuk daripada Butan-1-ol (4C → Butil) + Asid metanoik (1C → metanoat) → Butil metanoat.§§Formed from Butan-1-ol (4C → Butyl) + Methanoic acid (1C → methanoate) → Butyl methanoate." }
         ]
       }
     };
@@ -4974,7 +5030,7 @@
                 <option value="alkena" selected>Alkena / Alkenes (CₙH₂ₙ) — n = 2..6</option>
                 <option value="alkuna">Alkuna / Alkynes (CₙH₂ₙ₋₂) — n = 2..6</option>
                 <option value="alkohol">Alkohol / Alcohols (CₙH₂ₙ₊₁OH) — n = 1..5</option>
-                <option value="asid">Asid Karboksilik / Carboxylic Acids (CₙH₂ₙ₊₁COOH) — n = 1..5</option>
+                <option value="asid">Asid Karboksilik / Carboxylic Acids (CₙH₂ₙ₊₁COOH, n = 0,1,2...) — C = 1..5</option>
                 <option value="ester">Ester / Esters (CₘH₂ₘ₊₁COOCₙH₂ₙ₊₁) — C = 2..5</option>
               </select>
             </div>
@@ -5082,7 +5138,9 @@
       if (n < meta.minN) n = meta.minN;
       if (n > meta.maxN) n = meta.maxN;
       rngN.value = n;
-      el.querySelector("#orgNV").textContent = `n = ${n} (${meta.formula(n)})`;
+      el.querySelector("#orgNV").textContent = (series === "asid" || series === "ester")
+        ? `C = ${n}${series === "asid" ? ` (n = ${n - 1})` : ""} (${meta.formula(n)})`
+        : `n = ${n} (${meta.formula(n)})`;
 
       const list = ISOMER_DB[series][n] || [];
       if (isoIdx >= list.length) isoIdx = 0;
@@ -5172,7 +5230,7 @@
           </div>
           ${
             tab === "air"
-              ? `<div class="grid-4">${Object.keys(partA).map((k) => `<button data-p3a="${k}" class="btn btn-sm ${k === selA ? "btn-lime" : "btn-dark"} p3-a" type="button">${k}</button>`).join("")}</div>
+              ? `<div class="grid-4">${Object.keys(partA).map((k) => `<button data-p3a="${k}" class="btn btn-sm ${k === selA ? "btn-lime" : "btn-dark"} p3-a" type="button">${k.replace(/[0-9]/g, (ch) => "₀₁₂₃₄₅₆₇₈₉"[+ch])}</button>`).join("")}</div>
                  <div class="sim-grid" style="grid-template-columns:0.48fr 1fr;align-items:center;">
                    <div class="sim-subpanel" style="background:#020617;display:flex;justify-content:center;">
                      <svg viewBox="0 0 180 165" style="width:165px;height:150px;">
@@ -5677,7 +5735,8 @@
       }
       if (testId === "lime") {
         if (gasId === "CO2") return { pos: true, visual: "chalky", obs: "Air kapur bertukar KERUH (mendakan putih CaCO₃ terbentuk)! (Ujian pengesahan positif bagi gas CO₂).§§Limewater turns CLOUDY (white CaCO₃ precipitate forms)! (Positive confirmatory test for CO₂ gas)." };
-        return { pos: false, visual: "clearLime", obs: "Air kapur kekal jernih (tiada perubahan).§§Limewater remains clear (no change)." };
+        if (gasId === "SO2") return { pos: false, visual: "chalky", obs: "Air kapur turut bertukar KERUH (mendakan putih CaSO₃ terbentuk) — gunakan ujian pengesahan khusus KMnO₄ berasid untuk membezakan SO₂ daripada CO₂!§§Limewater also turns CLOUDY (white CaSO₃ precipitate forms) — use the acidified KMnO₄ confirmatory test to distinguish SO₂ from CO₂!" };
+        return { pos: false, visual: "clearLime", obs: "Air kapur kekal tidak berwarna (tiada perubahan).§§Limewater remains colourless (no change)." };
       }
       if (testId === "litRed") {
         if (gasId === "NH3") return { pos: true, visual: "litToBlue", obs: "Kertas litmus merah lembap bertukar kepada BIRU! (Gas beralkali — ujian pengesahan positif bagi gas NH₃).§§Moist red litmus paper turns BLUE! (Alkaline gas — positive confirmatory test for NH₃ gas)." };
@@ -6601,7 +6660,7 @@
               <p>${isOpt
                 ? "✅ <strong>Pada 30 °C (Optimum):</strong> Enzim <strong>zimase</strong> dalam yis aktif menguraikan glukosa kepada etanol dan gas CO₂ (air kapur bertukar keruh). Hasil turasan disuling tepat pada <strong>78 °C</strong>."
                 : isDead
-                  ? "❌ <strong>Pada 70 °C (Terlalu Panas):</strong> Tiada gelembung gas dan air kapur kekal jernih. <strong>Sebab:</strong> Suhu melebihi 50 °C <strong>menyahasli (merosakkan struktur) enzim zimase</strong> dalam yis sehingga penapaian berhenti!"
+                  ? "❌ <strong>Pada 70 °C (Terlalu Panas):</strong> Tiada gelembung gas dan air kapur kekal tidak berwarna. <strong>Sebab:</strong> Suhu melebihi 50 °C <strong>menyahasli (merosakkan struktur) enzim zimase</strong> dalam yis sehingga penapaian berhenti!"
                   : "⚠️ <strong>Pada 20 °C (Terlalu Sejuk):</strong> Enzim zimase kurang aktif → kadar penapaian amat perlahan dan sangat sedikit CO₂/etanol dihasilkan."}</p>
               <div class="eq-box">C₆H₁₂O₆(ak) —(zimase dalam yis, 30 °C, anaerobik)→ 2C₂H₅OH(ak) + 2CO₂(g)</div>
               <p style="font-size:0.8rem;color:#cbd5e1;"><strong>Sebab Penting KSSM:</strong> (1) Mesti dalam keadaan <strong>anaerobik (tiada oksigen)</strong> kerana kehadiran oksigen akan mengoksidakan etanol kepada asid etanoik (masam). (2) Penyulingan berperingkat mengasingkan etanol daripada air kerana <strong>perbezaan takat didih</strong> (Etanol = 78 °C, Air = 100 °C). (3) Etanol terbakar dengan nyalaan biru bersih tanpa jelaga kerana peratus karbonnya rendah (52.2%).</p>
@@ -6805,7 +6864,7 @@
       "3c": {
         label: "Akt 3C: Penyesaran",
         items: [
-          { name: "CuSO₄ + Serbuk Mg", t1: 27.0, t2: 43.0, m: 50, n: 0.01, sign: -1, react: "Mg(p) + Cu²⁺(ak)", prod: "Mg²⁺(ak) + Cu(p)", eq: "Mg(p) + Cu²⁺(ak) → Mg²⁺(ak) + Cu(p)", why: "Mg mempunyai nilai E° jauh lebih negatif (−2.38 V) berbanding Cu (+0.34 V). <strong>Semakin jauh jarak kedudukan logam dalam Siri Elektrokimia (semakin besar beza E°), semakin banyak haba penyesaran dibebaskan!</strong> Serbuk Mg berlebihan digunakan supaya semua ion Cu²⁺ disesarkan lengkap." },
+          { name: "CuSO₄ + Serbuk Mg", t1: 27.0, t2: 43.0, m: 50, n: 0.01, sign: -1, react: "Mg(p) + Cu²⁺(ak)", prod: "Mg²⁺(ak) + Cu(p)", eq: "Mg(p) + Cu²⁺(ak) → Mg²⁺(ak) + Cu(p)", why: "Mg mempunyai nilai E° jauh lebih negatif (−2.38 V) berbanding Cu (+0.34 V). <strong>Semakin jauh jarak kedudukan logam dalam Siri Keupayaan Elektrod Piawai (semakin besar beza nilai E°), semakin banyak haba penyesaran dibebaskan!</strong> Serbuk Mg berlebihan digunakan supaya semua ion Cu²⁺ disesarkan lengkap." },
           { name: "CuSO₄ + Serbuk Zn", t1: 27.0, t2: 37.0, m: 50, n: 0.01, sign: -1, react: "Zn(p) + Cu²⁺(ak)", prod: "Zn²⁺(ak) + Cu(p)", eq: "Zn(p) + Cu²⁺(ak) → Zn²⁺(ak) + Cu(p)", why: "Beza nilai E° antara Zn (−0.76 V) dan Cu (+0.34 V) lebih kecil daripada Mg–Cu, maka haba penyesaran Zn (−210 kJ mol⁻¹) kurang negatif berbanding Mg (−336 kJ mol⁻¹). Cawan polistirena digunakan untuk mengurangkan kehilangan haba ke persekitaran." },
           { name: "CuSO₄ + Serbuk Fe", t1: 27.0, t2: 34.2, m: 50, n: 0.01, sign: -1, react: "Fe(p) + Cu²⁺(ak)", prod: "Fe²⁺(ak) + Cu(p)", eq: "Fe(p) + Cu²⁺(ak) → Fe²⁺(ak) + Cu(p)", why: "Ferum (E° = −0.44 V) paling dekat dengan Cu (+0.34 V) antara ketiga-tiga logam ini → kenaikan suhu paling kecil dan nilai ΔH penyesaran (−151.2 kJ mol⁻¹) paling rendah." }
         ]
@@ -6816,8 +6875,8 @@
           { name: "HCl + NaOH (Kuat + Kuat)", t1: 27.0, t2: 33.8, m: 100, n: 0.05, sign: -1, react: "H⁺(ak) + OH⁻(ak)", prod: "H₂O(ce)", eq: "HCl(ak) + NaOH(ak) → NaCl(ak) + H₂O(ce)", why: "<strong>Sebab ΔH tertinggi (~ −57.3 kJ mol⁻¹):</strong> Kedua-dua asid kuat (HCl) dan alkali kuat (NaOH) <strong>mengion LENGKAP</strong> dalam air. Tiada haba diperlukan untuk mengionkan molekul, maka semua haba yang dibebaskan hasil pembentukan 1 mol air (H⁺ + OH⁻ → H₂O) dikesan sepenuhnya." },
           { name: "CH₃COOH + NaOH (Lemah + Kuat)", t1: 26.8, t2: 33.4, m: 100, n: 0.05, sign: -1, react: "CH₃COOH(ak) + NaOH(ak)", prod: "CH₃COONa(ak) + H₂O(ce)", eq: "CH₃COOH(ak) + NaOH(ak) → CH₃COONa(ak) + H₂O(ce)", why: "<strong>Sebab ΔH kurang negatif (~ −55.4 kJ mol⁻¹):</strong> Asid etanoik ialah <strong>asid lemah yang hanya mengion SEPARA</strong> dalam air. Sebahagian tenaga haba yang dibebaskan semasa peneutralan <strong>diserap semula</strong> untuk mengionkan molekul CH₃COOH yang belum mengion secara lengkap!" },
           { name: "HCl + NH₃ (Kuat + Lemah)", t1: 27.0, t2: 33.2, m: 100, n: 0.05, sign: -1, react: "HCl(ak) + NH₃(ak)", prod: "NH₄Cl(ak)", eq: "HCl(ak) + NH₃(ak) → NH₄Cl(ak)", why: "<strong>Sebab ΔH kurang negatif (~ −52.1 kJ mol⁻¹):</strong> Larutan ammonia ialah <strong>alkali lemah yang mengion separa</strong> dalam air. Sebahagian haba peneutralan diserap semula untuk mengionkan molekul NH₃ secara lengkap membentuk ion OH⁻." },
-          { name: "CH₃COOH + NH₃ (Lemah + Lemah)", t1: 27.0, t2: 33.0, m: 100, n: 0.05, sign: -1, react: "CH₃COOH(ak) + NH₃(ak)", prod: "CH₃COONH₄(ak) + H₂O(ce)", eq: "CH₃COOH(ak) + NH₃(ak) → CH₃COONH₄(ak) + H₂O(ce)", why: "<strong>Sebab ΔH paling rendah (~ −50.4 kJ mol⁻¹):</strong> Kedua-dua asid dan alkali adalah <strong>lemah</strong> (mengion separa). Lebih banyak haba peneutralan diserap semula untuk mengionkan kedua-dua molekul CH₃COOH dan NH₃." },
-          { name: "H₂SO₄ + NaOH (Diprotik Kuat)", t1: 27.0, t2: 40.6, m: 100, n: 0.10, sign: -1, react: "2H⁺(ak) + 2OH⁻(ak)", prod: "2H₂O(ce)", eq: "H₂SO₄(ak) + 2NaOH(ak) → Na₂SO₄(ak) + 2H₂O(ce)", why: "<strong>Konsep KBAT Diprotik:</strong> 50 cm³ H₂SO₄ 1.0 M menghasilkan <strong>2× bilangan mol ion H⁺ (0.10 mol)</strong> berbanding HCl 1.0 M (0.05 mol) → 2× mol air terbentuk → kenaikan suhu Δθ berganda (13.6 °C), TETAPI <strong>Haba Peneutralan ΔH per 1 mol air KEKAL −57.1 kJ mol⁻¹</strong>!" }
+          { name: "CH₃COOH + NH₃ (Lemah + Lemah)", t1: 27.0, t2: 33.0, m: 100, n: 0.05, sign: -1, react: "CH₃COOH(ak) + NH₃(ak)", prod: "CH₃COONH₄(ak)", eq: "CH₃COOH(ak) + NH₃(ak) → CH₃COONH₄(ak)", why: "<strong>Sebab ΔH paling rendah (~ −50.4 kJ mol⁻¹):</strong> Kedua-dua asid dan alkali adalah <strong>lemah</strong> (mengion separa). Lebih banyak haba peneutralan diserap semula untuk mengionkan kedua-dua molekul CH₃COOH dan NH₃." },
+          { name: "H₂SO₄ + NaOH (Diprotik Kuat)", t1: 27.0, t2: 40.6, m: 100, n: 0.10, sign: -1, react: "2H⁺(ak) + 2OH⁻(ak)", prod: "2H₂O(ce)", eq: "H₂SO₄(ak) + 2NaOH(ak) → Na₂SO₄(ak) + 2H₂O(ce)", why: "<strong>Konsep KBAT Diprotik:</strong> 50 cm³ H₂SO₄ 1.0 M + 50 cm³ NaOH 2.0 M menghasilkan <strong>2× bilangan mol ion H⁺ &amp; OH⁻ (0.10 mol)</strong> berbanding 50 cm³ HCl 1.0 M + 50 cm³ NaOH 1.0 M (0.05 mol) → 2× mol air terbentuk → kenaikan suhu Δθ berganda (13.6 °C), TETAPI <strong>Haba Peneutralan ΔH per 1 mol air KEKAL −57.1 kJ mol⁻¹</strong>!" }
         ]
       },
       e3b: {
@@ -7357,7 +7416,7 @@
     const NANO_TOPICS = [
       { name: "Grafena (Nanobahan Karbon)", desc: "Satu lapisan tunggal atom karbon tersusun dalam kekisi heksagon (ketebalan 1 atom).", why: "<strong>Sebab Sifat Luar Biasa:</strong> Ikatan kovalen C−C yang sangat kuat + elektron ternyahsetempat menjadikannya <strong>sangat kuat (lebih kuat daripada keluli), ringan, lut sinar dan pengkonduksi haba/elektrik terbaik</strong> (aplikasi: skrin sentuh fleksibel, bateri cas pantas, sensor)." },
       { name: "Nanopartikel TiO₂ & ZnO (Krim Pelindung Suria)", desc: "Zarah titanium dioksida (TiO₂) & zink oksida (ZnO) bersaiz nano (1–100 nm).", why: "<strong>Sebab Dipilih:</strong> Pada saiz nano, zarah menyerap dan memantulkan sinaran UV berbahaya dengan lebih cekap (nisbah luas permukaan kepada isi padu sangat besar) sambil kelihatan <strong>lut sinar pada kulit</strong> (tidak meninggalkan kesan putih tebal seperti krim biasa)." },
-      { name: "Teknologi Hijau: Elektrokoagulasi Air Sisa", desc: "Rawatan air sisa industri (cth. sisa kilang minyak sawit / pewarna tekstil) menggunakan elektrod logam (Al / Fe).", why: "<strong>Sebab & Mekanisme (SP 13.5):</strong> Apabila arus elektrik dialirkan, anod logam (Al/Fe) mengion membentuk ion Al³⁺/Fe²⁺ yang bertindak sebagai <strong>penggumpal (koagulan)</strong> meneutralkan zarah pencemar → zarah bergumpal menjadi flok dan mudah diasingkan tanpa menambah bahan kimia berbahaya!" }
+      { name: "Teknologi Hijau: Elektrokoagulasi Air Sisa", desc: "Rawatan air sisa industri (cth. sisa kilang minyak sawit / pewarna tekstil) menggunakan elektrod logam (Al / Fe).", why: "<strong>Sebab & Mekanisme (SP 13.6):</strong> Apabila arus elektrik dialirkan, anod logam (Al/Fe) mengion membentuk ion Al³⁺/Fe²⁺ yang bertindak sebagai <strong>penggumpal (koagulan)</strong> meneutralkan zarah pencemar → zarah bergumpal menjadi flok dan mudah diasingkan tanpa menambah bahan kimia berbahaya!" }
     ];
 
     function renderCleaningSvg(step) {
@@ -7455,7 +7514,7 @@
                 <rect x="34" y="76" width="44" height="58" fill="${shaken && wc.soapScum ? "rgba(226,232,240,0.62)" : "rgba(56,189,248,0.34)"}" clip-path="url(#soapTubeClip1)"/>
                 ${sFoam > 0 ? `<rect x="34" y="${76 - Math.min(46, Math.round(sFoam * 0.82))}" width="44" height="${Math.min(46, Math.round(sFoam * 0.82))}" rx="4" fill="rgba(248,250,252,0.88)" clip-path="url(#soapTubeClip1)"/>` : ""}
                 <path d="M34 22 V114 C34 126 44 134 56 134 C68 134 78 126 78 114 V22" fill="none" stroke="#e2e8f0" stroke-width="2"/>
-                ${shaken && wc.soapScum ? `<circle cx="48" cy="96" r="3" fill="#fff"/><circle cx="62" cy="108" r="3.5" fill="#fff"/><circle cx="54" cy="118" r="3" fill="#fff"/><text x="56" y="106" text-anchor="middle" fill="#be123c" font-size="7.5" font-weight="900">KEKAT!</text>` : ""}
+                ${shaken && wc.soapScum ? `<circle cx="48" cy="96" r="3" fill="#fff"/><circle cx="62" cy="108" r="3.5" fill="#fff"/><circle cx="54" cy="118" r="3" fill="#fff"/><text x="56" y="106" text-anchor="middle" fill="#be123c" font-size="${water === "asid" ? "6.2" : "7.5"}" font-weight="900">${water === "asid" ? "RCOOH(p)" : "KEKAT!"}</text>` : ""}
                 <text x="56" y="150" text-anchor="middle" fill="#fde68a" font-size="9" font-weight="700">Sabun</text>
 
                 <!-- Tabung Uji 2: Detergen -->
@@ -7526,7 +7585,7 @@
             <p style="font-size:0.81rem;color:#cbd5e1;"><strong>💡 Sebab Perubahan Keadaan Fizik (KSSM SP 13.1):</strong> Apabila gas hidrogen (H₂) ditambah pada <strong>180 °C dengan mangkin Nikel (Ni)</strong>, ikatan ganda dua C=C bertukar kepada ikatan tunggal C−C. <strong>Jisim molekul relatif meningkat</strong> dan rantai tersusun lebih rapat → <strong>daya tarikan van der Waals menjadi lebih kuat</strong> → takat lebur meningkat sehingga minyak cecair bertukar menjadi marjerin pepejal!</p>
           </div>
           <div class="sim-subpanel stack-sm" style="font-size:0.84rem;border-left:4px solid #38bdf8;">
-            <strong style="color:#38bdf8;">B. SP 13.5: Aplikasi Nanoteknologi &amp; Teknologi Hijau</strong>
+            <strong style="color:#38bdf8;">B. SP 13.5 &amp; 13.6: Aplikasi Nanoteknologi &amp; Teknologi Hijau</strong>
             <div class="btn-row">
               ${NANO_TOPICS.map((n, i) => `<button data-ni="${i}" class="btn btn-sm ${i === nanoIdx ? "btn-lime" : "btn-dark"} sp-ni" type="button">${n.name.split(" (")[0]}</button>`).join("")}
             </div>

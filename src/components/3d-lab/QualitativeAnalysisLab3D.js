@@ -209,7 +209,7 @@
     SO4: {
       id: "SO4", formula: "SO₄²⁻", name: "Ion Sulfat", nameEn: "Sulphate Ion", salt: "Na₂SO₄(ak)",
       steps: [
-        { btn: "1. Tambah 2 cm³ Asid Hidroklorik (HCl 2.0 M)", btnEn: "1. Add 2 cm³ Hydrochloric Acid (2.0 M HCl)", obs: "Larutan kekal jernih (menyingkirkan gangguan ion CO₃²⁻).", obsEn: "Solution remains clear (eliminates interference from CO₃²⁻ ions).", inf: "Larutan diasidkan dengan HCl 2.0 mol dm⁻³.", infEn: "Solution is acidified with 2.0 mol dm⁻³ HCl." },
+        { btn: "1. Tambah 2 cm³ Asid Hidroklorik (HCl 2.0 M)", btnEn: "1. Add 2 cm³ Hydrochloric Acid (2.0 M HCl)", obs: "Larutan kekal tidak berwarna (menyingkirkan gangguan ion CO₃²⁻).", obsEn: "Solution remains colourless (eliminates interference from CO₃²⁻ ions).", inf: "Larutan diasidkan dengan HCl 2.0 mol dm⁻³.", infEn: "Solution is acidified with 2.0 mol dm⁻³ HCl." },
         { btn: "2. Tambah 2 cm³ Larutan BaCl₂ 1.0 M", btnEn: "2. Add 2 cm³ 1.0 M BaCl₂ Solution", obs: "Mendakan putih tebal BaSO₄ terbentuk!", obsEn: "Thick white precipitate of BaSO₄ is formed!", inf: "Kehadiran ion sulfat, SO₄²⁻ disahkan (Ba²⁺ + SO₄²⁻ → BaSO₄).", infEn: "Presence of sulphate ions, SO₄²⁻ confirmed (Ba²⁺ + SO₄²⁻ → BaSO₄)." }
       ]
     },
