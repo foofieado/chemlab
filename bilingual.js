@@ -186,6 +186,17 @@
     return `<span class="bi-bm">${esc(bm)}</span><span class="bi-en">${esc(en)}</span>`;
   }
 
+  function pairHtml(bmHtml, enHtml, asInline, withSlash) {
+    if (!enHtml) return String(bmHtml ?? "");
+    if (asInline) {
+      const sepHtml = withSlash
+        ? `<span class="bi-sep"> / </span>`
+        : `<span class="bi-sep"> </span>`;
+      return `<span class="bi-bm-inline">${bmHtml}</span>${sepHtml}<em class="bi-en-inline">${enHtml}</em>`;
+    }
+    return `<span class="bi-bm">${bmHtml}</span><span class="bi-en">${enHtml}</span>`;
+  }
+
   function sub(bm, en) {
     if (!en) return esc(bm);
     return `<span class="bi-lbl"><span class="bi-bm">${esc(bm)}</span><em class="bi-en-sub">${esc(en)}</em></span>`;
@@ -260,7 +271,7 @@
     if (!/[A-Za-zÀ-ÿ]/.test(raw)) return;
 
     const enText = (enEl.textContent || "").trim();
-    let match = raw.match(/^([^A-Za-zÀ-ÿ]*)(.+?)(\s*)$/);
+    let match = raw.match(/^([^A-Za-zÀ-ÿ]*)([\s\S]+?)(\s*)$/);
     if (!match) return;
 
     let prefix = match[1];
@@ -353,6 +364,7 @@
     inline,
     html,
     pair,
+    pairHtml,
     sub,
     en,
     enBlock,

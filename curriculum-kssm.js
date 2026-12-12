@@ -306,7 +306,7 @@
           sps: [
             { code: "5.4.1–5.4.2", text: "Menerangkan pembentukan ikatan hidrogen (H dengan N, O, F) dan kesannya terhadap sifat fizik bahan.§§Explain the formation of hydrogen bonds (H with N, O, F) and their effects on physical properties." },
             { code: "5.5.1", text: "Menerangkan dengan contoh pembentukan ikatan datif (ikatan koordinat, cth: NH₄⁺ dan H₃O⁺).§§Explain with examples the formation of dative/coordinate bonds (e.g. NH₄⁺ and H₃O⁺)." },
-            { code: "5.6.1", text: "Menerangkan pembentukan ikatan logam (lautan elektron ternyahsetempat) dan kekonduksian elektrik logam.§§Explain metallic bond formation (sea of delocalised electrons) and electrical conductivity of metals." }
+            { code: "5.6.1–5.6.2", text: "Menerangkan pembentukan ikatan logam (lautan elektron ternyahsetempat) dan kekonduksian elektrik logam.§§Explain metallic bond formation (sea of delocalised electrons) and electrical conductivity of metals." }
           ]
         },
         {
@@ -435,7 +435,7 @@
           title: "Jenis Sebatian Karbon & Siri Homolog§§Types of Carbon Compounds & Homologous Series",
           sps: [
             { code: "10.1.1–10.1.2", text: "Memahami sebatian karbon (organik/tak organik, hidrokarbon tepu/tak tepu) dan penyulingan berperingkat petroleum.§§Understand carbon compounds and fractional distillation of petroleum." },
-            { code: "10.2.1–10.2.4", text: "Menerangkan 6 siri homolog (alkana, alkena, alkuna, alkohol, asid karboksilik, ester): formula am, kumpulan berfungsi, penamaan IUPAC & sifat fizik.§§Explain 6 homologous series: general formula, functional group, IUPAC naming & physical properties." }
+            { code: "10.2.1–10.2.3", text: "Menerangkan 6 siri homolog (alkana, alkena, alkuna, alkohol, asid karboksilik, ester): formula am, kumpulan berfungsi, penamaan IUPAC & sifat fizik.§§Explain 6 homologous series: general formula, functional group, IUPAC naming & physical properties." }
           ]
         },
         {
@@ -504,7 +504,7 @@
           title: "Minyak & Lemak dan Bahan Pencuci (Sabun & Detergen)§§Oils & Fats and Cleaning Agents (Soap & Detergent)",
           sps: [
             { code: "13.1.1–13.1.3", text: "Membandingkan minyak dan lemak (tepu vs tak tepu), penukaran lemak tak tepu kepada tepu (penghidrogenan) dan kegunaannya.§§Compare oils and fats (saturated vs unsaturated), hydrogenation and their uses." },
-            { code: "13.2.1–13.2.4", text: "Menghuraikan saponifikasi penyediaan sabun, tindakan pencucian sabun/detergen serta membandingkan keberkesanan dalam air liat.§§Describe saponification, cleansing action of soap/detergent and compare effectiveness in hard water." }
+            { code: "13.2.1–13.2.3", text: "Menghuraikan saponifikasi penyediaan sabun, tindakan pencucian sabun/detergen serta membandingkan keberkesanan dalam air liat.§§Describe saponification, cleansing action of soap/detergent and compare effectiveness in hard water." }
           ]
         },
         {
@@ -512,7 +512,7 @@
           title: "Bahan Tambah Makanan, Ubat-ubatan & Bahan Kosmetik§§Food Additives, Medicines & Cosmetics",
           sps: [
             { code: "13.3.1–13.3.2", text: "Menghuraikan jenis bahan tambah makanan (pengawet, pengantioksida, perisa, penstabil, pengemulsi, pemekat, pewarna) dan mewajarkan penggunaannya.§§Describe types of food additives and justify their uses." },
-            { code: "13.4.1–13.4.3", text: "Menerangkan ubat tradisional & moden (analgesik, antimikrob, psikotik, antialergi, kortikosteroid) serta bahan asas dan keselamatan kosmetik.§§Explain traditional & modern medicines and basic ingredients/safety of cosmetics." }
+            { code: "13.4.1–13.4.4", text: "Menerangkan ubat tradisional & moden (analgesik, antimikrob, psikotik, antialergi, kortikosteroid) serta bahan asas dan keselamatan kosmetik.§§Explain traditional & modern medicines and basic ingredients/safety of cosmetics." }
           ]
         },
         {
@@ -536,7 +536,7 @@
     "T4-B3": { tab: "bengkel", topic: "Bengkel Formula (Kaedah Silang) & Pengimbang Persamaan Kimia§§Formula Workshop (Cross-Over) & Equation Balancer" },
     "T4-B4": { tab: "asas", topic: "Batu Asas 2 & Kad Imbas Kumpulan 1, 17 & Jadual Berkala§§Pillar 2 & Periodic Table Flashcards" },
     "T4-B5": { tab: "asas", topic: "Batu Asas 2: Ikatan Ion vs Kovalen & Kad Imbas Ion§§Pillar 2: Ionic vs Covalent Bonds & Ion Flashcards" },
-    "T4-B6": { tab: "bengkel", topic: "Bengkel Formula Garam/Ion & Batu Asas 4 (Keterlarutan NAAC)§§Salt/Ion Formula Workshop & Pillar 4 (NAAC Solubility)" },
+    "T4-B6": { tab: "bengkel", topic: "Bengkel Formula Garam/Ion & Batu Asas 5 (Keterlarutan NO ANaK)§§Salt/Ion Formula Workshop & Pillar 5 (NO ANaK Solubility)" },
     "T4-B7": { tab: "misi", topic: "Misi Lulus 15 Soalan (Kadar Tindak Balas & Kata Kunci Skema)§§15-Question Pass Mission (Rate of Reaction & Scheme Keywords)" },
     "T4-B8": { tab: "asas", topic: "Kad Imbas Aloi, Kaca, Seramik & Bahan Komposit§§Alloys, Glass, Ceramics & Composites Flashcards" },
     "T5-B1": { tab: "bengkel", topic: "Batu Asas 5 (OIL RIG / Redoks) & Bengkel Persamaan Ion§§Pillar 5 (OIL RIG / Redox) & Ionic Equation Workshop" },
@@ -636,9 +636,9 @@
     },
     a_t4_08: {
       risk: "sederhana",
-      hazards: "Asid etanoik glasial (CH₃COOH) dan gas ammonia/NaOH pekat bersifat mengakis serta mengeluarkan wap tajam; propanon mudah terbakar.§§Glacial ethanoic acid and concentrated alkali are corrosive with pungent vapours; propanone is flammable.",
-      ppe: "Gogal keselamatan, sarung tangan nitril, kot makmal; jauhkan propanon daripada sebarang sumber api.§§Safety goggles, nitrile gloves, lab coat; keep propanone away from ignition sources.",
-      disposal: "Sisa larutan asid/alkali dalam propanon dikumpul dalam botol sisa pelarut organik berlabel; larutan akueus dicairkan dan dineutralkan (pH 6–8) sebelum dituang ke sinki.§§Collect propanone mixtures in labelled organic waste bottle; dilute and neutralise aqueous solutions (pH 6–8) before draining."
+      hazards: "Pepejal asid oksalik (C₂H₂O₄) berbahaya jika tertelan/merengsa kulit; pelet natrium hidroksida (NaOH) bersifat mengakis kuat dan membebaskan haba (eksotermik) apabila larut dalam air.§§Solid oxalic acid (C₂H₂O₄) is harmful/irritant; solid sodium hydroxide (NaOH) pellets are strongly corrosive and dissolve exothermically in water.",
+      ppe: "Gogal keselamatan, sarung tangan nitril, kot makmal; kendalikan pelet NaOH dan pepejal asid oksalik menggunakan spatula kering (elakkan sentuhan tangan).§§Safety goggles, nitrile gloves, lab coat; handle NaOH pellets and solid oxalic acid with a dry spatula (avoid skin contact).",
+      disposal: "Cairkan dan neutralkan baki larutan asid oksalik dan NaOH (pH 6–8) sebelum dituang ke dalam sinki bersama air mengalir yang banyak.§§Dilute and neutralise leftover oxalic acid and NaOH solutions (pH 6–8) before flushing down the sink with excess running water."
     },
     a_t4_09: {
       risk: "sederhana",
@@ -768,9 +768,9 @@
     },
     a_t5_08: {
       risk: "sederhana",
-      hazards: "Larutan kalium heksasianoferat(III) (K₃Fe(CN)₆) berbahaya jika bercampur asid kuat; larutan agar-agar panas berisiko melecur; paku besi tajam.§§K₃Fe(CN)₆ is hazardous if mixed with strong acids; hot agar solution can scald; iron nails are sharp.",
-      ppe: "Gogal keselamatan, sarung tangan nitril dan kot makmal; jangan campurkan K₃Fe(CN)₆ dengan asid pekat.§§Safety goggles, nitrile gloves and lab coat; never mix K₃Fe(CN)₆ with strong acids.",
-      disposal: "Buang agar-agar yang telah mengeras bersama paku ke dalam bekas sisa pepejal makmal berlabel (JANGAN buang agar-agar ke dalam sinki kerana menyumbat saluran).§§Dispose solidified agar and nails into labelled lab solid waste bin (NEVER pour agar into sink)."
+      hazards: "Campuran panas larutan NaOH 0.5 M + NaCl 0.5 M + KCl 0.05 M bersifat mengakis dan berisiko melecur; hujung dawai kuprum dan dawai besi tajam boleh melukakan jari.§§Hot mixture of 0.5 M NaOH + 0.5 M NaCl + 0.05 M KCl is corrosive and scalding; sharp copper and iron wire ends may cut fingers.",
+      ppe: "Gogal keselamatan, sarung tangan nitril, kot makmal dan pemegang bikar semasa menuang larutan panas.§§Safety goggles, nitrile gloves, lab coat and beaker tongs when pouring hot solution.",
+      disposal: "Keluarkan dawai logam ke tong sisa logam; neutralkan larutan beralkali dan kumpulkan mendakan/sisa ion kuprum (Cu²⁺) ke dalam botol sisa logam berat berlabel KPM.§§Remove metal wires to solid metal waste; neutralise alkaline solution and collect copper ion (Cu²⁺) precipitate/residues in labelled MOE heavy-metal waste."
     },
     a_t5_09: {
       risk: "sederhana",
@@ -792,7 +792,7 @@
     },
     a_t5_12: {
       risk: "sederhana",
-      hazards: "Asid hidroklorik, natrium hidroksida (mengakis) dan ammonium nitrat/klorida (pengoksida/merengsa); cawan polistirena mudah terbalik jika dikacau kasar.§§HCl, NaOH (corrosive) and ammonium nitrate/chloride (oxidiser/irritant); polystyrene cups tip easily.",
+      hazards: "Pepejal natrium hidroksida (NaOH, mengakis/eksotermik), kalsium klorida kontang (CaCl₂, merengsa/eksotermik), ammonium nitrat (NH₄NO₃, pengoksida/merengsa) dan natrium tiosulfat (Na₂S₂O₃); cawan polistirena mudah terbalik jika dikacau kasar.§§Solid NaOH (corrosive/exothermic), anhydrous CaCl₂ (irritant/exothermic), NH₄NO₃ (oxidiser/irritant) and Na₂S₂O₃; polystyrene cups tip easily.",
       ppe: "Gogal keselamatan, sarung tangan nitril dan kot makmal; guna termometer secara cermat (JANGAN ketuk dasar cawan).§§Safety goggles, nitrile gloves and lab coat; stir gently with thermometer.",
       disposal: "Neutralkan campuran berasid/beralkali (pH 6–8) sebelum dituang ke sinki bersama air mengalir; cuci cawan polistirena untuk kegunaan semula.§§Neutralise acidic/alkaline mixtures (pH 6–8) before draining with running water; rinse polystyrene cups for reuse."
     },
@@ -874,7 +874,7 @@
     if (!amali) return null;
     if (AMALI_SAFETY_MAP[amali.id]) return AMALI_SAFETY_MAP[amali.id];
     const hay = `${amali.title || ""} ${amali.bahanRadas || ""} ${amali.prosedur || ""}`.toLowerCase();
-    const isHigh = /pekat|bromin|klorin|plumbum|pb|naftalena|petroleum|alkohol|heksana|nilon|sulfur|s2cl2|kebuk/.test(hay);
+    const isHigh = /pekat|bromin|klorin|plumbum|pb|naftalena|petroleum|alkohol|heksana|nilon|sulfur|s2cl2|s₂cl₂|kebuk/.test(hay);
     return {
       risk: isHigh ? "tinggi" : "sederhana",
       hazards: isHigh
@@ -1304,12 +1304,13 @@
     const kelasLabel = o.kelasLabel || "Semua Kelas";
     const records = Array.isArray(o.records) ? o.records : [];
     const total = records.length;
-    const lowCnt = records.filter((r) => Number(r.skorPeratus ?? r.overallPbdPct ?? 0) <= 39).length;
+    const roundScore = (r) => Math.max(0, Math.min(100, Math.round(Number(r.skorPeratus ?? r.overallPbdPct ?? 0) || 0)));
+    const lowCnt = records.filter((r) => roundScore(r) < 40).length;
     const midCnt = records.filter((r) => {
-      const s = Number(r.skorPeratus ?? r.overallPbdPct ?? 0);
-      return s >= 40 && s <= 69;
+      const s = roundScore(r);
+      return s >= 40 && s < 70;
     }).length;
-    const highCnt = records.filter((r) => Number(r.skorPeratus ?? r.overallPbdPct ?? 0) >= 70).length;
+    const highCnt = records.filter((r) => roundScore(r) >= 70).length;
     const tpCounts = { TP1: 0, TP2: 0, TP3: 0, TP4: 0, TP5: 0, TP6: 0 };
     records.forEach((r) => {
       const s = Number(r.skorPeratus ?? r.overallPbdPct ?? 0);

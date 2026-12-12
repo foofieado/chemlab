@@ -116,7 +116,7 @@
     { num: 2, short: 'Gosok &amp; Rendam <em class="bi-en-inline">Clean &amp; Dip</em>', title: "Langkah 2: Gosok Kepingan Logam dengan Kertas Pasir & Rendam / Step 2: Clean Metal Strips & Immerse", titleHtml: 'Langkah 2: Gosok Kepingan Logam dengan Kertas Pasir &amp; Rendam<span class="bi-en">Step 2: Clean Metal Strips with Sandpaper &amp; Immerse</span>' },
     { num: 3, short: 'Titian Garam <em class="bi-en-inline">Salt Bridge</em>', title: "Langkah 3: Lengkapkan Litar dengan Titian Garam (KNO₃) & Voltmeter / Step 3: Complete Circuit with Salt Bridge & Voltmeter", titleHtml: 'Langkah 3: Lengkapkan Litar dengan Titian Garam (KNO₃) &amp; Voltmeter<span class="bi-en">Step 3: Complete Circuit with Salt Bridge (KNO₃) &amp; Voltmeter</span>' },
     { num: 4, short: 'Perhati Voltan <em class="bi-en-inline">Observe</em>', title: "Langkah 4: Perhati Bacaan Voltmeter, Aliran Elektron & Perubahan Elektrod / Step 4: Observe Voltage & Electrodes", titleHtml: 'Langkah 4: Perhati Bacaan Voltmeter, Aliran Elektron &amp; Perubahan Elektrod<span class="bi-en">Step 4: Observe Voltmeter Reading, Electron Flow &amp; Electrode Changes</span>' },
-    { num: 5, short: 'Siri Elektrokimia <em class="bi-en-inline">Series</em>', title: "Langkah 5: Jadual Perbandingan & Susunan Siri Elektrokimia / Step 5: Comparison Table & Electrochemical Series", titleHtml: 'Langkah 5: Jadual Perbandingan &amp; Susunan Siri Elektrokimia<span class="bi-en">Step 5: Comparison Table &amp; Electrochemical Series</span>' }
+    { num: 5, short: 'Siri Keupayaan E° <em class="bi-en-inline">E° Series</em>', title: "Langkah 5: Jadual Perbandingan & Siri Keupayaan Elektrod Piawai (E°) / Step 5: Comparison Table & Standard Electrode Potential (E°) Series", titleHtml: 'Langkah 5: Jadual Perbandingan &amp; Siri Keupayaan Elektrod Piawai (E°)<span class="bi-en">Step 5: Comparison Table &amp; Standard Electrode Potential (E°) Series</span>' }
   ];
 
   function createMetalStripMesh(symbol, metalHex, oxideHex, isCathode) {
@@ -349,7 +349,7 @@
           </div>
         </div>
 
-        <!-- Langkah 5: Rumusan Siri Elektrokimia, Notasi Sel & Persamaan -->
+        <!-- Langkah 5: Rumusan Siri Keupayaan Elektrod Piawai (E°), Notasi Sel & Persamaan -->
         <div class="sim-subpanel tit3d-summary-card hidden" id="g3SummaryCard"></div>
       </div>
     `;
@@ -899,7 +899,7 @@
       };
       sim.step = 5;
       showAlert(
-        `✅ Bacaan pasangan <strong>${p.symbol} – Cu (+${p.voltage.toFixed(2)} V)</strong> telah direkodkan! Pilih pasangan logam lain di atas untuk melengkapkan semua 4 pasangan dan semak Susunan Siri Elektrokimia di bawah.<span class="bi-en">Reading for pair <strong>${p.symbol} – Cu (+${p.voltage.toFixed(2)} V)</strong> recorded! Choose another metal pair above to complete all 4 pairs and check the Electrochemical Series order below.</span>`,
+        `✅ Bacaan pasangan <strong>${p.symbol} – Cu (+${p.voltage.toFixed(2)} V)</strong> telah direkodkan! Pilih pasangan logam lain di atas untuk melengkapkan semua 4 pasangan dan semak Susunan Siri Keupayaan Elektrod Piawai (E°) di bawah.<span class="bi-en">Reading for pair <strong>${p.symbol} – Cu (+${p.voltage.toFixed(2)} V)</strong> recorded! Choose another metal pair above to complete all 4 pairs and check the Standard Electrode Potential (E°) Series order below.</span>`,
         "success"
       );
       renderUI();
@@ -958,7 +958,7 @@
       summaryCard.innerHTML = `
         <div class="tit3d-sum-head">
           <div>
-            <span class="hero-pill pill-lime">LANGKAH 5 • SUSUNAN SIRI ELEKTROKIMIA &amp; NOTASI SEL KSSM <em class="bi-en-inline">STEP 5 • ELECTROCHEMICAL SERIES &amp; CELL NOTATION</em></span>
+            <span class="hero-pill pill-lime">LANGKAH 5 • SIRI KEUPAYAAN ELEKTROD PIAWAI (E°) &amp; NOTASI SEL KSSM <em class="bi-en-inline">STEP 5 • STANDARD ELECTRODE POTENTIAL (E°) SERIES &amp; CELL NOTATION</em></span>
             <h4 style="margin-top:0.35rem;color:#f8fafc;">Perbandingan Voltan Sel &amp; Kereaktifan Logam (${recordedCount}/4 Pasangan Direkod)<span class="bi-en">Comparison of Cell Voltage &amp; Metal Reactivity (${recordedCount}/4 Pairs Recorded)</span></h4>
           </div>
           <div class="btn-row">
@@ -967,7 +967,7 @@
         </div>
 
         <div class="tit3d-sum-box" style="margin-top:0.7rem;border-color:rgba(56,189,248,0.45);">
-          <strong class="tit3d-sum-kicker" style="color:#38bdf8;">📊 Susunan Siri Elektrokimia (Menurun Keelektropositifan / Nilai E° Semakin Positif)<span class="bi-en">Electrochemical Series Arrangement (Decreasing Electropositivity / E° Value Becomes More Positive)</span></strong>
+          <strong class="tit3d-sum-kicker" style="color:#38bdf8;">📊 Siri Keupayaan Elektrod Piawai (Nilai E° Semakin Positif / Kekuatan Agen Penurunan Menurun)<span class="bi-en">Standard Electrode Potential Series (E° Value Becomes More Positive / Reducing Agent Strength Decreases)</span></strong>
           <div class="g3-series-row">
             <span class="g3-sbadge"><strong>Mg</strong><small>−2.38 V</small></span>
             <span class="g3-arrow">→</span>
@@ -1080,12 +1080,12 @@
         `;
       } else {
         const nxt = METAL_PAIRS.find((x) => !sim.recorded[x.id]);
-        descTxt = 'Bacaan telah direkodkan! Uji kesemua 4 pasangan logam (Mg–Cu, Zn–Cu, Fe–Cu, Pb–Cu) dan semak Susunan Siri Elektrokimia serta notasi sel di bawah.<span class="bi-en">Reading recorded! Test all 4 metal pairs (Mg–Cu, Zn–Cu, Fe–Cu, Pb–Cu) and review the Electrochemical Series order and cell notation below.</span>';
+        descTxt = 'Bacaan telah direkodkan! Uji kesemua 4 pasangan logam (Mg–Cu, Zn–Cu, Fe–Cu, Pb–Cu) dan semak Siri Keupayaan Elektrod Piawai (E°) serta notasi sel di bawah.<span class="bi-en">Reading recorded! Test all 4 metal pairs (Mg–Cu, Zn–Cu, Fe–Cu, Pb–Cu) and review the Standard Electrode Potential (E°) Series and cell notation below.</span>';
         html = `
           <div class="tit3d-substep-ok">🎉 Pasangan ${p.symbol} – Cu (+${p.voltage.toFixed(2)} V) telah direkodkan dalam jadual!<span class="bi-en">Pair ${p.symbol} – Cu (+${p.voltage.toFixed(2)} V) recorded in table!</span></div>
           <div class="btn-row">
             ${nxt ? `<button type="button" id="g3NextPairBtn" class="btn btn-lime">▶ Uji Pasangan Seterusnya: ${nxt.symbol} – Cu <em class="bi-en-inline">Test Next Pair</em></button>` : ""}
-            <button type="button" id="g3ScrollSumBtn" class="btn btn-brand btn-sm">📊 Lihat Siri Elektrokimia &amp; Notasi Sel <em class="bi-en-inline">View Series &amp; Notation</em></button>
+            <button type="button" id="g3ScrollSumBtn" class="btn btn-brand btn-sm">📊 Lihat Siri Keupayaan E° &amp; Notasi Sel <em class="bi-en-inline">View E° Series &amp; Notation</em></button>
           </div>
         `;
       }

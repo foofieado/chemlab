@@ -122,7 +122,7 @@
       hasCO2: false,
       hasNO2: true,
       hasO2: true,
-      limeResult: 'Air kapur kekal jernih (tiada gas CO₂ terbebas).<span class="bi-en">Limewater remains clear (no CO₂ gas released).</span>',
+      limeResult: 'Air kapur kekal tidak berwarna (tiada gas CO₂ terbebas).<span class="bi-en">Limewater remains colourless (no CO₂ gas released).</span>',
       litmusResult: 'Gas perang (NO₂) menukarkan kertas litmus biru lembap menjadi merah (gas bersifat asid).<span class="bi-en">Brown gas (NO₂) turns damp blue litmus paper red (acidic gas).</span>',
       splintResult: 'Kayu uji berbara menyala semula dengan marak (mengesahkan kehadiran gas oksigen, O₂).<span class="bi-en">Glowing wooden splinter relights brightly (confirming presence of oxygen gas, O₂).</span>',
       equation: "2Cu(NO₃)₂(p/s) → 2CuO(p/s) + 4NO₂(g) + O₂(g)",
@@ -149,7 +149,7 @@
       hasCO2: false,
       hasNO2: true,
       hasO2: true,
-      limeResult: 'Air kapur kekal jernih (tiada gas CO₂ terbebas).<span class="bi-en">Limewater remains clear (no CO₂ gas released).</span>',
+      limeResult: 'Air kapur kekal tidak berwarna (tiada gas CO₂ terbebas).<span class="bi-en">Limewater remains colourless (no CO₂ gas released).</span>',
       litmusResult: 'Gas perang (NO₂) menukarkan kertas litmus biru lembap menjadi merah (gas bersifat asid).<span class="bi-en">Brown gas (NO₂) turns damp blue litmus paper red (acidic gas).</span>',
       splintResult: 'Kayu uji berbara menyala semula dengan marak (mengesahkan kehadiran gas oksigen, O₂).<span class="bi-en">Glowing wooden splinter relights brightly (confirming presence of oxygen gas, O₂).</span>',
       equation: "2Pb(NO₃)₂(p/s) → 2PbO(p/s) + 4NO₂(g) + O₂(g)",
@@ -654,7 +654,7 @@
       state.feedback = {
         kind: "info",
         title: 'Langkah 2: Panaskan Garam & Uji Gas yang Terbebas<span class="bi-en">Step 2: Heat Salt & Test Gas Released</span>',
-        text: `Radas telah disusun kemas! Salur penghantar kini tercelup di dalam air kapur jernih. Nyalakan penunu Bunsen untuk memanaskan ${s.formula} dengan kuat.<span class="bi-en">Apparatus is set up! The delivery tube is now dipped in clear limewater. Light the Bunsen burner to heat ${s.formula} strongly.</span>`
+        text: `Radas telah disusun kemas! Salur penghantar kini tercelup di dalam air kapur tidak berwarna. Nyalakan penunu Bunsen untuk memanaskan ${s.formula} dengan kuat.<span class="bi-en">Apparatus is set up! The delivery tube is now dipped in colourless limewater. Light the Bunsen burner to heat ${s.formula} strongly.</span>`
       };
       renderUI();
     }
@@ -921,7 +921,7 @@
               <td>${done
                 ? (item.hasCO2
                     ? 'Air kapur mengeruh; kayu uji berbara tidak menyala semula.<span class="bi-en">Limewater turns chalky; glowing splinter does not relight.</span>'
-                    : 'Air kapur kekal jernih; gas perang menukarkan litmus biru lembap → merah; kayu uji berbara menyala semula.<span class="bi-en">Limewater remains clear; brown gas turns damp blue litmus → red; glowing splinter relights.</span>')
+                    : 'Air kapur kekal tidak berwarna; gas perang menukarkan litmus biru lembap → merah; kayu uji berbara menyala semula.<span class="bi-en">Limewater remains colourless; brown gas turns damp blue litmus → red; glowing splinter relights.</span>')
                 : 'Selesaikan Langkah 3 untuk membuka rekod<span class="bi-en">Complete Step 3 to unlock record</span>'}</td>
               <td>${done ? `<code>${item.equation}</code>` : "<em>—</em>"}</td>
             </tr>

@@ -104,6 +104,48 @@ window.KIMIA_DIAGRAMS = {
       title: "Struktur Molekul Getah Asli vs Getah Tervulkan (Rangkai Silang Sulfur)§§Molecular Structure of Natural Rubber vs Vulcanised Rubber (Sulphur Cross-Links)",
       caption: "Semasa pemvulkanan, atom sulfur ditambah pada ikatan ganda dua C=C antara rantai polimer getah untuk membentuk rangkai silang sulfur (−S−S−). Apabila getah tervulkan diregang dan dilepaskan, rangkai silang sulfur menghalang rantai polimer daripada menggelongsor dan menariknya kembali ke kedudukan asal, menjadikannya lebih kenyal, lebih keras, lebih tahan haba dan lebih tahan terhadap pengoksidaan.§§During vulcanisation, sulphur atoms are added across C=C double bonds between rubber polymer chains to form sulphur cross-links (−S−S−). When vulcanised rubber is stretched and released, the sulphur cross-links prevent polymer chains from sliding past each other and pull them back to their original positions, making it more elastic, harder, more heat resistant and more resistant to oxidation."
     },
+    "kssm-t4-s1b": {
+      type: "svg",
+      key: "atomic-models-timeline",
+      badge: "RAJAH GARIS MASA ATOM§§ATOMIC TIMELINE DIAGRAM",
+      title: "Perkembangan 5 Model Struktur Atom (Dalton → Chadwick)§§Development of 5 Atomic Models (Dalton → Chadwick)",
+      caption: "Urutan penemuan saintis: Dalton (sfera pepejal) → Thomson (elektron / Puding Plum) → Rutherford (nukleus bercas positif) → Bohr (petala elektron tetap) → Chadwick (neutron neutral di dalam nukleus).§§Chronological discoveries: Dalton (solid sphere) → Thomson (electrons / Plum Pudding) → Rutherford (positive nucleus) → Bohr (fixed electron shells) → Chadwick (neutral neutrons in the nucleus)."
+    },
+    "kssm-t4-s12b": {
+      type: "svg",
+      key: "hydrogen-bond-water",
+      badge: "RAJAH IKATAN HIDROGEN§§HYDROGEN BOND DIAGRAM",
+      title: "Pembentukan Ikatan Hidrogen antara Molekul Air (H₂O)§§Formation of Hydrogen Bonds between Water Molecules (H₂O)",
+      caption: "Atom H yang terikat secara kovalen dengan atom O yang sangat elektronegatif tertarik kepada atom O molekul air lain melalui daya tarikan ikatan hidrogen (garis putus-putus ···).§§An H atom covalently bonded to a highly electronegative O atom is attracted to the O atom of another water molecule via a hydrogen bond (dotted line ···)."
+    },
+    "kssm-t4-s12c": {
+      type: "svg",
+      key: "dative-bond-nh4-h3o",
+      badge: "RAJAH IKATAN DATIF (KOORDINAT)§§DATIVE (COORDINATE) BOND DIAGRAM",
+      title: "Pembentukan Ikatan Datif dalam Ion Ammonium (NH₄⁺) & Ion Hidroksonium (H₃O⁺)§§Formation of Dative Bonds in Ammonium (NH₄⁺) & Hydroxonium (H₃O⁺) Ions",
+      caption: "Pasangan elektron tunggal daripada atom N (dalam NH₃) atau atom O (dalam H₂O) dikongsi sepenuhnya dengan ion H⁺ yang tiada elektron, membentuk ikatan datif (ditunjukkan oleh anak panah →).§§A lone pair of electrons from the N atom (in NH₃) or O atom (in H₂O) is shared entirely with an electron-deficient H⁺ ion, forming a dative bond (shown by an arrow →)."
+    },
+    "kssm-t4-s12d": {
+      type: "svg",
+      key: "metallic-bond-sea",
+      badge: "RAJAH IKATAN LOGAM§§METALLIC BOND DIAGRAM",
+      title: "Struktur Ikatan Logam: Ion Logam Positif dalam Lautan Elektron Ternyahsetempat§§Metallic Bond Structure: Positive Metal Ions in a Sea of Delocalised Electrons",
+      caption: "Elektron valens ternyahsetempat bergerak bebas mengelilingi ion logam positif (M⁺) dan mengalir membawa cas elektrik dari terminal (−) ke (+) apabila arus elektrik dibekalkan.§§Delocalised valence electrons move freely around positive metal ions (M⁺) and flow to carry electric charge from the (−) to (+) terminal when electricity is applied."
+    },
+    "kssm-t5-s7c": {
+      type: "svg",
+      key: "blast-furnace-extraction",
+      badge: "RAJAH PENGEKSTRAKAN LOGAM§§METAL EXTRACTION DIAGRAM",
+      title: "Pengekstrakan Besi dalam Relau Bagas (Hematit + Kok + Batu Kapur)§§Extraction of Iron in a Blast Furnace (Haematite + Coke + Limestone)",
+      caption: "Bijih hematit (Fe₂O₃) diturunkan oleh karbon monoksida (CO) dan kok (C) kepada besi lebur di dasar relau, manakala batu kapur (CaCO₃) menyingkirkan bendasing pasir (SiO₂) sebagai sanga (CaSiO₃) yang terapung di atas besi lebur.§§Haematite ore (Fe₂O₃) is reduced by CO and coke to molten iron at the furnace base, while limestone (CaCO₃) removes sand impurity (SiO₂) as slag (CaSiO₃) floating above molten iron."
+    },
+    "kssm-t5-s24c": {
+      type: "svg",
+      key: "graphene-electrocoagulation",
+      badge: "RAJAH NANOTEKNOLOGI & HIJAU§§NANOTECH & GREEN TECH DIAGRAM",
+      title: "Helaian Heksagon Grafen 2D & Rawatan Air Sisa Elektro-penggumpalan§§2D Hexagonal Graphene Sheet & Electrocoagulation Wastewater Treatment",
+      caption: "Grafen terdiri daripada lapisan tunggal atom karbon terikat kovalen dalam susunan heksagon (1 nm = 10⁻⁹ m). Elektro-penggumpalan menggumpalkan bahan cemar air sisa kepada enap cemar (flok) yang mudah dituras.§§Graphene consists of a single 2D hexagonal layer of covalently bonded carbon atoms. Electrocoagulation coagulates wastewater pollutants into easily filtered floc/sludge."
+    },
     "kssm-t5-s23": {
       type: "svg",
       key: "soap-cleansing",
@@ -250,9 +292,9 @@ window.KIMIA_DIAGRAMS = {
         <text x="242" y="128" font-size="9.4" font-weight="700" fill="#1d4ed8">Pita Mg <tspan font-style="italic" font-size="8.2" opacity="0.82">/ Mg ribbon</tspan></text>
         <!-- Pipe-clay triangle + tripod (tepat bersentuhan) -->
         <line x1="142" y1="146" x2="238" y2="146" stroke="#d97706" stroke-width="4"/>
-        <text x="246" y="149" font-size="8.8" font-weight="700" fill="#b45309">Segi tiga tanah liat</text>
-        <text x="246" y="160" font-size="7.9" font-style="italic" opacity="0.82" fill="#b45309">Pipe-clay triangle</text>
-        <line x1="126" y1="149" x2="254" y2="149" stroke="#64748b" stroke-width="3"/>
+        <text x="256" y="146" font-size="8.8" font-weight="700" fill="#b45309">Segi tiga tanah liat</text>
+        <text x="256" y="157" font-size="7.9" font-style="italic" opacity="0.82" fill="#b45309">Pipe-clay triangle</text>
+        <line x1="126" y1="149" x2="246" y2="149" stroke="#64748b" stroke-width="3"/>
         <line x1="142" y1="149" x2="128" y2="200" stroke="#64748b" stroke-width="2.5"/>
         <line x1="238" y1="149" x2="252" y2="200" stroke="#64748b" stroke-width="2.5"/>
         <path d="M190,158 Q202,178 190,196 Q178,178 190,158 Z" fill="#f59e0b"/>
@@ -965,6 +1007,267 @@ window.KIMIA_DIAGRAMS = {
         <use href="#soapUp" transform="translate(634,127) rotate(-45)"/>
         <text x="645" y="236" text-anchor="middle" font-size="9.1" font-weight="700" fill="#0f172a">Cas negatif (−) saling menolak →</text>
         <text x="645" y="250" text-anchor="middle" font-size="9.1" font-weight="700" fill="#0f172a">halang titisan gris bercantum semula</text>
+      </svg>
+    `,
+
+    /* 15. Perkembangan 5 Model Atom (DSKP 2.2.3) */
+    "atomic-models-timeline": `
+      <svg viewBox="0 0 760 225" class="sci-svg" role="img" aria-label="Urutan 5 Model Atom: Dalton, Thomson, Rutherford, Bohr dan Chadwick">
+        <rect width="760" height="225" rx="14" fill="#ffffff"/>
+        <text x="380" y="26" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a">Perkembangan 5 Model Struktur Atom (DSKP 2.2.3)</text>
+        <!-- Dalton -->
+        <rect x="18" y="44" width="134" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+        <circle cx="85" cy="100" r="28" fill="#64748b" stroke="#1e293b" stroke-width="2"/>
+        <text x="85" y="148" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">1. Dalton (1808)</text>
+        <text x="85" y="166" text-anchor="middle" font-size="9.5" fill="#475569">Sfera pepejal kecil,</text>
+        <text x="85" y="180" text-anchor="middle" font-size="9.5" fill="#475569">tidak boleh dibahagi</text>
+        <!-- Thomson -->
+        <rect x="164" y="44" width="134" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+        <circle cx="231" cy="100" r="28" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+        <g fill="#0284c7" font-size="10" font-weight="800" text-anchor="middle">
+          <circle cx="220" cy="92" r="4"/><circle cx="242" cy="94" r="4"/><circle cx="226" cy="110" r="4"/><circle cx="240" cy="108" r="4"/>
+        </g>
+        <text x="231" y="148" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">2. Thomson (1897)</text>
+        <text x="231" y="166" text-anchor="middle" font-size="9.5" fill="#dc2626">Temui elektron (−)</text>
+        <text x="231" y="180" text-anchor="middle" font-size="9.5" fill="#475569">Model Puding Plum</text>
+        <!-- Rutherford -->
+        <rect x="310" y="44" width="134" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+        <circle cx="377" cy="100" r="28" fill="none" stroke="#94a3b8" stroke-dasharray="3 2" stroke-width="1.5"/>
+        <circle cx="377" cy="100" r="8" fill="#dc2626"/>
+        <text x="377" y="103" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">+</text>
+        <circle cx="355" cy="88" r="3.5" fill="#0284c7"/><circle cx="399" cy="110" r="3.5" fill="#0284c7"/><circle cx="385" cy="76" r="3.5" fill="#0284c7"/>
+        <text x="377" y="148" text-anchor="middle" font-size="11" font-weight="800" fill="#0f172a">3. Rutherford (1911)</text>
+        <text x="377" y="166" text-anchor="middle" font-size="9.5" fill="#dc2626">Temui nukleus &amp; proton</text>
+        <text x="377" y="180" text-anchor="middle" font-size="9.5" fill="#475569">e⁻ di luar nukleus</text>
+        <!-- Bohr -->
+        <rect x="456" y="44" width="134" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+        <circle cx="523" cy="100" r="29" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+        <circle cx="523" cy="100" r="18" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+        <circle cx="523" cy="100" r="7" fill="#dc2626"/>
+        <circle cx="523" cy="71" r="3.5" fill="#0284c7"/><circle cx="505" cy="100" r="3.5" fill="#0284c7"/><circle cx="541" cy="100" r="3.5" fill="#0284c7"/>
+        <text x="523" y="148" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">4. Bohr (1913)</text>
+        <text x="523" y="166" text-anchor="middle" font-size="9.5" fill="#0284c7">Petala elektron tetap</text>
+        <text x="523" y="180" text-anchor="middle" font-size="9.5" fill="#475569">e⁻ mengorbit nukleus</text>
+        <!-- Chadwick -->
+        <rect x="602" y="44" width="140" height="162" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+        <circle cx="672" cy="100" r="29" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+        <circle cx="672" cy="100" r="18" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+        <circle cx="668" cy="98" r="5" fill="#dc2626"/><circle cx="676" cy="102" r="5" fill="#475569"/>
+        <circle cx="672" cy="71" r="3.5" fill="#0284c7"/><circle cx="654" cy="100" r="3.5" fill="#0284c7"/><circle cx="690" cy="100" r="3.5" fill="#0284c7"/>
+        <text x="672" y="148" text-anchor="middle" font-size="11" font-weight="800" fill="#065f46">5. Chadwick (1932)</text>
+        <text x="672" y="166" text-anchor="middle" font-size="9.5" font-weight="700" fill="#047857">Temui neutron (neutral)</text>
+        <text x="672" y="180" text-anchor="middle" font-size="9.5" fill="#065f46">Nukleus = p + n</text>
+      </svg>
+    `,
+
+    /* 16. Ikatan Hidrogen dalam Air (DSKP 5.4) */
+    "hydrogen-bond-water": `
+      <svg viewBox="0 0 720 220" class="sci-svg" role="img" aria-label="Pembentukan Ikatan Hidrogen antara Molekul Air H₂O">
+        <rect width="720" height="220" rx="14" fill="#ffffff"/>
+        <text x="360" y="26" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a">Ikatan Hidrogen antara Molekul Air (H₂O) — Garis Putus-putus (···)</text>
+        <!-- Molecule 1 -->
+        <line x1="150" y1="114" x2="104" y2="152" stroke="#0f172a" stroke-width="3"/>
+        <line x1="150" y1="114" x2="210" y2="114" stroke="#0f172a" stroke-width="3"/>
+        <circle cx="150" cy="114" r="24" fill="#fee2e2" stroke="#dc2626" stroke-width="2.2"/>
+        <text x="150" y="119" text-anchor="middle" font-size="14" font-weight="800" fill="#b91c1c">O</text>
+        <text x="150" y="84" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">δ⁻</text>
+        <circle cx="104" cy="152" r="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+        <text x="104" y="157" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">H</text>
+        <circle cx="210" cy="114" r="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+        <text x="210" y="119" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">H</text>
+        <text x="210" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#2563eb">δ⁺</text>
+        <!-- Hydrogen bond 1 -->
+        <line x1="230" y1="114" x2="322" y2="114" stroke="#059669" stroke-width="3.2" stroke-dasharray="6 5"/>
+        <text x="276" y="100" text-anchor="middle" font-size="10.5" font-weight="800" fill="#059669">Ikatan Hidrogen</text>
+        <text x="276" y="134" text-anchor="middle" font-size="9.5" fill="#047857">(Hydrogen Bond)</text>
+        <!-- Molecule 2 -->
+        <line x1="350" y1="114" x2="350" y2="62" stroke="#0f172a" stroke-width="3"/>
+        <line x1="350" y1="114" x2="410" y2="114" stroke="#0f172a" stroke-width="3"/>
+        <circle cx="350" cy="114" r="24" fill="#fee2e2" stroke="#dc2626" stroke-width="2.2"/>
+        <text x="350" y="119" text-anchor="middle" font-size="14" font-weight="800" fill="#b91c1c">O</text>
+        <text x="350" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">δ⁻</text>
+        <circle cx="350" cy="62" r="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+        <text x="350" y="67" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">H</text>
+        <circle cx="410" cy="114" r="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+        <text x="410" y="119" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">H</text>
+        <!-- Hydrogen bond 2 -->
+        <line x1="430" y1="114" x2="522" y2="114" stroke="#059669" stroke-width="3.2" stroke-dasharray="6 5"/>
+        <text x="476" y="100" text-anchor="middle" font-size="10.5" font-weight="800" fill="#059669">Ikatan Hidrogen</text>
+        <!-- Molecule 3 -->
+        <line x1="550" y1="114" x2="598" y2="76" stroke="#0f172a" stroke-width="3"/>
+        <line x1="550" y1="114" x2="598" y2="152" stroke="#0f172a" stroke-width="3"/>
+        <circle cx="550" cy="114" r="24" fill="#fee2e2" stroke="#dc2626" stroke-width="2.2"/>
+        <text x="550" y="119" text-anchor="middle" font-size="14" font-weight="800" fill="#b91c1c">O</text>
+        <circle cx="598" cy="76" r="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+        <text x="598" y="81" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">H</text>
+        <circle cx="598" cy="152" r="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+        <text x="598" y="157" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">H</text>
+        <text x="360" y="198" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Garis padu (—) = Ikatan kovalen dalam molekul | Garis putus-putus (···) = Ikatan hidrogen antara molekul</text>
+      </svg>
+    `,
+
+    /* 17. Ikatan Datif / Koordinat NH4+ & H3O+ (DSKP 5.5.1) */
+    "dative-bond-nh4-h3o": `
+      <svg viewBox="0 0 760 265" class="sci-svg" role="img" aria-label="Pembentukan Ikatan Datif dalam Ion Ammonium NH₄⁺ dan Ion Hidroksonium H3O+">
+        <rect width="760" height="265" rx="14" fill="#ffffff"/>
+        <text x="380" y="25" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a">Pembentukan Ikatan Datif (Koordinat): Ion NH₄⁺ &amp; Ion H₃O⁺ (DSKP 5.5.1)</text>
+        <!-- Left panel: NH3 + H+ -> NH4+ -->
+        <rect x="16" y="38" width="356" height="212" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="194" y="58" text-anchor="middle" font-size="11.8" font-weight="800" fill="#1d4ed8">1. Ion Ammonium: NH₃ + H⁺ → NH₄⁺</text>
+        <!-- NH3 -->
+        <text x="72" y="138" text-anchor="middle" font-size="17" font-weight="800" fill="#0f172a">N</text>
+        <circle cx="67" cy="114" r="3" fill="#dc2626"/><circle cx="77" cy="114" r="3" fill="#dc2626"/>
+        <text x="72" y="102" text-anchor="middle" font-size="8.5" font-weight="700" fill="#dc2626">Pasangan tunggal</text>
+        <line x1="56" y1="134" x2="40" y2="134" stroke="#0f172a" stroke-width="2"/><text x="30" y="139" font-size="13" font-weight="800" fill="#0f172a">H</text>
+        <line x1="88" y1="134" x2="104" y2="134" stroke="#0f172a" stroke-width="2"/><text x="108" y="139" font-size="13" font-weight="800" fill="#0f172a">H</text>
+        <line x1="72" y1="146" x2="72" y2="162" stroke="#0f172a" stroke-width="2"/><text x="72" y="177" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">H</text>
+        <text x="134" y="139" font-size="15" font-weight="800" fill="#0f172a">+</text>
+        <text x="160" y="139" font-size="15" font-weight="800" fill="#dc2626">H⁺</text>
+        <line x1="184" y1="134" x2="210" y2="134" stroke="#0f172a" stroke-width="2.2"/><polygon points="216,134 206,129 206,139" fill="#0f172a"/>
+        <!-- [NH4]+ -->
+        <path d="M236 74 H226 V196 H236" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+        <path d="M332 74 H342 V196 H332" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+        <text x="352" y="82" font-size="15" font-weight="800" fill="#1d4ed8">+</text>
+        <text x="284" y="138" text-anchor="middle" font-size="17" font-weight="800" fill="#0f172a">N</text>
+        <!-- Dative arrow N -> H -->
+        <line x1="284" y1="120" x2="284" y2="96" stroke="#dc2626" stroke-width="2.6"/><polygon points="284,89 279,98 289,98" fill="#dc2626"/>
+        <text x="284" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">H</text>
+        <line x1="268" y1="134" x2="252" y2="134" stroke="#0f172a" stroke-width="2"/><text x="242" y="139" font-size="13" font-weight="800" fill="#0f172a">H</text>
+        <line x1="300" y1="134" x2="316" y2="134" stroke="#0f172a" stroke-width="2"/><text x="320" y="139" font-size="13" font-weight="800" fill="#0f172a">H</text>
+        <line x1="284" y1="146" x2="284" y2="164" stroke="#0f172a" stroke-width="2"/><text x="284" y="180" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">H</text>
+        <text x="194" y="220" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">Anak panah (→) = Ikatan Datif (2 e⁻ dari N sahaja)</text>
+        <text x="194" y="236" text-anchor="middle" font-size="9.2" fill="#475569">N mencapai oktet (2.8); semua 4 H mencapai duplet (2)</text>
+
+        <!-- Right panel: H2O + H+ -> H3O+ -->
+        <rect x="388" y="38" width="356" height="212" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="566" y="58" text-anchor="middle" font-size="11.8" font-weight="800" fill="#047857">2. Ion Hidroksonium: H₂O + H⁺ → H₃O⁺</text>
+        <!-- H2O -->
+        <text x="444" y="138" text-anchor="middle" font-size="17" font-weight="800" fill="#0f172a">O</text>
+        <circle cx="439" cy="114" r="3" fill="#dc2626"/><circle cx="449" cy="114" r="3" fill="#dc2626"/>
+        <circle cx="439" cy="150" r="2.8" fill="#64748b"/><circle cx="449" cy="150" r="2.8" fill="#64748b"/>
+        <line x1="428" y1="134" x2="412" y2="134" stroke="#0f172a" stroke-width="2"/><text x="402" y="139" font-size="13" font-weight="800" fill="#0f172a">H</text>
+        <line x1="460" y1="134" x2="476" y2="134" stroke="#0f172a" stroke-width="2"/><text x="480" y="139" font-size="13" font-weight="800" fill="#0f172a">H</text>
+        <text x="506" y="139" font-size="15" font-weight="800" fill="#0f172a">+</text>
+        <text x="532" y="139" font-size="15" font-weight="800" fill="#dc2626">H⁺</text>
+        <line x1="556" y1="134" x2="582" y2="134" stroke="#0f172a" stroke-width="2.2"/><polygon points="588,134 578,129 578,139" fill="#0f172a"/>
+        <!-- [H3O]+ -->
+        <path d="M608 74 H598 V196 H608" fill="none" stroke="#047857" stroke-width="2.2"/>
+        <path d="M704 74 H714 V196 H704" fill="none" stroke="#047857" stroke-width="2.2"/>
+        <text x="724" y="82" font-size="15" font-weight="800" fill="#047857">+</text>
+        <text x="656" y="138" text-anchor="middle" font-size="17" font-weight="800" fill="#0f172a">O</text>
+        <line x1="656" y1="120" x2="656" y2="96" stroke="#dc2626" stroke-width="2.6"/><polygon points="656,89 651,98 661,98" fill="#dc2626"/>
+        <text x="656" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">H</text>
+        <circle cx="651" cy="152" r="2.8" fill="#64748b"/><circle cx="661" cy="152" r="2.8" fill="#64748b"/>
+        <line x1="640" y1="134" x2="624" y2="134" stroke="#0f172a" stroke-width="2"/><text x="614" y="139" font-size="13" font-weight="800" fill="#0f172a">H</text>
+        <line x1="672" y1="134" x2="688" y2="134" stroke="#0f172a" stroke-width="2"/><text x="692" y="139" font-size="13" font-weight="800" fill="#0f172a">H</text>
+        <text x="566" y="220" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">Anak panah (→) = Ikatan Datif (2 e⁻ dari O sahaja)</text>
+        <text x="566" y="236" text-anchor="middle" font-size="9.2" fill="#475569">O kekal oktet (2.8); semua 3 H mencapai duplet (2)</text>
+      </svg>
+    `,
+
+    /* 18. Ikatan Logam (DSKP 5.6.1) */
+    "metallic-bond-sea": `
+      <svg viewBox="0 0 720 215" class="sci-svg" role="img" aria-label="Struktur Ikatan Logam: Ion logam positif dalam lautan elektron ternyahsetempat">
+        <rect width="720" height="215" rx="14" fill="#ffffff"/>
+        <text x="360" y="26" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a">Ikatan Logam: Ion Logam Positif dalam Lautan Elektron Ternyahsetempat (DSKP 5.6.1)</text>
+        <rect x="70" y="44" width="580" height="122" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+        <!-- Metal cations -->
+        <g fill="#fef3c7" stroke="#d97706" stroke-width="2">
+          <circle cx="140" cy="82" r="20"/><circle cx="250" cy="82" r="20"/><circle cx="360" cy="82" r="20"/><circle cx="470" cy="82" r="20"/><circle cx="580" cy="82" r="20"/>
+          <circle cx="140" cy="134" r="20"/><circle cx="250" cy="134" r="20"/><circle cx="360" cy="134" r="20"/><circle cx="470" cy="134" r="20"/><circle cx="580" cy="134" r="20"/>
+        </g>
+        <g font-size="14" font-weight="800" fill="#92400e" text-anchor="middle">
+          <text x="140" y="87">+</text><text x="250" y="87">+</text><text x="360" y="87">+</text><text x="470" y="87">+</text><text x="580" y="87">+</text>
+          <text x="140" y="139">+</text><text x="250" y="139">+</text><text x="360" y="139">+</text><text x="470" y="139">+</text><text x="580" y="139">+</text>
+        </g>
+        <!-- Delocalised electrons -->
+        <g fill="#dc2626">
+          <circle cx="195" cy="66" r="6"/><circle cx="305" cy="64" r="6"/><circle cx="415" cy="68" r="6"/><circle cx="525" cy="64" r="6"/>
+          <circle cx="195" cy="108" r="6"/><circle cx="305" cy="108" r="6"/><circle cx="415" cy="108" r="6"/><circle cx="525" cy="108" r="6"/>
+          <circle cx="195" cy="150" r="6"/><circle cx="305" cy="148" r="6"/><circle cx="415" cy="152" r="6"/><circle cx="525" cy="148" r="6"/>
+        </g>
+        <g font-size="8.5" font-weight="800" fill="#fff" text-anchor="middle">
+          <text x="195" y="69">e⁻</text><text x="305" y="67">e⁻</text><text x="415" y="71">e⁻</text><text x="525" y="67">e⁻</text>
+          <text x="195" y="111">e⁻</text><text x="305" y="111">e⁻</text><text x="415" y="111">e⁻</text><text x="525" y="111">e⁻</text>
+          <text x="195" y="153">e⁻</text><text x="305" y="151">e⁻</text><text x="415" y="155">e⁻</text><text x="525" y="151">e⁻</text>
+        </g>
+        <!-- Electron flow arrow -->
+        <text x="32" y="110" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a">(−)</text>
+        <text x="688" y="110" text-anchor="middle" font-size="14" font-weight="800" fill="#dc2626">(+)</text>
+        <text x="360" y="190" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0369a1">Daya tarikan elektrostatik kuat antara ion logam (+) dengan lautan elektron ternyahsetempat (e⁻)</text>
+        <text x="360" y="206" text-anchor="middle" font-size="9.8" fill="#475569">Elektron ternyahsetempat bergerak bebas dari terminal (−) ke (+) untuk mengalirkan arus elektrik</text>
+      </svg>
+    `,
+
+    /* 19. Relau Bagas Pengekstrakan Besi (DSKP 9.5) */
+    "blast-furnace-extraction": `
+      <svg viewBox="0 0 740 240" class="sci-svg" role="img" aria-label="Pengekstrakan Besi dalam Relau Bagas">
+        <rect width="740" height="240" rx="14" fill="#ffffff"/>
+        <text x="370" y="24" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a">Relau Bagas: Pengekstrakan Besi daripada Bijih Hematit (DSKP 9.5)</text>
+        <!-- Furnace body -->
+        <polygon points="150,48 250,48 276,178 260,214 140,214 124,178" fill="#fff7ed" stroke="#9a3412" stroke-width="2.6"/>
+        <!-- Molten iron & slag -->
+        <rect x="142" y="186" width="116" height="26" fill="#64748b"/>
+        <rect x="134" y="170" width="132" height="16" fill="#fcd34d"/>
+        <text x="200" y="181" text-anchor="middle" font-size="9.2" font-weight="800" fill="#78350f">Sanga lebur (CaSiO₃)</text>
+        <text x="200" y="203" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">Besi lebur (Fe)</text>
+        <!-- Top input -->
+        <text x="200" y="42" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0f172a">↓ Hematit (Fe₂O₃) + Kok (C) + Batu kapur (CaCO₃)</text>
+        <!-- Hot air blast -->
+        <line x1="60" y1="158" x2="128" y2="158" stroke="#dc2626" stroke-width="3"/><polygon points="133,158 124,153 124,163" fill="#dc2626"/>
+        <text x="58" y="152" text-anchor="end" font-size="9.5" font-weight="800" fill="#dc2626">Udara panas</text>
+        <text x="58" y="166" text-anchor="end" font-size="9" fill="#dc2626">(O₂)</text>
+        <!-- Reaction zones box -->
+        <rect x="316" y="48" width="406" height="170" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="332" y="70" font-size="11.2" font-weight="800" fill="#9a3412">Zon 1 (Dasar ~1900 °C): Pembakaran Kok</text>
+        <text x="332" y="86" font-size="10.2" fill="#0f172a">C(p) + O₂(g) → CO₂(g)   (sangat eksotermik)</text>
+        <text x="332" y="110" font-size="11.2" font-weight="800" fill="#b45309">Zon 2 (Tengah ~1200 °C): Penghasilan Agen Penurunan CO</text>
+        <text x="332" y="126" font-size="10.2" fill="#0f172a">CO₂(g) + C(p) → 2CO(g)</text>
+        <text x="332" y="150" font-size="11.2" font-weight="800" fill="#1d4ed8">Zon 3 (Atas ~600 °C): Penurunan Bijih Hematit</text>
+        <text x="332" y="166" font-size="10.2" fill="#0f172a">Fe₂O₃(p) + 3CO(g) → 2Fe(p) + 3CO₂(g)  (lebur ke dasar relau)</text>
+        <text x="332" y="190" font-size="11.2" font-weight="800" fill="#047857">Penyingkiran Bendasing Pasir (SiO₂) oleh Batu Kapur:</text>
+        <text x="332" y="206" font-size="10.2" fill="#0f172a">CaCO₃ → CaO + CO₂  |  CaO + SiO₂ → CaSiO₃ (Sanga)</text>
+      </svg>
+    `,
+
+    /* 20. Grafen & Elektro-penggumpalan (DSKP 13.5 & 13.6) */
+    "graphene-electrocoagulation": `
+      <svg viewBox="0 0 740 220" class="sci-svg" role="img" aria-label="Struktur Heksagon Grafen dan Rawatan Air Sisa Elektro-penggumpalan">
+        <rect width="740" height="220" rx="14" fill="#ffffff"/>
+        <!-- Left: Graphene -->
+        <rect x="16" y="16" width="346" height="188" rx="12" fill="#f8fafc" stroke="#0284c7" stroke-width="1.6"/>
+        <text x="189" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0369a1">Struktur Heksagon 2D Grafen (1–100 nm)</text>
+        <g stroke="#0284c7" stroke-width="2.2" fill="none">
+          <polygon points="120,66 150,82 150,114 120,130 90,114 90,82"/>
+          <polygon points="180,66 210,82 210,114 180,130 150,114 150,82"/>
+          <polygon points="240,66 270,82 270,114 240,130 210,114 210,82"/>
+          <polygon points="150,114 180,130 180,162 150,178 120,162 120,130"/>
+          <polygon points="210,114 240,130 240,162 210,178 180,162 180,130"/>
+        </g>
+        <g fill="#0f172a">
+          <circle cx="120" cy="66" r="4"/><circle cx="150" cy="82" r="4"/><circle cx="180" cy="66" r="4"/><circle cx="210" cy="82" r="4"/><circle cx="240" cy="66" r="4"/><circle cx="270" cy="82" r="4"/>
+          <circle cx="90" cy="82" r="4"/><circle cx="90" cy="114" r="4"/><circle cx="120" cy="130" r="4"/><circle cx="150" cy="114" r="4"/><circle cx="180" cy="130" r="4"/><circle cx="210" cy="114" r="4"/><circle cx="240" cy="130" r="4"/><circle cx="270" cy="114" r="4"/>
+          <circle cx="120" cy="162" r="4"/><circle cx="150" cy="178" r="4"/><circle cx="180" cy="162" r="4"/><circle cx="210" cy="178" r="4"/><circle cx="240" cy="162" r="4"/>
+        </g>
+        <text x="189" y="196" text-anchor="middle" font-size="9.8" font-weight="700" fill="#334155">Ikatan kovalen kuat • Konduktor hebat • Lut sinar &amp; fleksibel</text>
+        <!-- Right: Electrocoagulation -->
+        <rect x="378" y="16" width="346" height="188" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+        <text x="551" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="#166534">Teknologi Hijau: Elektro-penggumpalan Air Sisa</text>
+        <line x1="544" y1="50" x2="544" y2="66" stroke="#dc2626" stroke-width="2.4"/>
+        <line x1="552" y1="54" x2="552" y2="62" stroke="#0f172a" stroke-width="3"/>
+        <polyline points="544,58 504,58 504,92" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+        <polyline points="552,58 592,58 592,92" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+        <path d="M466 96 V164 H630 V96" fill="none" stroke="#0f172a" stroke-width="2"/>
+        <rect x="468" y="110" width="160" height="52" fill="#bae6fd"/>
+        <rect x="498" y="90" width="12" height="58" fill="#1e293b"/>
+        <rect x="586" y="90" width="12" height="58" fill="#1e293b"/>
+        <g fill="#78350f"><circle cx="526" cy="154" r="5"/><circle cx="550" cy="155" r="6"/><circle cx="572" cy="154" r="5"/></g>
+        <text x="456" y="110" text-anchor="end" font-size="9.5" font-weight="700" fill="#dc2626">Anod (C)</text>
+        <text x="640" y="110" font-size="9.5" font-weight="700" fill="#0284c7">Katod (C)</text>
+        <text x="638" y="144" font-size="9" font-weight="700" fill="#78350f">Flok /</text>
+        <text x="638" y="156" font-size="9" font-weight="700" fill="#78350f">Enap cemar</text>
+        <text x="551" y="182" text-anchor="middle" font-size="9.6" font-weight="700" fill="#166534">Katod: Cu²⁺ + 2e⁻ → Cu | Enap cemar → Baja</text>
+        <text x="551" y="196" text-anchor="middle" font-size="9.2" fill="#166534">Air terawat diguna semula untuk pengairan</text>
       </svg>
     `
   }

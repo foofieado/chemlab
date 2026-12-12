@@ -1,0 +1,892 @@
+/* ==========================================================================
+   Mutiara ChemLab — ChemLab Pocket App Mode (Mobile-First UX Layer <= 768px)
+   Terasing sepenuhnya daripada susun atur Desktop, Laptop & Mod Projektor.
+   Sifar perubahan pada kandungan kurikulum, nota, simulasi 3D & modul 3x.
+   ========================================================================== */
+
+/* Elemen khusus telefon disembunyikan sepenuhnya pada skrin desktop (> 768px) */
+.mob-only,
+.mob-appbar,
+.mob-context-bar,
+.mob-profile-banner,
+.mob-lab-switcher,
+.mob-sheet-backdrop {
+  display: none;
+}
+
+/* Gaya Mod Fokus (1 Soalan Seskrin) untuk Modul SMK Mutiara — berfungsi di telefon & desktop */
+.smkm-focus-toggle {
+  margin-left: auto;
+  border: 1px solid rgba(2, 132, 199, 0.45);
+  background: rgba(2, 132, 199, 0.1);
+  color: var(--ink);
+  padding: 0.34rem 0.72rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.smkm-focus-toggle.active {
+  background: linear-gradient(135deg, #059669, #0284c7);
+  color: #ffffff;
+  border-color: transparent;
+}
+.smkm-focus-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 0.7rem;
+}
+.smkm-focus-progress-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.smkm-focus-track {
+  width: 100%;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.25);
+  overflow: hidden;
+}
+.smkm-focus-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0284c7, #10b981);
+  transition: width 0.2s ease;
+}
+.smkm-focus-nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+}
+.smkm-focus-nav .btn {
+  min-height: 46px;
+  justify-content: center;
+  font-weight: 700;
+}
+.smkm-focus-count {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--muted);
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   MOD APLIKASI TELEFON PINTAR (<= 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  /* 1. KUNCI LEBAR MUTLAK 100vw — SIFAR LIMPAHAN MENDATAR */
+  html,
+  body {
+    width: 100% !important;
+    max-width: 100vw !important;
+    overflow-x: clip !important;
+  }
+
+  .app-shell,
+  .workspace,
+  #chapterWorkspaceView,
+  #workspaceContent,
+  #diagReportView,
+  #basicClinicView,
+  #masterAmaliView,
+  .card,
+  .note-card,
+  .amali-card,
+  .sim-card,
+  .dskp-bar-wrap,
+  .dskp-card,
+  .smkm-modul-shell,
+  .smkm-panel,
+  .smkm-card,
+  .smkm-hero,
+  .smkm-table-wrap {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .app-shell {
+    gap: 0 !important;
+  }
+
+  .workspace {
+    width: 100% !important;
+    padding: 0.45rem 0.55rem calc(5.1rem + env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  .stack-lg {
+    gap: 0.65rem !important;
+  }
+
+  /* 2. BAR ATAS 1 BARIS NIPIS (52px) — GANTIKAN BAR ATAS 2-BARIS DESKTOP */
+  .topbar {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 60 !important;
+  }
+
+  .topbar-inner {
+    padding: 0 0.45rem !important;
+    min-height: 52px !important;
+    height: 52px !important;
+    flex-wrap: nowrap !important;
+    gap: 0 !important;
+  }
+
+  .topbar-left,
+  .topbar-right {
+    display: none !important;
+  }
+
+  .mob-appbar {
+    display: flex !important;
+    align-items: center;
+    gap: 0.35rem;
+    width: 100%;
+    min-width: 0;
+    height: 52px;
+  }
+
+  .mob-ch-trigger {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 38px;
+    padding: 0 0.55rem 0 0.42rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-strong, var(--border));
+    background: var(--bg-alt, rgba(15, 23, 42, 0.72));
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 0.42rem;
+    cursor: pointer;
+    text-align: left;
+    font-family: var(--font-body);
+  }
+
+  .mob-ch-badge {
+    flex-shrink: 0;
+    padding: 0.16rem 0.42rem;
+    border-radius: 7px;
+    background: linear-gradient(135deg, #0284c7, #10b981);
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    font-family: var(--font-mono);
+  }
+
+  .mob-ch-name {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 0.84rem;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .mob-ch-chev {
+    flex-shrink: 0;
+    font-size: 0.78rem;
+    opacity: 0.72;
+  }
+
+  .mob-icon-btn {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg-alt, rgba(15, 23, 42, 0.55));
+    color: var(--ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .mob-lang-btn {
+    flex-shrink: 0;
+    height: 36px;
+    min-width: 40px;
+    padding: 0 0.48rem;
+    border-radius: 10px;
+    border: 1px solid rgba(2, 132, 199, 0.45);
+    background: rgba(2, 132, 199, 0.14);
+    color: var(--ink);
+    font-size: 0.74rem;
+    font-weight: 800;
+    font-family: var(--font-mono);
+    cursor: pointer;
+  }
+
+  html.dark .mob-lang-btn {
+    color: #7dd3fc;
+  }
+
+  /* Bar carian telefon kemas di bawah appbar */
+  .mobile-search {
+    padding: 0.45rem 0.55rem 0.55rem !important;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  /* 3. SEMBUNYIKAN KROM BERTINDAN (~700px DIJIMATKAN!) — KANDUNGAN NAMPAK TERUS */
+  .workspace-top-hub,
+  .chapter-hero,
+  #chapterWorkspaceView > .ws-tabs {
+    display: none !important;
+  }
+
+  /* DSKP Bar disembunyikan secara lalai di telefon — kembang bila murid ketik "DSKP ▾" */
+  #chapterDskpBar {
+    display: none !important;
+  }
+  #chapterDskpBar.mob-dskp-open {
+    display: block !important;
+    margin-bottom: 0.4rem;
+  }
+
+  /* Bar Konteks Mini (38px): [◀]  Tab Aktif • DSKP ▾  [▶] */
+  .mob-context-bar {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.35rem;
+    padding: 0.28rem 0.35rem;
+    border-radius: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+
+  .mob-ctx-nav {
+    flex-shrink: 0;
+    width: 34px;
+    height: 32px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg-alt, rgba(148, 163, 184, 0.08));
+    color: var(--ink);
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mob-ctx-center {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+  }
+
+  .mob-ctx-tab-lbl {
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .mob-dskp-pill {
+    flex-shrink: 0;
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    background: rgba(2, 132, 199, 0.12);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 0.18rem 0.52rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  html.dark .mob-dskp-pill {
+    color: #7dd3fc;
+  }
+
+  .mob-dskp-pill.active {
+    background: #0284c7;
+    color: #ffffff;
+    border-color: #0284c7;
+  }
+
+  /* Sepanduk Peringatan Profil Nipis (Gantikan Popup Penuh pada Lawatan Pertama) */
+  .mob-profile-banner {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+    padding: 0.4rem 0.55rem;
+    border-radius: 11px;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    font-size: 0.77rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .mob-profile-banner.hidden {
+    display: none !important;
+  }
+
+  .mob-pb-text {
+    flex: 1 1 auto;
+    min-width: 0;
+    line-height: 1.3;
+    color: var(--ink);
+  }
+
+  .mob-pb-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.28rem;
+    flex-shrink: 0;
+  }
+
+  .mob-pb-fill {
+    border: none;
+    background: #10b981;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.74rem;
+    padding: 0.3rem 0.62rem;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .mob-pb-close {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: 0.88rem;
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  /* Penukar 2-Pil Amali Wajib | Simulasi 3D apabila berada pada Tab Lab */
+  .mob-lab-switcher {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.35rem;
+    padding: 0.25rem;
+    border-radius: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+
+  .mob-lab-switcher.hidden {
+    display: none !important;
+  }
+
+  .mob-lab-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    padding: 0.46rem 0.5rem;
+    border-radius: 9px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    min-height: 38px;
+  }
+
+  .mob-lab-btn.active {
+    background: linear-gradient(135deg, #0284c7, #10b981);
+    color: #ffffff;
+  }
+
+  /* 4. DOK NAVIGASI BAWAH 5 TAB — MUAT 100% TANPA POTONG */
+  .mobile-bottom-nav {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: 100vw !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    gap: 0.16rem !important;
+    padding: 0.32rem 0.32rem calc(0.38rem + env(safe-area-inset-bottom, 0px)) !important;
+    box-sizing: border-box !important;
+    z-index: 62 !important;
+  }
+
+  .mbn-btn {
+    min-width: 0 !important;
+    width: 100% !important;
+    min-height: 46px !important;
+    padding: 0.24rem 0.1rem !important;
+    border-radius: 11px !important;
+    overflow: hidden;
+  }
+
+  .mbn-ico {
+    font-size: 1.08rem !important;
+    line-height: 1;
+  }
+
+  .mbn-btn small {
+    font-size: 0.66rem !important;
+    font-weight: 800;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+    display: block;
+    text-align: center;
+  }
+
+  .mbn-btn small .bi-en-sub {
+    display: none !important;
+  }
+
+  html[data-lang="en"] .mbn-btn small .bi-bm {
+    display: none !important;
+  }
+
+  html[data-lang="en"] .mbn-btn small .bi-en-sub {
+    display: inline !important;
+    font-style: normal;
+  }
+
+  /* 5. BOTTOM SHEETS NATIF (PEMILIH BAB & MENU LAGI/UTILITI) */
+  .mob-sheet-backdrop {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    z-index: 95;
+    background: rgba(2, 6, 23, 0.68);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    align-items: flex-end;
+    justify-content: center;
+    opacity: 1;
+    transition: opacity 0.18s ease;
+  }
+
+  .mob-sheet-backdrop.hidden {
+    display: none !important;
+  }
+
+  .mob-sheet {
+    width: 100%;
+    max-width: 100vw;
+    max-height: 82dvh;
+    background: var(--surface);
+    color: var(--ink);
+    border-top: 1px solid var(--border-strong, var(--border));
+    border-radius: 22px 22px 0 0;
+    padding: 0.55rem 0.85rem calc(1rem + env(safe-area-inset-bottom, 0px));
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    overflow: hidden;
+    box-shadow: 0 -14px 40px rgba(2, 6, 23, 0.45);
+    animation: mobSheetUp 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  @keyframes mobSheetUp {
+    from { transform: translateY(28px); opacity: 0.4; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  .mob-sheet-handle {
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.45);
+    margin: 0 auto 0.15rem;
+    flex-shrink: 0;
+  }
+
+  .mob-sheet-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+
+  .mob-sheet-head strong {
+    font-size: 0.98rem;
+  }
+
+  .mob-sheet-body {
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    padding-bottom: 0.25rem;
+  }
+
+  .mob-form-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.35rem;
+    padding: 0.24rem;
+    border-radius: 12px;
+    background: var(--bg-alt, rgba(148, 163, 184, 0.1));
+    border: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+
+  .mob-form-tab {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-weight: 800;
+    font-size: 0.82rem;
+    padding: 0.48rem 0.5rem;
+    border-radius: 9px;
+    cursor: pointer;
+  }
+
+  .mob-form-tab.active {
+    background: linear-gradient(135deg, #0284c7, #10b981);
+    color: #ffffff;
+  }
+
+  .mob-ch-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.38rem;
+  }
+
+  .mob-ch-item {
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 0.58rem;
+    padding: 0.62rem 0.7rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--bg-alt, rgba(148, 163, 184, 0.06));
+    color: var(--ink);
+    cursor: pointer;
+    min-height: 48px;
+  }
+
+  .mob-ch-item.active {
+    border-color: #0284c7;
+    background: rgba(2, 132, 199, 0.15);
+  }
+
+  .mob-ch-item-code {
+    flex-shrink: 0;
+    padding: 0.2rem 0.45rem;
+    border-radius: 8px;
+    background: rgba(2, 132, 199, 0.18);
+    color: #0284c7;
+    font-family: var(--font-mono);
+    font-weight: 800;
+    font-size: 0.74rem;
+  }
+
+  html.dark .mob-ch-item-code {
+    color: #7dd3fc;
+  }
+
+  .mob-ch-item.active .mob-ch-item-code {
+    background: #0284c7;
+    color: #ffffff;
+  }
+
+  .mob-ch-item-title {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 0.86rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .mob-ch-item-title small {
+    display: block;
+    font-weight: 500;
+    font-size: 0.74rem;
+    color: var(--muted);
+  }
+
+  .mob-sheet-section-lbl {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 0.2rem;
+  }
+
+  .mob-tile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.45rem;
+  }
+
+  .mob-tile-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.65rem 0.68rem;
+    border-radius: 13px;
+    border: 1px solid var(--border);
+    background: var(--bg-alt, rgba(148, 163, 184, 0.07));
+    color: var(--ink);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+    min-height: 50px;
+  }
+
+  .mob-tile-btn .mt-ico {
+    font-size: 1.18rem;
+    flex-shrink: 0;
+  }
+
+  .mob-tile-btn span {
+    line-height: 1.25;
+  }
+
+  .mob-tile-btn.accent {
+    border-color: rgba(16, 185, 129, 0.45);
+    background: rgba(16, 185, 129, 0.12);
+  }
+
+  .mob-control-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+    padding: 0.5rem 0.65rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--bg-alt, rgba(148, 163, 184, 0.06));
+  }
+
+  .mob-control-row > span {
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+
+  .mob-pill-group {
+    display: inline-flex;
+    gap: 0.25rem;
+  }
+
+  .mob-mini-pill {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    padding: 0.34rem 0.6rem;
+    border-radius: 8px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    cursor: pointer;
+    min-height: 34px;
+  }
+
+  .mob-mini-pill.active {
+    background: #0284c7;
+    color: #ffffff;
+    border-color: #0284c7;
+  }
+
+  /* 6. PERBAIKI MODAL PROFIL & SEMUA MODAL AGAR 100% MUAT SKRIN 360-390px */
+  .modal-backdrop {
+    padding: 0.45rem !important;
+    align-items: flex-end !important;
+  }
+
+  .modal-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: 88dvh !important;
+    border-radius: 20px 20px 12px 12px !important;
+    padding: 0.95rem 0.85rem !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    margin: 0 !important;
+  }
+
+  .modal-card .modal-head {
+    gap: 0.5rem !important;
+    align-items: flex-start !important;
+  }
+
+  .modal-card .modal-head > div {
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+  }
+
+  .modal-card .btn-row {
+    flex-wrap: wrap !important;
+    gap: 0.45rem !important;
+  }
+
+  .modal-card .btn-row > .btn {
+    flex: 1 1 140px !important;
+    min-width: 0 !important;
+    white-space: normal !important;
+    text-align: center !important;
+    justify-content: center !important;
+  }
+
+  /* 7. ERGONOMIK BACAAN NOTA, KUIZ & MODUL 3X PADA TELEFON */
+  .card {
+    padding: 0.78rem 0.72rem !important;
+    border-radius: 14px !important;
+  }
+
+  .note-card summary {
+    padding: 0.72rem 0.75rem !important;
+  }
+
+  .note-body {
+    padding: 0.72rem 0.75rem !important;
+    font-size: 0.93rem;
+    line-height: 1.62;
+  }
+
+  .smkm-modul-shell {
+    padding: 0.72rem 0.62rem !important;
+    border-radius: 14px !important;
+  }
+
+  .smkm-hero {
+    gap: 0.55rem !important;
+    padding-bottom: 0.65rem !important;
+  }
+
+  .smkm-hero h3 {
+    font-size: 0.96rem !important;
+    line-height: 1.35;
+  }
+
+  .smkm-hero .muted-text {
+    display: none;
+  }
+
+  .smkm-hero .btn-row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.4rem;
+  }
+
+  .smkm-hero .btn-row .btn {
+    justify-content: center;
+    min-height: 38px;
+    font-size: 0.78rem;
+  }
+
+  /* Subtab & Set bar dalam satu baris mendatar lancar (bukan 3-4 baris bertindan) */
+  .smkm-subtabs,
+  .smkm-set-bar {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 0.15rem;
+    margin: 0.55rem 0 !important;
+  }
+
+  .smkm-subtabs::-webkit-scrollbar,
+  .smkm-set-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .smkm-subtab-btn,
+  .smkm-set-pill {
+    flex-shrink: 0 !important;
+    white-space: nowrap !important;
+    min-height: 38px !important;
+    padding: 0.36rem 0.7rem !important;
+    font-size: 0.78rem !important;
+  }
+
+  .smkm-card {
+    padding: 0.72rem 0.68rem !important;
+    border-radius: 12px !important;
+  }
+
+  .smkm-opts {
+    grid-template-columns: 1fr !important;
+    gap: 0.45rem !important;
+  }
+
+  .smkm-opt-btn {
+    min-height: 48px !important;
+    padding: 0.6rem 0.72rem !important;
+    font-size: 0.9rem !important;
+    align-items: center !important;
+  }
+
+  .smkm-jsi-strip {
+    gap: 0.45rem !important;
+    padding: 0.45rem 0.6rem !important;
+    font-size: 0.78rem !important;
+  }
+
+  .smkm-panel-head h4 {
+    font-size: 0.92rem !important;
+    line-height: 1.35;
+  }
+
+  .smkm-scheme-row {
+    font-size: 0.84rem;
+  }
+
+  .smkm-dl-grid,
+  .smkm-guide-grid,
+  .smkm-draw-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Jadual kimia & persamaan: tatal mendatar kemas tanpa pecahkan halaman */
+  .smkm-table-wrap,
+  .note-table-block {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .smkm-table {
+    display: table !important;
+    min-width: 100%;
+    font-size: 0.81rem !important;
+  }
+
+  /* Butang kembali ke atas tidak bertindih dengan dok bawah */
+  .back-to-top {
+    bottom: calc(4.55rem + env(safe-area-inset-bottom, 0px)) !important;
+    right: 0.65rem !important;
+    padding: 0.42rem 0.72rem !important;
+    font-size: 0.74rem !important;
+  }
+
+  .footer {
+    padding: 0.8rem 0.75rem calc(5.2rem + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}

@@ -1,0 +1,1071 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T4 BAB 1 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 4 &bull; BAB 1: PENGENALAN KEPADA KIMIA</div>
+      <div class="ch-en">Form 4 &bull; Chapter 1: Introduction to Chemistry</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 1.1 Perkembangan Bidang Kimia dan Kepentingan dalam Kehidupan &bull; 1.2 Penyiasatan Saintifik dalam Kimia &bull; 1.3 Penggunaan, Pengurusan dan Pengendalian Radas serta Bahan Kimia</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b1_scientific_method.png" alt="t4_b1_scientific_method"/><div class="diagram-cap">Rajah 0.1: Urutan 8 langkah kaedah saintifik dalam penyiasatan kimia<br/><em>Diagram 0.1: Sequence of 8 steps of the scientific method in chemical investigation</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>Maksud Kimia</strong><span class='en-sub'>Definition of Chemistry</span></td><td>Bidang ilmu sains yang mengkaji tentang <strong>struktur, sifat, komposisi dan interaksi antara jirim</strong>.<span class='en-sub'>A field of science that studies the <strong>structures, properties, compositions and interactions between matter</strong>.</span></td></tr>
+<tr><td><strong>Bahan Kimia Harian</strong><span class='en-sub'>Everyday Chemicals</span></td><td>Makanan (pengawet: <strong>asid benzoik</strong>, natrium nitrit), Perubatan (<strong>antibiotik</strong>, analgesik seperti parasetamol), Pertanian (<strong>baja urea</strong>, racun perosak), Industri (cat, polimer, kaca, seramik).<span class='en-sub'>Food (preservatives: <strong>benzoic acid</strong>, sodium nitrite), Medicine (<strong>antibiotics</strong>, analgesics like paracetamol), Agriculture (<strong>urea fertiliser</strong>, pesticides), Industry (paints, polymers, glass, ceramics).</span></td></tr>
+<tr><td><strong>Kerjaya Berkaitan Kimia</strong><span class='en-sub'>Chemistry-related Careers</span></td><td>Ahli farmasi, ahli kimia, jurutera kimia, ahli bioteknologi, ahli forensik, ahli nanoteknologi, ahli kosmetik, doktor perubatan.<span class='en-sub'>Pharmacist, chemist, chemical engineer, biotechnologist, forensic scientist, nanotechnologist, cosmetic chemist, medical doctor.</span></td></tr>
+<tr><td><strong>Kaedah Saintifik &amp; Pemboleh Ubah</strong><span class='en-sub'>Scientific Method &amp; Variables</span></td><td><strong>Pemboleh ubah dimanipulasikan (PM):</strong> diubah secara sengaja. <strong>Pemboleh ubah bergerak balas (PB):</strong> diukur/diperhati. <strong>Pemboleh ubah dimalarkan (PD):</strong> dikekalkan sama.<span class='en-sub'><strong>Manipulated variable (MV):</strong> intentionally changed. <strong>Responding variable (RV):</strong> measured/observed. <strong>Constant variable (CV):</strong> kept fixed.</span></td></tr>
+<tr><td><strong>Peralatan Perlindungan Diri (PPE)</strong><span class='en-sub'>Personal Protective Equipment (PPE)</span></td><td><strong>Gogal</strong> (lindungi mata daripada percikan), <strong>baju makmal</strong> (lindungi kulit/pakaian), <strong>sarung tangan</strong> (kendali bahan mengakis), <strong>topeng muka</strong> (elak hidu wasap), <strong>kasut bertutup</strong>.<span class='en-sub'><strong>Goggles</strong> (protect eyes from splashes), <strong>lab coat</strong> (protect skin/clothes), <strong>gloves</strong> (handle corrosives), <strong>face mask</strong> (avoid inhaling fumes), <strong>covered shoes</strong>.</span></td></tr>
+<tr><td><strong>Peralatan Keselamatan Makmal</strong><span class='en-sub'>Lab Safety Equipment</span></td><td><strong>Kebuk wasap</strong> (eksperimen gas toksik/beracun/mudah meruap seperti Cl₂, Br₂, NO₂), <strong>pencuci mata</strong> (basuh mata terkena bahan kimia), <strong>pancuran keselamatan</strong> (tumpahan besar pada badan), <strong>pemadam api</strong>.<span class='en-sub'><strong>Fume chamber</strong> (experiments with toxic/volatile gases like Cl₂, Br₂, NO₂), <strong>eyewash</strong> (rinse chemical splashes in eyes), <strong>safety shower</strong> (large body spills), <strong>fire extinguisher</strong>.</span></td></tr>
+<tr><td><strong>Penyimpanan Bahan Kimia</strong><span class='en-sub'>Chemical Storage</span></td><td><strong>Logam reaktif (Li, Na, K):</strong> dalam <strong>minyak parafin</strong>. <strong>Terurai oleh cahaya (AgNO₃, H₂O₂, HNO₃ pekat):</strong> dalam <strong>botol kaca gelap</strong>. <strong>Mudah meruap/terbakar:</strong> jauh dari api/haba. <strong>Logam berat/toksik:</strong> bekas berlabel dalam kabinet berkunci.<span class='en-sub'><strong>Reactive metals (Li, Na, K):</strong> in <strong>paraffin oil</strong>. <strong>Light-sensitive (AgNO₃, H₂O₂, conc. HNO₃):</strong> in <strong>dark amber bottles</strong>. <strong>Volatile/flammable:</strong> away from heat/flame. <strong>Heavy metals/toxic:</strong> labelled containers in locked cabinet.</span></td></tr>
+<tr><td><strong>Pelupusan Sisa &amp; Tumpahan Merkuri</strong><span class='en-sub'>Waste Disposal &amp; Mercury Spill</span></td><td>Sisa asid/alkali pekat, pelarut organik &amp; logam berat <strong>tidak boleh dibuang ke dalam singki</strong> — kumpul dalam botol sisa khas berlabel. <strong>Tumpahan merkuri:</strong> lapor guru, jadikan kawasan larangan, <strong>tabur serbuk sulfur</strong> (membentuk merkuri(II) sulfida pepejal tak meruap), hubungi bomba.<span class='en-sub'>Concentrated acids/alkalis, organic solvents &amp; heavy metals <strong>must not be poured into the sink</strong> — collect in labelled waste bottles. <strong>Mercury spill:</strong> inform teacher, cordon area, <strong>sprinkle sulphur powder</strong> (forms non-volatile solid mercury(II) sulphide), call fire department.</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; Format Hipotesis SPM: &quot;Semakin [meningkat/berkurang] [Pemboleh ubah dimanipulasikan], semakin [meningkat/berkurang] [Pemboleh ubah bergerak balas].&quot; <span class='en-inline'>/ SPM Hypothesis Format: &quot;The [higher/lower] the [manipulated variable], the [higher/lower] the [responding variable].&quot;</span></div>
+<div style='margin-top:3px;'>&bull; Format Pemerhatian vs Inferens: Pemerhatian = apa yang dilihat/diukur melalui deria; Inferens = penerangan awal/sebab saintifik bagi pemerhatian. <span class='en-inline'>/ Observation vs Inference: Observation = what is seen/measured via senses; Inference = initial scientific explanation for the observation.</span></div>
+<div style='margin-top:3px;'>&bull; Pengurusan Tumpahan Merkuri (3 Langkah Kunci): Lapor guru → Kawasan larangan → Tabur serbuk sulfur (Hg + S → HgS) → Hubungi Jabatan Bomba. <span class='en-inline'>/ Mercury Spill Protocol (3 Key Steps): Inform teacher → Cordon area → Sprinkle sulphur powder (Hg + S → HgS) → Contact Fire Department.</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Asas Kimia &amp; Keselamatan Makmal)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (Chemistry Basics &amp; Lab Safety)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan bagi setiap pernyataan berikut.<span class='en-sub'>Choose and underline the correct word in brackets for each of the following statements.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Kimia ialah bidang sains yang mengkaji struktur, sifat, komposisi dan interaksi antara ( jirim / bunyi ).<span class='en-sub'>Chemistry is the branch of science that studies the structure, properties, composition and interaction of ( matter / sound ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Logam natrium dan kalium mesti disimpan di dalam ( air suling / minyak parafin ) untuk mengelakkan tindak balas dengan oksigen dan wap air di udara.<span class='en-sub'>Sodium and potassium metals must be stored in ( distilled water / paraffin oil ) to prevent reaction with oxygen and water vapour in the air.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Larutan argentum nitrat dan hidrogen peroksida disimpan di dalam botol kaca ( jernih / gelap ) kerana mudah terurai oleh cahaya matahari.<span class='en-sub'>Silver nitrate and hydrogen peroxide solutions are stored in ( clear / dark ) glass bottles because they decompose easily under sunlight.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Eksperimen yang membebaskan gas klorin atau bromin mesti dijalankan di dalam ( kebuk wasap / peti sejuk ).<span class='en-sub'>Experiments releasing chlorine or bromine gas must be carried out inside a ( fume chamber / refrigerator ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Apabila termometer merkuri pecah, murid hendaklah menaburkan serbuk ( sulfur / natrium klorida ) ke atas tumpahan merkuri tersebut.<span class='en-sub'>When a mercury thermometer breaks, students should sprinkle ( sulphur / sodium chloride ) powder onto the mercury spill.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Padanan Penyimpanan &amp; Pelupusan Bahan Kimia</strong><span class='en-sub'>Drill 2: Chemical Storage &amp; Waste Disposal Matching Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut dengan menyatakan kaedah penyimpanan atau pelupusan yang betul.<span class='en-sub'>Complete the following table by stating the correct storage or disposal method.</span></div>
+<table class="std"><thead><tr><th>Bahan Kimia / Chemical</th><th>Sifat Bahaya / Hazard</th><th>Kaedah Penyimpanan atau Pelupusan / Storage or Disposal Method</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Logam kalium, K / Potassium metal</td><td style='height:26px;'>Sangat reaktif dengan air &amp; udara</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Hidrogen peroksida, H₂O₂</td><td style='height:26px;'>Terurai oleh cahaya matahari</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Sisa pelarut organik (etanol/heksana)</td><td style='height:26px;'>Mudah terbakar &amp; mencemarkan air</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Sisa larutan asid hidroklorik cair (pH 6)</td><td style='height:26px;'>Berasid lemah selepas pencairan</td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Sisa pepejal kaca pecah / serpihan logam</td><td style='height:26px;'>Tajam / pepejal tak larut</td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Mengenal Pasti Pemboleh Ubah dalam Eksperimen</strong><span class='en-sub'>Drill 3: Identifying Variables in an Experiment</span>
+<div style='margin:3px 0 5px;'>Seorang murid menjalankan eksperimen untuk menyiasat kesan suhu air terhadap keterlarutan garam kalium nitrat dalam 50 cm³ air. Nyatakan ketiga-tiga pemboleh ubah dan satu hipotesis.<span class='en-sub'>A student carries out an experiment to investigate the effect of water temperature on the solubility of potassium nitrate salt in 50 cm³ of water. State all three variables and one hypothesis.</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Pemboleh ubah dimanipulasikan (PM):<span class='en-sub'>Manipulated variable (MV):</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Pemboleh ubah bergerak balas (PB):<span class='en-sub'>Responding variable (RV):</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Pemboleh ubah dimalarkan (PD):<span class='en-sub'>Constant variable (CV):</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(4) Hipotesis:<span class='en-sub'>Hypothesis:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Lakaran Radas &amp; Simbol Keselamatan Makmal</strong><span class='en-sub'>Drill 4: Sketching Apparatus &amp; Lab Safety Symbols</span>
+<div style='margin:3px 0 5px;'>Lakarkan radas atau simbol bahaya berikut dengan kemas dan berlabel di dalam kotak yang disediakan.<span class='en-sub'>Sketch the following apparatus or hazard symbols neatly with labels in the boxes provided.</span></div>
+<div class='draw-box'><strong>Kotak A: Susunan radas memanaskan 50 cm³ air di dalam bikar (penunu Bunsen, tungku kaki tiga, kasa dawai, termometer)</strong> / <em>Box A: Apparatus setup to heat 50 cm³ water in a beaker (Bunsen burner, tripod stand, wire gauze, thermometer)</em></div>
+<div class='draw-box'><strong>Kotak B: Simbol bahaya &#x27;Mengakis&#x27; dan &#x27;Mudah Terbakar&#x27;</strong> / <em>Box B: Hazard symbols for &#x27;Corrosive&#x27; and &#x27;Flammable&#x27;</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Bahan Kimia Harian &amp; Kerjaya Kimia)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (Everyday Chemicals &amp; Chemistry Careers)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan bagi setiap pernyataan berikut.<span class='en-sub'>Choose and underline the correct word in brackets for each of the following statements.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Perkataan &#x27;kimia&#x27; berasal daripada perkataan Arab iaitu ( al-kimiya / al-jabar ).<span class='en-sub'>The word &#x27;chemistry&#x27; originates from the Arabic word ( al-kimiya / al-jabar ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Parasetamol dan aspirin ialah contoh ubat jenis ( analgesik / antibiotik ) yang digunakan untuk melegakan kesakitan.<span class='en-sub'>Paracetamol and aspirin are examples of ( analgesics / antibiotics ) used to relieve pain.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Baja urea digunakan dalam bidang ( pertanian / perubatan ) untuk membekalkan nutrien nitrogen kepada tanaman.<span class='en-sub'>Urea fertiliser is used in ( agriculture / medicine ) to supply nitrogen nutrients to crops.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Seorang ( ahli farmasi / ahli geologi ) bertanggungjawab menyediakan ubat-ubatan dan menasihati pesakit tentang dos yang selamat.<span class='en-sub'>A ( pharmacist / geologist ) is responsible for dispensing medicines and advising patients on safe dosages.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Asid askorbik (vitamin C) ditambah ke dalam makanan sebagai ( antioksidan / pewarna ) untuk melambatkan pengoksidaan lemak.<span class='en-sub'>Ascorbic acid (vitamin C) is added to food as an ( antioxidant / colouring ) to slow down fat oxidation.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Padanan PPE &amp; Peralatan Keselamatan Makmal</strong><span class='en-sub'>Drill 6: PPE &amp; Laboratory Safety Equipment Matching Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut dengan menyatakan kategori (PPE / Peralatan Makmal) dan fungsi utamanya.<span class='en-sub'>Complete the following table by stating the category (PPE / Lab Equipment) and its main function.</span></div>
+<table class="std"><thead><tr><th>Peralatan / Equipment</th><th>Kategori / Category</th><th>Fungsi Utama / Main Function</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Gogal keselamatan / Safety goggles</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Baju makmal / Lab coat</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kebuk wasap / Fume chamber</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Pancuran keselamatan / Safety shower</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Pembilas mata / Eyewash station</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Langkah Kaedah Saintifik, Pemerhatian &amp; Inferens</strong><span class='en-sub'>Drill 7: Scientific Method Steps, Observation &amp; Inference</span>
+<div style='margin:3px 0 5px;'>Seorang murid meletakkan dua ketulan gula yang sama jisim ke dalam Bikar P (air 30 °C) dan Bikar Q (air 70 °C). Gula dalam Bikar Q larut sepenuhnya dalam 12 saat manakala dalam Bikar P mengambil masa 45 saat. Jawab soalan berikut.<span class='en-sub'>A student places two sugar cubes of equal mass into Beaker P (30 °C water) and Beaker Q (70 °C water). Sugar in Beaker Q dissolves completely in 12 seconds whereas in Beaker P it takes 45 seconds. Answer the following.</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Nyatakan satu pemerhatian daripada eksperimen ini:<span class='en-sub'>State one observation from this experiment:</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Nyatakan satu inferens bagi pemerhatian tersebut:<span class='en-sub'>State one inference for that observation:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Nyatakan satu pernyataan masalah yang sesuai:<span class='en-sub'>State one suitable problem statement:</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(4) Nyatakan satu hipotesis lengkap bagi penyiasatan ini:<span class='en-sub'>State one complete hypothesis for this investigation:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lakaran Radas Penyukat Jitu &amp; Simbol Bahaya Makmal</strong><span class='en-sub'>Drill 8: Sketching Accurate Measuring Apparatus &amp; Lab Hazard Symbols</span>
+<div style='margin:3px 0 5px;'>Lakarkan radas penyukat dan simbol bahaya berikut dengan kemas serta berlabel lengkap.<span class='en-sub'>Sketch the following measuring apparatus and hazard symbols neatly with complete labels.</span></div>
+<div class='draw-box'><strong>Kotak A: Pipet 25.0 cm³ dan Buret 50 cm³ (labelkan tanda senggatan, pili buret dan aras meniskus mata)</strong> / <em>Box A: 25.0 cm³ Pipette and 50 cm³ Burette (label graduation mark, tap and eye-level meniscus)</em></div>
+<div class='draw-box'><strong>Kotak B: Simbol bahaya &#x27;Toksik / Beracun&#x27; dan &#x27;Merengsa / Berbahaya&#x27;</strong> / <em>Box B: Hazard symbols for &#x27;Toxic&#x27; and &#x27;Irritant / Harmful&#x27;</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (Pelupusan Sisa &amp; Kecemasan Makmal)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (Waste Disposal &amp; Lab Emergencies)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan bagi setiap pernyataan berikut.<span class='en-sub'>Choose and underline the correct word in brackets for each of the following statements.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Larutan akueus yang mempunyai julat pH antara ( 5 hingga 9 / 1 hingga 3 ) boleh dibuang ke dalam singki bersama air mengalir yang banyak.<span class='en-sub'>Aqueous solutions with a pH range between ( 5 and 9 / 1 and 3 ) may be poured into the sink with plenty of running water.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Semasa mencairkan asid pekat, kita mesti menuang ( asid pekat ke dalam air / air ke dalam asid pekat ) secara perlahan-lahan.<span class='en-sub'>When diluting concentrated acid, we must pour ( concentrated acid into water / water into concentrated acid ) slowly.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Sisa larutan yang mengandungi ion logam berat seperti plumbum(II) mesti disimpan di dalam ( botol sisa khas berlabel / longkang makmal ).<span class='en-sub'>Waste solutions containing heavy metal ions such as lead(II) must be stored in ( labelled special waste bottles / laboratory drains ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Apabila serbuk sulfur ditaburkan ke atas tumpahan merkuri, pepejal tidak meruap ( merkuri(II) sulfida / merkuri(II) oksida ) terbentuk.<span class='en-sub'>When sulphur powder is sprinkled onto a mercury spill, non-volatile solid ( mercury(II) sulphide / mercury(II) oxide ) is formed.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Jika mata terkena percikan larutan alkali, mata hendaklah dibilas dengan air mengalir sekurang-kurangnya ( 15 minit / 10 saat ).<span class='en-sub'>If eyes are splashed with alkali solution, they must be rinsed with running water for at least ( 15 minutes / 10 seconds ).</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual Pengelasan Bahan Kimia Harian Mengikut Sektor</strong><span class='en-sub'>Drill 10: Classification Table of Everyday Chemicals by Sector</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut dengan menyatakan sektor kegunaan (Makanan / Perubatan / Pertanian / Industri) dan satu fungsi utamanya.<span class='en-sub'>Complete the following table by stating the sector of use (Food / Medicine / Agriculture / Industry) and one main function.</span></div>
+<table class="std"><thead><tr><th>Bahan Kimia / Chemical</th><th>Sektor / Sector</th><th>Fungsi Utama / Main Function</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Penisilin / Penicillin</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Herbisid / Herbicide</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Mononatrium glutamat (MSG)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Polivinil klorida (PVC)</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Natrium nitrit / Sodium nitrite</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Pemboleh Ubah, Definisi Secara Operasi &amp; Langkah Berjaga-jaga</strong><span class='en-sub'>Drill 11: Variables, Operational Definition &amp; Precautions</span>
+<div style='margin:3px 0 5px;'>Seorang murid menjalankan eksperimen untuk menyiasat kesan saiz zarah garam (halus vs kasar) terhadap masa yang diambil untuk 5.0 g garam larut sepenuhnya dalam 50 cm³ air pada suhu 30 °C. Lengkapkan ruang jawapan berikut.<span class='en-sub'>A student carries out an experiment to investigate the effect of salt particle size (fine vs coarse) on the time taken for 5.0 g of salt to dissolve completely in 50 cm³ of water at 30 °C. Complete the following.</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Pemboleh ubah dimanipulasikan (PM):<span class='en-sub'>Manipulated variable (MV):</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Pemboleh ubah bergerak balas (PB):<span class='en-sub'>Responding variable (RV):</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Definisi secara operasi bagi kadar pelarutan garam:<span class='en-sub'>Operational definition for the rate of dissolving salt:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(4) Nyatakan satu langkah berjaga-jaga semasa eksperimen:<span class='en-sub'>State one precaution during the experiment:</span></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lakaran Radas Pentitratan &amp; Carta Alir Tumpahan Merkuri</strong><span class='en-sub'>Drill 12: Sketching Titration Setup &amp; Mercury Spill Flowchart</span>
+<div style='margin:3px 0 5px;'>Lakarkan susunan radas dan carta alir keselamatan berikut di dalam kotak yang disediakan.<span class='en-sub'>Sketch the apparatus setup and safety flowchart in the boxes provided.</span></div>
+<div class='draw-box'><strong>Kotak A: Susunan radas pentitratan (buret diapit pada kaki retort, kelalang kon di atas jubin putih)</strong> / <em>Box A: Titration apparatus setup (burette clamped on retort stand, conical flask on white tile)</em></div>
+<div class='draw-box'><strong>Kotak B: Carta alir 4 langkah pengurusan tumpahan merkuri mengikut urutan betul</strong> / <em>Box B: 4-step flowchart of mercury spill management in the correct order</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Antara yang berikut, yang manakah mendefinisikan bidang kimia dengan paling tepat?<span class='en-sub'>Which of the following most accurately defines the field of chemistry?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kajian tentang benda hidup dan organisma mikro<span class='en-sub'>Study of living things and microorganisms</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kajian tentang struktur, sifat, komposisi dan interaksi antara jirim<span class='en-sub'>Study of structures, properties, compositions and interactions between matter</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kajian tentang daya, gerakan, cahaya dan gelombang elektrik<span class='en-sub'>Study of forces, motion, light and electrical waves</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kajian tentang pergerakan planet dan objek di angkasa lepas<span class='en-sub'>Study of planetary motion and objects in outer space</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Antara bahan kimia berikut, yang manakah biasa digunakan sebagai pengawet makanan dalam sos cili?<span class='en-sub'>Which of the following chemicals is commonly used as a food preservative in chilli sauce?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Asid benzoik<span class='en-sub'>Benzoic acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ammonium sulfat<span class='en-sub'>Ammonium sulphate</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kalsium karbonat<span class='en-sub'>Calcium carbonate</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kuprum(II) sulfat<span class='en-sub'>Copper(II) sulphate</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Seorang profesional menganalisis sampel DNA, kesan dadah dan bukti toksikologi daripada tempat kejadian jenayah. Apakah kerjaya beliau?<span class='en-sub'>A professional analyses DNA samples, drug traces and toxicology evidence from a crime scene. What is their career?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ahli agronomi<span class='en-sub'>Agronomist</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ahli kosmetik<span class='en-sub'>Cosmetic chemist</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ahli sains forensik<span class='en-sub'>Forensic scientist</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jurutera geoteknik<span class='en-sub'>Geotechnical engineer</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Apakah fungsi utama pemakaian gogal semasa menjalankan eksperimen pemanasan asid di dalam makmal?<span class='en-sub'>What is the main function of wearing goggles when carrying out an acid heating experiment in the laboratory?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Mengelakkan wap asid daripada terhidu melalui hidung<span class='en-sub'>Preventing acid vapours from being inhaled through the nose</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Melindungi kulit tangan daripada luka dan melecur<span class='en-sub'>Protecting the skin of the hands from cuts and burns</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mengurangkan keamatan cahaya nyalaan penunu Bunsen<span class='en-sub'>Reducing the light intensity of the Bunsen burner flame</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Melindungi mata daripada terkena percikan bahan kimia mengakis<span class='en-sub'>Protecting the eyes from splashes of corrosive chemicals</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Logam litium, natrium dan kalium mesti disimpan di dalam minyak parafin. Mengapakah kaedah penyimpanan ini diperlukan?<span class='en-sub'>Lithium, sodium and potassium metals must be stored in paraffin oil. Why is this storage method necessary?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Logam tersebut mudah terurai apabila terdedah kepada cahaya<span class='en-sub'>The metals decompose easily when exposed to light</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Logam tersebut sangat reaktif terhadap oksigen dan wap air di udara<span class='en-sub'>The metals are highly reactive towards oxygen and water vapour in air</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Logam tersebut mudah meruap menjadi gas toksik pada suhu bilik<span class='en-sub'>The metals vaporise easily into toxic gases at room temperature</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Minyak parafin meningkatkan kekerasan permukaan logam tersebut<span class='en-sub'>Paraffin oil increases the surface hardness of the metals</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Peralatan keselamatan makmal manakah yang digunakan untuk menjalankan eksperimen yang membebaskan gas nitrogen dioksida, NO₂ yang beracun?<span class='en-sub'>Which laboratory safety equipment is used to carry out an experiment that releases toxic nitrogen dioxide gas, NO₂?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kebuk wasap<span class='en-sub'>Fume chamber</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pancuran keselamatan<span class='en-sub'>Safety shower</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pembilas mata<span class='en-sub'>Eyewash station</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Alat pemadam api CO₂<span class='en-sub'>CO₂ fire extinguisher</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Antara bahan kimia berikut, yang manakah mesti disimpan di dalam botol kaca gelap (berwarna perang)?<span class='en-sub'>Which of the following chemicals must be stored in dark (amber) glass bottles?</span></div>
+<div class="k1-stmts">
+<div>I   Larutan argentum nitrat, AgNO₃<span class='en-sub' style='margin-left:18px;'>I   Silver nitrate solution, AgNO₃</span></div>
+<div>II  Hidrogen peroksida, H₂O₂<span class='en-sub' style='margin-left:18px;'>II  Hydrogen peroxide, H₂O₂</span></div>
+<div>III Asid nitrik pekat, HNO₃<span class='en-sub' style='margin-left:18px;'>III Concentrated nitric acid, HNO₃</span></div>
+<div>IV  Larutan natrium klorida, NaCl<span class='en-sub' style='margin-left:18px;'>IV  Sodium chloride solution, NaCl</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Dalam kaedah saintifik, apakah istilah bagi pernyataan umum yang menghubungkan pemboleh ubah dimanipulasikan dengan pemboleh ubah bergerak balas yang masih perlu diuji?<span class='en-sub'>In the scientific method, what is the term for a general statement relating the manipulated variable to the responding variable that still needs to be tested?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Inferens<span class='en-sub'>Inference</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kesimpulan<span class='en-sub'>Conclusion</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pemerhatian<span class='en-sub'>Observation</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Hipotesis<span class='en-sub'>Hypothesis</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Mengapakah sisa pelarut organik seperti heksana dan etanol tidak boleh dibuang terus ke dalam singki makmal?<span class='en-sub'>Why should organic solvent wastes such as hexane and ethanol not be poured directly into the laboratory sink?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pelarut organik mudah meruap, mudah terbakar dan mencemarkan sumber air<span class='en-sub'>Organic solvents are volatile, flammable and pollute water sources</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pelarut organik akan membeku dan menyumbat paip saliran air<span class='en-sub'>Organic solvents will freeze and clog drainage pipes</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pelarut organik bertindak balas dengan air membentuk letupan kuat<span class='en-sub'>Organic solvents react with water causing a violent explosion</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pelarut organik meneutralkan semua asid di dalam sistem saliran<span class='en-sub'>Organic solvents neutralise all acids in the drainage system</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Apakah tujuan utama menaburkan serbuk sulfur ke atas tumpahan merkuri daripada termometer yang pecah?<span class='en-sub'>What is the main purpose of sprinkling sulphur powder onto a mercury spill from a broken thermometer?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Menyejukkan merkuri supaya bertukar menjadi ais<span class='en-sub'>Cooling the mercury so that it turns into ice</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bertindak balas dengan merkuri membentuk sebatian pepejal yang tidak meruap<span class='en-sub'>Reacting with mercury to form a non-volatile solid compound</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Melarutkan merkuri supaya boleh dibilas ke dalam singki<span class='en-sub'>Dissolving the mercury so it can be rinsed into the sink</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menyerap warna perak merkuri agar mudah dilihat<span class='en-sub'>Absorbing the silver colour of mercury for visibility</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Susun langkah penyiasatan saintifik berikut mengikut urutan yang betul:<br/>P: Mengenal pasti pemboleh ubah<br/>Q: Membuat pemerhatian<br/>R: Membuat hipotesis<br/>S: Mengumpul dan mentafsir data<span class='en-sub'>Arrange the following scientific investigation steps in the correct sequence:<br/>P: Identifying variables  |  Q: Making observations  |  R: Making a hypothesis  |  S: Collecting and interpreting data</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Q → P → R → S</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>R → Q → P → S</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Q → R → P → S</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>P → Q → R → S</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Antara bahan sisa makmal berikut, yang manakah BOLEH dibuang ke dalam singki sambil mengalirkan air paip yang banyak?<span class='en-sub'>Which of the following laboratory wastes CAN be disposed of into the sink with plenty of running tap water?</span></div>
+<div class="k1-stmts">
+<div>I   Larutan natrium klorida cair (pH 7)<span class='en-sub' style='margin-left:18px;'>I   Dilute sodium chloride solution (pH 7)</span></div>
+<div>II  Asid etanoik sangat cair dengan pH 6<span class='en-sub' style='margin-left:18px;'>II  Very dilute ethanoic acid of pH 6</span></div>
+<div>III Larutan plumbum(II) nitrat, Pb(NO₃)₂<span class='en-sub' style='margin-left:18px;'>III Lead(II) nitrate solution, Pb(NO₃)₂</span></div>
+<div>IV  Asid sulfurik pekat (pH 1)<span class='en-sub' style='margin-left:18px;'>IV  Concentrated sulphuric acid (pH 1)</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>III dan IV sahaja<span class='en-sub'>III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Bagaimanakah pengawetan makanan menggunakan kaedah nanoteknologi dan pembungkusan pintar memberi manfaat kepada industri makanan?<span class='en-sub'>How does food preservation using nanotechnology and smart packaging benefit the food industry?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Menghapuskan keperluan semua nutrien dalam makanan<span class='en-sub'>Eliminating the need for all nutrients in food</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menjadikan makanan tidak perlu disimpan di tempat bersih<span class='en-sub'>Making food unnecessary to store in clean places</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Meningkatkan jisim makanan tanpa menambah bahan mentah<span class='en-sub'>Increasing the mass of food without adding raw materials</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Memanjangkan jangka hayat makanan dan mengesan kerosakan awal<span class='en-sub'>Extending food shelf life and detecting early spoilage</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>Seorang murid melihat ketulan ais melebur lebih cepat apabila ditaburkan garam biasa. Antara yang berikut, yang manakah merupakan suatu INFERENS yang tepat?<span class='en-sub'>A student sees ice cubes melting faster when table salt is sprinkled on them. Which of the following is an accurate INFERENCE?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ketulan ais berubah daripada pepejal kepada cecair dalam 3 minit<span class='en-sub'>Ice cubes changed from solid to liquid in 3 minutes</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kehadiran garam merendahkan takat lebur ais<span class='en-sub'>The presence of salt lowers the melting point of ice</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Suhu air di dalam bikar ialah 0 °C<span class='en-sub'>The temperature of water in the beaker is 0 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Garam biasa berwarna putih dan berbentuk hablur<span class='en-sub'>Table salt is white and crystalline</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Mengapakah asid sulfurik pekat mesti dituang perlahan-lahan ke dalam air, dan BUKAN air dituang ke dalam asid pekat?<span class='en-sub'>Why must concentrated sulphuric acid be poured slowly into water, and NOT water into concentrated acid?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Air lebih tumpat daripada asid sulfurik pekat<span class='en-sub'>Water is denser than concentrated sulphuric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Asid pekat tidak larut jika air dituang dari atas<span class='en-sub'>Concentrated acid does not dissolve if water is poured from above</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tindak balas sangat eksotermik; menuang air ke dalam asid menyebabkan percikan asid panas yang berbahaya<span class='en-sub'>The reaction is highly exothermic; pouring water into acid causes dangerous splashes of hot acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menuang air ke dalam asid menghasilkan gas hidrogen mudah meletup<span class='en-sub'>Pouring water into acid produces explosive hydrogen gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>Dalam satu eksperimen pentitratan, seorang murid perlu menyukat tepat 25.0 cm³ larutan natrium hidroksida ke dalam kelalang kon. Radas manakah yang paling sesuai digunakan?<span class='en-sub'>In a titration experiment, a student needs to measure accurately 25.0 cm³ of sodium hydroxide solution into a conical flask. Which apparatus is most suitable?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bikar 100 cm³<span class='en-sub'>100 cm³ beaker</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kelalang kon 250 cm³<span class='en-sub'>250 cm³ conical flask</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Silinder penyukat 100 cm³<span class='en-sub'>100 cm³ measuring cylinder</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pipet 25.0 cm³<span class='en-sub'>25.0 cm³ pipette</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>Semasa amali, mata seorang murid terkena percikan larutan natrium hidroksida 1.0 mol dm⁻³. Apakah tindakan segera yang paling tepat perlu dilakukan?<span class='en-sub'>During a practical, a student&#x27;s eye is splashed with 1.0 mol dm⁻³ sodium hydroxide solution. What is the most appropriate immediate action?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bilas mata segera dengan air mengalir menggunakan pembilas mata sekurang-kurangnya 15 minit dan dapatkan rawatan perubatan<span class='en-sub'>Rinse the eye immediately with running water at the eyewash station for at least 15 minutes and seek medical attention</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Titiskan larutan asid hidroklorik cair ke dalam mata untuk meneutralkan alkali<span class='en-sub'>Drop dilute hydrochloric acid into the eye to neutralise the alkali</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gosok mata dengan tuala kering dan tutup dengan kain kasa<span class='en-sub'>Rub the eye with a dry towel and cover with gauze</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Tunggu selama 10 minit untuk melihat sama ada mata menjadi merah sebelum membasuhnya<span class='en-sub'>Wait 10 minutes to see if the eye turns red before rinsing</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>Pembantu makmal menerima empat botol bahan kimia baharu: logam natrium, etanol, larutan argentum nitrat dan larutan plumbum(II) nitrat. Padanan penyimpanan manakah yang BETUL untuk keempat-empat bahan tersebut?<span class='en-sub'>A lab assistant receives four new chemical bottles: sodium metal, ethanol, silver nitrate solution and lead(II) nitrate solution. Which storage matching is CORRECT?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Natrium: botol gelap; Etanol: minyak parafin; AgNO₃: rak terbuka; Pb(NO₃)₂: peti sejuk<span class='en-sub'>Sodium: dark bottle; Ethanol: paraffin oil; AgNO₃: open shelf; Pb(NO₃)₂: fridge</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Natrium: minyak parafin; Etanol: jauh dari sumber api; AgNO₃: botol kaca gelap; Pb(NO₃)₂: kabinet berkunci berlabel<span class='en-sub'>Sodium: paraffin oil; Ethanol: away from flame; AgNO₃: dark glass bottle; Pb(NO₃)₂: locked labelled cabinet</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Natrium: air suling; Etanol: botol gelap; AgNO₃: minyak parafin; Pb(NO₃)₂: bawah singki<span class='en-sub'>Sodium: distilled water; Ethanol: dark bottle; AgNO₃: paraffin oil; Pb(NO₃)₂: under sink</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Natrium: kabinet berkunci kering; Etanol: dekat penunu Bunsen; AgNO₃: botol plastik jernih; Pb(NO₃)₂: rak terbuka<span class='en-sub'>Sodium: dry locked cabinet; Ethanol: near Bunsen burner; AgNO₃: clear plastic bottle; Pb(NO₃)₂: open shelf</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>Rajah menunjukkan graf keterlarutan dua jenis garam, X dan Y, melawan suhu air. Berdasarkan graf tersebut, berapakah perbezaan keterlarutan antara garam X dengan garam Y pada suhu 60 °C?<span class='en-sub'>The diagram shows solubility graphs of two salts, X and Y, against water temperature. Based on the graph, what is the difference in solubility between salt X and salt Y at 60 °C?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b1_solubility_graph.png" alt="t4_b1_solubility_graph"/><div class="diagram-cap">Rajah 19: Graf keterlarutan Garam X dan Garam Y melawan suhu air<br/><em>Diagram 19: Solubility graph of Salt X and Salt Y against water temperature</em></div></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>37.3 g per 100 g air<span class='en-sub'>37.3 g per 100 g water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>110.0 g per 100 g air<span class='en-sub'>110.0 g per 100 g water</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>72.7 g per 100 g air<span class='en-sub'>72.7 g per 100 g water</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>147.3 g per 100 g air<span class='en-sub'>147.3 g per 100 g water</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Seorang murid ingin menyiasat kesan suhu air terhadap kadar pelarutan gula. Dalam Bikar A, beliau menggunakan 10 g gula kiub dalam 100 cm³ air (30 °C) tanpa dikacau. Dalam Bikar B, beliau menggunakan 10 g gula halus dalam 100 cm³ air (60 °C) dan dikacau. Mengapakah keputusan eksperimen ini TIDAK SAH?<span class='en-sub'>A student investigates the effect of water temperature on the rate of dissolving sugar. In Beaker A, 10 g sugar cube in 100 cm³ water (30 °C) unstirred; in Beaker B, 10 g fine sugar in 100 cm³ water (60 °C) stirred. Why is this experiment INVALID?</span></div>
+<div class="k1-stmts">
+<div>I   Saiz zarah gula tidak dimalarkan (kiub vs halus)<span class='en-sub' style='margin-left:18px;'>I   Particle size of sugar was not kept constant (cube vs fine)</span></div>
+<div>II  Kadar pengacauan tidak dimalarkan (tidak dikacau vs dikacau)<span class='en-sub' style='margin-left:18px;'>II  Rate of stirring was not kept constant (unstirred vs stirred)</span></div>
+<div>III Isi padu air tidak dimalarkan<span class='en-sub' style='margin-left:18px;'>III Volume of water was not kept constant</span></div>
+<div>IV  Jisim gula tidak dimalarkan<span class='en-sub' style='margin-left:18px;'>IV  Mass of sugar was not kept constant</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Perkataan &#x27;kimia&#x27; yang digunakan hari ini berasal daripada perkataan Arab &#x27;al-kimiya&#x27;. Apakah maksud asal perkataan tersebut?<span class='en-sub'>The word &#x27;chemistry&#x27; used today originates from the Arabic word &#x27;al-kimiya&#x27;. What was the original meaning associated with this term?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ilmu mengubah logam asas kepada emas dan mengkaji transformasi jirim<span class='en-sub'>The art of transforming base metals into gold and studying transformations of matter</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ilmu pengukuran luas tanah dan bentuk geometri bangunan<span class='en-sub'>The science of measuring land area and geometric shapes of buildings</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kajian tentang pergerakan bintang dan kalendar bulan<span class='en-sub'>The study of star movements and lunar calendars</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Teknik penanaman pokok herba di kawasan padang pasir<span class='en-sub'>Techniques of cultivating herbal plants in desert regions</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Antara bahan kimia perubatan berikut, yang manakah dikelaskan sebagai analgesik untuk melegakan sakit kepala dan demam ringan?<span class='en-sub'>Which of the following medicinal chemicals is classified as an analgesic to relieve headaches and mild fever?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Penisilin<span class='en-sub'>Penicillin</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Parasetamol<span class='en-sub'>Paracetamol</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Streptomisin<span class='en-sub'>Streptomycin</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Insulin</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Apakah fungsi utama penggunaan baja urea dalam bidang pertanian moden?<span class='en-sub'>What is the main function of using urea fertiliser in modern agriculture?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Membunuh serangga perosak pada daun tanaman<span class='en-sub'>Killing insect pests on crop leaves</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mencegah pertumbuhan kulat pada buah yang disimpan<span class='en-sub'>Preventing fungal growth on stored fruits</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Membekalkan nutrien nitrogen bagi menggalakkan pertumbuhan tanaman<span class='en-sub'>Supplying nitrogen nutrients to promote plant growth</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Mengawet hasil pertanian supaya tahan selama bertahun-tahun<span class='en-sub'>Preserving harvested crops to last for years</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Seorang saintis menggunakan mikroorganisma dan enzim untuk menghasilkan insulin manusia serta bahan api bio. Apakah kerjaya beliau?<span class='en-sub'>A scientist uses microorganisms and enzymes to produce human insulin and biofuels. What is their career?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ahli metalurgi<span class='en-sub'>Metallurgist</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ahli kriminologi<span class='en-sub'>Criminologist</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ahli astronomi<span class='en-sub'>Astronomer</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ahli bioteknologi<span class='en-sub'>Biotechnologist</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Apakah kegunaan utama pancuran keselamatan yang dipasang di dalam makmal kimia?<span class='en-sub'>What is the main use of a safety shower installed in a chemistry laboratory?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Membilas bahagian badan dengan segera apabila terkena tumpahan bahan kimia yang banyak<span class='en-sub'>Immediately rinsing the body when exposed to a large chemical spill</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mencuci radas kaca seperti bikar dan tabung uji selepas eksperimen<span class='en-sub'>Washing glassware such as beakers and test tubes after experiments</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Menyejukkan larutan panas dengan cepat sebelum ditimbang<span class='en-sub'>Rapidly cooling hot solutions before weighing</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menyedut keluar asap beracun dari ruang makmal<span class='en-sub'>Extracting toxic fumes from the laboratory space</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Mengapakah murid diwajibkan memakai kasut bertutup dan dilarang memakai selipar di dalam makmal kimia?<span class='en-sub'>Why are students required to wear covered shoes and prohibited from wearing slippers in a chemistry laboratory?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Supaya murid dapat berjalan lebih laju di dalam makmal<span class='en-sub'>So that students can walk faster inside the laboratory</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk melindungi kaki daripada tumpahan bahan kimia dan serpihan kaca pecah<span class='en-sub'>To protect the feet from chemical spills and broken glass shards</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk mengelakkan lantai makmal menjadi licin<span class='en-sub'>To prevent the laboratory floor from becoming slippery</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Supaya bunyi tapak kaki tidak mengganggu eksperimen<span class='en-sub'>So that footsteps do not disturb the experiment</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah merupakan produk kimia daripada sektor industri pembuatan?<span class='en-sub'>Which of the following materials are chemical products from the manufacturing industry sector?</span></div>
+<div class="k1-stmts">
+<div>I   Cat akrilik<span class='en-sub' style='margin-left:18px;'>I   Acrylic paint</span></div>
+<div>II  Polimer polivinil klorida (PVC)<span class='en-sub' style='margin-left:18px;'>II  Polyvinyl chloride (PVC) polymer</span></div>
+<div>III Seramik dan kaca borosilikat<span class='en-sub' style='margin-left:18px;'>III Ceramics and borosilicate glass</span></div>
+<div>IV  Antibiotik penisilin<span class='en-sub' style='margin-left:18px;'>IV  Penicillin antibiotic</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Dalam sesuatu penyiasatan saintifik, apakah yang dimaksudkan dengan pemboleh ubah bergerak balas?<span class='en-sub'>In a scientific investigation, what is meant by the responding variable?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Faktor yang dikekalkan sama sepanjang eksperimen<span class='en-sub'>The factor kept the same throughout the experiment</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Faktor yang diubah secara sengaja sebelum eksperimen<span class='en-sub'>The factor intentionally changed before the experiment</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Langkah berjaga-jaga yang diambil bagi mengelakkan ralat<span class='en-sub'>The precaution taken to prevent experimental error</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Faktor yang diukur atau diperhatikan sebagai hasil perubahan pemboleh ubah dimanipulasikan<span class='en-sub'>The factor measured or observed as a result of changing the manipulated variable</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Mengapakah bahan kimia bertoksik seperti merkuri(II) klorida dan plumbum(II) nitrat mesti disimpan di dalam bekas berlabel di dalam kabinet berkunci?<span class='en-sub'>Why must toxic chemicals such as mercury(II) chloride and lead(II) nitrate be stored in labelled containers inside a locked cabinet?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk mengelakkan akses tanpa kebenaran, penyalahgunaan dan risiko keracunan<span class='en-sub'>To prevent unauthorised access, misuse and risk of poisoning</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kerana bahan tersebut mudah meletup jika terkena udara sejuk<span class='en-sub'>Because the substances explode easily when exposed to cold air</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk mempercepatkan tindak balas kimia di dalam botol simpanan<span class='en-sub'>To speed up chemical reactions inside the storage bottles</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kerana bahan tersebut mudah menyejat menjadi gas oksigen<span class='en-sub'>Because the substances easily evaporate into oxygen gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Mengapakah sisa pepejal seperti serpihan kaca dan kepingan logam yang tidak larut dilarang dibuang ke dalam singki makmal?<span class='en-sub'>Why are solid wastes such as glass shards and insoluble metal pieces prohibited from being thrown into the laboratory sink?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Sisa pepejal akan meningkatkan keasidan air paip<span class='en-sub'>Solid waste will increase the acidity of tap water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Sisa pepejal boleh menyumbat saluran paip dan mencederakan pekerja penyelenggaraan<span class='en-sub'>Solid waste can clog drainage pipes and injure maintenance workers</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kaca bertindak balas dengan air menghasilkan gas toksik<span class='en-sub'>Glass reacts with water to produce toxic gases</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Logam akan mencair di dalam paip plastik<span class='en-sub'>Metals will melt inside plastic pipes</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Bagaimanakah aplikasi kimia hijau dalam industri pembuatan menyumbang kepada kelestarian alam sekitar?<span class='en-sub'>How does the application of green chemistry in manufacturing contribute to environmental sustainability?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Meningkatkan penggunaan pelarut organik bertoksik untuk hasil lebih cepat<span class='en-sub'>Increasing the use of toxic organic solvents for faster yield</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Membuang sisa kimia industri terus ke laut dalam<span class='en-sub'>Discharging industrial chemical waste directly into the deep sea</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Mengurangkan penghasilan sisa berbahaya, menjimatkan tenaga dan menggunakan bahan mesra alam<span class='en-sub'>Reducing hazardous waste generation, conserving energy and using eco-friendly materials</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menggantikan semua produk semula jadi dengan bahan tidak terbiodegradasi<span class='en-sub'>Replacing all natural products with non-biodegradable materials</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Antara amalan keselamatan berikut, yang manakah WAJIB dipatuhi semasa memanaskan suatu cecair di dalam tabung uji?<span class='en-sub'>Which of the following safety practices MUST be followed when heating a liquid in a test tube?</span></div>
+<div class="k1-stmts">
+<div>I   Halakan mulut tabung uji menjauhi diri sendiri dan rakan sekelas<span class='en-sub' style='margin-left:18px;'>I   Point the mouth of the test tube away from yourself and classmates</span></div>
+<div>II  Pakai gogal keselamatan sepanjang proses pemanasan<span class='en-sub' style='margin-left:18px;'>II  Wear safety goggles throughout the heating process</span></div>
+<div>III Isi tabung uji hingga penuh agar cecair cepat mendidih<span class='en-sub' style='margin-left:18px;'>III Fill the test tube to the brim so the liquid boils quickly</span></div>
+<div>IV  Gunakan pemegang tabung uji untuk memegang tabung uji<span class='en-sub' style='margin-left:18px;'>IV  Use a test tube holder to hold the test tube</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Apabila pita magnesium dimasukkan ke dalam asid hidroklorik cair, suatu tindak balas berlaku. Antara pernyataan berikut, yang manakah merupakan suatu PEMERHATIAN yang betul?<span class='en-sub'>When a magnesium ribbon is placed into dilute hydrochloric acid, a reaction occurs. Which of the following statements is a correct OBSERVATION?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Gelembung gas tidak berwarna terbebas dan pita magnesium semakin larut<span class='en-sub'>Colourless gas bubbles are released and the magnesium ribbon dissolves</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Gas hidrogen dihasilkan daripada tindak balas penyesaran<span class='en-sub'>Hydrogen gas is produced from a displacement reaction</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Magnesium lebih elektropositif daripada hidrogen<span class='en-sub'>Magnesium is more electropositive than hydrogen</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Larutan magnesium klorida terbentuk di dalam tabung uji<span class='en-sub'>Magnesium chloride solution is formed in the test tube</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Mengapakah air klorin dan air bromin disimpan di dalam botol kaca gelap bertutup rapat dan diletakkan di kawasan sejuk serta berventilasi baik?<span class='en-sub'>Why are chlorine water and bromine water stored in tightly sealed dark glass bottles in a cool, well-ventilated area?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kerana kedua-duanya merupakan logam reaktif yang bertindak balas dengan air<span class='en-sub'>Because both are reactive metals that react with water</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kerana kedua-duanya mudah terurai oleh cahaya dan membebaskan wap toksik yang mudah meruap<span class='en-sub'>Because both decompose easily under light and release volatile toxic fumes</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kerana botol jernih akan bertindak balas secara kimia dengan halogen<span class='en-sub'>Because clear bottles react chemically with halogens</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk mengekalkan suhu air melebihi 80 °C sepanjang masa<span class='en-sub'>To maintain water temperature above 80 °C at all times</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Antara sisa bahan kimia berikut, yang manakah MESTI dikumpulkan dalam botol sisa khas berlabel dan dilarang dibuang terus ke dalam singki?<span class='en-sub'>Which of the following chemical wastes MUST be collected in labelled special waste bottles and are prohibited from direct sink disposal?</span></div>
+<div class="k1-stmts">
+<div>I   Asid nitrik pekat (pH 1)<span class='en-sub' style='margin-left:18px;'>I   Concentrated nitric acid (pH 1)</span></div>
+<div>II  Sisa pelarut organik kloroform<span class='en-sub' style='margin-left:18px;'>II  Organic solvent chloroform waste</span></div>
+<div>III Larutan kalium klorida cair (pH 7)<span class='en-sub' style='margin-left:18px;'>III Dilute potassium chloride solution (pH 7)</span></div>
+<div>IV  Larutan plumbum(II) asetat<span class='en-sub' style='margin-left:18px;'>IV  Lead(II) acetate solution</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Dalam satu eksperimen pentitratan asid-bes, seorang murid perlu menyukat 18.45 cm³ asid hidroklorik cair dengan kejituan 0.05 cm³. Radas penyukat manakah yang paling sesuai?<span class='en-sub'>In an acid-base titration experiment, a student needs to dispense 18.45 cm³ of dilute hydrochloric acid to an accuracy of 0.05 cm³. Which measuring apparatus is most suitable?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bikar 50 cm³<span class='en-sub'>50 cm³ beaker</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Silinder penyukat 50 cm³<span class='en-sub'>50 cm³ measuring cylinder</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pipet 25.0 cm³<span class='en-sub'>25.0 cm³ pipette</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Buret 50 cm³<span class='en-sub'>50 cm³ burette</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>Rajah menunjukkan graf keterlarutan Garam X (KNO₃) dan Garam Y (NaCl) melawan suhu air. Pada suhu manakah Garam Y mempunyai keterlarutan yang LEBIH TINGGI daripada Garam X?<span class='en-sub'>The diagram shows the solubility graphs of Salt X (KNO₃) and Salt Y (NaCl) against water temperature. At which temperature does Salt Y have a HIGHER solubility than Salt X?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b1_solubility_graph.png" alt="t4_b1_solubility_graph"/><div class="diagram-cap">Rajah 37: Graf keterlarutan Garam X dan Garam Y melawan suhu air<br/><em>Diagram 37: Solubility graph of Salt X and Salt Y against water temperature</em></div></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>20 °C</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>40 °C</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>60 °C</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>80 °C</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>Semasa amali, sedikit etanol yang tertumpah di dalam piring penyejat tiba-tiba terbakar dengan api kecil. Apakah tindakan segera yang PALING TEPAT?<span class='en-sub'>During a practical, a small amount of ethanol in an evaporating dish suddenly catches fire with a small flame. What is the MOST APPROPRIATE immediate action?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tiup api kuat-kuat dengan mulut sehingga padam<span class='en-sub'>Blow hard on the flame with your mouth until it goes out</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Padamkan penunu Bunsen, tutup api dengan selimut api atau kain lembap (atau guna pemadam api CO₂) dan maklumkan guru<span class='en-sub'>Turn off the Bunsen burner, smother the flame with a fire blanket or damp cloth (or use a CO₂ extinguisher) and inform the teacher</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Siramkan air paip sebanyak mungkin dari bikar ke atas etanol yang sedang terbakar<span class='en-sub'>Pour as much tap water as possible from a beaker onto the burning ethanol</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Lari keluar tanpa memberitahu sesiapa di dalam makmal<span class='en-sub'>Run out without informing anyone in the laboratory</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>Seorang murid ingin menyiasat kesan saiz zarah marmar (kalsium karbonat) terhadap masa yang diambil untuk mengumpul 30 cm³ gas karbon dioksida dengan asid hidroklorik cair. Antara pemboleh ubah berikut, yang manakah MESTI dimalarkan?<span class='en-sub'>A student investigates the effect of marble (calcium carbonate) particle size on the time taken to collect 30 cm³ of carbon dioxide gas with dilute hydrochloric acid. Which variables MUST be kept constant?</span></div>
+<div class="k1-stmts">
+<div>I   Jisim marmar yang digunakan<span class='en-sub' style='margin-left:18px;'>I   Mass of marble used</span></div>
+<div>II  Isi padu dan kepekatan asid hidroklorik cair<span class='en-sub' style='margin-left:18px;'>II  Volume and concentration of dilute hydrochloric acid</span></div>
+<div>III Suhu awal asid hidroklorik<span class='en-sub' style='margin-left:18px;'>III Initial temperature of hydrochloric acid</span></div>
+<div>IV  Masa untuk mengumpul 30 cm³ gas<span class='en-sub' style='margin-left:18px;'>IV  Time taken to collect 30 cm³ of gas</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Seorang murid merekodkan keterlarutan Garam X (g/100 g air) pada lima suhu: 30 °C = 46 g; 40 °C = 64 g; 50 °C = 18 g; 60 °C = 110 g; 70 °C = 138 g. Apakah tindakan saintifik yang PALING TEPAT terhadap bacaan pada 50 °C?<span class='en-sub'>A student records the solubility of Salt X (g/100 g water) at five temperatures: 30 °C = 46 g; 40 °C = 64 g; 50 °C = 18 g; 60 °C = 110 g; 70 °C = 138 g. What is the MOST APPROPRIATE scientific action regarding the reading at 50 °C?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Tukar terus nilai 18 g kepada 85 g di dalam laporan tanpa menjalankan semula eksperimen<span class='en-sub'>Change 18 g directly to 85 g in the report without repeating the experiment</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Simpulkan bahawa keterlarutan Garam X menurun mendadak pada tepat 50 °C<span class='en-sub'>Conclude that the solubility of Salt X drops sharply at exactly 50 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Buang semua data lain kerana eksperimen telah gagal sepenuhnya<span class='en-sub'>Discard all other data because the entire experiment has failed</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ulang eksperimen pada suhu 50 °C untuk mengesahkan bacaan dan mengesan punca ralat sebelum membuat kesimpulan<span class='en-sub'>Repeat the experiment at 50 °C to verify the reading and identify any source of error before drawing a conclusion</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Apakah fungsi utama antibiotik seperti penisilin dan streptomisin dalam bidang perubatan?<span class='en-sub'>What is the main function of antibiotics such as penicillin and streptomycin in medicine?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Mengurangkan tekanan darah tinggi pesakit<span class='en-sub'>Lowering high blood pressure in patients</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Membunuh atau merencat pertumbuhan bakteria penyebab jangkitan<span class='en-sub'>Killing or inhibiting the growth of infection-causing bacteria</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Meningkatkan selera makan kanak-kanak<span class='en-sub'>Increasing appetite in children</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Memutihkan gigi dan menguatkan gusi<span class='en-sub'>Whitening teeth and strengthening gums</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Mengapakah asid askorbik (vitamin C) sering ditambah sebagai antioksidan ke dalam makanan berminyak dan jus buah-buahan?<span class='en-sub'>Why is ascorbic acid (vitamin C) often added as an antioxidant to oily foods and fruit juices?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk menukarkan makanan kepada pepejal keras<span class='en-sub'>To turn food into a hard solid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk memberikan warna merah terang kepada makanan<span class='en-sub'>To give a bright red colour to food</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk melambatkan pengoksidaan lemak dan mencegah makanan menjadi tengik<span class='en-sub'>To slow down the oxidation of fats and prevent food from becoming rancid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk menggantikan sepenuhnya keperluan air dalam makanan<span class='en-sub'>To completely replace the need for water in food</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Profesional manakah yang mereka bentuk dan mengendalikan loji pemprosesan bagi menukarkan bahan mentah kepada produk industri berskala besar seperti baja, polimer dan petrokimia?<span class='en-sub'>Which professional designs and operates processing plants to convert raw materials into large-scale industrial products such as fertilisers, polymers and petrochemicals?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ahli arkeologi<span class='en-sub'>Archaeologist</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ahli sosiologi<span class='en-sub'>Sociologist</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ahli botani<span class='en-sub'>Botanist</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jurutera kimia<span class='en-sub'>Chemical engineer</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Apakah tujuan utama pemakaian sarung tangan makmal semasa mengendalikan larutan asid pekat atau alkali pekat?<span class='en-sub'>What is the main purpose of wearing laboratory gloves when handling concentrated acid or concentrated alkali solutions?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Melindungi kulit tangan daripada tercedera atau melecur akibat bahan kimia mengakis<span class='en-sub'>Protecting the skin of the hands from injury or burns caused by corrosive chemicals</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Memastikan cengkaman lebih licin pada botol reagen<span class='en-sub'>Ensuring a slipperier grip on reagent bottles</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Meningkatkan kepekaan deria haba pada jari<span class='en-sub'>Increasing heat sensitivity of the fingers</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Mengelakkan wap bahan kimia daripada memasuki mata<span class='en-sub'>Preventing chemical vapours from entering the eyes</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Mengapakah topeng muka perlu dipakai semasa menimbang serbuk bahan kimia halus atau mengendalikan bahan berbau sengit?<span class='en-sub'>Why should a face mask be worn when weighing fine chemical powders or handling pungent substances?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk melindungi rambut daripada terkena api<span class='en-sub'>To protect hair from catching fire</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk mengelakkan penyedutan debu bahan kimia dan wasap merengsa ke dalam sistem pernafasan<span class='en-sub'>To avoid inhaling chemical dust and irritating fumes into the respiratory system</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk meningkatkan kejelasan penglihatan semasa membaca skala buret<span class='en-sub'>To improve visual clarity when reading a burette scale</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk menggantikan penggunaan baju makmal<span class='en-sub'>To replace the use of a lab coat</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Antara kerjaya berikut, yang manakah secara langsung memerlukan pengetahuan dalam bidang kimia?<span class='en-sub'>Which of the following careers directly require knowledge in the field of chemistry?</span></div>
+<div class="k1-stmts">
+<div>I   Ahli farmasi<span class='en-sub' style='margin-left:18px;'>I   Pharmacist</span></div>
+<div>II  Ahli nanoteknologi<span class='en-sub' style='margin-left:18px;'>II  Nanotechnologist</span></div>
+<div>III Ahli kosmetik<span class='en-sub' style='margin-left:18px;'>III Cosmetic chemist</span></div>
+<div>IV  Pengawal trafik udara<span class='en-sub' style='margin-left:18px;'>IV  Air traffic controller</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Merujuk kepada carta alir kaedah saintifik dalam Rajah 47, apakah langkah terakhir selepas membuat kesimpulan?<span class='en-sub'>Referring to the scientific method flowchart in Diagram 47, what is the final step after making a conclusion?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b1_scientific_method.png" alt="t4_b1_scientific_method"/><div class="diagram-cap">Rajah 47: Carta alir 8 langkah kaedah saintifik<br/><em>Diagram 47: Flowchart of 8 steps of the scientific method</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Membuat hipotesis baharu<span class='en-sub'>Making a new hypothesis</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mengenal pasti pemboleh ubah<span class='en-sub'>Identifying variables</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Membuat inferens awal<span class='en-sub'>Making an initial inference</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menulis laporan eksperimen<span class='en-sub'>Writing the experiment report</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Antara pasangan bahan kimia berikut, yang manakah merupakan hidrokarbon atau pelarut organik mudah meruap yang mesti disimpan jauh daripada sumber haba dan api?<span class='en-sub'>Which pair of chemicals consists of volatile hydrocarbons or organic solvents that must be stored away from heat and flame sources?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Heksana dan aseton<span class='en-sub'>Hexane and acetone</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Natrium klorida dan kalsium karbonat<span class='en-sub'>Sodium chloride and calcium carbonate</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kuprum(II) oksida dan zink sulfat<span class='en-sub'>Copper(II) oxide and zinc sulphate</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Logam litium dan logam kalium<span class='en-sub'>Lithium metal and potassium metal</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Mengapakah seorang ahli kimia mengulang sesuatu pengukuran sebanyak tiga kali dan menghitung nilai purata dalam penyiasatan saintifik?<span class='en-sub'>Why does a chemist repeat a measurement three times and calculate the average value in a scientific investigation?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk menghabiskan bekalan bahan kimia di makmal<span class='en-sub'>To finish up the supply of chemicals in the laboratory</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk meningkatkan kejituan dan kebolehpercayaan data serta mengurangkan ralat rawak<span class='en-sub'>To improve data accuracy and reliability and reduce random errors</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk menukar pemboleh ubah dimanipulasikan secara rawak<span class='en-sub'>To change the manipulated variable randomly</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Supaya hipotesis sentiasa diterima walaupun keputusan bercanggah<span class='en-sub'>So that the hypothesis is always accepted even if results contradict it</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Dalam protokol pengurusan tumpahan merkuri, mengapakah kawasan tumpahan mesti dijadikan kawasan larangan dengan segera?<span class='en-sub'>In the mercury spill management protocol, why must the spill area be made a restricted zone immediately?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Supaya merkuri membeku dengan cepat pada suhu bilik<span class='en-sub'>So that mercury freezes quickly at room temperature</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kerana merkuri boleh menyebabkan letupan kuat apabila terkena cahaya<span class='en-sub'>Because mercury explodes violently when exposed to light</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk mengelakkan murid memijak, menyebarkan titisan merkuri dan menyedut wap merkuri toksik<span class='en-sub'>To prevent students from stepping on, spreading mercury droplets and inhaling toxic mercury vapour</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Supaya serbuk sulfur dapat larut menjadi cecair merkuri<span class='en-sub'>So that sulphur powder can dissolve into liquid mercury</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Bagaimanakah perkembangan kimia farmaseutikal memberikan impak besar kepada masyarakat global?<span class='en-sub'>How has the development of pharmaceutical chemistry made a major impact on global society?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Menggantikan keperluan amalan kebersihan diri<span class='en-sub'>Replacing the need for personal hygiene practices</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menjadikan semua tumbuhan semula jadi pupus<span class='en-sub'>Causing all natural plants to become extinct</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Menghapuskan keperluan peralatan keselamatan di hospital<span class='en-sub'>Eliminating the need for safety equipment in hospitals</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Membolehkan penghasilan ubat sintetik, vaksin dan rawatan berkesan yang meningkatkan jangka hayat manusia<span class='en-sub'>Enabling production of synthetic medicines, vaccines and effective treatments that increase human life expectancy</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>Antara amalan berikut, yang manakah mencerminkan sikap saintifik dan nilai murni yang betul semasa menjalankan eksperimen kimia?<span class='en-sub'>Which of the following practices reflect proper scientific attitudes and noble values during chemistry experiments?</span></div>
+<div class="k1-stmts">
+<div>I   Merekod semua data pemerhatian secara jujur dan tepat<span class='en-sub' style='margin-left:18px;'>I   Recording all observational data honestly and accurately</span></div>
+<div>II  Melaporkan kemalangan atau radas pecah kepada guru dengan segera<span class='en-sub' style='margin-left:18px;'>II  Reporting accidents or broken apparatus to the teacher immediately</span></div>
+<div>III Membersihkan meja dan menyimpan semula radas selepas amali<span class='en-sub' style='margin-left:18px;'>III Cleaning the bench and returning apparatus after practicals</span></div>
+<div>IV  Mengubah data eksperimen supaya sepadan dengan jawapan buku teks<span class='en-sub' style='margin-left:18px;'>IV  Altering experimental data to match textbook answers</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II, III dan IV<span class='en-sub'>I, II, III and IV</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Bagaimanakah kaedah pelupusan yang selamat bagi sedikit baki larutan hidrogen peroksida berkepekatan rendah di makmal sekolah?<span class='en-sub'>What is the safe disposal method for a small leftover volume of low-concentration hydrogen peroxide solution in a school laboratory?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Campurkan terus dengan serbuk logam natrium sebelum dibuang<span class='en-sub'>Mix directly with sodium metal powder before disposal</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tuangkan terus ke dalam singki sambil mengalirkan air paip yang banyak<span class='en-sub'>Pour directly into the sink while running plenty of tap water</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Buang ke dalam tong sampah kertas biasa di kelas<span class='en-sub'>Throw into the classroom paper waste bin</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Panaskan hingga kering di atas penunu Bunsen di meja terbuka<span class='en-sub'>Heat to dryness over a Bunsen burner on an open bench</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Semasa menyukat 50 cm³ air suling menggunakan silinder penyukat, bagaimanakah cara membaca skala yang betul bagi mengelakkan ralat paralaks?<span class='en-sub'>When measuring 50 cm³ of distilled water using a measuring cylinder, how should the scale be read to avoid parallax error?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Memandang dari sudut atas ke bawah ke arah permukaan air<span class='en-sub'>Looking downwards from above towards the water surface</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Memegang silinder penyukat secara condong di tangan<span class='en-sub'>Holding the measuring cylinder tilted in your hand</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Meletakkan silinder penyukat di atas permukaan rata dan meletakkan mata berserenjang dengan dasar meniskus<span class='en-sub'>Placing the measuring cylinder on a flat surface and positioning the eye level with the bottom of the meniscus</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Membaca bahagian paling atas tepi lengkung meniskus air<span class='en-sub'>Reading the topmost edge of the water meniscus curve</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Berdasarkan Rajah 55 mengenai kaedah penyimpanan bahan kimia makmal, pernyataan manakah yang BENAR?<span class='en-sub'>Based on Diagram 55 on laboratory chemical storage methods, which statements are TRUE?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b1_storage_lab.png" alt="t4_b1_storage_lab"/><div class="diagram-cap">Rajah 55: Empat kategori penyimpanan bahan kimia makmal<br/><em>Diagram 55: Four categories of laboratory chemical storage</em></div></div>
+<div class="k1-stmts">
+<div>I   Logam kalium disimpan di dalam minyak parafin<span class='en-sub' style='margin-left:18px;'>I   Potassium metal is stored in paraffin oil</span></div>
+<div>II  Hidrogen peroksida disimpan di dalam botol kaca gelap<span class='en-sub' style='margin-left:18px;'>II  Hydrogen peroxide is stored in a dark glass bottle</span></div>
+<div>III Pelarut organik disimpan bersebelahan sumber api<span class='en-sub' style='margin-left:18px;'>III Organic solvents are stored next to flame sources</span></div>
+<div>IV  Sebatian logam berat disimpan dalam kabinet berkunci berlabel<span class='en-sub' style='margin-left:18px;'>IV  Heavy metal compounds are stored in a locked labelled cabinet</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Seorang murid dikehendaki menyediakan tepat 250.0 cm³ larutan piawai natrium karbonat 0.1 mol dm⁻³. Radas kaca manakah yang paling sesuai digunakan?<span class='en-sub'>A student is required to prepare exactly 250.0 cm³ of 0.1 mol dm⁻³ standard sodium carbonate solution. Which glassware is most suitable?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kelalang volumetrik 250 cm³<span class='en-sub'>250 cm³ volumetric flask</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bikar 250 cm³<span class='en-sub'>250 cm³ beaker</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kelalang kon 250 cm³<span class='en-sub'>250 cm³ conical flask</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kelalang dasar bulat 250 cm³<span class='en-sub'>250 cm³ round-bottomed flask</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>Berdasarkan graf keterlarutan dalam Rajah 57, berapakah jisim maksimum Garam X (KNO₃) yang dapat larut sepenuhnya di dalam 50 g air pada suhu 80 °C?<span class='en-sub'>Based on the solubility graph in Diagram 57, what is the maximum mass of Salt X (KNO₃) that can dissolve completely in 50 g of water at 80 °C?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b1_solubility_graph.png" alt="t4_b1_solubility_graph"/><div class="diagram-cap">Rajah 57: Graf keterlarutan Garam X dan Garam Y melawan suhu air<br/><em>Diagram 57: Solubility graph of Salt X and Salt Y against water temperature</em></div></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>169.0 g</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>84.5 g</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>38.4 g</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>338.0 g</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>Seorang murid secara tidak sengaja tertumpah sejumlah besar asid sulfurik cair pada lengan dan baju makmalnya. Apakah urutan tindakan kecemasan yang PALING TEPAT?<span class='en-sub'>A student accidentally spills a large amount of dilute sulphuric acid onto their arm and lab coat. What is the MOST APPROPRIATE sequence of emergency actions?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Sapukan serbuk natrium hidroksida pejal terus ke atas kulit yang terkena asid<span class='en-sub'>Apply solid sodium hydroxide powder directly onto the affected skin</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Biarkan asid kering sendiri di udara sebelum membasuh tangan di penghujung kelas<span class='en-sub'>Let the acid air-dry before washing hands at the end of class</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tanggalkan baju makmal yang tercemar, bilas kulit di bawah pancuran keselamatan/air mengalir sekurang-kurangnya 15 minit dan maklumkan guru<span class='en-sub'>Remove the contaminated lab coat, rinse the skin under the safety shower/running water for at least 15 minutes and inform the teacher</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Balut lengan dengan kain kering tanpa membasuhnya terlebih dahulu<span class='en-sub'>Wrap the arm with a dry cloth without rinsing it first</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>Seorang murid menulis hipotesis berikut dalam laporan amali: &#x27;Suhu air mempengaruhi masa pelarutan garam.&#x27; Mengapakah pernyataan ini dianggap TIDAK LENGKAP sebagai hipotesis SPM?<span class='en-sub'>A student writes the following hypothesis in a lab report: &#x27;Water temperature affects the dissolving time of salt.&#x27; Why is this statement considered INCOMPLETE as an SPM hypothesis?</span></div>
+<div class="k1-stmts">
+<div>I   Tidak menyatakan arah perubahan pemboleh ubah dimanipulasikan<span class='en-sub' style='margin-left:18px;'>I   Does not state the direction of change of the manipulated variable</span></div>
+<div>II  Tidak menyatakan arah perubahan pemboleh ubah bergerak balas<span class='en-sub' style='margin-left:18px;'>II  Does not state the direction of change of the responding variable</span></div>
+<div>III Tidak menyenaraikan semua radas makmal yang digunakan<span class='en-sub' style='margin-left:18px;'>III Does not list all laboratory apparatus used</span></div>
+<div>IV  Tidak menyertakan unit darjah Celsius bagi suhu<span class='en-sub' style='margin-left:18px;'>IV  Does not include degrees Celsius unit for temperature</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I sahaja<span class='en-sub'>I only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>Empat jenis sisa dikumpulkan selepas amali: W (asid hidroklorik sangat cair pH 6), X (campuran toluena dan heksana), Y (larutan kadmium(II) nitrat), dan Z (serpihan tabung uji pecah). Padanan kaedah pelupusan manakah yang PALING TEPAT bagi keempat-empat sisa tersebut?<span class='en-sub'>Four wastes are collected after practicals: W (very dilute HCl pH 6), X (toluene and hexane mixture), Y (cadmium(II) nitrate solution), and Z (broken test tube glass). Which disposal matching is MOST ACCURATE?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>W: singki + air banyak; X: botol sisa pelarut organik bertutup; Y: bekas sisa logam berat berlabel dalam kabinet berkunci; Z: bekas khas sisa pepejal/kaca tajam<span class='en-sub'>W: sink + plenty of water; X: sealed organic solvent waste bottle; Y: labelled heavy metal waste container in locked cabinet; Z: designated solid/sharps container</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>W: botol sisa logam berat; X: singki + air banyak; Y: tong sampah kelas; Z: botol sisa organik<span class='en-sub'>W: heavy metal waste bottle; X: sink + plenty of water; Y: classroom dustbin; Z: organic waste bottle</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>W: singki + air banyak; X: singki + air banyak; Y: singki + air banyak; Z: tong sampah plastik biasa<span class='en-sub'>W: sink + plenty of water; X: sink + plenty of water; Y: sink + plenty of water; Z: regular plastic bin</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>W: bekas sisa pepejal; X: kabinet terbuka dekat api; Y: singki + air banyak; Z: simpan dalam minyak parafin<span class='en-sub'>W: solid waste bin; X: open cabinet near flame; Y: sink + plenty of water; Z: store in paraffin oil</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Kimia memainkan peranan penting dalam pelbagai sektor kehidupan moden termasuk bidang perubatan, pertanian, makanan dan industri.<span class='en-sub' style='margin-left:18px;'>Chemistry plays an important role in various sectors of modern life including medicine, agriculture, food and industry.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud kimia.<span class='en-sub'>State the meaning of chemistry.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Namakan satu contoh bahan kimia yang digunakan dalam:<br/>(i) Bidang pertanian<br/>(ii) Bidang perubatan<span class='en-sub'>Name one example of a chemical used in:<br/>(i) Agriculture<br/>(ii) Medicine</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan satu kerjaya yang berkaitan dengan bidang kimia dan terangkan secara ringkas peranan kerjaya tersebut.<span class='en-sub'>State one career related to chemistry and briefly explain the role of that career.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Rajah 2 menunjukkan empat kategori kaedah penyimpanan bahan kimia di dalam makmal kimia SMK Mutiara.<span class='en-sub' style='margin-left:18px;'>Diagram 2 shows four categories of chemical storage methods in the chemistry laboratory of SMK Mutiara.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b1_storage_lab.png" alt="t4_b1_storage_lab"/><div class="diagram-cap">Rajah 2: Kategori penyimpanan bahan kimia makmal<br/><em>Diagram 2: Categories of laboratory chemical storage</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Namakan satu contoh logam reaktif yang mesti disimpan di dalam minyak parafin.<span class='en-sub'>Name one example of a reactive metal that must be stored in paraffin oil.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa larutan argentum nitrat, AgNO₃ disimpan di dalam botol kaca gelap (berwarna perang).<span class='en-sub'>Explain why silver nitrate solution, AgNO₃ is stored in a dark (amber) glass bottle.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Seorang murid ingin memanaskan pepejal kuprum(II) nitrat yang akan membebaskan gas perang nitrogen dioksida, NO₂ yang beracun. Nyatakan dua peralatan keselamatan (1 PPE dan 1 peralatan makmal) yang wajib digunakan.<span class='en-sub'>A student wants to heat solid copper(II) nitrate which releases toxic brown nitrogen dioxide gas, NO₂. State two safety equipment items (1 PPE and 1 laboratory equipment) that must be used.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Cadangkan cara penyimpanan yang betul bagi botol etanol (pelarut organik mudah meruap) dan berikan satu sebab.<span class='en-sub'>Suggest the proper storage method for a bottle of ethanol (volatile organic solvent) and give one reason.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; Rajah 3 menunjukkan graf keterlarutan dua jenis garam, Garam X (kalium nitrat) dan Garam Y (natrium klorida), dalam 100 g air pada suhu berbeza.<span class='en-sub' style='margin-left:18px;'>Diagram 3 shows the solubility graph of two salts, Salt X (potassium nitrate) and Salt Y (sodium chloride), in 100 g of water at different temperatures.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b1_solubility_graph.png" alt="t4_b1_solubility_graph"/><div class="diagram-cap">Rajah 3: Graf keterlarutan Garam X dan Garam Y melawan suhu air<br/><em>Diagram 3: Solubility graph of Salt X and Salt Y against water temperature</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan pemboleh ubah yang dimanipulasikan dalam eksperimen ini.<span class='en-sub'>State the manipulated variable in this experiment.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu pemboleh ubah yang dimalarkan dalam eksperimen ini.<span class='en-sub'>State one constant variable in this experiment.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Rajah 3, tentukan keterlarutan Garam X pada suhu:<br/>(i) 40 °C<br/>(ii) 70 °C<span class='en-sub'>Based on Diagram 3, determine the solubility of Salt X at:<br/>(i) 40 °C<br/>(ii) 70 °C</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Nyatakan hipotesis yang menghubungkan suhu air dengan keterlarutan Garam X.<span class='en-sub'>State a hypothesis relating the temperature of water to the solubility of Salt X.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Bandingkan kesan peningkatan suhu air daripada 20 °C kepada 80 °C terhadap keterlarutan Garam X dengan Garam Y.<span class='en-sub'>Compare the effect of increasing water temperature from 20 °C to 80 °C on the solubility of Salt X and Salt Y.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Selepas selesai satu eksperimen kimia di makmal, terdapat tiga jenis sisa di atas meja: (P) sisa larutan plumbum(II) nitrat, (Q) sisa larutan natrium klorida cair pH 7, dan (R) sisa pelarut aseton. Tiba-tiba seorang murid secara tidak sengaja memecahkan sebatang termometer merkuri di atas meja.<span class='en-sub' style='margin-left:18px;'>After a chemistry experiment, three wastes remain on the bench: (P) lead(II) nitrate solution, (Q) dilute sodium chloride solution pH 7, and (R) acetone solvent. Suddenly a student accidentally breaks a mercury thermometer on the bench.</span></div><div class='k2a-part'><div><strong>(a)</strong> Antara sisa P, Q dan R, yang manakah boleh dibuang terus ke dalam singki bersama air mengalir yang banyak?<span class='en-sub'>Among wastes P, Q and R, which can be disposed of directly into the sink with plenty of running water?</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu sebab mengapa sisa P (larutan plumbum(II) nitrat) dilarang dibuang ke dalam singki.<span class='en-sub'>State one reason why waste P (lead(II) nitrate solution) must not be poured into the sink.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Huraikan tiga langkah keselamatan segera yang mesti diambil bagi menguruskan tumpahan merkuri tersebut.<span class='en-sub'>Describe three immediate safety steps that must be taken to manage the mercury spill.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Bezakan kaedah pelupusan yang betul antara sisa P dengan sisa R.<span class='en-sub'>Differentiate the proper disposal methods between waste P and waste R.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang rakan anda mencadangkan supaya tumpahan merkuri itu disedut menggunakan pembersih vakum makmal dan disapu dengan penyapu supaya cepat bersih. Nilaikan cadangan rakan anda itu dan berikan dua justifikasi saintifik.<span class='en-sub'>A friend suggests vacuuming the mercury spill with a laboratory vacuum cleaner and sweeping it with a broom to clean it quickly. Evaluate your friend&#x27;s suggestion and give two scientific justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Industri pembuatan moden bergantung kepada pelbagai bahan kimia sintetik dan teknologi kimia hijau untuk menghasilkan produk yang berkualiti serta mesra alam.<span class='en-sub' style='margin-left:18px;'>Modern manufacturing relies on various synthetic chemicals and green chemistry technologies to produce high-quality, eco-friendly products.</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan dua contoh produk berasaskan bahan kimia dalam sektor industri pembuatan.<span class='en-sub'>Name two examples of chemical-based products in the manufacturing industry sector.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan dua manfaat penggunaan teknologi kimia hijau dalam pengeluaran industri.<span class='en-sub'>Explain two benefits of using green chemical technology in industrial production.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Aina berminat mereka bentuk bahan pembungkusan plastik terbiodegradasi pada skala kilang. Cadangkan satu kerjaya berkaitan kimia yang paling sesuai untuk beliau.<span class='en-sub'>Aina is interested in designing biodegradable plastic packaging materials on a factory scale. Suggest one chemistry-related career most suitable for her.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Seorang murid dikehendaki menyediakan larutan asid sulfurik cair 1.0 mol dm⁻³ daripada asid sulfurik pekat di dalam makmal kimia sekolah.<span class='en-sub' style='margin-left:18px;'>A student is required to prepare 1.0 mol dm⁻³ dilute sulphuric acid from concentrated sulphuric acid in the school chemistry laboratory.</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan dua peralatan perlindungan diri (PPE) yang wajib dipakai oleh murid tersebut sebelum memulakan kerja amali.<span class='en-sub'>Name two personal protective equipment (PPE) items that the student must wear before starting the practical.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa asid sulfurik pekat mesti dituang perlahan-lahan ke dalam air sambil dikacau, dan BUKAN air dituang ke dalam asid pekat.<span class='en-sub'>Explain why concentrated sulphuric acid must be poured slowly into water while stirring, and NOT water into concentrated acid.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Semasa menuang larutan, lengan rakan murid itu secara tidak sengaja terkena percikan asid. Huraikan tiga tindakan kecemasan yang wajar diambil serta-merta.<span class='en-sub'>While pouring the solution, a classmate&#x27;s arm is accidentally splashed with acid. Describe three immediate emergency actions that should be taken.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; Seorang murid menjalankan eksperimen untuk menyiasat kesan saiz zarah garam natrium klorida terhadap masa pelarutan sepenuhnya dalam 50 cm³ air suling pada suhu 30 °C. Keputusan eksperimen direkodkan dalam Jadual 7.<span class='en-sub' style='margin-left:18px;'>A student carries out an experiment to investigate the effect of sodium chloride salt particle size on the time taken for complete dissolution in 50 cm³ of distilled water at 30 °C. The results are recorded in Table 7.</span></div><table class="std"><thead><tr><th>Eksperimen / Experiment</th><th>Saiz zarah garam (5.0 g) / Salt particle size (5.0 g)</th><th>Masa pelarutan sepenuhnya (s) / Time for complete dissolution (s)</th></tr></thead><tbody><tr><td>I</td><td>Garam halus / Fine salt</td><td>18</td></tr><tr><td>II</td><td>Garam kasar / Coarse salt</td><td>46</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan pemboleh ubah yang dimanipulasikan dalam eksperimen ini.<span class='en-sub'>State the manipulated variable in this experiment.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Berdasarkan Jadual 7, nyatakan satu pemerhatian dan satu inferens yang tepat.<span class='en-sub'>Based on Table 7, state one accurate observation and one inference.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan dua pemboleh ubah yang mesti dimalarkan supaya ujian ini adil.<span class='en-sub'>State two variables that must be kept constant to ensure a fair test.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Nyatakan satu radas penyukat yang sesuai untuk menimbang tepat 5.0 g garam tersebut.<span class='en-sub'>State one suitable measuring apparatus to weigh accurately 5.0 g of the salt.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Ramalkan masa pelarutan sepenuhnya sekiranya 5.0 g garam halus yang sama dilarutkan dalam 50 cm³ air suling pada suhu 60 °C. Berikan satu sebab.<span class='en-sub'>Predict the time for complete dissolution if the same 5.0 g of fine salt is dissolved in 50 cm³ of distilled water at 60 °C. Give one reason.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Semasa audit keselamatan stor bahan kimia sekolah, seorang guru merekodkan cara penyimpanan empat bahan kimia seperti yang ditunjukkan dalam Jadual 8.<span class='en-sub' style='margin-left:18px;'>During a school chemical store safety audit, a teacher records the storage methods of four chemicals as shown in Table 8.</span></div><table class="std"><thead><tr><th>Bahan Kimia / Chemical</th><th>Kaedah Penyimpanan Semasa / Current Storage Method</th></tr></thead><tbody><tr><td>Logam litium, Li / Lithium metal</td><td>Di dalam botol berisi air suling / In a bottle filled with distilled water</td></tr><tr><td>Hidrogen peroksida 30%, H₂O₂</td><td>Di dalam botol plastik jernih berdekatan tingkap bercahaya matahari / In a clear plastic bottle near a sunny window</td></tr><tr><td>Larutan argentum nitrat, AgNO₃</td><td>Di dalam botol kaca gelap bertutup rapat di rak sejuk / In a tightly sealed dark glass bottle on a cool shelf</td></tr><tr><td>Aseton / Acetone</td><td>Di dalam botol kaca bertutup bersebelahan penunu Bunsen / In a closed glass bottle next to a Bunsen burner</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Berdasarkan Jadual 8, namakan satu bahan kimia yang disimpan mengikut kaedah yang BETUL.<span class='en-sub'>Based on Table 8, name one chemical that is stored using the CORRECT method.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan bahaya yang berlaku sekiranya logam litium disimpan di dalam air suling.<span class='en-sub'>Explain the hazard that occurs if lithium metal is stored in distilled water.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Cadangkan kaedah penyimpanan yang betul bagi:<br/>(i) Logam litium<br/>(ii) Hidrogen peroksida 30%<span class='en-sub'>Suggest the correct storage method for:<br/>(i) Lithium metal<br/>(ii) 30% hydrogen peroxide</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Bezakan sifat bahaya antara hidrogen peroksida dengan aseton yang menentukan perbezaan syarat penyimpanannya.<span class='en-sub'>Differentiate the hazardous properties between hydrogen peroxide and acetone that determine their different storage requirements.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang pembantu makmal baharu mencadangkan supaya baki 200 cm³ aseton lama dilupuskan dengan menuangnya ke dalam singki diikuti aliran air paip. Nilaikan cadangan tersebut dan berikan dua justifikasi saintifik.<span class='en-sub'>A new lab assistant suggests disposing of 200 cm³ of old acetone by pouring it into the sink followed by running tap water. Evaluate this suggestion and give two scientific justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Kemajuan sains kimia telah membawa kepada penghasilan pelbagai ubat moden, bahan tambah makanan serta inovasi nanoteknologi yang memanfaatkan kehidupan seharian.<span class='en-sub' style='margin-left:18px;'>Advances in chemistry have led to modern medicines, food additives and nanotechnology innovations that benefit daily life.</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan satu contoh bahan kimia bagi setiap kategori berikut:<br/>(i) Ubat analgesik<br/>(ii) Pengawet makanan<span class='en-sub'>Name one example of a chemical for each of the following categories:<br/>(i) Analgesic medicine<br/>(ii) Food preservative</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan dua kepentingan penggunaan bahan pengawet dalam industri pemprosesan makanan.<span class='en-sub'>Explain two importances of using preservatives in the food processing industry.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berikan satu contoh aplikasi nanoteknologi kimia dalam produk pengguna harian.<span class='en-sub'>Give one example of an application of chemical nanotechnology in everyday consumer products.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; Rajah 10 menunjukkan carta alir lapan langkah kaedah saintifik yang digunakan oleh ahli kimia untuk menjalankan sesuatu penyiasatan secara sistematik.<span class='en-sub' style='margin-left:18px;'>Diagram 10 shows the flowchart of eight steps of the scientific method used by chemists to conduct an investigation systematically.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b1_scientific_method.png" alt="t4_b1_scientific_method"/><div class="diagram-cap">Rajah 10: Urutan langkah kaedah saintifik<br/><em>Diagram 10: Sequence of steps in the scientific method</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Berdasarkan Rajah 10, namakan:<br/>(i) Langkah ke-2 sebelum membuat hipotesis<br/>(ii) Langkah ke-8 selepas membuat kesimpulan<span class='en-sub'>Based on Diagram 10, name:<br/>(i) Step 2 before making a hypothesis<br/>(ii) Step 8 after making a conclusion</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan perbezaan antara pemerhatian dengan inferens dalam penyiasatan kimia.<span class='en-sub'>Explain the difference between an observation and an inference in a chemical investigation.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Seorang murid mendapati semakin banyak isi padu air digunakan, semakin banyak jisim garam kalium nitrat yang dapat larut pada suhu bilik. Berdasarkan situasi ini, tuliskan:<br/>(i) Satu pernyataan masalah [1m]<br/>(ii) Satu hipotesis lengkap mengikut format SPM [2m]<span class='en-sub'>A student finds that as a larger volume of water is used, a greater mass of potassium nitrate salt can dissolve at room temperature. Based on this situation, write:<br/>(i) One problem statement [1m]<br/>(ii) One complete hypothesis following SPM format [2m]</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; Rajah 11 menunjukkan graf keterlarutan Garam X (kalium nitrat) dan Garam Y (natrium klorida) dalam 100 g air pada suhu antara 20 °C hingga 80 °C.<span class='en-sub' style='margin-left:18px;'>Diagram 11 shows the solubility graph of Salt X (potassium nitrate) and Salt Y (sodium chloride) in 100 g of water between 20 °C and 80 °C.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b1_solubility_graph.png" alt="t4_b1_solubility_graph"/><div class="diagram-cap">Rajah 11: Graf keterlarutan Garam X dan Garam Y melawan suhu air<br/><em>Diagram 11: Solubility graph of Salt X and Salt Y against water temperature</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan pemboleh ubah bergerak balas yang diwakili pada paksi-y dalam Rajah 11.<span class='en-sub'>State the responding variable represented on the y-axis in Diagram 11.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Namakan radas yang digunakan untuk menyukat suhu air dalam eksperimen ini dan nyatakan satu langkah berjaga-jaga semasa membaca skalanya.<span class='en-sub'>Name the apparatus used to measure water temperature in this experiment and state one precaution when reading its scale.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Rajah 11:<br/>(i) Tentukan keterlarutan Garam X pada suhu 50 °C. [1m]<br/>(ii) Hitung jisim maksimum Garam X yang dapat larut dalam 200 g air pada suhu 50 °C. [2m]<span class='en-sub'>Based on Diagram 11:<br/>(i) Determine the solubility of Salt X at 50 °C. [1m]<br/>(ii) Calculate the maximum mass of Salt X that can dissolve in 200 g of water at 50 °C. [2m]</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Suatu larutan tepu Garam X dalam 100 g air pada suhu 70 °C disejukkan kepada suhu 30 °C. Hitung jisim hablur Garam X yang akan termendak keluar daripada larutan.<span class='en-sub'>A saturated solution of Salt X in 100 g of water at 70 °C is cooled to 30 °C. Calculate the mass of Salt X crystals that will precipitate out of the solution.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Semasa amali kimia, seorang murid menuang asid hidroklorik pekat di atas meja makmal terbuka tanpa memakai gogal dan sarung tangan. Pada masa yang sama, botol pelarut organik etanol diletakkan bersebelahan penunu Bunsen yang sedang menyala.<span class='en-sub' style='margin-left:18px;'>During a chemistry practical, a student pours concentrated hydrochloric acid on an open laboratory bench without wearing goggles or gloves. At the same time, a bottle of organic solvent ethanol is placed next to a lit Bunsen burner.</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan peralatan keselamatan makmal yang wajib digunakan semasa menuang asid hidroklorik pekat.<span class='en-sub'>Name the laboratory safety equipment that must be used when pouring concentrated hydrochloric acid.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan sebab mengapa botol etanol dilarang diletakkan bersebelahan penunu Bunsen yang sedang menyala.<span class='en-sub'>State the reason why the bottle of ethanol must not be placed next to a lit Bunsen burner.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Sekiranya berlaku tumpahan kecil asid hidroklorik pekat di atas meja makmal, huraikan tiga langkah pengurusan tumpahan yang selamat.<span class='en-sub'>If a small spill of concentrated hydrochloric acid occurs on the laboratory bench, describe three safe spill management steps.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Bezakan kaedah pengurusan tumpahan merkuri dengan kaedah pengurusan tumpahan asid cair di atas meja makmal.<span class='en-sub'>Differentiate the management method for a mercury spill from that of a dilute acid spill on the laboratory bench.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Nilaikan tahap keselamatan amalan murid dalam situasi yang diberikan di atas.<span class='en-sub'>Evaluate the safety level of the student&#x27;s practices in the situation above.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(f)</strong> Cadangkan dua peraturan keselamatan utama untuk dicetak pada poster &#x27;Zon Selamat Bahan Kimia&#x27; di makmal sekolah anda bagi mengelakkan kejadian seperti di atas berulang.<span class='en-sub'>Propose two key safety rules to be printed on a &#x27;Chemical Safe Zone&#x27; poster in your school laboratory to prevent such incidents from recurring.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(f)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Kimia diaplikasikan secara meluas dalam industri makanan, perubatan, pertanian dan pembuatan bahan harian. Pada masa yang sama, pengendalian bahan kimia di makmal sekolah memerlukan pematuhan ketat terhadap prosedur keselamatan.<span class='en-sub' style='margin-left:18px;'>Chemistry is widely applied in food, medicine, agriculture and daily manufacturing industries. At the same time, handling chemicals in school laboratories requires strict compliance with safety procedures.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan dua contoh bahan kimia dalam bidang makanan [PK01: 2m] dan terangkan fungsi bagi setiap satu bahan kimia tersebut [KK01: 2m].<span class='en-sub'>State two examples of chemicals in the food sector [2m] and explain the function of each chemical [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Seorang murid hendak menjalankan eksperimen tindak balas logam natrium dengan air dan tindak balas asid hidroklorik pekat dengan marmar. Terangkan tiga peralatan perlindungan diri (PPE) atau peralatan keselamatan makmal yang wajib digunakan serta fungsi masing-masing.<span class='en-sub'>A student is going to carry out experiments reacting sodium metal with water and concentrated hydrochloric acid with marble. Explain three PPE or laboratory safety equipment items that must be used and their respective functions.</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Jadual di bawah menunjukkan lima bahan kimia di stor makmal: Logam kalium (K), Hidrogen peroksida (H₂O₂), Heksana, Asid sulfurik pekat (H₂SO₄), dan Plumbum(II) asetat. Analisis sifat bahaya dan huraikan kaedah penyimpanan yang betul bagi setiap bahan kimia tersebut.<span class='en-sub'>Five chemicals are in the lab store: Potassium metal (K), Hydrogen peroxide (H₂O₂), Hexane, Concentrated sulphuric acid (H₂SO₄), and Lead(II) acetate. Analyse the hazard and describe the correct storage method for each chemical.</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Seorang suri rumah mendapati gula lebih cepat dan lebih banyak larut di dalam air panas berbanding air sejuk semasa membancuh minuman. Anda dikehendaki mengaplikasikan kaedah saintifik untuk menyiasat fenomena ini menggunakan garam biasa (atau kalium nitrat) di dalam makmal kimia.<span class='en-sub' style='margin-left:18px;'>A homemaker notices that sugar dissolves faster and in larger amounts in hot water compared to cold water when making drinks. You are required to apply the scientific method to investigate this phenomenon using salt (or potassium nitrate) in the chemistry laboratory.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan satu pernyataan masalah [PK01: 1m] dan berikan satu inferens berserta satu hipotesis yang sesuai [KK01: 2m].<span class='en-sub'>State one problem statement [1m] and give one inference along with one suitable hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan kesemua tiga pemboleh ubah dalam eksperimen ini dan definisi secara operasi bagi keterlarutan garam.<span class='en-sub'>State all three variables in this experiment and the operational definition for solubility of salt.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Rancang dan huraikan satu eksperimen makmal yang lengkap bagi menguji hipotesis anda di (a). Jawapan anda mesti mengandungi senarai bahan dan radas [2m] serta prosedur langkah demi langkah [6m].<span class='en-sub'>Plan and describe a complete laboratory experiment to test your hypothesis in (a). Your answer must include a list of materials and apparatus [2m] and a step-by-step procedure [6m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Bina satu jadual penjadualan data yang lengkap dengan unit [2m], lakarkan bentuk graf jangkaan [2m], dan nyatakan satu langkah berjaga-jaga semasa menjalankan eksperimen ini [1m].<span class='en-sub'>Construct a complete data table with units [2m], sketch the expected graph [2m], and state one precaution during this experiment [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Penggunaan bahan kimia dalam pertanian dan perubatan telah meningkatkan taraf kesihatan serta hasil makanan dunia. Di makmal sekolah pula, kejituan pemilihan radas dan pengurusan pelupusan sisa kimia amat penting bagi memastikan eksperimen selamat dan mesra alam.<span class='en-sub' style='margin-left:18px;'>The use of chemicals in agriculture and medicine has improved global health standards and food production. In school laboratories, accurate apparatus selection and proper chemical waste disposal are essential to keep experiments safe and eco-friendly.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan satu contoh bahan kimia dalam bidang pertanian dan satu contoh bahan kimia dalam bidang perubatan [PK01: 2m], kemudian terangkan fungsi bagi setiap satu bahan kimia tersebut [KK01: 2m].<span class='en-sub'>State one example of a chemical in agriculture and one example in medicine [2m], then explain the function of each chemical [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Cadangkan radas penyukat yang paling sesuai dan terangkan sebab pemilihannya bagi ketiga-tiga tugasan makmal berikut:<br/>(i) Menyukat tepat 25.0 cm³ larutan natrium hidroksida ke dalam kelalang kon.<br/>(ii) Menyukat isi padu berubah-ubah asid hidroklorik hingga kejituan 0.05 cm³ semasa pentitratan.<br/>(iii) Menyediakan tepat 250.0 cm³ larutan piawai natrium karbonat 0.1 mol dm⁻³.<span class='en-sub'>Suggest the most suitable measuring apparatus and explain its selection for the following three laboratory tasks:<br/>(i) Measuring accurately 25.0 cm³ of sodium hydroxide solution into a conical flask.<br/>(ii) Dispensing variable volumes of hydrochloric acid to 0.05 cm³ precision during titration.<br/>(iii) Preparing accurately 250.0 cm³ of 0.1 mol dm⁻³ standard sodium carbonate solution.</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Selepas sesi amali kimia, lima jenis sisa makmal perlu dilupuskan: (1) Larutan natrium klorida cair pH 7, (2) Asid sulfurik pekat pH 1, (3) Sisa pelarut toluena, (4) Larutan kadmium(II) klorida, dan (5) Serpihan kaca tabung uji pecah. Analisis kaedah pelupusan yang betul beserta sebab saintifik bagi setiap jenis sisa tersebut.<span class='en-sub'>After a chemistry practical, five laboratory wastes need disposal: (1) Dilute sodium chloride solution pH 7, (2) Concentrated sulphuric acid pH 1, (3) Toluene solvent waste, (4) Cadmium(II) chloride solution, and (5) Broken test tube glass shards. Analyse the proper disposal method with a scientific reason for each waste.</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Seorang tukang masak mendapati garam halus lebih cepat larut di dalam sup berbanding ketulan garam kasar walaupun kedua-duanya digunakan pada jisim yang sama. Anda dikehendaki merancang satu penyiasatan saintifik di makmal kimia bagi mengkaji faktor saiz zarah terhadap masa pelarutan garam.<span class='en-sub' style='margin-left:18px;'>A chef notices that fine salt dissolves faster in soup than coarse salt crystals even when equal masses are used. You are required to design a scientific investigation in the chemistry laboratory to study the effect of particle size on the dissolving time of salt.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan satu pernyataan masalah [PK01: 1m], satu inferens dan satu hipotesis yang sesuai [KK01: 2m].<span class='en-sub'>State one problem statement [1m], one inference and one suitable hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah dalam eksperimen ini dan berikan definisi secara operasi bagi kadar pelarutan garam.<span class='en-sub'>State all three variables in this experiment and give the operational definition for the rate of dissolving of salt.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Rancang dan huraikan satu eksperimen makmal lengkap bagi menguji hipotesis anda. Jawapan mesti merangkumi senarai bahan dan radas [2m] serta prosedur langkah demi langkah [6m].<span class='en-sub'>Plan and describe a complete laboratory experiment to test your hypothesis. Your answer must include a list of materials and apparatus [2m] and a step-by-step procedure [6m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Bina satu jadual penjadualan data yang lengkap dengan unit [2m], terangkan jangkaan perbandingan keputusan eksperimen [2m], dan nyatakan satu langkah berjaga-jaga [1m].<span class='en-sub'>Construct a complete data table with units [2m], explain the expected comparison of results [2m], and state one precaution [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Pendidikan kimia melahirkan tenaga profesional berkemahiran tinggi dalam pelbagai industri. Pembudayaan keselamatan makmal sejak di bangku sekolah merupakan asas penting bagi membentuk saintis yang beretika dan bertanggungjawab.<span class='en-sub' style='margin-left:18px;'>Chemistry education produces highly skilled professionals across various industries. Cultivating a laboratory safety culture from school is vital in shaping ethical and responsible scientists.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan dua kerjaya yang berkaitan dengan bidang kimia [PK01: 2m] dan terangkan peranan bagi setiap kerjaya tersebut kepada masyarakat [KK01: 2m].<span class='en-sub'>State two careers related to the field of chemistry [2m] and explain the role of each career to society [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Huraikan tindakan kecemasan yang tepat bagi setiap insiden makmal berikut:<br/>(i) Mata murid terkena percikan larutan natrium hidroksida.<br/>(ii) Termometer merkuri jatuh dan pecah di atas meja makmal.<br/>(iii) Kebakaran kecil berlaku pada pelarut organik etanol di dalam piring penyejat.<span class='en-sub'>Describe the appropriate emergency actions for each of the following laboratory incidents:<br/>(i) A student&#x27;s eye is splashed with sodium hydroxide solution.<br/>(ii) A mercury thermometer drops and breaks on the laboratory bench.<br/>(iii) A small fire breaks out in organic solvent ethanol inside an evaporating dish.</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Semasa pemantauan makmal, lima kesilapan amalan murid dikesan: (1) Makan dan minum di meja amali, (2) Menyedut larutan ke dalam pipet menggunakan mulut, (3) Memanaskan tabung uji sambil menghalakan mulutnya ke arah rakan, (4) Menuang air ke dalam asid sulfurik pekat, dan (5) Membuang baki kepingan logam natrium ke dalam singki basah. Analisis risiko bahaya [1m] dan nyatakan amalan pembetulan yang betul [1m] bagi setiap kesilapan tersebut.<span class='en-sub'>During lab supervision, five student mistakes are spotted: (1) Eating and drinking at the bench, (2) Pipetting solutions by mouth, (3) Heating a test tube pointed towards a classmate, (4) Pouring water into concentrated sulphuric acid, and (5) Throwing leftover sodium metal into a wet sink. Analyse the hazard risk [1m] and state the correct practice [1m] for each mistake.</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Sebuah kilang penyediaan larutan garam mendapati tangki yang mengandungi isi padu air lebih besar dapat melarutkan lebih banyak garam pada suhu bilik yang sama. Anda diminta merancang satu eksperimen makmal menggunakan garam kalium nitrat bagi menguji hubungan antara isi padu air dengan jisim maksimum garam yang dapat larut.<span class='en-sub' style='margin-left:18px;'>A salt-solution factory observes that tanks containing a larger volume of water can dissolve a greater mass of salt at the same room temperature. You are asked to design a laboratory experiment using potassium nitrate salt to test the relationship between water volume and the maximum mass of salt that can dissolve.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan satu pernyataan masalah [PK01: 1m], satu inferens dan satu hipotesis yang sesuai [KK01: 2m].<span class='en-sub'>State one problem statement [1m], one inference and one suitable hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah eksperimen ini dan berikan definisi secara operasi bagi keupayaan pelarutan air.<span class='en-sub'>State all three variables of this experiment and give the operational definition for the dissolving capacity of water.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Rancang prosedur eksperimen yang lengkap merangkumi senarai bahan dan radas utama [1m] serta empat langkah utama prosedur [4m].<span class='en-sub'>Plan a complete experimental procedure including key materials and apparatus [1m] and four main procedural steps [4m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Bina jadual penjadualan data lengkap dengan unit [2m], lakarkan bentuk graf jangkaan berlabel [2m], dan nyatakan satu langkah berjaga-jaga [1m].<span class='en-sub'>Construct a complete data table with units [2m], sketch the labelled expected graph [2m], and state one precaution [1m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(e)</strong> Kumpulan murid lain menjalankan eksperimen yang sama tetapi menggunakan air panas (60 °C) bagi isi padu 100 cm³ dan air sejuk (25 °C) bagi isi padu 25 cm³, serta menggunakan garam natrium klorida bagi satu daripada ujian tersebut. Nilaikan kesahan keputusan kumpulan tersebut dan berikan dua justifikasi saintifik.<span class='en-sub'>Another group conducts the same experiment but uses hot water (60 °C) for 100 cm³ and cold water (25 °C) for 25 cm³, and uses sodium chloride salt for one trial. Evaluate the validity of their results and provide two scientific justifications.</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>

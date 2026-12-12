@@ -1,0 +1,1056 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T4 BAB 3 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 4 &bull; BAB 3: KONSEP MOL, FORMULA DAN PERSAMAAN KIMIA</div>
+      <div class="ch-en">Form 4 &bull; Chapter 3: The Mole Concept, Chemical Formula and Equation</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 3.1 Jisim Atom Relatif dan Jisim Molekul Relatif &bull; 3.2 Konsep Mol &bull; 3.3 Formula Kimia &bull; 3.4 Persamaan Kimia</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b3_mole_bridge.png" alt="t4_b3_mole_bridge"/><div class="diagram-cap">Rajah 0.1: Jambatan Mol SPM — penukaran antara Jisim (g), Mol, Bilangan Zarah dan Isi Padu Gas (dm³)<br/><em>Diagram 0.1: SPM Mole Bridge — converting between Mass (g), Moles, Particles and Gas Volume (dm³)</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>Jisim Atom Relatif (JAR) &amp; JMR</strong><span class='en-sub'>Relative Atomic Mass (RAM) &amp; RMM</span></td><td><strong>JAR</strong> = Jisim purata satu atom unsur berbanding <strong>1/12 daripada jisim satu atom karbon-12</strong>. Tiada unit. <strong>JMR / JFR</strong> = jumlah JAR semua atom dalam formula molekul/ion.<span class='en-sub'><strong>RAM</strong> = Average mass of one atom of an element compared to <strong>1/12 of the mass of a carbon-12 atom</strong>. Unitless. <strong>RMM / RFM</strong> = sum of RAM of all atoms in the formula.</span></td></tr>
+<tr><td><strong>Mol &amp; Pemalar Avogadro (Nₐ)</strong><span class='en-sub'>Mole &amp; Avogadro Constant (Nₐ)</span></td><td><strong>1 mol</strong> bahan mengandungi tepat <strong>6.02 × 10²³</strong> zarah (atom, molekul atau ion). <strong>Jisim molar</strong> ialah jisim 1 mol bahan dalam unit <strong>g mol⁻¹</strong>.<span class='en-sub'><strong>1 mole</strong> of substance contains exactly <strong>6.02 × 10²³</strong> particles (atoms, molecules or ions). <strong>Molar mass</strong> is the mass of 1 mole of substance in <strong>g mol⁻¹</strong>.</span></td></tr>
+<tr><td><strong>Isi Padu Molar Gas (Vₘ)</strong><span class='en-sub'>Molar Volume of Gas (Vₘ)</span></td><td>1 mol sebarang gas menempati <strong>24 dm³ mol⁻¹ pada keadaan bilik</strong> (25 °C, 1 atm) atau <strong>22.4 dm³ mol⁻¹ pada STP</strong> (0 °C, 1 atm). (1 dm³ = 1000 cm³).<span class='en-sub'>1 mole of any gas occupies <strong>24 dm³ mol⁻¹ at room conditions</strong> (25 °C, 1 atm) or <strong>22.4 dm³ mol⁻¹ at STP</strong> (0 °C, 1 atm). (1 dm³ = 1000 cm³).</span></td></tr>
+<tr><td><strong>Formula Empirik vs Formula Molekul</strong><span class='en-sub'>Empirical vs Molecular Formula</span></td><td><strong>Formula empirik:</strong> Nisbah <strong>paling ringkas</strong> bilangan atom setiap unsur dalam suatu sebatian (cth. CH₂O). <strong>Formula molekul:</strong> Bilangan <strong>sebenar</strong> atom setiap unsur dalam satu molekul (cth. C₆H₁₂O₆ = (CH₂O)₆).<span class='en-sub'><strong>Empirical formula:</strong> <strong>Simplest whole-number ratio</strong> of atoms of each element in a compound (e.g. CH₂O). <strong>Molecular formula:</strong> <strong>Actual number</strong> of atoms of each element in one molecule (e.g. C₆H₁₂O₆).</span></td></tr>
+<tr><td><strong>Kaedah I vs Kaedah II (Formula Empirik)</strong><span class='en-sub'>Method I vs Method II (Empirical Formula)</span></td><td><strong>Kaedah I (Mangkuk pijar + O₂):</strong> Untuk logam <strong>reaktif</strong> (lebih reaktif daripada H₂: <strong>Mg, Zn, Al</strong>). <strong>Kaedah II (Salur pembakaran + gas H₂):</strong> Untuk oksida logam <strong>kurang reaktif daripada H₂</strong> (<strong>CuO, PbO, SnO₂</strong>).<span class='en-sub'><strong>Method I (Crucible + O₂):</strong> For <strong>reactive metals</strong> (more reactive than H₂: <strong>Mg, Zn, Al</strong>). <strong>Method II (Combustion tube + H₂ gas):</strong> For oxides of metals <strong>less reactive than H₂</strong> (<strong>CuO, PbO, SnO₂</strong>).</span></td></tr>
+<tr><td><strong>Maklumat Kualitatif &amp; Kuantitatif Persamaan</strong><span class='en-sub'>Qualitative &amp; Quantitative Info of Equations</span></td><td><strong>Kualitatif:</strong> Mengenal pasti bahan tindak balas, hasil tindak balas serta keadaan fizik (p)/(s), (ce)/(l), (g), (ak)/(aq). <strong>Kuantitatif:</strong> Nisbah bilangan mol (pekali stoikiometri) bahan dan hasil.<span class='en-sub'><strong>Qualitative:</strong> Identifies reactants, products and physical states (s), (l), (g), (aq). <strong>Quantitative:</strong> Mole ratio (stoichiometric coefficients) of reactants and products.</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; Bilangan mol (n) = Jisim (g) / Jisim molar (g mol⁻¹)  =  Bil. zarah / Nₐ  =  Isi padu gas (dm³) / Vₘ <span class='en-inline'>/ Moles (n) = Mass / Molar mass = Particles / Nₐ = Gas volume / Vₘ</span></div>
+<div style='margin-top:3px;'>&bull; Formula Molekul = (Formula Empirik)ₙ   di mana   n = JMR / Jisim Formula Empirik <span class='en-inline'>/ Molecular Formula = (Empirical Formula)ₙ   where   n = RMM / Empirical Formula Mass</span></div>
+<div style='margin-top:3px;'>&bull; Peratus jisim unsur = [ (Bil. atom × JAR unsur) / JMR sebatian ] × 100% <span class='en-inline'>/ % by mass of element = [ (No. of atoms × RAM) / RMM ] × 100%</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Asas Mol &amp; Kaedah Formula Empirik)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (Mole Basics &amp; Empirical Formula Methods)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Atom ( hidrogen-1 / karbon-12 ) dipilih sebagai piawai antarabangsa untuk menentukan jisim atom relatif.<span class='en-sub'>The ( hydrogen-1 / carbon-12 ) atom is chosen as the international standard for relative atomic mass.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Kaedah pemanasan di dalam mangkuk pijar (Kaedah I) sesuai untuk menentukan formula empirik ( magnesium oksida / kuprum(II) oksida ).<span class='en-sub'>Heating in a crucible (Method I) is suitable to determine the empirical formula of ( magnesium oxide / copper(II) oxide ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Penurunan oksida logam oleh gas hidrogen (Kaedah II) sesuai untuk oksida logam yang ( lebih / kurang ) reaktif daripada hidrogen seperti CuO dan PbO.<span class='en-sub'>Reduction of metal oxide by hydrogen gas (Method II) is suitable for oxides of metals ( more / less ) reactive than hydrogen such as CuO and PbO.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Semasa eksperimen Kaedah II, gas hidrogen terus dialirkan semasa penyejukan untuk mengelakkan logam panas ( teroksida semula / menyejat ).<span class='en-sub'>During Method II, hydrogen gas continues to flow during cooling to prevent hot metal from ( re-oxidising / evaporating ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Untuk menukar mol kepada isi padu gas (dm³) pada keadaan bilik, bilangan mol perlu ( didarab / dibahagi ) dengan 24 dm³ mol⁻¹.<span class='en-sub'>To convert moles to gas volume (dm³) at room conditions, moles must be ( multiplied / divided ) by 24 dm³ mol⁻¹.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Terpandu Menentukan Formula Empirik (Gaya PCSK)</strong><span class='en-sub'>Drill 2: Guided Empirical Formula Table (PCSK Style)</span>
+<div style='margin:3px 0 5px;'>Satu oksida logam Y mengandungi 6.4 g unsur Y dan 1.6 g oksigen. Lengkapkan jadual langkah demi langkah berikut [JAR: Y = 64, O = 16].<span class='en-sub'>A metal oxide of Y contains 6.4 g of element Y and 1.6 g of oxygen. Complete the step-by-step table below [RAM: Y = 64, O = 16].</span></div>
+<table class="std"><thead><tr><th>Langkah / Step</th><th>Unsur Y / Element Y</th><th>Unsur O / Element O</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Jisim / Mass (g)</td><td style='height:26px;'>6.4</td><td style='height:26px;'>1.6</td></tr>
+<tr><td style='height:26px;'>Bilangan mol (Jisim ÷ JAR) / Moles</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Nisbah mol teringkas / Simplest ratio</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Formula empirik / Empirical formula</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Latih Tubi Menulis Formula Kimia &amp; Mengimbangkan Persamaan</strong><span class='en-sub'>Drill 3: Chemical Formulae &amp; Balancing Equations Drill</span>
+<div style='margin:3px 0 5px;'>Tuliskan formula kimia yang tepat dan imbangkan setiap persamaan kimia berikut:<span class='en-sub'>Write the correct chemical formulae and balance each chemical equation below:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Formula kimia bagi: (i) Aluminium oksida (Al³⁺, O²⁻)   (ii) Ferum(III) klorida (Fe³⁺, Cl⁻)   (iii) Magnesium nitrat (Mg²⁺, NO₃⁻)<span class='en-sub'>Chemical formula for: (i) Aluminium oxide   (ii) Iron(III) chloride   (iii) Magnesium nitrate</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Imbangkan:   ___ Mg  +  ___ HCl  →  ___ MgCl₂  +  ___ H₂<span class='en-sub'>Balance:   ___ Mg  +  ___ HCl  →  ___ MgCl₂  +  ___ H₂</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Imbangkan:   ___ Fe  +  ___ Cl₂  →  ___ FeCl₃<span class='en-sub'>Balance:   ___ Fe  +  ___ Cl₂  →  ___ FeCl₃</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(4) Tulis persamaan seimbang: Kalsium karbonat bertindak balas dengan asid hidroklorik membentuk kalsium klorida, air dan gas karbon dioksida.<span class='en-sub'>Write balanced equation: Calcium carbonate reacts with hydrochloric acid to form calcium chloride, water and carbon dioxide gas.</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Lakaran Susunan Radas Formula Empirik MgO (Kaedah I)</strong><span class='en-sub'>Drill 4: Sketching Apparatus for Empirical Formula of MgO (Method I)</span>
+<div style='margin:3px 0 5px;'>Lakarkan susunan radas berlabel bagi menentukan formula empirik magnesium oksida di dalam mangkuk pijar.<span class='en-sub'>Sketch the labelled apparatus setup to determine the empirical formula of magnesium oxide in a crucible.</span></div>
+<div class='draw-box'><strong>Kotak Lukisan: Mangkuk pijar + penutup, pita magnesium, segi tiga tanah liat, tungku kaki tiga, panaskan</strong> / <em>Drawing Box: Crucible + lid, Mg ribbon, pipeclay triangle, tripod stand, heat</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Jisim Molar, Isi Padu Gas &amp; Persamaan Kimia)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (Molar Mass, Gas Volume &amp; Chemical Equations)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Isi padu molar bagi 1 mol sebarang gas pada suhu dan tekanan piawai (STP) ialah ( 22.4 dm³ mol⁻¹ / 24.0 dm³ mol⁻¹ ).<span class='en-sub'>The molar volume of 1 mole of any gas at standard temperature and pressure (STP) is ( 22.4 dm³ mol⁻¹ / 24.0 dm³ mol⁻¹ ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Jisim formula relatif digunakan untuk ( sebatian ion / sebatian kovalen ringkas ) seperti natrium klorida, NaCl.<span class='en-sub'>Relative formula mass is used for ( ionic compounds / simple covalent compounds ) such as sodium chloride, NaCl.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Nilai berangka bagi jisim molar suatu bahan adalah sama dengan jisim molekul relatifnya tetapi mempunyai unit ( tiada unit / g mol⁻¹ ).<span class='en-sub'>The numerical value of molar mass is equal to its relative molecular mass but has the unit ( unitless / g mol⁻¹ ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Dalam penamaan IUPAC bagi ferum(III) oksida, angka Roman (III) merujuk kepada ( bilangan atom oksigen / cas ion ferum +3 ).<span class='en-sub'>In the IUPAC name iron(III) oxide, the Roman numeral (III) refers to the ( number of oxygen atoms / +3 charge of the iron ion ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Pernyataan bahawa &#x27;1 mol zink bertindak balas dengan 2 mol HCl&#x27; ialah maklumat ( kualitatif / kuantitatif ) daripada persamaan kimia.<span class='en-sub'>The statement &#x27;1 mole of zinc reacts with 2 moles of HCl&#x27; is ( qualitative / quantitative ) information from a chemical equation.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Terpandu Formula Empirik Nisbah Pecahan (Aluminium Oksida)</strong><span class='en-sub'>Drill 6: Guided Empirical Formula Table with Fractional Ratio (Aluminium Oxide)</span>
+<div style='margin:3px 0 5px;'>2.7 g serbuk aluminium bertindak balas lengkap dengan 2.4 g oksigen membentuk aluminium oksida. Lengkapkan jadual berikut [JAR: Al = 27, O = 16].<span class='en-sub'>2.7 g of aluminium powder reacts completely with 2.4 g of oxygen to form aluminium oxide. Complete the table below [RAM: Al = 27, O = 16].</span></div>
+<table class="std"><thead><tr><th>Langkah / Step</th><th>Unsur Al / Element Al</th><th>Unsur O / Element O</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Jisim / Mass (g)</td><td style='height:26px;'>2.7</td><td style='height:26px;'>2.4</td></tr>
+<tr><td style='height:26px;'>Bilangan mol (Jisim ÷ JAR) / Moles</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Nisbah mol (÷ nilai terkecil) / Mole ratio</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Nisbah bulat teringkas (× 2) / Simplest whole ratio</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Formula empirik / Empirical formula</td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Latih Tubi Penukaran Asas Jambatan Mol &amp; Formula Molekul</strong><span class='en-sub'>Drill 7: Basic Mole Bridge Conversions &amp; Molecular Formula Drill</span>
+<div style='margin:3px 0 5px;'>Selesaikan setiap pengiraan asas berikut dengan menunjukkan langkah kerja yang jelas [JAR: H = 1, C = 12, O = 16; Nₐ = 6.02 × 10²³ mol⁻¹; Vₘ bilik = 24 dm³ mol⁻¹]:<span class='en-sub'>Solve each basic calculation showing clear working steps [RAM: H = 1, C = 12, O = 16; Nₐ = 6.02 × 10²³ mol⁻¹; Vₘ room = 24 dm³ mol⁻¹]:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Hitungkan bilangan mol dalam 11.0 g gas karbon dioksida, CO₂.<span class='en-sub'>Calculate the number of moles in 11.0 g of carbon dioxide gas, CO₂.</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Hitungkan bilangan molekul air dalam 0.5 mol air, H₂O.<span class='en-sub'>Calculate the number of water molecules in 0.5 mol of water, H₂O.</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Hitungkan isi padu bagi 0.2 mol gas oksigen, O₂ pada keadaan bilik (dalam dm³).<span class='en-sub'>Calculate the volume of 0.2 mol of oxygen gas, O₂ at room conditions (in dm³).</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(4) Suatu sebatian mempunyai formula empirik CH₂O dan jisim molekul relatif 60. Tentukan formula molekulnya.<span class='en-sub'>A compound has empirical formula CH₂O and relative molecular mass 60. Determine its molecular formula.</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lakaran Susunan Radas Formula Empirik CuO (Kaedah II)</strong><span class='en-sub'>Drill 8: Sketching Apparatus for Empirical Formula of CuO (Method II)</span>
+<div style='margin:3px 0 5px;'>Lakarkan susunan radas berlabel bagi menentukan formula empirik kuprum(II) oksida melalui penurunan oleh gas hidrogen kering.<span class='en-sub'>Sketch the labelled apparatus setup to determine the empirical formula of copper(II) oxide by reduction with dry hydrogen gas.</span></div>
+<div class='draw-box'><strong>Kotak Lukisan: Salur pembakaran, piring porselin + serbuk CuO, aliran gas H₂ kering, panaskan, nyalaan H₂ berlebihan di hujung salur</strong> / <em>Drawing Box: Combustion tube, porcelain dish + CuO powder, dry H₂ gas flow, heat, burning excess H₂ at tube tip</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (Zarah, Formula Kimia &amp; Langkah Keselamatan)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (Particles, Chemical Formulae &amp; Safety Precautions)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Satu molekul gas metana, CH₄ terdiri daripada ( 2 / 5 ) atom secara keseluruhan.<span class='en-sub'>One molecule of methane gas, CH₄ consists of ( 2 / 5 ) atoms in total.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Bahan pengering yang digunakan di dalam tiub-U untuk mengeringkan gas hidrogen dalam Kaedah II ialah ( kalsium klorida kontang / natrium klorida ).<span class='en-sub'>The drying agent used in the U-tube to dry hydrogen gas in Method II is ( anhydrous calcium chloride / sodium chloride ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Apabila mengimbangkan persamaan kimia, kita hanya dibenarkan mengubah ( subskrip dalam formula / pekali di hadapan formula ).<span class='en-sub'>When balancing a chemical equation, we are only allowed to change the ( subscripts inside formulae / coefficients in front of formulae ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Pemanasan, penyejukan dan penimbangan diulang sehingga jisim tetap diperoleh bagi memastikan ( semua bahan telah bertindak balas lengkap / mangkuk pijar tidak pecah ).<span class='en-sub'>Heating, cooling and weighing are repeated until constant mass is obtained to ensure ( all substance has reacted completely / the crucible does not crack ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Sebatian etena (C₂H₄) dan propena (C₃H₆) mempunyai formula molekul berbeza tetapi formula empirik yang ( sama / berbeza ).<span class='en-sub'>Ethene (C₂H₄) and propene (C₃H₆) have different molecular formulae but the ( same / different ) empirical formula.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual Penguasaan Jambatan Mol Pelbagai Gas (Keadaan Bilik)</strong><span class='en-sub'>Drill 10: Mole Bridge Mastery Table for Various Gases (Room Conditions)</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut bagi gas-gas pada keadaan bilik [JAR: H = 1, C = 12, N = 14, O = 16; Nₐ = 6.02 × 10²³ mol⁻¹; Vₘ = 24 dm³ mol⁻¹].<span class='en-sub'>Complete the table below for gases at room conditions [RAM: H = 1, C = 12, N = 14, O = 16; Nₐ = 6.02 × 10²³ mol⁻¹; Vₘ = 24 dm³ mol⁻¹].</span></div>
+<table class="std"><thead><tr><th>Gas / Gas</th><th>Bil. mol / Moles</th><th>Jisim / Mass (g)</th><th>Bil. molekul / Molecules</th><th>Isi padu / Volume (dm³)</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Oksigen, O₂</td><td style='height:26px;'>0.50</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Ammonia, NH₃</td><td style='height:26px;'>0.25</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Karbon dioksida, CO₂</td><td style='height:26px;'>0.10</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Latih Tubi Formula Ion Poliatom &amp; Persamaan Kimia Lengkap</strong><span class='en-sub'>Drill 11: Polyatomic Ion Formulae &amp; Complete Chemical Equations Drill</span>
+<div style='margin:3px 0 5px;'>Tuliskan formula kimia sebatian ion berikut dan imbangkan persamaan kimia yang diberikan:<span class='en-sub'>Write the chemical formulae of the ionic compounds below and balance the given chemical equations:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Formula kimia bagi: (i) Ammonium sulfat (NH₄⁺, SO₄²⁻)   (ii) Zink hidroksida (Zn²⁺, OH⁻)   (iii) Plumbum(II) iodida (Pb²⁺, I⁻)<span class='en-sub'>Chemical formula for: (i) Ammonium sulphate   (ii) Zinc hydroxide   (iii) Lead(II) iodide</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Imbangkan:   ___ Al  +  ___ O₂  →  ___ Al₂O₃<span class='en-sub'>Balance:   ___ Al  +  ___ O₂  →  ___ Al₂O₃</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Imbangkan:   ___ Cu(NO₃)₂  →  ___ CuO  +  ___ NO₂  +  ___ O₂<span class='en-sub'>Balance:   ___ Cu(NO₃)₂  →  ___ CuO  +  ___ NO₂  +  ___ O₂</span></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(4) Tulis persamaan seimbang dengan keadaan fizik: Pepejal zink bertindak balas dengan larutan akueus kuprum(II) sulfat menghasilkan larutan akueus zink sulfat dan pepejal kuprum.<span class='en-sub'>Write a balanced equation with state symbols: Solid zinc reacts with aqueous copper(II) sulphate to form aqueous zinc sulphate and solid copper.</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lakaran Peta Alir Jambatan Mol Lengkap</strong><span class='en-sub'>Drill 12: Sketching the Complete Mole Bridge Flowchart</span>
+<div style='margin:3px 0 5px;'>Lakarkan peta alir Jambatan Mol yang menghubungkan Bilangan Mol di tengah dengan Jisim (g), Bilangan Zarah dan Isi Padu Gas (dm³), lengkap dengan anak panah operasi darab (×) dan bahagi (÷).<span class='en-sub'>Sketch the Mole Bridge flowchart connecting Number of Moles in the centre to Mass (g), Number of Particles and Gas Volume (dm³), complete with multiply (×) and divide (÷) arrows.</span></div>
+<div class='draw-box'><strong>Kotak Lukisan: Jisim (g) ⇄ [ BILANGAN MOL ] ⇄ Bilangan Zarah  dan  Isi Padu Gas (dm³)</strong> / <em>Drawing Box: Mass (g) ⇄ [ NUMBER OF MOLES ] ⇄ Number of Particles  and  Gas Volume (dm³)</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Apakah unsur yang dipilih sebagai piawai untuk menentukan jisim atom relatif (JAR) semua unsur lain?<span class='en-sub'>Which element is chosen as the standard to determine the relative atomic mass (RAM) of all other elements?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Karbon-12<span class='en-sub'>Carbon-12</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Hidrogen-1<span class='en-sub'>Hydrogen-1</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Oksigen-16<span class='en-sub'>Oxygen-16</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Nitrogen-14</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Berapakah bilangan zarah yang terdapat di dalam tepat 1 mol sebarang bahan kimia?<span class='en-sub'>How many particles are contained in exactly 1 mole of any chemical substance?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>6.02 × 10²²</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>6.02 × 10²³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>6.02 × 10²⁴</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>2.40 × 10²³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Berapakah isi padu yang ditempati oleh 1 mol gas oksigen, O₂ pada keadaan bilik?<span class='en-sub'>What is the volume occupied by 1 mole of oxygen gas, O₂ at room conditions?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>12.0 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>22.4 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>24.0 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>48.0 dm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan formula empirik bagi suatu sebatian?<span class='en-sub'>What is meant by the empirical formula of a compound?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Formula yang menunjukkan bilangan sebenar atom setiap unsur dalam satu molekul<span class='en-sub'>Formula showing the actual number of atoms of each element in one molecule</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Formula yang menunjukkan susunan ikatan kovalen antara atom<span class='en-sub'>Formula showing the arrangement of covalent bonds between atoms</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Formula yang menunjukkan jisim molar suatu sebatian<span class='en-sub'>Formula showing the molar mass of a compound</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Formula yang menunjukkan nisbah paling ringkas bilangan atom setiap unsur dalam suatu sebatian<span class='en-sub'>Formula showing the simplest whole-number ratio of atoms of each element in a compound</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Ion aluminium mempunyai formula Al³⁺ dan ion sulfat mempunyai formula SO₄²⁻. Apakah formula kimia bagi aluminium sulfat?<span class='en-sub'>Aluminium ion has the formula Al³⁺ and sulphate ion has the formula SO₄²⁻. What is the chemical formula of aluminium sulphate?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>AlSO₄</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Al₂(SO₄)₃</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Al₃(SO₄)₂</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Al₂SO₄</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Hitungkan jisim formula relatif bagi kalsium karbonat, CaCO₃. [JAR: C = 12, O = 16, Ca = 40]<span class='en-sub'>Calculate the relative formula mass of calcium carbonate, CaCO₃. [RAM: C = 12, O = 16, Ca = 40]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>100</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>68</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>84</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>116</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Antara oksida logam berikut, yang manakah formula empiriknya boleh ditentukan melalui penurunan oleh gas hidrogen (Kaedah II)?<span class='en-sub'>Which of the following metal oxides can have their empirical formula determined by reduction with hydrogen gas (Method II)?</span></div>
+<div class="k1-stmts">
+<div>I   Kuprum(II) oksida, CuO<span class='en-sub' style='margin-left:18px;'>I   Copper(II) oxide, CuO</span></div>
+<div>II  Plumbum(II) oksida, PbO<span class='en-sub' style='margin-left:18px;'>II  Lead(II) oxide, PbO</span></div>
+<div>III Magnesium oksida, MgO<span class='en-sub' style='margin-left:18px;'>III Magnesium oxide, MgO</span></div>
+<div>IV  Aluminium oksida, Al₂O₃<span class='en-sub' style='margin-left:18px;'>IV  Aluminium oxide, Al₂O₃</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>III dan IV sahaja<span class='en-sub'>III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Antara persamaan kimia berikut, yang manakah SEIMBANG?<span class='en-sub'>Which of the following chemical equations is BALANCED?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>K + O₂ → K₂O</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Fe + Cl₂ → FeCl₃</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Al + HCl → AlCl₃ + H₂</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>2Na + 2H₂O → 2NaOH + H₂</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Semasa eksperimen menentukan formula empirik magnesium oksida, mengapa penutup mangkuk pijar dibuka sekali-sekala dan ditutup semula dengan cepat?<span class='en-sub'>During the experiment to determine the empirical formula of magnesium oxide, why is the crucible lid lifted occasionally and closed quickly?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Membenarkan oksigen masuk untuk pembakaran lengkap dan mengelakkan wasap putih MgO terbebas keluar<span class='en-sub'>Allow oxygen in for complete combustion and prevent white MgO fumes from escaping</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Menyejukkan pita magnesium supaya tidak melebur<span class='en-sub'>Cool the magnesium ribbon so it does not melt</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Membenarkan gas hidrogen keluar dari mangkuk pijar<span class='en-sub'>Allow hydrogen gas to escape from the crucible</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Menghalang karbon dioksida daripada memadamkan api<span class='en-sub'>Prevent carbon dioxide from extinguishing the flame</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Dalam penentuan formula empirik kuprum(II) oksida menggunakan gas hidrogen, mengapakah gas hidrogen dialirkan terlebih dahulu sebelum pemanasan dimulakan?<span class='en-sub'>In determining the empirical formula of copper(II) oxide using hydrogen gas, why is hydrogen gas passed through the tube first before heating starts?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk memanaskan serbuk kuprum(II) oksida<span class='en-sub'>To heat the copper(II) oxide powder</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk menyingkirkan semua udara daripada salur kaca bagi mengelakkan letupan<span class='en-sub'>To expel all air from the glass tube to prevent an explosion</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk melarutkan serbuk kuprum(II) oksida<span class='en-sub'>To dissolve the copper(II) oxide powder</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk menghasilkan wap air di dalam salur kaca<span class='en-sub'>To produce water vapour inside the glass tube</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Antara sebatian berikut, yang manakah mempunyai formula empirik CH₂?<span class='en-sub'>Which of the following compounds have the empirical formula CH₂?</span></div>
+<div class="k1-stmts">
+<div>I   Etena, C₂H₄<span class='en-sub' style='margin-left:18px;'>I   Ethene, C₂H₄</span></div>
+<div>II  Propena, C₃H₆<span class='en-sub' style='margin-left:18px;'>II  Propene, C₃H₆</span></div>
+<div>III Etana, C₂H₆<span class='en-sub' style='margin-left:18px;'>III Ethane, C₂H₆</span></div>
+<div>IV  Sikloheksana, C₆H₁₂<span class='en-sub' style='margin-left:18px;'>IV  Cyclohexane, C₆H₁₂</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Sampel manakah yang mengandungi bilangan ATOM paling banyak? [Nₐ = Pemalar Avogadro]<span class='en-sub'>Which sample contains the GREATEST number of ATOMS? [Nₐ = Avogadro constant]</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.5 mol gas metana, CH₄<span class='en-sub'>0.5 mol of methane gas, CH₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>1.0 mol gas oksigen, O₂<span class='en-sub'>1.0 mol of oxygen gas, O₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>1.5 mol gas helium, He<span class='en-sub'>1.5 mol of helium gas, He</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>0.5 mol gas karbon dioksida, CO₂<span class='en-sub'>0.5 mol of carbon dioxide gas, CO₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Persamaan kimia berikut menunjukkan penguraian zink karbonat:<br/>ZnCO₃(p) → ZnO(p) + CO₂(g)<br/>Pernyataan manakah yang merupakan tafsiran KUANTITATIF yang betul?<span class='en-sub'>The chemical equation shows decomposition of zinc carbonate: ZnCO₃(s) → ZnO(s) + CO₂(g). Which is a correct QUANTITATIVE interpretation?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pepejal zink karbonat terurai membentuk pepejal zink oksida dan gas karbon dioksida<span class='en-sub'>Solid zinc carbonate decomposes to form solid zinc oxide and carbon dioxide gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Zink karbonat berwarna putih manakala zink oksida berwarna kuning semasa panas<span class='en-sub'>Zinc carbonate is white while zinc oxide is yellow when hot</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Tindak balas ini memerlukan pemanasan yang kuat<span class='en-sub'>This reaction requires strong heating</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>1 mol zink karbonat terurai menghasilkan 1 mol zink oksida dan 1 mol gas karbon dioksida<span class='en-sub'>1 mole of zinc carbonate decomposes to produce 1 mole of zinc oxide and 1 mole of carbon dioxide gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>Dua belon masing-masing mengandungi 0.25 mol gas hidrogen (H₂) dan 0.25 mol gas karbon dioksida (CO₂) pada suhu dan tekanan yang sama. Pernyataan manakah yang BETUL?<span class='en-sub'>Two balloons contain 0.25 mol of hydrogen gas (H₂) and 0.25 mol of carbon dioxide gas (CO₂) at the same temperature and pressure. Which statement is CORRECT?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kedua-dua belon mempunyai jisim yang sama<span class='en-sub'>Both balloons have the same mass</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kedua-dua belon mempunyai isi padu dan bilangan molekul yang sama<span class='en-sub'>Both balloons have the same volume and same number of molecules</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Belon CO₂ mempunyai isi padu yang jauh lebih besar daripada belon H₂<span class='en-sub'>The CO₂ balloon has a much larger volume than the H₂ balloon</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kedua-dua belon mempunyai bilangan atom yang sama<span class='en-sub'>Both balloons have the same number of atoms</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Jisim formula relatif bagi sebatian X₂CO₃ ialah 106. Hitungkan jisim atom relatif bagi unsur X. [JAR: C = 12, O = 16]<span class='en-sub'>The relative formula mass of compound X₂CO₃ is 106. Calculate the relative atomic mass of element X. [RAM: C = 12, O = 16]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>7</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>39</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>23</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>46</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>Berapakah bilangan atom magnesium yang terdapat di dalam 4.8 g pita magnesium? [JAR: Mg = 24; Nₐ = 6.02 × 10²³ mol⁻¹]<span class='en-sub'>How many magnesium atoms are present in 4.8 g of magnesium ribbon? [RAM: Mg = 24; Nₐ = 6.02 × 10²³ mol⁻¹]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>1.204 × 10²³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>3.01 × 10²³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>6.02 × 10²²</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>1.204 × 10²⁴</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>5.6 g logam ferum bertindak balas lengkap dengan 2.4 g gas oksigen membentuk suatu oksida ferum. Apakah formula empirik oksida ferum itu? [JAR: O = 16, Fe = 56]<span class='en-sub'>5.6 g of iron reacts completely with 2.4 g of oxygen gas to form an iron oxide. What is its empirical formula? [RAM: O = 16, Fe = 56]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>FeO</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Fe₂O₃</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Fe₃O₄</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>FeO₂</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>Natrium hidrogen karbonat terurai apabila dipanaskan:<br/>2NaHCO₃(p) → Na₂CO₃(p) + H₂O(ce) + CO₂(g)<br/>Hitungkan isi padu gas CO₂ yang terhasil pada keadaan bilik apabila 8.4 g NaHCO₃ dipanaskan dengan lengkap. [JAR: H = 1, C = 12, O = 16, Na = 23; Vₘ = 24 dm³ mol⁻¹]<span class='en-sub'>2NaHCO₃(s) → Na₂CO₃(s) + H₂O(l) + CO₂(g). Calculate the volume of CO₂ produced at room conditions when 8.4 g of NaHCO₃ is completely heated.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.60 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2.40 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>1.20 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>4.80 dm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>Kalsium karbonat bertindak balas dengan asid hidroklorik berlebihan:<br/>CaCO₃(p) + 2HCl(ak) → CaCl₂(ak) + H₂O(ce) + CO₂(g)<br/>Berapakah isi padu gas CO₂ yang dibebaskan pada STP jika 10.0 g CaCO₃ bertindak balas lengkap? [JFR CaCO₃ = 100; Vₘ pada STP = 22.4 dm³ mol⁻¹]<span class='en-sub'>CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g). What is the volume of CO₂ released at STP if 10.0 g of CaCO₃ reacts completely?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>1.12 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>2.40 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>4.48 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>2.24 dm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Sebatian organik G mempunyai formula empirik CH₂O dan jisim molar 180 g mol⁻¹. [JAR: H = 1, C = 12, O = 16]<br/>Pernyataan manakah yang BETUL mengenai sebatian G?<span class='en-sub'>Organic compound G has empirical formula CH₂O and molar mass 180 g mol⁻¹. Which statements about compound G are CORRECT?</span></div>
+<div class="k1-stmts">
+<div>I   Formula molekul sebatian G ialah C₆H₁₂O₆<span class='en-sub' style='margin-left:18px;'>I   Molecular formula of G is C₆H₁₂O₆</span></div>
+<div>II  Peratus jisim karbon dalam sebatian G ialah 40.0%<span class='en-sub' style='margin-left:18px;'>II  Percentage by mass of carbon in G is 40.0%</span></div>
+<div>III 1 mol sebatian G mengandungi 24 × 6.02 × 10²³ atom<span class='en-sub' style='margin-left:18px;'>III 1 mol of G contains 24 × 6.02 × 10²³ atoms</span></div>
+<div>IV  Sebatian G ialah sebatian ion<span class='en-sub' style='margin-left:18px;'>IV  Compound G is an ionic compound</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan jisim atom relatif (JAR) bagi suatu unsur?<span class='en-sub'>What is meant by the relative atomic mass (RAM) of an element?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Jisim sebenar satu atom unsur dalam unit gram<span class='en-sub'>Actual mass of one atom of an element in grams</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Jisim purata satu atom unsur dibandingkan dengan 1/12 daripada jisim satu atom karbon-12<span class='en-sub'>Average mass of one atom of an element compared to 1/12 of the mass of a carbon-12 atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Jumlah bilangan proton dan elektron di dalam satu atom<span class='en-sub'>Total number of protons and electrons in one atom</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jisim satu mol molekul unsur pada suhu bilik<span class='en-sub'>Mass of one mole of molecules of an element at room temperature</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Berapakah isi padu molar bagi sebarang gas pada suhu dan tekanan piawai (STP)?<span class='en-sub'>What is the molar volume of any gas at standard temperature and pressure (STP)?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>22.4 dm³ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>24.0 dm³ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>11.2 dm³ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>44.8 dm³ mol⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Apakah unit SI yang betul bagi jisim molar suatu bahan kimia?<span class='en-sub'>What is the correct unit for the molar mass of a chemical substance?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>mol dm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>dm³ mol⁻¹</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>g cm⁻³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>g mol⁻¹</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan formula molekul bagi suatu sebatian?<span class='en-sub'>What is meant by the molecular formula of a compound?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Formula yang menunjukkan nisbah paling ringkas atom setiap unsur<span class='en-sub'>Formula showing the simplest ratio of atoms of each element</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Formula yang menunjukkan jenis ion positif dan ion negatif sahaja<span class='en-sub'>Formula showing only the types of positive and negative ions</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Formula yang menunjukkan bilangan sebenar atom setiap unsur dalam satu molekul sebatian<span class='en-sub'>Formula showing the actual number of atoms of each element in one molecule of a compound</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Formula yang menunjukkan peratus jisim setiap unsur dalam sebatian<span class='en-sub'>Formula showing the percentage by mass of each element in a compound</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Ion kuprum(II) mempunyai formula Cu²⁺ dan ion nitrat mempunyai formula NO₃⁻. Apakah formula kimia bagi kuprum(II) nitrat?<span class='en-sub'>Copper(II) ion has the formula Cu²⁺ and nitrate ion has the formula NO₃⁻. What is the chemical formula of copper(II) nitrate?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Cu(NO₃)₂</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>CuNO₃</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Cu₂NO₃</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Cu₂(NO₃)₃</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Hitungkan jisim molekul relatif bagi asid sulfurik, H₂SO₄. [JAR: H = 1, O = 16, S = 32]<span class='en-sub'>Calculate the relative molecular mass of sulphuric acid, H₂SO₄. [RAM: H = 1, O = 16, S = 32]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>49</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>82</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>96</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>98</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Antara oksida logam berikut, yang manakah formula empiriknya sesuai ditentukan melalui pemanasan logam di dalam mangkuk pijar (Kaedah I)?<span class='en-sub'>Which of the following metal oxides are suitable to have their empirical formula determined by heating the metal in a crucible (Method I)?</span></div>
+<div class="k1-stmts">
+<div>I   Magnesium oksida, MgO<span class='en-sub' style='margin-left:18px;'>I   Magnesium oxide, MgO</span></div>
+<div>II  Zink oksida, ZnO<span class='en-sub' style='margin-left:18px;'>II  Zinc oxide, ZnO</span></div>
+<div>III Kuprum(II) oksida, CuO<span class='en-sub' style='margin-left:18px;'>III Copper(II) oxide, CuO</span></div>
+<div>IV  Plumbum(II) oksida, PbO<span class='en-sub' style='margin-left:18px;'>IV  Lead(II) oxide, PbO</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>III dan IV sahaja<span class='en-sub'>III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Dalam persamaan kimia NaOH(ak) + HCl(ak) → NaCl(ak) + H₂O(ce), apakah maksud simbol (ak)?<span class='en-sub'>In the chemical equation NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l), what does the symbol (aq) mean?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Cecair tulen<span class='en-sub'>Pure liquid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pepejal tidak larut<span class='en-sub'>Insoluble solid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Larutan akueus (terlarut dalam air)<span class='en-sub'>Aqueous solution (dissolved in water)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gas tidak berwarna<span class='en-sub'>Colourless gas</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Mengapakah atom karbon-12 dipilih sebagai piawai antarabangsa untuk menentukan jisim atom relatif unsur lain?<span class='en-sub'>Why is the carbon-12 atom chosen as the international standard to determine the relative atomic mass of other elements?</span></div>
+<div class="k1-stmts">
+<div>I   Pepejal pada suhu bilik dan mudah dikendalikan<span class='en-sub' style='margin-left:18px;'>I   Solid at room temperature and easy to handle</span></div>
+<div>II  Banyak terdapat dalam sebatian semula jadi<span class='en-sub' style='margin-left:18px;'>II  Abundant in natural compounds</span></div>
+<div>III Sangat reaktif dengan gas adi<span class='en-sub' style='margin-left:18px;'>III Highly reactive with noble gases</span></div>
+<div>IV  Ditetapkan dengan jisim tepat 12.00 unit<span class='en-sub' style='margin-left:18px;'>IV  Assigned an exact mass of 12.00 units</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Dalam eksperimen menentukan formula empirik kuprum(II) oksida (Kaedah II), gas hidrogen dilalukan melalui kalsium klorida kontang di dalam tiub-U. Apakah fungsi kalsium klorida kontang?<span class='en-sub'>In determining the empirical formula of copper(II) oxide (Method II), hydrogen gas is passed through anhydrous calcium chloride in a U-tube. What is its function?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Menyerap gas karbon dioksida daripada udara<span class='en-sub'>To absorb carbon dioxide gas from air</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Mempercepatkan kadar penurunan kuprum(II) oksida<span class='en-sub'>To speed up the reduction of copper(II) oxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Menghasilkan lebih banyak gas hidrogen<span class='en-sub'>To produce more hydrogen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Mengeringkan gas hidrogen dengan menyerap wap air<span class='en-sub'>To dry the hydrogen gas by absorbing water vapour</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Antara sebatian kovalen berikut, yang manakah mempunyai formula empirik YANG SAMA dengan formula molekulnya?<span class='en-sub'>Which of the following covalent compounds has the SAME empirical formula as its molecular formula?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Etana, C₂H₆<span class='en-sub'>Ethane, C₂H₆</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ammonia, NH₃</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Butena, C₄H₈<span class='en-sub'>Butene, C₄H₈</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Hidrogen peroksida, H₂O₂<span class='en-sub'>Hydrogen peroxide, H₂O₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Berapakah jumlah bilangan ION yang terdapat di dalam 1 mol kalsium klorida, CaCl₂? [Nₐ = 6.02 × 10²³ mol⁻¹]<span class='en-sub'>What is the total number of IONS present in 1 mole of calcium chloride, CaCl₂? [Nₐ = 6.02 × 10²³ mol⁻¹]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>6.02 × 10²³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>1.204 × 10²⁴</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>1.806 × 10²⁴</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>2.408 × 10²⁴</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Persamaan berikut mewakili tindak balas magnesium dengan asid hidroklorik:<br/>Mg(p) + 2HCl(ak) → MgCl₂(ak) + H₂(g)<br/>Antara berikut, yang manakah tafsiran KUALITATIF yang betul?<span class='en-sub'>The equation represents magnesium reacting with hydrochloric acid: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). Which is a correct QUALITATIVE interpretation?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pepejal magnesium bertindak balas dengan larutan akueus asid hidroklorik menghasilkan larutan akueus magnesium klorida dan gas hidrogen<span class='en-sub'>Solid magnesium reacts with aqueous hydrochloric acid to produce aqueous magnesium chloride and hydrogen gas</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>1 mol magnesium bertindak balas dengan 2 mol asid hidroklorik<span class='en-sub'>1 mole of magnesium reacts with 2 moles of hydrochloric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>24 g magnesium menghasilkan 24 dm³ gas hidrogen pada keadaan bilik<span class='en-sub'>24 g of magnesium produces 24 dm³ of hydrogen gas at room conditions</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Nisbah mol antara MgCl₂ dan H₂ yang terhasil ialah 1 : 1<span class='en-sub'>The mole ratio between MgCl₂ and H₂ produced is 1 : 1</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Jisim satu atom unsur Q adalah tepat tiga kali ganda jisim satu atom oksigen. Berapakah jisim atom relatif bagi unsur Q? [JAR: O = 16]<span class='en-sub'>The mass of one atom of element Q is exactly three times the mass of one oxygen atom. What is the relative atomic mass of element Q? [RAM: O = 16]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>19</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>32</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>36</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>48</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Silinder X mengandungi 0.5 mol gas nitrogen (N₂) dan silinder Y mengandungi 0.5 mol gas ammonia (NH₃) pada STP. [JAR: H = 1, N = 14; Nₐ = 6.02 × 10²³ mol⁻¹; Vₘ STP = 22.4 dm³ mol⁻¹]<br/>Pernyataan manakah yang BETUL mengenai kedua-dua sampel gas itu?<span class='en-sub'>Cylinder X contains 0.5 mol of N₂ gas and cylinder Y contains 0.5 mol of NH₃ gas at STP. Which statements are CORRECT?</span></div>
+<div class="k1-stmts">
+<div>I   Kedua-duanya menempati isi padu 11.2 dm³ pada STP<span class='en-sub' style='margin-left:18px;'>I   Both occupy a volume of 11.2 dm³ at STP</span></div>
+<div>II  Kedua-duanya mengandungi 3.01 × 10²³ molekul<span class='en-sub' style='margin-left:18px;'>II  Both contain 3.01 × 10²³ molecules</span></div>
+<div>III Kedua-duanya mempunyai jisim yang sama<span class='en-sub' style='margin-left:18px;'>III Both have the same mass</span></div>
+<div>IV  Kedua-duanya mempunyai jumlah bilangan atom yang sama<span class='en-sub' style='margin-left:18px;'>IV  Both have the same total number of atoms</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Hitungkan jisim bagi 3.01 × 10²³ molekul gas klorin, Cl₂. [JAR: Cl = 35.5; Nₐ = 6.02 × 10²³ mol⁻¹]<span class='en-sub'>Calculate the mass of 3.01 × 10²³ molecules of chlorine gas, Cl₂. [RAM: Cl = 35.5; Nₐ = 6.02 × 10²³ mol⁻¹]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>17.75 g</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>71.0 g</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>35.5 g</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>142.0 g</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>3.1 g fosforus bertindak balas lengkap dengan 4.0 g gas oksigen untuk membentuk suatu oksida fosforus. Apakah formula empirik sebatian itu? [JAR: O = 16, P = 31]<span class='en-sub'>3.1 g of phosphorus reacts completely with 4.0 g of oxygen gas to form a phosphorus oxide. What is its empirical formula? [RAM: O = 16, P = 31]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>P₂O₅</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>PO₂</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>P₂O₃</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>PO₅</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>Logam kalium terbakar dalam oksigen menurut persamaan:<br/>4K(p) + O₂(g) → 2K₂O(p)<br/>Hitungkan jisim kalium oksida, K₂O yang terbentuk apabila 7.8 g kalium terbakar dengan lengkap. [JAR: O = 16, K = 39]<span class='en-sub'>4K(s) + O₂(g) → 2K₂O(s). Calculate the mass of potassium oxide, K₂O formed when 7.8 g of potassium burns completely. [RAM: O = 16, K = 39]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>4.7 g</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>18.8 g</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>11.0 g</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>9.4 g</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>Natrium bertindak balas cergas dengan air:<br/>2Na(p) + 2H₂O(ce) → 2NaOH(ak) + H₂(g)<br/>Berapakah isi padu gas hidrogen yang dibebaskan pada keadaan bilik apabila 2.3 g natrium bertindak balas lengkap? [JAR: Na = 23; Vₘ bilik = 24 dm³ mol⁻¹]<span class='en-sub'>2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g). What is the volume of hydrogen gas released at room conditions when 2.3 g of sodium reacts completely?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.6 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>1.2 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>2.4 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>4.8 dm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Suatu hidrokarbon bergas M mengandungi 80.0% karbon dan 20.0% hidrogen mengikut jisim serta mempunyai jisim molar 30 g mol⁻¹. [JAR: H = 1, C = 12; Vₘ bilik = 24 dm³ mol⁻¹]<br/>Pernyataan manakah yang BETUL mengenai hidrokarbon M?<span class='en-sub'>A gaseous hydrocarbon M contains 80.0% carbon and 20.0% hydrogen by mass with molar mass 30 g mol⁻¹. Which statements about M are CORRECT?</span></div>
+<div class="k1-stmts">
+<div>I   Formula empirik M ialah CH₃<span class='en-sub' style='margin-left:18px;'>I   Empirical formula of M is CH₃</span></div>
+<div>II  Formula molekul M ialah C₂H₆<span class='en-sub' style='margin-left:18px;'>II  Molecular formula of M is C₂H₆</span></div>
+<div>III 15 g gas M menempati isi padu 12 dm³ pada keadaan bilik<span class='en-sub' style='margin-left:18px;'>III 15 g of gas M occupies 12 dm³ at room conditions</span></div>
+<div>IV  Satu molekul M mengandungi 6 atom kesemuanya<span class='en-sub' style='margin-left:18px;'>IV  One molecule of M contains 6 atoms in total</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Apakah istilah yang paling tepat digunakan bagi jumlah jisim atom relatif semua atom dalam satu unit formula sebatian ion seperti MgCl₂?<span class='en-sub'>What is the most accurate term for the sum of relative atomic masses of all atoms in one formula unit of an ionic compound like MgCl₂?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Jisim atom relatif<span class='en-sub'>Relative atomic mass</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Jisim molekul relatif<span class='en-sub'>Relative molecular mass</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Jisim formula relatif<span class='en-sub'>Relative formula mass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jisim isotop relatif<span class='en-sub'>Relative isotopic mass</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Antara berikut, yang manakah merupakan takrif yang betul bagi 1 mol suatu bahan?<span class='en-sub'>Which of the following is the correct definition of 1 mole of a substance?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kuantiti bahan yang mempunyai jisim tepat 12 g<span class='en-sub'>Quantity of substance having a mass of exactly 12 g</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kuantiti bahan yang menempati isi padu 1 dm³ pada keadaan bilik<span class='en-sub'>Quantity of substance occupying 1 dm³ at room conditions</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kuantiti bahan yang mengandungi 12 atom karbon<span class='en-sub'>Quantity of substance containing 12 carbon atoms</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kuantiti bahan yang mengandungi bilangan zarah yang sama dengan bilangan atom dalam tepat 12 g karbon-12<span class='en-sub'>Quantity of substance containing as many particles as the number of atoms in exactly 12 g of carbon-12</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Apakah nama IUPAC yang betul bagi sebatian dengan formula kimia Fe₂O₃?<span class='en-sub'>What is the correct IUPAC name for the compound with the chemical formula Fe₂O₃?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ferum(II) oksida<span class='en-sub'>Iron(II) oxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ferum(III) oksida<span class='en-sub'>Iron(III) oxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Diferum trioksida<span class='en-sub'>Diiron trioxide</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ferum oksida<span class='en-sub'>Iron oxide</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Ion ammonium mempunyai formula NH₄⁺ dan ion karbonat mempunyai formula CO₃²⁻. Apakah formula kimia bagi ammonium karbonat?<span class='en-sub'>Ammonium ion is NH₄⁺ and carbonate ion is CO₃²⁻. What is the chemical formula of ammonium carbonate?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>(NH₄)₂CO₃</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>NH₄CO₃</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>NH₄(CO₃)₂</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>(NH₃)₂CO₃</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Hitungkan jisim molekul relatif bagi etanol, C₂H₅OH. [JAR: H = 1, C = 12, O = 16]<span class='en-sub'>Calculate the relative molecular mass of ethanol, C₂H₅OH. [RAM: H = 1, C = 12, O = 16]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>30</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>45</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>44</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>46</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Persamaan kimia berikut mewakili pembakaran aluminium dalam oksigen:<br/>xAl(p) + yO₂(g) → zAl₂O₃(p)<br/>Apakah nilai x, y dan z untuk mengimbangkan persamaan itu?<span class='en-sub'>xAl(s) + yO₂(g) → zAl₂O₃(s). What are the values of x, y and z to balance this equation?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>x = 4, y = 3, z = 2</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>x = 2, y = 3, z = 1</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>x = 2, y = 3, z = 2</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>x = 4, y = 2, z = 2</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Pasangan bahan manakah yang digunakan di dalam makmal untuk menjana gas hidrogen bagi eksperimen Kaedah II?<span class='en-sub'>Which pair of reagents is used in the laboratory to generate hydrogen gas for Method II?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kalsium karbonat dan asid hidroklorik cair<span class='en-sub'>Calcium carbonate and dilute hydrochloric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Serbuk kuprum dan asid sulfurik cair<span class='en-sub'>Copper powder and dilute sulphuric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ketulan zink dan asid hidroklorik cair<span class='en-sub'>Zinc granules and dilute hydrochloric acid</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Hidrogen peroksida dan mangan(IV) oksida<span class='en-sub'>Hydrogen peroxide and manganese(IV) oxide</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Apakah suhu dan tekanan yang dimaksudkan dengan keadaan STP (Suhu dan Tekanan Piawai)?<span class='en-sub'>What are the temperature and pressure defined as STP (Standard Temperature and Pressure)?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>25 °C dan 1 atm<span class='en-sub'>25 °C and 1 atm</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>0 °C dan 1 atm<span class='en-sub'>0 °C and 1 atm</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>100 °C dan 1 atm<span class='en-sub'>100 °C and 1 atm</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>27 °C dan 2 atm<span class='en-sub'>27 °C and 2 atm</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Mengapakah gas hidrogen berlebihan yang keluar dari lubang kecil di hujung salur pembakaran dinyalakan semasa eksperimen penurunan CuO?<span class='en-sub'>Why is the excess hydrogen gas escaping from the small hole at the end of the combustion tube ignited during the CuO reduction experiment?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk memanaskan serbuk kuprum(II) oksida dari luar<span class='en-sub'>To heat the copper(II) oxide powder from outside</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk menyingkirkan wap air daripada salur kaca<span class='en-sub'>To remove water vapour from the glass tube</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk meningkatkan tekanan di dalam salur kaca<span class='en-sub'>To increase pressure inside the glass tube</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk mengelakkan gas hidrogen mudah terbakar terkumpul di udara makmal yang boleh menyebabkan letupan<span class='en-sub'>To prevent flammable hydrogen gas from accumulating in the laboratory air which could cause an explosion</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Antara langkah berikut, yang manakah perlu dilakukan untuk memperoleh keputusan yang jitu dalam eksperimen penentuan formula empirik magnesium oksida (Kaedah I)?<span class='en-sub'>Which of the following steps must be taken to obtain accurate results in determining the empirical formula of magnesium oxide (Method I)?</span></div>
+<div class="k1-stmts">
+<div>I   Menggosok pita magnesium dengan kertas pasir sebelum menimbang<span class='en-sub' style='margin-left:18px;'>I   Cleaning the magnesium ribbon with sandpaper before weighing</span></div>
+<div>II  Mengulang pemanasan, penyejukan dan penimbangan sehingga jisim tetap<span class='en-sub' style='margin-left:18px;'>II  Repeating heating, cooling and weighing until constant mass is obtained</span></div>
+<div>III Menimbang mangkuk pijar semasa masih sangat panas<span class='en-sub' style='margin-left:18px;'>III Weighing the crucible while it is still very hot</span></div>
+<div>IV  Membiarkan penutup mangkuk pijar terbuka sepanjang pembakaran<span class='en-sub' style='margin-left:18px;'>IV  Leaving the crucible lid open throughout the combustion</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Antara sampel gas berikut, yang manakah mengandungi bilangan MOLEKUL yang sama dengan 11.0 g gas karbon dioksida, CO₂? [JAR: H = 1, C = 12, N = 14, O = 16]<span class='en-sub'>Which of the following gas samples contains the SAME number of MOLECULES as 11.0 g of carbon dioxide gas, CO₂? [RAM: H = 1, C = 12, N = 14, O = 16]</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>16.0 g gas oksigen, O₂<span class='en-sub'>16.0 g of oxygen gas, O₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>4.0 g gas metana, CH₄<span class='en-sub'>4.0 g of methane gas, CH₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>14.0 g gas nitrogen, N₂<span class='en-sub'>14.0 g of nitrogen gas, N₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>9.0 g wap air, H₂O<span class='en-sub'>9.0 g of water vapour, H₂O</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>Pasangan sebatian manakah yang mempunyai formula empirik YANG SAMA?<span class='en-sub'>Which pairs of compounds have the SAME empirical formula?</span></div>
+<div class="k1-stmts">
+<div>I   Etana (C₂H₆) dan Propena (C₃H₆)<span class='en-sub' style='margin-left:18px;'>I   Ethane (C₂H₆) and Propene (C₃H₆)</span></div>
+<div>II  Glukosa (C₆H₁₂O₆) dan Asid etanoik (C₂H₄O₂)<span class='en-sub' style='margin-left:18px;'>II  Glucose (C₆H₁₂O₆) and Ethanoic acid (C₂H₄O₂)</span></div>
+<div>III Benzena (C₆H₆) dan Etuna (C₂H₂)<span class='en-sub' style='margin-left:18px;'>III Benzene (C₆H₆) and Ethyne (C₂H₂)</span></div>
+<div>IV  Air (H₂O) dan Hidrogen peroksida (H₂O₂)<span class='en-sub' style='margin-left:18px;'>IV  Water (H₂O) and Hydrogen peroxide (H₂O₂)</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II dan III sahaja<span class='en-sub'>II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>III dan IV sahaja<span class='en-sub'>III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Hitungkan peratus oksigen mengikut jisim di dalam magnesium oksida, MgO. [JAR: O = 16, Mg = 24]<span class='en-sub'>Calculate the percentage of oxygen by mass in magnesium oxide, MgO. [RAM: O = 16, Mg = 24]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>40.0%</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>60.0%</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>33.3%</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>50.0%</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Larutan plumbum(II) nitrat bertindak balas dengan larutan kalium iodida membentuk mendakan kuning plumbum(II) iodida dan larutan kalium nitrat. Pilih persamaan kimia seimbang yang betul.<span class='en-sub'>Lead(II) nitrate solution reacts with potassium iodide solution to form yellow lead(II) iodide precipitate and potassium nitrate solution. Choose the correct balanced equation.</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>PbNO₃(ak) + KI(ak) → PbI(p) + KNO₃(ak)<span class='en-sub'>PbNO₃(aq) + KI(aq) → PbI(s) + KNO₃(aq)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pb(NO₃)₂(ak) + KI(ak) → PbI₂(p) + KNO₃(ak)<span class='en-sub'>Pb(NO₃)₂(aq) + KI(aq) → PbI₂(s) + KNO₃(aq)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pb(NO₃)₂(ak) + 2KI(ak) → PbI₂(ak) + 2KNO₃(p)<span class='en-sub'>Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(aq) + 2KNO₃(s)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Pb(NO₃)₂(ak) + 2KI(ak) → PbI₂(p) + 2KNO₃(ak)<span class='en-sub'>Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Pada suhu dan tekanan yang sama, 2.8 g gas nitrogen (N₂) mempunyai isi padu yang sama dengan gas manakah berikut? [JAR: H = 1, He = 4, C = 12, N = 14, O = 16]<span class='en-sub'>At the same temperature and pressure, 2.8 g of nitrogen gas (N₂) has the same volume as which of the following gases?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.8 g gas helium, He<span class='en-sub'>0.8 g of helium gas, He</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>3.2 g gas metana, CH₄<span class='en-sub'>3.2 g of methane gas, CH₄</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>1.7 g gas ammonia, NH₃<span class='en-sub'>1.7 g of ammonia gas, NH₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>6.4 g gas oksigen, O₂<span class='en-sub'>6.4 g of oxygen gas, O₂</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Hitungkan isi padu (dalam cm³) bagi 3.2 g gas sulfur dioksida, SO₂ pada STP. [JAR: O = 16, S = 32; Vₘ STP = 22.4 dm³ mol⁻¹]<span class='en-sub'>Calculate the volume (in cm³) of 3.2 g of sulphur dioxide gas, SO₂ at STP. [RAM: O = 16, S = 32; Vₘ STP = 22.4 dm³ mol⁻¹]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>560 cm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>1120 cm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>1200 cm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>2240 cm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>Suatu pelarut organik mempunyai formula empirik CH₂Cl dan jisim molar 99 g mol⁻¹. Apakah formula molekulnya? [JAR: H = 1, C = 12, Cl = 35.5]<span class='en-sub'>An organic solvent has empirical formula CH₂Cl and molar mass 99 g mol⁻¹. What is its molecular formula? [RAM: H = 1, C = 12, Cl = 35.5]</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>C₂H₄Cl₂</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>CH₂Cl</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>C₃H₆Cl₃</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>C₂H₂Cl₂</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>Hidrogen peroksida terurai dengan kehadiran mangkin MnO₂:<br/>2H₂O₂(ak) → 2H₂O(ce) + O₂(g)<br/>Hitungkan jisim H₂O₂ yang diperlukan untuk menghasilkan 600 cm³ gas oksigen pada keadaan bilik. [JAR: H = 1, O = 16; Vₘ bilik = 24 dm³ mol⁻¹]<span class='en-sub'>2H₂O₂(aq) → 2H₂O(l) + O₂(g). Calculate the mass of H₂O₂ required to produce 600 cm³ of oxygen gas at room conditions.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.85 g</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>3.40 g</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>1.70 g</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>6.80 g</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>Pembakaran lengkap gas propana ditunjukkan oleh persamaan:<br/>C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(ce)<br/>Berapakah isi padu gas oksigen yang diperlukan pada keadaan bilik untuk membakar 1.1 g propana dengan lengkap? [JAR: H = 1, C = 12; Vₘ bilik = 24 dm³ mol⁻¹]<span class='en-sub'>C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l). What volume of oxygen gas at room conditions is needed to burn 1.1 g of propane completely?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>0.6 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>1.5 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>6.0 dm³</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>3.0 dm³</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>4.8 g pita magnesium dicampurkan dengan 10.95 g asid hidroklorik menurut persamaan:<br/>Mg(p) + 2HCl(ak) → MgCl₂(ak) + H₂(g)<br/>[JAR: H = 1, Mg = 24, Cl = 35.5; Vₘ bilik = 24 dm³ mol⁻¹]<br/>Pernyataan manakah yang BETUL selepas tindak balas selesai?<span class='en-sub'>4.8 g of Mg ribbon is mixed with 10.95 g of HCl according to Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). Which statements are CORRECT after reaction completes?</span></div>
+<div class="k1-stmts">
+<div>I   Asid hidroklorik ialah bahan tindak balas pengehad<span class='en-sub' style='margin-left:18px;'>I   Hydrochloric acid is the limiting reactant</span></div>
+<div>II  1.2 g pita magnesium tinggal tidak bertindak balas<span class='en-sub' style='margin-left:18px;'>II  1.2 g of magnesium ribbon remains unreacted</span></div>
+<div>III Isi padu maksimum gas H₂ yang terhasil pada keadaan bilik ialah 3.6 dm³<span class='en-sub' style='margin-left:18px;'>III Maximum volume of H₂ gas produced at room conditions is 3.6 dm³</span></div>
+<div>IV  0.20 mol garam MgCl₂ terbentuk<span class='en-sub' style='margin-left:18px;'>IV  0.20 mol of MgCl₂ salt is formed</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan III sahaja<span class='en-sub'>I and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Urea, CO(NH₂)₂ merupakan baja bernitrogen yang digunakan secara meluas dalam sektor pertanian. [JAR: H = 1, C = 12, N = 14, O = 16; Nₐ = 6.02 × 10²³ mol⁻¹]<span class='en-sub' style='margin-left:18px;'>Urea, CO(NH₂)₂ is a nitrogenous fertiliser widely used in agriculture. [RAM: H = 1, C = 12, N = 14, O = 16; Nₐ = 6.02 × 10²³ mol⁻¹]</span></div><div class='k2a-part'><div><strong>(a)</strong> Namakan semua unsur yang terdapat di dalam sebatian urea.<span class='en-sub'>Name all elements present in urea.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Hitungkan jisim molekul relatif bagi urea, CO(NH₂)₂.<span class='en-sub'>Calculate the relative molecular mass of urea, CO(NH₂)₂.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan peratus nitrogen mengikut jisim di dalam urea.<span class='en-sub'>Calculate the percentage of nitrogen by mass in urea.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Sebuah silinder mengandungi 8.8 g gas karbon dioksida, CO₂ pada keadaan bilik. [JAR: C = 12, O = 16; Nₐ = 6.02 × 10²³ mol⁻¹; Vₘ = 24 dm³ mol⁻¹]<span class='en-sub' style='margin-left:18px;'>A cylinder contains 8.8 g of carbon dioxide gas, CO₂ at room conditions. [RAM: C = 12, O = 16; Nₐ = 6.02 × 10²³ mol⁻¹; Vₘ = 24 dm³ mol⁻¹]</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan jisim molar bagi gas karbon dioksida, CO₂ berserta unitnya.<span class='en-sub'>State the molar mass of CO₂ gas with its unit.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Hitungkan bilangan mol bagi 8.8 g gas CO₂ tersebut.<span class='en-sub'>Calculate the number of moles in 8.8 g of CO₂ gas.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan isi padu gas CO₂ tersebut pada keadaan bilik.<span class='en-sub'>Calculate the volume of the CO₂ gas at room conditions.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan jumlah bilangan ATOM (karbon + oksigen) yang terdapat dalam 8.8 g gas CO₂ itu.<span class='en-sub'>Calculate the total number of ATOMS (carbon + oxygen) in 8.8 g of CO₂ gas.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; Rajah 3 menunjukkan dua kaedah menentukan formula empirik oksida logam. Jadual 3 menunjukkan keputusan eksperimen menggunakan Kaedah II untuk oksida logam Y [JAR: Y = 64, O = 16].<span class='en-sub' style='margin-left:18px;'>Diagram 3 shows two methods for determining empirical formulae of metal oxides. Table 3 shows experimental results using Method II for metal oxide Y [RAM: Y = 64, O = 16].</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b3_empirical_methods.png" alt="t4_b3_empirical_methods"/><div class="diagram-cap">Rajah 3: Kaedah I (Mangkuk pijar) dan Kaedah II (Salur pembakaran dengan gas H₂)<br/><em>Diagram 3: Method I (Crucible) and Method II (Combustion tube with H₂ gas)</em></div></div><table class="std"><thead><tr><th>Perkara / Measurement</th><th>Jisim / Mass (g)</th></tr></thead><tbody><tr><td>Salur kaca + piring porselin / Glass tube + porcelain dish</td><td>42.10</td></tr><tr><td>Salur kaca + piring porselin + oksida logam Y</td><td>50.10</td></tr><tr><td>Salur kaca + piring porselin + logam Y (selepas pemanasan)</td><td>48.50</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Cadangkan nama sebenar bagi logam Y.<span class='en-sub'>Suggest the actual name of metal Y.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan bagaimana kita memastikan tindak balas penurunan oksida logam Y telah selesai sepenuhnya.<span class='en-sub'>State how to ensure that the reduction of metal oxide Y is complete.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Jadual 3, tentukan formula empirik bagi oksida logam Y.<span class='en-sub'>Based on Table 3, determine the empirical formula of metal oxide Y.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa Kaedah II TIDAK BOLEH digunakan untuk menentukan formula empirik magnesium oksida, MgO.<span class='en-sub'>Explain why Method II CANNOT be used to determine the empirical formula of magnesium oxide, MgO.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Gas ammonia, NH₃ dihasilkan secara industri melalui Proses Haber daripada tindak balas antara gas nitrogen, N₂ dengan gas hidrogen, H₂. [JAR: H = 1, N = 14; Vₘ keadaan bilik = 24 dm³ mol⁻¹]<span class='en-sub' style='margin-left:18px;'>Ammonia gas, NH₃ is manufactured industrially via the Haber Process from nitrogen gas, N₂ and hydrogen gas, H₂. [RAM: H = 1, N = 14; Vₘ room conditions = 24 dm³ mol⁻¹]</span></div><div class='k2a-part'><div><strong>(a)</strong> Tuliskan persamaan kimia seimbang bagi penghasilan gas ammonia dalam Proses Haber.<span class='en-sub'>Write the balanced chemical equation for the production of ammonia gas in the Haber Process.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu maklumat kuantitatif daripada persamaan kimia di (a).<span class='en-sub'>State one quantitative piece of information from the equation in (a).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Jika 7.2 dm³ gas hidrogen bertindak balas lengkap dengan gas nitrogen berlebihan pada keadaan bilik, hitungkan jisim gas ammonia yang terhasil.<span class='en-sub'>If 7.2 dm³ of hydrogen gas reacts completely with excess nitrogen gas at room conditions, calculate the mass of ammonia gas produced.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Dalam satu ujian lain, 0.25 mol gas N₂ dicampurkan dengan 0.60 mol gas H₂. Kenal pasti bahan tindak balas pengehad dan hitungkan bilangan mol maksimum NH₃ yang boleh terbentuk.<span class='en-sub'>In another test, 0.25 mol N₂ is mixed with 0.60 mol H₂. Identify the limiting reactant and calculate the maximum moles of NH₃ formed.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang murid menjalankan eksperimen Kaedah II (CuO + H₂), tetapi beliau mematikan bekalan gas hidrogen sebaik sahaja penunu Bunsen dipadamkan semasa logam kuprum masih panas. Nilaikan kesannya terhadap nilai jisim oksigen dan formula empirik yang diperoleh.<span class='en-sub'>A student performs Method II (CuO + H₂), but shuts off the H₂ gas supply immediately after extinguishing the burner while copper is still hot. Evaluate the effect on the calculated mass of oxygen and empirical formula.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Ammonium sulfat, (NH₄)₂SO₄ ialah sebatian ion yang sering digunakan sebagai baja untuk menyuburkan tanaman. [JAR: H = 1, N = 14, O = 16, S = 32]<span class='en-sub' style='margin-left:18px;'>Ammonium sulphate, (NH₄)₂SO₄ is an ionic compound frequently used as a fertiliser to enrich crops. [RAM: H = 1, N = 14, O = 16, S = 32]</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan mengapa istilah jisim formula relatif (JFR) digunakan bagi (NH₄)₂SO₄ dan bukannya jisim molekul relatif.<span class='en-sub'>State why the term relative formula mass (RFM) is used for (NH₄)₂SO₄ instead of relative molecular mass.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Hitungkan jisim formula relatif bagi ammonium sulfat, (NH₄)₂SO₄.<span class='en-sub'>Calculate the relative formula mass of ammonium sulphate, (NH₄)₂SO₄.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan peratus nitrogen mengikut jisim di dalam ammonium sulfat.<span class='en-sub'>Calculate the percentage of nitrogen by mass in ammonium sulphate.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Sebuah bekas tertutup mengandungi 5.6 dm³ gas metana, CH₄ pada suhu dan tekanan piawai (STP). [JAR: H = 1, C = 12; Nₐ = 6.02 × 10²³ mol⁻¹; Vₘ pada STP = 22.4 dm³ mol⁻¹]<span class='en-sub' style='margin-left:18px;'>A sealed container holds 5.6 dm³ of methane gas, CH₄ at standard temperature and pressure (STP). [RAM: H = 1, C = 12; Nₐ = 6.02 × 10²³ mol⁻¹; Vₘ at STP = 22.4 dm³ mol⁻¹]</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan jisim molar bagi gas metana, CH₄ berserta unitnya.<span class='en-sub'>State the molar mass of methane gas, CH₄ with its unit.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Hitungkan bilangan mol bagi 5.6 dm³ gas metana tersebut pada STP.<span class='en-sub'>Calculate the number of moles in 5.6 dm³ of methane gas at STP.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan jisim bagi 5.6 dm³ gas metana tersebut.<span class='en-sub'>Calculate the mass of 5.6 dm³ of methane gas.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan bilangan molekul CH₄ dan bilangan atom hidrogen (H) di dalam bekas itu.<span class='en-sub'>Calculate the number of CH₄ molecules and the number of hydrogen (H) atoms in the container.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; Rajah 7 menunjukkan dua kaedah menentukan formula empirik oksida logam. Jadual 7 menunjukkan keputusan eksperimen menggunakan Kaedah I untuk pita magnesium [JAR: O = 16, Mg = 24].<span class='en-sub' style='margin-left:18px;'>Diagram 7 shows two methods for determining empirical formulae of metal oxides. Table 7 shows experimental results using Method I for magnesium ribbon [RAM: O = 16, Mg = 24].</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b3_empirical_methods.png" alt="t4_b3_empirical_methods"/><div class="diagram-cap">Rajah 7: Perbandingan Kaedah I (Mangkuk pijar) dan Kaedah II (Salur pembakaran)<br/><em>Diagram 7: Comparison of Method I (Crucible) and Method II (Combustion tube)</em></div></div><table class="std"><thead><tr><th>Perkara / Measurement</th><th>Jisim / Mass (g)</th></tr></thead><tbody><tr><td>Mangkuk pijar + penutup / Crucible + lid</td><td>25.40</td></tr><tr><td>Mangkuk pijar + penutup + pita magnesium / Crucible + lid + Mg ribbon</td><td>27.80</td></tr><tr><td>Mangkuk pijar + penutup + magnesium oksida (jisim tetap) / + MgO (constant mass)</td><td>29.40</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan mengapa pita magnesium mesti digosok dengan kertas pasir sebelum dimasukkan ke dalam mangkuk pijar.<span class='en-sub'>State why the magnesium ribbon must be cleaned with sandpaper before placing it into the crucible.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu pemerhatian semasa pita magnesium terbakar di dalam mangkuk pijar.<span class='en-sub'>State one observation when the magnesium ribbon burns inside the crucible.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Jadual 7, tentukan formula empirik bagi magnesium oksida.<span class='en-sub'>Based on Table 7, determine the empirical formula of magnesium oxide.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Jika banyak wasap putih MgO terbebas keluar semasa pembakaran kerana penutup lambat ditutup, analisis kesannya terhadap jisim oksigen yang dihitung dan nisbah Mg : O.<span class='en-sub'>If a large amount of white MgO fumes escapes during combustion because the lid is closed late, analyse its effect on the calculated mass of oxygen and the Mg : O ratio.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Serbuk zink bertindak balas dengan asid hidroklorik cair berlebihan untuk menghasilkan larutan zink klorida dan gas hidrogen pada keadaan bilik. [JAR: Mg = 24, Zn = 65; Vₘ keadaan bilik = 24 dm³ mol⁻¹]<span class='en-sub' style='margin-left:18px;'>Zinc powder reacts with excess dilute hydrochloric acid to produce zinc chloride solution and hydrogen gas at room conditions. [RAM: Mg = 24, Zn = 65; Vₘ room = 24 dm³ mol⁻¹]</span></div><div class='k2a-part'><div><strong>(a)</strong> Tuliskan persamaan kimia seimbang lengkap dengan simbol keadaan fizik bagi tindak balas ini.<span class='en-sub'>Write the balanced chemical equation complete with physical state symbols for this reaction.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu maklumat kualitatif daripada persamaan kimia di (a).<span class='en-sub'>State one qualitative piece of information from the equation in (a).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Jika 3.25 g serbuk zink bertindak balas lengkap dengan asid hidroklorik berlebihan, hitungkan isi padu gas hidrogen yang dibebaskan pada keadaan bilik (dalam dm³).<span class='en-sub'>If 3.25 g of zinc powder reacts completely with excess hydrochloric acid, calculate the volume of hydrogen gas released at room conditions (in dm³).</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Jika 3.25 g serbuk zink digantikan dengan 3.25 g pita magnesium (Mg + 2HCl → MgCl₂ + H₂), analisis logam manakah menghasilkan isi padu gas H₂ lebih besar dan buktikan melalui pengiraan bilangan mol.<span class='en-sub'>If 3.25 g of zinc is replaced with 3.25 g of magnesium ribbon, analyse which metal produces a larger volume of H₂ gas and prove it by calculating moles.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Seorang murid mencadangkan penggunaan serbuk kuprum (Cu) menggantikan zink untuk bertindak balas dengan asid hidroklorik cair bagi menjana gas H₂ dalam eksperimen Kaedah II. Nilaikan cadangan murid tersebut dan cadangkan satu alternatif logam yang sesuai.<span class='en-sub'>A student suggests using copper (Cu) powder instead of zinc to react with dilute HCl to generate H₂ gas for Method II. Evaluate this suggestion and propose a suitable alternative metal.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Hablur biru kuprum(II) sulfat terhidrat mempunyai formula CuSO₄·5H₂O. [JAR: H = 1, O = 16, S = 32, Cu = 64]<span class='en-sub' style='margin-left:18px;'>Blue hydrated copper(II) sulphate crystals have the formula CuSO₄·5H₂O. [RAM: H = 1, O = 16, S = 32, Cu = 64]</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud jisim atom relatif (JAR) suatu unsur berdasarkan piawai karbon-12.<span class='en-sub'>State the meaning of relative atomic mass (RAM) of an element based on the carbon-12 standard.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Hitungkan jisim formula relatif bagi kuprum(II) sulfat terhidrat, CuSO₄·5H₂O.<span class='en-sub'>Calculate the relative formula mass of hydrated copper(II) sulphate, CuSO₄·5H₂O.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan peratus air penghabluran mengikut jisim di dalam CuSO₄·5H₂O.<span class='en-sub'>Calculate the percentage of water of crystallisation by mass in CuSO₄·5H₂O.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; Rajah 10 menunjukkan Jambatan Mol bagi penukaran kuantiti kimia. Satu sampel mengandungi 0.15 mol gas sulfur dioksida, SO₂ pada keadaan bilik. [JAR: O = 16, S = 32; Nₐ = 6.02 × 10²³ mol⁻¹; Vₘ bilik = 24 dm³ mol⁻¹]<span class='en-sub' style='margin-left:18px;'>Diagram 10 shows the Mole Bridge for converting chemical quantities. A sample contains 0.15 mol of sulphur dioxide gas, SO₂ at room conditions. [RAM: O = 16, S = 32; Nₐ = 6.02 × 10²³ mol⁻¹; Vₘ room = 24 dm³ mol⁻¹]</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b3_mole_bridge.png" alt="t4_b3_mole_bridge"/><div class="diagram-cap">Rajah 10: Jambatan Mol penukaran antara Jisim, Mol, Zarah dan Isi Padu Gas<br/><em>Diagram 10: Mole Bridge converting between Mass, Moles, Particles and Gas Volume</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan nilai pemalar Avogadro, Nₐ berserta unitnya.<span class='en-sub'>State the value of Avogadro constant, Nₐ with its unit.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Hitungkan jisim bagi 0.15 mol gas sulfur dioksida, SO₂.<span class='en-sub'>Calculate the mass of 0.15 mol of sulphur dioxide gas, SO₂.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan isi padu gas SO₂ tersebut pada keadaan bilik dalam unit cm³.<span class='en-sub'>Calculate the volume of the SO₂ gas at room conditions in cm³.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Hitungkan bilangan molekul SO₂ dan jumlah bilangan ATOM dalam sampel tersebut.<span class='en-sub'>Calculate the number of SO₂ molecules and the total number of ATOMS in the sample.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; Hidrokarbon W mengandungi 85.7% karbon dan 14.3% hidrogen mengikut jisim. Jisim molekul relatif hidrokarbon W ialah 56. [JAR: H = 1, C = 12; Vₘ keadaan bilik = 24 dm³ mol⁻¹]<span class='en-sub' style='margin-left:18px;'>Hydrocarbon W contains 85.7% carbon and 14.3% hydrogen by mass. The relative molecular mass of hydrocarbon W is 56. [RAM: H = 1, C = 12; Vₘ room = 24 dm³ mol⁻¹]</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud formula molekul bagi suatu sebatian.<span class='en-sub'>State the meaning of molecular formula of a compound.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa formula empirik tidak mencukupi untuk mengenal pasti hidrokarbon W secara unik.<span class='en-sub'>Explain why the empirical formula is insufficient to uniquely identify hydrocarbon W.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Tentukan formula empirik dan formula molekul bagi hidrokarbon W.<span class='en-sub'>Determine the empirical formula and molecular formula of hydrocarbon W.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Pembakaran lengkap hidrokarbon W diwakili oleh persamaan: C₄H₈(g) + 6O₂(g) → 4CO₂(g) + 4H₂O(ce). Analisis sama ada 2.8 g hidrokarbon W mencukupi untuk menghasilkan 5.0 dm³ gas CO₂ pada keadaan bilik.<span class='en-sub'>Complete combustion of W: C₄H₈(g) + 6O₂(g) → 4CO₂(g) + 4H₂O(l). Analyse whether 2.8 g of W is sufficient to produce 5.0 dm³ of CO₂ gas at room conditions.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Tindak balas termit antara serbuk aluminium (Al) dan pepejal ferum(III) oksida (Fe₂O₃) menghasilkan leburan logam ferum (Fe) dan pepejal aluminium oksida (Al₂O₃) untuk mengimpal landasan kereta api. [JAR: O = 16, Al = 27, Fe = 56]<span class='en-sub' style='margin-left:18px;'>The thermite reaction between aluminium powder (Al) and solid iron(III) oxide (Fe₂O₃) produces molten iron (Fe) and solid aluminium oxide (Al₂O₃) for welding railway tracks. [RAM: O = 16, Al = 27, Fe = 56]</span></div><div class='k2a-part'><div><strong>(a)</strong> Tuliskan persamaan kimia seimbang bagi tindak balas termit tersebut.<span class='en-sub'>Write the balanced chemical equation for the thermite reaction.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu maklumat kuantitatif daripada persamaan kimia di (a).<span class='en-sub'>State one quantitative piece of information from the equation in (a).</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan jisim logam ferum yang terhasil apabila 5.4 g serbuk aluminium bertindak balas lengkap dengan ferum(III) oksida berlebihan.<span class='en-sub'>Calculate the mass of iron metal produced when 5.4 g of aluminium powder reacts completely with excess iron(III) oxide.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Dalam satu campuran kimpalan, 5.4 g Al dicampurkan dengan 12.8 g Fe₂O₃. Kenal pasti bahan pengehad dan hitungkan jisim maksimum ferum yang terhasil.<span class='en-sub'>In a welding mixture, 5.4 g of Al is mixed with 12.8 g of Fe₂O₃. Identify the limiting reactant and calculate the maximum mass of iron formed.</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Untuk mengesahkan formula empirik aluminium oksida (Al₂O₃) di dalam makmal, seorang murid memanaskan serbuk aluminium di dalam mangkuk pijar terbuka tanpa penutup dan hanya menimbangnya sekali selepas pemanasan. Nilaikan prosedur murid itu dan cadangkan dua penambahbaikan.<span class='en-sub'>To verify the empirical formula of aluminium oxide (Al₂O₃) in the lab, a student heats aluminium powder in an open crucible without a lid and weighs it only once after heating. Evaluate this procedure and suggest two improvements.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Sebatian organik X memberikan bau harum buah-buahan dan didapati mengandungi 54.55% karbon, 9.09% hidrogen dan 36.36% oksigen mengikut jisim. Jisim molekul relatif sebatian X ialah 88. [JAR: H = 1, C = 12, O = 16; Fe = 56, Cl = 35.5; Vₘ bilik = 24 dm³ mol⁻¹]<span class='en-sub' style='margin-left:18px;'>Organic compound X gives a fruity aroma and contains 54.55% carbon, 9.09% hydrogen and 36.36% oxygen by mass. The relative molecular mass of X is 88.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud formula empirik dan formula molekul [PK01: 2m], serta berikan dua perbezaan maklumat antara kedua-dua formula tersebut bagi glukosa (C₆H₁₂O₆) [KK01: 2m].<span class='en-sub'>State the meaning of empirical and molecular formulae [2m], and give two differences between both formulae for glucose (C₆H₁₂O₆) [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Tentukan formula empirik [4m] dan formula molekul [2m] bagi sebatian organik X.<span class='en-sub'>Determine the empirical formula [4m] and molecular formula [2m] of organic compound X.</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Wul besi panas (Fe) bertindak balas dengan gas klorin (Cl₂) menghasilkan 32.5 g pepejal perang ferum(III) klorida, FeCl₃.<br/>(i) Tuliskan persamaan kimia seimbang bagi tindak balas ini [2m].<br/>(ii) Hitungkan jisim ferum yang bertindak balas [4m].<br/>(iii) Hitungkan isi padu gas klorin yang diperlukan pada keadaan bilik [4m].<span class='en-sub'>Hot iron wool (Fe) reacts with chlorine gas (Cl₂) to produce 32.5 g of brown solid iron(III) chloride, FeCl₃.<br/>(i) Write the balanced chemical equation [2m].<br/>(ii) Calculate the mass of iron reacted [4m].<br/>(iii) Calculate the volume of chlorine gas needed at room conditions [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Pita magnesium terbakar dengan nyalaan putih berkilau di udara untuk membentuk pepejal putih magnesium oksida. Anda dikehendaki merancang satu eksperimen makmal untuk menentukan formula empirik magnesium oksida.<span class='en-sub' style='margin-left:18px;'>Magnesium ribbon burns with a dazzling white flame in air to form white solid magnesium oxide. Plan a laboratory experiment to determine the empirical formula of magnesium oxide.</span></div>
+<div class='essay-part'><strong>(a)</strong> Tuliskan persamaan kimia seimbang bagi pembakaran magnesium dalam oksigen [PK01: 1m] dan terangkan mengapa pita magnesium mesti digosok dengan kertas pasir terlebih dahulu [KK01: 2m].<span class='en-sub'>Write the balanced equation for combustion of magnesium [1m] and explain why magnesium ribbon must be cleaned with sandpaper first [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Tunjukkan jadual penjadualan data (simbol a, b, c) dan rumus pengiraan formula empirik MgO daripada data eksperimen anda.<span class='en-sub'>Show the data tabulation (symbols a, b, c) and the calculation steps for the empirical formula of MgO from your data.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Rancang prosedur eksperimen makmal yang lengkap bagi menentukan formula empirik magnesium oksida, termasuk senarai bahan dan radas [2m] serta langkah kerja lengkap [6m].<span class='en-sub'>Plan the complete laboratory procedure to determine the empirical formula of magnesium oxide, including materials &amp; apparatus [2m] and full steps [6m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Analisis tiga langkah berjaga-jaga utama dalam eksperimen ini: (i) mengapa penutup dibuka sekali-sekala &amp; ditutup cepat [2m], (ii) mengapa mangkuk pijar disejukkan sebelum ditimbang [1m], dan (iii) mengapa pemanasan-penimbangan diulang hingga jisim tetap [2m].<span class='en-sub'>Analyse three key precautions: (i) why lift and close lid quickly [2m], (ii) why cool before weighing [1m], and (iii) why repeat to constant mass [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Vitamin C (asid askorbik) ialah sebatian organik yang mengandungi 40.91% karbon, 4.55% hidrogen dan 54.54% oksigen mengikut jisim. Jisim molekul relatif Vitamin C ialah 176. [JAR: H = 1, C = 12, O = 16, Al = 27, Cl = 35.5; Vₘ pada STP = 22.4 dm³ mol⁻¹]<span class='en-sub' style='margin-left:18px;'>Vitamin C (ascorbic acid) is an organic compound containing 40.91% carbon, 4.55% hydrogen and 54.54% oxygen by mass. The relative molecular mass of Vitamin C is 176. [RAM: H = 1, C = 12, O = 16, Al = 27, Cl = 35.5; Vₘ at STP = 22.4 dm³ mol⁻¹]</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud jisim atom relatif (JAR) dan jisim molekul relatif (JMR) [PK01: 2m], serta terangkan dua sebab mengapa atom karbon-12 dipilih sebagai piawai antarabangsa [KK01: 2m].<span class='en-sub'>State the meaning of relative atomic mass (RAM) and relative molecular mass (RMM) [2m], and explain two reasons why carbon-12 is chosen as the international standard [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Tentukan formula empirik [4m] dan formula molekul [2m] bagi Vitamin C.<span class='en-sub'>Determine the empirical formula [4m] and molecular formula [2m] of Vitamin C.</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Logam aluminium bertindak balas dengan asid hidroklorik cair berlebihan menghasilkan larutan aluminium klorida dan 6.72 dm³ gas hidrogen pada STP.<br/>(i) Tuliskan persamaan kimia seimbang lengkap dengan keadaan fizik bagi tindak balas ini [2m].<br/>(ii) Hitungkan jisim logam aluminium yang bertindak balas [4m].<br/>(iii) Hitungkan jisim garam aluminium klorida, AlCl₃ yang terbentuk [4m].<span class='en-sub'>Aluminium metal reacts with excess dilute hydrochloric acid to form aluminium chloride solution and 6.72 dm³ of hydrogen gas at STP.<br/>(i) Write the balanced chemical equation with physical states [2m].<br/>(ii) Calculate the mass of aluminium metal reacted [4m].<br/>(iii) Calculate the mass of aluminium chloride salt, AlCl₃ formed [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Kuprum(II) oksida ialah pepejal hitam bagi logam yang kurang reaktif daripada hidrogen. Anda dikehendaki merancang satu eksperimen makmal untuk menentukan formula empirik kuprum(II) oksida melalui penurunan oleh gas hidrogen kering.<span class='en-sub' style='margin-left:18px;'>Copper(II) oxide is a black solid oxide of a metal less reactive than hydrogen. Plan a laboratory experiment to determine the empirical formula of copper(II) oxide by reduction with dry hydrogen gas.</span></div>
+<div class='essay-part'><strong>(a)</strong> Tuliskan persamaan kimia seimbang bagi penurunan kuprum(II) oksida oleh gas hidrogen [PK01: 1m] dan nyatakan dua pemerhatian yang berlaku di dalam salur pembakaran [KK01: 2m].<span class='en-sub'>Write the balanced equation for reduction of copper(II) oxide by hydrogen gas [1m] and state two observations inside the combustion tube [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Tunjukkan jadual perekodan data (simbol x, y, z) dan langkah pengiraan formula empirik kuprum(II) oksida daripada data eksperimen anda [JAR: O = 16, Cu = 64].<span class='en-sub'>Show the data recording table (symbols x, y, z) and calculation steps for the empirical formula of copper(II) oxide [RAM: O = 16, Cu = 64].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Rancang prosedur eksperimen makmal yang lengkap bagi menentukan formula empirik kuprum(II) oksida, termasuk senarai bahan dan radas [2m] serta langkah kerja lengkap [6m].<span class='en-sub'>Plan the complete laboratory procedure to determine the empirical formula of copper(II) oxide, including materials &amp; apparatus [2m] and full steps [6m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Analisis tiga langkah keselamatan dan kawalan mutu dalam eksperimen ini: (i) mengapa gas H₂ dialirkan dahulu sebelum pemanasan dan diuji ketulenannya [2m], (ii) peranan kalsium klorida kontang [1m], dan (iii) mengapa aliran gas H₂ mesti diteruskan semasa penyejukan [2m].<span class='en-sub'>Analyse three safety &amp; quality steps: (i) why flush with H₂ before heating and test purity [2m], (ii) role of anhydrous CaCl₂ [1m], and (iii) why continue H₂ flow during cooling [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Sebatian organik Z digunakan sebagai bahan pelarut industri dan mengandungi 62.07% karbon, 10.34% hidrogen dan 27.59% oksigen mengikut jisim. Jisim molekul relatif sebatian Z ialah 116. [JAR: H = 1, C = 12, N = 14, O = 16, Cu = 64; Vₘ bilik = 24 dm³ mol⁻¹]<span class='en-sub' style='margin-left:18px;'>Organic compound Z is an industrial solvent containing 62.07% carbon, 10.34% hydrogen and 27.59% oxygen by mass. The relative molecular mass of Z is 116. [RAM: H = 1, C = 12, N = 14, O = 16, Cu = 64; Vₘ room = 24 dm³ mol⁻¹]</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud 1 mol dan isi padu molar gas [PK01: 2m], serta terangkan mengapa 1 mol gas helium (He) dan 1 mol gas karbon dioksida (CO₂) mempunyai isi padu yang sama pada keadaan bilik tetapi jisim dan bilangan atom yang berbeza [KK01: 2m].<span class='en-sub'>State the meaning of 1 mole and molar volume of gas [2m], and explain why 1 mole of He gas and 1 mole of CO₂ gas have the same volume at room conditions but different masses and atom counts [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Tentukan formula empirik [4m] dan formula molekul [2m] bagi sebatian organik Z.<span class='en-sub'>Determine the empirical formula [4m] and molecular formula [2m] of organic compound Z.</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> 18.8 g pepejal biru kuprum(II) nitrat, Cu(NO₃)₂ dipanaskan dengan kuat sehingga terurai lengkap membentuk pepejal hitam kuprum(II) oksida, gas perang nitrogen dioksida (NO₂) dan gas oksigen (O₂).<br/>(i) Tuliskan persamaan kimia seimbang lengkap dengan simbol keadaan fizik [2m].<br/>(ii) Hitungkan jisim pepejal kuprum(II) oksida yang terhasil [4m].<br/>(iii) Hitungkan JUMLAH isi padu gas (NO₂ dan O₂) yang terbebas pada keadaan bilik [4m].<span class='en-sub'>18.8 g of blue solid copper(II) nitrate, Cu(NO₃)₂ is heated strongly to complete decomposition forming black solid CuO, brown NO₂ gas and O₂ gas.<br/>(i) Write the balanced equation with physical states [2m].<br/>(ii) Calculate the mass of CuO solid produced [4m].<br/>(iii) Calculate the TOTAL volume of gases (NO₂ and O₂) released at room conditions [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Seorang pegawai makmal perlu menentukan formula empirik bagi dua jenis oksida logam, iaitu zink oksida (ZnO) dan plumbum(II) oksida (PbO). [JAR: O = 16, Zn = 65, Pb = 207]<span class='en-sub' style='margin-left:18px;'>A laboratory officer needs to determine the empirical formulae of two metal oxides: zinc oxide (ZnO) and lead(II) oxide (PbO). [RAM: O = 16, Zn = 65, Pb = 207]</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud formula empirik [PK01: 1m] dan nyatakan kaedah yang sesuai (Kaedah I atau Kaedah II) bagi menentukan formula empirik ZnO dan PbO berserta sebab berdasarkan kereaktifan terhadap hidrogen [KK01: 2m].<span class='en-sub'>State the meaning of empirical formula [1m] and state the suitable method (Method I or II) for ZnO and PbO with reasons based on reactivity relative to hydrogen [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Dalam eksperimen Kaedah II, 22.3 g sampel oksida plumbum diturunkan sepenuhnya oleh gas hidrogen kering untuk menghasilkan 20.7 g logam plumbum. Tentukan formula empirik oksida plumbum tersebut.<span class='en-sub'>In a Method II experiment, 22.3 g of a lead oxide sample is completely reduced by dry hydrogen gas to produce 20.7 g of lead metal. Determine its empirical formula.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Seorang murid menjalankan eksperimen Kaedah I untuk menentukan formula empirik zink oksida, tetapi memperoleh nisbah Zn : O = 1 : 0.75 dan bukannya 1 : 1. Analisis tiga kemungkinan punca ralat [3m] dan terangkan kesan punca ralat tersebut terhadap jisim oksigen yang dihitung [2m].<span class='en-sub'>A student performs Method I for zinc oxide but obtains a Zn : O ratio of 1 : 0.75 instead of 1 : 1. Analyse three possible sources of error [3m] and explain how they affect the calculated mass of oxygen [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Kumpulan A mencadangkan penentuan formula empirik PbO menggunakan Kaedah I (pemanasan plumbum dalam mangkuk pijar), manakala Kumpulan B mencadangkan penggunaan gas hidrogen lembap (tanpa tiub-U) dalam Kaedah II. Nilaikan kedua-dua cadangan tersebut dari segi ketepatan kimia dan eksperimen.<span class='en-sub'>Group A proposes determining the empirical formula of PbO using Method I (heating lead in a crucible), while Group B proposes using moist hydrogen gas (without a U-tube) in Method II. Evaluate both proposals for chemical and experimental accuracy.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(e)</strong> Reka bentuk satu prosedur eksperimen makmal yang ringkas dan jitu bagi menentukan formula empirik zink oksida (ZnO) menggunakan Kaedah I (nyatakan bahan/radas utama dan langkah kerja kawalan ralat).<span class='en-sub'>Design a concise and accurate laboratory procedure to determine the empirical formula of zinc oxide (ZnO) using Method I (state key materials/apparatus and error-control steps).</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>

@@ -412,10 +412,14 @@
 
     const k1Total = spmBank.kertas1.length;
     const k1Cor = spmBank.kertas1.filter((q) => state.spmK1Answers[q.id] === q.answer).length;
+    const pointMarkWeight = (pt) => {
+      const m = String(pt || "").match(/\((\d+)m\)/);
+      return m ? +m[1] : 1;
+    };
     let k2Total = 0, k2Earned = 0;
-    spmBank.kertas2.forEach((q) => q.parts.forEach((p) => { k2Total += p.marks; p.points.forEach((_, pi) => { if (state.spmK2Checks[`${p.id}-${pi}`]) k2Earned++; }); }));
+    spmBank.kertas2.forEach((q) => q.parts.forEach((p) => { k2Total += p.marks; p.points.forEach((pt, pi) => { if (state.spmK2Checks[`${p.id}-${pi}`]) k2Earned += pointMarkWeight(pt); }); }));
     let k3Total = 0, k3Earned = 0;
-    spmBank.kertas3.forEach((q) => q.parts.forEach((p) => { k3Total += p.marks; p.points.forEach((_, pi) => { if (state.spmK3Checks[`${p.id}-${pi}`]) k3Earned++; }); }));
+    spmBank.kertas3.forEach((q) => q.parts.forEach((p) => { k3Total += p.marks; p.points.forEach((pt, pi) => { if (state.spmK3Checks[`${p.id}-${pi}`]) k3Earned += pointMarkWeight(pt); }); }));
 
     const clinicScore = window.KIMIA_CLINIC ? window.KIMIA_CLINIC.getScore(state.clinicQuizAnswers) : 0;
     const clinicTotal = window.KIMIA_CLINIC ? window.KIMIA_CLINIC.TOTAL_DRILLS : 15;

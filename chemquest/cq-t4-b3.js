@@ -589,7 +589,7 @@
       paperRef: "2025-Selangor-26",
       slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
       question: "Rajah 8 menunjukkan jenis gula yang terdapat di dalam madu.§§Diagram 8 shows the type of sugar found in honey.",
-      svg: `<svg viewBox="0 0 430 190" class="cq-svg" role="img" aria-label="Balang madu dan formula struktur molekul glukosa C6H12O6">
+      svg: `<svg viewBox="0 0 430 190" class="cq-svg" role="img" aria-label="Balang madu dan formula struktur molekul glukosa C₆H₁₂O₆">
         <rect x="0" y="0" width="430" height="190" rx="10" fill="#ffffff"/>
         <!-- Balang madu di sebelah kiri -->
         <rect x="44" y="48" width="66" height="12" rx="4" fill="#d97706" stroke="#0f172a" stroke-width="1.6"/>
@@ -660,7 +660,7 @@
       paperRef: "2025-Pahang-10",
       slot: "ChemQuest 2025 • 3.3 Formula Kimia§§ChemQuest 2025 • 3.3 Chemical Formula",
       question: "Rajah 4 menunjukkan formula struktur propena.§§Diagram 4 shows the structural formula of propene.",
-      svg: `<svg viewBox="0 0 320 165" class="cq-svg" role="img" aria-label="Formula struktur propena C3H6">
+      svg: `<svg viewBox="0 0 320 165" class="cq-svg" role="img" aria-label="Formula struktur propena C₃H₆">
         <rect x="0" y="0" width="320" height="165" rx="10" fill="#ffffff"/>
         <g stroke="#0f172a" stroke-width="2.4" stroke-linecap="round">
           <!-- H-C1 -->

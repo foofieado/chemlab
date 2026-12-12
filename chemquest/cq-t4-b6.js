@@ -127,7 +127,7 @@
       paperRef: "2025-Kedah-21",
       slot: "ChemQuest 2025 • 6.1 Peranan Air dalam Menunjukkan Keasidan dan Kealkalian§§ChemQuest 2025 • 6.1 Role of Water in Showing Acidic and Alkaline Properties",
       question: "Rajah 5 menunjukkan pengionan pepejal X di dalam air.§§Diagram 5 shows the ionisation of solid X in water.",
-      svg: `<svg viewBox="0 0 410 175" class="cq-svg" role="img" aria-label="Pengionan lengkap pepejal X menjadi ion W dan ion OH- dalam larutan alkali X">
+      svg: `<svg viewBox="0 0 410 175" class="cq-svg" role="img" aria-label="Pengionan lengkap pepejal X menjadi ion W dan ion OH⁻ dalam larutan alkali X">
         <rect width="410" height="175" rx="8" fill="#ffffff"/>
         <path d="M28 45 V138 Q28 144 35 144 H115 Q122 144 122 138 V45" fill="none" stroke="#0f172a" stroke-width="1.8"/>
         <rect x="30" y="72" width="90" height="70" fill="#e0f2fe"/>

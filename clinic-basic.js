@@ -373,7 +373,7 @@
     {
       id: "d2",
       day: "Hari 2§§Day 2",
-      title: "Hafal 12 Ion Emas & Bina Formula Kimia§§Memorise 12 Golden Ions & Build Chemical Formulae",
+      title: "Hafal 20 Ion Emas & Bina Formula Kimia§§Memorise 20 Golden Ions & Build Chemical Formulae",
       task: "Latih 15 Kad Imbas di Tab 1 & bina 10 formula menggunakan Bengkel Kaedah Silang di Tab 2.§§Practise all 15 Flashcards in Tab 1 & build 10 formulae using the Cross-Method Workshop in Tab 2.",
       ch: "T4-B3"
     },
@@ -506,7 +506,7 @@
           </article>
           <article class="card stack-sm">
             <span class="sp-chip">${biPair("BATU ASAS 2", "CORE PILLAR 2", true, true)}</span>
-            <h3>${biPair("12 Ion Emas Wajib Hafal", "12 Golden Ions to Memorise")}</h3>
+            <h3>${biPair("20 Ion Emas Wajib Hafal", "20 Golden Ions to Memorise")}</h3>
             <p class="muted-text">
               <span class="bi-bm-block">• <strong>Ion Positif (+) — kebanyakannya logam:</strong><br/>&nbsp;&nbsp;<strong>+1:</strong> Na⁺, K⁺, H⁺, NH₄⁺ &nbsp;|&nbsp; <strong>+2:</strong> Mg²⁺, Ca²⁺, Zn²⁺, Cu²⁺, Fe²⁺, Pb²⁺ &nbsp;|&nbsp; <strong>+3:</strong> Al³⁺, Fe³⁺<br/>• <strong>Ion Negatif (−) — bukan logam &amp; kumpulan ion:</strong><br/>&nbsp;&nbsp;<strong>−1:</strong> Cl⁻, Br⁻, I⁻, OH⁻, NO₃⁻ &nbsp;|&nbsp; <strong>−2:</strong> O²⁻, SO₄²⁻, CO₃²⁻</span>
               <span class="bi-en-block">• <strong>Positive Ions / Cations (+) — mostly metals:</strong> +1 (Na⁺, K⁺, H⁺, NH₄⁺) | +2 (Mg²⁺, Ca²⁺, Zn²⁺, Cu²⁺, Fe²⁺, Pb²⁺) | +3 (Al³⁺, Fe³⁺)<br/>• <strong>Negative Ions / Anions (−) — non-metals &amp; polyatomic ions:</strong> −1 (Cl⁻, Br⁻, I⁻, OH⁻, NO₃⁻) | −2 (O²⁻, SO₄²⁻, CO₃²⁻)</span>
@@ -535,7 +535,7 @@
 
         <article class="card stack-sm">
           <span class="hero-pill pill-pink">${biPair("BATU ASAS 5: BANK MARKAH PERCUMA LULUS SPM", "CORE PILLAR 5: FREE MARKS BANK TO PASS SPM", true, true)}</span>
-          <h3>${biPair("Hafal 5 Akronim Ini = Selamat 15–20 Markah Peperiksaan!", "Memorise These Acronyms = Secure 15–20 Exam Marks!")}</h3>
+          <h3>${biPair("Hafal Akronim Emas Ini = Selamat 15–20 Markah Peperiksaan!", "Memorise These Golden Acronyms = Secure 15–20 Exam Marks!")}</h3>
           <div class="grid-3">
             <div class="info-tile">
               <strong class="label">${biPair("Garam Terlarutkan: NO ANaK", "Soluble Salts: NO ANaK", true, true)}</strong>
@@ -571,7 +571,10 @@
 
       const ex = BALANCING_EXERCISES[balIdx];
       const atomStatus = ex.atoms(balCoeffs);
-      const allBalanced = atomStatus.every((a) => a.l === a.r);
+      const atomsEqual = atomStatus.every((a) => a.l === a.r);
+      const activeCoeffs = balCoeffs.slice(0, ex.parts.length);
+      const coeffGcd = activeCoeffs.reduce((acc, v) => gcd(acc, v));
+      const allBalanced = atomsEqual && coeffGcd === 1;
 
       bodyHtml = `
         <div class="card stack-md">
@@ -612,7 +615,7 @@
               <div class="sim-subpanel"><small style="color:#38bdf8;">${biPair("Langkah 2: Silang & Ringkas", "Step 2: Cross & Simplify", true, true)}</small><strong style="display:block;font-size:1.05rem;margin-top:0.2rem;">${biPair("Nisbah", "Ratio", true, true)} = ${subC} : ${subA} ${d > 1 ? `(${biPair(`bahagi ${d}`, `÷ ${d}`, true, true)})` : ""}</strong></div>
               <div class="sim-subpanel" style="border-color:#c8ff2e;"><small style="color:#c8ff2e;">${biPair("Langkah 3: Formula Akhir", "Step 3: Final Formula", true, true)}</small><strong style="display:block;font-size:1.25rem;color:#c8ff2e;margin-top:0.2rem;">${finalFormula}</strong></div>
             </div>
-            <p style="font-size:0.86rem;color:#cbd5e1;">${biPair("Nama sebatian", "Compound name", true, true)}: <strong style="color:#fff;">${biPair(`${cNameBm} ${aNameBm}`, `${cNameEn || cNameBm} ${aNameEn || aNameBm}`, true, true)}</strong>${aPoly && subA > 1 ? `<span style="display:block;margin-top:0.2rem;">${biPair("(Perhatikan tanda kurungan kerana ion poliatom melebihi 1!)", "(Notice the brackets because there is more than 1 polyatomic ion!)", true, true)}</span>` : ""}</p>
+            <p style="font-size:0.86rem;color:#cbd5e1;">${biPair("Nama sebatian", "Compound name", true, true)}: <strong style="color:#fff;">${biPair(`${cNameBm} ${aNameBm}`, `${cNameEn || cNameBm} ${aNameEn || aNameBm}`, true, true)}</strong>${(aPoly && subA > 1) || (cSym === "NH4" && subC > 1) ? `<span style="display:block;margin-top:0.2rem;">${biPair("(Perhatikan tanda kurungan kerana ion poliatom melebihi 1!)", "(Notice the brackets because there is more than 1 polyatomic ion!)", true, true)}</span>` : ""}</p>
           </div>
         </div>
 
@@ -649,8 +652,10 @@
             <div class="sim-subpanel" style="text-align:center;border-color:${allBalanced ? "#22c55e" : "#f59e0b"};">
               <strong style="color:${allBalanced ? "#c8ff2e" : "#fbbf24"};">${
                 allBalanced
-                  ? biPair("🎉 TAHNIAH! Persamaan kimia sudah SEIMBANG sepenuhnya!", "CONGRATULATIONS! The chemical equation is completely BALANCED!")
-                  : biPair("Belum seimbang — cuba laraskan pekali di hadapan formula sehingga semua pil menjadi HIJAU.", "Not balanced yet — adjust the coefficients in front of the formulae until all pills turn GREEN.")
+                  ? biPair("🎉 TAHNIAH! Persamaan kimia sudah SEIMBANG dalam nisbah nombor bulat teringkas!", "CONGRATULATIONS! The chemical equation is BALANCED in the simplest whole-number ratio!")
+                  : atomsEqual
+                    ? biPair(`Atom sudah sama, tetapi ringkaskan semua pekali dengan membahagi ${coeffGcd} kepada nisbah nombor bulat teringkas (keperluan SPM)!`, `Atoms match, but simplify all coefficients by dividing by ${coeffGcd} to the simplest whole-number ratio (SPM requirement)!`)
+                    : biPair("Belum seimbang — cuba laraskan pekali di hadapan formula sehingga semua pil menjadi HIJAU.", "Not balanced yet — adjust the coefficients in front of the formulae until all pills turn GREEN.")
               }</strong>
             </div>
           </div>

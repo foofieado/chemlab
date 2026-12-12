@@ -1,0 +1,1045 @@
+<!DOCTYPE html><html lang='ms'><head><meta charset='utf-8'/><style>
+@page {
+  size: A4 portrait;
+  margin: 19mm 15mm 19mm 15mm;
+  @top-left { content: "4541/1 & 4541/2"; font-family: 'Times New Roman', Georgia, serif; font-size: 9.5pt; font-weight: 700; color: #000; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @top-center { content: ""; border-bottom: 0.7pt solid #000; padding-bottom: 3px; }
+  @top-right { content: "KIMIA T4 BAB 8 • KERTAS SOALAN SPM"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.8pt; font-weight: 700; color: #111; border-bottom: 0.7pt solid #000; padding-bottom: 3px; white-space: nowrap; vertical-align: bottom; }
+  @bottom-left { content: "4541 © Panitia Kimia SMK Mutiara (WEE1015)"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.2pt; color: #111; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+  @bottom-center { content: counter(page); font-family: 'Times New Roman', Georgia, serif; font-size: 9pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; vertical-align: top; }
+  @bottom-right { content: "[Lihat halaman sebelah"; font-family: 'Times New Roman', Georgia, serif; font-size: 8.4pt; font-weight: 700; color: #000; border-top: 0.7pt solid #000; padding-top: 3px; white-space: nowrap; vertical-align: top; }
+}
+@page :first {
+  margin: 14mm 15mm 14mm 15mm;
+  @top-left { content: none; border: none; }
+  @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; }
+  @bottom-left { content: none; border: none; }
+  @bottom-center { content: none; border: none; }
+  @bottom-right { content: none; border: none; }
+}
+* { box-sizing: border-box; }
+body { font-family: 'Times New Roman', Georgia, 'Liberation Serif', serif; color: #000; font-size: 10.2pt; line-height: 1.38; margin: 0; background: #fff; }
+.page-break { page-break-before: always; }
+.spm-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.spm-code { font-size: 12.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.spm-sulit { font-size: 10.5pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 10px; letter-spacing: 0.6px; }
+.cand-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.4pt; }
+.cand-table td { border: 1px solid #000; padding: 6px 9px; font-weight: 700; }
+.spm-masthead { text-align: center; margin: 14px 0 12px; }
+.spm-masthead .panel { font-size: 11pt; font-weight: 700; letter-spacing: 0.5px; }
+.spm-masthead .school { font-size: 10.5pt; font-weight: 700; margin-top: 2px; }
+.spm-masthead .mod-tag { font-size: 10.5pt; font-weight: 700; margin-top: 10px; letter-spacing: 0.4px; }
+.spm-masthead .subj-bm { font-size: 20pt; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
+.spm-masthead .subj-en { font-size: 13.5pt; font-weight: 700; font-style: italic; letter-spacing: 1px; margin-bottom: 8px; }
+.spm-masthead .ch-bm { font-size: 12pt; font-weight: 700; margin-top: 6px; }
+.spm-masthead .ch-en { font-size: 10.8pt; font-style: italic; margin-top: 2px; }
+.spm-masthead .kind { display: inline-block; margin-top: 8px; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 3px 14px; font-size: 9.5pt; font-weight: 700; }
+.jangan-buka { border: 1.8px solid #000; text-align: center; padding: 8px 12px; margin: 10px 0 12px; }
+.jangan-buka .bm { font-size: 10.5pt; font-weight: 700; letter-spacing: 0.4px; }
+.jangan-buka .en { font-size: 9.6pt; font-weight: 700; font-style: italic; margin-top: 2px; }
+.arahan-box { margin: 8px 0 12px; font-size: 9.3pt; }
+.arahan-box h4 { margin: 0 0 5px; font-size: 9.8pt; text-decoration: underline; }
+.arahan-item { margin: 3px 0 4px 16px; text-indent: -16px; }
+.en-sub { display: block; font-style: italic; color: #1f2937; font-size: 9.4pt; margin-top: 1px; }
+.en-inline { font-style: italic; color: #1f2937; font-size: 9.3pt; }
+.dskp-foot { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.4pt; color: #111; }
+.spm-sec-hdr { border: 1.5px solid #000; background: #f3f4f6; text-align: center; padding: 7px 12px; margin: 4px 0 8px; page-break-after: avoid; }
+.spm-sec-hdr .bm { font-size: 11.5pt; font-weight: 700; letter-spacing: 0.3px; }
+.spm-sec-hdr .en { display: block; font-size: 9.8pt; font-style: italic; margin-top: 1px; }
+.spm-sec-inst { text-align: center; font-size: 9.4pt; margin: 0 0 10px; page-break-after: avoid; }
+.spm-sec-inst .bm { font-weight: 700; }
+.spm-sec-inst .en { display: block; font-style: italic; }
+.set-bar { text-align: center; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 8px; margin: 8px 0 10px; font-weight: 700; font-size: 10pt; page-break-after: avoid; background: #fafafa; }
+.set-bar em { font-weight: 400; font-size: 9.2pt; }
+table.std { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.2pt; }
+table.std thead { display: table-header-group; }
+table.std tr { page-break-inside: avoid; }
+table.std th { background: #f3f4f6; color: #000; border: 1px solid #000; padding: 5px 7px; text-align: left; font-weight: 700; }
+table.std td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; }
+table.std td.ctr, table.std th.ctr { text-align: center; }
+.diagram-box { text-align: center; margin: 7px 0; page-break-inside: avoid; }
+.diagram-box img { max-width: 82%; max-height: 210px; border: 1px solid #000; padding: 3px; background: #fff; }
+.diagram-cap { font-size: 8.6pt; color: #000; margin-top: 3px; font-weight: 700; }
+.q-block { margin-bottom: 10px; page-break-inside: avoid; }
+.k1-q { display: table; width: 100%; margin-bottom: 9px; page-break-inside: avoid; }
+.k1-no { display: table-cell; width: 26px; font-weight: 700; vertical-align: top; }
+.k1-body { display: table-cell; vertical-align: top; }
+.k1-stmts { margin: 4px 0 4px 12px; font-size: 9.7pt; }
+.k1-opts { margin: 4px 0 0 4px; }
+.k1-opts.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+.k1-opt { display: flex; gap: 8px; margin: 2px 0; align-items: flex-start; }
+.k1-opt .ltr { font-weight: 700; min-width: 14px; }
+/* Authentic SPM 4541/2 Examiner Margin Layout */
+table.k2a-wrap { width: 100%; border-collapse: collapse; margin: 6px 0 12px; border-bottom: 1.5px solid #000; }
+table.k2a-wrap > tbody > tr > td { vertical-align: top; padding: 4px 0; }
+td.k2a-main { width: 83%; padding-right: 12px !important; }
+td.k2a-exam { width: 17%; border-left: 1.2px solid #000; padding-left: 8px !important; text-align: center; }
+.exam-hdr { font-size: 7.8pt; font-weight: 700; line-height: 1.2; border-bottom: 1px solid #000; padding-bottom: 4px; margin-bottom: 6px; }
+.exam-hdr em { font-weight: 400; display: block; }
+.exam-box { display: inline-flex; align-items: center; justify-content: center; gap: 4px; margin: 4px 0; font-size: 8.5pt; }
+.exam-sq { display: inline-block; width: 32px; height: 22px; border: 1px solid #000; vertical-align: middle; }
+.exam-total { margin-top: 10px; padding-top: 6px; border-top: 1px dashed #000; font-size: 8.5pt; font-weight: 700; }
+.exam-total-box { display: inline-block; width: 58px; height: 24px; border: 1.5px solid #000; line-height: 22px; margin-top: 3px; text-align: right; padding-right: 5px; font-weight: 700; }
+.k2a-part { margin: 6px 0 8px 18px; page-break-inside: avoid; }
+.ans-line { border-bottom: 1px dotted #000; height: 21px; margin: 2px 0 2px 10px; position: relative; }
+.ans-marks { float: right; font-size: 8.6pt; font-weight: 700; color: #000; background: #fff; padding-left: 6px; margin-top: 4px; }
+.draw-box { border: 1.2px solid #000; min-height: 88px; padding: 5px 8px; margin: 5px 0 8px 10px; font-size: 8.5pt; position: relative; }
+.draw-box .marks-tag { position: absolute; right: 8px; bottom: 5px; font-weight: 700; }
+.essay-sec-title { text-align: center; font-weight: 700; font-size: 11pt; margin: 10px 0 6px; border-bottom: 1px solid #000; padding-bottom: 3px; page-break-after: avoid; }
+.essay-part { margin: 6px 0 8px 20px; page-break-inside: avoid; }
+.essay-marks { display: block; text-align: right; font-weight: 700; font-size: 9pt; margin-top: 2px; }
+.end-paper { text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #000; font-weight: 700; font-size: 11pt; letter-spacing: 0.6px; }
+.end-paper em { display: block; font-size: 9.8pt; margin-top: 2px; }
+/* OMR Sheet */
+table.omr { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+table.omr th { background: #f3f4f6; border: 1px solid #000; padding: 4px; text-align: center; }
+table.omr td { border: 1px solid #000; padding: 2.5px 4px; text-align: center; }
+.omr-b { display: inline-block; width: 15px; height: 15px; line-height: 13px; border: 1px solid #000; border-radius: 50%; font-size: 7.5pt; font-weight: 700; margin: 0 2px; }
+/* Teacher Scheme Boxes */
+.lpm-box { border: 1.2px solid #000; border-left: 4px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.mistake-box { border: 1.2px solid #000; border-left: 4px double #000; padding: 7px 10px; margin: 6px 0; }
+.formula-box { border: 1.2px solid #000; padding: 7px 10px; margin: 6px 0; background: #fafafa; }
+.quick-key { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+.quick-key td { border: 1px solid #000; padding: 3px 6px; text-align: center; font-weight: 700; }
+</style></head><body>
+
+    <div class="spm-top-row">
+      <div class="spm-code">4541/1 &amp; 4541/2</div>
+      <div class="spm-sulit">MODUL PEPERIKSAAN SPM</div>
+    </div>
+    <table class="cand-table">
+      <tr><td style="width:65%;">NAMA / <em>NAME</em>: ....................................................................................</td><td>KELAS / <em>CLASS</em>: ...........................</td></tr>
+      <tr><td>NO. KAD PENGENALAN / <em>I.C. NO.</em>: .............................................</td><td>TARIKH / <em>DATE</em>: ...........................</td></tr>
+    </table>
+    <div class="spm-masthead">
+      <div class="panel">PANITIA KIMIA</div>
+      <div class="school">SEKOLAH MENENGAH KEBANGSAAN MUTIARA, W.P. LABUAN (WEE1015)</div>
+      <div class="mod-tag">MODUL PENTAKSIRAN BERFORMAT PEPERIKSAAN SPM</div>
+      <div class="subj-bm">KIMIA</div>
+      <div class="subj-en">CHEMISTRY</div>
+      <div class="ch-bm">TINGKATAN 4 &bull; BAB 8: BAHAN BUATAN DALAM INDUSTRI</div>
+      <div class="ch-en">Form 4 &bull; Chapter 8: Manufactured Substances in Industry</div>
+      <div class="kind">KERTAS SOALAN &amp; BUKU KERJA PELAJAR (DWIBAHASA) / <em>STUDENT EXAMINATION MODULE</em></div>
+    </div>
+    <div class="jangan-buka">
+      <div class="bm">JANGAN BUKA KERTAS PEPERIKSAAN INI SEHINGGA DIBERITAHU</div>
+      <div class="en">DO NOT OPEN THIS EXAMINATION PAPER UNTIL TOLD TO DO SO</div>
+    </div>
+    <div class="arahan-box">
+      <h4>ARAHAN KEPADA CALON / <em>INSTRUCTIONS TO CANDIDATES</em></h4>
+      <div class="arahan-item">1. Kertas modul ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).<span class="en-sub">This module paper is bilingual (Bahasa Melayu and English).</span></div>
+      <div class="arahan-item">2. Modul ini merangkumi 5 bahagian bertingkat: <strong>Bahagian 0</strong> (Nota Poket), <strong>Bahagian 1</strong> (Pemantapan Asas), <strong>Bahagian 2</strong> (Kertas 1: 4541/1), <strong>Bahagian 3</strong> (Kertas 2 Bahagian A: 4541/2) dan <strong>Bahagian 4</strong> (Kertas 2 Bahagian B &amp; C: 4541/2).<span class="en-sub">This module comprises 5 progressive sections: Section 0 (Pocket Notes), Section 1 (Foundation Drills), Section 2 (Paper 1: 4541/1), Section 3 (Paper 2 Section A: 4541/2) and Section 4 (Paper 2 Sections B &amp; C: 4541/2).</span></div>
+      <div class="arahan-item">3. Bagi Kertas 1, hitamkan satu jawapan sahaja bagi setiap soalan pada <strong>Borang Jawapan Objektif (OMR)</strong> yang disediakan.<span class="en-sub">For Paper 1, blacken only one answer for each question on the Objective Answer Sheet (OMR) provided.</span></div>
+      <div class="arahan-item">4. Bagi Kertas 2 Bahagian A, tulis jawapan anda pada ruang yang disediakan. Bagi Bahagian B dan C, tulis jawapan pada kertas tulis yang disediakan.<span class="en-sub">For Paper 2 Section A, write your answers in the spaces provided. For Sections B and C, write your answers on the writing paper provided.</span></div>
+      <div class="arahan-item">5. Anda dibenarkan menggunakan kalkulator saintifik yang tidak boleh diprogram. Tunjukkan langkah pengiraan dengan jelas.<span class="en-sub">You may use a non-programmable scientific calculator. Show all calculation steps clearly.</span></div>
+    </div>
+    <div style="text-align:center;font-weight:700;font-size:9.4pt;margin:10px 0 4px;">Untuk Kegunaan Pemeriksa / <em>For Examiner's Use</em></div>
+    <table class="std">
+      <thead>
+        <tr>
+          <th style="width:36%;">Bahagian / <em>Section</em></th>
+          <th class="ctr" style="width:26%;">Soalan / <em>Questions</em></th>
+          <th class="ctr" style="width:19%;">Markah Penuh /<br/><em>Full Marks</em></th>
+          <th class="ctr" style="width:19%;">Markah Diperoleh /<br/><em>Marks Obtained</em></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Kertas 1 (4541/1) — Objektif</td><td class="ctr">Soalan 1 – 60 (Set 1–3)</td><td class="ctr"><strong>60</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian A (Struktur)</td><td class="ctr">Soalan 1 – 12 (Set 1–3)</td><td class="ctr"><strong>90</strong></td><td class="ctr"></td></tr>
+        <tr><td>Kertas 2 (4541/2) — Bahagian B &amp; C (Esei)</td><td class="ctr">Soalan 13 – 18 (Set 1–3)</td><td class="ctr"><strong>120</strong></td><td class="ctr"></td></tr>
+        <tr style="background:#f3f4f6;"><td><strong>JUMLAH KESELURUHAN / <em>TOTAL</em></strong></td><td class="ctr"></td><td class="ctr"><strong>270</strong></td><td class="ctr"></td></tr>
+      </tbody>
+    </table>
+    <div class="dskp-foot"><strong>Penjajaran Standard Kandungan DSKP KSSM:</strong> 8.1 Aloi dan Kepentingannya &bull; 8.2 Komposisi Kaca dan Kegunaannya &bull; 8.3 Komposisi Seramik dan Kegunaannya &bull; 8.4 Bahan Komposit dan Kepentingannya</div>
+    
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 0: NOTA POKET, PETA KONSEP &amp; FORMULA WAJIB</span><span class="en">SECTION 0: POCKET NOTES, CONCEPT MAP &amp; ESSENTIAL FORMULAE</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b8_alloy_atoms.png" alt="t4_b8_alloy_atoms"/><div class="diagram-cap">Rajah 0.1: Perbandingan susunan atom logam tulen (mudah menggelongsor) vs aloi (atom asing menghalang penggelongsoran)<br/><em>Diagram 0.1: Comparison of pure metal (layers slide easily) vs alloy (foreign atoms disrupt regular layers)</em></div></div>
+<table class="std"><thead><tr><th style="width:28%;">Konsep / Istilah Utama (<em>Key Concept</em>)</th><th>Huraian Ringkas &amp; Kata Kunci LPM (<em>Concise Explanation</em>)</th></tr></thead><tbody>
+<tr><td><strong>Maksud Aloi &amp; Tujuan Pengaloian</strong><span class='en-sub'>Meaning &amp; Purpose of Alloying</span></td><td><strong>Aloi:</strong> Campuran dua atau lebih unsur dengan peratusan tertentu di mana <strong>unsur utamanya ialah logam</strong>. Tujuan: menjadikan logam <strong>lebih keras/kuat</strong>, <strong>tahan kakisan</strong> dan <strong>permukaan lebih berkilat/cantik</strong>.<span class='en-sub'><strong>Alloy:</strong> Mixture of two or more elements where the <strong>main element is a metal</strong>. Purpose: make metal <strong>harder/stronger</strong>, <strong>corrosion-resistant</strong>, and <strong>better appearance</strong>.</span></td></tr>
+<tr><td><strong>6 Aloi Utama KSSM &amp; Komposisinya</strong><span class='en-sub'>6 Core KSSM Alloys &amp; Compositions</span></td><td><strong>Gangsa:</strong> Cu + Sn (pingat, patung) | <strong>Loyang:</strong> Cu + Zn (alat muzik, kunci) | <strong>Keluli:</strong> Fe + C (jambatan, bangunan) | <strong>Keluli nirkarat:</strong> Fe + Cr + Ni + C (alat pembedahan, sudu) | <strong>Duralumin:</strong> Al + Cu + Mg + Mn (badan kapal terbang) | <strong>Piuter:</strong> Sn + Sb + Cu (piala, cenderamata).<span class='en-sub'><strong>Bronze:</strong> Cu + Sn | <strong>Brass:</strong> Cu + Zn | <strong>Steel:</strong> Fe + C | <strong>Stainless steel:</strong> Fe + Cr + Ni + C | <strong>Duralumin:</strong> Al + Cu + Mg + Mn | <strong>Pewter:</strong> Sn + Sb + Cu.</span></td></tr>
+<tr><td><strong>Mengapa Aloi Lebih Keras daripada Logam Tulen</strong><span class='en-sub'>Why Alloys Are Harder Than Pure Metals</span></td><td>Logam tulen mempunyai atom <strong>sama saiz tersusun teratur</strong> → lapisan atom <strong>mudah menggelongsor</strong> apabila daya dikenakan. Dalam aloi, <strong>atom asing yang berlainan saiz mengganggu susunan teratur</strong> atom logam tulen → <strong>menghalang lapisan atom daripada menggelongsor dengan mudah</strong>.<span class='en-sub'>Pure metals have <strong>same-sized atoms in orderly layers</strong> → <strong>slide easily</strong> under force. In alloys, <strong>foreign atoms of different sizes disrupt the orderly arrangement</strong> → <strong>prevent layers from sliding easily</strong>.</span></td></tr>
+<tr><td><strong>4 Jenis Kaca KSSM (Komponen Utama: SiO₂)</strong><span class='en-sub'>4 KSSM Glass Types (Main: SiO₂)</span></td><td>1. <strong>Silika terlakur</strong> (SiO₂): TL sangat tinggi, tahan kejutan haba → kanta teleskop.<br/>2. <strong>Soda kapur</strong> (SiO₂ + Na₂CO₃ + CaCO₃): TL rendah, mudah dibentuk → botol, cermin tingkap.<br/>3. <strong>Borosilikat</strong> (SiO₂ + B₂O₃ + Na₂O + Al₂O₃): tahan haba &amp; bahan kimia → radas makmal Pyrex, alat memasak.<br/>4. <strong>Kaca plumbum</strong> (SiO₂ + PbO + Na₂O): indeks biasan tinggi, berkilau → prisma, gelas kristal.<span class='en-sub'>1. <strong>Fused silica</strong> (SiO₂): telescope lens. 2. <strong>Soda-lime</strong>: bottles, windows. 3. <strong>Borosilicate</strong> (+ B₂O₃): Pyrex lab glassware. 4. <strong>Lead crystal</strong> (+ PbO): prisms, decorative glassware.</span></td></tr>
+<tr><td><strong>Seramik Tradisional vs Seramik Termaju</strong><span class='en-sub'>Traditional vs Advanced Ceramics</span></td><td><strong>Seramik:</strong> Pepejal bukan logam bukan organik (sebatian logam + bukan logam). <strong>Tradisional:</strong> daripada tanah liat/kaolin (bata, tembikar, pinggan). <strong>Termaju:</strong> daripada oksida/karbida/nitrida seperti <strong>alumina (Al₂O₃), silikon karbida (SiC), zirkonia</strong> — sangat keras, tahan suhu melampau &amp; lengai (cakera pemotong, brek kereta, palam pencucuh, implan gigi).<span class='en-sub'><strong>Traditional:</strong> clay/kaolin (bricks, pottery). <strong>Advanced:</strong> alumina, SiC, zirconia — extreme hardness &amp; heat resistance (cutting discs, brake pads, spark plugs, dental implants).</span></td></tr>
+<tr><td><strong>5 Bahan Komposit KSSM</strong><span class='en-sub'>5 Core KSSM Composite Materials</span></td><td><strong>Bahan komposit:</strong> Gabungan <strong>dua atau lebih bahan bukan homogen</strong> (bahan matriks + bahan pengukuhan) menghasilkan sifat <strong>lebih unggul</strong>. 5 contoh wajib: <strong>Konkrit diperkukuhkan</strong> (konkrit + keluli), <strong>Superkonduktor</strong> (YBCO — Maglev/MRI), <strong>Kaca gentian</strong> (plastik + gentian kaca — bot/topi keledar), <strong>Gentian optik</strong> (kabel data/endoskop), <strong>Kaca fotokromik</strong> (kaca + AgCl — cermin mata gelap di cahaya UV).<span class='en-sub'><strong>Composite:</strong> Combination of <strong>two or more non-homogeneous substances</strong> (matrix + strengthening) with <strong>superior properties</strong>. 5 examples: <strong>Reinforced concrete</strong>, <strong>Superconductor</strong>, <strong>Fibre glass</strong>, <strong>Optical fibre</strong>, <strong>Photochromic glass</strong> (glass + AgCl).</span></td></tr>
+</tbody></table>
+<div class="formula-box"><strong>Formula, Persamaan &amp; Unit Wajib (<em>Essential Formulae &amp; Units</em>):</strong>
+<div style='margin-top:3px;'>&bull; Komponen Utama Kaca = Silika / Silikon(IV) dioksida (SiO₂)   |   Kaolin (Seramik Tradisional) = Al₂O₃·2SiO₂·2H₂O <span class='en-inline'>/ Main component of glass = Silica (SiO₂)   |   Kaolin = Al₂O₃·2SiO₂·2H₂O</span></div>
+<div style='margin-top:3px;'>&bull; Kaca Fotokromik (Cahaya UV):  2AgCl (lutsinar)  ⇌  2Ag (pepejal kelabu/gelap) + Cl₂ <span class='en-inline'>/ Photochromic glass under UV: 2AgCl ⇌ 2Ag (dark) + Cl₂</span></div>
+<div style='margin-top:3px;'>&bull; Eksperimen Kekerasan Aloi: Diameter lekukan bola keluli LEBIH KECIL = Bahan LEBIH KERAS! <span class='en-inline'>/ Alloy hardness test: SMALLER dent diameter = HARDER material!</span></div>
+</div>
+<div class="page-break"></div>
+<div class="spm-sec-hdr"><span class="bm">BAHAGIAN 1: LATIHAN PEMANTAPAN ASAS (TP1–TP2)</span><span class="en">SECTION 1: FOUNDATION SCAFFOLDING DRILLS (TP1–TP2)</span></div>
+<div class='set-bar'>SET 1 — PEMANTAPAN ASAS (LATIHAN 1–4) &nbsp;/&nbsp; <em>Foundation Set 1 (Drills 1–4)</em></div>
+<div class='q-block'><strong>Latihan 1: Gariskan Jawapan Yang Betul (Aloi, Kaca, Seramik &amp; Komposit)</strong><span class='en-sub'>Drill 1: Underline the Correct Answer (Alloys, Glass, Ceramics &amp; Composites)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Gangsa ialah aloi yang terdiri daripada kuprum dan ( zink / stanum ), manakala loyang terdiri daripada kuprum dan ( zink / stanum ).<span class='en-sub'>Bronze is an alloy of copper and ( zinc / tin ), while brass is made of copper and ( zinc / tin ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Dalam eksperimen kekerasan, blok gangsa menghasilkan diameter lekukan yang lebih ( kecil / besar ) daripada blok kuprum tulen kerana gangsa lebih ( keras / lembut ).<span class='en-sub'>In the hardness test, bronze produces a ( smaller / larger ) dent diameter than pure copper because bronze is ( harder / softer ).</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Kaca ( borosilikat / soda kapur ) digunakan untuk membuat bikar dan kelalang makmal kerana mengandungi boron oksida yang tahan kejutan haba.<span class='en-sub'>( Borosilicate / Soda-lime ) glass is used for lab beakers because boron oxide gives high thermal shock resistance.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Kaca fotokromik menjadi gelap apabila terdedah kepada cahaya matahari kerana mengandungi hablur ( argentum klorida, AgCl / natrium klorida, NaCl ).<span class='en-sub'>Photochromic glass darkens in sunlight because it contains ( silver chloride, AgCl / sodium chloride, NaCl ) crystals.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Dalam konkrit diperkukuhkan, konkrit bertindak sebagai bahan ( matriks / pengukuhan ) manakala bar keluli bertindak sebagai bahan ( matriks / pengukuhan ).<span class='en-sub'>In reinforced concrete, concrete is the ( matrix / strengthening ) substance while steel bars are the ( matrix / strengthening ) substance.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 2: Jadual Padanan Bahan Buatan Industri &amp; Kegunaan</strong><span class='en-sub'>Drill 2: Industrial Manufactured Substances Matching Table</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut dengan komposisi, sifat utama dan satu kegunaan.<span class='en-sub'>Complete the table with composition, key property and one use.</span></div>
+<table class="std"><thead><tr><th>Bahan / Material</th><th>Kategori (Aloi/Kaca/Seramik/Komposit)</th><th>Komposisi Utama / Composition</th><th>1 Kegunaan Utama / Main Use</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Duralumin</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kaca plumbum / Lead glass</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Silikon karbida (SiC)</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Gentian optik / Optical fibre</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 3: Latih Tubi Ayat Skema Aloi &amp; Bahan Komposit</strong><span class='en-sub'>Drill 3: Alloys &amp; Composite Materials LPM Sentence Drill</span>
+<div style='margin:3px 0 5px;'>Jawab setiap soalan berikut menggunakan kata kunci rasmi KSSM:<span class='en-sub'>Answer using official KSSM keywords:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Mengapakah keluli nirkarat sesuai untuk membuat alat pembedahan berbanding besi tulen?<span class='en-sub'>Why is stainless steel suitable for surgical instruments compared to pure iron?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Nyatakan dua sifat utama superkonduktor dan satu kegunaannya:<span class='en-sub'>State two properties of a superconductor and one use:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Nyatakan perbezaan antara bahan matriks dengan bahan pengukuhan dalam kaca gentian:<span class='en-sub'>Distinguish the matrix and strengthening material in fibre glass:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 4: Lukisan Susunan Atom Logam Tulen vs Aloi</strong><span class='en-sub'>Drill 4: Drawing Atomic Arrangement of Pure Metal vs Alloy</span>
+<div style='margin:3px 0 5px;'>Lukiskan dan labelkan susunan atom bagi Kuprum tulen dan Gangsa (Cu + Sn) di dalam kotak berikut.<span class='en-sub'>Draw and label the atomic arrangement of Pure Copper and Bronze (Cu + Sn) in the boxes below.</span></div>
+<div class='draw-box'><strong>Kotak A: Kuprum tulen (semua atom sama saiz, tersusun rapat &amp; teratur dalam lapisan)</strong> / <em>Box A: Pure copper (all atoms identical size, orderly layers)</em></div>
+<div class='draw-box'><strong>Kotak B: Gangsa (atom stanum lebih besar mengganggu susunan teratur atom kuprum)</strong> / <em>Box B: Bronze (larger tin atoms disrupting orderly copper layers)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — PEMANTAPAN ASAS (LATIHAN 5–8) &nbsp;/&nbsp; <em>Foundation Set 2 (Drills 5–8)</em></div>
+<div class='q-block'><strong>Latihan 5: Gariskan Jawapan Yang Betul (Aloi Khas, Kaca &amp; Seramik)</strong><span class='en-sub'>Drill 5: Underline the Correct Answer (Special Alloys, Glass &amp; Ceramics)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Duralumin merupakan aloi ringan dan kuat dengan unsur utamanya ialah ( aluminium / ferum ), sesuai untuk badan kapal terbang.<span class='en-sub'>Duralumin is a light and strong alloy whose main element is ( aluminium / iron ), suitable for aircraft bodies.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Kaca ( silika terlakur / plumbum ) mempunyai takat lebur paling tinggi sekitar 1700 °C kerana terdiri daripada SiO₂ tulen.<span class='en-sub'>( Fused silica / Lead ) glass has the highest melting point around 1700 °C as it consists of pure SiO₂.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Penambahan ( kromium dan nikel / zink dan stanum ) ke dalam besi menghasilkan keluli nirkarat yang tidak mudah berkarat.<span class='en-sub'>Adding ( chromium and nickel / zinc and tin ) to iron produces stainless steel that resists rusting.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Seramik tradisional seperti bata dan pasu tembikar diperbuat daripada ( kaolin / silikon karbida ) yang dibakar pada suhu tinggi.<span class='en-sub'>Traditional ceramics like bricks and pottery are made from ( kaolin / silicon carbide ) fired at high temperature.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Superkonduktor seramik YBCO mengalirkan arus elektrik dengan rintangan ( sifar / maksimum ) pada suhu yang amat rendah.<span class='en-sub'>YBCO ceramic superconductors conduct electric current with ( zero / maximum ) resistance at very low temperatures.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 6: Jadual Perbandingan 4 Jenis Kaca KSSM</strong><span class='en-sub'>Drill 6: Comparison Table of the 4 KSSM Glass Types</span>
+<div style='margin:3px 0 5px;'>Lengkapkan jadual berikut bagi keempat-empat jenis kaca berdasarkan komposisi, sifat utama dan kegunaannya.<span class='en-sub'>Complete the table for all four glass types with composition, key property and one use.</span></div>
+<table class="std"><thead><tr><th>Jenis Kaca / Glass Type</th><th>Komposisi / Composition</th><th>Sifat Utama / Key Property</th><th>1 Kegunaan / 1 Use</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Kaca silika terlakur / Fused silica</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kaca soda kapur / Soda-lime glass</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kaca borosilikat / Borosilicate glass</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kaca plumbum / Lead crystal glass</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 7: Latih Tubi Ayat Skema Logam Tulen, Kaca &amp; Seramik</strong><span class='en-sub'>Drill 7: LPM Sentence Drill on Pure Metals, Glass &amp; Ceramics</span>
+<div style='margin:3px 0 5px;'>Jawab setiap soalan berikut menggunakan kata kunci skema SPM:<span class='en-sub'>Answer each question using official SPM marking keywords:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Mengapakah logam tulen bersifat mulur dan mudah ditempa apabila diketuk?<span class='en-sub'>Why are pure metals ductile and malleable when hammered?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Mengapakah kelalang kaca borosilikat tidak retak apabila dipanaskan secara terus di atas penunu Bunsen?<span class='en-sub'>Why does a borosilicate glass flask not crack when heated directly over a Bunsen burner?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Nyatakan dua perbezaan antara seramik tradisional dengan seramik termaju:<span class='en-sub'>State two differences between traditional ceramics and advanced ceramics:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 8: Lukisan Susunan Atom Besi Tulen vs Keluli</strong><span class='en-sub'>Drill 8: Drawing Atomic Arrangement of Pure Iron vs Steel</span>
+<div style='margin:3px 0 5px;'>Lukiskan dan labelkan susunan atom bagi Besi tulen (Fe) dan Keluli (Fe + C) di dalam kotak berikut.<span class='en-sub'>Draw and label the atomic arrangement of Pure Iron (Fe) and Steel (Fe + C) in the boxes below.</span></div>
+<div class='draw-box'><strong>Kotak A: Besi tulen (atom ferum sama saiz, tersusun teratur dalam lapisan rapat)</strong> / <em>Box A: Pure iron (iron atoms of identical size, arranged orderly in layers)</em></div>
+<div class='draw-box'><strong>Kotak B: Keluli (atom karbon lebih kecil berada di celah atom ferum, mengganggu susunan teratur)</strong> / <em>Box B: Steel (smaller carbon atoms between iron atoms, disrupting regular layers)</em></div>
+</div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — PEMANTAPAN ASAS (LATIHAN 9–12) &nbsp;/&nbsp; <em>Foundation Set 3 (Drills 9–12)</em></div>
+<div class='q-block'><strong>Latihan 9: Gariskan Jawapan Yang Betul (Komposit &amp; Pengaratan Aloi)</strong><span class='en-sub'>Drill 9: Underline the Correct Answer (Composites &amp; Alloy Corrosion)</span>
+<div style='margin:3px 0 5px;'>Pilih dan gariskan perkataan yang betul di dalam kurungan.<span class='en-sub'>Choose and underline the correct word in brackets.</span></div>
+<div style='margin:4px 0 4px 14px;'>(1) Alat muzik seperti trompet dan mangga kunci diperbuat daripada ( loyang / piuter ) yang terdiri daripada kuprum dan zink.<span class='en-sub'>Musical instruments like trumpets and padlocks are made of ( brass / pewter ) consisting of copper and zinc.</span></div>
+<div style='margin:4px 0 4px 14px;'>(2) Apabila direndam dalam larutan natrium klorida selama seminggu, paku ( besi tulen / keluli nirkarat ) akan membentuk mendakan karat perang paling banyak.<span class='en-sub'>When immersed in sodium chloride solution for a week, the ( pure iron / stainless steel ) nail forms the most brown rust.</span></div>
+<div style='margin:4px 0 4px 14px;'>(3) Kabel internet berkelajuan tinggi dan endoskop perubatan menggunakan bahan komposit ( gentian optik / kaca gentian ).<span class='en-sub'>High-speed internet cables and medical endoscopes use ( optical fibre / fibre glass ) composite material.</span></div>
+<div style='margin:4px 0 4px 14px;'>(4) Konkrit tulen tahan daya mampatan tetapi lemah terhadap daya ( regangan / graviti ), lalu diperkukuhkan dengan bar keluli.<span class='en-sub'>Plain concrete withstands compression but is weak under ( tension / gravity ), so it is reinforced with steel bars.</span></div>
+<div style='margin:4px 0 4px 14px;'>(5) Seramik termaju ( zirkonia / kaolin ) digunakan sebagai implan gigi kerana sangat keras dan lengai terhadap bendalir badan.<span class='en-sub'>Advanced ceramic ( zirconia / kaolin ) is used for dental implants because it is very hard and inert to body fluids.</span></div>
+</div>
+<div class='q-block'><strong>Latihan 10: Jadual Ringkasan 5 Bahan Komposit KSSM</strong><span class='en-sub'>Drill 10: Summary Table of the 5 KSSM Composite Materials</span>
+<div style='margin:3px 0 5px;'>Lengkapkan komponen (matriks + pengukuhan), sifat unggul dan kegunaan bagi setiap bahan komposit berikut.<span class='en-sub'>Complete the components (matrix + strengthening), superior property and use for each composite material.</span></div>
+<table class="std"><thead><tr><th>Bahan Komposit / Composite</th><th>Komponen Utama / Main Components</th><th>Sifat Unggul / Superior Property</th><th>Kegunaan / Use</th></tr></thead><tbody>
+<tr><td style='height:26px;'>Konkrit diperkukuhkan / Reinforced concrete</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kaca gentian / Fibre glass</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Gentian optik / Optical fibre</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Kaca fotokromik / Photochromic glass</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+<tr><td style='height:26px;'>Superkonduktor / Superconductor</td><td style='height:26px;'></td><td style='height:26px;'></td><td style='height:26px;'></td></tr>
+</tbody></table>
+</div>
+<div class='q-block'><strong>Latihan 11: Latih Tubi Ayat Skema Eksperimen &amp; Aplikasi Industri</strong><span class='en-sub'>Drill 11: LPM Sentence Drill on Experiments &amp; Industrial Applications</span>
+<div style='margin:3px 0 5px;'>Jawab setiap soalan berikut dengan tepat menggunakan istilah kimia KSSM:<span class='en-sub'>Answer each question accurately using KSSM chemistry terminology:</span></div>
+<div style='margin:4px 0 2px 14px;'>(1) Bagaimanakah diameter lekukan bola keluli digunakan untuk menentukan sama ada sesuatu blok logam itu keras atau lembut?<span class='en-sub'>How is the dent diameter of a steel ball used to determine whether a metal block is hard or soft?</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(2) Tuliskan persamaan kimia boleh balik bagi perubahan dalam kaca fotokromik apabila terdedah kepada cahaya matahari:<span class='en-sub'>Write the reversible chemical equation for the change in photochromic glass under sunlight:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div style='margin:4px 0 2px 14px;'>(3) Nyatakan dua sebab mengapa duralumin dipilih untuk membuat badan kapal terbang berbanding keluli:<span class='en-sub'>State two reasons why duralumin is chosen for aircraft bodies over steel:</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+</div>
+<div class='q-block'><strong>Latihan 12: Lukisan Struktur Gentian Optik &amp; Konkrit Diperkukuhkan</strong><span class='en-sub'>Drill 12: Drawing Structure of Optical Fibre &amp; Reinforced Concrete</span>
+<div style='margin:3px 0 5px;'>Lakar dan labelkan keratan rentas Gentian Optik dan Konkrit Diperkukuhkan di dalam kotak berikut.<span class='en-sub'>Sketch and label cross-sections of Optical Fibre and Reinforced Concrete in the boxes below.</span></div>
+<div class='draw-box'><strong>Kotak A: Keratan rentas Gentian Optik (3 lapisan sepusat: teras kaca, penyalut kaca, jaket plastik)</strong> / <em>Box A: Cross-section of Optical Fibre (3 concentric layers: glass core, glass cladding, plastic jacket)</em></div>
+<div class='draw-box'><strong>Kotak B: Keratan rentas Rasuk Konkrit Diperkukuhkan (matriks konkrit + bar keluli pengukuhan)</strong> / <em>Box B: Cross-section of Reinforced Concrete Beam (concrete matrix + strengthening steel bars)</em></div>
+</div>
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 1 (4541/1) — SOALAN OBJEKTIF &nbsp; [60 markah / marks]</span>
+      <span class="en">PAPER 1 (4541/1) — OBJECTIVE QUESTIONS (60 ITEMS • JSI RATIO 5:3:2)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan. Setiap soalan diikuti oleh empat pilihan jawapan, A, B, C dan D. Pilih satu jawapan yang terbaik.</span>
+      <span class="en">Answer all questions. Each question is followed by four alternative answers, A, B, C and D. Choose the best answer.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 1 • 4541/1 (SOALAN 1–20) &nbsp;/&nbsp; <em>Paper 1 Set 1 (Q1–Q20)</em></div>
+<div class='k1-q'><div class='k1-no'>1</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan aloi?<span class='en-sub'>What is meant by an alloy?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Campuran dua atau lebih unsur di mana unsur utamanya ialah logam<span class='en-sub'>A mixture of two or more elements where the main element is a metal</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Sebatian kovalen antara dua unsur bukan logam<span class='en-sub'>A covalent compound between two non-metals</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Logam tulen yang telah dilebur dan disejukkan semula<span class='en-sub'>A pure metal that has been melted and cooled</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gabungan plastik dengan gentian kaca<span class='en-sub'>A combination of plastic and glass fibres</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>2</div><div class='k1-body'>
+<div>Loyang digunakan untuk membuat alat muzik seperti trompet dan kunci. Apakah unsur-unsur yang membentuk loyang?<span class='en-sub'>Brass is used to make musical instruments like trumpets and keys. What elements make up brass?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kuprum dan stanum<span class='en-sub'>Copper and tin</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kuprum dan zink<span class='en-sub'>Copper and zinc</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ferum dan karbon<span class='en-sub'>Iron and carbon</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Stanum, antimoni dan kuprum<span class='en-sub'>Tin, antimony and copper</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>3</div><div class='k1-body'>
+<div>Apakah komponen kimia utama bagi semua jenis kaca?<span class='en-sub'>What is the main chemical component of all types of glass?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kalsium karbonat, CaCO₃<span class='en-sub'>Calcium carbonate, CaCO₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Aluminium oksida, Al₂O₃<span class='en-sub'>Aluminium oxide, Al₂O₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Silika / Silikon(IV) dioksida, SiO₂<span class='en-sub'>Silica / Silicon(IV) dioxide, SiO₂</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Natrium karbonat, Na₂CO₃<span class='en-sub'>Sodium carbonate, Na₂CO₃</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>4</div><div class='k1-body'>
+<div>Jenis kaca manakah yang paling sesuai digunakan untuk membuat bikar dan kelalang makmal kerana tahan terhadap kejutan haba?<span class='en-sub'>Which type of glass is most suitable for laboratory beakers and flasks due to high thermal shock resistance?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kaca soda kapur<span class='en-sub'>Soda-lime glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kaca plumbum<span class='en-sub'>Lead crystal glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kaca fotokromik<span class='en-sub'>Photochromic glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kaca borosilikat<span class='en-sub'>Borosilicate glass</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>5</div><div class='k1-body'>
+<div>Antara bahan berikut, yang manakah merupakan contoh seramik termaju yang digunakan untuk membuat cakera pemotong dan cakera brek kereta?<span class='en-sub'>Which of the following is an advanced ceramic used to make cutting discs and car brake discs?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kaolin</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Silikon karbida, SiC<span class='en-sub'>Silicon carbide, SiC</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kaca soda kapur<span class='en-sub'>Soda-lime glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Duralumin</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>6</div><div class='k1-body'>
+<div>Bahan komposit manakah yang digunakan untuk menghasilkan magnet sangat kuat dalam mesin MRI dan kereta api Maglev?<span class='en-sub'>Which composite material is used to produce very strong magnets in MRI machines and Maglev trains?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Superkonduktor<span class='en-sub'>Superconductor</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Konkrit diperkukuhkan<span class='en-sub'>Reinforced concrete</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kaca gentian<span class='en-sub'>Fibre glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kaca fotokromik<span class='en-sub'>Photochromic glass</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>7</div><div class='k1-body'>
+<div>Antara yang berikut, yang manakah merupakan sifat asas bagi seramik?<span class='en-sub'>Which of the following are basic properties of ceramics?</span></div>
+<div class="k1-stmts">
+<div>I   Penebat haba dan elektrik yang baik<span class='en-sub' style='margin-left:18px;'>I   Good heat and electrical insulator</span></div>
+<div>II  Keras, kuat dan tahan mampatan tetapi rapuh<span class='en-sub' style='margin-left:18px;'>II  Hard, strong under compression but brittle</span></div>
+<div>III Lengai secara kimia dan tahan kakisan<span class='en-sub' style='margin-left:18px;'>III Chemically inert and corrosion-resistant</span></div>
+<div>IV  Boleh ditempa dan mulur seperti logam<span class='en-sub' style='margin-left:18px;'>IV  Malleable and ductile like metals</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>8</div><div class='k1-body'>
+<div>Aloi manakah yang ringan dan kuat sehingga dipilih untuk membina badan kapal terbang?<span class='en-sub'>Which alloy is light and strong, making it suitable for aircraft bodies?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Piuter<span class='en-sub'>Pewter</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Gangsa<span class='en-sub'>Bronze</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Keluli<span class='en-sub'>Steel</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Duralumin</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>9</div><div class='k1-body'>
+<div>Rajah 9 menunjukkan susunan atom dalam logam kuprum dan aloi gangsa. Mengapakah gangsa lebih keras daripada kuprum tulen?<span class='en-sub'>Diagram 9 shows atomic arrangement in pure copper and bronze. Why is bronze harder than pure copper?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b8_alloy_atoms.png" alt="t4_b8_alloy_atoms"/><div class="diagram-cap">Rajah 9: Susunan atom logam tulen kuprum dan aloi gangsa<br/><em>Diagram 9: Atomic arrangement of pure copper and bronze</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Atom stanum yang berlainan saiz mengganggu susunan teratur atom kuprum dan menghalang lapisan atom daripada mudah menggelongsor<span class='en-sub'>Different-sized tin atoms disrupt the orderly arrangement of copper atoms and prevent layers from sliding easily</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atom stanum membentuk ikatan kovalen dengan atom kuprum<span class='en-sub'>Tin atoms form covalent bonds with copper atoms</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gangsa tidak mempunyai elektron valens yang bebas bergerak<span class='en-sub'>Bronze has no delocalised valence electrons</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Saiz atom stanum dan kuprum adalah sama tepat<span class='en-sub'>Tin and copper atoms are identical in size</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>10</div><div class='k1-body'>
+<div>Bagaimanakah kanta cermin mata kaca fotokromik menjadi gelap apabila seseorang berjalan di bawah cahaya matahari terik?<span class='en-sub'>How do photochromic glass lenses darken when a person walks in bright sunlight?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kaca melebur sedikit dan membentuk lapisan legap<span class='en-sub'>The glass melts slightly to form an opaque layer</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Hablur AgCl terurai oleh sinaran UV menghasilkan atom argentum (Ag) yang menghalang laluan cahaya<span class='en-sub'>AgCl crystals decompose under UV light to form silver atoms (Ag) that block light</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Molekul air daripada udara meresap masuk ke dalam kaca<span class='en-sub'>Water molecules from air diffuse into the glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Plumbum(II) oksida dalam kaca menyerap haba<span class='en-sub'>Lead(II) oxide in the glass absorbs heat</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>11</div><div class='k1-body'>
+<div>Apakah kelebihan kabel gentian optik berbanding dawai kuprum dalam sistem telekomunikasi moden?<span class='en-sub'>What are the advantages of optical fibre cables over copper wires in modern telecommunications?</span></div>
+<div class="k1-stmts">
+<div>I   Menghantar maklumat pada kapasiti tinggi dan kelajuan cahaya<span class='en-sub' style='margin-left:18px;'>I   Transmits data at high capacity and speed of light</span></div>
+<div>II  Tidak dipengaruhi oleh gangguan elektromagnet<span class='en-sub' style='margin-left:18px;'>II  Unaffected by electromagnetic interference</span></div>
+<div>III Lebih ringan dan tahan kakisan<span class='en-sub' style='margin-left:18px;'>III Lighter and corrosion-resistant</span></div>
+<div>IV  Mengkonduksikan arus elektrik dengan rintangan sifar<span class='en-sub' style='margin-left:18px;'>IV  Conducts electric current with zero resistance</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>12</div><div class='k1-body'>
+<div>Konkrit tulen tahan daya mampatan yang tinggi tetapi lemah terhadap daya regangan (mudah retak). Bagaimanakah konkrit diperkukuhkan mengatasi kelemahan ini?<span class='en-sub'>Plain concrete withstands high compression but is weak under tension. How does reinforced concrete overcome this?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Bar keluli yang dimasukkan mempunyai kekuatan regangan tinggi untuk menahan daya tarikan/lenturan<span class='en-sub'>Embedded steel bars provide high tensile strength to withstand pulling/bending forces</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Bar keluli merendahkan ketumpatan jambatan konkrit<span class='en-sub'>Steel bars reduce the density of concrete bridges</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Bar keluli menjadikan konkrit lutsinar terhadap cahaya<span class='en-sub'>Steel bars make concrete transparent</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Bar keluli menghalang simen daripada mengeras<span class='en-sub'>Steel bars prevent cement from hardening</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>13</div><div class='k1-body'>
+<div>Mengapakah kaca plumbum dipilih berbanding kaca soda kapur untuk membuat prisma optik dan gelas hiasan mewah?<span class='en-sub'>Why is lead glass chosen over soda-lime glass for optical prisms and luxury decorative glassware?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kaca plumbum mempunyai takat lebur lebih tinggi daripada kaca silika terlakur<span class='en-sub'>Lead glass has a higher melting point than fused silica</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kaca plumbum paling ringan antara semua jenis kaca<span class='en-sub'>Lead glass is the lightest of all glasses</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kaca plumbum tidak boleh pecah apabila terjatuh<span class='en-sub'>Lead glass is unbreakable when dropped</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kaca plumbum mempunyai indeks biasan tinggi yang menghasilkan kilauan cahaya yang terang<span class='en-sub'>Lead glass has a high refractive index producing bright sparkling dispersion</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>14</div><div class='k1-body'>
+<div>Mengapakah seramik termaju zirkonia (ZrO₂) digunakan secara meluas untuk membuat implan gigi dan sendi tulang tiruan?<span class='en-sub'>Why is zirconia (ZrO₂) advanced ceramic widely used for dental implants and artificial joints?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ia mudah larut dalam air liur dan lembut<span class='en-sub'>It dissolves easily in saliva and is soft</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ia sangat keras, tahan haus, tahan kakisan dan lengai secara biologi terhadap bendalir badan<span class='en-sub'>It is very hard, wear-resistant, corrosion-resistant and biologically inert to body fluids</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ia mengkonduksikan elektrik dengan sangat baik<span class='en-sub'>It conducts electricity very well</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ia mempunyai takat lebur rendah supaya mudah dituang di dalam mulut<span class='en-sub'>It has a low melting point for moulding inside the mouth</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>15</div><div class='k1-body'>
+<div>Antara sifat berikut, yang manakah menerangkan mengapa kaca gentian digunakan untuk membina badan bot laju dan tangki simpanan air?<span class='en-sub'>Which property explains why fibre glass is used to build speedboat hulls and water storage tanks?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Sangat tumpat dan mudah berkarat<span class='en-sub'>Very dense and rusts easily</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Lutsinar dan berubah gelap dalam cahaya UV<span class='en-sub'>Transparent and darkens in UV light</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ringan, kuat, mudah dibentuk, kalis air dan tahan kakisan<span class='en-sub'>Light, strong, easily moulded, waterproof and corrosion-resistant</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Mempunyai rintangan elektrik sifar<span class='en-sub'>Has zero electrical resistance</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>16</div><div class='k1-body'>
+<div>Dalam eksperimen menjatuhkan pemberat 1 kg ke atas bola keluli di atas dua blok logam:<br/>• Blok X: purata diameter lekukan = 2.1 mm<br/>• Blok Y: purata diameter lekukan = 3.4 mm<br/>Kesimpulan manakah yang TEPAT?<span class='en-sub'>A 1 kg weight is dropped onto a steel ball on two blocks: Block X average dent = 2.1 mm; Block Y average dent = 3.4 mm. Which conclusion is ACCURATE?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Blok X lebih keras daripada Blok Y; Blok X ialah aloi (cth. gangsa) dan Blok Y ialah logam tulen (cth. kuprum)<span class='en-sub'>Block X is harder than Y; X is an alloy (e.g. bronze) and Y is a pure metal (e.g. copper)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Blok Y lebih keras daripada Blok X kerana lekukannya lebih besar<span class='en-sub'>Block Y is harder because its dent is larger</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Blok X dan Blok Y mempunyai kekerasan yang sama<span class='en-sub'>Block X and Y have equal hardness</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Blok X ialah logam tulen manakala Blok Y ialah aloi<span class='en-sub'>Block X is pure metal while Y is an alloy</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>17</div><div class='k1-body'>
+<div>Seorang tukang masak memanaskan mangkuk kaca soda kapur secara terus di atas api lalu mangkuk itu retak serta-merta apabila disiram air sejuk. Jenis kaca manakah yang sepatutnya digunakan dan apakah bahan tambah utamanya?<span class='en-sub'>A cook heats a soda-lime glass bowl directly and it cracks when splashed with cold water. Which glass should be used and what is its key additive?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kaca plumbum ; Plumbum(II) oksida (PbO)<span class='en-sub'>Lead glass ; PbO</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kaca borosilikat ; Boron oksida (B₂O₃)<span class='en-sub'>Borosilicate glass ; Boron oxide (B₂O₃)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kaca soda kapur ; Kalsium karbonat (CaCO₃)<span class='en-sub'>Soda-lime glass ; CaCO₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kaca fotokromik ; Argentum klorida (AgCl)<span class='en-sub'>Photochromic glass ; AgCl</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>18</div><div class='k1-body'>
+<div>Paku besi tulen (P), paku keluli (Q) dan paku keluli nirkarat (R) direndam di dalam larutan natrium klorida selama 5 hari. Ramalkan pemerhatian pengaratan dari PALING BANYAK kepada TIADA karat.<span class='en-sub'>Pure iron nail (P), steel nail (Q) and stainless steel nail (R) are immersed in NaCl solution for 5 days. Predict rusting from MOST to NONE.</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>R → Q → P</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Q → P → R</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>P → Q → R</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>P → R → Q</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>19</div><div class='k1-body'>
+<div>Padanan bahan matriks dan bahan pengukuhan manakah yang TEPAT bagi bahan komposit berikut?<span class='en-sub'>Which matrix and strengthening substance pair is ACCURATE for the given composite material?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Konkrit diperkukuhkan — Matriks: Bar keluli | Pengukuhan: Simen<span class='en-sub'>Reinforced concrete — Matrix: Steel | Strengthening: Cement</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kaca gentian — Matriks: Gentian kaca | Pengukuhan: Plastik<span class='en-sub'>Fibre glass — Matrix: Glass fibre | Strengthening: Plastic</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kaca fotokromik — Matriks: Argentum klorida | Pengukuhan: Kaca<span class='en-sub'>Photochromic glass — Matrix: AgCl | Strengthening: Glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kaca gentian — Matriks: Plastik | Pengukuhan: Gentian kaca<span class='en-sub'>Fibre glass — Matrix: Plastic | Strengthening: Glass fibre</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>20</div><div class='k1-body'>
+<div>Sebuah projek membina jambatan gantung merentasi laut memerlukan bahan untuk: (1) Tiang utama menahan beban berat &amp; regangan, (2) Kabel internet berkelajuan tinggi, dan (3) Cermin tingkap bangunan tol yang murah dan mudah dibentuk. Padanan bahan paling tepat ialah...<span class='en-sub'>A sea bridge needs: (1) Main pillars resisting load &amp; tension, (2) High-speed internet cables, (3) Affordable toll-booth window panes. Best material set:</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>(1) Konkrit diperkukuhkan  |  (2) Gentian optik  |  (3) Kaca soda kapur<span class='en-sub'>(1) Reinforced concrete  |  (2) Optical fibre  |  (3) Soda-lime glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>(1) Kaca gentian  |  (2) Superkonduktor  |  (3) Kaca silika terlakur<span class='en-sub'>(1) Fibre glass  |  (2) Superconductor  |  (3) Fused silica</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>(1) Piuter  |  (2) Gentian optik  |  (3) Kaca plumbum<span class='en-sub'>(1) Pewter  |  (2) Optical fibre  |  (3) Lead glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>(1) Konkrit tulen  |  (2) Dawai kuprum  |  (3) Kaca borosilikat<span class='en-sub'>(1) Plain concrete  |  (2) Copper wire  |  (3) Borosilicate glass</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 1 • 4541/1 (SOALAN 21–40) &nbsp;/&nbsp; <em>Paper 1 Set 2 (Q21–Q40)</em></div>
+<div class='k1-q'><div class='k1-no'>21</div><div class='k1-body'>
+<div>Gangsa sering digunakan untuk menempa pingat sukan dan membina tugu peringatan. Apakah unsur-unsur yang membentuk gangsa?<span class='en-sub'>Bronze is often used to mint sports medals and cast monuments. What elements form bronze?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kuprum dan zink<span class='en-sub'>Copper and zinc</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kuprum dan stanum<span class='en-sub'>Copper and tin</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Aluminium dan magnesium<span class='en-sub'>Aluminium and magnesium</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ferum dan kromium<span class='en-sub'>Iron and chromium</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>22</div><div class='k1-body'>
+<div>Piuter terkenal di Malaysia untuk pembuatan piala dan barangan cenderamata yang berkilau. Apakah komposisi unsur bagi piuter?<span class='en-sub'>Pewter is famous in Malaysia for lustrous trophies and souvenirs. What is the elemental composition of pewter?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kuprum, zink dan nikel<span class='en-sub'>Copper, zinc and nickel</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Aluminium, kuprum dan mangan<span class='en-sub'>Aluminium, copper and manganese</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Stanum, antimoni dan kuprum<span class='en-sub'>Tin, antimony and copper</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ferum, karbon dan kromium<span class='en-sub'>Iron, carbon and chromium</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>23</div><div class='k1-body'>
+<div>Apakah unsur-unsur yang dicampurkan dengan ferum dan karbon untuk menghasilkan keluli nirkarat?<span class='en-sub'>Which elements are mixed with iron and carbon to produce stainless steel?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kromium dan nikel<span class='en-sub'>Chromium and nickel</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Stanum dan antimoni<span class='en-sub'>Tin and antimony</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Zink dan magnesium<span class='en-sub'>Zinc and magnesium</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kuprum dan mangan<span class='en-sub'>Copper and manganese</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>24</div><div class='k1-body'>
+<div>Jenis kaca manakah yang diperbuat daripada silika (SiO₂) tulen sahaja dan digunakan untuk membuat kanta teleskop?<span class='en-sub'>Which type of glass is made from pure silica (SiO₂) only and used to make telescope lenses?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kaca soda kapur<span class='en-sub'>Soda-lime glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kaca borosilikat<span class='en-sub'>Borosilicate glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kaca plumbum<span class='en-sub'>Lead crystal glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kaca silika terlakur<span class='en-sub'>Fused silica glass</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>25</div><div class='k1-body'>
+<div>Apakah dua sebatian yang dipanaskan bersama silika (SiO₂) untuk menghasilkan kaca soda kapur?<span class='en-sub'>Which two compounds are heated with silica (SiO₂) to produce soda-lime glass?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Natrium karbonat (Na₂CO₃) dan kalsium karbonat (CaCO₃)<span class='en-sub'>Sodium carbonate (Na₂CO₃) and calcium carbonate (CaCO₃)</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Boron oksida (B₂O₃) dan plumbum(II) oksida (PbO)<span class='en-sub'>Boron oxide (B₂O₃) and lead(II) oxide (PbO)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Argentum klorida (AgCl) dan kuprum(I) klorida (CuCl)<span class='en-sub'>Silver chloride (AgCl) and copper(I) chloride (CuCl)</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Aluminium oksida (Al₂O₃) dan silikon karbida (SiC)<span class='en-sub'>Aluminium oxide (Al₂O₃) and silicon carbide (SiC)</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>26</div><div class='k1-body'>
+<div>Apakah bahan mentah utama yang digunakan untuk menghasilkan seramik tradisional seperti batu bata dan tembikar?<span class='en-sub'>What is the main raw material used to make traditional ceramics such as bricks and pottery?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Pasir kuarza tulen<span class='en-sub'>Pure quartz sand</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Tanah liat (kaolin)<span class='en-sub'>Clay (kaolin)</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Silikon karbida<span class='en-sub'>Silicon carbide</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Zirkonium oksida<span class='en-sub'>Zirconium oxide</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>27</div><div class='k1-body'>
+<div>Antara yang berikut, yang manakah merupakan tujuan pengaloian logam tulen?<span class='en-sub'>Which of the following are the aims of alloying pure metals?</span></div>
+<div class="k1-stmts">
+<div>I   Meningkatkan kekerasan dan kekuatan logam<span class='en-sub' style='margin-left:18px;'>I   Increase the hardness and strength of the metal</span></div>
+<div>II  Mencegah kakisan atau pengaratan<span class='en-sub' style='margin-left:18px;'>II  Prevent corrosion or rusting</span></div>
+<div>III Memperbaiki rupa bentuk supaya lebih berkilat dan menarik<span class='en-sub' style='margin-left:18px;'>III Improve appearance to be shinier and more attractive</span></div>
+<div>IV  Menjadikan logam lebih lembut dan mudah dibengkokkan<span class='en-sub' style='margin-left:18px;'>IV  Make the metal softer and easier to bend</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>28</div><div class='k1-body'>
+<div>Pernyataan manakah yang paling tepat mentakrifkan bahan komposit?<span class='en-sub'>Which statement best defines a composite material?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Campuran dua unsur logam yang membentuk larutan pepejal homogen<span class='en-sub'>A mixture of two metals forming a homogeneous solid solution</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Sebatian bukan organik yang terbentuk apabila tanah liat dibakar<span class='en-sub'>An inorganic compound formed when clay is fired</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Pepejal lutsinar yang diperoleh daripada peleburan pasir silika<span class='en-sub'>A transparent solid obtained from melting silica sand</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Gabungan dua atau lebih bahan bukan homogen yang menghasilkan bahan baharu dengan sifat lebih unggul<span class='en-sub'>A combination of two or more non-homogeneous substances producing a new material with superior properties</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>29</div><div class='k1-body'>
+<div>Mengapakah kuprum tulen lembut, mudah ditempa dan mudah dibengkokkan apabila daya dikenakan?<span class='en-sub'>Why is pure copper soft, malleable and easily bent when a force is applied?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Atom kuprum tidak mempunyai daya tarikan antara satu sama lain<span class='en-sub'>Copper atoms have no attraction between each other</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atom kuprum sama saiz tersusun teratur sehingga lapisan atom mudah menggelongsor di atas satu sama lain<span class='en-sub'>Identical-sized copper atoms are orderly arranged so atomic layers slide easily over one another</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Atom kuprum mempunyai saiz yang berbeza-beza dalam kekisi logam<span class='en-sub'>Copper atoms have varying sizes in the metal lattice</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kuprum tulen terdiri daripada molekul kovalen ringkas<span class='en-sub'>Pure copper consists of simple covalent molecules</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>30</div><div class='k1-body'>
+<div>Apakah fungsi penambahan boron oksida (B₂O₃) dalam pembuatan kaca borosilikat?<span class='en-sub'>What is the function of adding boron oxide (B₂O₃) in making borosilicate glass?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Merendahkan pekali pengembangan haba supaya kaca tahan terhadap kejutan haba<span class='en-sub'>Lowers the thermal expansion coefficient so the glass resists thermal shock</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Meningkatkan indeks biasan supaya kaca berkilau seperti berlian<span class='en-sub'>Increases refractive index so the glass sparkles like diamond</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Menjadikan kaca berubah gelap apabila terkena cahaya matahari<span class='en-sub'>Causes the glass to darken under sunlight</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Merendahkan ketumpatan kaca sehingga boleh terapung di atas air<span class='en-sub'>Reduces glass density so it floats on water</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>31</div><div class='k1-body'>
+<div>Mengapakah seramik termaju alumina (Al₂O₃) digunakan sebagai penebat dalam palam pencucuh (spark plug) enjin kereta?<span class='en-sub'>Why is alumina (Al₂O₃) advanced ceramic used as the insulator in car engine spark plugs?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ia mudah melebur dan mengalirkan arus elektrik yang besar<span class='en-sub'>It melts easily and conducts large electric currents</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ia lembut dan mudah dibentuk pada suhu bilik<span class='en-sub'>It is soft and easily shaped at room temperature</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ia bertindak balas dengan petrol untuk mempercepat pembakaran<span class='en-sub'>It reacts with petrol to speed up combustion</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ia merupakan penebat elektrik yang sangat baik serta tahan suhu dan tekanan amat tinggi<span class='en-sub'>It is an excellent electrical insulator and withstands extremely high temperatures and pressure</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>32</div><div class='k1-body'>
+<div>Antara sifat berikut, yang manakah dikongsi oleh semua jenis kaca?<span class='en-sub'>Which of the following properties are shared by all types of glass?</span></div>
+<div class="k1-stmts">
+<div>I   Lutsinar terhadap cahaya<span class='en-sub' style='margin-left:18px;'>I   Transparent to light</span></div>
+<div>II  Penebat haba dan elektrik yang baik<span class='en-sub' style='margin-left:18px;'>II  Good heat and electrical insulator</span></div>
+<div>III Lengai secara kimia dan kalis air<span class='en-sub' style='margin-left:18px;'>III Chemically inert and waterproof</span></div>
+<div>IV  Mulur dan boleh ditarik menjadi dawai halus<span class='en-sub' style='margin-left:18px;'>IV  Ductile and can be drawn into thin wires</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>33</div><div class='k1-body'>
+<div>Mengapakah teras kaca dalam kabel gentian optik disaluti oleh lapisan kaca penyalut yang mempunyai indeks biasan lebih rendah?<span class='en-sub'>Why is the glass core of an optical fibre coated with a glass cladding of lower refractive index?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Supaya arus elektrik mengalir dengan rintangan sifar<span class='en-sub'>So electric current flows with zero resistance</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Supaya kabel dapat menyerap sinaran ultraungu dan menjadi gelap<span class='en-sub'>So the cable absorbs UV light and darkens</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Supaya isyarat cahaya mengalami pantulan dalam penuh di sepanjang teras tanpa hilang<span class='en-sub'>So light signals undergo total internal reflection along the core without escaping</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Supaya kabel menjadi lebih tumpat dan tahan daya mampatan bangunan<span class='en-sub'>So the cable becomes denser and resists building compression</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>34</div><div class='k1-body'>
+<div>Rajah 34 menunjukkan perbandingan susunan atom logam tulen dan aloinya. Bagaimanakah penambahan sedikit karbon menjadikan keluli jauh lebih keras daripada besi tulen?<span class='en-sub'>Diagram 34 compares atomic arrangement in a pure metal and its alloy. How does adding a small amount of carbon make steel much harder than pure iron?</span></div>
+<div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b8_alloy_atoms.png" alt="t4_b8_alloy_atoms"/><div class="diagram-cap">Rajah 34: Perbandingan susunan atom logam tulen dengan aloi<br/><em>Diagram 34: Comparison of atomic arrangement in pure metal and alloy</em></div></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Atom karbon yang berlainan saiz mengganggu susunan teratur atom besi lalu menghalang lapisan atom daripada mudah menggelongsor<span class='en-sub'>Different-sized carbon atoms disrupt the orderly iron layers and prevent layers from sliding easily</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Atom karbon menyingkirkan semua atom besi daripada permukaan keluli<span class='en-sub'>Carbon atoms remove all iron atoms from the steel surface</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Atom karbon menjadikan lapisan atom besi lebih teratur dan licin<span class='en-sub'>Carbon atoms make the iron atomic layers more orderly and smoother</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Atom karbon melemahkan ikatan logam supaya keluli mudah dibentuk<span class='en-sub'>Carbon atoms weaken metallic bonds so steel is easily shaped</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>35</div><div class='k1-body'>
+<div>Apakah yang berlaku pada kanta kaca fotokromik apabila pemakainya masuk dari kawasan matahari terik ke dalam bangunan yang malap?<span class='en-sub'>What happens in photochromic glass lenses when the wearer walks from bright sunlight into a dimly lit building?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Lebih banyak hablur AgCl terurai menghasilkan atom perak tambahan<span class='en-sub'>More AgCl crystals decompose to form extra silver atoms</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Gas klorin terbebas ke udara menyebabkan kanta kekal gelap<span class='en-sub'>Chlorine gas escapes into the air leaving the lens permanently dark</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Silika dalam kaca bertindak balas dengan oksigen menjadi legap<span class='en-sub'>Silica in the glass reacts with oxygen to become opaque</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Atom perak (Ag) dan klorin (Cl₂) bergabung semula membentuk AgCl yang lutsinar<span class='en-sub'>Silver atoms (Ag) and chlorine (Cl₂) recombine to form transparent AgCl</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>36</div><div class='k1-body'>
+<div>Tiga blok logam P, Q dan R diuji menggunakan eksperimen jatuhan pemberat 1 kg ke atas bola keluli:<br/>• Blok P: purata diameter lekukan = 2.8 mm<br/>• Blok Q: purata diameter lekukan = 1.9 mm<br/>• Blok R: purata diameter lekukan = 3.5 mm<br/>Susunkan blok tersebut mengikut urutan kekerasan menaik (PALING LEMBUT kepada PALING KERAS).<span class='en-sub'>Three metal blocks P, Q and R are tested by dropping a 1 kg weight onto a steel ball: P = 2.8 mm, Q = 1.9 mm, R = 3.5 mm. Arrange in order of INCREASING hardness (SOFTEST to HARDEST).</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Q → P → R</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>P → Q → R</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>R → P → Q</span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>R → Q → P</span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>37</div><div class='k1-body'>
+<div>Cakera brek kereta lumba Formula 1 mengalami geseran amat tinggi dan suhu melebihi 1000 °C semasa membrek mengejut. Bahan manakah yang paling sesuai dan apakah sebabnya?<span class='en-sub'>Formula 1 racing brake discs experience extreme friction and temperatures above 1000 °C. Which material is most suitable and why?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Piuter — kerana mempunyai takat lebur rendah dan berkilau<span class='en-sub'>Pewter — because it has a low melting point and lustre</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Silikon karbida (SiC) — seramik termaju yang amat keras, tahan haus dan tahan suhu melampau<span class='en-sub'>Silicon carbide (SiC) — an advanced ceramic that is extremely hard, wear-resistant and heat-resistant</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kaca soda kapur — kerana murah dan lutsinar<span class='en-sub'>Soda-lime glass — because it is cheap and transparent</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kuprum tulen — kerana lembut dan mudah ditempa<span class='en-sub'>Pure copper — because it is soft and malleable</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>38</div><div class='k1-body'>
+<div>Antara padanan bahan komposit dan kegunaan berikut, yang manakah TEPAT?<span class='en-sub'>Which of the following pairs of composite material and use are ACCURATE?</span></div>
+<div class="k1-stmts">
+<div>I   Konkrit diperkukuhkan — empangan dan jambatan lebuh raya<span class='en-sub' style='margin-left:18px;'>I   Reinforced concrete — dams and highway bridges</span></div>
+<div>II  Kaca gentian — topi keledar keselamatan dan raket sukan<span class='en-sub' style='margin-left:18px;'>II  Fibre glass — safety helmets and sports rackets</span></div>
+<div>III Superkonduktor — magnet berkuasa tinggi dalam kereta api Maglev<span class='en-sub' style='margin-left:18px;'>III Superconductor — high-power magnets in Maglev trains</span></div>
+<div>IV  Kaca fotokromik — kabel gentian penghantaran data internet<span class='en-sub' style='margin-left:18px;'>IV  Photochromic glass — fibre cables for internet data</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I dan IV sahaja<span class='en-sub'>I and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan IV sahaja<span class='en-sub'>I, II and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>39</div><div class='k1-body'>
+<div>Dua sampel kaca menunjukkan ciri berikut:<br/>• Kaca M: Tiada bahan tambah lain, takat lebur sangat tinggi (~1700 °C), sukar dibentuk.<br/>• Kaca N: Mengandungi PbO, berketumpatan tinggi dan membias cahaya dengan sangat kuat.<br/>Apakah Kaca M dan Kaca N?<span class='en-sub'>Two glass samples show: Glass M has no additives, very high MP (~1700 °C), hard to mould; Glass N contains PbO, high density and strong light refraction. Identify M and N.</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>M: Kaca soda kapur  |  N: Kaca borosilikat<span class='en-sub'>M: Soda-lime glass  |  N: Borosilicate glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>M: Kaca borosilikat  |  N: Kaca soda kapur<span class='en-sub'>M: Borosilicate glass  |  N: Soda-lime glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>M: Kaca plumbum  |  N: Kaca silika terlakur<span class='en-sub'>M: Lead glass  |  N: Fused silica glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>M: Kaca silika terlakur  |  N: Kaca plumbum<span class='en-sub'>M: Fused silica glass  |  N: Lead crystal glass</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>40</div><div class='k1-body'>
+<div>Reka bentuk kereta api laju generasi baharu memerlukan: (1) Badan gerabak ringan dan kuat untuk kelajuan tinggi, (2) Sistem pengapungan magnetik tanpa kehilangan tenaga haba, dan (3) Tingkap penumpang yang gelap automatik di bawah cahaya matahari terik. Padanan bahan paling tepat ialah...<span class='en-sub'>A next-generation high-speed train needs: (1) Light and strong coach bodies, (2) Magnetic levitation with zero heat loss, (3) Windows that automatically darken in bright sunlight. Best material set:</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>(1) Keluli karbon  |  (2) Gentian optik  |  (3) Kaca plumbum<span class='en-sub'>(1) Carbon steel  |  (2) Optical fibre  |  (3) Lead glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>(1) Gangsa  |  (2) Konkrit diperkukuhkan  |  (3) Kaca soda kapur<span class='en-sub'>(1) Bronze  |  (2) Reinforced concrete  |  (3) Soda-lime glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>(1) Duralumin  |  (2) Superkonduktor  |  (3) Kaca fotokromik<span class='en-sub'>(1) Duralumin  |  (2) Superconductor  |  (3) Photochromic glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>(1) Piuter  |  (2) Kaca gentian  |  (3) Kaca borosilikat<span class='en-sub'>(1) Pewter  |  (2) Fibre glass  |  (3) Borosilicate glass</span></span></div>
+</div></div></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 1 • 4541/1 (SOALAN 41–60) &nbsp;/&nbsp; <em>Paper 1 Set 3 (Q41–Q60)</em></div>
+<div class='k1-q'><div class='k1-no'>41</div><div class='k1-body'>
+<div>Apakah unsur logam utama yang membentuk kedua-dua keluli dan keluli nirkarat?<span class='en-sub'>What is the main metal element that makes up both steel and stainless steel?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kuprum<span class='en-sub'>Copper</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Aluminium</span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ferum (besi)<span class='en-sub'>Iron</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Stanum (timah)<span class='en-sub'>Tin</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>42</div><div class='k1-body'>
+<div>Antara aloi berikut, yang manakah mempunyai aluminium sebagai unsur utamanya?<span class='en-sub'>Which of the following alloys has aluminium as its main element?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Duralumin</span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Loyang<span class='en-sub'>Brass</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Gangsa<span class='en-sub'>Bronze</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Piuter<span class='en-sub'>Pewter</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>43</div><div class='k1-body'>
+<div>Sebatian manakah yang ditambahkan kepada silika untuk menghasilkan kaca kristal yang berkilau dan berindeks biasan tinggi?<span class='en-sub'>Which compound is added to silica to produce sparkling crystal glass with a high refractive index?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Boron oksida, B₂O₃<span class='en-sub'>Boron oxide, B₂O₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Kalsium karbonat, CaCO₃<span class='en-sub'>Calcium carbonate, CaCO₃</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Argentum klorida, AgCl<span class='en-sub'>Silver chloride, AgCl</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Plumbum(II) oksida, PbO<span class='en-sub'>Lead(II) oxide, PbO</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>44</div><div class='k1-body'>
+<div>Apakah yang dimaksudkan dengan seramik?<span class='en-sub'>What is meant by a ceramic?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Campuran dua logam yang dilebur bersama<span class='en-sub'>A mixture of two metals melted together</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Pepejal bukan logam dan bukan organik yang terbentuk daripada gabungan unsur logam dan bukan logam<span class='en-sub'>A non-metallic inorganic solid formed from a combination of metallic and non-metallic elements</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Polimer organik sintetik yang mudah lentur<span class='en-sub'>A flexible synthetic organic polymer</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Cecair silikat yang disejukkan secara cepat membentuk kaca<span class='en-sub'>A silicate liquid rapidly cooled to form glass</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>45</div><div class='k1-body'>
+<div>Antara pasangan produk berikut, yang manakah kedua-duanya diperbuat daripada seramik tradisional?<span class='en-sub'>Which pair of products are both made from traditional ceramics?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Cakera pemotong dan implan gigi<span class='en-sub'>Cutting discs and dental implants</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Palam pencucuh dan cakera brek F1<span class='en-sub'>Spark plugs and F1 brake discs</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Batu bata dan pasu tembikar<span class='en-sub'>Bricks and clay pottery</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Kanta teleskop dan prisma optik<span class='en-sub'>Telescope lenses and optical prisms</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>46</div><div class='k1-body'>
+<div>Superkonduktor seramik YBCO terdiri daripada gabungan itrium(III) oksida, barium karbonat dan kuprum(II) oksida. Apakah empat unsur yang terdapat dalam YBCO?<span class='en-sub'>YBCO superconducting ceramic is formed from yttrium(III) oxide, barium carbonate and copper(II) oxide. What four elements are in YBCO?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Itrium, barium, kuprum dan oksigen<span class='en-sub'>Yttrium, barium, copper and oxygen</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Itrium, boron, karbon dan oksigen<span class='en-sub'>Yttrium, boron, carbon and oxygen</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Silikon, karbon, oksigen dan aluminium<span class='en-sub'>Silicon, carbon, oxygen and aluminium</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ferum, kromium, nikel dan karbon<span class='en-sub'>Iron, chromium, nickel and carbon</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>47</div><div class='k1-body'>
+<div>Antara padanan aloi dan kegunaan berikut, yang manakah BETUL?<span class='en-sub'>Which of the following alloy and use pairs are CORRECT?</span></div>
+<div class="k1-stmts">
+<div>I   Loyang — alat muzik dan kunci<span class='en-sub' style='margin-left:18px;'>I   Brass — musical instruments and keys</span></div>
+<div>II  Piuter — piala dan barangan cenderamata<span class='en-sub' style='margin-left:18px;'>II  Pewter — trophies and souvenirs</span></div>
+<div>III Keluli — landasan kereta api dan rangka jambatan<span class='en-sub' style='margin-left:18px;'>III Steel — railway tracks and bridge frames</span></div>
+<div>IV  Gangsa — badan pesawat penumpang komersial<span class='en-sub' style='margin-left:18px;'>IV  Bronze — commercial passenger aircraft bodies</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>II, III dan IV sahaja<span class='en-sub'>II, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>48</div><div class='k1-body'>
+<div>Apakah bahan matriks dan bahan pengukuhan dalam konkrit diperkukuhkan?<span class='en-sub'>What are the matrix and strengthening substances in reinforced concrete?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Matriks: Bar keluli  |  Pengukuhan: Konkrit<span class='en-sub'>Matrix: Steel bars  |  Strengthening: Concrete</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Matriks: Plastik  |  Pengukuhan: Gentian kaca<span class='en-sub'>Matrix: Plastic  |  Strengthening: Glass fibre</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Matriks: Kaca  |  Pengukuhan: Argentum klorida<span class='en-sub'>Matrix: Glass  |  Strengthening: Silver chloride</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Matriks: Konkrit  |  Pengukuhan: Bar keluli / jejaring keluli<span class='en-sub'>Matrix: Concrete  |  Strengthening: Steel bars / steel mesh</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>49</div><div class='k1-body'>
+<div>Mengapakah sinki dapur yang diperbuat daripada keluli nirkarat tidak berkarat walaupun sentiasa basah?<span class='en-sub'>Why does a stainless steel kitchen sink not rust even when constantly wet?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Keluli nirkarat tidak mengandungi sebarang atom ferum<span class='en-sub'>Stainless steel contains no iron atoms at all</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Air tidak dapat membasahi permukaan keluli nirkarat<span class='en-sub'>Water cannot wet the surface of stainless steel</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kromium dalam aloi membentuk lapisan oksida nipis yang menghalang udara dan air daripada menyentuh besi<span class='en-sub'>Chromium in the alloy forms a thin protective oxide layer that prevents air and water from reaching the iron</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Karbon dalam keluli nirkarat menyerap semua oksigen di udara<span class='en-sub'>Carbon in stainless steel absorbs all oxygen in the air</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>50</div><div class='k1-body'>
+<div>Mengapakah kaca silika terlakur jarang digunakan untuk membuat botol minuman harian?<span class='en-sub'>Why is fused silica glass rarely used to manufacture everyday beverage bottles?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ia mudah larut dalam air minuman dan berasid<span class='en-sub'>It dissolves easily in drinking water and acids</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Takat leburnya sangat tinggi (~1700 °C) sehingga memerlukan tenaga tinggi dan mahal untuk dibentuk<span class='en-sub'>Its melting point is very high (~1700 °C), requiring high energy and cost to mould</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ia berwarna gelap dan tidak lutsinar<span class='en-sub'>It is dark-coloured and opaque</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ia sangat lembut dan mudah kemek apabila dipegang<span class='en-sub'>It is very soft and easily dented when held</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>51</div><div class='k1-body'>
+<div>Seramik mempunyai kekerasan dan kekuatan mampatan yang tinggi, namun mudah pecah jika terjatuh ke lantai. Mengapakah seramik bersifat rapuh?<span class='en-sub'>Ceramics have high hardness and compressive strength, yet shatter when dropped. Why are ceramics brittle?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ikatan ionik dan kovalen yang kuat menghalang lapisan zarah daripada menggelongsor lalu menyebabkan rekahan terus terjadi apabila daya dikenakan<span class='en-sub'>Strong ionic and covalent bonds prevent layers of particles from sliding, causing cracks to propagate immediately under force</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Zarah-zarah dalam seramik disatukan oleh daya van der Waals yang amat lemah<span class='en-sub'>Particles in ceramics are held by very weak van der Waals forces</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Seramik mempunyai takat lebur yang rendah di bawah 100 °C<span class='en-sub'>Ceramics have low melting points below 100 °C</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Seramik mengandungi banyak gelembung udara di antara atom logam tulen<span class='en-sub'>Ceramics contain many air bubbles between pure metal atoms</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>52</div><div class='k1-body'>
+<div>Pernyataan manakah yang BENAR mengenai bahan komposit?<span class='en-sub'>Which statements are TRUE about composite materials?</span></div>
+<div class="k1-stmts">
+<div>I   Terbentuk daripada gabungan dua atau lebih bahan bukan homogen<span class='en-sub' style='margin-left:18px;'>I   Formed by combining two or more non-homogeneous substances</span></div>
+<div>II  Terdiri daripada bahan matriks dan bahan pengukuhan<span class='en-sub' style='margin-left:18px;'>II  Consists of a matrix substance and a strengthening substance</span></div>
+<div>III Mempunyai sifat fizikal atau kimia lebih unggul daripada bahan asal<span class='en-sub' style='margin-left:18px;'>III Has superior physical or chemical properties compared to its original components</span></div>
+<div>IV  Sentiasa merupakan campuran dua jenis logam tulen sahaja<span class='en-sub' style='margin-left:18px;'>IV  Always consists of a mixture of two pure metals only</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>53</div><div class='k1-body'>
+<div>Mengapakah plastik diperkukuhkan dengan gentian kaca untuk menghasilkan topi keledar motosikal dan papan luncur?<span class='en-sub'>Why is plastic reinforced with glass fibres to manufacture motorcycle helmets and surfboards?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Untuk menjadikan topi keledar lutsinar dan mengkonduksikan elektrik<span class='en-sub'>To make helmets transparent and electrically conductive</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Untuk menghasilkan bahan yang ringan, mempunyai kekuatan regangan tinggi dan tahan hentaman<span class='en-sub'>To produce a lightweight material with high tensile strength and impact resistance</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Untuk menambahkan jisim topi keledar supaya lebih berat di kepala<span class='en-sub'>To increase the mass of the helmet so it is heavier</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Untuk membolehkan topi keledar berubah warna di bawah cahaya UV<span class='en-sub'>To enable the helmet to change colour under UV light</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>54</div><div class='k1-body'>
+<div>Mengapakah kaca soda kapur TIDAK sesuai digunakan untuk membuat tabung didih bagi pemanasan terus di dalam makmal?<span class='en-sub'>Why is soda-lime glass UNSUITABLE for making boiling tubes for direct heating in the laboratory?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Ia mengandungi plumbum yang bertindak balas dengan oksigen udara<span class='en-sub'>It contains lead that reacts with oxygen in air</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Ia bersifat legap sehingga menyukarkan pemerhatian<span class='en-sub'>It is opaque, making observation difficult</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Ia mempunyai pekali pengembangan haba yang tinggi dan mudah retak akibat kejutan haba<span class='en-sub'>It has a high thermal expansion coefficient and cracks easily under thermal shock</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Ia merupakan konduktor elektrik yang baik<span class='en-sub'>It is a good electrical conductor</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>55</div><div class='k1-body'>
+<div>Apakah kelebihan utama seramik termaju berbanding seramik tradisional dalam aplikasi kejuruteraan moden?<span class='en-sub'>What is the main advantage of advanced ceramics over traditional ceramics in modern engineering?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Lebih keras, tahan haus, tahan suhu amat tinggi dan tahan kejutan terma<span class='en-sub'>Harder, more wear-resistant, withstands far higher temperatures and thermal shock</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Lebih murah dan hanya memerlukan tanah liat semula jadi<span class='en-sub'>Cheaper and only requires natural clay</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Boleh ditempa menjadi kepingan logam nipis pada suhu bilik<span class='en-sub'>Can be hammered into thin sheets at room temperature</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Mempunyai takat lebur rendah supaya mudah dikitar semula<span class='en-sub'>Has a low melting point for easy recycling</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>56</div><div class='k1-body'>
+<div>Seorang murid menjalankan eksperimen membandingkan kekerasan blok loyang dengan blok kuprum tulen menggunakan bola keluli dan pemberat. Antara yang berikut, yang manakah merupakan pemboleh ubah dimalarkan?<span class='en-sub'>A student compares the hardness of a brass block and pure copper block using a steel ball and weight. Which of the following are controlled variables?</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>Jenis blok logam dan purata diameter lekukan<span class='en-sub'>Type of metal block and average dent diameter</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Diameter lekukan dan warna blok logam<span class='en-sub'>Dent diameter and colour of the metal block</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Jenis blok logam dan jisim pemberat<span class='en-sub'>Type of metal block and mass of weight</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Jisim pemberat, ketinggian jatuhan pemberat dan diameter bola keluli<span class='en-sub'>Mass of weight, drop height of weight and diameter of steel ball</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>57</div><div class='k1-body'>
+<div>Tiga jenis paku W, X dan Y direndam dalam tabung uji berisi air suling selama 7 hari:<br/>• Paku W: Permukaan diliputi lapisan karat perang tebal<br/>• Paku X: Terdapat sedikit tompok karat perang<br/>• Paku Y: Kekal berkilat dan tiada karat langsung<br/>Apakah identiti paling mungkin bagi W, X dan Y?<span class='en-sub'>Three nails W, X and Y are immersed in distilled water for 7 days: W has thick brown rust; X has slight brown rust; Y remains shiny with no rust. Identify W, X and Y.</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>W: Besi tulen  |  X: Keluli karbon  |  Y: Keluli nirkarat<span class='en-sub'>W: Pure iron  |  X: Carbon steel  |  Y: Stainless steel</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>W: Keluli nirkarat  |  X: Besi tulen  |  Y: Keluli karbon<span class='en-sub'>W: Stainless steel  |  X: Pure iron  |  Y: Carbon steel</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>W: Keluli karbon  |  X: Keluli nirkarat  |  Y: Besi tulen<span class='en-sub'>W: Carbon steel  |  X: Stainless steel  |  Y: Pure iron</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>W: Besi tulen  |  X: Keluli nirkarat  |  Y: Keluli karbon<span class='en-sub'>W: Pure iron  |  X: Stainless steel  |  Y: Carbon steel</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>58</div><div class='k1-body'>
+<div>Antara padanan bahan seramik termaju dan kegunaannya berikut, yang manakah BENAR?<span class='en-sub'>Which pairs of advanced ceramic materials and uses are TRUE?</span></div>
+<div class="k1-stmts">
+<div>I   Zirkonia (ZrO₂) — implan gigi dan sendi tulang tiruan<span class='en-sub' style='margin-left:18px;'>I   Zirconia (ZrO₂) — dental implants and artificial bone joints</span></div>
+<div>II  Alumina (Al₂O₃) — penebat palam pencucuh dan lapisan relau<span class='en-sub' style='margin-left:18px;'>II  Alumina (Al₂O₃) — spark plug insulators and furnace linings</span></div>
+<div>III Silikon karbida (SiC) — cakera pemotong dan cakera brek<span class='en-sub' style='margin-left:18px;'>III Silicon carbide (SiC) — cutting discs and brake discs</span></div>
+<div>IV  Kaolin — gentian optik penghantaran data internet<span class='en-sub' style='margin-left:18px;'>IV  Kaolin — optical fibre for internet data transmission</span></div>
+</div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>I dan II sahaja<span class='en-sub'>I and II only</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>II dan IV sahaja<span class='en-sub'>II and IV only</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>I, II dan III sahaja<span class='en-sub'>I, II and III only</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>I, III dan IV sahaja<span class='en-sub'>I, III and IV only</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>59</div><div class='k1-body'>
+<div>Seorang doktor pakar menggunakan endoskop untuk melihat organ dalaman pesakit tanpa pembedahan besar. Bahan komposit manakah yang digunakan di dalam tiub fleksibel endoskop untuk menghantar cahaya dan imej?<span class='en-sub'>A specialist doctor uses an endoscope to view internal organs without major surgery. Which composite material inside the flexible tube transmits light and images?</span></div>
+<div class="k1-opts grid2">
+<div class='k1-opt'><span class='ltr'>A</span><span>Kaca gentian<span class='en-sub'>Fibre glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>Gentian optik<span class='en-sub'>Optical fibre</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>Kaca fotokromik<span class='en-sub'>Photochromic glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>Superkonduktor<span class='en-sub'>Superconductor</span></span></div>
+</div></div></div>
+<div class='k1-q'><div class='k1-no'>60</div><div class='k1-body'>
+<div>Sebuah hospital pakar baharu menempah bahan bagi tiga kegunaan kritikal: (1) Pisau dan forsep pembedahan yang tahan kakisan serta mudah disteril, (2) Gegelung magnet kuat dalam mesin MRI, dan (3) Implan sendi pinggul yang keras dan lengai terhadap bendalir badan. Padanan paling tepat ialah...<span class='en-sub'>A new specialist hospital requires materials for: (1) Corrosion-resistant surgical forceps, (2) Strong magnet coils in an MRI scanner, (3) Hard, biologically inert hip joint implants. Best material set:</span></div>
+<div class="k1-opts">
+<div class='k1-opt'><span class='ltr'>A</span><span>(1) Keluli karbon  |  (2) Gentian optik  |  (3) Kaca plumbum<span class='en-sub'>(1) Carbon steel  |  (2) Optical fibre  |  (3) Lead glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>B</span><span>(1) Gangsa  |  (2) Kaca gentian  |  (3) Kaolin<span class='en-sub'>(1) Bronze  |  (2) Fibre glass  |  (3) Kaolin</span></span></div>
+<div class='k1-opt'><span class='ltr'>C</span><span>(1) Duralumin  |  (2) Superkonduktor  |  (3) Kaca soda kapur<span class='en-sub'>(1) Duralumin  |  (2) Superconductor  |  (3) Soda-lime glass</span></span></div>
+<div class='k1-opt'><span class='ltr'>D</span><span>(1) Keluli nirkarat  |  (2) Superkonduktor  |  (3) Seramik termaju zirkonia<span class='en-sub'>(1) Stainless steel  |  (2) Superconductor  |  (3) Zirconia advanced ceramic</span></span></div>
+</div></div></div>
+
+    <div class="page-break"></div>
+    <div class="spm-sec-hdr"><span class="bm">BORANG JAWAPAN OBJEKTIF (OMR) — KERTAS 1 (4541/1)</span><span class="en">OBJECTIVE ANSWER SHEET (OMR) — PAPER 1 (60 ITEMS)</span></div>
+    <div class="spm-sec-inst"><span class="bm">Hitamkan satu ruang jawapan sahaja bagi setiap soalan menggunakan pensel 2B.</span><span class="en">Blacken only one answer space for each question using a 2B pencil.</span></div>
+    <table class="omr"><thead><tr><th style='width:6%;'>No.</th><th>Set 1 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 2 — Jawapan / <em>Answer</em></th><th style='width:6%;'>No.</th><th>Set 3 — Jawapan / <em>Answer</em></th></tr></thead><tbody><tr><td><strong>1</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>21</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>41</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>2</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>22</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>42</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>3</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>23</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>43</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>4</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>24</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>44</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>5</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>25</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>45</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>6</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>26</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>46</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>7</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>27</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>47</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>8</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>28</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>48</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>9</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>29</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>49</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>10</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>30</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>50</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>11</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>31</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>51</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>12</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>32</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>52</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>13</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>33</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>53</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>14</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>34</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>54</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>15</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>35</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>55</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>16</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>36</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>56</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>17</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>37</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>57</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>18</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>38</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>58</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>19</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>39</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>59</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr><tr><td><strong>20</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>40</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td><td><strong>60</strong></td><td><span class='omr-b'>A</span><span class='omr-b'>B</span><span class='omr-b'>C</span><span class='omr-b'>D</span></td></tr></tbody></table>
+    
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN A &nbsp; [90 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION A (STRUCTURED QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab semua soalan dalam bahagian ini pada ruang yang disediakan.</span>
+      <span class="en">Answer all questions in this section in the spaces provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 1–4 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 1</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>1</strong> &nbsp; Rajah 1 menunjukkan susunan atom dalam logam tulen kuprum dan aloi gangsa (90% kuprum, 10% stanum).<span class='en-sub' style='margin-left:18px;'>Diagram 1 shows the atomic arrangement in pure copper and bronze alloy (90% copper, 10% tin).</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b8_alloy_atoms.png" alt="t4_b8_alloy_atoms"/><div class="diagram-cap">Rajah 1: Susunan atom kuprum tulen dan aloi gangsa<br/><em>Diagram 1: Atomic arrangement of pure copper and bronze</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud aloi.<span class='en-sub'>State the meaning of an alloy.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan dua tujuan utama pengaloian logam tulen.<span class='en-sub'>State two main aims of alloying pure metals.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Rajah 1, terangkan mengapa gangsa lebih keras daripada kuprum tulen.<span class='en-sub'>Based on Diagram 1, explain why bronze is harder than pure copper.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>1(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>1(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>2</strong> &nbsp; Kaca dan seramik merupakan dua kategori bahan buatan bukan logam yang luas digunakan dalam peralatan makmal, pembinaan dan teknologi tinggi.<span class='en-sub' style='margin-left:18px;'>Glass and ceramics are two non-metallic manufactured materials widely used in laboratories, construction and high-tech fields.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan dua sifat asas yang dikongsi oleh kaca dan seramik.<span class='en-sub'>State two basic properties shared by both glass and ceramics.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Bezakan kaca silika terlakur dengan kaca borosilikat dari segi komposisi kimianya.<span class='en-sub'>Differentiate fused silica glass and borosilicate glass by chemical composition.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berikan satu contoh seramik tradisional dan satu contoh seramik termaju berserta satu kegunaan bagi setiap satunya.<span class='en-sub'>Give one example each of traditional and advanced ceramic with one use each.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa seramik termaju sesuai digunakan untuk membuat pelapik enjin jet dan perisai haba kapal angkasa.<span class='en-sub'>Explain why advanced ceramics are suitable for jet engine linings and spacecraft heat shields.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>2(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>2(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>3</strong> &nbsp; Jadual 3 menyenaraikan tiga bahan komposit penting: Kaca gentian, Gentian optik dan Kaca fotokromik.<span class='en-sub' style='margin-left:18px;'>Table 3 lists three important composite materials: Fibre glass, Optical fibre and Photochromic glass.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud bahan komposit.<span class='en-sub'>State the meaning of a composite material.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan bahan pengukuhan yang ditambahkan ke dalam kaca untuk menghasilkan kaca fotokromik.<span class='en-sub'>State the strengthening substance added to glass to form photochromic glass.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan bagaimana <strong>gentian optik</strong> dan <strong>kaca gentian</strong> dibina daripada komponen asalnya serta kelebihan sifat yang diperoleh (2m setiap satu).<span class='en-sub'>Explain how <strong>optical fibre</strong> and <strong>fibre glass</strong> are built from their components and their superior properties (2m each).</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[4 markah / <em>4 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Huraikan bagaimana tindak balas boleh balik dalam kaca fotokromik melindungi mata pemandu ketika memandu dari kawasan cerah masuk ke dalam terowong gelap.<span class='en-sub'>Describe how the reversible reaction in photochromic glass protects a driver moving from bright sunlight into a dark tunnel.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>3(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>3(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>4</strong> &nbsp; Sebuah firma kejuruteraan di Labuan sedang membina sebuah feri penumpang berkelajuan tinggi dan sebuah tugu peringatan pesisir pantai yang terdedah kepada semburan air masin laut.<span class='en-sub' style='margin-left:18px;'>An engineering firm in Labuan is building a high-speed passenger ferry and a coastal monument exposed to salty sea spray.</span></div><div class='k2a-part'><div><strong>(a)</strong> Cadangkan satu aloi yang paling sesuai untuk membina tugu peringatan pesisir pantai.<span class='en-sub'>Suggest one alloy most suitable for building the coastal monument.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Mengapakah besi tulen TIDAK sesuai digunakan bagi tugu peringatan tersebut?<span class='en-sub'>Why is pure iron unsuitable for the coastal monument?</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan tiga ciri yang menjadikan <strong>duralumin</strong> atau <strong>kaca gentian</strong> sesuai untuk badan feri berkelajuan tinggi.<span class='en-sub'>State three properties making <strong>duralumin</strong> or <strong>fibre glass</strong> suitable for a high-speed ferry hull.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Bandingkan kelebihan dan kelemahan menggunakan <strong>kaca gentian</strong> berbanding <strong>keluli</strong> bagi badan bot nelayan kecil.<span class='en-sub'>Compare one advantage and one disadvantage of <strong>fibre glass</strong> vs <strong>steel</strong> for a small fishing boat hull.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Untuk tingkap kokpit feri yang terdedah kepada panas matahari terik dan perubahan suhu mendadak, seorang kontraktor mencadangkan menggunakan <strong>kaca soda kapur</strong> kerana harganya paling murah. Nilaikan cadangan kontraktor ini dan syorkan alternatif yang lebih selamat berserta dua justifikasi.<span class='en-sub'>A contractor suggests cheap <strong>soda-lime glass</strong> for ferry cockpit windows exposed to intense sun and sudden temperature changes. Evaluate this and recommend a safer alternative with two justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>4(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>4(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 5–8 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 2</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>5</strong> &nbsp; Jadual 5 menunjukkan komposisi peratusan unsur bagi dua aloi industri, X dan Y.<span class='en-sub' style='margin-left:18px;'>Table 5 shows the percentage elemental composition of two industrial alloys, X and Y.</span></div><table class="std"><thead><tr><th>Aloi / Alloy</th><th>Komposisi Unsur / Elemental Composition</th></tr></thead><tbody><tr><td>Aloi X</td><td>73% Ferum (Fe), 18% Kromium (Cr), 8% Nikel (Ni), 1% Karbon (C)</td></tr><tr><td>Aloi Y</td><td>93% Aluminium (Al), 3% Kuprum (Cu), 3% Magnesium (Mg), 1% Mangan (Mn)</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Namakan Aloi X dan Aloi Y.<span class='en-sub'>Name Alloy X and Alloy Y.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan mengapa Aloi X tidak berkarat apabila digunakan untuk membuat alat pembedahan dan sinki.<span class='en-sub'>Explain why Alloy X does not rust when used for surgical instruments and sinks.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan satu kegunaan utama Aloi Y dan sebab pemilihannya.<span class='en-sub'>State one main use of Alloy Y and the reason for choosing it.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>5(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>5(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>6</strong> &nbsp; Jadual 6 menunjukkan bahan kimia yang dicampurkan bersama komponen utama untuk menghasilkan empat jenis kaca P, Q, R dan S.<span class='en-sub' style='margin-left:18px;'>Table 6 shows chemicals added to the main component to produce four glass types P, Q, R and S.</span></div><table class="std"><thead><tr><th>Kaca / Glass</th><th>Nama Jenis Kaca / Glass Type</th><th>Bahan Tambah / Additives</th></tr></thead><tbody><tr><td>P</td><td>Kaca silika terlakur / Fused silica</td><td>Tiada (SiO₂ tulen sahaja)</td></tr><tr><td>Q</td><td>Kaca soda kapur / Soda-lime</td><td>Na₂CO₃, CaCO₃</td></tr><tr><td>R</td><td>Kaca borosilikat / Borosilicate</td><td>B₂O₃, Na₂O, Al₂O₃</td></tr><tr><td>S</td><td>Kaca plumbum / Lead crystal</td><td>PbO, Na₂O</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan nama kimia bagi komponen utama (SiO₂) yang terdapat dalam semua jenis kaca.<span class='en-sub'>State the chemical name of the main component (SiO₂) present in all types of glass.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Mengapakah Kaca Q lebih murah dan lebih mudah dibentuk menjadi botol minuman berbanding Kaca P?<span class='en-sub'>Why is Glass Q cheaper and easier to mould into beverage bottles than Glass P?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Nyatakan satu kegunaan bagi setiap Kaca P, R dan S [3m], serta terangkan sifat khas Kaca S yang membolehkannya digunakan bagi tujuan tersebut [1m].<span class='en-sub'>State one use each for Glass P, R and S [3m], and explain the special property of Glass S enabling that use [1m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[4 markah / <em>4 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>6(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>6(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>7</strong> &nbsp; Seramik telah berkembang daripada pembuatan pasu tembikar tradisional kepada seramik termaju berteknologi tinggi dalam bidang automotif dan perubatan.<span class='en-sub' style='margin-left:18px;'>Ceramics have evolved from traditional clay pottery to high-tech advanced ceramics in automotive and medical fields.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan maksud seramik.<span class='en-sub'>State the meaning of a ceramic.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan dua perbezaan antara seramik tradisional dengan seramik termaju.<span class='en-sub'>State two differences between traditional ceramics and advanced ceramics.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Namakan satu contoh seramik termaju yang paling sesuai bagi setiap kegunaan berikut:<br/>(i) Penebat palam pencucuh (spark plug)<br/>(ii) Cakera brek kereta lumba<br/>(iii) Implan gigi dan sendi tulang tiruan<span class='en-sub'>Name one advanced ceramic most suitable for each use:<br/>(i) Spark plug insulator<br/>(ii) Racing car brake discs<br/>(iii) Dental implants and artificial joints</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Walaupun seramik amat keras dan tahan kakisan, bahan ini tidak sesuai dijadikan rangka badan kereta berbanding keluli. Analisis pernyataan ini.<span class='en-sub'>Although ceramics are very hard and corrosion-resistant, they are unsuitable for car body frames compared to steel. Analyse this statement.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>7(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>7(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>8</strong> &nbsp; Jadual 8 menunjukkan keputusan eksperimen menjatuhkan pemberat 1 kg dari ketinggian 50 cm ke atas sebiji bola keluli yang dilekatkan pada Blok Kuprum Tulen dan Blok Loyang.<span class='en-sub' style='margin-left:18px;'>Table 8 shows results of dropping a 1 kg weight from 50 cm height onto a steel ball taped onto a Pure Copper Block and a Brass Block.</span></div><table class="std"><thead><tr><th>Jenis Blok / Block Type</th><th>Ulangan 1 (mm)</th><th>Ulangan 2 (mm)</th><th>Ulangan 3 (mm)</th></tr></thead><tbody><tr><td>Kuprum tulen / Pure copper</td><td>3.2</td><td>3.3</td><td>3.1</td></tr><tr><td>Loyang / Brass</td><td>2.0</td><td>2.1</td><td>1.9</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan komposisi unsur bagi aloi loyang.<span class='en-sub'>State the elemental composition of brass alloy.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Berdasarkan Jadual 8, blok manakah yang lebih keras? Berikan sebab anda.<span class='en-sub'>Based on Table 8, which block is harder? Give your reason.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Hitungkan purata diameter lekukan bagi Blok Kuprum Tulen dan Blok Loyang [2m], serta nyatakan satu pemboleh ubah dimalarkan dalam eksperimen ini [1m].<span class='en-sub'>Calculate the average dent diameter for the Pure Copper Block and Brass Block [2m], and state one controlled variable in this experiment [1m].</span></div><div class='draw-box'>Ruangan Jalan Kira / <em>Calculation Space</em><span class='marks-tag'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Terangkan mengapa blok loyang lebih keras daripada blok kuprum tulen berdasarkan susunan atomnya.<span class='en-sub'>Explain why the brass block is harder than the pure copper block based on atomic arrangement.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Sebuah kilang alat muzik bercadang menggantikan loyang dengan kuprum tulen untuk membuat trompet supaya mudah dibentuk. Nilaikan cadangan tersebut dan berikan dua justifikasi kimia.<span class='en-sub'>A musical instrument factory plans to replace brass with pure copper to make trumpets for easier shaping. Evaluate this proposal and provide two chemical justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>8(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>8(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN A • 4541/2 (SOALAN 9–12 • 30 markah) &nbsp;/&nbsp; <em>Section A Set 3</em></div>
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>9</strong> &nbsp; Rajah 9 menunjukkan perbandingan susunan atom bagi logam tulen stanum (timah) dan aloi piuter yang masyhur dalam industri kraftangan serta pembuatan piala di Malaysia.<span class='en-sub' style='margin-left:18px;'>Diagram 9 compares the atomic arrangement of pure tin and pewter alloy widely used in Malaysian craftware and trophies.</span></div><div class="diagram-box"><img src="file:///C:/Users/user/kimia-spm-web/modul-smkm/assets/t4_b8_alloy_atoms.png" alt="t4_b8_alloy_atoms"/><div class="diagram-cap">Rajah 9: Susunan atom stanum tulen dan aloi piuter<br/><em>Diagram 9: Atomic arrangement of pure tin and pewter alloy</em></div></div><div class='k2a-part'><div><strong>(a)</strong> Namakan dua unsur asing yang dicampurkan bersama stanum (timah) untuk membentuk piuter.<span class='en-sub'>Name the two foreign elements mixed with tin to form pewter.</span></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan dua kelebihan piuter berbanding stanum tulen dalam pembuatan piala dan cenderamata.<span class='en-sub'>State two advantages of pewter over pure tin for making trophies and souvenirs.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Berdasarkan Rajah 9, mengapakah stanum tulen mudah ditempa menjadi kepingan nipis?<span class='en-sub'>Based on Diagram 9, why is pure tin easily hammered into thin sheets?</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>9(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>9(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 5</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>10</strong> &nbsp; Superkonduktor dan gentian optik merupakan dua bahan komposit berteknologi tinggi yang merevolusikan sistem pengangkutan moden, perubatan dan telekomunikasi global.<span class='en-sub' style='margin-left:18px;'>Superconductors and optical fibres are two high-tech composite materials revolutionising modern transport, medicine and global telecommunications.</span></div><div class='k2a-part'><div><strong>(a)</strong> Nyatakan dua komponen asas yang membentuk sesuatu bahan komposit.<span class='en-sub'>State the two basic components that make up a composite material.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Terangkan bagaimana superkonduktor YBCO membolehkan kereta api Maglev bergerak pada kelajuan amat tinggi dengan kecekapan tenaga yang maksimum.<span class='en-sub'>Explain how YBCO superconductors enable Maglev trains to travel at very high speeds with maximum energy efficiency.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Huraikan struktur tiga lapisan dalam <strong>gentian optik</strong> [2m] serta nyatakan dua kegunaan gentian optik dalam bidang komunikasi atau perubatan [2m].<span class='en-sub'>Describe the three-layer structure of <strong>optical fibre</strong> [2m] and state two uses of optical fibre in communications or medicine [2m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[4 markah / <em>4 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>10(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>10(c)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 7</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>11</strong> &nbsp; Jadual 11 membandingkan Kanta K (kaca soda kapur biasa) dengan Kanta L (kaca fotokromik yang mengandungi hablur argentum klorida, AgCl).<span class='en-sub' style='margin-left:18px;'>Table 11 compares Lens K (ordinary soda-lime glass) with Lens L (photochromic glass containing silver chloride, AgCl crystals).</span></div><table class="std"><thead><tr><th>Kanta / Lens</th><th>Bahan / Material</th><th>Keadaan di Bawah Cahaya Matahari / Under Sunlight</th></tr></thead><tbody><tr><td>Kanta K</td><td>Kaca soda kapur</td><td>Kekal lutsinar / Remains clear</td></tr><tr><td>Kanta L</td><td>Kaca fotokromik (Kaca + AgCl)</td><td>Menjadi gelap / Turns dark</td></tr></tbody></table><div class='k2a-part'><div><strong>(a)</strong> Nyatakan bahan matriks dalam Kanta L.<span class='en-sub'>State the matrix substance in Lens L.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Tuliskan persamaan kimia boleh balik bagi perubahan yang berlaku dalam Kanta L apabila terdedah kepada cahaya ultraungu (UV) dan apabila berada di tempat gelap.<span class='en-sub'>Write the reversible chemical equation for the change occurring in Lens L under UV light and in dim light.</span></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Terangkan mengapa Kanta L menjadi gelap di bawah cahaya matahari [2m] dan nyatakan satu kegunaan lain kaca fotokromik selain cermin mata [1m].<span class='en-sub'>Explain why Lens L darkens in sunlight [2m] and state one other use of photochromic glass besides spectacles [1m].</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Seorang jurutera tapak binaan kerap keluar masuk antara kawasan luar bercahaya terik dengan pejabat dalam bangunan. Bandingkan kelebihan Kanta L berbanding Kanta K bagi jurutera tersebut.<span class='en-sub'>A construction engineer frequently moves between bright outdoor sites and indoor offices. Compare the advantages of Lens L over Lens K for this engineer.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>11(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>11(d)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 8</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+
+        <table class="k2a-wrap">
+          <tbody>
+            <tr>
+              <td class="k2a-main"><div><strong style='font-size:11pt;'>12</strong> &nbsp; Sebuah kompleks makmal kimia baharu dan jambatan pejalan kaki sedang dibina di kawasan pesisir pantai yang terdedah kepada udara masin.<span class='en-sub' style='margin-left:18px;'>A new chemistry laboratory complex and pedestrian bridge are being built in a coastal area exposed to salty sea air.</span></div><div class='k2a-part'><div><strong>(a)</strong> Cadangkan bahan komposit yang paling sesuai untuk membina tiang dan rasuk utama jambatan.<span class='en-sub'>Suggest the most suitable composite material for the main bridge pillars and beams.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(b)</strong> Nyatakan satu kelemahan konkrit tulen sekiranya digunakan tanpa tetulang keluli.<span class='en-sub'>State one weakness of plain concrete if used without steel reinforcement.</span></div><div class='ans-line'><span class='ans-marks'>[1 markah / <em>1 mark</em>]</span></div></div><div class='k2a-part'><div><strong>(c)</strong> Cadangkan bahan buatan industri paling sesuai bagi setiap komponen makmal berikut berserta satu sifat utamanya:<br/>(i) Bikar untuk pemanasan terus<br/>(ii) Sinki makmal tahan asid dan air masin<br/>(iii) Jubin lantai tahan hakisan dan mudah dibersihkan<span class='en-sub'>Suggest the most suitable manufactured material for each lab component with one key property:<br/>(i) Beakers for direct heating<br/>(ii) Corrosion-resistant lab sinks<br/>(iii) Durable easy-clean floor tiles</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(d)</strong> Bandingkan bahan matriks dan bahan pengukuhan dalam <strong>konkrit diperkukuhkan</strong> dengan <strong>kaca gentian</strong>.<span class='en-sub'>Compare the matrix and strengthening substances in <strong>reinforced concrete</strong> with <strong>fibre glass</strong>.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[2 markah / <em>2 marks</em>]</span></div></div><div class='k2a-part'><div><strong>(e)</strong> Pihak kontraktor menimbang dua pilihan bahan bagi tangki simpanan air di atas bumbung kompleks makmal pesisir pantai: <strong>keluli karbon</strong> atau <strong>kaca gentian</strong>. Nilaikan kedua-dua bahan dan syorkan pilihan terbaik berserta dua justifikasi.<span class='en-sub'>The contractor considers two materials for rooftop water storage tanks at this coastal lab: <strong>carbon steel</strong> or <strong>fibre glass</strong>. Evaluate both and recommend the best choice with two justifications.</span></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'></div><div class='ans-line'><span class='ans-marks'>[3 markah / <em>3 marks</em>]</span></div></div></td>
+              <td class="k2a-exam"><div class="exam-hdr">Untuk Kegunaan<br/>Pemeriksa<em>For Examiner's<br/>Use</em></div><div class="exam-box"><span>12(a)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(b)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(c)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(d)</span><span class="exam-sq"></span></div><div class="exam-box"><span>12(e)</span><span class="exam-sq"></span></div><div class="exam-total">Jumlah / <em>Total</em><br/><span class="exam-total-box">/ 10</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+        
+<div class="page-break"></div>
+
+    <div class="spm-sec-hdr">
+      <span class="bm">KERTAS 2 (4541/2) — BAHAGIAN B &amp; BAHAGIAN C &nbsp; [120 markah / marks]</span>
+      <span class="en">PAPER 2 (4541/2) — SECTION B &amp; SECTION C (ESSAY QUESTIONS)</span>
+    </div>
+    <div class="spm-sec-inst">
+      <span class="bm">Jawab soalan dalam bahagian ini pada kertas tulis yang disediakan.</span>
+      <span class="en">Answer the questions in this section on the writing paper provided.</span>
+    </div>
+    
+<div class='set-bar'>SET 1 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 1</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>13</strong> &nbsp; Kemajuan industri pembinaan, pengangkutan dan perubatan moden sangat bergantung kepada pembangunan aloi, kaca, seramik dan bahan komposit yang direka khas.<span class='en-sub' style='margin-left:18px;'>Modern construction, transport and medical industries rely heavily on engineered alloys, glass, ceramics and composite materials.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan komposisi bagi <strong>keluli nirkarat</strong> dan <strong>piuter</strong> [PK01: 2m], serta nyatakan satu sifat khas dan satu kegunaan bagi setiap satu [KK01: 2m].<span class='en-sub'>State the compositions of <strong>stainless steel</strong> and <strong>pewter</strong> [2m], plus one special property and use for each [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Bandingkan <strong>kaca soda kapur</strong>, <strong>kaca borosilikat</strong> dan <strong>kaca plumbum</strong> dari segi komposisi bahan tambah, sifat utama dan satu kegunaan bagi setiap satu (6m).<span class='en-sub'>Compare <strong>soda-lime</strong>, <strong>borosilicate</strong> and <strong>lead glass</strong> in terms of additives, key property and one use each (6m).</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Dengan bantuan lakaran susunan atom, banding dan terangkan mengapa <strong>keluli</strong> lebih keras daripada <strong>besi tulen</strong> [5m].<br/>(ii) Bandingkan sifat <strong>konkrit diperkukuhkan</strong> dengan konkrit tulen [3m], serta bezakan <strong>seramik tradisional</strong> dengan <strong>seramik termaju</strong> [2m].<span class='en-sub'>(i) With atomic diagrams, compare and explain why <strong>steel</strong> is harder than <strong>pure iron</strong> [5m].<br/>(ii) Compare <strong>reinforced concrete</strong> vs plain concrete [3m], and <strong>traditional</strong> vs <strong>advanced ceramics</strong> [2m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>14</strong> &nbsp; Seorang murid ingin membuktikan secara eksperimen di dalam makmal bahawa <strong>gangsa (aloi)</strong> lebih keras daripada <strong>kuprum (logam tulen)</strong> dengan menjatuhkan pemberat 1 kg ke atas bola keluli yang dilekatkan pada permukaan blok logam.<span class='en-sub' style='margin-left:18px;'>A student wants to prove experimentally in the lab that <strong>bronze (alloy)</strong> is harder than <strong>copper (pure metal)</strong> by dropping a 1 kg weight onto a steel ball taped on each metal block.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis bagi eksperimen ini [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] dan senarai bahan serta radas yang diperlukan [1m].<span class='en-sub'>State all three variables [3m] and list materials &amp; apparatus [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah [6m] beserta jadual penjadualan data (3 ulangan + purata diameter) [2m].<span class='en-sub'>Describe the step-by-step procedure [6m] with a complete data table (3 trials + average diameter) [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Nyatakan keputusan jangkaan [1m], terangkan mengapa 3 ulangan perlu dilakukan [1m], nyatakan satu langkah berjaga-jaga [1m] dan berikan kesimpulan eksperimen [2m].<span class='en-sub'>State expected result [1m], why 3 trials are done [1m], one precaution [1m] and conclusion [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 2 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 2</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>15</strong> &nbsp; Industri aeroangkasa, automotif dan telekomunikasi moden sangat bergantung kepada kejuruteraan aloi, seramik termaju dan bahan komposit untuk mencapai prestasi serta keselamatan yang unggul.<span class='en-sub' style='margin-left:18px;'>Modern aerospace, automotive and telecommunication industries rely heavily on engineered alloys, advanced ceramics and composite materials for superior performance and safety.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan komposisi unsur bagi <strong>duralumin</strong> dan <strong>loyang</strong> [PK01: 2m], serta nyatakan satu sifat khas dan satu kegunaan bagi setiap satu [KK01: 2m].<span class='en-sub'>State the elemental compositions of <strong>duralumin</strong> and <strong>brass</strong> [2m], plus one special property and one use for each [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Huraikan tiga contoh <strong>seramik termaju</strong> (<strong>alumina</strong>, <strong>silikon karbida</strong> dan <strong>zirkonia</strong>) dari segi sifat khas dan satu aplikasi industri atau perubatan bagi setiap satu.<span class='en-sub'>Describe three examples of <strong>advanced ceramics</strong> (<strong>alumina</strong>, <strong>silicon carbide</strong> and <strong>zirconia</strong>) in terms of key properties and one industrial or medical application each.</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Dengan bantuan lakaran susunan atom berlabel, banding dan terangkan mengapa <strong>gangsa</strong> lebih keras daripada <strong>kuprum tulen</strong> [5m].<br/>(ii) Huraikan struktur serta kelebihan <strong>gentian optik</strong> [3m] dan prinsip kerja serta aplikasi <strong>superkonduktor</strong> [2m] berbanding dawai kuprum konvensional.<span class='en-sub'>(i) With labelled atomic diagrams, compare and explain why <strong>bronze</strong> is harder than <strong>pure copper</strong> [5m].<br/>(ii) Describe the structure and advantages of <strong>optical fibre</strong> [3m], and working principle and uses of <strong>superconductors</strong> [2m] compared to conventional copper wire.</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>16</strong> &nbsp; Pengaratan besi menyebabkan kerosakan struktur jambatan dan kapal laut. Anda diminta mereka bentuk satu eksperimen makmal untuk membandingkan <strong>ketahanan terhadap kakisan (pengaratan)</strong> antara <strong>paku besi tulen (logam tulen)</strong> dengan <strong>paku keluli nirkarat (aloi)</strong> apabila direndam di dalam larutan natrium klorida (air masin).<span class='en-sub' style='margin-left:18px;'>Iron rusting causes severe damage to bridges and ships. Design a laboratory experiment to compare the <strong>corrosion (rusting) resistance</strong> of a <strong>pure iron nail (pure metal)</strong> and a <strong>stainless steel nail (alloy)</strong> immersed in sodium chloride solution (salt water).</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan pernyataan masalah [PK01: 1m] dan hipotesis bagi eksperimen ini [KK01: 2m].<span class='en-sub'>State the problem statement [1m] and hypothesis for this experiment [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Nyatakan ketiga-tiga pemboleh ubah [3m] serta senarai bahan dan radas yang diperlukan [1m].<span class='en-sub'>State all three variables [3m] and list the materials and apparatus needed [1m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> Huraikan prosedur eksperimen langkah demi langkah [6m] berserta jadual penjadualan data pemerhatian bagi kedua-dua tabung uji [2m].<span class='en-sub'>Describe the step-by-step experimental procedure [6m] along with a data observation table for both test tubes [2m].</span><span class='essay-marks'>[8 markah / <em>8 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Nyatakan pemerhatian jangkaan bagi kedua-dua paku [2m], terangkan mengapa paku perlu digosok dengan kertas pasir sebelum eksperimen [1m], serta huraikan mengapa keluli nirkarat tidak berkarat dan nyatakan kesimpulan [2m].<span class='en-sub'>State expected observations for both nails [2m], explain why nails are cleaned with sandpaper first [1m], and explain why stainless steel does not rust along with the conclusion [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="page-break"></div>
+<div class='set-bar'>SET 3 — KERTAS 2 BAHAGIAN B &amp; C • 4541/2 (40 markah) &nbsp;/&nbsp; <em>Sections B &amp; C Set 3</em></div>
+<div class='essay-sec-title'>Bahagian B / <em>Section B</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>17</strong> &nbsp; Pembinaan bandar pintar dan sistem pengangkutan moden memerlukan pemahaman mendalam tentang struktur dan sifat kaca, aloi serta bahan komposit agar setiap bahan dimanfaatkan secara optimum.<span class='en-sub' style='margin-left:18px;'>Smart city construction and modern transport require thorough understanding of the structure and properties of glass, alloys and composite materials for optimal engineering.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan komponen kimia utama semua jenis kaca dan maksud bahan komposit [PK01: 2m], serta nyatakan dua sifat asas yang dikongsi oleh kaca dan seramik [KK01: 2m].<span class='en-sub'>State the main chemical component of all glasses and the meaning of composite material [2m], plus two basic properties shared by glass and ceramics [2m].</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Bandingkan <strong>kaca gentian</strong>, <strong>kaca fotokromik</strong> dan <strong>konkrit diperkukuhkan</strong> dari segi bahan matriks &amp; pengukuhan, sifat unggul dan satu kegunaan bagi setiap satu.<span class='en-sub'>Compare <strong>fibre glass</strong>, <strong>photochromic glass</strong> and <strong>reinforced concrete</strong> in terms of matrix &amp; strengthening components, superior property and one use each.</span><span class='essay-marks'>[6 markah / <em>6 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Bandingkan <strong>kaca silika terlakur</strong>, <strong>kaca borosilikat</strong> dan <strong>kaca plumbum</strong> dari segi komposisi, sifat utama (terma/optik) dan kegunaan khusus [6m].<br/>(ii) Bandingkan komposisi dan sifat <strong>duralumin</strong> dengan <strong>keluli</strong> bagi menerangkan mengapa duralumin dipilih untuk badan kapal terbang manakala keluli dipilih untuk rangka bangunan pencakar langit [4m].<span class='en-sub'>(i) Compare <strong>fused silica</strong>, <strong>borosilicate</strong> and <strong>lead crystal glass</strong> by composition, key thermal/optical property and specific use [6m].<br/>(ii) Compare the composition and properties of <strong>duralumin</strong> and <strong>steel</strong> to explain why duralumin is used for aircraft bodies while steel is used for skyscraper frames [4m].</span><span class='essay-marks'>[10 markah / <em>10 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class='essay-sec-title'>Bahagian C / <em>Section C</em> &nbsp; [20 markah / <em>20 marks</em>]</div>
+<div style='margin-top:6px;'><strong style='font-size:11pt;'>18</strong> &nbsp; Kerajaan merancang membina sebuah <strong>Pusat Penyelidikan Marin &amp; Makmal Kimia Pesisir Pantai</strong> yang merangkumi dermaga kapal, makmal pemanasan suhu tinggi, kabel data bawah laut dan stesen penyelidikan mudah alih. Anda dilantik sebagai perunding kimia bahan bagi projek ini.<span class='en-sub' style='margin-left:18px;'>The government plans to build a <strong>Coastal Marine Research Centre &amp; Chemistry Laboratory</strong> featuring a ship jetty, high-temperature lab, undersea data cables and a portable research station. You are appointed as the materials chemistry consultant.</span></div>
+<div class='essay-part'><strong>(a)</strong> Nyatakan maksud aloi [PK01: 1m] dan berikan dua sebab mengapa aloi serta bahan komposit lebih digemari berbanding bahan tulen dalam pembinaan moden [KK01: 2m].<span class='en-sub'>State the meaning of an alloy [1m] and give two reasons why alloys and composites are preferred over pure substances in modern construction [2m].</span><span class='essay-marks'>[3 markah / <em>3 marks</em>]</span></div>
+<div class='essay-part'><strong>(b)</strong> Cadangkan bahan buatan industri paling sesuai bagi setiap bahagian berikut berserta satu sifat utamanya:<br/>(i) Tiang dermaga di dalam air laut<br/>(ii) Kelalang penyulingan makmal untuk pemanasan terus<br/>(iii) Kabel data berkapasiti tinggi di dasar laut<br/>(iv) Pelapik penebat relau suhu melampau makmal<span class='en-sub'>Suggest the most suitable manufactured material for each part with one key property:<br/>(i) Sea jetty pillars<br/>(ii) Lab distillation flasks for direct heating<br/>(iii) High-capacity undersea data cables<br/>(iv) Insulating lining of extreme-heat lab furnaces</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(c)</strong> (i) Analisis dua kelebihan dan satu kelemahan menggunakan <strong>kaca gentian</strong> berbanding <strong>duralumin</strong> bagi badan bot penyelidikan laju [3m].<br/>(ii) Terangkan mekanisme tindak balas boleh balik <strong>kaca fotokromik</strong> yang dicadangkan bagi tingkap menara pemerhati marin [2m].<span class='en-sub'>(i) Analyse two advantages and one disadvantage of <strong>fibre glass</strong> over <strong>duralumin</strong> for a fast research boat hull [3m].<br/>(ii) Explain the reversible reaction mechanism of <strong>photochromic glass</strong> proposed for the marine observation tower windows [2m].</span><span class='essay-marks'>[5 markah / <em>5 marks</em>]</span></div>
+<div class='essay-part'><strong>(d)</strong> Seorang kontraktor mencadangkan penggunaan <strong>besi tulen</strong> bagi pagar keselamatan dermaga dan <strong>kaca soda kapur</strong> bagi bikar pemanasan makmal demi menjimatkan bajet. Nilaikan kedua-dua cadangan tersebut dan syorkan pengganti yang tepat berserta justifikasi.<span class='en-sub'>A contractor suggests <strong>pure iron</strong> for jetty safety railings and <strong>soda-lime glass</strong> for heated lab beakers to cut costs. Evaluate both proposals and recommend proper replacements with justifications.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class='essay-part'><strong>(e)</strong> Reka bentuk satu spesifikasi bahan bersepadu bagi <strong>4 komponen utama sebuah stesen penyelidikan mudah alih mesra alam</strong>: (1) rangka mudah alih ringan, (2) tingkap kawalan cahaya automatik, (3) peralatan persampelan tahan air masin, dan (4) cakera pemotong sampel batuan karang keras. Nyatakan nama bahan, kategori (aloi/kaca/seramik/komposit) dan justifikasi bagi setiap satu.<span class='en-sub'>Design an integrated material specification for <strong>4 key components of a portable eco-research station</strong>: (1) lightweight portable frame, (2) automatic glare-control windows, (3) saltwater-resistant sampling tools, and (4) hard coral rock sample cutting disc. State material, category and justification for each.</span><span class='essay-marks'>[4 markah / <em>4 marks</em>]</span></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="ans-line"></div>
+<div class="end-paper">KERTAS PEPERIKSAAN TAMAT<em>END OF QUESTION PAPER</em></div>
+</body></html>
