@@ -1,17 +1,37 @@
 /* ==========================================================================
-   Mutiara ChemLab — ChemLab Pocket App Mode (Mobile-First UX Layer <= 768px)
-   Terasing sepenuhnya daripada susun atur Desktop, Laptop & Mod Projektor.
-   Sifar perubahan pada kandungan kurikulum, nota, simulasi 3D & modul 3x.
+   Mutiara ChemLab — Mobile-First Responsive UI/UX Layer (<= 768px & <= 640px)
+   Strictly scoped to smartphones/tablets so desktop (>= 769px) & Mod Projektor
+   remain 100% intact. DLP-first (BM + EN) safe across Light, Dark & Sepia.
    ========================================================================== */
 
-/* Elemen khusus telefon disembunyikan sepenuhnya pada skrin desktop (> 768px) */
+/* Elemen khusus telefon disembunyikan sepenuhnya pada skrin desktop (>= 769px) */
 .mob-only,
 .mob-appbar,
 .mob-context-bar,
 .mob-profile-banner,
 .mob-lab-switcher,
-.mob-sheet-backdrop {
+.mob-sheet-backdrop,
+.mob-settings-btn,
+.mob-3d-corner-bar,
+.mob-3d-live-hud-bar {
   display: none;
+}
+
+.ws-tabs-scroll-shell {
+  position: relative;
+  width: 100%;
+}
+
+/* Akordion prosedur (terbuka secara lalai pada desktop, lipat pada telefon) */
+.mob-proc-acc {
+  margin: 0.45rem 0;
+  border-radius: 10px;
+}
+.mob-proc-acc > summary {
+  display: none;
+}
+.mob-proc-acc-body > p:last-child {
+  margin-bottom: 0;
 }
 
 /* Gaya Mod Fokus (1 Soalan Seskrin) untuk Modul SMK Mutiara — berfungsi di telefon & desktop */
@@ -81,15 +101,19 @@
 }
 
 /* ==========================================================================
-   MOD APLIKASI TELEFON PINTAR (<= 768px)
+   RESPONSIF TELEFON PINTAR & TABLET KECIL (<= 768px)
    ========================================================================== */
 @media (max-width: 768px) {
-  /* 1. KUNCI LEBAR MUTLAK 100vw — SIFAR LIMPAHAN MENDATAR */
+  /* 0. KUNCI LEBAR SKRIN & RUANG DOK BAWAH */
   html,
   body {
     width: 100% !important;
     max-width: 100vw !important;
     overflow-x: clip !important;
+  }
+
+  body {
+    padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
   }
 
   .app-shell,
@@ -103,13 +127,16 @@
   .note-card,
   .amali-card,
   .sim-card,
+  .quiz-card,
   .dskp-bar-wrap,
   .dskp-card,
   .smkm-modul-shell,
   .smkm-panel,
   .smkm-card,
   .smkm-hero,
-  .smkm-table-wrap {
+  .smkm-table-wrap,
+  .chapter-hero,
+  .ws-tabs-scroll-shell {
     min-width: 0 !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
@@ -121,14 +148,21 @@
 
   .workspace {
     width: 100% !important;
-    padding: 0.45rem 0.55rem calc(5.1rem + env(safe-area-inset-bottom, 0px)) !important;
+    padding: 0.65rem 0.65rem 1.25rem !important;
   }
 
   .stack-lg {
-    gap: 0.65rem !important;
+    gap: 0.75rem !important;
   }
 
-  /* 2. BAR ATAS 1 BARIS NIPIS (52px) — GANTIKAN BAR ATAS 2-BARIS DESKTOP */
+  /* Sembunyikan bar legasi Pocket App agar Hero & 6 Tab Bab dipaparkan dengan kemas */
+  #mobileAppBar,
+  #mobileContextBar,
+  #mobileLabSwitcher {
+    display: none !important;
+  }
+
+  /* 1. BAR NAVIGASI ATAS 1-BARIS KEMAS (LOGO/TAJUK • CARI • PROFIL • TETAPAN ⚙️) */
   .topbar {
     position: sticky !important;
     top: 0 !important;
@@ -136,352 +170,492 @@
   }
 
   .topbar-inner {
-    padding: 0 0.45rem !important;
-    min-height: 52px !important;
-    height: 52px !important;
+    height: 56px !important;
+    min-height: 56px !important;
+    padding: 0 0.6rem !important;
+    display: flex !important;
     flex-wrap: nowrap !important;
-    gap: 0 !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 0.35rem !important;
   }
 
-  .topbar-left,
-  .topbar-right {
+  .topbar-left {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.4rem !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  #mobileMenuBtn {
+    display: inline-flex !important;
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+    flex-shrink: 0 !important;
+    border-radius: 10px !important;
+  }
+
+  .brand-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.45rem !important;
+    min-width: 0 !important;
+    padding: 0.15rem 0 !important;
+  }
+
+  .brand-logo {
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 9px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .brand-logo svg {
+    width: 22px !important;
+    height: 22px !important;
+  }
+
+  .brand-meta {
+    min-width: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  #headerSiteTitle {
+    font-size: 0.94rem !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  /* Sembunyikan subtajuk terpotong "Panitia Kimia • SMK Mutiara, Labuan..." */
+  #headerSiteSubtitle,
+  .brand-meta small {
     display: none !important;
   }
 
-  .mob-appbar {
+  /* Sembunyikan kotak carian desktop & lencana Ctrl K */
+  .search-wrap,
+  .search-kbd {
+    display: none !important;
+  }
+
+  .topbar-right {
     display: flex !important;
-    align-items: center;
-    gap: 0.35rem;
-    width: 100%;
-    min-width: 0;
-    height: 52px;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 0.32rem !important;
+    width: auto !important;
+    flex: 0 0 auto !important;
   }
 
-  .mob-ch-trigger {
-    flex: 1 1 auto;
-    min-width: 0;
-    height: 38px;
-    padding: 0 0.55rem 0 0.42rem;
-    border-radius: 12px;
-    border: 1px solid var(--border-strong, var(--border));
-    background: var(--bg-alt, rgba(15, 23, 42, 0.72));
-    color: var(--ink);
-    display: flex;
-    align-items: center;
-    gap: 0.42rem;
-    cursor: pointer;
-    text-align: left;
-    font-family: var(--font-body);
+  #mobileSearchToggle {
+    display: inline-flex !important;
+    order: 1 !important;
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+    border-radius: 10px !important;
+    font-size: 1.05rem !important;
   }
 
-  .mob-ch-badge {
-    flex-shrink: 0;
-    padding: 0.16rem 0.42rem;
-    border-radius: 7px;
-    background: linear-gradient(135deg, #0284c7, #10b981);
-    color: #ffffff;
-    font-size: 0.7rem;
-    font-weight: 800;
-    letter-spacing: 0.02em;
-    font-family: var(--font-mono);
+  /* Bersihkan cmd-cluster: kekalkan hanya Profil Pelajar di bar atas; selebihnya dalam Drawer ⚙️ */
+  .topbar-right .cmd-cluster {
+    order: 2 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    gap: 0 !important;
+    overflow: visible !important;
+    flex: 0 0 auto !important;
   }
 
-  .mob-ch-name {
-    flex: 1 1 auto;
-    min-width: 0;
-    font-size: 0.84rem;
-    font-weight: 700;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+  #langToggleGroup,
+  #projectorModeBtn,
+  #openSpmRefBtn,
+  #themePickerBtn,
+  #fontSizeCycleBtn,
+  #darkModeToggleBtn,
+  #modeSwitchBtn,
+  .cmd-sep {
+    display: none !important;
   }
 
-  .mob-ch-chev {
-    flex-shrink: 0;
-    font-size: 0.78rem;
-    opacity: 0.72;
+  #openStudentProfileBtn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+    padding: 0 !important;
+    border-radius: 10px !important;
+    position: relative !important;
+    font-size: 0.98rem !important;
   }
 
-  .mob-icon-btn {
-    flex-shrink: 0;
-    width: 36px;
-    height: 36px;
-    border-radius: 10px;
-    border: 1px solid var(--border);
-    background: var(--bg-alt, rgba(15, 23, 42, 0.55));
-    color: var(--ink);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 0.95rem;
-    font-weight: 700;
-    cursor: pointer;
-    padding: 0;
+  #openStudentProfileBtn .profile-chip-text,
+  #openStudentProfileBtn .profile-swap-ico {
+    display: none !important;
   }
 
-  .mob-lang-btn {
-    flex-shrink: 0;
-    height: 36px;
-    min-width: 40px;
-    padding: 0 0.48rem;
-    border-radius: 10px;
-    border: 1px solid rgba(2, 132, 199, 0.45);
-    background: rgba(2, 132, 199, 0.14);
-    color: var(--ink);
-    font-size: 0.74rem;
-    font-weight: 800;
-    font-family: var(--font-mono);
-    cursor: pointer;
+  #openStudentProfileBtn.has-profile::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: #10b981;
+    border: 1.5px solid var(--surface);
   }
 
-  html.dark .mob-lang-btn {
-    color: #7dd3fc;
+  .mob-settings-btn {
+    display: inline-flex !important;
+    order: 3 !important;
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+    border-radius: 10px !important;
+    font-size: 1rem !important;
+    flex-shrink: 0 !important;
   }
 
-  /* Bar carian telefon kemas di bawah appbar */
   .mobile-search {
-    padding: 0.45rem 0.55rem 0.55rem !important;
+    padding: 0.5rem 0.65rem 0.6rem !important;
     border-top: 1px solid var(--border);
     background: var(--surface);
   }
 
-  /* 3. SEMBUNYIKAN KROM BERTINDAN (~700px DIJIMATKAN!) — KANDUNGAN NAMPAK TERUS */
-  .workspace-top-hub,
-  .chapter-hero,
-  #chapterWorkspaceView > .ws-tabs {
-    display: none !important;
+  .mobile-search input {
+    font-size: 16px !important;
   }
 
-  /* DSKP Bar disembunyikan secara lalai di telefon — kembang bila murid ketik "DSKP ▾" */
-  #chapterDskpBar {
-    display: none !important;
-  }
-  #chapterDskpBar.mob-dskp-open {
-    display: block !important;
-    margin-bottom: 0.4rem;
-  }
-
-  /* Bar Konteks Mini (38px): [◀]  Tab Aktif • DSKP ▾  [▶] */
-  .mob-context-bar {
-    display: flex !important;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.35rem;
-    padding: 0.28rem 0.35rem;
-    border-radius: 12px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-  }
-
-  .mob-ctx-nav {
-    flex-shrink: 0;
-    width: 34px;
-    height: 32px;
-    border-radius: 8px;
-    border: 1px solid var(--border);
-    background: var(--bg-alt, rgba(148, 163, 184, 0.08));
-    color: var(--ink);
-    font-size: 0.85rem;
-    font-weight: 700;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .mob-ctx-center {
-    flex: 1 1 auto;
-    min-width: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.4rem;
-  }
-
-  .mob-ctx-tab-lbl {
-    font-size: 0.78rem;
-    font-weight: 800;
-    color: var(--ink);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .mob-dskp-pill {
-    flex-shrink: 0;
-    border: 1px solid rgba(56, 189, 248, 0.4);
-    background: rgba(2, 132, 199, 0.12);
-    color: var(--ink);
-    border-radius: 999px;
-    padding: 0.18rem 0.52rem;
-    font-size: 0.72rem;
-    font-weight: 700;
-    cursor: pointer;
-    white-space: nowrap;
-  }
-
-  html.dark .mob-dskp-pill {
-    color: #7dd3fc;
-  }
-
-  .mob-dskp-pill.active {
-    background: #0284c7;
-    color: #ffffff;
-    border-color: #0284c7;
-  }
-
-  /* Sepanduk Peringatan Profil Nipis (Gantikan Popup Penuh pada Lawatan Pertama) */
+  /* Sepanduk Peringatan Profil Nipis (Lawatan Pertama di Telefon) */
   .mob-profile-banner {
     display: flex !important;
     align-items: center;
     justify-content: space-between;
     gap: 0.45rem;
-    padding: 0.4rem 0.55rem;
+    padding: 0.42rem 0.6rem;
     border-radius: 11px;
     background: rgba(16, 185, 129, 0.12);
     border: 1px solid rgba(16, 185, 129, 0.35);
     font-size: 0.77rem;
-    margin-bottom: 0.45rem;
+    margin-bottom: 0.5rem;
   }
-
   .mob-profile-banner.hidden {
     display: none !important;
   }
-
   .mob-pb-text {
     flex: 1 1 auto;
     min-width: 0;
-    line-height: 1.3;
+    line-height: 1.32;
     color: var(--ink);
   }
-
   .mob-pb-actions {
     display: flex;
     align-items: center;
     gap: 0.28rem;
     flex-shrink: 0;
   }
-
   .mob-pb-fill {
     border: none;
     background: #10b981;
     color: #ffffff;
     font-weight: 800;
     font-size: 0.74rem;
-    padding: 0.3rem 0.62rem;
+    padding: 0.32rem 0.65rem;
     border-radius: 8px;
     cursor: pointer;
+    min-height: 34px;
   }
-
   .mob-pb-close {
     border: none;
     background: transparent;
     color: var(--muted);
-    font-size: 0.88rem;
-    width: 26px;
-    height: 26px;
+    font-size: 0.9rem;
+    width: 28px;
+    height: 28px;
     border-radius: 6px;
     cursor: pointer;
   }
 
-  /* Penukar 2-Pil Amali Wajib | Simulasi 3D apabila berada pada Tab Lab */
-  .mob-lab-switcher {
-    display: grid !important;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.35rem;
-    padding: 0.25rem;
-    border-radius: 12px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-  }
-
-  .mob-lab-switcher.hidden {
-    display: none !important;
-  }
-
-  .mob-lab-btn {
-    border: none;
-    background: transparent;
-    color: var(--muted);
-    padding: 0.46rem 0.5rem;
-    border-radius: 9px;
-    font-size: 0.8rem;
-    font-weight: 700;
-    cursor: pointer;
-    min-height: 38px;
-  }
-
-  .mob-lab-btn.active {
-    background: linear-gradient(135deg, #0284c7, #10b981);
-    color: #ffffff;
-  }
-
-  /* 4. DOK NAVIGASI BAWAH 5 TAB — MUAT 100% TANPA POTONG */
+  /* 2. BAR NAVIGASI DOK BAWAH MELEKIT (Nota | Amali | Simulasi | Kuiz | Profil) */
   .mobile-bottom-nav {
     display: grid !important;
-    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
-    width: 100% !important;
-    max-width: 100vw !important;
+    position: fixed !important;
     left: 0 !important;
     right: 0 !important;
     bottom: 0 !important;
-    gap: 0.16rem !important;
-    padding: 0.32rem 0.32rem calc(0.38rem + env(safe-area-inset-bottom, 0px)) !important;
-    box-sizing: border-box !important;
     z-index: 62 !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: 100vw !important;
+    gap: 0.14rem !important;
+    padding: 0.3rem 0.25rem calc(0.35rem + env(safe-area-inset-bottom, 0px)) !important;
+    background: var(--surface) !important;
+    border-top: 1px solid var(--border-strong, var(--border)) !important;
+    box-shadow: 0 -6px 24px rgba(2, 6, 23, 0.18) !important;
+    box-sizing: border-box !important;
+  }
+
+  html.dark .mobile-bottom-nav {
+    background: rgba(11, 18, 37, 0.96) !important;
+    box-shadow: 0 -8px 28px rgba(2, 6, 23, 0.55) !important;
   }
 
   .mbn-btn {
     min-width: 0 !important;
     width: 100% !important;
-    min-height: 46px !important;
-    padding: 0.24rem 0.1rem !important;
-    border-radius: 11px !important;
-    overflow: hidden;
+    min-height: 48px !important;
+    padding: 0.22rem 0.1rem !important;
+    border-radius: 10px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.1rem !important;
+    overflow: hidden !important;
   }
 
   .mbn-ico {
-    font-size: 1.08rem !important;
-    line-height: 1;
+    font-size: 1.04rem !important;
+    line-height: 1 !important;
   }
 
   .mbn-btn small {
     font-size: 0.66rem !important;
-    font-weight: 800;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    max-width: 100%;
-    display: block;
-    text-align: center;
+    font-weight: 800 !important;
+    line-height: 1.08 !important;
+    max-width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
   }
 
+  .mbn-btn small .bi-bm,
   .mbn-btn small .bi-en-sub {
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    max-width: 100% !important;
+    display: block !important;
+  }
+
+  html[data-lang="dlp"] .mbn-btn small .bi-bm {
+    font-size: 0.62rem !important;
+  }
+
+  html[data-lang="dlp"] .mbn-btn small .bi-en-sub {
+    font-size: 0.53rem !important;
+    margin-top: 0.02rem !important;
+    opacity: 0.82 !important;
+  }
+
+  /* Butang ↑ Ke Atas / Top berada jelas di atas dok navigasi bawah */
+  .back-to-top {
+    bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+    right: 12px !important;
+    z-index: 61 !important;
+    padding: 0.45rem 0.78rem !important;
+    font-size: 0.75rem !important;
+    min-height: 38px !important;
+  }
+
+  .toast-container {
+    bottom: calc(80px + env(safe-area-inset-bottom, 0px)) !important;
+    left: 12px !important;
+    right: 12px !important;
+  }
+
+  .footer {
+    padding: 0.85rem 0.75rem 1.25rem !important;
+    font-size: 0.74rem !important;
+  }
+
+  /* 3. HAB ATAS KOMPAK, SEPANDUK HERO & 6 TAB BAB BOLEH LERET */
+  .workspace-top-hub {
+    padding: 0.45rem 0.5rem !important;
+    gap: 0.42rem !important;
+    margin-bottom: 0.55rem !important;
+    border-radius: 14px !important;
+  }
+
+  /* 4 pil modul besar desktop disembunyikan pada telefon (akses pantas melalui ⚙️ Drawer) */
+  .workspace-top-hub .hub-module-pills {
     display: none !important;
   }
 
-  html[data-lang="en"] .mbn-btn small .bi-bm {
+  .workspace-top-hub .hub-row-primary {
+    gap: 0.35rem !important;
+  }
+
+  .workspace-top-hub .hub-form-segment {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .workspace-top-hub .form-btn {
+    min-height: 36px !important;
+    padding: 0.28rem 0.35rem !important;
+    font-size: 0.75rem !important;
+  }
+
+  .chapter-hero {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 0.88rem 0.88rem !important;
+    gap: 0.65rem !important;
+    border-radius: 16px !important;
+  }
+
+  .chapter-hero .badge-row {
+    gap: 0.3rem !important;
+    margin-bottom: 0.25rem !important;
+  }
+
+  .chapter-hero .hero-pill {
+    font-size: 0.68rem !important;
+    padding: 0.16rem 0.5rem !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    line-height: 1.25 !important;
+  }
+
+  .chapter-title {
+    font-size: 1.16rem !important;
+    line-height: 1.26 !important;
+    margin: 0.12rem 0 !important;
+  }
+
+  .chapter-title .bi-en {
+    font-size: 0.82em !important;
+    margin-top: 0.12rem !important;
+  }
+
+  .chapter-desc {
+    font-size: 0.8rem !important;
+    line-height: 1.42 !important;
+    margin: 0.2rem 0 0 !important;
+  }
+
+  .chapter-nav-btns {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 0.38rem !important;
+    width: 100% !important;
+    justify-content: space-between !important;
+  }
+
+  .chapter-nav-btns .btn {
+    flex: 1 1 auto !important;
+    min-height: 38px !important;
+    padding: 0.36rem 0.55rem !important;
+    font-size: 0.74rem !important;
+    justify-content: center !important;
+  }
+
+  .hero-molecule-art {
+    width: 140px !important;
+    height: 100px !important;
+    opacity: 0.35 !important;
+    right: -12px !important;
+  }
+
+  /* 6 Tab Ruang Kerja Bab — Tatal Mendatar + Snap + Topeng Pudar Kanan */
+  .ws-tabs-scroll-shell {
+    position: relative !important;
+    width: 100% !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+  }
+
+  .ws-tabs-scroll-shell::after {
+    content: "";
+    position: absolute;
+    top: 1px;
+    right: 1px;
+    bottom: 1px;
+    width: 34px;
+    border-radius: 0 13px 13px 0;
+    pointer-events: none;
+    z-index: 3;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, var(--surface) 88%);
+    transition: opacity 0.2s ease;
+  }
+
+  html.dark .ws-tabs-scroll-shell::after {
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0) 0%, var(--surface) 88%);
+  }
+
+  .ws-tabs-scroll-shell.is-scrolled-end::after {
+    opacity: 0 !important;
+  }
+
+  #chapterWorkspaceView .ws-tabs {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-snap-type: x proximity !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none !important;
+    gap: 0.35rem !important;
+    padding: 0.32rem 1.85rem 0.32rem 0.32rem !important;
+    border-radius: 14px !important;
+  }
+
+  #chapterWorkspaceView .ws-tabs::-webkit-scrollbar {
     display: none !important;
   }
 
-  html[data-lang="en"] .mbn-btn small .bi-en-sub {
-    display: inline !important;
-    font-style: normal;
+  #chapterWorkspaceView .ws-tab-btn {
+    flex: 0 0 auto !important;
+    scroll-snap-align: start !important;
+    min-height: 44px !important;
+    padding: 0.42rem 0.72rem !important;
+    font-size: 0.78rem !important;
+    white-space: nowrap !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.38rem !important;
   }
 
-  /* 5. BOTTOM SHEETS NATIF (PEMILIH BAB & MENU LAGI/UTILITI) */
+  #chapterWorkspaceView .ws-tab-btn .bi-lbl {
+    align-items: flex-start !important;
+    text-align: left !important;
+    line-height: 1.15 !important;
+  }
+
+  #chapterWorkspaceView .ws-tab-btn .bi-en-sub {
+    font-size: 0.66rem !important;
+  }
+
+  /* 4. DRAWER / BOTTOM SHEET TETAPAN TELEFON (⚙️) & PEMILIH BAB */
   .mob-sheet-backdrop {
     display: flex;
     position: fixed;
     inset: 0;
     z-index: 95;
     background: rgba(2, 6, 23, 0.68);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
     align-items: flex-end;
     justify-content: center;
-    opacity: 1;
-    transition: opacity 0.18s ease;
   }
 
   .mob-sheet-backdrop.hidden {
@@ -491,17 +665,17 @@
   .mob-sheet {
     width: 100%;
     max-width: 100vw;
-    max-height: 82dvh;
+    max-height: 85dvh;
     background: var(--surface);
     color: var(--ink);
     border-top: 1px solid var(--border-strong, var(--border));
     border-radius: 22px 22px 0 0;
-    padding: 0.55rem 0.85rem calc(1rem + env(safe-area-inset-bottom, 0px));
+    padding: 0.55rem 0.88rem calc(1rem + env(safe-area-inset-bottom, 0px));
     display: flex;
     flex-direction: column;
-    gap: 0.65rem;
+    gap: 0.6rem;
     overflow: hidden;
-    box-shadow: 0 -14px 40px rgba(2, 6, 23, 0.45);
+    box-shadow: 0 -14px 40px rgba(2, 6, 23, 0.42);
     animation: mobSheetUp 0.2s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
@@ -511,11 +685,11 @@
   }
 
   .mob-sheet-handle {
-    width: 40px;
+    width: 42px;
     height: 4px;
     border-radius: 999px;
-    background: rgba(148, 163, 184, 0.45);
-    margin: 0 auto 0.15rem;
+    background: rgba(148, 163, 184, 0.48);
+    margin: 0 auto 0.1rem;
     flex-shrink: 0;
   }
 
@@ -528,7 +702,25 @@
   }
 
   .mob-sheet-head strong {
-    font-size: 0.98rem;
+    font-size: 0.96rem;
+    line-height: 1.25;
+  }
+
+  .mob-icon-btn {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg-alt, rgba(148, 163, 184, 0.12));
+    color: var(--ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0;
   }
 
   .mob-sheet-body {
@@ -540,101 +732,59 @@
     padding-bottom: 0.25rem;
   }
 
-  .mob-form-tabs {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.35rem;
-    padding: 0.24rem;
-    border-radius: 12px;
-    background: var(--bg-alt, rgba(148, 163, 184, 0.1));
-    border: 1px solid var(--border);
-    flex-shrink: 0;
-  }
-
-  .mob-form-tab {
-    border: none;
-    background: transparent;
-    color: var(--muted);
-    font-weight: 800;
-    font-size: 0.82rem;
-    padding: 0.48rem 0.5rem;
-    border-radius: 9px;
-    cursor: pointer;
-  }
-
-  .mob-form-tab.active {
-    background: linear-gradient(135deg, #0284c7, #10b981);
-    color: #ffffff;
-  }
-
-  .mob-ch-list {
-    display: flex;
-    flex-direction: column;
-    gap: 0.38rem;
-  }
-
-  .mob-ch-item {
-    width: 100%;
-    text-align: left;
-    display: flex;
-    align-items: center;
-    gap: 0.58rem;
-    padding: 0.62rem 0.7rem;
-    border-radius: 12px;
-    border: 1px solid var(--border);
-    background: var(--bg-alt, rgba(148, 163, 184, 0.06));
-    color: var(--ink);
-    cursor: pointer;
-    min-height: 48px;
-  }
-
-  .mob-ch-item.active {
-    border-color: #0284c7;
-    background: rgba(2, 132, 199, 0.15);
-  }
-
-  .mob-ch-item-code {
-    flex-shrink: 0;
-    padding: 0.2rem 0.45rem;
-    border-radius: 8px;
-    background: rgba(2, 132, 199, 0.18);
-    color: #0284c7;
-    font-family: var(--font-mono);
-    font-weight: 800;
-    font-size: 0.74rem;
-  }
-
-  html.dark .mob-ch-item-code {
-    color: #7dd3fc;
-  }
-
-  .mob-ch-item.active .mob-ch-item-code {
-    background: #0284c7;
-    color: #ffffff;
-  }
-
-  .mob-ch-item-title {
-    flex: 1 1 auto;
-    min-width: 0;
-    font-size: 0.86rem;
-    font-weight: 700;
-    line-height: 1.3;
-  }
-
-  .mob-ch-item-title small {
-    display: block;
-    font-weight: 500;
-    font-size: 0.74rem;
-    color: var(--muted);
-  }
-
   .mob-sheet-section-lbl {
     font-size: 0.72rem;
     font-weight: 800;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
     color: var(--muted);
-    margin-top: 0.2rem;
+    margin-top: 0.25rem;
+  }
+
+  .mob-control-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+    padding: 0.55rem 0.68rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--bg-alt, rgba(148, 163, 184, 0.08));
+  }
+
+  .mob-control-row > span {
+    font-size: 0.82rem;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  .mob-pill-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.28rem;
+  }
+
+  .mob-mini-pill {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    padding: 0.36rem 0.65rem;
+    border-radius: 9px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    cursor: pointer;
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+
+  .mob-mini-pill.active {
+    background: #0284c7;
+    color: #ffffff;
+    border-color: #0284c7;
   }
 
   .mob-tile-grid {
@@ -646,26 +796,28 @@
   .mob-tile-btn {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    padding: 0.65rem 0.68rem;
+    gap: 0.52rem;
+    padding: 0.65rem 0.72rem;
     border-radius: 13px;
     border: 1px solid var(--border);
-    background: var(--bg-alt, rgba(148, 163, 184, 0.07));
+    background: var(--bg-alt, rgba(148, 163, 184, 0.08));
     color: var(--ink);
     font-size: 0.82rem;
     font-weight: 700;
     text-align: left;
     cursor: pointer;
-    min-height: 50px;
+    min-height: 48px;
+    width: 100%;
   }
 
   .mob-tile-btn .mt-ico {
-    font-size: 1.18rem;
+    font-size: 1.15rem;
     flex-shrink: 0;
   }
 
   .mob-tile-btn span {
     line-height: 1.25;
+    min-width: 0;
   }
 
   .mob-tile-btn.accent {
@@ -673,61 +825,107 @@
     background: rgba(16, 185, 129, 0.12);
   }
 
-  .mob-control-row {
+  .mob-spm-ref-cta {
+    padding: 0.72rem 0.82rem;
+  }
+
+  .mob-form-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.35rem;
+    padding: 0.24rem;
+    border-radius: 12px;
+    background: var(--bg-alt);
+    border: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+  .mob-form-tab {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-weight: 800;
+    font-size: 0.82rem;
+    padding: 0.48rem 0.5rem;
+    border-radius: 9px;
+    cursor: pointer;
+    min-height: 40px;
+  }
+  .mob-form-tab.active {
+    background: linear-gradient(135deg, #0284c7, #10b981);
+    color: #ffffff;
+  }
+  .mob-ch-list {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 0.38rem;
+  }
+  .mob-ch-item {
+    width: 100%;
+    text-align: left;
+    display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 0.45rem;
-    padding: 0.5rem 0.65rem;
+    gap: 0.58rem;
+    padding: 0.62rem 0.7rem;
     border-radius: 12px;
     border: 1px solid var(--border);
-    background: var(--bg-alt, rgba(148, 163, 184, 0.06));
-  }
-
-  .mob-control-row > span {
-    font-size: 0.8rem;
-    font-weight: 700;
-  }
-
-  .mob-pill-group {
-    display: inline-flex;
-    gap: 0.25rem;
-  }
-
-  .mob-mini-pill {
-    border: 1px solid var(--border);
-    background: var(--surface);
+    background: var(--bg-alt);
     color: var(--ink);
-    padding: 0.34rem 0.6rem;
-    border-radius: 8px;
-    font-size: 0.76rem;
-    font-weight: 700;
     cursor: pointer;
-    min-height: 34px;
+    min-height: 48px;
   }
-
-  .mob-mini-pill.active {
+  .mob-ch-item.active {
+    border-color: #0284c7;
+    background: rgba(2, 132, 199, 0.15);
+  }
+  .mob-ch-item-code {
+    flex-shrink: 0;
+    padding: 0.2rem 0.45rem;
+    border-radius: 8px;
+    background: rgba(2, 132, 199, 0.18);
+    color: #0284c7;
+    font-family: var(--font-mono);
+    font-weight: 800;
+    font-size: 0.74rem;
+  }
+  html.dark .mob-ch-item-code {
+    color: #7dd3fc;
+  }
+  .mob-ch-item.active .mob-ch-item-code {
     background: #0284c7;
     color: #ffffff;
-    border-color: #0284c7;
+  }
+  .mob-ch-item-title {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 0.86rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .mob-ch-item-title small {
+    display: block;
+    font-weight: 500;
+    font-size: 0.74rem;
+    color: var(--muted);
   }
 
-  /* 6. PERBAIKI MODAL PROFIL & SEMUA MODAL AGAR 100% MUAT SKRIN 360-390px */
+  /* 5. MODAL PROFIL PELAJAR CHEMLAB & SEMUA MODAL MESRA TELEFON */
   .modal-backdrop {
-    padding: 0.45rem !important;
-    align-items: flex-end !important;
+    padding: 12px !important;
+    align-items: center !important;
+    justify-content: center !important;
   }
 
   .modal-card {
-    width: 100% !important;
-    max-width: 100% !important;
-    max-height: 88dvh !important;
-    border-radius: 20px 20px 12px 12px !important;
-    padding: 0.95rem 0.85rem !important;
+    width: calc(100vw - 24px) !important;
+    max-width: calc(100vw - 24px) !important;
+    max-height: 90dvh !important;
+    border-radius: 18px !important;
+    padding: 1rem 0.9rem !important;
     overflow-y: auto !important;
     overflow-x: hidden !important;
-    margin: 0 !important;
+    -webkit-overflow-scrolling: touch !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
   }
 
   .modal-card .modal-head {
@@ -740,33 +938,133 @@
     flex: 1 1 auto !important;
   }
 
+  /* Elakkan iOS Safari auto-zoom pada medan input & select */
+  .modal-card input,
+  .modal-card select,
+  .modal-card textarea,
+  #studentProfileModal input,
+  #studentProfileModal select,
+  .input-field,
+  .select-field {
+    font-size: 16px !important;
+    min-height: 44px;
+    box-sizing: border-box;
+  }
+
+  /* Susun Kod Sekolah & butang isi pantas secara menegak pada telefon */
+  .school-code-input-row {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.45rem !important;
+  }
+
+  .school-code-input-row .input-field {
+    width: 100% !important;
+  }
+
+  .school-code-input-row .quick-school-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    justify-content: center !important;
+    white-space: normal !important;
+    text-align: center !important;
+    font-size: 0.82rem !important;
+  }
+
+  /* Butang Simpan & Mula Belajar + Segerak PBD: lebar 100%, sama tinggi (>=46px) */
+  #studentProfileModal .profile-primary-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+    width: 100% !important;
+  }
+
+  #studentProfileModal .profile-primary-actions > .btn {
+    width: 100% !important;
+    flex: none !important;
+    min-height: 46px !important;
+    padding: 0.62rem 0.85rem !important;
+    font-size: 0.88rem !important;
+    line-height: 1.28 !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+    white-space: normal !important;
+  }
+
+  #studentProfileModal .teacher-onboard-box .btn-row {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.45rem !important;
+  }
+
+  #studentProfileModal .teacher-onboard-box .btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    justify-content: center !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+
   .modal-card .btn-row {
     flex-wrap: wrap !important;
     gap: 0.45rem !important;
   }
 
   .modal-card .btn-row > .btn {
-    flex: 1 1 140px !important;
     min-width: 0 !important;
     white-space: normal !important;
     text-align: center !important;
     justify-content: center !important;
   }
 
-  /* 7. ERGONOMIK BACAAN NOTA, KUIZ & MODUL 3X PADA TELEFON */
+  /* 6. KAD NOTA, KAD SUBTOPIK & MODUL 3X */
   .card {
-    padding: 0.78rem 0.72rem !important;
+    padding: 0.82rem 0.78rem !important;
     border-radius: 14px !important;
   }
 
-  .note-card summary {
-    padding: 0.72rem 0.75rem !important;
+  .note-toc-card .card-header {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.55rem !important;
   }
 
+  .note-toc-card .btn-row {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .note-card summary {
+    padding: 0.75rem 0.78rem !important;
+  }
+
+  .note-card-body,
   .note-body {
-    padding: 0.72rem 0.75rem !important;
+    padding: 0.75rem 0.78rem !important;
     font-size: 0.93rem;
     line-height: 1.62;
+  }
+
+  /* Keselamatan anti-limpahan mendatar untuk formula, lencana & kad soalan */
+  .hero-pill,
+  .sp-chip,
+  .badge,
+  .quiz-q-text,
+  .note-summary-title,
+  .amali-card h3 {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .cq-filter-controls,
+  .quiz-toolbar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.5rem !important;
   }
 
   .smkm-modul-shell {
@@ -784,10 +1082,6 @@
     line-height: 1.35;
   }
 
-  .smkm-hero .muted-text {
-    display: none;
-  }
-
   .smkm-hero .btn-row {
     width: 100%;
     display: grid;
@@ -797,11 +1091,10 @@
 
   .smkm-hero .btn-row .btn {
     justify-content: center;
-    min-height: 38px;
+    min-height: 40px;
     font-size: 0.78rem;
   }
 
-  /* Subtab & Set bar dalam satu baris mendatar lancar (bukan 3-4 baris bertindan) */
   .smkm-subtabs,
   .smkm-set-bar {
     flex-wrap: nowrap !important;
@@ -831,62 +1124,584 @@
     border-radius: 12px !important;
   }
 
-  .smkm-opts {
-    grid-template-columns: 1fr !important;
-    gap: 0.45rem !important;
-  }
-
-  .smkm-opt-btn {
-    min-height: 48px !important;
-    padding: 0.6rem 0.72rem !important;
-    font-size: 0.9rem !important;
-    align-items: center !important;
-  }
-
-  .smkm-jsi-strip {
-    gap: 0.45rem !important;
-    padding: 0.45rem 0.6rem !important;
-    font-size: 0.78rem !important;
-  }
-
-  .smkm-panel-head h4 {
-    font-size: 0.92rem !important;
-    line-height: 1.35;
-  }
-
-  .smkm-scheme-row {
-    font-size: 0.84rem;
-  }
-
   .smkm-dl-grid,
   .smkm-guide-grid,
   .smkm-draw-grid {
     grid-template-columns: 1fr !important;
   }
 
-  /* Jadual kimia & persamaan: tatal mendatar kemas tanpa pecahkan halaman */
   .smkm-table-wrap,
-  .note-table-block {
+  .note-table-block,
+  .note-table-wrap {
     width: 100%;
+    max-width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
   }
 
-  .smkm-table {
+  .smkm-table,
+  .note-table {
     display: table !important;
     min-width: 100%;
     font-size: 0.81rem !important;
   }
 
-  /* Butang kembali ke atas tidak bertindih dengan dok bawah */
-  .back-to-top {
-    bottom: calc(4.55rem + env(safe-area-inset-bottom, 0px)) !important;
-    right: 0.65rem !important;
-    padding: 0.42rem 0.72rem !important;
-    font-size: 0.74rem !important;
+  /* 7. KANVAS EKSPERIMEN 3D WAJIB (SUSUNAN MENEGAK, ANTI SCROLL-TRAP & OVERLAY KEMAS) */
+  .mob-3d-shell {
+    padding: 0.75rem 0.68rem !important;
+    border-radius: 14px !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
   }
 
-  .footer {
-    padding: 0.8rem 0.75rem calc(5.2rem + env(safe-area-inset-bottom, 0px)) !important;
+  .mob-3d-shell [class$="-head"],
+  .mob-3d-shell .tit3d-topbar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.5rem !important;
+    margin-bottom: 0.55rem !important;
+  }
+
+  .mob-3d-shell [class$="-modes"] {
+    grid-template-columns: 1fr !important;
+    gap: 0.45rem !important;
+    margin-bottom: 0.6rem !important;
+  }
+
+  .mob-3d-shell [class$="-grid"],
+  .mob-3d-shell .tit3d-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.65rem !important;
+  }
+
+  .mob-3d-shell .tit3d-stepper {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x proximity !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none !important;
+    gap: 0.35rem !important;
+    padding-bottom: 0.15rem !important;
+  }
+  .mob-3d-shell .tit3d-stepper::-webkit-scrollbar {
+    display: none;
+  }
+  .mob-3d-shell .tit3d-step-chip {
+    flex: 0 0 auto !important;
+    scroll-snap-align: start;
+  }
+
+  /* Kanvas 3D di atas: 44dvh (260px - 350px) */
+  .mob-3d-stage {
+    position: relative !important;
+    width: 100% !important;
+    height: 44dvh !important;
+    min-height: 260px !important;
+    max-height: 350px !important;
+    border-radius: 13px !important;
+    overflow: hidden !important;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  /* Lalai di skrin sentuh: pan-y (tatal halaman menegak lancar tanpa perangkap 3D) */
+  .mob-3d-stage:not(.mob-3d-interactive) {
+    touch-action: pan-y !important;
+  }
+
+  .mob-3d-stage:not(.mob-3d-interactive) canvas {
+    touch-action: pan-y !important;
+    pointer-events: none !important;
+  }
+
+  /* Mod Interaksi 3D Aktif (Kunci 3D): touch-action: none + bingkai bercahaya */
+  .mob-3d-stage.mob-3d-interactive {
+    touch-action: none !important;
+    border-color: #00f0ff !important;
+    box-shadow: 0 0 0 2px rgba(0, 240, 255, 0.8), 0 0 18px rgba(0, 240, 255, 0.28) !important;
+  }
+
+  .mob-3d-stage.mob-3d-interactive canvas {
+    touch-action: none !important;
+    pointer-events: auto !important;
+  }
+
+  /* Bar kawalan sudut kanvas: Interaksi 3D / Lock 3D + Label + Skrin Penuh */
+  .mob-3d-corner-bar {
+    display: flex !important;
+    align-items: center;
+    gap: 0.3rem;
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 15;
+    max-width: calc(100% - 16px);
+    pointer-events: auto;
+  }
+
+  .mob-3d-ctrl-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.26rem;
+    min-height: 32px;
+    padding: 0.24rem 0.56rem;
+    border-radius: 8px;
+    border: 1px solid rgba(56, 189, 248, 0.55);
+    background: rgba(7, 13, 25, 0.9);
+    color: #f8fafc;
+    font-family: var(--font-body);
+    font-size: 0.69rem;
+    font-weight: 800;
+    line-height: 1.15;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(2, 6, 23, 0.45);
+    white-space: nowrap;
+  }
+
+  .mob-3d-ctrl-btn.active {
+    background: linear-gradient(135deg, #0284c7, #06b6d4);
+    border-color: #67e8f9;
+    color: #ffffff;
+  }
+
+  .mob-3d-ctrl-btn.mob-3d-icon-only {
+    padding: 0.24rem 0.46rem;
+    min-width: 32px;
+  }
+
+  /* Bar pratetap kamera mendatar boleh leret di bawah kanvas */
+  .mob-3d-cam-bar {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-snap-type: x proximity !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none !important;
+    gap: 0.35rem !important;
+    padding: 0.15rem 0.05rem !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+
+  .mob-3d-cam-bar::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .mob-3d-cam-bar > button {
+    flex: 0 0 auto !important;
+    scroll-snap-align: start !important;
+    white-space: nowrap !important;
+    min-height: 36px !important;
+    padding: 0.34rem 0.64rem !important;
+    font-size: 0.72rem !important;
+    border-radius: 999px !important;
+  }
+
+  /* Dock HUD suhu/status secara mendatar kemas di bawah pil kamera pada telefon (kanvas 3D 100% lapang!) */
+  .mob-3d-docked-hud {
+    position: static !important;
+    inset: auto !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 0.25rem 0.6rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0.48rem 0.72rem !important;
+    border-radius: 10px !important;
+    background: rgba(15, 23, 42, 0.92) !important;
+    border: 1px solid rgba(56, 189, 248, 0.38) !important;
+    text-align: left !important;
+    pointer-events: auto !important;
+    box-sizing: border-box !important;
+  }
+
+  .mob-3d-stage [class$="-hud"] {
+    position: absolute !important;
+    top: 46px !important;
+    right: 8px !important;
+    left: auto !important;
+    bottom: auto !important;
+    max-width: calc(100% - 16px) !important;
+    padding: 5px 8px !important;
+    border-radius: 8px !important;
+    background: rgba(7, 13, 25, 0.88) !important;
+    font-size: 0.7rem !important;
+    line-height: 1.24 !important;
+    z-index: 8 !important;
+    box-sizing: border-box !important;
+  }
+
+  .mob-3d-stage [class$="-badge-left"] {
+    position: absolute !important;
+    top: 46px !important;
+    left: 8px !important;
+    max-width: calc(50% - 12px) !important;
+    padding: 4px 7px !important;
+    border-radius: 8px !important;
+    font-size: 0.64rem !important;
+    line-height: 1.2 !important;
+    background: rgba(7, 13, 25, 0.88) !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+    z-index: 8 !important;
+  }
+
+  .mob-3d-stage .tit3d-meniscus-tag,
+  .mob-3d-stage .tit3d-hover-tip {
+    max-width: calc(100% - 16px) !important;
+    font-size: 0.68rem !important;
+    padding: 4px 8px !important;
+    left: 8px !important;
+    right: 8px !important;
+    transform: none !important;
+  }
+
+  .mob-3d-stage .tit3d-meniscus-tag {
+    top: 46px !important;
+  }
+
+  .mob-3d-stage .tit3d-hover-tip {
+    bottom: 42px !important;
+  }
+
+  .mob-3d-stage.mob-3d-labels-hidden [class$="-badge-left"],
+  .mob-3d-stage.mob-3d-labels-hidden .tit3d-hover-tip {
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+
+  .mob-3d-stage [class$="-hint"],
+  .mob-3d-stage .tit3d-orbit-hint {
+    position: absolute !important;
+    left: 8px !important;
+    right: 8px !important;
+    bottom: 8px !important;
+    z-index: 9 !important;
+    background: rgba(7, 13, 25, 0.92) !important;
+    border: 1px solid rgba(148, 163, 184, 0.34) !important;
+    border-radius: 8px !important;
+    padding: 5px 9px !important;
+    font-size: 0.66rem !important;
+    line-height: 1.3 !important;
+    color: #e2e8f0 !important;
+    max-width: calc(100% - 16px) !important;
+    box-sizing: border-box !important;
+    display: block !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  .mob-3d-stage .tit3d-orbit-hint span {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+
+  /* Susun butang tindakan utama terus di bawah kanvas sebelum kotak maklum balas panjang */
+  .mob-3d-shell [class$="-panel"] {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.55rem !important;
+  }
+
+  .mob-3d-shell [id$="ActionCard"] {
+    order: -1 !important;
+  }
+
+  .mob-3d-shell [class$="-btn"],
+  .mob-3d-shell .n3d-btn {
+    min-height: 44px !important;
+    padding: 0.55rem 0.78rem !important;
+    font-size: 0.82rem !important;
+    line-height: 1.3 !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+
+  /* Mod Skrin Penuh 3D (Sandaran CSS untuk iOS Safari) */
+  .mob-3d-stage.mob-3d-fs-active {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 120 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    min-height: 100dvh !important;
+    max-height: 100dvh !important;
+    border-radius: 0 !important;
+    border: none !important;
+    background: #070d1a !important;
+  }
+
+  .mob-3d-stage:fullscreen {
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    border-radius: 0 !important;
+  }
+
+  /* Akordion Prosedur Boleh Lipat pada Telefon (Dilipat secara lalai) */
+  .mob-proc-acc {
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    background: rgba(15, 23, 42, 0.35);
+    border-radius: 10px;
+    margin: 0.45rem 0 0.65rem;
+    overflow: hidden;
+  }
+
+  html:not(.dark) .amali-body .mob-proc-acc {
+    background: var(--bg-alt);
+    border-color: var(--border);
+  }
+
+  .mob-proc-acc > summary {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+    list-style: none;
+    padding: 0.55rem 0.72rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    min-height: 40px;
+    user-select: none;
+  }
+
+  .mob-proc-acc > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .mob-proc-acc > summary::after {
+    content: "▾";
+    font-size: 0.85rem;
+    transition: transform 0.18s ease;
+    flex-shrink: 0;
+  }
+
+  .mob-proc-acc[open] > summary::after {
+    transform: rotate(180deg);
+  }
+
+  .mob-proc-acc-body {
+    padding: 0.1rem 0.72rem 0.65rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.18);
+  }
+}
+
+/* ==========================================================================
+   TELEFON PINTAR KECIL (<= 640px) — SUBTOPIK 1-LAJUR & KAD JADUAL MCQ
+   ========================================================================== */
+@media (max-width: 640px) {
+  /* Kad Subtopik: 1 lajur penuh tanpa pemotongan elipsis (bacaan penuh BM + EN DLP) */
+  .note-toc-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 0.52rem !important;
+  }
+
+  .note-toc-item {
+    width: 100% !important;
+    padding: 0.72rem 0.8rem !important;
+    align-items: flex-start !important;
+    gap: 0.65rem !important;
+  }
+
+  .note-toc-item .toc-num {
+    margin-top: 0.1rem;
+  }
+
+  .note-toc-item .toc-text {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  .note-toc-item .toc-text strong {
+    display: block !important;
+    -webkit-line-clamp: unset !important;
+    -webkit-box-orient: initial !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    white-space: normal !important;
+    font-size: 0.86rem !important;
+    line-height: 1.38 !important;
+  }
+
+  .note-toc-item .toc-text .bi-en {
+    display: block;
+    margin-top: 0.14rem;
+    font-size: 0.86em;
+    line-height: 1.32;
+  }
+
+  /* Kad Skema LPM / Cara Jawab SPM — gaya sepanduk penuh terasing dari subtopik bernombor */
+  .note-toc-item.spm-guide-toc {
+    grid-column: 1 / -1 !important;
+    margin-top: 0.5rem !important;
+    padding: 0.85rem 0.9rem !important;
+    border-radius: 13px !important;
+    border: 1.5px solid rgba(245, 158, 11, 0.65) !important;
+    border-left: 4px solid #f59e0b !important;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(16, 185, 129, 0.08)) !important;
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.12) !important;
+  }
+
+  html.dark .note-toc-item.spm-guide-toc {
+    border-color: rgba(251, 191, 36, 0.55) !important;
+    border-left-color: #fbbf24 !important;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.2), rgba(16, 185, 129, 0.12)) !important;
+  }
+
+  /* Pilihan Kuiz MCQ 2x2 -> 1 Lajur Menegak dengan sasaran sentuh >= 48px */
+  .option-grid,
+  .cq-opt-visual-grid,
+  .smkm-opts {
+    grid-template-columns: 1fr !important;
+    gap: 0.52rem !important;
+  }
+
+  .opt-btn,
+  .smkm-opt-btn {
+    min-height: 48px !important;
+    padding: 0.66rem 0.78rem !important;
+    font-size: 0.88rem !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+  }
+
+  /* Transformasi Jadual Pilihan MCQ (Pilihan | Atom | Molekul | Ion) -> Kad Bertingkat Boleh Ketik */
+  .cq-opt-table-wrap {
+    border: none !important;
+    background: transparent !important;
+    overflow: visible !important;
+    border-radius: 0 !important;
+  }
+
+  .cq-opt-table {
+    display: block !important;
+    width: 100% !important;
+    overflow: visible !important;
+  }
+
+  .cq-opt-table thead {
+    display: none !important;
+  }
+
+  .cq-opt-table tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.58rem !important;
+    width: 100% !important;
+  }
+
+  .cq-opt-table tbody tr.cq-opt-row {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    min-height: 48px !important;
+    border: 1.5px solid var(--border) !important;
+    border-radius: 13px !important;
+    background: var(--surface) !important;
+    overflow: hidden !important;
+    box-shadow: 0 2px 8px rgba(2, 6, 23, 0.06);
+  }
+
+  .cq-opt-table tbody tr.cq-opt-row.correct {
+    border-color: #10b981 !important;
+    background: #ecfdf5 !important;
+    color: #065f46 !important;
+  }
+
+  .cq-opt-table tbody tr.cq-opt-row.wrong {
+    border-color: #f43f5e !important;
+    background: #fff1f2 !important;
+    color: #9f1239 !important;
+  }
+
+  html.dark .cq-opt-table tbody tr.cq-opt-row.correct {
+    border-color: #34d399 !important;
+    background: rgba(16, 185, 129, 0.2) !important;
+    color: #6ee7b7 !important;
+  }
+
+  html.dark .cq-opt-table tbody tr.cq-opt-row.wrong {
+    border-color: #fb7185 !important;
+    background: rgba(244, 63, 94, 0.2) !important;
+    color: #fda4af !important;
+  }
+
+  .cq-opt-table tbody td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+  }
+
+  .cq-opt-table tbody td.cq-key-cell {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    padding: 0.48rem 0.75rem !important;
+    background: var(--bg-alt);
+    border-bottom: 1px solid var(--border);
+  }
+
+  html.dark .cq-opt-table tbody td.cq-key-cell {
+    background: rgba(30, 41, 59, 0.65);
+  }
+
+  .cq-opt-table tbody tr.cq-opt-row.correct td.cq-key-cell {
+    background: rgba(16, 185, 129, 0.16);
+  }
+
+  .cq-opt-table tbody tr.cq-opt-row.wrong td.cq-key-cell {
+    background: rgba(244, 63, 94, 0.16);
+  }
+
+  .cq-opt-table tbody td:not(.cq-key-cell) {
+    display: grid !important;
+    grid-template-columns: minmax(92px, 38%) minmax(0, 1fr) !important;
+    gap: 0.5rem !important;
+    align-items: start !important;
+    padding: 0.48rem 0.75rem !important;
+    border-bottom: 1px dashed var(--border) !important;
+    font-size: 0.85rem !important;
+    line-height: 1.38 !important;
+    overflow-wrap: break-word !important;
+  }
+
+  .cq-opt-table tbody td .cq-td-val {
+    display: block;
+    min-width: 0;
+  }
+
+  .cq-opt-table tbody td .cq-td-val .bi-en {
+    display: block;
+    margin-top: 0.12rem;
+  }
+
+  .cq-opt-table tbody td:last-child {
+    border-bottom: none !important;
+  }
+
+  .cq-opt-table tbody td[data-label]::before {
+    content: attr(data-label);
+    font-family: var(--font-display);
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--brand-700);
+    line-height: 1.3;
+    word-break: break-word;
+  }
+
+  html.dark .cq-opt-table tbody td[data-label]::before {
+    color: #93c5fd;
   }
 }

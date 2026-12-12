@@ -5168,6 +5168,20 @@ function createAutoLabHand(scene, options = {}) {
 /**
  * 44. PAPAN LABEL 3D BERKONTRAS TINGGI & TAJAM (High-DPI Crisp Lab Sign).
  */
+const _labelSignRegistry = new Set();
+let _labelsGlobalVisible = true;
+
+function setAllLabelsVisible(visible) {
+  _labelsGlobalVisible = !!visible;
+  _labelSignRegistry.forEach((m) => {
+    if (m) m.visible = _labelsGlobalVisible;
+  });
+}
+
+function getLabelsVisible() {
+  return _labelsGlobalVisible;
+}
+
 function createLabelSign(title, subtitle = "", options = {}) {
   const w = typeof options.width === "number" ? options.width : 1.25;
   const h = typeof options.height === "number" ? options.height : (subtitle ? 0.40 : 0.28);
@@ -5185,6 +5199,9 @@ function createLabelSign(title, subtitle = "", options = {}) {
     new THREE.MeshBasicMaterial({ map: tex, transparent: true, side: THREE.DoubleSide })
   );
   mesh.renderOrder = 12;
+  mesh.userData.isLabLabelSign = true;
+  mesh.visible = _labelsGlobalVisible;
+  _labelSignRegistry.add(mesh);
 
   function setText(newTitle, newSub = "", newBorder = borderColor) {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -5196,17 +5213,18 @@ function createLabelSign(title, subtitle = "", options = {}) {
     ctx.lineWidth = 7;
     ctx.stroke();
 
+    const maxTextW = canvas.width - 36;
     ctx.fillStyle = "#f8fafc";
-    ctx.font = "800 40px 'Space Grotesk', sans-serif";
+    ctx.font = "800 38px 'Space Grotesk', sans-serif";
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     if (newSub) {
-      ctx.fillText(newTitle, canvas.width / 2, canvas.height * 0.36);
+      ctx.fillText(newTitle, canvas.width / 2, canvas.height * 0.36, maxTextW);
       ctx.fillStyle = newBorder;
-      ctx.font = "700 28px 'Space Grotesk', sans-serif";
-      ctx.fillText(newSub, canvas.width / 2, canvas.height * 0.72);
+      ctx.font = "700 26px 'Space Grotesk', sans-serif";
+      ctx.fillText(newSub, canvas.width / 2, canvas.height * 0.72, maxTextW);
     } else {
-      ctx.fillText(newTitle, canvas.width / 2, canvas.height * 0.52);
+      ctx.fillText(newTitle, canvas.width / 2, canvas.height * 0.52, maxTextW);
     }
     tex.needsUpdate = true;
   }
@@ -5221,6 +5239,9 @@ function createLabelSign(title, subtitle = "", options = {}) {
 function disposeObject3D(root) {
   if (!root) return;
   root.traverse((obj) => {
+    if (obj && obj.userData && obj.userData.isLabLabelSign) {
+      _labelSignRegistry.delete(obj);
+    }
     if (obj.geometry) {
       obj.geometry.dispose();
     }
@@ -5288,6 +5309,8 @@ function disposeObject3D(root) {
     createLabHand,
     createAutoLabHand,
     createLabelSign,
+    setAllLabelsVisible,
+    getLabelsVisible,
     disposeObject3D
   };
 

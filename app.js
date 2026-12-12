@@ -1370,7 +1370,10 @@
       if (state.studentSubView === "chapter") {
         if (mbn === "lab") isAct = state.activeWsTab === "amali" || state.activeWsTab === "simulasi";
         else if (mbn === "more") isAct = state.activeWsTab === "spm";
-        else isAct = mbn === state.activeWsTab;
+        else if (mbn === "profil") {
+          const pm = document.getElementById("studentProfileModal");
+          isAct = !!(pm && !pm.classList.contains("hidden"));
+        } else isAct = mbn === state.activeWsTab;
       } else {
         isAct = mbn === "more";
       }
@@ -2768,7 +2771,11 @@
                   return `
                     <tr data-qid="${q.id}" data-oi="${oi}" class="${cls} quiz-opt-btn" role="button" tabindex="0">
                       <td class="cq-key-cell"><span class="opt-key">${String.fromCharCode(65 + oi)}</span></td>
-                      ${row.map((cell) => `<td>${escapeHtml(cell)}</td>`).join("")}
+                      ${row.map((cell, ci) => {
+                        const rawHdr = q.optionTableHeaders[ci] || "";
+                        const plainHdr = biPlain(rawHdr).replace(/\s+/g, " ").trim();
+                        return `<td data-header-raw="${escapeRaw(rawHdr)}" data-label="${escapeRaw(plainHdr)}"><span class="cq-td-val">${escapeHtml(cell)}</span></td>`;
+                      }).join("")}
                     </tr>
                   `;
                 })
@@ -6643,10 +6650,16 @@ ${biPair("Alkohol + Asid Karboksilik ──[Pengesteran: H₂SO₄ pekat, panas]
       });
     }
 
-    // Bar Navigasi Bawah Smartphone (Nota / Modul 3x / Kuiz / Lab 3D / Lagi)
+    // Bar Navigasi Bawah Smartphone (Nota / Amali / Simulasi / Kuiz / Profil)
     document.querySelectorAll("#mobileBottomNav [data-mbn]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const action = btn.dataset.mbn;
+        if (action === "profil") {
+          if (typeof window.openStudentProfileModalGlobal === "function") {
+            window.openStudentProfileModalGlobal();
+          }
+          return;
+        }
         if (action === "menu") {
           if (window.CHEMLAB_MOBILE_UX && window.CHEMLAB_MOBILE_UX.openChapterSheet) {
             window.CHEMLAB_MOBILE_UX.openChapterSheet();
