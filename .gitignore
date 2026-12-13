@@ -1,0 +1,13 @@
+# Python build & cache artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+modul-smkm/output/_html_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+.vscode/
